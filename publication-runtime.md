@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,92 +14,131 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Seine-et-Marne
 - Région: Île-de-France
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail:** « Médiévales de Provins 2027 en famille: deux jours de fête, comment organiser sa visite avec des enfants? »
-
-**Angle:** préparer une vraie journée ou un week-end médiéval avec des enfants, en choisissant les animations de rue, les horaires et les déplacements sans confondre l'entrée à la fête avec les spectacles payants.
-
-Les 29 et 30 mai 2027, la 42e édition des Médiévales transforme la ville haute de Provins (Seine-et-Marne) en grande fête historique inspirée des Foires de Champagne, avec artisans, troubadours, déambulations, jeux et spectacles. La date est officiellement confirmée; le programme détaillé 2027 reste à paraître.
-
-## Besoin du lecteur
-
-Savoir ce qui attend concrètement les enfants, comment profiter de la fête selon leur âge et l'affluence, choisir le samedi avec sa nocturne ou le dimanche plus court, prévoir l'accès depuis Paris ou en voiture, la restauration, les pauses et le budget. Comprendre ce que couvre le billet du festival et ce qui se réserve ou se paie séparément, sans promettre des animations non encore confirmées.
-
-## Valeur éditoriale
-
-- **Événement et calendrier sûrs:** samedi 29 mai 2027, de 9 h à environ minuit; dimanche 30 mai, de 9 h à environ 17 h, sous réserve d'ajustements. À distinguer des fêtes de Noël, de la Moisson et du spectacle « La Légende des Chevaliers » déjà traités par Fam Space.
-- **De la matière pour les familles:** métiers anciens, musique, jeux et spectacle de rue; proposer un parcours souple en ville haute et des pauses selon l'âge, sans inventer la programmation de 2027. Le programme actuellement téléchargeable sur le site officiel est encore celui de 2026: ne jamais le présenter comme celui de 2027.
-- **Un budget expliqué sans micro-calcul:** la page 2027 de Provins Tourisme annonce 12 € en ligne pour un jour, 16 € pour deux jours, contre 13 € et 18 € sur place; gratuité annoncée pour les moins de 12 ans. Attention: la page pratique de l'organisateur conserve l'intitulé « Billetterie 2026 ». Faire reconfirmer les modalités 2027 avant rédaction des montants définitifs. Les monuments, « La Légende des Chevaliers » et « Les Aigles des Remparts » ne sont pas inclus dans le billet de la fête, et aucun pass commun n'est annoncé.
-- **Logistique vraiment utile:** depuis Paris-Est, train ligne P vers Provins; en voiture, parkings et navettes gratuits; des petits trains payants peuvent relier la gare à la fête. Le site prévient d'un fort afflux à partir d'environ 11 h 30: arrivée tôt et porte-bébé plus pratiques qu'une poussette dans les passages chargés. Prévoir des espèces pour certains stands; animaux domestiques interdits. Les navettes ne sont pas adaptées aux fauteuils roulants: vérifier les possibilités d'accès avec l'organisateur.
-- **Différenciation face aux fiches d'agenda:** présenter deux scénarios de visite raisonnables (une journée avec de jeunes enfants; un week-end avec nocturne pour les plus grands), les arbitrages entre animations comprises et options payantes, et les limites des informations encore provisoires.
-
-## Affiliation
-
-- **Billet principal:** recherches ciblées chez GetYourGuide, Tiqets, Klook, WeGoTrip, KKday et Go City: aucun billet partenaire donnant explicitement accès aux Médiévales de Provins 2027 identifié. L'excursion privée « Paris: Provins and Fontainebleau » sur KKday (https://www.kkday.com/fr/product/840677) ne garantit pas l'accès à la fête et n'est pas retenue. Ne pas substituer une visite ordinaire de Provins à la billetterie du festival.
-- **Hébergement secondaire pertinent et vérifié:** Booking.com, **Hôtel Aux Vieux Remparts**, 3 rue Couverte à Provins, au cœur de la cité médiévale; offre « Chambre Familiale Deluxe » présentée sur sa fiche en français: https://www.booking.com/hotel/fr/aux-vieux-remparts.fr.html . À proposer naturellement aux familles souhaitant rester pour la nocturne du samedi et le dimanche. Vérifier la capacité pour la composition de la famille et la disponibilité les 29-30 mai 2027; aucun prix ou logement disponible à ces dates n'est garanti. Ne retenir qu'une offre si cela suffit.
-
-## Sources de départ
-
-- Organisateur, présentation et confirmation de la 42e édition: https://provins-medievales.com/
-- Organisateur, accès, transports, parkings/navettes, billets, FAQ enfants et prestations distinctes: https://provins-medievales.com/informations-pratiques/
-- Office de tourisme, dates 2027, programmation annoncée et tarifs affichés: https://provins.net/agenda/fete-medievale-provins/
-- Seine-et-Marne Tourisme, fiche événement et gratuité des moins de 12 ans: https://www.tourisme-seine-et-marne.fr/agenda/757573-medievales-provins/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "Médiévales de Provins 2027 en famille: dates, billets et conseils"
+subtitle: "Deux jours de fête dans la cité médiévale, avec une nocturne le samedi"
+summary: "Les Médiévales de Provins reviennent les 29 et 30 mai 2027. Animations, tarifs, accès et conseils pour organiser une journée ou un week-end avec les enfants."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Médiévales de Provins 2027 en famille"
+  - "fête médiévale Provins 2027"
+  - "sortie enfants Seine-et-Marne mai 2027"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Provins"
+  department: "Seine-et-Marne"
+  region: "Île-de-France"
+eventEndsAt: "2027-05-30"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Provins Tourisme: 42e Médiévales de Provins"
+    url: "https://provins.net/agenda/fete-medievale-provins/"
+  - title: "Médiévales de Provins: informations pratiques et FAQ"
+    url: "https://provins-medievales.com/informations-pratiques/"
+  - title: "Seine-et-Marne Tourisme: Médiévales de Provins"
+    url: "https://www.tourisme-seine-et-marne.fr/agenda/757573-medievales-provins/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Les **29 et 30 mai 2027**, la cité médiévale de Provins, en Seine-et-Marne, se transforme en fête à ciel ouvert. Artisans, musiciens, jongleurs et spectacles de rue prennent place au milieu des remparts et des ruelles historiques. Pour les enfants, c'est l'occasion de découvrir le Moyen Âge autrement qu'au musée, au rythme des animations et des rencontres.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Cette **42e édition des Médiévales de Provins** fait revivre l'ambiance des grandes Foires de Champagne, qui ont marqué la ville aux XIIe et XIIIe siècles. Le rendez-vous est confirmé, mais **le programme détaillé de 2027 n'est pas encore publié**. Les animations précises, leurs horaires et leurs emplacements devront donc être vérifiés avant le départ sur la [page de l'événement de Provins Tourisme](https://provins.net/agenda/fete-medievale-provins/).
+
+## Que peut-on faire avec des enfants aux Médiévales?
+
+L'intérêt de la fête tient à la diversité de ce que l'on rencontre en se promenant: métiers d'art, artisans au travail, personnages costumés, jeux, théâtre de rue et musiques médiévales. L'édition 2027 annonce ces grandes familles d'animations, mais leur répartition exacte dans la ville reste à préciser.
+
+Avec de jeunes enfants, privilégiez les découvertes courtes et visuelles: regarder un artisan fabriquer un objet, écouter quelques morceaux, puis changer d'endroit si l'attention baisse. Les plus grands pourront s'intéresser aux reconstitutions et aux savoir-faire présentés, ou suivre plusieurs animations au fil de la journée.
+
+La fête se déploie dans la **ville haute**, le quartier historique de Provins. Ce n'est pas un spectacle unique avec un début et une fin: on peut explorer les rues et choisir les étapes qui attirent la famille. Gardez donc une certaine souplesse plutôt que de vouloir enchaîner toutes les représentations.
+
+## Samedi ou dimanche: quelle formule choisir?
+
+**Le samedi 29 mai**, les festivités sont annoncées de **9 h à minuit environ**, avec une nocturne. C'est le choix le plus intéressant pour les familles qui souhaitent découvrir l'ambiance de fin de journée, à condition de prévoir une pause ou un retour à l'hébergement pour les enfants qui fatiguent vite. Rien n'oblige à rester jusqu'à la fermeture.
+
+**Le dimanche 30 mai**, les horaires annoncés vont de **9 h à 17 h environ**. La journée plus courte se prête bien à une visite concentrée sur quelques animations, notamment avec de jeunes enfants ou pour ceux qui rentrent chez eux le soir.
+
+Dans les deux cas, **arriver tôt** facilite les déplacements. L'organisateur signale que les passages deviennent particulièrement chargés à partir d'environ **11 h 30**. Une poussette n'est pas interdite, mais un porte-bébé peut être plus pratique dans les rues fréquentées. Horaires et dispositions restent susceptibles d'évoluer.
+
+## Quel budget prévoir, et que comprend le billet?
+
+Pour 2027, [Provins Tourisme annonce](https://provins.net/agenda/fete-medievale-provins/) les tarifs suivants:
+
+- **Billet un jour:** 12 € en ligne ou 13 € sur place.
+- **Billet deux jours:** 16 € en ligne ou 18 € sur place.
+- **Enfants de moins de 12 ans:** entrée gratuite, également confirmée par [Seine-et-Marne Tourisme](https://www.tourisme-seine-et-marne.fr/agenda/757573-medievales-provins/).
+- **Visiteurs en costume médiéval complet:** tarif réduit de 9 € pour un jour, annoncé sur place, avec des conditions vestimentaires précises.
+
+Attention à une particularité des sources: la page générale de l'organisateur mentionne encore « Billetterie 2026 », alors que l'office de tourisme présente déjà l'édition 2027. **Vérifiez les tarifs et les modalités au moment de réserver**, surtout pour les réductions.
+
+Le billet de la fête permet de profiter des animations intégrées aux Médiévales. En revanche, les visites de monuments et les spectacles permanents de Provins, notamment **La Légende des Chevaliers** et **Les Aigles des Remparts**, sont **payants en supplément**. L'organisateur précise qu'il n'existe pas de billet combinant l'entrée aux Médiévales avec ces prestations. Une journée consacrée uniquement à la fête permet donc d'éviter ces dépenses additionnelles.
+
+## Venir à Provins et circuler pendant la fête
+
+**Depuis Paris en transport en commun**, la solution directe indiquée par l'organisateur est le **train de la ligne P au départ de Paris-Est, direction Provins**. Consultez les horaires de retour pour le jour choisi, en particulier si vous comptez rester à la nocturne. Des petits trains touristiques payants sont également annoncés pour rejoindre les abords de la fête depuis la gare; leurs horaires et tarifs doivent être reconfirmés pour l'édition 2027.
+
+**En voiture**, des parkings gratuits sont prévus autour de Provins, avec des **navettes gratuites** vers la fête. Suivez le plan d'accès actualisé à l'approche du week-end: les plans actuellement téléchargeables sur le site peuvent encore porter la date de 2026.
+
+**Pour les personnes en fauteuil roulant**, les navettes gratuites annoncées ne sont pas adaptées. L'organisateur signale un parking PMR chemin de Villecran, près de l'office de tourisme, avec accès par la porte Saint-Jean. Il recommande de préparer le déplacement avec son équipe au **01 64 00 39 39**.
+
+Toutes ces informations d'accès, ainsi que les consignes mises à jour, sont réunies dans les [informations pratiques officielles des Médiévales](https://provins-medievales.com/informations-pratiques/).
+
+## Repas, pauses et quelques règles à connaître
+
+Des restaurants et des stands de restauration sont prévus pendant la fête. Il n'y a pas d'aire de pique-nique dédiée dans l'enceinte de l'événement, mais il est possible de pique-niquer dans la cité médiévale. Comme certains achats auprès des exposants se règlent plus facilement en espèces et qu'il y a peu de distributeurs dans le périmètre, prévoir un peu de liquide évite un détour.
+
+Après une première entrée, les sorties et retours dans la fête sont autorisés grâce à un système de tampon, avec un nouveau contrôle de sécurité à chaque passage. C'est utile pour faire une pause hors de l'agitation. Les animaux domestiques ne sont pas admis, et les répliques d'armes sont interdites, même pour compléter un costume.
+
+Si votre priorité est la nocturne du samedi, **un séjour sur deux jours** évite d'organiser un retour tardif après les animations. Dans tous les cas, consultez le programme 2027 une fois publié avant de fixer vos horaires de visite: c'est lui qui permettra de choisir les animations les plus adaptées à l'âge des enfants.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -128,4 +167,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
