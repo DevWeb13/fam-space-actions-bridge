@@ -501,3 +501,4 @@ automation/image-hero-20261128-a933e6d|60694e613d5e7f1b7e737442beb5ba5e543eb108
 automation/image-hero-20261128-d0103a8|d0103a878ad689aaf118aff3d9c59d63f6298ae8
 automation/image-hero-20261128-d0103a8|5c30549e528933eea5a108ba13e788afc810c0ac
 automation/image-hero-20261128-0adb5c2|0adb5c231f69a9f92fa5bb0368fd139590ecc671
+automation/image-hero-20261128-0adb5c2|3de0a55b9abf600102ca49dcdf0754932bda0e1a
