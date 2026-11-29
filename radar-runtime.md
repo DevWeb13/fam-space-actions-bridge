@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Noël à Bayeux 2026 en famille: marché et Galopades"
-subtitle: "Courses enfants gratuites, marche familiale et marché du 11 au 23 décembre: horaires, inscriptions et conseils"
-summary: "Marché de Noël à Bayeux du 11 au 23 décembre 2026 et Galopades le 18: parcours selon l'année de naissance, tarifs, inscriptions, retrait des dossards et conseils avec des enfants."
+subtitle: "Marché du 11 au 23 décembre, ateliers du 16 et Galopades du 18 : horaires, courses, inscriptions et accès"
+summary: "Noël à Bayeux 2026 en famille : horaires des chalets, ouverture du 11, ateliers gratuits du 16, Galopades du 18, tarifs, dossards et restrictions de circulation."
 category: evenements
 location:
   city: Bayeux
@@ -73,10 +76,14 @@ image:
 sources:
   - title: Ville de Bayeux - Un Noël à Bayeux 2026
     url: https://www.bayeux.fr/fr/un-noel-bayeux
-  - title: Ville de Bayeux - Marché de Noël 2026
+  - title: Ville de Bayeux - Marché de Noël 2026 et animations
     url: https://www.bayeux.fr/fr/marche-de-noel
+  - title: Ville de Bayeux - Dossier Marché de Noël 2026, horaires
+    url: https://www.bayeux.fr/sites/default/files/media/dossier_candidature_-_marche_de_noel_bayeux_-_commercants.pdf
   - title: Normandie Course à Pied - Les Galopades de Noël 2026
     url: https://www.normandiecourseapied.com/course/les-galopades-de-noel-2026
+  - title: Ville de Bayeux - Les Galopades de Noël 2026
+    url: https://www.mairie-bayeux.fr/fr/les-galopades-de-noel
   - title: Normandie Tourisme - Marché de Noël de Bayeux 2026
     url: https://www.normandie-tourisme.fr/agenda/marche-de-noel-de-bayeux/
   - title: Normandie Tourisme - Arrivée du Père Noël le 11 décembre
@@ -100,7 +107,7 @@ affiliate:
   destination: Bayeux
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/noel-a-bayeux-2026-en-famille-marche-ou-galopades/index.md
   targetSha: 608c61d2e6bf60ab78b12f5b0a01bd3ec990cf0b
@@ -126,33 +133,106 @@ radar:
       - galopades bayeux 2026
 ---
 
-## Mission retenue
-Actualiser Noël à Bayeux 2026, marché et Galopades.
+<!-- article-image-credit -->
+*Photo: [Kev22](https://commons.wikimedia.org/wiki/File:Bayeux_-_Arbre_de_la_libert%C3%A9_01.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Premier candidat rapidDrop du snapshot. La cause de la baisse reste inconnue, mais la lecture intégrale de master révèle une lacune indépendante: le programme et les horaires du marché y sont encore annoncés comme inconnus alors que la Ville a publié des informations précises.
+À Bayeux, le **marché de Noël se tient du 11 au 23 décembre 2026**, autour de la place de la Liberté. Pour choisir une sortie avec les enfants, trois dates se distinguent : **le vendredi 11** pour l'ouverture et l'arrivée du Père Noël, **le mercredi 16** pour les ateliers et les contes, et **le vendredi 18** pour les Galopades de Noël. Les chalets accueillent aussi les familles les autres jours, à des horaires qui varient selon la date.
 
-## Décision du lecteur
-Choisir entre ouverture festive le 11, animations du mercredi 16, Galopades le 18 et visite plus simple des chalets, selon l'âge des enfants et les contraintes de déplacement.
+## Quel jour venir au marché de Noël ?
 
-## Faits à traiter
-- Horaires du marché selon le dossier municipal 2026: 11 et 18 décembre 16h-21h; 12 et 19 14h-21h; 13 et 20 14h-20h; 14 au 17 16h-20h; 21 et 22 14h-20h; 23 14h-21h. Vérifier toute publication plus récente.
-- Programme municipal: mini-ferme, chalet du Père Noël et lettres jusqu'au 21; spectacle d'ouverture le 11 à 18h30; ateliers couronne gratuits sur inscription le 16 (duo dès 6 ans, solo dès 10 ans); contes dès 4 ans à 15h et 16h30 au MAHB, gratuits sur inscription au 02 31 92 14 21. Vérifier les créneaux et ne pas promettre de places.
-- Ajouter les restrictions municipales 2026 des rues Saint-Malo et Saint-Martin les 12, 13, 19 et 20 décembre, la fermeture de Lambert Leforestier autour des horaires du marché et les parkings gratuits le dimanche; ne pas extrapoler aux Galopades.
-- Préserver les cinq épreuves, années de naissance, tarifs, inscriptions, retrait des dossards, accessibilité et conseils bébé déjà utiles. La fiche municipale 2026 sur mairie-bayeux.fr confirme les départs; la fiche bayeux.fr peut encore afficher 2025. Préserver les images et crédits.
+Le marché rassemble **plus de 40 exposants**, artisans d'art et producteurs locaux, sous l'arbre de la Liberté illuminé. Une **mini-ferme** et un **chalet du Père Noël** sont annoncés au pied de la cathédrale ; les enfants peuvent déposer leur lettre au chalet **jusqu'au 21 décembre**. La [Ville de Bayeux détaille les animations](https://www.bayeux.fr/fr/marche-de-noel).
 
-## Sources de départ
-- https://www.bayeux.fr/fr/marche-de-noel
-- https://www.bayeux.fr/sites/default/files/media/dossier_candidature_-_marche_de_noel_bayeux_-_commercants.pdf
-- https://www.bayeux.fr/fr/un-noel-bayeux
-- https://www.mairie-bayeux.fr/fr/les-galopades-de-noel
-- Sources organisateur existantes pour les inscriptions et dossards, à conserver si toujours valides.
+- **Vendredi 11 décembre à 18 h 30** : spectacle d'ouverture créé par The Black's Creed et arrivée du Père Noël, avec déambulation féerique sur la place de la Liberté. [L'agenda de Normandie Tourisme](https://www.normandie-tourisme.fr/agenda/petits-et-grands-plongez-dans-la-magie-de-noel-et-venez-accueillir-le-pere-noel/) précise ce rendez-vous.
+- **Mercredi 16 décembre** : ateliers de couronnes de Noël et lectures de contes, détaillés ci-dessous. Les ateliers ont lieu avant ou pendant l'ouverture du marché : ne supposez pas que les chalets seront ouverts toute la journée.
+- **Vendredi 18 décembre** : marché ouvert jusqu'à 21 h et Galopades en soirée, pour les familles qui souhaitent combiner chalets et animation sportive.
+- **Les autres jours** : visite des chalets, mini-ferme et ambiance de Noël, sans obligation de participer à une animation programmée. Vérifiez la présence du Père Noël avant de promettre une rencontre aux enfants.
 
-## Affiliation
-Conserver le lien Booking.com du Novotel Bayeux existant; la page partenaire présente un contrôle anti-robot lors de cette vérification. Pas de nouvelle offre de billetterie non vérifiée.
+### Horaires du marché du 11 au 23 décembre 2026
 
-## Continuations internes
-Conserver le renvoi au guide Bayeux en famille pour le séjour et les musées; ne pas redévelopper ce guide. Aucun conflit avec les travaux Publication/Destination décrits.
+Le [dossier municipal 2026 destiné aux exposants](https://www.bayeux.fr/sites/default/files/media/dossier_candidature_-_marche_de_noel_bayeux_-_commercants.pdf) donne les heures d'ouverture suivantes :
+
+- **Vendredis 11 et 18 décembre** : 16 h à 21 h.
+- **Samedis 12 et 19 décembre** : 14 h à 21 h.
+- **Dimanches 13 et 20 décembre** : 14 h à 20 h.
+- **Du lundi 14 au jeudi 17 décembre** : 16 h à 20 h.
+- **Lundi 21 et mardi 22 décembre** : 14 h à 20 h.
+- **Mercredi 23 décembre** : 14 h à 21 h.
+
+Ces horaires sont ceux du marché, **pas ceux des ateliers, des courses ni des autres animations**. Le vendredi 18, le dernier départ des Galopades est fixé à 20 h : vous pouvez parcourir les chalets avant les épreuves, mais prévoyez du temps pour les inscriptions et le retrait des dossards.
+
+### Mercredi 16 décembre : couronnes et contes selon l'âge
+
+À l'Hôtel du Doyen, la Ville propose des **ateliers gratuits de création de couronnes de Noël, sur inscription** :
+
+- **En duo adulte-enfant dès 6 ans** : créneau annoncé de **9 h 30 à 11 h 30**, limité à six à huit duos.
+- **En solo dès 10 ans** (adultes ou enfants) : séances annoncées **à 14 h et à 15 h 30**, limitées à douze personnes par séance.
+
+Les **contes de Noël**, avec présence annoncée du Père Noël, ont lieu au **MAHB, rue du Bienvenu**, **à 15 h et 16 h 30**. Chaque lecture dure environ **30 minutes**, est **gratuite** et s'adresse aux enfants **dès 4 ans**. **Réservation obligatoire auprès du MAHB au 02 31 92 14 21**, selon la Ville. Pour les couronnes, utilisez les liens d'inscription de la [page municipale du marché](https://www.bayeux.fr/fr/marche-de-noel). La gratuité n'implique pas qu'il reste des places.
+
+## Galopades du vendredi 18 décembre : quelle épreuve choisir ?
+
+Les Galopades sont une animation familiale **sans classement officiel ni chronométrage**, au départ de la **place de la Mairie**. La [fiche 2026 de l'organisateur](https://www.normandiecourseapied.com/course/les-galopades-de-noel-2026) confirme cinq épreuves :
+
+- **18 h 30, marche de 2,5 km** : ouverte à tous, **5 €**.
+- **19 h, Lutins, 800 m** : enfants nés en **2018, 2019 ou 2020**, **gratuit**.
+- **19 h 15, Elfes, 1,4 km** : enfants nés en **2016 ou 2017**, **gratuit**.
+- **19 h 40, Rennes, 2 km** : enfants nés de **2012 à 2015**, **gratuit**.
+- **20 h, Galopades, 5 km** : coureurs nés en **2011 ou avant**, **5 €**.
+
+Pour une inscription enfant, retenez **l'année de naissance**, pas seulement son âge le 18 décembre. Si deux enfants participent à des courses différentes, prévoyez l'attente entre les départs. Pour regarder sans courir, restez dans le secteur autorisé du départ ; consultez les parcours et les éventuelles consignes de circulation avant le jour J.
+
+Toutes les épreuves sont annoncées ouvertes aux personnes en situation de handicap, notamment **en fauteuil roulant ou en joëlette**. L'organisateur reverse **2 € par inscription adulte** au Comité départemental handisport du Calvados.
+
+### Inscriptions et retrait des dossards
+
+Les inscriptions sont proposées **en ligne jusqu'au jeudi 17 décembre 2026 à 23 h 59**, ou **sur place au village départ jusqu'à 30 minutes avant chaque épreuve**, selon l'organisateur. Pour éviter de gérer l'inscription de plusieurs enfants juste avant les courses, mieux vaut anticiper.
+
+Le retrait des dossards est prévu :
+
+- **Mercredi 16 décembre de 14 h à 20 h**, au **stade Henry-Jeanne**.
+- **Vendredi 18 décembre**, au village départ **place de la Mairie**, jusqu'à **30 minutes avant l'épreuve**.
+
+**Une pièce d'identité est demandée et le retrait par un tiers n'est pas autorisé.** L'organisateur annonce également **toilettes, vestiaire, secours, buvette et restauration** au village départ. Consultez la [fiche des Galopades 2026](https://www.normandiecourseapied.com/course/les-galopades-de-noel-2026) pour les dernières consignes et l'accès aux inscriptions.
+
+## Accès au centre-ville : attention aux fermetures
+
+Pour le marché de Noël, la Ville prévoit la **fermeture de la rue Lambert Leforestier une heure avant l'ouverture et jusqu'à une heure après la fermeture**, avec des restrictions supplémentaires les soirs de spectacle à la cathédrale.
+
+Le dispositif municipal de Noël annonce aussi la fermeture des **rues Saint-Malo et Saint-Martin** :
+
+- **Samedis 12 et 19 décembre**, de **14 h à 19 h**.
+- **Dimanches 13 et 20 décembre**, de **10 h à 19 h**.
+
+Les **parkings sont annoncés gratuits les dimanches**. Ces informations concernent le dispositif de Noël publié par la Ville ; elles **ne constituent pas à elles seules un plan de circulation pour les Galopades du 18 décembre**. Avant de partir en voiture, vérifiez les dernières indications municipales et prévoyez une marge pour rejoindre le départ à pied. [Voir les informations pratiques de la Ville](https://www.bayeux.fr/fr/un-noel-bayeux).
+
+## Venir avec un bébé ou une poussette
+
+<!-- article-image-body:01 -->
+
+![Rue Saint-Jean dans le centre historique de Bayeux, photographiée hors période de Noël](/images/articles/2026/10/noel-a-bayeux-2026-en-famille-marche-ou-galopades-body-01.webp)
+
+*Photo: [Zairon](https://commons.wikimedia.org/wiki/File:Bayeux_Rue_Saint-Jean.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Les **pavés du centre historique** et l'affluence peuvent rendre la poussette moins pratique, surtout le soir des Galopades. Un **porte-bébé** peut aider avec un tout-petit. Prévoyez des vêtements chauds et, si vous accompagnez plusieurs enfants inscrits, de quoi patienter entre les départs.
+
+Pour le **biberon ou le repas**, emportez le nécessaire. Les informations disponibles ne confirment pas de **table à langer**, de **micro-ondes** ni d'espace bébé dédié. Les stands du marché et la restauration annoncée au village départ ne garantissent pas ces équipements.
+
+## Dormir à Bayeux et prolonger la visite
+
+<!-- article-image-body:02 -->
+
+![Chevet de la cathédrale Notre-Dame de Bayeux, photographié depuis l'extérieur](/images/articles/2026/10/noel-a-bayeux-2026-en-famille-marche-ou-galopades-body-02.webp)
+
+*Photo: [James Woolley](https://commons.wikimedia.org/wiki/File:Bayeux_Cathedral.jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Pour transformer cette sortie en nuit sur place, le [Novotel Bayeux sur Booking.com](https://www.booking.com/hotel/fr/novotel.html) est un hébergement à examiner selon le nombre et l'âge des enfants. Vérifiez les couchages, le tarif et la disponibilité pour vos dates, sans supposer qu'une chambre est libre.
+
+Pour organiser la journée suivante autour du centre historique, de la cathédrale ou des musées, consultez notre guide [Bayeux en famille : un ou deux jours et quel budget prévoir](https://www.fam-space.fr/articles/voyages/bayeux-en-famille-1-ou-2-jours-et-quel-budget-prevoir/).
 
 ## Article source exact à préserver et améliorer
 
