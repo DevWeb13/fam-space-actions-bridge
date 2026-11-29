@@ -1,4 +1,5 @@
 ---
+action: advance
 subtitle: "Nouveaux espaces 2-6 et 5-10 ans: billets, gratuités et réservation sans erreur"
 summary: "Cité des sciences à Paris: espaces 2-6 et 5-10 ans, tarifs réduits, billet combiné, gratuités et conseils de réservation en famille."
 sources:
