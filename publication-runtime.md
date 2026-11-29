@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,91 +14,131 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Pas-de-Calais
 - Région: Hauts-de-France
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Titre de travail: « Bus et TER gratuits autour de Lens et Béthune: comment se déplacer en famille avec Tadao? »
-Angle: organiser les déplacements quotidiens sans voiture en distinguant les services librement accessibles et ceux nécessitant une démarche. Tadao dessert 150 communes du bassin minier, notamment les agglomérations de Lens-Liévin, Hénin-Carvin et Béthune-Bruay.
-
-## Besoin du lecteur
-
-Savoir comment rejoindre école, commerces et loisirs, avec ou sans carte Pass Pass, distinguer bus et train, préparer les trajets en zone rurale et comprendre les exceptions payantes.
-
-## Valeur éditoriale
-
-- Depuis janvier 2026, les bus sont gratuits pour résidents et visiteurs sans carte ni validation. Expliquer le périmètre et les correspondances plutôt que généraliser à tout le département.
-- TER: gratuité réservée aux habitants du territoire, entre 31 gares, avec abonnement annuel et carte Pass Pass. Vérifier les modalités de renouvellement 2027 avant toute affirmation sur cette année; expliquer les trajets hors périmètre et l'exclusion des TGV.
-- Transport scolaire: distinguer les lignes ordinaires et les regroupements pédagogiques intercommunaux nécessitant une inscription.
-- Services à la demande: réservation préalable pour Duo, Allobus et Chronopro; Proxibus soumis à éligibilité.
-- Location Biclo payante, abris sécurisés gratuits sur inscription. Donner des exemples de choix selon les besoins familiaux, sans inventer d'horaires.
-- Autres candidats examinés: médiathèques gratuites du Grand Calais et location longue durée de vélos Biclo/V'électric. Le guide multimodal répond à davantage de besoins quotidiens. Aucun doublon avec les articles récents fournis, notamment cantine scolaire et sorties locales.
-
-## Affiliation
-
-L'action principale est l'utilisation de transports publics gratuits, sans réservation commerciale. La location locale Biclo est payante mais proposée directement par le réseau; la recherche ciblée BikesBooking à Lens et Arras n'a pas fourni d'offre équivalente vérifiable pour la location quotidienne longue durée. Aucun hébergement, transfert touristique ou billet d'attraction ne répond naturellement à ce besoin de mobilité quotidienne. Ne pas ajouter de lien partenaire artificiel.
-
-## Sources de départ
-
-- Réseau et périmètre: https://www.tadao.fr/fr/vax-Le-reseau.html
-- FAQ gratuité et exceptions: https://www.tadao.fr/fr/v8z-Foire-aux-questions---Gratuite.html
-- Conditions TER: https://www.ter.sncf.com/hauts-de-france/tarifs-cartes/autres-tarifs-ter/tarifs-transports-en-commun/voyager-en-ter-aux-tarifs-tadao
-- Transport scolaire: https://www.artois-mobilites.fr/inscription-transports-scolaires/
-- Location Biclo: https://www.tadao.fr/fr/Qy3-louez-votre-biclo.html
-- Abris vélos: https://www.tadao.fr/fr/Vyp-votre-biclo-a-l-abri.html
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "vie-pratique"
+title: "Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille?"
+subtitle: "Carte Pass Pass, transport scolaire, réservation et vélo: les démarches à connaître selon le trajet."
+summary: "Dans le bassin minier du Pas-de-Calais, les bus Tadao sont gratuits. Voici comment profiter aussi du TER, des transports scolaires et des services sur réservation."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Tadao gratuit 2026"
+  - "bus gratuits Lens Béthune"
+  - "TER gratuit Tadao Pass Pass"
+  - "transport scolaire Pas-de-Calais"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Pas-de-Calais"
+  region: "Hauts-de-France"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Tadao - Le réseau"
+    url: "https://www.tadao.fr/fr/vax-Le-reseau.html"
+  - title: "Tadao - Foire aux questions sur la gratuité"
+    url: "https://www.tadao.fr/fr/v8z-Foire-aux-questions---Gratuite.html"
+  - title: "Artois Mobilités - Le transport scolaire"
+    url: "https://www.artois-mobilites.fr/inscription-transports-scolaires/"
+  - title: "Tadao - Demande d'accès gratuit et illimité aux TER"
+    url: "https://www.tadao.fr/fr/JY5-demande-acces-TER.html"
+  - title: "Tadao - Foire aux questions TER"
+    url: "https://www.tadao.fr/fr/rr5-Foire-aux-questions---TER.html"
+  - title: "SNCF TER Hauts-de-France - Voyager aux tarifs Tadao"
+    url: "https://www.ter.sncf.com/hauts-de-france/tarifs-cartes/autres-tarifs-ter/tarifs-transports-en-commun/voyager-en-ter-aux-tarifs-tadao"
+  - title: "Tadao - Louez votre Biclo"
+    url: "https://www.tadao.fr/fr/Qy3-louez-votre-biclo.html"
+  - title: "Tadao - Votre Biclo à l'abri"
+    url: "https://www.tadao.fr/fr/Vyp-votre-biclo-a-l-abri.html"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Aller à l'école, au travail ou à une activité sans prendre la voiture est devenu moins coûteux autour de Lens et de Béthune. Depuis le 1er janvier 2026, les bus du réseau Tadao sont gratuits dans **150 communes du bassin minier du Pas-de-Calais**, notamment dans les secteurs de Lens-Liévin, Hénin-Carvin et Béthune-Bruay. Le [périmètre du réseau](https://www.tadao.fr/fr/vax-Le-reseau.html) ne couvre toutefois pas tout le département.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Pour une famille, la distinction essentielle est simple: **le bus se prend librement, tandis que le TER gratuit exige une démarche préalable**. D'autres services permettent de rejoindre les communes moins bien desservies, à condition d'anticiper.
+
+## En bus, aucune carte à présenter
+
+Parents, enfants et visiteurs peuvent monter dans les bus Tadao **sans ticket, sans abonnement et sans carte Pass Pass**. Il n'y a pas non plus de validation à effectuer. La gratuité concerne les lignes ordinaires et les services de transport à la demande du réseau, mais la réservation reste nécessaire pour ces derniers.
+
+Cela permet, par exemple, de combiner plusieurs lignes pour rejoindre un établissement scolaire, les commerces ou une activité. Avant de partir, mieux vaut rechercher son itinéraire et vérifier les correspondances: la gratuité ne signifie pas que toutes les communes bénéficient des mêmes fréquences. Tadao détaille les conditions et les exceptions dans sa [FAQ consacrée à la gratuité](https://www.tadao.fr/fr/v8z-Foire-aux-questions---Gratuite.html).
+
+## Transport scolaire: un cas où l'inscription reste obligatoire
+
+Les lignes et circuits scolaires Tadao sont eux aussi gratuits et accessibles sans titre de transport. **Une exception mérite l'attention des parents**: lorsque l'enfant fréquente un *regroupement pédagogique intercommunal* (RPI), une inscription préalable est nécessaire.
+
+Un RPI regroupe des écoles de plusieurs communes. Si votre enfant emprunte un circuit organisé dans ce cadre, consultez la [procédure d'inscription d'Artois Mobilités](https://www.artois-mobilites.fr/inscription-transports-scolaires/) avant la rentrée, plutôt que de supposer que la suppression des tickets a supprimé toutes les formalités.
+
+## TER gratuit: réservé aux habitants et à 31 gares
+
+Le train peut compléter le bus pour traverser le territoire, mais **la gratuité du TER n'est pas automatique**. Pour 2026, elle concerne les habitants des 150 communes Tadao qui disposent d'un **abonnement annuel gratuit chargé sur une carte Pass Pass**, utilisable entre les 31 gares éligibles.
+
+La demande se fait sur le [portail TER de Tadao](https://www.tadao.fr/fr/JY5-demande-acces-TER.html). Il faut notamment une pièce d'identité, une photo et un justificatif de domicile récent. Pour un enfant sans carte d'identité, le livret de famille peut servir de justificatif d'identité, selon les modalités indiquées par Tadao.
+
+Après acceptation, le titre est chargé sur la carte Pass Pass existante ou une nouvelle carte est envoyée au domicile. **Si vous possédez déjà la carte**, vous devez activer le titre sur un valideur Tadao dans les trois mois suivant son chargement. Ensuite, il faut **valider la carte sur les quais SNCF avant chaque montée dans un TER, correspondances comprises**, et pouvoir présenter une pièce d'identité lors d'un contrôle. Les étapes sont précisées dans la [FAQ TER de Tadao](https://www.tadao.fr/fr/rr5-Foire-aux-questions---TER.html).
+
+Attention au périmètre: Arras, Lille, Douai ou La Bassée ne font pas partie des destinations couvertes par ce titre gratuit. Pour un voyage au-delà des 31 gares, il faut acheter **un billet valable pour l'intégralité du trajet**; il n'est pas possible de simplement combiner le droit Tadao gratuit avec un billet pour la portion extérieure. Les TGV sont exclus. Tant que le titre gratuit n'est pas effectivement disponible sur votre carte, prévoyez un billet TER valide, comme le rappelle [SNCF TER Hauts-de-France](https://www.ter.sncf.com/hauts-de-france/tarifs-cartes/autres-tarifs-ter/tarifs-transports-en-commun/voyager-en-ter-aux-tarifs-tadao).
+
+**Point de vigilance pour 2027:** le titre actuellement décrit par les opérateurs est valable jusqu'au **31 décembre 2026**. Les modalités d'accès ou de renouvellement pour 2027 ne sont pas confirmées par les pages consultées: vérifiez-les directement auprès de Tadao avant de compter sur le TER gratuit l'année prochaine.
+
+## Pour les communes moins desservies, réserver son trajet
+
+Certains déplacements ne se font pas avec une ligne de bus à horaires réguliers. Les **lignes Duo, Allobus et Chronopro** sont gratuites mais demandent une réservation **au moins deux heures à l'avance**, notamment sur le site Tadao ou l'application My Mobi. Le service **Proxibus** répond à des conditions d'éligibilité liées à la carte mobilité inclusion avec mention invalidité; la réservation s'effectue entre un mois et un jour avant le trajet.
+
+Ces solutions peuvent être utiles pour rejoindre un rendez-vous depuis une commune rurale ou faire la correspondance avec une ligne principale. Les modalités sont réunies dans la [FAQ Tadao](https://www.tadao.fr/fr/v8z-Foire-aux-questions---Gratuite.html). Vérifiez toujours les possibilités de réservation et le trajet retour avant de vous organiser avec des enfants.
+
+## À vélo: Biclo est payant, les abris sont gratuits
+
+La gratuité des transports ne comprend **pas la location de vélos Biclo**. Tadao propose des locations de **1, 6 ou 9 mois**, avec des tarifs affichés à partir de **15 € pour un vélo classique, 40 € pour un électrique et 70 € pour un cargo** sur un mois. Un vélo enfant est annoncé dès 5 € par mois. La location est destinée aux habitants du territoire, avec un responsable légal pour les mineurs. Le détail des modèles, justificatifs et conditions figure sur la [page de location Biclo](https://www.tadao.fr/fr/Qy3-louez-votre-biclo.html).
+
+En revanche, les [abris vélos sécurisés Tadao](https://www.tadao.fr/fr/Vyp-votre-biclo-a-l-abri.html) sont gratuits et accessibles 24 h/24, y compris pour un vélo personnel. Ils nécessitent **une carte Pass Pass et une inscription gratuite au pass abri vélo**. C'est une option à examiner pour rejoindre une gare ou un arrêt structurant à vélo, puis poursuivre en transport collectif.
+
+Pour préparer un déplacement familial, commencez donc par repérer les arrêts, horaires et correspondances. Ajoutez une réservation si le service choisi le demande, et **ne confondez pas la simplicité du bus gratuit avec les formalités propres au TER**.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -127,4 +167,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
