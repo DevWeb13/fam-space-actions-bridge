@@ -507,3 +507,4 @@ automation/image-hero-20261129-5f10ebc|dbaa269c4179500519b82ae2feeb4b9a52b3c148
 automation/image-hero-20261129-compost-havre-e5f8f4bc|1afb0c66174faf02fed045b052194e035951c78a
 automation/image-hero-20261129-compost-havre-e5f8f4bc|1d10c2befa96a9241aa33bc27a003a0879705c56
 automation/image-hero-20261129-repair-saintes-59d67828|9157f8a5945b1e9a7423c7806199e7154715d8c6
+automation/image-hero-20261129-repair-saintes-59d67828|11aa8497beb04a8942da4f61e87d1febaf79c848
