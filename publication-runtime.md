@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,82 +14,120 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Côte-d'Or
 - Région: Bourgogne-Franche-Comté
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-« À pas contés 2027 à Dijon: choisir ses premiers spectacles en famille ». La 27e édition de ce festival de spectacle vivant organisé par l'Association Bourguignonne Culturelle se déroule du 5 au 19 février 2027 à Dijon et en Côte-d'Or. Théâtre, cirque, danse, musique et arts visuels s'adressent à différents âges, dès la naissance.
-
-## Besoin du lecteur
-Comprendre comment choisir une représentation adaptée à l'âge de ses enfants, repérer les séances ouvertes aux familles plutôt que scolaires, réserver et organiser une sortie ou plusieurs spectacles pendant un séjour.
-
-## Valeur éditoriale
-- Dates confirmées par la mairie et édition confirmée par l'organisateur. Salle Devosge, 7 rue Devosge, indiquée comme lieu de référence, mais festival réparti entre plusieurs salles.
-- Expliquer que l'âge conseillé varie selon chaque spectacle et que le festival ne constitue pas un billet unique donnant accès à toutes les séances.
-- Exemple concret à reconfirmer auprès du lieu: Mon ami.E, création de cirque autour de l'amitié, annoncée du 12 au 15 février à La Minoterie, pour les 6-12 ans. Distinguer les séances scolaires et familiales; ne pas reprendre les horaires contradictoires des agendas secondaires.
-- Vérifier le programme 2027 et les tarifs directement auprès de l'ABC lors de la rédaction. Ne pas reprendre les tarifs ou dates de mise en vente de 2026. Si le programme complet n'est pas encore publié, préciser cette limite et donner les modalités de consultation et réservation disponibles.
-- Proposer un parcours réaliste selon les âges, avec pauses et déplacements entre salles, plutôt qu'une simple fiche d'agenda. Événement distinct du Festival des Petits Explorateurs déjà traité.
-
-## Affiliation
-- Billetterie principale: recherche ciblée sur GetYourGuide, Tiqets, Klook, KKday et WeGoTrip, sans résultat identifiant une offre pour ce festival. Conserver la billetterie officielle.
-- Hébergement: Booking.com, ibis Styles Dijon Central, 3 place Grangier, chambres familiales et chambre avec lit double et lit simple affichées: https://www.booking.com/hotel/fr/ibis-central.fr.html . Pertinent pour plusieurs spectacles sur deux jours. Vérifier capacité et disponibilité aux dates choisies, sans promettre de tarif ni de disponibilité. Le lit supérieur de la chambre avec lit superposé est réservé aux enfants de 6 à 10 ans selon la fiche.
-
-## Sources de départ
-- Organisateur: https://abcdijon.org/a-pas-contes/
-- Mairie de Dijon, dates et présentation: https://www.dijon.fr/agenda/festival-a-pas-contes/
-- Agenda de la tournée des équipes Théâtre, exemple de spectacle à confirmer avec La Minoterie: https://openagenda.com/culture/events/mon-amie-festival-a-pas-contes
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "À pas contés 2027 à Dijon: quels spectacles choisir en famille?"
+subtitle: "Du 5 au 19 février, le spectacle vivant à découvrir dès le plus jeune âge"
+summary: "Le festival À pas contés revient à Dijon du 5 au 19 février 2027. Découvrez comment choisir une séance adaptée à vos enfants et préparer votre sortie."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "festival À pas contés 2027"
+  - "spectacles enfants Dijon"
+  - "sortie famille Côte-d'Or février"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Dijon"
+  department: "Côte-d'Or"
+  region: "Bourgogne-Franche-Comté"
+eventEndsAt: "2027-02-19"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ville de Dijon: festival À pas contés"
+    url: "https://www.dijon.fr/agenda/festival-a-pas-contes/"
+  - title: "Association Bourguignonne Culturelle: festival"
+    url: "https://abcdijon.org/a-pas-contes/"
+  - title: "ABC: informations et tarifs du festival"
+    url: "https://abcdijon.org/a-pas-contes/tarifs-a-pas-contes/"
+  - title: "La Minoterie: programme de saison 2026-2027"
+    url: "https://www.laminoterie-jeunepublic.fr/sites/product/files/2026-09/Programme%20de%20saison%2026-27%20VD%C3%A9f-avec%20compression.pdf"
+  - title: "La Minoterie: informations pratiques"
+    url: "https://www.laminoterie-jeunepublic.fr/infos-pratiques"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Un premier spectacle avec un bébé, une découverte du cirque avec un enfant de primaire ou une sortie au théâtre avec un adolescent: le festival **À pas contés** permet de partager des expériences artistiques à différents âges. Sa 27e édition se tiendra **du 5 au 19 février 2027 à Dijon et en Côte-d'Or**, comme le confirme la [ville de Dijon](https://www.dijon.fr/agenda/festival-a-pas-contes/).
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Organisé par l'Association Bourguignonne Culturelle (ABC), ce rendez-vous international mêle plusieurs disciplines, du théâtre aux arts visuels en passant par la danse et la musique. Le programme complet de 2027 n'a pas encore pu être confirmé au 29 novembre 2026. Certaines salles ont toutefois déjà annoncé leurs rendez-vous.
+
+## Choisir un spectacle selon l'âge de ses enfants
+
+Le festival ne se limite pas aux histoires racontées sur scène. Une création sans paroles, une chorégraphie ou un spectacle de cirque peuvent aussi offrir une belle première rencontre avec le spectacle vivant.
+
+- **Avec un bébé ou un tout-petit:** recherchez les créations expressément destinées à son âge, puis regardez leur durée et leurs conditions d'accueil. Une séance courte en dehors de la sieste est souvent préférable à une longue sortie.
+- **En maternelle:** les propositions visuelles ou musicales peuvent être particulièrement intéressantes, selon les goûts de l'enfant. Vérifiez l'âge minimum indiqué pour chaque représentation.
+- **À partir de l'école primaire:** les histoires plus développées et les créations abordant des sujets comme l'amitié peuvent ouvrir une discussion après la séance. Avec des frères et sœurs d'âges différents, choisissez une proposition accessible au plus jeune.
+
+L'[organisateur du festival](https://abcdijon.org/a-pas-contes/) annonce des créations destinées à tous les âges, y compris dès la naissance. Cela ne signifie pas que chaque spectacle convient aux nourrissons: fiez-vous à la fiche de la représentation choisie.
+
+## Un rendez-vous déjà annoncé pour les 6 ans et plus
+
+La Minoterie, lieu culturel dédié à la jeunesse à Dijon, accueillera **Mon ami·e**, une création de cirque autour des relations entre enfants. Son [programme de saison 2026-2027](https://www.laminoterie-jeunepublic.fr/sites/product/files/2026-09/Programme%20de%20saison%2026-27%20VD%C3%A9f-avec%20compression.pdf) indique un âge conseillé à partir de 6 ans et des représentations les 12, 14 et 15 février.
+
+Le **dimanche 14 février à 16 h** constitue un créneau particulièrement pratique pour une sortie familiale. Les autres représentations ont lieu en semaine: vérifiez auprès de la salle lesquelles sont accessibles au public individuel avant de réserver.
+
+La Minoterie se trouve au 75 avenue Jean Jaurès. Le tram T2, arrêt Jaurès, est une solution pratique car les places de stationnement sont peu nombreuses à proximité. Un espace d'attente accueille les familles avant les représentations. Retrouvez les [conditions d'accueil de La Minoterie](https://www.laminoterie-jeunepublic.fr/infos-pratiques/), notamment pour les besoins liés au handicap.
+
+## Réserver ses places et prévoir son budget
+
+Les représentations se choisissent individuellement. Aucun forfait donnant accès à l'ensemble du festival n'a été confirmé pour 2027. Les tarifs de cette édition et la date d'ouverture des ventes restent à vérifier: mieux vaut ne pas se baser sur les prix des années précédentes.
+
+L'ABC indique plusieurs possibilités pour acheter ses places dans ses [informations de billetterie](https://abcdijon.org/a-pas-contes/tarifs-a-pas-contes/): en ligne, auprès de son accueil au 4 passage Darcy à Dijon ou par courriel à accueil@abcdijon.org. Le numéro de la billetterie est le 03 80 30 98 99.
+
+L'achat sur place dépend des places restantes. Pour une séance adaptée à un âge précis, surtout le week-end, privilégiez la réservation dès que les ventes ouvrent. Si vous avez besoin d'un emplacement accessible en fauteuil roulant, signalez-le lors de votre réservation.
+
+## Organiser une journée ou un week-end à Dijon
+
+La salle Devosge, au 7 rue Devosge, figure sur la fiche municipale du festival, mais toutes les représentations ne s'y déroulent pas. Repérez l'adresse exacte sur chaque billet avant d'organiser vos déplacements.
+
+Avec de jeunes enfants, une représentation suivie d'un goûter ou d'une promenade suffit souvent à construire une sortie agréable. Pour un week-end avec des enfants plus grands, deux spectacles répartis sur deux journées permettent de varier les disciplines sans courir entre les salles. Si vous souhaitez en voir deux le même jour, prévoyez suffisamment de temps pour le repas et le trajet, plutôt que de choisir uniquement en fonction des heures de début.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -118,4 +156,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
