@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - Phase 1/3
 
 ## Mission
 
@@ -8,34 +8,25 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
+# Radar - Phase 1/3
 
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
+Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
 
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
+Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
 
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
+Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
 
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
+Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
+- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
+- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
+- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
+- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
 
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
+**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
 
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
 
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
+Applique directement les règles partenaires ci-dessous.
 
 ### Partenaires disponibles
 
@@ -59,318 +50,974 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-## Candidat validé de la phase précédente
-
----
-title: "Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite"
-subtitle: "Nouveaux espaces 2-6 et 5-10 ans: billets, gratuités et réservation sans erreur"
-summary: "Cité des sciences à Paris: espaces 2-6 et 5-10 ans, tarifs réduits, billet combiné, gratuités et conseils de réservation en famille."
-slug: cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite
-status: published
-publishedAt: 2026-08-23T10:46:58+02:00
-updatedAt: 2026-10-07T15:14:00+02:00
-category: sorties
-readingTime: 6
-location:
-  city: Paris
-  department: Paris
-  region: Île-de-France
-topic:
-  key: sorties|paris|cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite|2026
-  keywords:
-    - Cité des sciences en famille
-    - Cité des enfants Paris
-image:
-  src: /images/articles/2026/08/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite.webp
-  alt: La Cité des sciences et de l'industrie à la Villette à Paris
-affiliate:
-  enabled: true
-  type: travel
-  destination: Paris
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/sorties/(2026)/(08)/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/index.md
-  targetSha: 83ca33b8580fc3d46abc624c7e9d90aa05a9e64b
-  targetUrl: /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/
-  decision: Choisir selon l'âge l'espace 2-6 ou 5-10 ans, puis le billet réellement adapté et ses gratuités, sans confondre Cité des enfants et expositions.
-  affiliationPotential: Conserver l'offre GetYourGuide Expositions vérifiée, qui n'inclut pas la Cité des enfants; pour les familles en séjour, examiner l'Adagio Access Paris La Villette référencé sur Booking.com.
-  gsc:
-    retrievedAt: 2026-11-29T08:02:49.525Z
-    dataThrough: 2026-11-27
-    signal: uncertain
-    basis: "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
-    peakStart: 2026-11-09
-    peakEnd: 2026-11-15
-    recentStart: 2026-11-21
-    recentEnd: 2026-11-27
-    peakImpressions: 484
-    recentImpressions: 393
-    commonQueries: 0
-    positionDelta: null
-    impressionRatio: 0.692
-    focusQueries:
-      - cité des enfants
-      - cité des enfants tarifs
-      - billets cite des sciences
-      - cite des sciences paris tarifs
-      - cité des enfant
-sources:
-  - title: Cité des sciences - Nouvel espace Cité des enfants 2-6 ans
-    url: https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-enfants/cite-des-enfants-2-6-ans
-  - title: Cité des sciences - Espace Cité des enfants 5-10 ans
-    url: https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-enfants/cite-des-enfants-5-10-ans
-  - title: Cité des sciences - Tarifs, réductions et gratuités
-    url: https://www.cite-sciences.fr/fr/infos-pratiques/nos-tarifs
-  - title: Cité des sciences - Foire aux questions billetterie
-    url: https://www.cite-sciences.fr/fr/infos-pratiques/nos-tarifs/foire-aux-questions-billetterie-en-ligne
-  - title: Cité des sciences - Horaires et fermetures
-    url: https://www.cite-sciences.fr/fr/infos-pratiques/horaires/
-  - title: Cité des sciences - Cité des bébés
-    url: https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-bebes
-  - title: Cité des sciences - Parking
-    url: https://www.cite-sciences.fr/fr/infos-pratiques/services/parking/
-  - title: Cité des sciences - Billetterie
-    url: https://billetterie.cite-sciences.fr/
-  - title: Adagio Access Paris La Villette - Hébergement
-    url: https://www.adagio-city.com/fr/hotel-8368-aparthotel-adagio-access-paris-la-villette/index.shtml
----
-
-<!-- article-image-credit -->
-*Photo: [Anai171](https://commons.wikimedia.org/wiki/File:Cit%C3%A9_des_Sciences_et_de_l%27Industrie,_La_Villette,_Paris_-_France.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-À Paris, la [Cité des sciences et de l'industrie](https://www.cite-sciences.fr/) réunit des expositions, un planétarium, le sous-marin Argonaute et deux espaces de jeux scientifiques pour les enfants. Le parcours des **2-6 ans a été entièrement rénové**. Pour une visite en famille, le choix décisif est de réserver le bon espace selon l'âge, puis un billet qui couvre vraiment les activités prévues: les expositions et la Cité des enfants ne sont pas incluses dans le même billet simple.
-
-## Quel billet choisir et combien payer?
-
-**Le billet Expositions** coûte **15 € en plein tarif**, **4 € pour les 2-5 ans** et **12 € de 6 à 25 ans**, sur justificatif pour les réductions. Il couvre les expositions permanentes et temporaires; le planétarium et l'Argonaute sont inclus, avec réservation d'un créneau et sous réserve de disponibilité.
-
-**Le billet Cité des enfants** coûte **15 € en plein tarif** et **12 € de 2 à 25 ans**. Il donne accès, pendant une séance réservée, à l'espace **2-6 ans ou 5-10 ans**, mais **pas aux expositions**. Les réductions pour famille nombreuse, professionnels de l'éducation ou mobilité durable peuvent aussi s'appliquer avec justificatif.
-
-**La formule Cité des enfants + Expositions** coûte **19 € en plein tarif**, **14 € pour les 2-5 ans** et **16 € au tarif mobilité durable**, selon les conditions indiquées par le musée. Elle permet de combiner une séance pour enfants et les expositions dans la même journée, mais ne dispense pas de choisir le créneau de la Cité des enfants. Les tarifs réduits ne sont pas interchangeables d'une formule à l'autre.
-
-**Avant de payer, vérifiez les gratuités.** Le musée annonce notamment l'entrée gratuite, sur justificatif, pour les **demandeurs d'emploi**, les **bénéficiaires de certaines allocations comme le RSA**, les **personnes en situation de handicap et leur accompagnateur**, ainsi que pour les détenteurs de certains pass. Les **moins de 2 ans** peuvent accompagner gratuitement un enfant de la tranche d'âge à la Cité des enfants, sans billet propre. Contrôlez l'éligibilité de chaque visiteur sur la [grille de tarifs du musée](https://www.cite-sciences.fr/fr/infos-pratiques/nos-tarifs) avant de valider le panier.
-
-**Pour des expositions seules**, [GetYourGuide propose une entrée à la Cité des sciences](https://www.getyourguide.com/fr-fr/cite-des-sciences-et-de-l-industrie-l3402/paris-billet-d-entree-au-musee-de-la-cite-des-sciences-et-de-l-industrie-t351896/) avec planétarium et Argonaute selon disponibilité. L'offre annonce une **annulation gratuite jusqu'à 24 heures avant**. **Attention: la Cité des enfants n'est pas incluse** dans ce billet, qui ne constitue pas un substitut à la formule combinée. Vérifiez aussi l'offre par âge: GetYourGuide indique que les billets Expositions pour les 2-5 ans sont à prendre sur place.
-
-Pour réserver **la Cité des enfants seule ou avec les expositions**, choisissez l'espace et l'horaire sur la [billetterie du musée](https://billetterie.cite-sciences.fr/). Les billets directs sont généralement **ni échangeables ni remboursables**; vérifiez bien la date et la formule. La réservation en ligne est fortement recommandée, surtout les week-ends et pendant les vacances.
-
-## Cité des enfants: quel espace choisir à 2, 5 ou 10 ans?
-
-**De 2 à 6 ans**, l'espace rénové propose cinq univers: **Dans la forêt** pour observer le vivant, **La Tribu élastique** pour bouger et explorer les sens, **L'atelier des Brikabrak** pour inventer et fabriquer, **Tous au chantier !** pour construire ensemble et **Entre air et eau** pour expérimenter avec des pompes, barrages et souffleries. Un coin calme et un petit théâtre complètent la visite. Des éclaboussures sont possibles dans l'espace eau: prévoyez un vêtement de rechange. Retrouvez les détails sur la [page de l'espace 2-6 ans](https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-enfants/cite-des-enfants-2-6-ans).
 
-**De 5 à 10 ans**, l'autre espace privilégie les manipulations et les défis dans **Dessus dessous** (biodiversité), **Jeux d'eau** (phénomènes physiques), **Fête foraine** (logique et coopération), **Atelier débrouille** (mécanique et essais) et **Maison Bizarre** (observation et imagination). Des activités de médiation scientifique complètent le parcours. La [présentation des 5-10 ans](https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-enfants/cite-des-enfants-5-10-ans) aide à comparer les expériences.
-
-**À 5 ans**, les deux espaces sont possibles. Un enfant qui aime les jeux sensoriels et les parcours moteurs appréciera souvent les 2-6 ans; un enfant prêt pour des manipulations plus complexes pourra préférer les 5-10 ans. Choisissez un seul créneau adapté plutôt que de présumer que les deux visites sont comprises dans le même billet.
-
-Chaque séance dure **1 h 30**, avec sortie à l'horaire prévu. **Arrivez 15 minutes en avance**: les enfants et les adultes accompagnateurs doivent avoir chacun leur billet, sauf le bébé de moins de 2 ans accompagnant un enfant de la tranche d'âge. Un frère ou une sœur hors de cette tranche peut entrer en accompagnement, avec son propre billet. Les adultes sans enfant ne peuvent pas accéder seuls à la Cité des enfants. Les séances ne commencent pas toujours à la même heure dans les espaces 2-6 et 5-10 ans: consultez les [horaires de la Cité](https://www.cite-sciences.fr/fr/infos-pratiques/horaires/) avant de choisir.
-
-## Combien de temps prévoir sur place?
-
-<!-- article-image-body:01 -->
-
-![Le sous-marin Argonaute exposé à la Cité des sciences à Paris](/images/articles/2026/08/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite-body-01.webp)
-
-*Photo: [ludovic from Guissény. (Bretagne, Finistère), France](https://commons.wikimedia.org/wiki/File:Argonaute_S636,_9_March_2011.jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Pour une famille qui combine une séance à la Cité des enfants et les expositions, prévoyez au minimum une demi-journée confortable. Une journée complète devient pertinente si vous ajoutez le planétarium, une pause déjeuner et plusieurs espaces d'exposition.
-
-Le planétarium est compris dans le billet Expositions, mais il est conseillé de réserver une séance lorsque la réservation est ouverte. Les enfants de moins de 2 ans n'y sont pas admis.
-
-L'Argonaute est également proposé sans supplément avec le billet Expositions, sur réservation et dans la limite des places disponibles. La visite du sous-marin dure environ 15 minutes; elle est interdite aux moins de 2 ans et inaccessible aux personnes à mobilité réduite. **Attention aux fermetures saisonnières:** le musée annonce une fermeture de l'Argonaute **en janvier et en septembre**. Vérifiez les créneaux avant de construire la journée autour de cette visite.
-
-## Poussette, bébé et pause déjeuner
-
-La Cité recommande de déposer les poussettes au vestiaire pour éviter d'encombrer les espaces. Des parkings à poussettes sont aussi disponibles dans les niveaux d'exposition.
-
-Si votre sortie concerne surtout un bébé, **la Cité des bébés est un espace distinct** des deux Cités des enfants. Elle accueille les enfants de la naissance à **23 mois**, ou jusqu'à **36 mois en situation de handicap**. L'enfant entre gratuitement; le premier accompagnateur paie **4,50 €** et le second **2 €**, avec deux adultes maximum par bébé. La Cité annonce des créneaux de **9 h 30 à 12 h** et de **14 h 30 à 17 h 30** du mardi au dimanche. Les matinées se réservent en ligne à partir de sept jours avant la séance; l'après-midi se fait sans réservation préalable, avec achat sur place à partir de 14 h, sous réserve de capacité. Vérifiez les modalités sur la [page de la Cité des bébés](https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-bebes).
-
-Pour déjeuner, la Cité dispose d'un espace pique-nique couvert et de solutions de restauration sur place. C'est pratique pour une journée longue: vous pouvez prévoir votre propre repas sans devoir organiser une sortie du bâtiment au milieu du programme.
-
-## Venir à la Cité des sciences
-
-La Cité se trouve au **30 avenue Corentin-Cariou, 75019 Paris**. Elle ouvre de **9 h 15 à 18 h du mardi au samedi** et jusqu'à **19 h le dimanche**, avec fermeture les **lundis, 1er janvier, 1er mai et 25 décembre**. Les expositions ouvrent normalement à **10 h**, tandis que les séances de la Cité des enfants ont leurs propres horaires.
-
-Le moyen le plus simple en transports en commun est la ligne 7 du métro, station Porte de la Villette. Le tram T3b et plusieurs lignes de bus desservent également le secteur. Depuis le tram et les arrêts de bus de Porte de la Villette, une rampe d'accès permet de rejoindre directement la Cité.
-
-Si la Cité des sciences s'inscrit dans un séjour de plusieurs jours, notre guide [Transports à Paris avec des enfants: quel titre choisir pour payer juste?](/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/) aide à comparer tickets à l'unité, Navigo Jour, Navigo Semaine et Paris Visite selon votre programme.
-
-Si vous venez en voiture, le parking payant de la Cité compte **1 400 places** et est accessible par le quai de la Charente et le boulevard Macdonald. Les tarifs affichés sont de **4,80 € pour 1 h**, **14,40 € pour 3 h** et **22,40 € pour 5 h**. Pour les visiteurs à vélo ou à trottinette, le musée propose un **tarif d'entrée réduit « mobilité durable »** sous conditions, notamment le dépôt d'un casque au vestiaire.
-
-## Organiser la journée selon l'âge
-
-Avec des enfants de 2 à 10 ans, commencez par **réserver la séance de la Cité des enfants**, puis ajoutez les expositions avant ou après selon le créneau. Le planétarium et l'Argonaute demandent aussi une réservation: ne comptez pas pouvoir les enchaîner librement, surtout avec une pause déjeuner. Pour la Cité des enfants plus une sélection d'expositions, prévoyez au moins une demi-journée; avec plusieurs espaces, une journée est plus confortable.
-
-Pour les enfants plus grands, **le billet Expositions seul** peut suffire: choisissez les expositions interactives, une séance de planétarium adaptée à leur âge et l'Argonaute s'il est ouvert. Inutile de payer une formule Cité des enfants si personne ne souhaite la visiter.
-
-## Dormir près du musée pour un séjour en famille
-
-Si votre visite s'inscrit dans un séjour à Paris, [l'Aparthotel Adagio Access Paris La Villette sur Booking.com](https://www.booking.com/hotel/fr/citea-la-villette.fr.html) se situe **28 bis avenue Corentin-Cariou**, à proximité de la Cité des sciences. L'établissement annonce des studios pour deux ou trois personnes et des appartements pour quatre, avec cuisine équipée. Vérifiez la **catégorie de logement réellement disponible**, les couchages et le prix total aux dates choisies avant de réserver. **L'établissement indique ne pas être adapté aux personnes à mobilité réduite**: si l'accessibilité est indispensable, choisissez une autre option adaptée.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/sorties/(2026)/(08)/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/index.md
-
----
-title: "Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite"
-subtitle: Comment choisir le bon billet, réserver les espaces enfants et organiser une journée à la Villette
-summary: "Cité des sciences à Paris en famille: quel billet choisir pour les expositions ou la Cité des enfants 2-6 ans et 5-10 ans? Tarifs, réservation et visite."
-slug: cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite
-status: published
-publishedAt: 2026-08-23T10:46:58+02:00
-updatedAt: 2026-10-07T15:14:00+02:00
-category: sorties
-readingTime: 6
-location:
-  city: Paris
-  department: Paris
-  region: Île-de-France
-topic:
-  key: sorties|paris|cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite|2026
-  keywords:
-    - Cité des sciences en famille
-    - Cité des enfants Paris
-image:
-  src: "/images/articles/2026/08/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite.webp"
-  alt: "La Cité des sciences et de l'industrie à la Villette à Paris"
-affiliate:
-  enabled: true
-  type: travel
-  destination: Paris
----
-<!-- article-image-credit -->
-*Photo: [Anai171](https://commons.wikimedia.org/wiki/File:Cit%C3%A9_des_Sciences_et_de_l%27Industrie,_La_Villette,_Paris_-_France.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-La [Cité des sciences et de l'industrie](https://www.cite-sciences.fr/) est une valeur sûre pour une sortie en famille à Paris, surtout lorsqu'il faut occuper des enfants plusieurs heures sans dépendre de la météo. Entre les expositions, le planétarium, le sous-marin Argonaute et les deux espaces de la Cité des enfants, la vraie difficulté n'est pas de trouver quoi faire, mais de choisir le bon billet et le bon rythme pour l'âge des enfants.
-
-## Quel billet choisir avec des enfants?
-
-Le billet Expositions coûte 15 € en plein tarif. Il donne accès aux expositions permanentes et temporaires et permet aussi de réserver, dans la limite des places disponibles, une séance de planétarium et une visite de l'Argonaute. Pour ce billet, le tarif est de 4 € pour les enfants de 2 à 5 ans et de 12 € de 6 à 25 ans, sur présentation du justificatif demandé.
-
-Pour les enfants de 2 à 6 ans ou de 5 à 10 ans, le billet Cité des enfants coûte également 15 € en plein tarif. Le tarif réduit est de 12 € pour les 2-25 ans, les détenteurs d'une carte familles nombreuses, certains professionnels de l'éducation et les visiteurs utilisant la mobilité durable selon les conditions du musée.
-
-Si vous voulez combiner la Cité des enfants et les expositions dans la même journée, la formule complète coûte 19 € en plein tarif. Pour une première visite avec un enfant dans la tranche d'âge concernée, c'est souvent le choix le plus cohérent: vous réservez un créneau de 1h30 à la Cité des enfants puis vous gardez du temps pour les expositions.
-
-Pour le billet Expositions, [GetYourGuide propose une entrée à la Cité des sciences](https://www.getyourguide.com/fr-fr/cite-des-sciences-et-de-l-industrie-l3402/paris-billet-d-entree-au-musee-de-la-cite-des-sciences-et-de-l-industrie-t351896/) donnant accès aux expositions permanentes et temporaires, au planétarium et à l'Argonaute selon les disponibilités. Cette offre annonce une annulation gratuite jusqu'à 24 heures avant. La Cité des enfants n'est pas incluse dans ce billet.
-
-Si votre priorité est précisément la Cité des enfants, passez par la [billetterie officielle de la Cité des sciences](https://billetterie.cite-sciences.fr/), qui permet de choisir l'espace 2-6 ans ou 5-10 ans et le créneau correspondant.
-
-## Cité des enfants 2-6 ans ou 5-10 ans: comment ça fonctionne?
-
-Les deux espaces fonctionnent par séances de 1h30 et la réservation en ligne est fortement recommandée. Les horaires et le nombre de séances varient selon la date: vérifiez l'agenda de la Cité au moment de réserver plutôt que de réutiliser un ancien planning.
-
-Avec un enfant de 4 ou 5 ans, regardez surtout quel univers correspond le mieux à sa maturité. Les tranches se chevauchent volontairement autour de 5 ans, ce qui permet de choisir l'espace le plus adapté plutôt que de suivre uniquement l'âge administratif.
-
-Pour les vacances du 17 octobre au 1er novembre, la Cité propose aussi une programmation spécifique. Notre guide [Vacances de la Toussaint 2026 à la Cité des sciences: quels ateliers choisir selon l'âge?](/articles/sorties/vacances-de-la-toussaint-2026-a-la-cite-des-sciences-quels-ateliers-choisir-selon-l-age/) regroupe notamment les ateliers numériques gratuits et les âges à vérifier avant de vous déplacer.
-
-## Combien de temps prévoir sur place?
-
-<!-- article-image-body:01 -->
-
-![Le sous-marin Argonaute exposé à la Cité des sciences à Paris](/images/articles/2026/08/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite-body-01.webp)
-
-*Photo: [ludovic from Guissény. (Bretagne, Finistère), France](https://commons.wikimedia.org/wiki/File:Argonaute_S636,_9_March_2011.jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Pour une famille qui combine une séance à la Cité des enfants et les expositions, prévoyez au minimum une demi-journée confortable. Une journée complète devient pertinente si vous ajoutez le planétarium, une pause déjeuner et plusieurs espaces d'exposition.
-
-Le planétarium est compris dans le billet Expositions, mais il est conseillé de réserver une séance lorsque la réservation est ouverte. Les enfants de moins de 2 ans n'y sont pas admis.
-
-L'Argonaute est également proposé sans supplément avec certains billets, sur réservation et dans la limite des places disponibles. La visite du sous-marin dure environ 15 minutes. Il est interdit aux enfants de moins de 2 ans et n'est pas accessible aux personnes à mobilité réduite.
-
-## Poussette, bébé et pause déjeuner
-
-La Cité recommande de déposer les poussettes au vestiaire pour éviter d'encombrer les espaces. Des parkings à poussettes sont aussi disponibles dans les niveaux d'exposition.
-
-Avec un bébé, la Cité des bébés accueille les enfants de la naissance à 23 mois, ou jusqu'à 36 mois pour les enfants en situation de handicap. L'enfant entre gratuitement; le premier accompagnateur paie 4,50 € et le second 2 €, avec deux accompagnateurs maximum par enfant. La page dédiée affiche actuellement deux créneaux du mardi au dimanche, de 9h30 à 12h et de 14h30 à 17h30. Les séances du matin sont proposées à la réservation en ligne sept jours avant, tandis que l'après-midi se fait sans réservation préalable avec achat sur place à partir de 14h.
-
-Pour déjeuner, la Cité dispose d'un espace pique-nique couvert et de solutions de restauration sur place. C'est pratique pour une journée longue: vous pouvez prévoir votre propre repas sans devoir organiser une sortie du bâtiment au milieu du programme.
-
-## Venir à la Cité des sciences
-
-La Cité se trouve au 30 avenue Corentin-Cariou, dans le 19e arrondissement de Paris. Elle est ouverte de 9h15 à 18h du mardi au samedi et jusqu'à 19h le dimanche, avec fermeture le lundi.
-
-Le moyen le plus simple en transports en commun est la ligne 7 du métro, station Porte de la Villette. Le tram T3b et plusieurs lignes de bus desservent également le secteur. Depuis le tram et les arrêts de bus de Porte de la Villette, une rampe d'accès permet de rejoindre directement la Cité.
-
-Si la Cité des sciences s'inscrit dans un séjour de plusieurs jours, notre guide [Transports à Paris avec des enfants: quel titre choisir pour payer juste?](/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/) aide à comparer tickets à l'unité, Navigo Jour, Navigo Semaine et Paris Visite selon votre programme.
-
-Si vous venez en voiture, le parking payant de la Cité compte 1 400 places et est accessible par le quai de la Charente et le boulevard Macdonald. Les tarifs actuellement affichés sont de 4,80 € pour 1 heure, 14,40 € pour 3 heures et 22,40 € pour 5 heures. Le musée applique aussi un tarif réduit lié à la mobilité durable pour certains visiteurs venant à vélo ou en trottinette, sur présentation du justificatif demandé.
-
-## Une organisation simple selon l'âge
-
-Avec un enfant de 2 à 6 ans, réservez d'abord votre séance à la Cité des enfants puis placez les expositions avant ou après selon l'horaire obtenu. Avec un enfant de 5 à 10 ans, la logique est la même, mais vous pouvez plus facilement ajouter le planétarium si le programme du jour correspond à son âge.
-
-Avec des enfants plus grands, le billet Expositions seul peut suffire. Le planétarium, les expositions interactives et l'Argonaute permettent alors de construire une visite sans passer par la Cité des enfants.
-
-## À retenir avant de réserver
-
-- La Cité est ouverte du mardi au dimanche et fermée le lundi.
-- Le billet Expositions coûte 15 € en plein tarif, 4 € de 2 à 5 ans et 12 € de 6 à 25 ans.
-- Le billet Cité des enfants coûte 15 € en plein tarif.
-- La formule Expositions + Cité des enfants coûte 19 € en plein tarif.
-- Les espaces 2-6 ans et 5-10 ans fonctionnent par séances de 1h30.
-- Les horaires des séances de la Cité des enfants doivent être vérifiés pour la date choisie.
-- La réservation de la Cité des enfants est fortement recommandée.
-- Le planétarium est interdit aux moins de 2 ans.
-- L'Argonaute est interdit aux moins de 2 ans.
-- Les poussettes peuvent être déposées au vestiaire ou dans les parkings prévus dans les espaces.
-- Adresse: 30 avenue Corentin-Cariou, 75019 Paris.
-
-Pour une famille, le meilleur réflexe est de choisir d'abord le créneau de la Cité des enfants lorsqu'il est nécessaire, puis de construire le reste de la journée autour de cette réservation plutôt que l'inverse.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
+Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+
+## Mission retenue
+Le sujet et ce que c'est réellement.
+
+## Pourquoi cette mission
+Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+
+## Décision du lecteur
+Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+
+## Faits à traiter
+Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+
+## Sources de départ
+Les meilleures sources officielles ou directement responsables.
+
+## Affiliation
+Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+
+## Continuations internes
+Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+
+Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+
+## Catégories éditoriales autorisées
+
+- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
+- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
+- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
+- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
+- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
+- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
+- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
+- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
+- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+
+## Snapshot GSC préparé
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T08:02:49.525Z",
+  "dataThrough": "2026-11-27",
+  "from": "2026-10-31",
+  "refresh": [
+    {
+      "url": "/articles/evenements/noel-a-bayeux-2026-en-famille-marche-ou-galopades/",
+      "title": "Noël à Bayeux 2026 en famille: marché et Galopades",
+      "category": "evenements",
+      "publishedAt": "2026-10-30T15:36:05.268Z",
+      "location": {
+        "city": "Bayeux",
+        "department": "Calvados",
+        "region": "Normandie"
+      },
+      "ageDays": 30,
+      "rapidDrop": true,
+      "peakStart": "2026-11-01",
+      "peakEnd": "2026-11-03",
+      "recentStart": "2026-11-25",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 84,
+      "recentImpressions": 0,
+      "score": 252,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 84 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "marche de noel bayeux 2026",
+        "galopades bayeux 2026"
+      ]
+    },
+    {
+      "url": "/articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/",
+      "title": "Luminescences 2026-2027 au zoo d'Amnéville: billets, pass annuel et horaires",
+      "category": "evenements",
+      "publishedAt": "2026-10-22T09:37:18.454Z",
+      "location": {
+        "city": "Amnéville",
+        "department": "Moselle",
+        "region": "Grand Est"
+      },
+      "ageDays": 38,
+      "rapidDrop": false,
+      "peakStart": "2026-11-06",
+      "peakEnd": "2026-11-12",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 205,
+      "recentImpressions": 91,
+      "score": 114,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 1,
+      "focusQueries": [
+        "tarifs exacts",
+        "quel est le tarif"
+      ]
+    },
+    {
+      "url": "/articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/",
+      "title": "Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite",
+      "category": "sorties",
+      "publishedAt": "2026-08-23T10:46:58+02:00",
+      "location": {
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
+      },
+      "ageDays": 98,
+      "rapidDrop": false,
+      "peakStart": "2026-11-09",
+      "peakEnd": "2026-11-15",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 484,
+      "recentImpressions": 393,
+      "score": 91,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.692,
+      "focusQueries": [
+        "cité des enfants",
+        "cité des enfants tarifs",
+        "billets cite des sciences",
+        "cite des sciences paris tarifs",
+        "cité des enfant"
+      ]
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "publishedAt": "2026-10-16T17:46:42.359Z",
+      "location": {
+        "city": "Lumigny-Nesles-Ormeaux",
+        "department": "Seine-et-Marne",
+        "region": "Île-de-France"
+      },
+      "ageDays": 44,
+      "rapidDrop": false,
+      "peakStart": "2026-11-11",
+      "peakEnd": "2026-11-17",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 525,
+      "recentImpressions": 445,
+      "score": 80,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 1 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 1,
+      "positionDelta": -0.912,
+      "impressionRatio": 0.764,
+      "focusQueries": [
+        "lumigny safari lumiere tarif",
+        "luminy illumination",
+        "tarifs des billets",
+        "luminy lumiere",
+        "2an"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/",
+      "title": "Parc floral d’Orléans gratuit en hiver: horaires et sortie avec les enfants",
+      "category": "bons-plans",
+      "publishedAt": "2026-10-26T22:02:51+01:00",
+      "location": {
+        "city": "Orléans",
+        "department": "Loiret",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 34,
+      "rapidDrop": false,
+      "peakStart": "2026-10-31",
+      "peakEnd": "2026-11-06",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 87,
+      "recentImpressions": 9,
+      "score": 78,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "parc floral de la source gratuit",
+        "parc floral gratuit"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "publishedAt": "2026-09-24T05:57:30+02:00",
+      "location": {
+        "city": "Saint-Goazec",
+        "department": "Finistère",
+        "region": "Bretagne"
+      },
+      "ageDays": 66,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 623,
+      "recentImpressions": 1116,
+      "score": 61.6,
+      "signal": "search_potential",
+      "basis": "Page visible avec 1116 impressions, 5 clics et une position moyenne de 8.713 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël à Trévarez 2026",
+        "Trévarez en famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations",
+      "category": "evenements",
+      "publishedAt": "2026-10-20T00:30:38.892Z",
+      "location": {
+        "city": "Reims",
+        "department": "Marne",
+        "region": "Grand Est"
+      },
+      "ageDays": 40,
+      "rapidDrop": false,
+      "peakStart": "2026-11-13",
+      "peakEnd": "2026-11-19",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 153,
+      "recentImpressions": 93,
+      "score": 60,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Reims 2026 famille",
+        "marché de Noël Reims enfants horaires",
+        "marché de Noël Reims grande roue"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "location": {
+        "city": "Sarlat-la-Canéda",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 20,
+      "rapidDrop": false,
+      "peakStart": "2026-11-10",
+      "peakEnd": "2026-11-16",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 127,
+      "recentImpressions": 74,
+      "score": 53,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Fête de la Truffe Sarlat 2027",
+        "Sarlat en famille janvier",
+        "truffe noire du Périgord"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festi-di-natali-2026-a-bonifacio-le-marche-de-noel-en-famille/",
+      "title": "Festi di Natali 2026 à Bonifacio: le marché de Noël en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-07T01:59:12+01:00",
+      "location": {
+        "city": "Bonifacio",
+        "department": "Corse-du-Sud",
+        "region": "Corse"
+      },
+      "ageDays": 22,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 141,
+      "recentImpressions": 89,
+      "score": 52,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Festi di Natali Bonifacio 2026",
+        "marché de Noël Bonifacio famille",
+        "Noël Corse-du-Sud enfants"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/",
+      "title": "Noël à Pau 2026 en famille: marchés, village et illuminations",
+      "category": "evenements",
+      "publishedAt": "2026-10-19T11:02:20+02:00",
+      "location": {
+        "city": "Pau",
+        "department": "Pyrénées-Atlantiques",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-10",
+      "peakEnd": "2026-11-16",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 99,
+      "recentImpressions": 49,
+      "score": 50,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël à Pau 2026 en famille",
+        "marché de Noël Pau enfants"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/maison-des-parents-aux-pennes-mirabeau-ateliers-gratuits-et-accueil-des-familles/",
+      "title": "Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles",
+      "category": "parentalite",
+      "publishedAt": "2026-10-16T14:09:03+02:00",
+      "location": {
+        "city": "Les Pennes-Mirabeau",
+        "department": "Bouches-du-Rhône",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 44,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 47,
+      "recentImpressions": 32,
+      "score": 50,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Maison des Parents Les Pennes-Mirabeau",
+        "Maison Câlins accueil enfants parents",
+        "ateliers parentalité gratuits Bouches-du-Rhône"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/",
+      "title": "Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T18:37:08.909Z",
+      "location": {
+        "city": "Saint-Étienne",
+        "department": "Loire",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 32,
+      "rapidDrop": false,
+      "peakStart": "2026-10-31",
+      "peakEnd": "2026-11-06",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 68,
+      "recentImpressions": 69,
+      "score": 41.9,
+      "signal": "search_potential",
+      "basis": "Page visible avec 69 impressions, 0 clics et une position moyenne de 6.71 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Saint-Étienne 2026",
+        "marché de Noël Saint-Étienne horaires",
+        "Noël à Sainté avec enfants"
+      ]
+    },
+    {
+      "url": "/articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/",
+      "title": "SnowWorld Amnéville en famille: luge, bouées ou ski ?",
+      "category": "activites",
+      "publishedAt": "2026-11-01T00:58:13+01:00",
+      "location": {
+        "city": "Amnéville",
+        "department": "Moselle",
+        "region": "Grand Est"
+      },
+      "ageDays": 28,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 72,
+      "recentImpressions": 67,
+      "score": 40,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "SnowWorld Amnéville en famille",
+        "luge Amnéville",
+        "tubing Amnéville",
+        "ski indoor Moselle"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/cantine-au-college-en-essonne-obtenir-son-tarif-2026-2027-sans-refaire-la-mauvaise-demarche/",
+      "title": "Cantine au collège en Essonne: obtenir son tarif 2026-2027 sans refaire la mauvaise démarche",
+      "category": "vie-pratique",
+      "publishedAt": "2026-09-13T16:03:15+02:00",
+      "location": {
+        "city": "Évry-Courcouronnes",
+        "department": "Essonne",
+        "region": "Île-de-France"
+      },
+      "ageDays": 77,
+      "rapidDrop": false,
+      "peakStart": "2026-11-03",
+      "peakEnd": "2026-11-09",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 187,
+      "recentImpressions": 148,
+      "score": 39,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "tarif cantine collège Essonne 2026-2027",
+        "restauration scolaire Essonne"
+      ]
+    },
+    {
+      "url": "/articles/sorties/zoo-de-la-fleche-en-famille-tarifs-2026-duree-et-conseils-de-visite/",
+      "title": "Zoo de La Flèche en famille: tarifs 2026, durée et conseils de visite",
+      "category": "sorties",
+      "publishedAt": "2026-08-23T08:58:55+02:00",
+      "location": {
+        "city": "La Flèche",
+        "department": "Sarthe",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 98,
+      "rapidDrop": false,
+      "peakStart": "2026-11-12",
+      "peakEnd": "2026-11-18",
+      "recentStart": "2026-11-21",
+      "recentEnd": "2026-11-27",
+      "peakImpressions": 219,
+      "recentImpressions": 181,
+      "score": 38,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Zoo de La Flèche famille",
+        "Zoo de La Flèche tarifs 2026"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/",
+      "title": "Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils",
+      "category": "evenements",
+      "recentImpressions": 1162,
+      "recentClicks": 26,
+      "recentPosition": 5.715,
+      "retention": 4.007
+    },
+    {
+      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
+      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
+      "category": "evenements",
+      "recentImpressions": 826,
+      "recentClicks": 16,
+      "recentPosition": 6.253,
+      "retention": 1.856
+    },
+    {
+      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
+      "category": "evenements",
+      "recentImpressions": 416,
+      "recentClicks": 15,
+      "recentPosition": 7.365,
+      "retention": 1.272
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 445,
+      "recentClicks": 12,
+      "recentPosition": 7.416,
+      "retention": 0.848
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 306,
+      "recentClicks": 10,
+      "recentPosition": 3.67,
+      "retention": 0.761
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "recentImpressions": 429,
+      "recentClicks": 9,
+      "recentPosition": 7.161,
+      "retention": 1.865
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 98,
+      "recentClicks": 6,
+      "recentPosition": 6.235,
+      "retention": 0.907
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 1116,
+      "recentClicks": 5,
+      "recentPosition": 8.713,
+      "retention": 1.791
+    },
+    {
+      "url": "/articles/evenements/salon-du-livre-jeunesse-de-montreuil-2026-billet-gratuit-et-visite-en-famille/",
+      "title": "Salon du livre jeunesse de Montreuil 2026: billets gratuits, horaires et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 435,
+      "recentClicks": 5,
+      "recentPosition": 7.048,
+      "retention": 3.816
+    },
+    {
+      "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
+      "category": "evenements",
+      "recentImpressions": 136,
+      "recentClicks": 5,
+      "recentPosition": 4.794,
+      "retention": 2.061
+    }
+  ],
+  "excluded": {
+    "expired": 203,
+    "cooling": 72
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Catalogue ciblé (doublons et publications récentes)
+
+### Articles comparables et publications récentes
+
+- /articles/evenements/noel-a-bayeux-2026-en-famille-marche-ou-galopades/ | Noël à Bayeux 2026 en famille: marché et Galopades | evenements | Bayeux, Calvados, Normandie
+- /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | Noël à Caen 2026 en famille: marché de Noël et visite illuminée | evenements | Caen, Calvados, Normandie
+- /articles/voyages/bayeux-en-famille-1-ou-2-jours-et-quel-budget-prevoir/ | Bayeux en famille: 1 ou 2 jours et quel budget prévoir | voyages | Bayeux, Calvados, Normandie
+- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/ | Luminescences 2026-2027 au zoo d'Amnéville: billets, pass annuel et horaires | evenements | Amnéville, Moselle, Grand Est
+- /articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/ | SnowWorld Amnéville en famille: luge, bouées ou ski ? | activites | Amnéville, Moselle, Grand Est
+- /articles/evenements/nuits-indiennes-2026-2027-au-jardin-d-acclimatation-en-famille/ | Nuits Indiennes 2026-2027 au Jardin d’Acclimatation: billets et horaires en famille | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
+- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
 - /articles/activites/stages-de-science-a-la-cite-des-sciences-pendant-la-toussaint-2026-lequel-choisir-selon-l-age/ | Stages de science à la Cité des sciences à la Toussaint 2026: durées, âges et tarifs | activites | Paris, Paris, Île-de-France
 - /articles/evenements/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille/ | Cité immersive des Fables à Paris: découvrir La Fontaine en famille | evenements | Paris, Paris, Île-de-France
 - /articles/evenements/rencontres-du-ciel-et-de-l-espace-2026-a-paris-que-choisir-avec-des-enfants/ | Rencontres du ciel et de l’espace 2026 à Paris: ateliers, âges et billets en famille | evenements | Paris, Paris, Île-de-France
-- /articles/sorties/vacances-de-la-toussaint-2026-a-la-cite-des-sciences-quels-ateliers-choisir-selon-l-age/ | Vacances de la Toussaint 2026 à la Cité des sciences: les ateliers numériques gratuits avec des enfants | sorties | Paris, Paris, Île-de-France
-- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/salon-du-chocolat-paris-2026-avec-des-enfants-quel-billet-choisir-et-quels-ateliers-reserver/ | Salon du Chocolat Paris 2026 avec des enfants: quel billet choisir et quels ateliers réserver | evenements | Paris, Paris, Île-de-France
-- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
-- /articles/bons-plans/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir/ | Sainte-Chapelle et Conciergerie en famille à Paris: quels billets choisir ? | bons-plans | Paris, Paris, Île-de-France
-- /articles/vie-pratique/changer-de-gare-a-paris-avec-des-enfants-preparer-sa-correspondance/ | Changer de gare à Paris avec des enfants: préparer sa correspondance | vie-pratique | Paris, Paris, Île-de-France
-- /articles/parentalite/maisons-des-1000-premiers-jours-a-paris-deux-adresses-pour-les-parents-et-les-bebes/ | Maisons des 1000 premiers jours à Paris: deux adresses pour les parents et les bébés | parentalite | Paris, Paris, Île-de-France
-- /articles/activites/atelier-musical-gratuit-a-paris-le-18-novembre-2026-fabriquer-un-baton-de-pluie-des-6-ans/ | Atelier bâton de pluie gratuit à Paris le 18 novembre 2026: dès 6 ans | activites | Paris, Paris, Île-de-France
-- /articles/activites/lecture-d-hiver-gratuite-a-paris-le-12-decembre-2026-deux-seances-pour-les-1-3-ans/ | Lecture d'hiver gratuite à Paris le 12 décembre 2026: deux séances pour les 1-3 ans | activites | Paris, Paris, Île-de-France
-- /articles/evenements/spectacle-de-noel-gratuit-a-paris-le-5-decembre-2026-p-tit-loup-et-la-magie-en-famille/ | Spectacle de Noël gratuit à Paris le 5 décembre 2026: Mon p'tit loup magique | evenements | Paris, Paris, Île-de-France
-- /articles/activites/bricolages-de-noel-gratuits-a-paris-le-19-decembre-2026-creer-en-famille-des-4-ans/ | Bricolages de Noël gratuits à Paris le 19 décembre 2026: un atelier dès 4 ans | activites | Paris, Paris, Île-de-France
-- /articles/activites/atelier-deco-de-noel-gratuit-a-paris-le-28-novembre-2026-creer-en-recup-art-des-8-ans/ | Atelier déco de Noël gratuit à Paris le 28 novembre 2026: bricolage dès 8 ans | activites | Paris, Paris, Île-de-France
-- /articles/sorties/soiree-jeux-gratuite-a-paris-le-21-novembre-2026-jeux-video-et-jeux-de-societe-en-famille/ | Soirée jeux gratuite à Paris le 21 novembre 2026: jeux vidéo et jeux de société en famille | sorties | Paris, Paris, Île-de-France
-- /articles/activites/atelier-calder-gratuit-a-paris-le-14-novembre-2026-creer-un-mobile-des-5-ans/ | Atelier Calder à Paris le 14 novembre 2026: fabriquer un mobile dès 5 ans | activites | Paris, Paris, Île-de-France
+- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
+- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
+- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/ | Parc floral d’Orléans gratuit en hiver: horaires et sortie avec les enfants | bons-plans | Orléans, Loiret, Centre-Val de Loire
+- /articles/maison/composteur-gratuit-a-orleans-metropole-comment-en-profiter-en-2026/ | Composteur gratuit à Orléans Métropole: comment en profiter en 2026 | maison | Orléans, Loiret, Centre-Val de Loire
+- /articles/sorties/chasse-motifs-loire-orleans-famille-2026/ | Chasse aux motifs de Loire à Orléans: une balade gratuite pour les 6 à 12 ans | sorties | Orléans, Loiret, Centre-Val de Loire
+- /articles/activites/mobe-d-orleans-en-famille-fossiles-jeux-et-biodiversite/ | MOBE d’Orléans en famille: fossiles, jeux et biodiversité | activites | Orléans, Loiret, Centre-Val de Loire
+- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
+- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
+- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
+- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
+- /articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations | evenements | Reims, Marne, Grand Est
+- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
+- /articles/evenements/ville-de-noel-d-arras-2026-en-famille-grande-roue-patinoire-et-horaires/ | Ville de Noël d’Arras 2026 en famille: horaires, attractions et budget | evenements | Arras, Pas-de-Calais, Hauts-de-France
+- /articles/evenements/marche-de-noel-de-bordeaux-2026-en-famille-dates-animations-et-acces/ | Marché de Noël de Bordeaux 2026 en famille: horaires, animations et budget | evenements | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
+- /articles/evenements/festi-di-natali-2026-a-bonifacio-le-marche-de-noel-en-famille/ | Festi di Natali 2026 à Bonifacio: le marché de Noël en famille | evenements | Bonifacio, Corse-du-Sud, Corse
+- /articles/evenements/patrimoine-jeux-bonifacio-famille-2026/ | Patrimoine en Jeux à Bonifacio: deux soirées gratuites en famille en août | evenements | Bonifacio, Corse-du-Sud, Corse
+- /articles/voyages/bonifacio-en-famille-ou-dormir-selon-votre-programme/ | Bonifacio en famille: où dormir selon votre programme | voyages | Bonifacio, Corse-du-Sud, Corse
+- /articles/activites/palais-fesch-a-ajaccio-decouvrir-la-peinture-en-famille/ | Palais Fesch à Ajaccio: découvrir la peinture en famille | activites | Ajaccio, Corse-du-Sud, Corse
+- /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | Noël à Pau 2026 en famille: marchés, village et illuminations | evenements | Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine
+- /articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/ | Noël 2026 à Rochefort-en-Terre avec des enfants: village et illuminations | evenements | Rochefort-en-Terre, Morbihan, Bretagne
+- /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/parentalite/maison-des-parents-aux-pennes-mirabeau-ateliers-gratuits-et-accueil-des-familles/ | Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles | parentalite | Les Pennes-Mirabeau, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/parentalite/l-ilot-des-familles-a-tarbes-quels-ateliers-pour-les-parents-d-enfants-de-0-a-6-ans/ | L'îlot des Familles à Tarbes: quels ateliers pour les parents d'enfants de 0 à 6 ans? | parentalite | Tarbes, Hautes-Pyrénées, Occitanie
+- /articles/sorties/musee-calisson-aix-visite-enfants-2026/ | Musée du Calisson à Aix-en-Provence: une enquête gourmande pour les enfants en 2026 | sorties | Aix-en-Provence, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/parentalite/parents-d-ados-dans-l-yonne-contacter-la-maison-des-adolescents/ | Parents d’ados dans l’Yonne: contacter la Maison des adolescents | parentalite | Yonne, Bourgogne-Franche-Comté
+- /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès | evenements | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
+- /articles/bons-plans/pass-4-musees-a-saint-etienne-est-il-interessant-pour-une-famille/ | Pass 4 musées à Saint-Étienne: est-il intéressant pour une famille? | bons-plans | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
+- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
+- /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/sorties/chateau-de-sierck-en-famille-tarifs-2026-jeux-et-conseils-de-visite/ | Château de Sierck en famille: tarifs 2026, jeux et conseils de visite | sorties | Sierck-les-Bains, Moselle, Grand Est
+- /articles/sorties/musee-cour-or-metz-ateliers-famille-ete-2026/ | Musée de La Cour d’Or à Metz en famille: prochains ateliers en septembre 2026 | sorties | Metz, Moselle, Grand Est
+- /articles/vie-pratique/cantine-au-college-en-essonne-obtenir-son-tarif-2026-2027-sans-refaire-la-mauvaise-demarche/ | Cantine au collège en Essonne: obtenir son tarif 2026-2027 sans refaire la mauvaise démarche | vie-pratique | Évry-Courcouronnes, Essonne, Île-de-France
+- /articles/bons-plans/cantine-au-college-dans-l-herault-jusqu-a-3-60-d-aide-par-repas/ | Cantine au collège dans l'Hérault: jusqu'à 3,60 € d'aide par repas | bons-plans | Montpellier, Hérault, Occitanie
+- /articles/vie-pratique/cantine-au-college-en-deux-sevres-comment-s-inscrire-en-ligne-pour-2026-2027/ | Cantine au collège en Deux-Sèvres: comment s'inscrire en ligne pour 2026-2027 | vie-pratique | Niort, Deux-Sèvres, Nouvelle-Aquitaine
+- /articles/vie-pratique/cantine-au-college-dans-le-pas-de-calais-les-tarifs-2026-et-les-reductions-pour-les-boursiers/ | Cantine au collège dans le Pas-de-Calais: les tarifs 2026 et les réductions pour les boursiers | vie-pratique | Hénin-Beaumont, Pas-de-Calais, Hauts-de-France
+- /articles/sorties/zoo-de-la-fleche-en-famille-tarifs-2026-duree-et-conseils-de-visite/ | Zoo de La Flèche en famille: tarifs 2026, durée et conseils de visite | sorties | La Flèche, Sarthe, Pays de la Loire
+- /articles/evenements/halloween-2026-au-zoo-de-la-fleche-entree-offerte-aux-enfants-deguises/ | Halloween 2026 au Zoo de La Flèche: tarifs, jeux et entrée offerte aux enfants déguisés | evenements | La Flèche, Sarthe, Pays de la Loire
+- /articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/ | Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils | evenements | Angoulême, Charente, Nouvelle-Aquitaine
+- /articles/sorties/musee-de-la-bd-a-angouleme-en-famille-tarifs-horaires-et-conseils-de-visite/ | Musée de la BD à Angoulême en famille: tarifs, horaires et conseils de visite | sorties | Angoulême, Charente, Nouvelle-Aquitaine
+- /articles/voyages/ou-dormir-a-angouleme-avec-des-enfants-pour-visiter-la-ville-a-pied/ | Où dormir à Angoulême avec des enfants pour visiter la ville à pied | voyages | Angoulême, Charente, Nouvelle-Aquitaine
+- /articles/parentalite/decouvrir-la-bd-avec-ses-enfants-a-angouleme/ | Découvrir la BD avec ses enfants à Angoulême | parentalite | Angoulême, Charente, Nouvelle-Aquitaine
+- /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille | evenements | Nevers, Nièvre, Bourgogne-Franche-Comté
+- /articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/ | Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants | evenements | Le Mans, Sarthe, Pays de la Loire
+- /articles/voyages/le-mans-sans-voiture-avec-des-enfants-ou-dormir-et-comment-organiser-un-week-end/ | Le Mans sans voiture avec des enfants: où dormir et comment organiser un week-end | voyages | Le Mans, Sarthe, Pays de la Loire
+- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
+- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
+- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/activites/parc-animalier-des-angles-en-famille-quel-circuit-choisir-et-comment-preparer-la-visite/ | Parc animalier des Angles en famille: quel circuit choisir et comment préparer la visite ? | activites | Les Angles, Pyrénées-Orientales, Occitanie
+- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
+- /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille | evenements | Champs-sur-Marne, Seine-et-Marne, Île-de-France
+- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
+- /articles/evenements/salon-du-livre-jeunesse-de-montreuil-2026-billet-gratuit-et-visite-en-famille/ | Salon du livre jeunesse de Montreuil 2026: billets gratuits, horaires et visite en famille | evenements | Montreuil, Seine-Saint-Denis, Île-de-France
+- /articles/evenements/festival-marmoe-2026-a-montreuil-spectacles-et-ateliers-selon-l-age-des-enfants/ | Festival MARMOE 2026 à Montreuil: spectacles, ateliers et sorties jusqu'au 29 novembre | evenements | Montreuil, Seine-Saint-Denis, Île-de-France
+- /articles/evenements/festival-du-livre-de-colmar-2026-en-famille-dates-ateliers-et-acces/ | Festival du Livre de Colmar 2026 en famille: dates, horaires et animations jeunesse | evenements | Colmar, Haut-Rhin, Grand Est
+- /articles/evenements/foire-du-livre-de-brive-2026-en-famille-quel-jour-venir-avec-les-enfants/ | Foire du livre de Brive 2026 en famille: dates, auteurs jeunesse et conseils de visite | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
+- /articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/ | Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille | evenements | Eckbolsheim, Bas-Rhin, Grand Est
+- /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | Visite Disney à Strasbourg au 5e Lieu: dates et billets de Noël 2026 | activites | Strasbourg, Bas-Rhin, Grand Est
+- /articles/vie-pratique/parking-relais-a-strasbourg-en-famille-comment-choisir-son-p-r-et-son-forfait/ | Parking-relais à Strasbourg en famille: comment choisir son P+R et son forfait | vie-pratique | Strasbourg, Bas-Rhin, Grand Est
+- /articles/maison/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin/ | Composter au Havre Seine Métropole: les solutions avec ou sans jardin | maison | Seine-Maritime, Normandie
+- /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/activites/chateau-du-haut-koenigsbourg-en-famille-explorer-la-vie-au-moyen-age/ | Château du Haut-Koenigsbourg en famille: explorer la vie au Moyen Âge | activites | Orschwiller, Bas-Rhin, Grand Est
+- /articles/bons-plans/chateau-d-aubenas-en-famille-gratuites-forfait-et-pass-annuel/ | Château d'Aubenas en famille: gratuités, forfait et pass annuel | bons-plans | Aubenas, Ardèche, Auvergne-Rhône-Alpes
+- /articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/ | Médiévales de Provins 2027 en famille: dates, billets et conseils | evenements | Provins, Seine-et-Marne, Île-de-France
+- /articles/voyages/chaumont-photo-sur-loire-2026-2027-decouvrir-la-photographie-en-famille/ | Chaumont-Photo-sur-Loire 2026-2027: découvrir la photographie en famille | voyages | Chaumont-sur-Loire, Loir-et-Cher, Centre-Val de Loire
+- /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille | bons-plans | Bas-Rhin, Grand Est
 - /articles/sorties/oceanopolis-a-brest-en-famille-quels-espaces-visiter-et-comment-s-organiser/ | Océanopolis à Brest en famille: quels espaces visiter et comment s’organiser | sorties | Brest, Finistère, Bretagne
+- /articles/maison/composter-en-famille-au-pays-basque-quelle-solution-choisir-selon-son-logement/ | Composter en famille au Pays Basque: quelle solution choisir selon son logement ? | maison | Pyrénées-Atlantiques, Nouvelle-Aquitaine
+- /articles/activites/musee-de-la-nacre-a-meru-en-famille-des-dominos-aux-ateliers-creatifs/ | Musée de la Nacre à Méru en famille: des dominos aux ateliers créatifs | activites | Méru, Oise, Hauts-de-France
+- /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes en février 2027: que choisir pendant les vacances ? | evenements | Nantes, Loire-Atlantique, Pays de la Loire
 - /articles/sorties/abbaye-de-cluny-avec-des-enfants-retrouver-une-eglise-presque-disparue/ | Abbaye de Cluny avec des enfants: retrouver une église presque disparue | sorties | Cluny, Saône-et-Loire, Bourgogne-Franche-Comté
+- /articles/vie-pratique/location-de-velos-familiaux-a-bourg-en-bresse-tester-le-cargo-au-quotidien/ | Location de vélos familiaux à Bourg-en-Bresse: tester le cargo au quotidien | vie-pratique | Bourg-en-Bresse, Ain, Auvergne-Rhône-Alpes
+- /articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/ | À Lyon, découvrir l’impression sur soie en famille chez Brochier | activites | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/ | Visiter le Théâtre antique d’Orange en famille | voyages | Orange, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/parentalite/accompagnement-a-la-scolarite-dans-l-herault-comment-le-clas-aide-les-familles/ | Accompagnement à la scolarité dans l'Hérault: comment le CLAS aide les familles | parentalite | Hérault, Occitanie
 - /articles/sorties/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/ | Illusion Nantes en famille: jouer avec les trompe-l’œil | sorties | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/vie-pratique/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/ | Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ? | vie-pratique | Territoire de Belfort, Bourgogne-Franche-Comté
+- /articles/activites/seaquarium-du-grau-du-roi-en-famille-decouvrir-la-vie-marine-hors-saison/ | Seaquarium du Grau-du-Roi en famille: découvrir la vie marine hors saison | activites | Le Grau-du-Roi, Gard, Occitanie
+- /articles/vie-pratique/mediatheques-escales-dans-les-vosges-emprunter-des-livres-et-des-jeux-en-famille/ | Médiathèques Escales dans les Vosges: emprunter des livres et des jeux en famille | vie-pratique | Vosges, Grand Est
+- /articles/voyages/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite/ | Alligator Bay en famille: découvrir les reptiles et préparer sa visite | voyages | Beauvoir, Manche, Normandie
+- /articles/bons-plans/musee-des-beaux-arts-de-draguignan-en-famille-gratuites-et-ateliers/ | Musée des Beaux-Arts de Draguignan en famille: gratuités et ateliers | bons-plans | Draguignan, Var, Provence-Alpes-Côte d’Azur
+- /articles/cuisine/pastis-landais-maison-la-recette-du-gouter-sans-alcool-ajoute/ | Pastis landais maison: la recette du goûter sans alcool ajouté | cuisine | Landes, Nouvelle-Aquitaine
+- /articles/maison/composter-en-famille-dans-la-metropole-lilloise-avec-ou-sans-jardin/ | Composter en famille dans la métropole lilloise: avec ou sans jardin | maison | Nord, Hauts-de-France
 - /articles/sorties/petit-cocotier-au-morne-rouge-decouvrir-la-vanille-en-famille/ | Petit Cocotier au Morne-Rouge: découvrir la vanille en famille | sorties | Le Morne-Rouge, Martinique, Martinique
+- /articles/voyages/samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski/ | Samoëns en famille cet hiver: un premier séjour à la neige avec ou sans ski | voyages | Samoëns, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/voyages/honfleur-en-famille-hors-saison-que-faire-le-temps-d-un-week-end/ | Honfleur en famille hors saison: que faire le temps d'un week-end ? | voyages | Honfleur, Calvados, Normandie
+- /articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/ | Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois | activites | Saint-Paul, La Réunion, La Réunion
 
 ### Historique Radar lié
 
-- opportunity | /articles/activites/atelier-calder-gratuit-a-paris-le-14-novembre-2026-creer-un-mobile-des-5-ans/ | 2026-11-05T16:36:05.180Z
-- opportunity | /articles/activites/atelier-deco-de-noel-gratuit-a-paris-le-28-novembre-2026-creer-en-recup-art-des-8-ans/ | 2026-11-05T23:35:44.031Z
-- opportunity | /articles/activites/atelier-musical-gratuit-a-paris-le-18-novembre-2026-fabriquer-un-baton-de-pluie-des-6-ans/ | 2026-11-06T12:30:50.449Z
-- opportunity | /articles/activites/bricolages-de-noel-gratuits-a-paris-le-19-decembre-2026-creer-en-famille-des-4-ans/ | 2026-11-06T03:27:40.597Z
-- opportunity | /articles/activites/lecture-d-hiver-gratuite-a-paris-le-12-decembre-2026-deux-seances-pour-les-1-3-ans/ | 2026-11-06T09:33:42.136Z
-- refresh | /articles/parentalite/maisons-des-1000-premiers-jours-a-paris-deux-adresses-pour-les-parents-et-les-bebes/ | 2026-11-18T05:37:16.469Z
-- opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
+- refresh | /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | 2026-11-14T19:29:50.155Z
+- opportunity | /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | 2026-10-19T06:36:34.978Z
+- opportunity | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-10-28T21:29:26.054Z
+- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
+- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
+- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
+- refresh | /articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/ | 2026-11-15T12:33:21.761Z
+- opportunity | /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | 2026-11-03T09:41:24.597Z
+- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
+- opportunity | /articles/evenements/noel-a-bayeux-2026-en-famille-marche-ou-galopades/ | 2026-10-30T15:36:05.374Z
+- refresh | /articles/evenements/noel-a-bayeux-2026-en-famille-marche-ou-galopades/ | 2026-11-14T12:29:40.480Z
+- refresh | /articles/evenements/noel-a-bayeux-2026-en-famille-marche-ou-galopades/ | 2026-11-29T10:31:17.436Z
+- opportunity | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-10-30T21:26:32.584Z
+- refresh | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-11-23T07:35:53.457Z
+- opportunity | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-10-30T18:26:56.039Z
+- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-11-17T09:28:43.094Z
+- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
+- opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
+- opportunity | /articles/evenements/nuits-indiennes-2026-2027-au-jardin-d-acclimatation-en-famille/ | 2026-10-09T14:37:47.734Z
+- refresh | /articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/ | 2026-11-08T07:28:43.032Z
+- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
 - opportunity | /articles/evenements/rencontres-du-ciel-et-de-l-espace-2026-a-paris-que-choisir-avec-des-enfants/ | 2026-11-04T05:34:42.508Z
-- opportunity | /articles/sorties/soiree-jeux-gratuite-a-paris-le-21-novembre-2026-jeux-video-et-jeux-de-societe-en-famille/ | 2026-11-05T19:28:08.723Z
-- opportunity | /articles/evenements/spectacle-de-noel-gratuit-a-paris-le-5-decembre-2026-p-tit-loup-et-la-magie-en-famille/ | 2026-11-06T06:35:41.183Z
+- opportunity | /articles/evenements/salon-du-livre-jeunesse-de-montreuil-2026-billet-gratuit-et-visite-en-famille/ | 2026-10-15T05:30:56.094Z
+- refresh | /articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/ | 2026-11-09T17:37:32.610Z
+- opportunity | /articles/activites/stages-de-science-a-la-cite-des-sciences-pendant-la-toussaint-2026-lequel-choisir-selon-l-age/ | 2026-10-04T05:39:23.036Z
+- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- opportunity | /articles/evenements/ville-de-noel-d-arras-2026-en-famille-grande-roue-patinoire-et-horaires/ | 2026-10-29T20:30:33.011Z
+- refresh | /articles/evenements/ville-de-noel-d-arras-2026-en-famille-grande-roue-patinoire-et-horaires/ | 2026-11-23T13:28:43.287Z
 
-### Phases 2 et 3
+## Travaux éditoriaux en cours
 
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
+### Publication en cours
 
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
+- Branche: automation/publication-20261129-1621-titre-de-travail-domaine-de-dienne-en-famille-quelle-nuit-insolite-cho
+- HEAD: publication: phase 3 20261129-1621-titre-de-travail-domaine-de-dienne-en-famille-quelle-nuit-insolite-cho
 
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
+---
+category: "voyages"
+title: "Domaine de Dienné en famille: quel hébergement insolite choisir?"
+subtitle: "Des cabanes perchées aux maisons de farfadets, préparez votre séjour dans la Vienne"
+summary: "Comparez les logements insolites du Domaine de Dienné, leur confort et les activités à prévoir pour organiser un séjour adapté à vos enfants."
+keywords:
+  - "Domaine de Dienné en famille"
+  - "hébergement insolite Vienne"
+  - "DéfiPlanet"
+  - "week-end insolite Poitiers"
+location:
+  city: "Dienné"
+  department: "Vienne"
+  region: "Nouvelle-Aquitaine"
+sources:
+  - title: "Domaine de Dienné: dormir sur place"
+    url: "https://www.domaine-de-dienne.com/faq/dormir-sur-place"
+  - title: "Domaine de Dienné: activités sur place"
+    url: "https://www.domaine-de-dienne.com/faq/activites-sur-place"
+  - title: "Domaine de Dienné: horaires et tarifs"
+    url: "https://www.domaine-de-dienne.com/informations/preparer-sa-visite/horaires-tarifs.html"
+  - title: "Domaine de Dienné: séjours hivernaux et exemples de logements"
+    url: "https://www.domaine-de-dienne.com/cet-hiver-vivez-des-vacances-pleines-de-douceur.html"
+---
+
+À 25 km au sud-est de Poitiers, le Domaine de Dienné, également connu sous le nom de DéfiPlanet’, associe des logements insolites à des loisirs de plein air. On peut y dormir au milieu des arbres, dans une yourte ou dans une maison aux allures de conte. Mais derrière le décor, les équipements diffèrent suffisamment pour changer le déroulement d'un séjour avec des enfants.
+
+## Choisir son logement selon les habitudes de la famille
+
+**Les maisons de farfadets et les chalets** sont à privilégier si vous souhaitez préparer vos repas et conserver un rythme proche de celui de la maison. Parmi les exemples présentés dans la présentation hivernale du domaine, une maison de farfadets de 75 m² accueille huit personnes dans trois chambres. C'est une configuration intéressante pour deux familles ou un séjour avec les grands-parents.
+
+**Les cabanes dans les arbres** offrent une expérience plus dépaysante. Une cabane de 14 m² pour quatre personnes et une maison dans les branches de 35 m² pour six personnes figurent notamment dans cette sélection. Les hébergements perchés se trouvent entre six et huit mètres du sol selon la FAQ. Avant de réserver, renseignez-vous sur l'accès exact, les protections et les conditions d'accueil des jeunes enfants.
+
+**Les yourtes mongoles** permettent de découvrir un habitat différent sans nécessairement choisir un logement en hauteur. Elles conviennent davantage aux familles prêtes à renoncer à certains équipements domestiques.
+
+Le point à vérifier avant de choisir est l'eau courante: les yourtes mongoles, les cabanes dans les arbres et les Krapahuttes en sont dépourvues. Des sanitaires collectifs sont disponibles à proximité et les cabanes disposent de toilettes sèches. Les yourtes mongoles et les cabanes ont de quoi préparer un petit-déjeuner, mais pas de cuisine complète. Tous les logements sont chauffés et disposent de l'électricité. La FAQ des hébergements précise ces différences.
+
+Une fois votre type de logement choisi, [comparez les hébergements du Domaine de Dienné sur Booking.com](https://www.booking.com/hotel/fr/domaine-de-dienna.fr.html) en renseignant vos dates et l'âge des enfants. Vérifiez la capacité, les sanitaires et les conditions d'annulation de l'option retenue.
+
+## Prévoir des activités sans remplir chaque journée
+
+Une promenade sur le domaine ne nécessite pas de billet. En revanche, Mission Areka et les autres loisirs payants sont à budgéter séparément.
+
+Mission Areka est un parcours ludique à découvrir en famille. Au 29 novembre 2026, le domaine affiche un tarif de 19,50 € à partir de 13 ans, de 13,50 € entre 3 et 12 ans et la gratuité pour les plus petits. Pour deux adultes et deux enfants de cette tranche d'âge, comptez 66 € hors éventuelle réduction.
+
+Mini-golf, chasse au trésor, accrobranche et location de vélos permettent de varier les journées. Choisissez les activités selon les capacités des enfants et les conditions météorologiques plutôt que de réserver tout un programme à l'avance. Le calendrier et les tarifs du domaine, référencés dans les sources, permettent de vérifier les créneaux et les réductions proposées avec un hébergement.
+
+## Organiser son séjour selon la saison
+
+Le domaine annonce une fermeture annuelle de début janvier à mi-février, ainsi que plusieurs jours de fermeture en semaine pendant la basse saison. Vérifiez donc séparément les dates de séjour et les jours d'ouverture des loisirs. La piscine chauffée est annoncée dans l'offre hivernale, mais ses horaires et les conditions d'accès sont à confirmer pour vos dates.
+
+Le minimum de séjour annoncé est de deux nuits le week-end et de trois nuits pendant les ponts. Pour une escapade courte, une réservation en semaine peut être plus adaptée.
+
+## Les détails à régler avant le départ
+
+- Vérifiez la répartition des couchages, notamment si les enfants ont besoin d'une chambre séparée.
+- Emportez vos serviettes si elles ne sont pas incluses. Le linge de lit est fourni; une location de serviettes est possible.
+- Demandez si le logement choisi peut accueillir votre lit de voyage et si un équipement pour bébé peut être réservé.
+- Prévoyez des chaussures adaptées aux chemins et, pour les logements sans salle d'eau, un petit sac pour rejoindre les sanitaires.
+
+Les clés sont normalement remises à partir de 16 h et le logement doit être libéré à 11 h. Il reste possible de profiter du domaine avant ou après ces horaires, selon son ouverture.
+
+Des parkings sont répartis près des logements. Sans voiture, prévoyez un taxi depuis Poitiers ou une location de véhicule. Plusieurs hébergements sont aménagés pour les personnes à mobilité réduite: contactez le domaine au 05 49 45 87 63 pour choisir une configuration adaptée. Pour prolonger votre séjour, retrouvez les idées de visites dans notre [guide des destinations de Nouvelle-Aquitaine](https://www.fam-space.fr/destinations/nouvelle-aquitaine/), qui permet notamment d'explorer la Vienne.
+
+
+### Destination en cours
+
+- Branche: automation/destination-20261010-0720-vincennes
+- HEAD: content: destination candidate Vincennes
+
+---
+result: enriched
+kind: city
+name: "Vincennes"
+url: "/destinations/ile-de-france/val-de-marne/vincennes/"
+intro:
+  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
+sections:
+  - title: "Une journée sur place : associer le château au Parc floral"
+    paragraphs:
+      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
+      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
+  - title: "Sur deux jours, garder le zoo pour une autre sortie"
+    paragraphs:
+      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
+      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
+  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
+    paragraphs:
+      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
+accommodation:
+  title: "Où dormir selon les sorties prévues ?"
+  paragraphs:
+    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
+sources:
+  - title: "Fam Space - Destination Vincennes et ses deux articles"
+    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Château de Vincennes en famille"
+    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
+    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
+    accessedAt: "2026-10-10"
+  - title: "Ville de Paris - Parc floral de Paris"
+    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Informations pratiques"
+    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
+    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
+    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Services et conseils de visite"
+    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
+    accessedAt: "2026-10-10"
+---
+
+### Destination en cours
+
+- Branche: automation/destination-20261013-0112-haut-rhin
+- HEAD: content: destination Haut-Rhin enrichment candidate
+
+---
+result: enriched
+kind: department
+name: "Haut-Rhin"
+url: "/destinations/grand-est/haut-rhin/"
+intro:
+  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
+sections:
+  - title: "Colmar pour les villages, Mulhouse pour les musées"
+    paragraphs:
+      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
+      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
+  - title: "Deux parcs à Ungersheim : prévoir deux journées"
+    paragraphs:
+      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
+      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
+  - title: "Ne pas confondre train et bus touristique"
+    paragraphs:
+      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
+accommodation:
+  title: "Où se baser dans le Haut-Rhin ?"
+  paragraphs:
+    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
+sources:
+  - title: "Fam Space - Haut-Rhin"
+    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
+    accessedAt: "2026-10-13"
+  - title: "Mulhouse Tourisme - Transports en commun"
+    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
+    accessedAt: "2026-10-13"
+  - title: "Parc du Petit Prince - Informations pratiques"
+    url: "https://parcdupetitprince.com/infos-pratiques"
+    accessedAt: "2026-10-13"
+  - title: "Écomusée d'Alsace - Accès"
+    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
+    accessedAt: "2026-10-13"
+  - title: "Ville de Turckheim - Accès"
+    url: "https://www.turckheim.fr/acces-et-plan/"
+    accessedAt: "2026-10-13"
+  - title: "Office de tourisme de Colmar - Kut'zig"
+    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
+    accessedAt: "2026-10-13"
+---
+
+### Phase 1 - refresh
+
+Écris `radar-request.md` avec seulement la décision éditoriale:
+
+```yaml
+---
+action: start
+mode: refresh
+targetUrl: "/articles/categorie/slug/"
+decision: "Décision précise du lecteur à mieux servir"
+affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
+
+### Phase 1 - opportunity
+
+Écris le minimum éditorial nécessaire au futur article:
+
+```yaml
+---
+action: start
+mode: opportunity
+title: "Titre de travail"
+subtitle: "Sous-titre utile"
+summary: "Résumé"
+category: sorties
+location:
+  city: "Ville"
+  department: "Département"
+  region: "Région"
+keywords:
+  - "mot-clé utile"
+sources:
+  - title: "Source officielle"
+    url: "https://..."
+gscSignal: strong_page
+gscSourceUrl: "/articles/categorie/page-forte/"
+decision: "Décision précise du lecteur"
+affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
 
 ## Écriture autorisée
 
