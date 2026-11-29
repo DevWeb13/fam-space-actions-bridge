@@ -504,3 +504,4 @@ automation/image-hero-20261128-0adb5c2|0adb5c231f69a9f92fa5bb0368fd139590ecc671
 automation/image-hero-20261128-0adb5c2|3de0a55b9abf600102ca49dcdf0754932bda0e1a
 automation/image-hero-20261129-5f10ebc|5f10ebc328b0368daabd2ea3e544875fcaf57757
 automation/image-hero-20261129-5f10ebc|dbaa269c4179500519b82ae2feeb4b9a52b3c148
+automation/image-hero-20261129-compost-havre-e5f8f4bc|1afb0c66174faf02fed045b052194e035951c78a
