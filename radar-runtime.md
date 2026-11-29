@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite"
-subtitle: Comment choisir le bon billet, réserver les espaces enfants et organiser une journée à la Villette
-summary: "Cité des sciences à Paris en famille: quel billet choisir pour les expositions ou la Cité des enfants 2-6 ans et 5-10 ans? Tarifs, réservation et visite."
+subtitle: "Nouveaux espaces 2-6 et 5-10 ans: billets, gratuités et réservation sans erreur"
+summary: "Cité des sciences à Paris: espaces 2-6 et 5-10 ans, tarifs réduits, billet combiné, gratuités et conseils de réservation en famille."
 slug: cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite
 status: published
 publishedAt: 2026-08-23T10:46:58+02:00
@@ -86,7 +89,7 @@ affiliate:
   destination: Paris
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(08)/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/index.md
   targetSha: 83ca33b8580fc3d46abc624c7e9d90aa05a9e64b
@@ -113,38 +116,100 @@ radar:
       - billets cite des sciences
       - cite des sciences paris tarifs
       - cité des enfant
+sources:
+  - title: Cité des sciences - Nouvel espace Cité des enfants 2-6 ans
+    url: https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-enfants/cite-des-enfants-2-6-ans
+  - title: Cité des sciences - Espace Cité des enfants 5-10 ans
+    url: https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-enfants/cite-des-enfants-5-10-ans
+  - title: Cité des sciences - Tarifs, réductions et gratuités
+    url: https://www.cite-sciences.fr/fr/infos-pratiques/nos-tarifs
+  - title: Cité des sciences - Foire aux questions billetterie
+    url: https://www.cite-sciences.fr/fr/infos-pratiques/nos-tarifs/foire-aux-questions-billetterie-en-ligne
+  - title: Cité des sciences - Horaires et fermetures
+    url: https://www.cite-sciences.fr/fr/infos-pratiques/horaires/
+  - title: Cité des sciences - Cité des bébés
+    url: https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-bebes
+  - title: Cité des sciences - Parking
+    url: https://www.cite-sciences.fr/fr/infos-pratiques/services/parking/
+  - title: Cité des sciences - Billetterie
+    url: https://billetterie.cite-sciences.fr/
+  - title: Adagio Access Paris La Villette - Hébergement
+    url: https://www.adagio-city.com/fr/hotel-8368-aparthotel-adagio-access-paris-la-villette/index.shtml
 ---
 
-## Mission retenue
-Actualiser le guide familial de la Cité des sciences à Paris: les nouveaux univers des espaces enfants et la vraie comparaison des billets, réservations et gratuités.
+<!-- article-image-credit -->
+*Photo: [Anai171](https://commons.wikimedia.org/wiki/File:Cit%C3%A9_des_Sciences_et_de_l%27Industrie,_La_Villette,_Paris_-_France.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article est encore visible dans le snapshot GSC, mais la cause de la baisse d'impressions reste indéterminée: ne pas prétendre résoudre un problème de positionnement. Lacunes éditoriales vérifiées indépendamment: les parcours rénovés ne sont pas décrits, les gratuités importantes et la réduction du billet combiné pour les 2-5 ans manquent. Bayeux, Trévarez et Amnéville viennent déjà d'être actualisés.
+À Paris, la [Cité des sciences et de l'industrie](https://www.cite-sciences.fr/) réunit des expositions, un planétarium, le sous-marin Argonaute et deux espaces de jeux scientifiques pour les enfants. Le parcours des **2-6 ans a été entièrement rénové**. Pour une visite en famille, le choix décisif est de réserver le bon espace selon l'âge, puis un billet qui couvre vraiment les activités prévues: les expositions et la Cité des enfants ne sont pas incluses dans le même billet simple.
 
-## Décision du lecteur
-Permettre aux parents de choisir un espace adapté à chaque enfant, d'acheter le bon billet au meilleur tarif auquel ils ont droit et d'organiser leur séance sans mauvaise surprise.
+## Quel billet choisir et combien payer?
 
-## Faits à traiter
-- Décrire brièvement les cinq univers du nouvel espace 2-6 ans (rouvert en 2026) et ceux du 5-10 ans; à 5 ans, choisir selon l'activité et la maturité, sans traiter les deux espaces comme identiques.
-- Vérifier les prix par visiteur: Expositions 15 € plein tarif, 4 € de 2 à 5 ans, 12 € de 6 à 25 ans; Cité des enfants 15 € ou 12 € en réduit; combiné Cité des enfants + Expositions 19 € plein tarif et 14 € de 2 à 5 ans. Mentionner les gratuités sous justificatif, notamment demandeurs d'emploi, bénéficiaires de minima sociaux et handicap, ainsi que l'absence de billet pour les moins de 2 ans accompagnant un enfant de la tranche d'âge.
-- Expliquer que chaque adulte et enfant concerné a son billet, que les séances durent 1 h 30 et qu'il est conseillé d'arriver 15 minutes en avance; réserver le créneau enfant avant les autres activités. Préciser le cas de la Cité des bébés distincte.
-- Préserver les informations toujours valables sur planétarium, Argonaute, poussettes, repas, transports, horaires, images et crédits. Retirer la référence promotionnelle périmée aux vacances de la Toussaint 2026 du parcours permanent, sans détruire le maillage utile.
-- Différencier strictement le billet Expositions GetYourGuide (Cité des enfants exclue) de la réservation de la Cité des enfants auprès de la billetterie du musée.
+**Le billet Expositions** coûte **15 € en plein tarif**, **4 € pour les 2-5 ans** et **12 € de 6 à 25 ans**, sur justificatif pour les réductions. Il couvre les expositions permanentes et temporaires; le planétarium et l'Argonaute sont inclus, avec réservation d'un créneau et sous réserve de disponibilité.
 
-## Sources de départ
-- https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-enfants/cite-des-enfants-2-6-ans
-- https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-enfants/cite-des-enfants-5-10-ans
-- https://www.cite-sciences.fr/fr/infos-pratiques/nos-tarifs
-- https://www.cite-sciences.fr/fr/infos-pratiques/nos-tarifs/foire-aux-questions-billetterie-en-ligne
-- https://www.cite-sciences.fr/fr/infos-pratiques/horaires/
-- https://billetterie.cite-sciences.fr/
+**Le billet Cité des enfants** coûte **15 € en plein tarif** et **12 € de 2 à 25 ans**. Il donne accès, pendant une séance réservée, à l'espace **2-6 ans ou 5-10 ans**, mais **pas aux expositions**. Les réductions pour famille nombreuse, professionnels de l'éducation ou mobilité durable peuvent aussi s'appliquer avec justificatif.
 
-## Affiliation
-Conserver l'offre GetYourGuide actuellement liée dans l'article: entrée Expositions, planétarium et Argonaute selon disponibilité, annulation annoncée jusqu'à 24 h; jamais la présenter comme billet Cité des enfants. Pour un séjour à Paris, vérifier l'Aparthotel Adagio Access Paris La Villette, face au parc, et sa fiche Booking.com https://www.booking.com/hotel/fr/citea-la-villette.fr.html ; proposer cette option seulement si elle aide vraiment les familles, sans garantir les couchages avant sélection des dates.
+**La formule Cité des enfants + Expositions** coûte **19 € en plein tarif**, **14 € pour les 2-5 ans** et **16 € au tarif mobilité durable**, selon les conditions indiquées par le musée. Elle permet de combiner une séance pour enfants et les expositions dans la même journée, mais ne dispense pas de choisir le créneau de la Cité des enfants. Les tarifs réduits ne sont pas interchangeables d'une formule à l'autre.
 
-## Continuations internes
-- Conserver le lien vers le guide Fam Space des transports à Paris.
-- Le guide des ateliers de la Toussaint 2026 porte sur une période terminée: ne pas le recommander comme programme à venir.
+**Avant de payer, vérifiez les gratuités.** Le musée annonce notamment l'entrée gratuite, sur justificatif, pour les **demandeurs d'emploi**, les **bénéficiaires de certaines allocations comme le RSA**, les **personnes en situation de handicap et leur accompagnateur**, ainsi que pour les détenteurs de certains pass. Les **moins de 2 ans** peuvent accompagner gratuitement un enfant de la tranche d'âge à la Cité des enfants, sans billet propre. Contrôlez l'éligibilité de chaque visiteur sur la [grille de tarifs du musée](https://www.cite-sciences.fr/fr/infos-pratiques/nos-tarifs) avant de valider le panier.
+
+**Pour des expositions seules**, [GetYourGuide propose une entrée à la Cité des sciences](https://www.getyourguide.com/fr-fr/cite-des-sciences-et-de-l-industrie-l3402/paris-billet-d-entree-au-musee-de-la-cite-des-sciences-et-de-l-industrie-t351896/) avec planétarium et Argonaute selon disponibilité. L'offre annonce une **annulation gratuite jusqu'à 24 heures avant**. **Attention: la Cité des enfants n'est pas incluse** dans ce billet, qui ne constitue pas un substitut à la formule combinée. Vérifiez aussi l'offre par âge: GetYourGuide indique que les billets Expositions pour les 2-5 ans sont à prendre sur place.
+
+Pour réserver **la Cité des enfants seule ou avec les expositions**, choisissez l'espace et l'horaire sur la [billetterie du musée](https://billetterie.cite-sciences.fr/). Les billets directs sont généralement **ni échangeables ni remboursables**; vérifiez bien la date et la formule. La réservation en ligne est fortement recommandée, surtout les week-ends et pendant les vacances.
+
+## Cité des enfants: quel espace choisir à 2, 5 ou 10 ans?
+
+**De 2 à 6 ans**, l'espace rénové propose cinq univers: **Dans la forêt** pour observer le vivant, **La Tribu élastique** pour bouger et explorer les sens, **L'atelier des Brikabrak** pour inventer et fabriquer, **Tous au chantier !** pour construire ensemble et **Entre air et eau** pour expérimenter avec des pompes, barrages et souffleries. Un coin calme et un petit théâtre complètent la visite. Des éclaboussures sont possibles dans l'espace eau: prévoyez un vêtement de rechange. Retrouvez les détails sur la [page de l'espace 2-6 ans](https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-enfants/cite-des-enfants-2-6-ans).
+
+**De 5 à 10 ans**, l'autre espace privilégie les manipulations et les défis dans **Dessus dessous** (biodiversité), **Jeux d'eau** (phénomènes physiques), **Fête foraine** (logique et coopération), **Atelier débrouille** (mécanique et essais) et **Maison Bizarre** (observation et imagination). Des activités de médiation scientifique complètent le parcours. La [présentation des 5-10 ans](https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-enfants/cite-des-enfants-5-10-ans) aide à comparer les expériences.
+
+**À 5 ans**, les deux espaces sont possibles. Un enfant qui aime les jeux sensoriels et les parcours moteurs appréciera souvent les 2-6 ans; un enfant prêt pour des manipulations plus complexes pourra préférer les 5-10 ans. Choisissez un seul créneau adapté plutôt que de présumer que les deux visites sont comprises dans le même billet.
+
+Chaque séance dure **1 h 30**, avec sortie à l'horaire prévu. **Arrivez 15 minutes en avance**: les enfants et les adultes accompagnateurs doivent avoir chacun leur billet, sauf le bébé de moins de 2 ans accompagnant un enfant de la tranche d'âge. Un frère ou une sœur hors de cette tranche peut entrer en accompagnement, avec son propre billet. Les adultes sans enfant ne peuvent pas accéder seuls à la Cité des enfants. Les séances ne commencent pas toujours à la même heure dans les espaces 2-6 et 5-10 ans: consultez les [horaires de la Cité](https://www.cite-sciences.fr/fr/infos-pratiques/horaires/) avant de choisir.
+
+## Combien de temps prévoir sur place?
+
+<!-- article-image-body:01 -->
+
+![Le sous-marin Argonaute exposé à la Cité des sciences à Paris](/images/articles/2026/08/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite-body-01.webp)
+
+*Photo: [ludovic from Guissény. (Bretagne, Finistère), France](https://commons.wikimedia.org/wiki/File:Argonaute_S636,_9_March_2011.jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Pour une famille qui combine une séance à la Cité des enfants et les expositions, prévoyez au minimum une demi-journée confortable. Une journée complète devient pertinente si vous ajoutez le planétarium, une pause déjeuner et plusieurs espaces d'exposition.
+
+Le planétarium est compris dans le billet Expositions, mais il est conseillé de réserver une séance lorsque la réservation est ouverte. Les enfants de moins de 2 ans n'y sont pas admis.
+
+L'Argonaute est également proposé sans supplément avec le billet Expositions, sur réservation et dans la limite des places disponibles. La visite du sous-marin dure environ 15 minutes; elle est interdite aux moins de 2 ans et inaccessible aux personnes à mobilité réduite. **Attention aux fermetures saisonnières:** le musée annonce une fermeture de l'Argonaute **en janvier et en septembre**. Vérifiez les créneaux avant de construire la journée autour de cette visite.
+
+## Poussette, bébé et pause déjeuner
+
+La Cité recommande de déposer les poussettes au vestiaire pour éviter d'encombrer les espaces. Des parkings à poussettes sont aussi disponibles dans les niveaux d'exposition.
+
+Si votre sortie concerne surtout un bébé, **la Cité des bébés est un espace distinct** des deux Cités des enfants. Elle accueille les enfants de la naissance à **23 mois**, ou jusqu'à **36 mois en situation de handicap**. L'enfant entre gratuitement; le premier accompagnateur paie **4,50 €** et le second **2 €**, avec deux adultes maximum par bébé. La Cité annonce des créneaux de **9 h 30 à 12 h** et de **14 h 30 à 17 h 30** du mardi au dimanche. Les matinées se réservent en ligne à partir de sept jours avant la séance; l'après-midi se fait sans réservation préalable, avec achat sur place à partir de 14 h, sous réserve de capacité. Vérifiez les modalités sur la [page de la Cité des bébés](https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/cite-des-bebes).
+
+Pour déjeuner, la Cité dispose d'un espace pique-nique couvert et de solutions de restauration sur place. C'est pratique pour une journée longue: vous pouvez prévoir votre propre repas sans devoir organiser une sortie du bâtiment au milieu du programme.
+
+## Venir à la Cité des sciences
+
+La Cité se trouve au **30 avenue Corentin-Cariou, 75019 Paris**. Elle ouvre de **9 h 15 à 18 h du mardi au samedi** et jusqu'à **19 h le dimanche**, avec fermeture les **lundis, 1er janvier, 1er mai et 25 décembre**. Les expositions ouvrent normalement à **10 h**, tandis que les séances de la Cité des enfants ont leurs propres horaires.
+
+Le moyen le plus simple en transports en commun est la ligne 7 du métro, station Porte de la Villette. Le tram T3b et plusieurs lignes de bus desservent également le secteur. Depuis le tram et les arrêts de bus de Porte de la Villette, une rampe d'accès permet de rejoindre directement la Cité.
+
+Si la Cité des sciences s'inscrit dans un séjour de plusieurs jours, notre guide [Transports à Paris avec des enfants: quel titre choisir pour payer juste?](/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/) aide à comparer tickets à l'unité, Navigo Jour, Navigo Semaine et Paris Visite selon votre programme.
+
+Si vous venez en voiture, le parking payant de la Cité compte **1 400 places** et est accessible par le quai de la Charente et le boulevard Macdonald. Les tarifs affichés sont de **4,80 € pour 1 h**, **14,40 € pour 3 h** et **22,40 € pour 5 h**. Pour les visiteurs à vélo ou à trottinette, le musée propose un **tarif d'entrée réduit « mobilité durable »** sous conditions, notamment le dépôt d'un casque au vestiaire.
+
+## Organiser la journée selon l'âge
+
+Avec des enfants de 2 à 10 ans, commencez par **réserver la séance de la Cité des enfants**, puis ajoutez les expositions avant ou après selon le créneau. Le planétarium et l'Argonaute demandent aussi une réservation: ne comptez pas pouvoir les enchaîner librement, surtout avec une pause déjeuner. Pour la Cité des enfants plus une sélection d'expositions, prévoyez au moins une demi-journée; avec plusieurs espaces, une journée est plus confortable.
+
+Pour les enfants plus grands, **le billet Expositions seul** peut suffire: choisissez les expositions interactives, une séance de planétarium adaptée à leur âge et l'Argonaute s'il est ouvert. Inutile de payer une formule Cité des enfants si personne ne souhaite la visiter.
+
+## Dormir près du musée pour un séjour en famille
+
+Si votre visite s'inscrit dans un séjour à Paris, [l'Aparthotel Adagio Access Paris La Villette sur Booking.com](https://www.booking.com/hotel/fr/citea-la-villette.fr.html) se situe **28 bis avenue Corentin-Cariou**, à proximité de la Cité des sciences. L'établissement annonce des studios pour deux ou trois personnes et des appartements pour quatre, avec cuisine équipée. Vérifiez la **catégorie de logement réellement disponible**, les couchages et le prix total aux dates choisies avant de réserver. **L'établissement indique ne pas être adapté aux personnes à mobilité réduite**: si l'accessibilité est indispensable, choisissez une autre option adaptée.
 
 ## Article source exact à préserver et améliorer
 
