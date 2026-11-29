@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Noël à Pau 2026 en famille: marchés, village et illuminations"
-subtitle: Les lieux à découvrir au centre-ville et les animations à confirmer avant de venir avec des enfants.
-summary: "Village du Père Noël, chalets, grande roue et promenade illuminée: comment préparer une sortie familiale à Pau sans confondre les programmes 2025 et 2026."
+subtitle: "Du 27 novembre au 3 janvier: les horaires des marchés, le village gratuit et les rendez-vous lumineux."
+summary: "Noël à Pau 2026: horaires des marchés, petit train gratuit, Père Noël, grande roue à 5 € et feu d'artifice du 13 décembre."
 slug: noel-a-pau-2026-en-famille-marches-village-et-illuminations
 status: published
 publishedAt: 2026-10-19T11:02:20+02:00
@@ -81,10 +84,16 @@ image:
   src: /images/articles/2026/10/noel-a-pau-2026-en-famille-marches-village-et-illuminations.webp
   alt: Galerie du Palais des Pyrénées à Pau décorée de guirlandes lumineuses pour Noël en 2007.
 sources:
-  - title: Pau Pyrénées Tourisme - Noël à Pau
-    url: https://www.tourismepau.com/a-voir-a-faire/pau-pole-culturel/grands-rendez-vous/noel-a-pau/
-  - title: Pau Pyrénées Tourisme - Mes vacances de Noël à Pau
-    url: https://www.tourismepau.com/a-voir-a-faire/pau-selon-mes-envies/les-enfants-vont-adorer-en-famille/mes-vacances-de-noel-a-pau/
+  - title: Ville de Pau - Programme de Noël 2026
+    url: https://www.pau.fr/actualites/tout-savoir-sur-noel-pau-2025
+  - title: Pau Pyrénées Tourisme - Marchés de Noël 2026
+    url: https://www.tourismepau.com/offres/noel-a-pau-2026-marches-de-noel-pau-fr-6914164/
+  - title: Ville de Pau - Village du Père Noël
+    url: https://www.pau.fr/actualites/le-village-de-noel-place-royale-et-les-permanences-du-pere-noel
+  - title: Ville de Pau - Grande roue
+    url: https://www.pau.fr/actualites/la-grande-roue-lincontournable-attraction-de-noel
+  - title: Ville de Pau - Fête des Lumières et feu d'artifice
+    url: https://www.pau.fr/actualites/la-nouvelle-fete-des-lumieres-et-le-feu-dartifice-samedi-14-decembre
   - title: Pau Pyrénées Tourisme - Navette gratuite Coxitis
     url: https://www.tourismepau.com/offres/coxitis-la-navette-gratuite-du-centre-ville-de-pau-pau-fr-4904848/
   - title: Pau Pyrénées Tourisme - Venir et se déplacer
@@ -95,7 +104,7 @@ affiliate:
   destination: Pau
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/noel-a-pau-2026-en-famille-marches-village-et-illuminations/index.md
   targetSha: 116a499f68496c069771fb20f8ae79ddd77aa1fd
@@ -119,41 +128,88 @@ radar:
     focusQueries:
       - Noël à Pau 2026 en famille
       - marché de Noël Pau enfants
+eventEndsAt: 2027-01-03
 ---
 
-## Mission retenue
-Actualiser « Noël à Pau 2026 en famille: marchés, village et illuminations », article existant encore construit autour de l'édition 2025, avec le programme 2026 officiel désormais publié.
+<!-- article-image-credit -->
+*Photo: [Kaprixo](https://commons.wikimedia.org/wiki/File:Palais_des_py.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le snapshot GSC signale 99 puis 49 impressions sur les périodes comparées, sans cause établie: ne pas attribuer cette baisse à un défaut de classement. En revanche, la lacune éditoriale est certaine et indépendante: la page actuelle, rédigée le 19 octobre, présente encore les animations 2026 comme non confirmées, alors que Pau Agglomération a publié et actualisé les horaires et le programme (dont une synthèse du 29 novembre). Les articles mieux classés dans la liste ont déjà été actualisés très récemment ou comportent des informations hivernales toujours fiables.
+À Pau, les marchés de Noël se tiennent du **27 novembre 2026 au 3 janvier 2027**. Pour une sortie avec de jeunes enfants, privilégiez le village gratuit de la place Royale à partir du 4 décembre. Pour les spectacles, réservez plutôt le week-end des 12 et 13 décembre. Le [programme municipal actualisé le 29 novembre](https://www.pau.fr/actualites/tout-savoir-sur-noel-pau-2025) distingue ces rendez-vous.
 
-## Décision du lecteur
-Identifier une sortie réellement ouverte le jour choisi, avec des horaires fiables et un budget distinguant clairement les activités gratuites des attractions payantes, puis prévoir un parcours familial sans déplacement inutile.
+## Place Royale: le village du Père Noël
 
-## Faits à traiter
-- Marchés du 27 novembre 2026 au 3 janvier 2027: place Clemenceau, allées Aragon, square George V, place Royale et place d'Espagne; accès libre; horaires généraux 11 h-21 h du dimanche au jeudi, 11 h-22 h vendredi/samedi, 11 h-18 h les 24 et 31 décembre; fermés les 25 décembre et 1er janvier.
-- Village place Royale dès le 4 décembre à 19 h: décors, petit train de Noël gratuit du 4 décembre au 3 janvier, créneaux variables et fermetures les 25 décembre/1er janvier; rencontres avec le Père Noël aux dates et horaires officiels; spectacle lumineux du grand sapin à 18 h, 19 h et 20 h.
-- Distinguer strictement le petit train gratuit du Village du Père Noël et le train touristique avec le Père Noël au départ de l'esplanade de Vigny, 2 € le trajet les 9, 11, 16 et 18 décembre. Ne pas les fusionner.
-- Grande roue square George V du 27 novembre au 3 janvier: tarif public annoncé de 5 €, horaires officiels, conditions météo; manège Sapin place de la Déportation à partir du 4 décembre, sans inventer de tarif.
-- Fête des Lumières samedi 12 décembre; feu d'artifice dimanche 13 décembre à 18 h 15, depuis le boulevard des Pyrénées. Conserver les précisions utiles pour enfants et poussettes, notamment la zone apaisée.
-- Préserver les images, crédits, conseils de déplacement, navette Coxitis, éventuelle gratuité des bus le samedi à confirmer, et l'hébergement déjà proposé. Retirer les paragraphes spéculatifs consacrés à 2025 lorsqu'ils sont remplacés par des faits 2026; éviter de répéter le programme exhaustif.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Ville de Pau, programme actualisé au 29 novembre: https://www.pau.fr/actualites/tout-savoir-sur-noel-pau-2025
-- Ville de Pau, marchés: https://www.pau.fr/actualites/les-marches-de-noel-ouvrent-vendredi-28-novembre
-- Office de tourisme, dates, horaires et gratuité: https://www.tourismepau.com/offres/noel-a-pau-2026-marches-de-noel-pau-fr-6914164/
-- Ville de Pau, petit train et Père Noël: https://www.pau.fr/actualites/le-village-de-noel-place-royale-et-les-permanences-du-pere-noel
-- Ville de Pau, grande roue: https://www.pau.fr/actualites/la-grande-roue-lincontournable-attraction-de-noel
-- Ville de Pau, Fête des Lumières et feu d'artifice: https://www.pau.fr/actualites/la-nouvelle-fete-des-lumieres-et-le-feu-dartifice-samedi-14-decembre
-- Office de tourisme, détail des transports: https://www.tourismepau.com/a-voir-a-faire/pau-pole-culturel/grands-rendez-vous/noel-a-pau/
+![Vue de la place Royale à Pau en 2019, lieu des décors et animations de Noël des éditions précédentes.](/images/articles/2026/10/noel-a-pau-2026-en-famille-marches-village-et-illuminations-body-01.webp)
 
-## Affiliation
-L'entrée des marchés et les animations gratuites n'appellent pas de billetterie partenaire. Garder l'offre Booking.com existante pour une famille prolongeant son séjour, sans modifier arbitrairement les conditions ni promouvoir une nuit pour une simple visite. Vérifier la fiche avant toute affirmation nouvelle.
+*Photo: [Superchilum](https://commons.wikimedia.org/wiki/File:Place_Royale,_Pau_02.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-- Conserver le lien vers la destination Pyrénées-Atlantiques pour d'autres visites, sans détailler de nouveau toutes les excursions.
-- Veiller à garder un seul guide Noël à Pau, sans créer de doublon avec Publication/Destination.
-- Relire le calendrier 2026 entier et les fermetures exceptionnelles lors de la rédaction, sans reprendre les horaires 2025.
+<!-- /article-image-body:01 -->
+
+Le village ouvre le **4 décembre à 19 h**. Forêt enchantée, bulles, mini-accrobranche et petit train font partie des animations gratuites. Le grand sapin propose un spectacle lumineux de trois minutes à 18 h, 19 h et 20 h.
+
+Le [petit train gratuit du village](https://www.pau.fr/actualites/le-village-de-noel-place-royale-et-les-permanences-du-pere-noel) fonctionne selon les créneaux suivants:
+
+- Du 5 au 18 décembre: 16 h 30-19 h 30 en semaine, dès 14 h les mercredis et dès 11 h le week-end.
+- Du 19 décembre au 3 janvier: 11 h-19 h 30, sauf les 24 et 31 décembre (fin à 17 h) et les 25 décembre et 1er janvier (fermeture).
+
+Pour rencontrer le Père Noël dans sa maison, venez les 5, 6, 12, 13 et du 19 au 23 décembre entre 15 h et 19 h, ou le 24 décembre entre 14 h et 17 h.
+
+Ne confondez pas cette attraction avec le **train touristique**: celui-ci accueille le Père Noël les 9, 11, 16 et 18 décembre de 15 h à 19 h, au départ de l'esplanade de Vigny, pour 2 € le trajet.
+
+## Marchés de Noël et grande roue: horaires et budget
+
+<!-- article-image-body:02 -->
+
+![Vue de la place Clemenceau à Pau en été, emplacement de chalets lors des précédents marchés de Noël.](/images/articles/2026/10/noel-a-pau-2026-en-famille-marches-village-et-illuminations-body-02.webp)
+
+*Photo: [Flo641](https://commons.wikimedia.org/wiki/File:Place_Clemenceau_-_Pau.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Les chalets se répartissent entre la place Clemenceau, les allées Aragon, le square George V, la place Royale et la place d'Espagne. L'accès est libre; seuls les achats et certaines attractions sont payants. Selon [l'office de tourisme](https://www.tourismepau.com/offres/noel-a-pau-2026-marches-de-noel-pau-fr-6914164/), les marchés ouvrent:
+
+- Du dimanche au jeudi: 11 h-21 h.
+- Vendredi et samedi: 11 h-22 h.
+- Les 24 et 31 décembre: 11 h-18 h.
+- Fermeture les 25 décembre et 1er janvier.
+
+La [grande roue du square George V](https://www.pau.fr/actualites/la-grande-roue-lincontournable-attraction-de-noel) fonctionne jusqu'au 3 janvier. Le tarif annoncé est de **5 €**, soit 20 € pour quatre personnes si chacune paie ce tarif. Elle offre une vue sur Pau et les Pyrénées par temps dégagé. Horaires: 11 h-21 h du dimanche au jeudi, jusqu'à 22 h le vendredi et le samedi. Les 25 décembre et 1er janvier, ouverture prévue de 12 h à 20 h selon l'affluence. La météo peut entraîner des changements; vérifiez aussi les conditions d'accès des petits enfants. Le programme municipal annonce également un manège Sapin.
+
+## Fête des Lumières et feu d'artifice: quel jour venir ?
+
+<!-- article-image-body:03 -->
+
+![Promenade sur le boulevard des Pyrénées à Pau, photographiée en février 2019.](/images/articles/2026/10/noel-a-pau-2026-en-famille-marches-village-et-illuminations-body-03.webp)
+
+*Photo: [Superchilum](https://commons.wikimedia.org/wiki/File:Boulevard_des_Pyr%C3%A9n%C3%A9es_Pau_01.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+La [Fête des Lumières](https://www.pau.fr/actualites/la-nouvelle-fete-des-lumieres-et-le-feu-dartifice-samedi-14-decembre) a lieu le samedi 12 décembre. La parade traverse notamment le boulevard des Pyrénées et la place Clemenceau. Une zone plus calme est prévue place de la Libération pour les poussettes, les personnes âgées et les personnes à mobilité réduite. La rue de Foix est interdite au public pendant le passage. Un concert est prévu place Clemenceau dès 16 h 30.
+
+Le **dimanche 13 décembre à 18 h 15**, le feu d'artifice est visible depuis le boulevard des Pyrénées, entre l'esplanade Alfred-de-Vigny et le pont Oscar. Avec un enfant sensible au bruit, choisissez un emplacement en retrait et prévoyez une protection auditive.
+
+Pour une balade ordinaire, commencez place Clemenceau, rejoignez la place Royale puis le boulevard des Pyrénées. Une arrivée en fin d'après-midi permet de profiter du jour avant les illuminations, sans imposer une longue soirée aux plus jeunes.
+
+## Venir à Pau avec les enfants
+
+<!-- article-image-body:04 -->
+
+![Navette gratuite Coxitis du réseau IDELIS à Pau, photographiée en 2010 au terminus Foch.](/images/articles/2026/10/noel-a-pau-2026-en-famille-marches-village-et-illuminations-body-04.webp)
+
+*Photo: [Jérémy-Jean](https://commons.wikimedia.org/wiki/File:La_Coxitis_IDELIS_Terminus_Foch_1.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:04 -->
+
+La [navette électrique gratuite Coxitis](https://www.tourismepau.com/offres/coxitis-la-navette-gratuite-du-centre-ville-de-pau-pau-fr-4904848/) dessert notamment la place de Verdun, le château et la mairie. Son service habituel est annoncé du lundi au samedi, de 7 h 10 à 20 h 10, avec un passage environ toutes les douze minutes. Vérifiez les adaptations du réseau pendant les fêtes et les possibilités de retour après les spectacles. En voiture, privilégiez les [parkings et parkings-relais](https://www.tourismepau.com/preparez-votre-sejour/comment-venir/) plutôt que de chercher une place près des chalets.
+
+## Prolonger la sortie le temps d'un week-end
+
+L'[Appart'City Confort Pau Centre sur Booking.com](https://www.booking.com/hotel/fr/appart-city-pau-centre.fr.html) constitue une piste pour séjourner près des animations avec une cuisine. Certaines catégories étaient annoncées pour six personnes et un dépôt remboursable de 250 € était indiqué lors de la consultation précédente. La fiche n'étant pas consultable intégralement aujourd'hui, confirmez ces conditions, les couchages, les tarifs et les disponibilités avant de réserver.
+
+Pour d'autres idées de visites, consultez la page [Pyrénées-Atlantiques en famille](https://www.fam-space.fr/destinations/nouvelle-aquitaine/pyrenees-atlantiques/).
 
 ## Article source exact à préserver et améliorer
 
