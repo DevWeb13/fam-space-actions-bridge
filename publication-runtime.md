@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,82 +14,128 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Indre-et-Loire
 - Région: Centre-Val de Loire
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Titre de travail : Repair Cafés en Touraine : réparer les objets du quotidien plutôt que les remplacer.
-Catégorie maison, Indre-et-Loire. Les ateliers associatifs de réparation collaborative permettent aux habitants de tenter de remettre en état leurs objets avec des bénévoles. Traiter le dispositif durable, notamment Repair Café Tours et les rendez-vous mensuels de la Régie des Quartiers à Joué-lès-Tours, sans annoncer de date future non confirmée.
-
-## Besoin du lecteur
-Savoir quels objets apporter, comment choisir un atelier, s'inscrire, préparer son matériel, prévoir les frais éventuels et organiser la participation avec des enfants.
-
-## Valeur éditoriale
-Comparer les modalités des deux organisateurs : gratuité des interventions bénévoles et dons à Tours, tarif de 2 euros indiqué pour la séance de septembre à Joué (à revérifier pour les prochaines séances). Distinguer couture, petit électroménager et appareils refusés, notamment gros électroménager. Expliquer la réparation accompagnée, sans garantie de résultat, les accessoires à apporter et la nécessité de rester sur place. Les enfants restent sous surveillance adulte, sans manipulation dangereuse. Orienter vers le vendeur pour les biens sous garantie. Vérifier les prochaines dates avant rédaction, sans reprendre les événements passés comme futurs. Angle distinct des articles récents sur les prêts de jeux et objets en médiathèque.
-
-## Affiliation
-Recherche ciblée sur GetYourGuide, Tiqets et Klook pour des ateliers locaux de réparation domestique : aucune offre équivalente identifiée. Les prestations associatives sont directement accessibles auprès des organisateurs. Aucun besoin naturel d'hébergement, de transport touristique ou de billetterie touristique pour cette démarche de proximité. Aucun lien partenaire retenu.
-
-## Sources de départ
-- https://www.repaircafetours.fr/faq/ — inscription, coûts, participation et limites.
-- https://www.repaircafetours.fr/deroulement/ — accueil, sécurité, accompagnement des mineurs.
-- https://www.repaircafetours.fr/preparer-venue/ — préparation des objets.
-- https://www.repaircafetours.fr/electromenager/ — objets acceptés et refusés.
-- https://www.repaircafetours.fr/couture/ — réparations textiles.
-- https://www.jouelestours.fr/agenda/repair-cafe-2/ — récurrence mensuelle depuis 2023 et modalités de la séance passée.
-- https://serd.ademe.fr/action/repaircafe-avec-la-regie-de-quartier-a-la-maison-de-la-gloriette/ — activité récente du 25 novembre 2026, preuve de fonctionnement, pas une date à annoncer.
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "maison"
+title: "Repair Cafés en Touraine: où faire réparer ses objets en famille ?"
+subtitle: "Deux initiatives locales pour apprendre à prolonger la vie de ses affaires"
+summary: "À Tours et à Joué-lès-Tours, des bénévoles accompagnent les familles dans la réparation de leurs vêtements et appareils du quotidien."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Repair Café Touraine"
+  - "réparation objets Indre-et-Loire"
+  - "Repair Café Tours"
+  - "Repair Café Joué-lès-Tours"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Indre-et-Loire"
+  region: "Centre-Val de Loire"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Association Repair Café Tours: actualités"
+    url: "https://www.repaircafetours.fr/"
+  - title: "Association Repair Café Tours: FAQ"
+    url: "https://www.repaircafetours.fr/faq/"
+  - title: "Association Repair Café Tours: déroulement"
+    url: "https://www.repaircafetours.fr/deroulement/"
+  - title: "Association Repair Café Tours: préparer sa venue"
+    url: "https://www.repaircafetours.fr/preparer-venue/"
+  - title: "Association Repair Café Tours: petit électroménager"
+    url: "https://www.repaircafetours.fr/electromenager/"
+  - title: "Association Repair Café Tours: couture"
+    url: "https://www.repaircafetours.fr/couture/"
+  - title: "Régie des Quartiers de Joué-lès-Tours: Repair Café"
+    url: "https://www.regiejoue.org/repair-caf%C3%A9"
+  - title: "Ville de Joué-lès-Tours: Repair Café du 16 septembre 2026"
+    url: "https://www.jouelestours.fr/agenda/repair-cafe-2/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Un aspirateur en panne ou un jean dont la fermeture ne tient plus ne sont pas forcément bons à jeter. En Indre-et-Loire, les Repair Cafés réunissent des bénévoles et des habitants autour d'ateliers de réparation collaborative. On y apporte un objet abîmé pour tenter de le remettre en état tout en apprenant à mieux l'entretenir. Pour une famille, c'est une occasion de limiter les dépenses de remplacement et de transmettre des savoir-faire aux enfants.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Deux façons de trouver un atelier près de Tours
+
+**L'association Repair Café Tours** organise des rendez-vous itinérants dans différentes communes de Touraine. Le lieu change selon les éditions: consultez les [actualités de l'association](https://www.repaircafetours.fr/) avant de vous déplacer. Une inscription préalable est nécessaire pour faire examiner un objet. L'intervention des bénévoles est gratuite, mais certaines pièces peuvent être payantes et les dons permettent de soutenir l'association.
+
+**À Joué-lès-Tours**, la [Régie des Quartiers](https://www.regiejoue.org/repair-caf%C3%A9) propose un atelier mensuel depuis 2023, au 2 rue Paul Langevin. Pour prendre rendez-vous, contactez le 06 21 05 29 89. La [mairie](https://www.jouelestours.fr/agenda/repair-cafe-2/) indiquait un tarif adulte de 2 € pour la séance du 16 septembre 2026. Demandez confirmation du prix et du prochain créneau auprès de la Régie.
+
+Au 29 novembre 2026, aucune prochaine date précise n'a pu être confirmée sur les pages officielles consultées.
+
+## Quels objets apporter ?
+
+À Repair Café Tours, le [secteur petit électroménager](https://www.repaircafetours.fr/electromenager/) examine notamment les aspirateurs, fers à repasser et robots de cuisine. Les lave-linge, appareils frigorifiques, équipements à gaz et matériels présentant un risque électrique excessif ne sont pas pris en charge.
+
+Le [secteur couture](https://www.repaircafetours.fr/couture/) accompagne les petites réparations textiles: un bouton arraché, un vêtement à repriser ou un ourlet à reprendre. C'est un bon point de départ pour apprendre une technique que l'on pourra réutiliser à la maison.
+
+À Joué-lès-Tours, précisez la nature de l'objet lors de votre prise de rendez-vous afin de vérifier qu'un bénévole compétent pourra vous recevoir.
+
+## Préparer son rendez-vous pour éviter un déplacement inutile
+
+Avant de partir, rassemblez les éléments nécessaires à l'examen de votre objet:
+
+- Le chargeur, les câbles et les accessoires indispensables à son fonctionnement.
+- La notice, si vous l'avez, ainsi que les éventuels messages d'erreur.
+- Les consommables nécessaires à un essai, par exemple une dosette pour une cafetière.
+- La pièce de remplacement pour un vêtement, si vous l'avez déjà achetée.
+
+Nettoyez votre matériel et signalez les anomalies électriques connues sans tenter de reproduire une panne dangereuse. Si le défaut est intermittent, une vidéo déjà réalisée peut aider à le décrire. Pour un appareil informatique, sauvegardez vos fichiers si possible. L'association publie d'autres [conseils de préparation](https://www.repaircafetours.fr/preparer-venue/), notamment sur le transport des appareils et les précautions électriques.
+
+Si votre achat est encore couvert par une garantie, adressez-vous d'abord au vendeur: Repair Café Tours ne reçoit pas les biens sous garantie.
+
+## Participer à la réparation avec ses enfants
+
+Un Repair Café n'est pas un service de dépôt. À Tours, vous restez auprès du bénévole pendant la tentative de réparation. Un objet est examiné à chaque passage et le temps d'attente dépend de l'affluence. Le [fonctionnement détaillé de l'association](https://www.repaircafetours.fr/faq/) permet aussi de venir observer les ateliers sans apporter de matériel.
+
+Pour une première visite avec des enfants, privilégiez un vêtement à raccommoder plutôt qu'un appareil électrique complexe. Ils pourront observer le travail, comprendre pourquoi un objet s'use et participer à des gestes simples si le bénévole les y autorise. Les adultes restent responsables de leur surveillance; les outils coupants et les appareils électriques ne doivent pas être manipulés librement. Consultez les [consignes de sécurité et d'accueil](https://www.repaircafetours.fr/deroulement/) avant la séance.
+
+La réparation peut échouer ou nécessiter une pièce à commander avant un autre rendez-vous. Mieux vaut prévoir cette possibilité que promettre aux enfants de repartir avec leur objet remis à neuf. Même sans réparation immédiate, un diagnostic peut aider à décider si l'achat d'une pièce ou le recours à un professionnel vaut la peine.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -118,4 +164,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
