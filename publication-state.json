@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261130-0005-titre-de-travail-gare-de-perpignan-en-famille-bagages-correspondances-",
+  "lastProcessedCommit": "3cc6a52da09696ae309780d61001319427b04f3b"
 }
