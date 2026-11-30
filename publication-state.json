@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261130-0756-vie-pratique-morbihan-bretagne-titre-de-travail-gare-de-vannes-comment",
+  "lastProcessedCommit": "ecdc1cc5a3f40a6ba6345393a56e83c45623f7fd"
 }
