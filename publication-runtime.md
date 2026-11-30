@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,95 +14,128 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Loir-et-Cher
 - Région: Centre-Val de Loire
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Catégorie:** sorties. **Localisation:** Romorantin-Lanthenay, Loir-et-Cher (Centre-Val de Loire).
-
-**Titre de travail:** « Romorantin en famille: découvrir la Sologne et les voitures Matra dans deux musées ».
-
-**Angle:** proposer une vraie sortie à l'abri des intempéries en comparant deux musées complémentaires du centre de Romorantin, avec la possibilité de les visiter le même jour. Le Musée de Sologne, installé dans trois anciens moulins sur la Sauldre, présente la nature, les paysages et la vie locale. À proximité, l'Espace automobiles Matra rassemble des voitures de route, de compétition et des prototypes. Le musée Matra accueille également « L'Âge d'or de la moto (1965-1990) » du 21 novembre 2026 au 7 mars 2027.
-
-## Besoin du lecteur
-
-Comprendre ce que l'on voit réellement dans chaque musée et lequel privilégier selon l'âge et les centres d'intérêt des enfants. Préparer une demi-journée ou une journée complète: jours d'ouverture, durée à prévoir, parcours avec poussette, coût pour une famille, billet commun annoncé par le Musée de Sologne, déplacements entre les lieux, possibilité de dormir sur place. Ne pas faire croire que la collection Céra'brique, ouverte principalement d'avril à octobre, est une étape hivernale.
-
-## Valeur éditoriale
-
-- **Intérêt familial concret:** au Musée de Sologne, les forêts, étangs, métiers, traditions et l'histoire de Romorantin; au musée Matra, environ 70 véhicules, l'innovation automobile, les voitures de course et une exposition temporaire de plus de 60 motos. Comparer les univers, sans présumer que les deux plairont à tous les âges.
-- **Musée de Sologne en hiver 2026:** ouvert du 2 novembre au 31 décembre sauf le mardi; en semaine 9 h-12 h et 14 h-17 h 30, samedi 10 h-12 h et 14 h-17 h 30, dimanche 14 h-17 h 30. Tarif libre 6 € adulte, réduit 4 €, gratuit moins de 6 ans, formule famille 16 € (2 adultes et 2 enfants ou plus). Les horaires et dates 2027 devront être revérifiés, sans extrapolation. Ascenseur au moulin du Chapitre.
-- **Musée Matra:** ouvert habituellement 9 h-12 h et 14 h-18 h en semaine, 10 h-12 h et 14 h-18 h le week-end, fermeture le mardi hors vacances scolaires de zone B et certains jours fériés. 8 € adulte, 5 € de 8 à 16 ans, gratuit avant 8 ans. Accès adapté aux personnes à mobilité réduite. Exposition motos jusqu'au 7 mars 2027.
-- **Deux visites, un budget:** le Musée de Sologne annonce un billet commun avec Matra mais n'en publie pas clairement le tarif actuel: demander confirmation aux musées avant tout calcul. Ne pas mélanger le tarif famille du seul Musée de Sologne avec un prix supposé pour les deux. Vérifier la billetterie et les modalités d'accès si l'article les détaille.
-- **Vigilance:** la collection Céra'brique à la Fabrique Normant est un troisième lieu distinct, avec ouverture gratuite limitée à certains jours d'avril à octobre; ne pas l'intégrer à tort au parcours d'hiver. Un article sur les deux musées apporte une comparaison familiale concrète, absente des articles récents fournis, qui portent surtout sur les châteaux, Beauval et les fêtes de Blois.
-
-## Affiliation
-
-- **Billets d'entrée (besoin principal):** recherches ciblées chez GetYourGuide, Tiqets et Klook pour le Musée de Sologne et l'Espace automobiles Matra: aucune offre de billetterie propre aux deux musées vérifiable. Les billets du Château royal de Blois proposés par certains partenaires ne correspondent pas au sujet. Conserver les liens institutionnels utiles s'il n'existe toujours pas de partenaire équivalent.
-- **Hébergement (besoin secondaire pour un week-end):** Booking.com, **Maison Bel Air**, 94 rue de la Forêt à Romorantin-Lanthenay. La fiche affiche notamment une suite pour quatre personnes avec un lit double et deux lits simples. Offre vérifiée: https://www.booking.com/hotel/fr/maison-bel-air-romorantin-lanthenay.fr.html . Disponibilité, composition admise et tarif exact à contrôler pour les dates et âges des enfants. À proposer discrètement aux familles qui prolongent leur séjour en Sologne, pas comme condition pour visiter les musées.
-- Aucun transfert privé, billet d'un autre site, location de voiture ou autre lien commercial ajouté sans correspondance réelle avec ce programme.
-
-## Sources de départ
-
-- Ville de Romorantin, présentation du Musée de Sologne: https://romorantin.com/decouvrir-bouger/page-musee-de-sologne-41.html
-- Musée de Sologne, horaires 2026, tarifs, billet commun, accessibilité et accès: https://museedesologne.romorantin.com/infos-pratiques-2/
-- Ville de Romorantin, présentation du Musée Matra: https://romorantin.com/decouvrir-bouger/page-musee-matra-16.html
-- Musée Matra, horaires, tarifs et accessibilité: https://www.museematra.com/a-propos/
-- Musée Matra, annonce de l'exposition « L'Âge d'or de la moto » et ses dates: https://www.museematra.com/
-- Musée de Sologne, collection Céra'brique et sa localisation distincte: https://museedesologne.romorantin.com/musee/cerabrique-2/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Romorantin en famille: deux musées entre nature de Sologne et voitures Matra"
+subtitle: "Des anciens moulins aux voitures de course, deux visites à combiner même en hiver."
+summary: "Découvrez les musées de Sologne et Matra à Romorantin avec les enfants: collections, horaires, tarifs et conseils pour organiser une journée."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Romorantin en famille"
+  - "musée de Sologne"
+  - "musée Matra"
+  - "sorties enfants Loir-et-Cher"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Romorantin-Lanthenay"
+  department: "Loir-et-Cher"
+  region: "Centre-Val de Loire"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ville de Romorantin: musée de Sologne"
+    url: "https://romorantin.com/decouvrir-bouger/page-musee-de-sologne-41.html"
+  - title: "Musée de Sologne: informations pratiques"
+    url: "https://museedesologne.romorantin.com/infos-pratiques-2/"
+  - title: "Musée Matra: présentation des collections"
+    url: "https://www.museematra.com/trois-musees-en-un/"
+  - title: "Musée Matra: informations pratiques"
+    url: "https://www.museematra.com/a-propos/"
+  - title: "Musée Matra: exposition sur la moto"
+    url: "https://www.museematra.com/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Romorantin-Lanthenay, dans le Loir-et-Cher, deux musées permettent de découvrir des univers très différents sans quitter le centre-ville. Le premier raconte la Sologne, ses étangs, ses paysages et ses traditions. Le second retrace l'aventure automobile de Matra, des voitures de série aux modèles de compétition. De quoi composer une sortie familiale même lorsque le temps ne se prête pas aux promenades en forêt.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Le musée de Sologne: comprendre le territoire autrement
+
+Installé dans trois anciens moulins reliés par une passerelle au-dessus de la Sauldre, le [musée de Sologne](https://romorantin.com/decouvrir-bouger/page-musee-de-sologne-41.html) mérite déjà le détour pour son architecture. Les collections permettent de comprendre comment les habitants ont vécu dans cette région de forêts, de landes et d'étangs, reconnaissable aussi à ses constructions en briques.
+
+Avec des enfants, privilégiez les objets et les paysages qui permettent de faire le lien avec ce qu'ils observent dehors. Pourquoi trouve-t-on autant d'étangs en Sologne? Comment vivaient les habitants autrefois? Les plus grands pourront également découvrir le projet de cité royale imaginé par Léonard de Vinci pour François Ier à Romorantin.
+
+### Horaires et tarifs du musée de Sologne
+
+Jusqu'au 31 décembre 2026, le musée accueille les visiteurs le lundi et du mercredi au vendredi de 9 h à midi puis de 14 h à 17 h 30. Le samedi, l'ouverture du matin commence à 10 h; le dimanche, seule la visite de l'après-midi est possible. La billetterie ferme à 16 h 30. Le mardi est un jour de fermeture.
+
+La visite libre coûte 6 € au plein tarif et 4 € au tarif réduit, notamment pour les 8-16 ans. Les moins de 6 ans entrent gratuitement. Le musée propose également une formule à 16 € pour deux adultes accompagnés d'au moins deux enfants. Pour les enfants de 6 ou 7 ans, la grille publiée ne précise pas clairement le tarif applicable: renseignez-vous auprès de l'accueil.
+
+Consultez les [informations pratiques du musée](https://museedesologne.romorantin.com/infos-pratiques-2/) avant de partir, notamment pour les horaires de 2027, les jours fériés et les ateliers pour enfants. Le moulin du Chapitre dispose d'un ascenseur; pour connaître les possibilités de circulation avec une poussette dans l'ensemble du parcours, contactez le musée au 02 54 95 33 66.
+
+## Le musée Matra: des voitures qui racontent l'histoire de l'innovation
+
+À quelques pas, l'Espace automobiles Matra permet de découvrir une marque française qui a marqué aussi bien les routes que les circuits. Les [collections du musée](https://www.museematra.com/trois-musees-en-un/) réunissent des véhicules de série, des modèles de compétition et des prototypes.
+
+Les enfants n'ont pas besoin de connaître les courses automobiles pour apprécier les différences de formes, de dimensions et de couleurs entre les véhicules. Proposez-leur de repérer une voiture qui ressemble à celles d'aujourd'hui, puis un modèle conçu pour la compétition. Les adolescents intéressés par la mécanique pourront davantage s'attarder sur les innovations techniques.
+
+### Jusqu'au 7 mars 2027: une exposition consacrée aux motos
+
+Depuis le 21 novembre 2026, le musée présente [L'Âge d'or de la moto (1965-1990)](https://www.museematra.com/). Plus de soixante deux-roues illustrent l'évolution des styles et des techniques pendant cette période. Des grandes routières aux sportives, la diversité des modèles offre une autre manière de découvrir l'histoire des transports. Cette exposition temporaire prend fin le 7 mars 2027; les collections permanentes restent le principal intérêt du musée au-delà de cette date.
+
+### Horaires et budget du musée Matra
+
+Le musée ouvre en semaine de 9 h à midi et de 14 h à 18 h, avec fermeture le mardi en dehors des vacances scolaires de la zone B. Le week-end, il ouvre à 10 h le matin et conserve les mêmes horaires l'après-midi. Les dernières entrées se font à 17 h 30. Il ferme notamment le 25 décembre, le 1er janvier et le 1er mai.
+
+Le billet individuel coûte 8 €, contre 5 € pour les enfants de 8 à 16 ans. Les plus jeunes entrent gratuitement. Pour deux adultes et deux enfants de 8 à 16 ans, comptez 26 €. Le musée conseille de prévoir au moins une heure de visite.
+
+Le site est accessible aux personnes à mobilité réduite. Les conditions de visite et les coordonnées de l'accueil figurent sur la [page pratique du musée Matra](https://www.museematra.com/a-propos/).
+
+## Comment combiner les deux visites?
+
+Le samedi, vous pouvez commencer par le musée de Sologne à 10 h, prendre une pause déjeuner dans le centre, puis rejoindre Matra à partir de 14 h. Le dimanche, inversez le programme puisque le musée de Sologne n'ouvre pas le matin en décembre 2026. Pour une famille avec de jeunes enfants, une seule visite peut suffire; il n'est pas nécessaire de parcourir toutes les collections pour profiter de la sortie.
+
+Le musée de Sologne annonce un billet commun avec Matra. Son prix actuel et les conditions d'application aux enfants ne sont toutefois pas détaillés dans la grille consultée le 30 novembre 2026. Demandez le tarif à l'accueil avant d'acheter vos billets séparément. À titre de comparaison, pour deux adultes et deux enfants de 8 à 16 ans, les deux visites séparées reviennent à 42 € en utilisant la formule famille du musée de Sologne.
+
+Le musée de Sologne se trouve quai de l'Île Marin, au moulin du Chapitre, et le musée Matra au 17 rue des Capucins. Leur proximité permet de passer de l'un à l'autre à pied. La ville est desservie par la ligne ferroviaire du Blanc-Argent et par la ligne 4 des cars Rémi depuis Blois. Vérifiez les correspondances et le trajet retour avant de choisir une journée sans voiture.
+
+Attention à ne pas confondre le musée de Sologne avec sa collection Céra'brique, présentée dans un autre bâtiment, la Fabrique Normant. Son calendrier de visite libre concerne principalement les mois d'avril à octobre: ce n'est donc pas une troisième étape à prévoir systématiquement en hiver.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -131,4 +164,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
