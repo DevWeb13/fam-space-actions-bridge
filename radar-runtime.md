@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Festi di Natali 2026 à Bonifacio: le marché de Noël en famille"
-subtitle: Du 9 au 20 décembre, chalets, animations et visite de la Haute-Ville avec les enfants
-summary: Dates, animations, accès et conseils pour découvrir le marché de Noël de Bonifacio en famille du 9 au 20 décembre 2026.
+subtitle: "Du 9 au 20 décembre: horaires, animations gratuites par âge et stationnement en Haute-Ville"
+summary: "Marché de Noël de Bonifacio 2026: horaires, Père Noël, ateliers, parade du 20 décembre et parkings gratuits pour préparer une sortie familiale."
 slug: festi-di-natali-2026-a-bonifacio-le-marche-de-noel-en-famille
 status: published
 publishedAt: 2026-11-07T01:59:12+01:00
@@ -83,6 +86,8 @@ image:
   src: /images/articles/2026/11/festi-di-natali-2026-a-bonifacio-le-marche-de-noel-en-famille.webp
   alt: Le port et la citadelle illuminée de Bonifacio de nuit, vue de la ville où se déroule le marché
 sources:
+  - title: Office de tourisme de Bonifacio - Programme Festi di Natali 2026
+    url: https://bonifacio.fr/a-voir-a-faire/agenda/les-temps-forts/festi-di-natali-programme/
   - title: Office de tourisme de Bonifacio - Marché de Noël Festi di Natali 2026
     url: https://bonifacio.fr/a-voir-a-faire/agenda/tout-lagenda/marche-de-noel-festi-di-natali-bonifacio-fr-5224250/
   - title: Agence du tourisme de la Corse - Festi di Natali
@@ -91,13 +96,15 @@ sources:
     url: https://bonifacio.fr/a-voir-a-faire/services-sur-place/les-parkings-de-bonifacio-bonifacio-fr-4276831/
   - title: Office de tourisme de Bonifacio - Horaires et accueil
     url: https://bonifacio.fr/office-de-tourisme-bonifacio/
+  - title: Office de tourisme de Bonifacio - Inscription au blind test
+    url: https://reservation.bonifacio.fr/buzzez-au-blind-test-de-noel-a-festi-di-natali.html
 affiliate:
   enabled: true
   type: travel
   destination: Bonifacio
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/festi-di-natali-2026-a-bonifacio-le-marche-de-noel-en-famille/index.md
   targetSha: 256051ce0e4120c8a92a7de80674804527df9b6c
@@ -124,33 +131,62 @@ radar:
       - Noël Corse-du-Sud enfants
 ---
 
-## Mission retenue
-Actualiser le guide Festi di Natali à Bonifacio du 9 au 20 décembre 2026 avec le programme détaillé désormais disponible.
+<!-- article-image-credit -->
+*Photo: [Bobcccp](https://commons.wikimedia.org/wiki/File:Port_et_citadelle_de_Bonifacio.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article sur master annonce encore que les horaires et le programme détaillé restent à venir. L'office de tourisme publie maintenant les créneaux, âges et conditions de stationnement. Cette lacune est indépendante du recul d'impressions, dont la cause reste inconnue. Les candidats Bayeux et Amnéville viennent d'être actualisés.
+Du **9 au 20 décembre 2026**, Festi di Natali anime le quartier pisan de la Haute-Ville de Bonifacio. L'entrée et les animations annoncées sont gratuites. Entre les artisans, les spécialités corses et les concerts autour de la Halle de l'Arsenal, les familles peuvent choisir une simple promenade ou consacrer un après-midi aux activités des enfants.
 
-## Décision du lecteur
-Choisir une date adaptée aux enfants et organiser une visite sans manquer les animations ni se retrouver devant un parking réservé aux résidents.
+## Horaires du marché de Noël
 
-## Faits à traiter
-- Horaires du marché selon les jours: ouverture à 11 h; fermeture à minuit le 9, les vendredis et samedis, à 21 h les 13, 14, 16 et jeudis, à 22 h 30 le 15, à 20 h le 20.
-- Comparer les 12-13 décembre (école des lutins, cirque, voltige dès 8 ans) et les 19-20 décembre (gonflables, maquillage, parade le 20 à 17 h 30). Vérifier les créneaux et âges précis, les rencontres du Père Noël et les conditions d'inscription.
-- Projections des 9 et 16 décembre: distinguer les séances dès 3 ans des films pour enfants plus grands.
-- Parkings P4 et P5 gratuits pour les visiteurs; Montlaur réservé aux abonnés résidents pendant le marché. Ne pas généraliser la gratuité à tous les parkings.
-- Préserver les conseils poussette, météo, repas bébé, accès Haute-Ville, gratuité des animations, images et crédits. Ne pas reprendre les horaires du feu d'artifice de 2025.
+Le [programme officiel 2026](https://bonifacio.fr/a-voir-a-faire/agenda/les-temps-forts/festi-di-natali-programme/) indique une ouverture quotidienne à 11 h. Les fermetures varient:
 
-## Sources de départ
-- Programme détaillé officiel: https://bonifacio.fr/a-voir-a-faire/agenda/les-temps-forts/festi-di-natali-programme/
-- Fiche événement: https://bonifacio.fr/a-voir-a-faire/agenda/tout-lagenda/marche-de-noel-festi-di-natali-bonifacio-fr-5224250/
-- Réservation blind test: https://reservation.bonifacio.fr/buzzez-au-blind-test-de-noel-a-festi-di-natali.html
-- Stationnement général: https://bonifacio.fr/a-voir-a-faire/services-sur-place/les-parkings-de-bonifacio-bonifacio-fr-4276831/
+- 9, 11, 12, 18 et 19 décembre: minuit.
+- 10, 13, 14, 16 et 17 décembre: 21 h.
+- 15 décembre: 22 h 30.
+- 20 décembre: 20 h.
 
-## Affiliation
-Conserver les pistes hébergement existantes pour les familles venant de loin; vérifier les ouvertures en décembre avant de recommander un établissement précis. Ne pas inventer de billet payant pour les animations gratuites.
+Un feu d'artifice est annoncé pour l'ouverture; vérifiez son horaire auprès de l'organisateur.
 
-## Continuations internes
-Conserver la destination Bonifacio et utiliser le guide existant « Bonifacio en famille: où dormir selon votre programme » pour approfondir le choix du quartier, sans dupliquer ce guide.
+## Quel week-end choisir avec les enfants?
+
+Les 12, 13, 19 et 20 décembre, le chalet du Père Noël accueille les enfants de 14 h à 18 h dans la Cour Carrée, près du sapin de huit mètres. Les promenades à poney sont annoncées de 12 h à 17 h, place Bir-Hakeim. Les ateliers pour enfants de 3 à 12 ans se déroulent à l'Espace Saint-Jacques, généralement de 13 h 30 à 18 h.
+
+**Les 12 et 13 décembre:** choisissez l'école des lutins ou le cirque, de 13 h 30 à 18 h. La voltige aérienne est accessible dès 8 ans.
+
+**Les 19 et 20 décembre:** jeux gonflables, maquillage et photos de 13 h 30 à 18 h. Le gonflable de la place Bir-Hakeim accueille les 2 à 12 ans; la luge à rouleaux est accessible dès 3 ans.
+
+Le dimanche 20, les ateliers de préparation du défilé se terminent à 17 h. La parade participative commence à 17 h 30. Vérifiez sur place les capacités et modalités d'accès aux ateliers: une place n'est pas garantie.
+
+Avec un bébé, privilégiez une promenade en journée ou en début de soirée. Avec des enfants plus grands, les ateliers et concerts permettent de prolonger la visite.
+
+## Deux mercredis au cinéma et une soirée pour les plus grands
+
+À l'Espace Saint-Jacques, les séances gratuites du 9 décembre proposent à 16 h Chien Bleu (30 min, dès 3 ans), puis à 17 h Le Corset (1 h 30, dès 8 ans). Le 16 décembre, Le Noël d'Ernest et Célestine est annoncé à 16 h (1 h 10, dès 3 ans), puis Billie à la croisée des mondes à 17 h 30 (1 h 50, dès 7 ans).
+
+Pour les adolescents et les parents, le blind test du mardi 15 décembre propose quatre sessions d'une heure à partir de 18 h. Une [inscription gratuite par équipe](https://reservation.bonifacio.fr/buzzez-au-blind-test-de-noel-a-festi-di-natali.html) est recommandée, avec six joueurs maximum et un seul inscrit pour le groupe.
+
+## Où stationner pour accéder au marché?
+
+Le marché est en Haute-Ville, et non sur le port. Pendant les festivités, privilégiez les parkings gratuits P4 (face à la mairie) et P5 (cimetière marin). Montlaur est réservé aux abonnés résidents. Le stationnement sur le trottoir de la rue des Moulins et près des conteneurs enterrés de la Halle de l'Arsenal est interdit.
+
+Consultez les [informations générales de stationnement](https://bonifacio.fr/a-voir-a-faire/services-sur-place/les-parkings-de-bonifacio-bonifacio-fr-4276831/) pour les autres parkings, notamment P3 en Haute-Ville et P1 et P2 vers le port. Ne présumez pas de leur gratuité ni du fonctionnement d'une navette saisonnière.
+
+La montée depuis la Marine, les pavés et les différences de niveau peuvent fatiguer les petits. Un porte-bébé peut être préférable à une poussette. L'organisateur prévoit un accueil des personnes à mobilité réduite, sans garantir un parcours intégralement accessible.
+
+## Repas, météo et budget
+
+Les dépenses concernent principalement les achats et la restauration. Les stands gourmands ne garantissent ni menu pour bébé ni possibilité de réchauffer un petit pot ou un biberon. Emportez le nécessaire et renseignez-vous sur les toilettes et espaces de change.
+
+Prévoyez des vêtements chauds: le marché est en plein air et le vent peut être marqué sur les hauteurs. En cas de pluie ou de vent fort, gardez la possibilité d'écourter la sortie.
+
+Pour confirmer les conditions d'accès ou les changements de programme, contactez l'[office de tourisme](https://bonifacio.fr/office-de-tourisme-bonifacio/) au 04 95 73 11 88, bureau de la citadelle, 2 rue Fred-Scamaroni.
+
+## Rester une nuit à Bonifacio
+
+Si vous venez de loin, dormir sur place évite de reprendre la route après les illuminations. Comparez les [hôtels sur Booking.com](https://www.booking.com/city/fr/bonifacio.fr.html) ou les [locations avec cuisine sur Abritel](https://www.abritel.fr/d/17941/bonifacio). Vérifiez les ouvertures hivernales, les disponibilités à vos dates, les couchages et le stationnement avant de réserver.
+
+Notre guide [où dormir à Bonifacio en famille](/articles/voyages/bonifacio-en-famille-ou-dormir-selon-votre-programme/) aide à choisir entre la citadelle et les hébergements plus éloignés. Retrouvez également les autres idées de visites dans notre [destination Bonifacio](https://www.fam-space.fr/destinations/corse/corse-du-sud/bonifacio/).
 
 ## Article source exact à préserver et améliorer
 
