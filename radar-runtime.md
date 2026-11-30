@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -51,1000 +50,316 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Noël 2026 à Rochefort-en-Terre avec des enfants: village et illuminations"
+subtitle: Une promenade libre ou une visite guidée dès 8 ans pour découvrir le village avant la nuit
+summary: Du 27 novembre 2026 au 3 janvier 2027, découvrez Rochefort-en-Terre en famille, entre patrimoine et illuminations, avec les repères pour préparer la sortie.
+slug: noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations
+status: published
+publishedAt: 2026-10-22T00:03:36+02:00
+updatedAt: 2026-11-15T12:33:21.691Z
+eventEndsAt: 2027-01-03
+category: evenements
+readingTime: 6
+publicationOrigin: region
+location:
+  city: Rochefort-en-Terre
+  department: Morbihan
+  region: Bretagne
+topic:
+  key: evenements|rochefort-en-terre|noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations|2026
+  keywords:
+    - Noël 2026 Rochefort-en-Terre
+    - illuminations Rochefort-en-Terre en famille
+    - Rochefort-en-Terre avec des enfants
+image:
+  src: /images/articles/2026/10/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations.webp
+  alt: Façades et ruelles de Rochefort-en-Terre décorées d’illuminations de Noël en décembre 2014, et non lors de l’édition 2026.
+sources:
+  - title: Illuminations de Noël à Rochefort-en-Terre
+    url: https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/illuminations-noel-rochefort-en-terre/
+  - title: FAQ officielle des illuminations
+    url: https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/faq-illuminations/
+  - title: Accès et stationnement pendant les illuminations
+    url: https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/acces-et-stationnement-noel-a-rochefort-en-terre/
+  - title: Parcours Patrimoine de Rochefort-en-Terre
+    url: https://www.rochefortenterre-tourisme.bzh/parcours-patrimoine/
+  - title: Place du Puits
+    url: https://www.rochefortenterre-tourisme.bzh/parcours-patrimoine/place-du-puits/
+  - title: Église Notre-Dame de la Tronchaye
+    url: https://www.rochefortenterre-tourisme.bzh/parcours-patrimoine/eglise-notre-dame-de-la-tronchaye/
+  - title: Parc du château de Rochefort-en-Terre
+    url: https://www.rochefortenterre-tourisme.bzh/sorganiser/activites-et-loisirs/parc-du-chateau-de-rochefort-en-terre-rochefort-en-terre-fr-3586693/
+  - title: Visite guidée Magie de Noël, programme et tarifs 2026
+    url: https://www.rochefortenterre-tourisme.bzh/explorer/voyager-dans-le-temps/visites-guidees/magie-de-noel-rochefort-en-terre/
+  - title: Plan officiel du village et de son patrimoine
+    url: https://www.rochefortenterre-tourisme.bzh/app/uploads/rochefort-en-terre/2025/11/Plan_patrimoine_Rochefort-en-Terre.pdf
+  - title: Domaine du Moulin Neuf, informations du gestionnaire Terres de France
+    url: https://www.terresdefrance.com/etablissement/domaine-du-moulin-neuf-morbihan-56/
+affiliate:
+  enabled: true
+  type: travel
+  destination: Rochefort-en-Terre
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/evenements/(2026)/(10)/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/index.md
+  targetSha: 2bd206dc3c4665538f1afb53df7a73237b399f3a
+  targetUrl: /articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/
+  decision: Choisir entre les illuminations libres, les animations au château et un véritable marché de Noël voisin, en tenant compte des dates, de l'âge des enfants et de l'accessibilité.
+  affiliationPotential: Conserver l'hébergement Domaine du Moulin Neuf proposé via Booking.com, en revérifiant sa capacité et son ouverture aux dates du séjour; aucune billetterie partenaire précise confirmée pour les illuminations.
+  gsc:
+    retrievedAt: 2026-11-30T06:32:01.254Z
+    dataThrough: 2026-11-28
+    signal: uncertain
+    basis: "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
+    peakStart: 2026-11-01
+    peakEnd: 2026-11-07
+    recentStart: 2026-11-22
+    recentEnd: 2026-11-28
+    peakImpressions: 290
+    recentImpressions: 22
+    commonQueries: 0
+    positionDelta: null
+    impressionRatio: 0.018
+    focusQueries:
+      - rochefort en terre noel 2026
+      - marché de noel rochefort en terre 2026
+      - rochefort en terre marche de noel 2026
+      - noel rochefort en terre 2026
+      - rochefort en terre noel
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+
+Actualiser le guide Noël 2026 à Rochefort-en-Terre en répondant explicitement à la question « Y a-t-il un marché de Noël ? », en ajoutant les animations au château désormais datées et en corrigeant l'information sur le prêt de fauteuils roulants. Ne pas créer un doublon de l'article existant.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+
+Le snapshot affiche 290 impressions du 1er au 7 novembre et 22 du 22 au 28 novembre, avec signal `uncertain`: aucune cause SEO ni perte de classement ne peut être déduite. La lacune éditoriale est **indépendante et vérifiée**. L'article ne répond pas à l'intention « marché de Noël », répandue dans les requêtes visibles; l'office de tourisme précise pourtant qu'il n'y a pas de grand marché traditionnel. L'article affirme aussi que le carrousel est encore « en attente de confirmation », alors qu'un programme daté de décembre 2026 est publié; de même, les modalités de prêt de fauteuils sont désormais précisées sur la page d'accès.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+
+Permettre à une famille de décider si elle vient pour **les illuminations**, les **animations gratuites à l'entrée du parc du château** ou pour faire des achats dans les boutiques, et de choisir les jours compatibles avec son programme et ses contraintes de mobilité; ne pas lui faire espérer un grand marché de chalets qui n'existe pas.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+
+- **Marché ou commerces ?** La FAQ officielle précise qu'il ne s'agit **pas d'un marché de Noël traditionnel**: seulement quelques chalets place des Halles, dont un associatif, et **environ 60 boutiques et ateliers d'artistes** ouverts durant les illuminations. Expliquer cela sans qualifier tous les chalets de gratuits ni promettre une ouverture quotidienne de chaque commerce. En alternative pour une vraie ambiance de marché, mentionner brièvement le **marché de Noël de Questembert les 5 et 6 décembre 2026**, sans développer une seconde destination.
+- **Noël au château 2026**: l'agenda de l'office de tourisme confirme la **crèche**, le **carrousel dès le 27 novembre**, et une petite restauration organisés par Rochefort-en-Fête, avec présence annoncée **les 5-6, 12-13, 18-21 et 26-29 décembre**, **de 16 h à 21 h**. La fiche de l'événement indique « Gratuit » pour l'accès; **ne pas en déduire que les tours de carrousel ou les consommations sont gratuits**, leurs tarifs propres n'étant pas établis. Rectifier la mention périmée « carrousel en attente de confirmation » tout en gardant la présence du Père Noël comme non confirmée pour 2026.
+- **Mobilité réduite**: la page officielle d'accès indique des **prêts gratuits de fauteuils** au poste de secours de l'**école Sylvain-Pradeau**, près du parking PMR, sans réservation des places. Les **horaires du poste (annoncés de 16 h 30 à 20 h 30)** restent « en attente de confirmation »; inviter à joindre l'office au **02 97 26 56 00**. Conserver les précautions sur les pavés, les marches, la poussette et le Moulin Neuf.
+- Conserver sans dégradation: **illuminations du 27 novembre au 3 janvier, allumage vers 17 h 30-17 h 45 et extinction à 22 h 30/23 h**, les conseils d'arrivée avant 15 h, la piétonnisation et les parkings, la promenade patrimoniale, la visite guidée **dès 8 ans** avec ses tarifs (10 €/adulte, 6 €/8-16 ans) et conditions de réservation, les services bébé, les trois images de corps et tous les crédits/licences, le lien interne Vannes et l'hébergement Booking.com. L'événement reste clos au **3 janvier 2027**.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+
+- https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/faq-illuminations/ (différence marché/boutiques, Père Noël, accessibilité et dates)
+- https://www.rochefortenterre-tourisme.bzh/sortir/agenda/noel-au-chateau-rochefort-en-terre-fr-6918372/ (carrousel, crèche, restauration et jours de décembre)
+- https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/acces-et-stationnement-noel-a-rochefort-en-terre/ (prêt de fauteuils, horaires sous réserve, piétonnisation)
+- https://www.rochefortenterre-tourisme.bzh/sortir/agenda/marche-de-noel-complet-exposants-questembert-fr-3904033/ (marché voisin des 5-6 décembre)
+- https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/illuminations-noel-rochefort-en-terre/ (dates et illuminations)
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+
+**Conserver** le Domaine du Moulin Neuf sur Booking.com déjà présent en bas d'article, sous réserve de disponibilité et de dates d'ouverture vérifiées; aucune vente de billets partenaires à forcer pour une promenade libre. Ne pas utiliser Booking.com comme source des faits éditoriaux.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+- Une mention brève du vrai marché à Questembert suffit; ne pas redévelopper les activités de cette ville et ne pas créer un article doublon consacré aux mêmes illuminations.
+- Garder le lien existant vers le goûter breton à Vannes seulement s'il conserve une utilité réelle pour une famille prolongeant son séjour.
 
-## Catégories éditoriales autorisées
+## Article source exact à préserver et améliorer
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+Chemin: src/routes/articles/evenements/(2026)/(10)/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/index.md
 
-## Snapshot GSC préparé
+---
+title: "Noël 2026 à Rochefort-en-Terre avec des enfants: village et illuminations"
+subtitle: Une promenade libre ou une visite guidée dès 8 ans pour découvrir le village avant la nuit
+summary: Du 27 novembre 2026 au 3 janvier 2027, découvrez Rochefort-en-Terre en famille, entre patrimoine et illuminations, avec les repères pour préparer la sortie.
+slug: noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations
+status: published
+publishedAt: 2026-10-22T00:03:36+02:00
+updatedAt: 2026-11-15T12:33:21.691Z
+eventEndsAt: 2027-01-03
+category: evenements
+readingTime: 6
+publicationOrigin: region
+location:
+  city: Rochefort-en-Terre
+  department: Morbihan
+  region: Bretagne
+topic:
+  key: evenements|rochefort-en-terre|noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations|2026
+  keywords:
+    - Noël 2026 Rochefort-en-Terre
+    - illuminations Rochefort-en-Terre en famille
+    - Rochefort-en-Terre avec des enfants
+image:
+  src: /images/articles/2026/10/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations.webp
+  alt: Façades et ruelles de Rochefort-en-Terre décorées d’illuminations de Noël en décembre 2014, et non lors de l’édition 2026.
+sources:
+  - title: Illuminations de Noël à Rochefort-en-Terre
+    url: https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/illuminations-noel-rochefort-en-terre/
+  - title: FAQ officielle des illuminations
+    url: https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/faq-illuminations/
+  - title: Accès et stationnement pendant les illuminations
+    url: https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/acces-et-stationnement-noel-a-rochefort-en-terre/
+  - title: Parcours Patrimoine de Rochefort-en-Terre
+    url: https://www.rochefortenterre-tourisme.bzh/parcours-patrimoine/
+  - title: Place du Puits
+    url: https://www.rochefortenterre-tourisme.bzh/parcours-patrimoine/place-du-puits/
+  - title: Église Notre-Dame de la Tronchaye
+    url: https://www.rochefortenterre-tourisme.bzh/parcours-patrimoine/eglise-notre-dame-de-la-tronchaye/
+  - title: Parc du château de Rochefort-en-Terre
+    url: https://www.rochefortenterre-tourisme.bzh/sorganiser/activites-et-loisirs/parc-du-chateau-de-rochefort-en-terre-rochefort-en-terre-fr-3586693/
+  - title: Visite guidée Magie de Noël, programme et tarifs 2026
+    url: https://www.rochefortenterre-tourisme.bzh/explorer/voyager-dans-le-temps/visites-guidees/magie-de-noel-rochefort-en-terre/
+  - title: Plan officiel du village et de son patrimoine
+    url: https://www.rochefortenterre-tourisme.bzh/app/uploads/rochefort-en-terre/2025/11/Plan_patrimoine_Rochefort-en-Terre.pdf
+  - title: Domaine du Moulin Neuf, informations du gestionnaire Terres de France
+    url: https://www.terresdefrance.com/etablissement/domaine-du-moulin-neuf-morbihan-56/
+affiliate:
+  enabled: true
+  type: travel
+  destination: Rochefort-en-Terre
+---
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-11-30T06:32:01.254Z",
-  "dataThrough": "2026-11-28",
-  "from": "2026-11-01",
-  "refresh": [
-    {
-      "url": "/articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/",
-      "title": "Transport scolaire en Ariège: gratuité liO, inscription et aide si aucun car ne dessert votre domicile",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-06T13:59:34+01:00",
-      "location": {
-        "city": "",
-        "department": "Ariège",
-        "region": "Occitanie"
-      },
-      "ageDays": 24,
-      "rapidDrop": true,
-      "peakStart": "2026-11-23",
-      "peakEnd": "2026-11-25",
-      "recentStart": "2026-11-26",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 32,
-      "recentImpressions": 7,
-      "score": 75,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.25,
-      "focusQueries": [
-        "lio ariege",
-        "transport scolaire",
-        "transport scolaire foix"
-      ]
-    },
-    {
-      "url": "/articles/activites/grottes-de-sare-en-famille-visite-tarifs-et-conseils-pratiques/",
-      "title": "Grottes de Sare en famille: visite, tarifs et conseils pratiques",
-      "category": "activites",
-      "publishedAt": "2026-11-03T13:02:45+01:00",
-      "location": {
-        "city": "Sare",
-        "department": "Pyrénées-Atlantiques",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 27,
-      "rapidDrop": true,
-      "peakStart": "2026-11-08",
-      "peakEnd": "2026-11-10",
-      "recentStart": "2026-11-26",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 23,
-      "recentImpressions": 0,
-      "score": 69,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "les grottes de sare",
-        "avis sur grottes de sare",
-        "billets pour grottes de sare",
-        "visite tarif grotte de sare"
-      ]
-    },
-    {
-      "url": "/articles/sorties/sentier-des-salines-de-montjoly-en-famille-mangrove-oiseaux-et-plage/",
-      "title": "Sentier des Salines de Montjoly en famille: mangrove, oiseaux et plage",
-      "category": "sorties",
-      "publishedAt": "2026-11-10T01:58:44+01:00",
-      "location": {
-        "city": "Rémire-Montjoly",
-        "department": "Guyane",
-        "region": "Guyane"
-      },
-      "ageDays": 20,
-      "rapidDrop": true,
-      "peakStart": "2026-11-21",
-      "peakEnd": "2026-11-23",
-      "recentStart": "2026-11-26",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 21,
-      "recentImpressions": 5,
-      "score": 48,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "salines de montjoly",
-        "sortie famille"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/",
-      "title": "Noël 2026 à Toulon en famille: marché, patinoire et horaires",
-      "category": "evenements",
-      "publishedAt": "2026-10-31T10:28:17.323Z",
-      "location": {
-        "city": "Toulon",
-        "department": "Var",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-11-01",
-      "peakEnd": "2026-11-03",
-      "recentStart": "2026-11-26",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 47,
-      "recentImpressions": 9,
-      "score": 149,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 47 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 1,
-      "focusQueries": [
-        "marche noel toulon 2026",
-        "activités en famille"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/",
-      "title": "Noël 2026 à Rochefort-en-Terre avec des enfants: village et illuminations",
-      "category": "evenements",
-      "publishedAt": "2026-10-22T00:03:36+02:00",
-      "location": {
-        "city": "Rochefort-en-Terre",
-        "department": "Morbihan",
-        "region": "Bretagne"
-      },
-      "ageDays": 39,
-      "rapidDrop": false,
-      "peakStart": "2026-11-01",
-      "peakEnd": "2026-11-07",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 290,
-      "recentImpressions": 22,
-      "score": 268,
-      "signal": "uncertain",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.018,
-      "focusQueries": [
-        "rochefort en terre noel 2026",
-        "marché de noel rochefort en terre 2026",
-        "rochefort en terre marche de noel 2026",
-        "noel rochefort en terre 2026",
-        "rochefort en terre noel"
-      ]
-    },
-    {
-      "url": "/articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/",
-      "title": "Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès",
-      "category": "evenements",
-      "publishedAt": "2026-10-28T18:37:08.909Z",
-      "location": {
-        "city": "Saint-Étienne",
-        "department": "Loire",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 33,
-      "rapidDrop": false,
-      "peakStart": "2026-11-15",
-      "peakEnd": "2026-11-21",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 77,
-      "recentImpressions": 49,
-      "score": 63,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "marché de Noël Saint-Étienne 2026",
-        "marché de Noël Saint-Étienne horaires",
-        "Noël à Sainté avec enfants"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/",
-      "title": "Parc floral d’Orléans gratuit en hiver: horaires et sortie avec les enfants",
-      "category": "bons-plans",
-      "publishedAt": "2026-10-26T22:02:51+01:00",
-      "location": {
-        "city": "Orléans",
-        "department": "Loiret",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 35,
-      "rapidDrop": false,
-      "peakStart": "2026-11-01",
-      "peakEnd": "2026-11-07",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 65,
-      "recentImpressions": 10,
-      "score": 55,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Parc floral Orléans gratuit hiver 2026 2027",
-        "Parc floral de La Source enfants",
-        "sortie gratuite famille Loiret"
-      ]
-    },
-    {
-      "url": "/articles/evenements/festi-di-natali-2026-a-bonifacio-le-marche-de-noel-en-famille/",
-      "title": "Festi di Natali 2026 à Bonifacio: le marché de Noël en famille",
-      "category": "evenements",
-      "publishedAt": "2026-11-07T01:59:12+01:00",
-      "location": {
-        "city": "Bonifacio",
-        "department": "Corse-du-Sud",
-        "region": "Corse"
-      },
-      "ageDays": 23,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 141,
-      "recentImpressions": 86,
-      "score": 55,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Festi di Natali Bonifacio 2026",
-        "marché de Noël Bonifacio famille",
-        "Noël Corse-du-Sud enfants"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
-      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
-      "category": "cuisine",
-      "publishedAt": "2026-11-09T02:03:08+01:00",
-      "location": {
-        "city": "Sarlat-la-Canéda",
-        "department": "Dordogne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 21,
-      "rapidDrop": false,
-      "peakStart": "2026-11-10",
-      "peakEnd": "2026-11-16",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 127,
-      "recentImpressions": 79,
-      "score": 48,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Fête de la Truffe Sarlat 2027",
-        "Sarlat en famille janvier",
-        "truffe noire du Périgord"
-      ]
-    },
-    {
-      "url": "/articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/",
-      "title": "Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations",
-      "category": "evenements",
-      "publishedAt": "2026-10-20T00:30:38.892Z",
-      "location": {
-        "city": "Reims",
-        "department": "Marne",
-        "region": "Grand Est"
-      },
-      "ageDays": 41,
-      "rapidDrop": false,
-      "peakStart": "2026-11-13",
-      "peakEnd": "2026-11-19",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 153,
-      "recentImpressions": 105,
-      "score": 48,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "marché de Noël Reims 2026 famille",
-        "marché de Noël Reims enfants horaires",
-        "marché de Noël Reims grande roue"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/maison-des-parents-aux-pennes-mirabeau-ateliers-gratuits-et-accueil-des-familles/",
-      "title": "Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles",
-      "category": "parentalite",
-      "publishedAt": "2026-10-16T14:09:03+02:00",
-      "location": {
-        "city": "Les Pennes-Mirabeau",
-        "department": "Bouches-du-Rhône",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 45,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 47,
-      "recentImpressions": 34,
-      "score": 48,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Maison des Parents Les Pennes-Mirabeau",
-        "Maison Câlins accueil enfants parents",
-        "ateliers parentalité gratuits Bouches-du-Rhône"
-      ]
-    },
-    {
-      "url": "/articles/sorties/zoo-de-la-fleche-en-famille-tarifs-2026-duree-et-conseils-de-visite/",
-      "title": "Zoo de La Flèche en famille: tarifs 2026, durée et conseils de visite",
-      "category": "sorties",
-      "publishedAt": "2026-08-23T08:58:55+02:00",
-      "location": {
-        "city": "La Flèche",
-        "department": "Sarthe",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 99,
-      "rapidDrop": false,
-      "peakStart": "2026-11-15",
-      "peakEnd": "2026-11-21",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 226,
-      "recentImpressions": 182,
-      "score": 44,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Zoo de La Flèche famille",
-        "Zoo de La Flèche tarifs 2026"
-      ]
-    },
-    {
-      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
-      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
-      "category": "maison",
-      "publishedAt": "2026-09-10T02:02:32+02:00",
-      "location": {
-        "city": "Caen",
-        "department": "Calvados",
-        "region": "Normandie"
-      },
-      "ageDays": 81,
-      "rapidDrop": false,
-      "peakStart": "2026-11-15",
-      "peakEnd": "2026-11-21",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 186,
-      "recentImpressions": 144,
-      "score": 42,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "déchèterie Caen la mer",
-        "QR code déchèterie Caen"
-      ]
-    },
-    {
-      "url": "/articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/",
-      "title": "SnowWorld Amnéville en famille: luge, bouées ou ski ?",
-      "category": "activites",
-      "publishedAt": "2026-11-01T00:58:13+01:00",
-      "location": {
-        "city": "Amnéville",
-        "department": "Moselle",
-        "region": "Grand Est"
-      },
-      "ageDays": 29,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 72,
-      "recentImpressions": 67,
-      "score": 40,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "SnowWorld Amnéville en famille",
-        "luge Amnéville",
-        "tubing Amnéville",
-        "ski indoor Moselle"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/",
-      "title": "Noël 2026 à Quimper en famille: village, concert et animations gratuites",
-      "category": "evenements",
-      "publishedAt": "2026-11-01T18:35:45.768Z",
-      "location": {
-        "city": "Quimper",
-        "department": "Finistère",
-        "region": "Bretagne"
-      },
-      "ageDays": 29,
-      "rapidDrop": false,
-      "peakStart": "2026-11-12",
-      "peakEnd": "2026-11-18",
-      "recentStart": "2026-11-22",
-      "recentEnd": "2026-11-28",
-      "peakImpressions": 106,
-      "recentImpressions": 67,
-      "score": 39,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Noël Quimper 2026 famille",
-        "village de Noël Quimper 2026",
-        "animations gratuites Noël Quimper enfants"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/",
-      "title": "Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils",
-      "category": "evenements",
-      "recentImpressions": 1833,
-      "recentClicks": 37,
-      "recentPosition": 5.704,
-      "retention": 6.321
-    },
-    {
-      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
-      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
-      "category": "evenements",
-      "recentImpressions": 1239,
-      "recentClicks": 29,
-      "recentPosition": 6.4,
-      "retention": 2.784
-    },
-    {
-      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
-      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
-      "category": "evenements",
-      "recentImpressions": 469,
-      "recentClicks": 20,
-      "recentPosition": 7.222,
-      "retention": 1.367
-    },
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 309,
-      "recentClicks": 11,
-      "recentPosition": 3.46,
-      "retention": 0.769
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 432,
-      "recentClicks": 10,
-      "recentPosition": 7.185,
-      "retention": 0.823
-    },
-    {
-      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
-      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
-      "category": "evenements",
-      "recentImpressions": 430,
-      "recentClicks": 8,
-      "recentPosition": 7.251,
-      "retention": 1.87
-    },
-    {
-      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
-      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
-      "category": "evenements",
-      "recentImpressions": 989,
-      "recentClicks": 6,
-      "recentPosition": 8.96,
-      "retention": 1.12
-    },
-    {
-      "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
-      "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
-      "category": "evenements",
-      "recentImpressions": 195,
-      "recentClicks": 6,
-      "recentPosition": 4.759,
-      "retention": 2.955
-    },
-    {
-      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
-      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
-      "category": "maison",
-      "recentImpressions": 101,
-      "recentClicks": 6,
-      "recentPosition": 6.515,
-      "retention": 0.935
-    },
-    {
-      "url": "/articles/evenements/salon-du-livre-jeunesse-de-montreuil-2026-billet-gratuit-et-visite-en-famille/",
-      "title": "Salon du livre jeunesse de Montreuil 2026: billets gratuits, horaires et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 493,
-      "recentClicks": 5,
-      "recentPosition": 7.039,
-      "retention": 3.913
-    }
-  ],
-  "excluded": {
-    "expired": 208,
-    "cooling": 71
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+<!-- article-image-credit -->
+*Photo: [Moreau.henri](https://commons.wikimedia.org/wiki/File:128_Rochefort-en-Terre.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Catalogue ciblé (doublons et publications récentes)
+À Rochefort-en-Terre, dans le Morbihan, les maisons anciennes et les ruelles pavées deviennent le décor d’une promenade de Noël. Du **27 novembre 2026 au 3 janvier 2027 inclus**, les [illuminations annoncées par l’office de tourisme](https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/illuminations-noel-rochefort-en-terre/) éclairent le village chaque soir. Avec des enfants, arriver de jour permet de découvrir les façades et les places, puis de les retrouver transformées à la nuit tombée.
 
-### Articles comparables et publications récentes
+**L’accès est libre et gratuit.** Selon la [FAQ officielle](https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/faq-illuminations/), l’allumage intervient vers **17h30 à 17h45**, en fonction de la luminosité. Les lumières s’éteignent à 23h les vendredis et samedis, à 22h30 les autres jours.
 
-- /articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/ | Transport scolaire en Ariège: gratuité liO, inscription et aide si aucun car ne dessert votre domicile | vie-pratique | Ariège, Occitanie
-- /articles/vie-pratique/transport-scolaire-en-aveyron-que-faire-apres-la-date-limite-d-inscription/ | Transport scolaire en Aveyron: que faire après la date limite d'inscription ? | vie-pratique | Rodez, Aveyron, Occitanie
-- /articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/ | Prendre le car liO dans le Tarn avec des enfants: tarifs, billets et réflexes utiles | vie-pratique | Albi, Tarn, Occitanie
-- /articles/vie-pratique/transport-scolaire-dans-l-eure-nomad-epn-ou-semo-quel-reseau-choisir/ | Transport scolaire dans l'Eure: NOMAD, EPN ou SEMO, quel réseau choisir ? | vie-pratique | Eure, Normandie
-- /articles/activites/grottes-de-sare-en-famille-visite-tarifs-et-conseils-pratiques/ | Grottes de Sare en famille: visite, tarifs et conseils pratiques | activites | Sare, Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/sorties/grottes-d-isturitz-et-d-oxocelhaya-avec-des-enfants-les-contraintes-a-connaitre-avant-la-visite/ | Grottes d'Isturitz et d'Oxocelhaya avec des enfants: les contraintes à connaître avant la visite | sorties | Saint-Martin-d'Arberoue, Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/activites/grottes-de-thouzon-avec-des-enfants-preparer-la-visite-sous-terre/ | Grottes de Thouzon avec des enfants: préparer la visite sous terre | activites | Le Thor, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/activites/grottes-de-saulges-en-famille-margot-ou-rochefort-selon-l-age/ | Grottes de Saulges en famille: découvrir Margot, Rochefort et le musée | activites | Thorigné-en-Charnie, Mayenne, Pays de la Loire
-- /articles/sorties/sentier-des-salines-de-montjoly-en-famille-mangrove-oiseaux-et-plage/ | Sentier des Salines de Montjoly en famille: mangrove, oiseaux et plage | sorties | Rémire-Montjoly, Guyane, Guyane
-- /articles/activites/vakans-o-peyi-remire-montjoly-2026/ | Vakans o péyi à Rémire-Montjoly: un accueil de loisirs pour les 3 à 12 ans | activites | Rémire-Montjoly, Guyane, Guyane
-- /articles/activites/bouge-tes-vacances-remire-montjoly-2026/ | Bouge tes vacances 2026 à Rémire-Montjoly: le programme multisports pour les 6 à 13 ans | activites | Rémire-Montjoly, Guyane, Guyane
-- /articles/sorties/le-sourou-a-roura-en-famille-une-journee-entre-pirogue-kayak-et-foret/ | Le Sourou à Roura en famille: une journée entre pirogue, kayak et forêt | sorties | Roura, Guyane, Guyane
-- /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | Noël 2026 à Toulon en famille: marché, patinoire et horaires | evenements | Toulon, Var, Provence-Alpes-Côte d’Azur
-- /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
-- /articles/vie-pratique/gare-de-toulon-avec-des-enfants-bagages-parking-et-correspondances/ | Gare de Toulon avec des enfants: bagages, parking et correspondances | vie-pratique | Toulon, Var, Provence-Alpes-Côte d’Azur
-- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/ | Noël 2026 à Rochefort-en-Terre avec des enfants: village et illuminations | evenements | Rochefort-en-Terre, Morbihan, Bretagne
+## Venir assez tôt pour profiter du village
+
+<!-- article-image-body:01 -->
+
+![Place du Puits à Rochefort-en-Terre photographiée en journée en juillet 2016, hors période des illuminations de Noël.](/images/articles/2026/10/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations-body-01.webp)
+
+*Photo: [Saga70](https://commons.wikimedia.org/wiki/File:Rochefort_en_terre.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Privilégiez un jour du lundi au jeudi, hors vacances scolaires, pour une promenade moins fréquentée. Les week-ends et les vacances attirent davantage de visiteurs. L’office conseille d’arriver **avant 15h** pour faciliter l’accès et le stationnement, sur sa [page pratique consacrée aux déplacements](https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/acces-et-stationnement-noel-a-rochefort-en-terre/).
+
+Avec les petits, cela laisse un long après-midi avant l’allumage: prévoyez quelques étapes et un goûter assis, plutôt qu’une marche continue.
+
+Le [Parcours Patrimoine](https://www.rochefortenterre-tourisme.bzh/parcours-patrimoine/) peut servir de fil conducteur. Ses quatorze étapes mêlent cartes postales anciennes et récits, avec des témoignages d’habitants à écouter par QR code. Vous pouvez simplement en retenir deux ou trois.
+
+## En promenade libre: des détails à chercher et une légende à raconter
+
+<!-- article-image-body:02 -->
+
+![Église Notre-Dame de la Tronchaye à Rochefort-en-Terre, photographiée en mai 2013.](/images/articles/2026/10/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations-body-02.webp)
+
+*Photo: [Hadonos](https://commons.wikimedia.org/wiki/File:Rochefort-en-Terre_-_%C3%89glise_ND_01.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Commencez par la **place du Puits**. Les [maisons qui l’entourent](https://www.rochefortenterre-tourisme.bzh/parcours-patrimoine/place-du-puits/) datent pour la plupart du XVe au XVIIe siècle. Au ras du sol, cherchez leurs larges soupiraux, les ouvertures des caves en façade. Un petit jeu d’observation donne aux enfants une raison de regarder ces maisons autrement.
+
+Si les jambes suivent, poursuivez vers **l’église Notre-Dame de la Tronchaye**, en contrebas du centre. Selon la légende rapportée dans la [présentation officielle de l’église](https://www.rochefortenterre-tourisme.bzh/parcours-patrimoine/eglise-notre-dame-de-la-tronchaye/), une bergère aurait découvert une statue de la Vierge dans un tronc d’arbre. L’histoire peut se raconter en quelques phrases, même si vous restez à l’extérieur.
+
+Pour prolonger la découverte de jour, le **parc du château** conserve des remparts et un châtelet, l’ouvrage qui protégeait l’entrée de la forteresse médiévale. Proposez aux enfants de repérer ces vestiges autour du bâtiment plus récent. Le [parc est gratuit, avec une ouverture annoncée toute l’année de 10h à 18h30](https://www.rochefortenterre-tourisme.bzh/sorganiser/activites-et-loisirs/parc-du-chateau-de-rochefort-en-terre-rochefort-en-terre-fr-3586693/). L’intérieur du château ne se visite pas.
+
+Après le goûter, revenez vers les façades repérées l’après-midi pour les découvrir illuminées. Laissez les enfants choisir ce qu’ils veulent revoir et gardez une marge d’énergie pour rejoindre la voiture.
+
+## Dès 8 ans: les histoires d’une guide jusqu’aux illuminations
+
+La **visite guidée « Magie de Noël »** constitue une autre façon d’occuper l’après-midi. Son contenu est adapté à partir de 8 ans. Une guide locale raconte les lieux et les personnages du village, photographies anciennes à l’appui, pendant **1h30 sur environ 2 km**. Le départ à 16h conduit jusqu’à l’heure de l’allumage.
+
+Les **tarifs 2026** sont de **10 € par adulte et 6 € pour les enfants de 8 à 16 ans**. Les places sont limitées, la réservation est fortement conseillée et la visite dépend d’un nombre minimum de participants. Les séances n’ont pas lieu tous les jours: consultez le [programme détaillé de la visite et réservez votre date](https://www.rochefortenterre-tourisme.bzh/explorer/voyager-dans-le-temps/visites-guidees/magie-de-noel-rochefort-en-terre/). Présentez-vous au moins cinq minutes avant le départ à l’office de tourisme, au 3 place des Halles, pour récupérer votre badge.
+
+Cette formule convient aux enfants prêts à marcher et à écouter pendant toute la visite. Prévoyez le goûter avant le rendez-vous et évitez de le faire précéder d’un parcours trop long.
+
+## Poussette et stationnement: anticiper les derniers mètres
+
+<!-- article-image-body:03 -->
+
+![Escalier en pierre dans le village de Rochefort-en-Terre, photographié en mai 2013, illustrant une difficulté possible pour les poussettes.](/images/articles/2026/10/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations-body-03.webp)
+
+*Photo: [Hadonos](https://commons.wikimedia.org/wiki/File:Rochefort-en-Terre_-_escaliers_1.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+Les poussettes sont autorisées, mais les pavés, la foule et les escaliers compliquent certains passages. L’office conseille le porte-bébé pour les tout-petits dans sa [FAQ sur l’accessibilité](https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/faq-illuminations/). Le [plan officiel du village](https://www.rochefortenterre-tourisme.bzh/app/uploads/rochefort-en-terre/2025/11/Plan_patrimoine_Rochefort-en-Terre.pdf) permet de repérer les escaliers et les toilettes avant de choisir vos étapes.
+
+Des parkings payants se trouvent aux entrées du bourg, notamment aux Grées et place Saint-Michel, ainsi que dans les rues Graslin et Saint-Roch. L’office de tourisme met désormais à disposition les **tarifs des parkings et le plan de circulation 2026** sur sa [page officielle d’accès et de stationnement](https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/acces-et-stationnement-noel-a-rochefort-en-terre/): vérifiez le coût correspondant à votre durée de visite avant de partir.
+
+**Attention aux horaires de piétonnisation:** le vendredi, le village devient piéton de **16h à 21h**; les samedis, dimanches et pendant les vacances scolaires, de **14h à 21h**. Des restrictions de circulation et de stationnement s’appliquent également les week-ends dès le 27 novembre, puis chaque jour du 19 décembre au 3 janvier, selon les axes. En voiture, rejoignez un parking autorisé avant de poursuivre à pied; au retour, ne comptez pas traverser le centre avec votre véhicule pendant la fermeture. Consultez le plan 2026 pour choisir votre itinéraire et votre parking plutôt que de suivre aveuglément le GPS.
+
+Pour une personne à mobilité réduite, vérifiez avant la visite les places adaptées et les possibilités d’assistance directement auprès de l’office de tourisme au **02 97 26 56 00**. Les modalités de prêt de fauteuils mentionnées dans des informations d’éditions antérieures ne sont pas confirmées ici pour 2026.
+
+Le parking gratuit du **Moulin Neuf** se situe à environ **900 mètres, soit vingt minutes de marche du village**, selon l’office. Il se remplit rapidement. Le sentier forestier recommandé présente des pentes et un sol irrégulier, qui peut devenir boueux, glissant, voire impraticable par mauvais temps. Cette option demande donc davantage d’effort avec une poussette ou un enfant fatigué. L’office recommande d’emprunter le sentier plutôt que la route et d’emporter une lampe ainsi qu’un gilet réfléchissant pour les trajets à distance du bourg.
+
+Pour les promesses faites aux enfants, restez sur les lumières: le carrousel et la venue du Père Noël restent [en attente de confirmation pour cette édition](https://www.rochefortenterre-tourisme.bzh/explorer/la-magie-de-noel/faq-illuminations/).
+
+## Dormir à proximité pour prolonger la sortie
+
+Si vous transformez la visite en week-end, le **Domaine du Moulin Neuf**, à Malansac, propose des cottages avec cuisine près de Rochefort-en-Terre. Selon son gestionnaire Terres de France, certains logements disposent de deux chambres, avec un canapé-lit double dans le séjour pour les modèles accueillant six personnes. La cuisine permet de prévoir un repas au logement après les illuminations.
+
+Vous pouvez [consulter les cottages du Domaine du Moulin Neuf sur Booking.com](https://www.booking.com/hotel/fr/domaine-du-moulin-neuf-rochefort-en-terre.fr.html). Indiquez vos dates et l’âge des enfants pour vérifier la configuration proposée, le prix total, les suppléments éventuels et les conditions d’annulation.
+
+Le gestionnaire annonce une fermeture annuelle en janvier sans en préciser les dates sur sa page: **confirmez l’ouverture si vous visez la fin des illuminations**. La piscine extérieure est saisonnière et fermée pour ce séjour hivernal. Si vous arrivez après 18h, contactez aussi la réception à l’avance pour organiser la remise des clés. Enfin, prévoyez votre trajet après la promenade sans supposer que la proximité du domaine garantit un retour à pied facile en hiver.
+
+Si votre séjour comprend une étape à Vannes, nos repères pour [préparer un goûter breton aux Halles des Lices](https://www.fam-space.fr/articles/cuisine/gouter-breton-aux-halles-des-lices-a-vannes-quoi-acheter-et-quand-venir/) vous aideront à choisir quelques gourmandises et à venir aux bons horaires.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | Noël à Pau 2026 en famille: marchés, village et illuminations | evenements | Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès | evenements | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
-- /articles/bons-plans/pass-4-musees-a-saint-etienne-est-il-interessant-pour-une-famille/ | Pass 4 musées à Saint-Étienne: est-il intéressant pour une famille? | bons-plans | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
-- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
-- /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/ | Parc floral d’Orléans gratuit en hiver: horaires et sortie avec les enfants | bons-plans | Orléans, Loiret, Centre-Val de Loire
-- /articles/maison/composteur-gratuit-a-orleans-metropole-comment-en-profiter-en-2026/ | Composteur gratuit à Orléans Métropole: comment en profiter en 2026 | maison | Orléans, Loiret, Centre-Val de Loire
-- /articles/sorties/chasse-motifs-loire-orleans-famille-2026/ | Chasse aux motifs de Loire à Orléans: une balade gratuite pour les 6 à 12 ans | sorties | Orléans, Loiret, Centre-Val de Loire
-- /articles/activites/mobe-d-orleans-en-famille-fossiles-jeux-et-biodiversite/ | MOBE d’Orléans en famille: fossiles, jeux et biodiversité | activites | Orléans, Loiret, Centre-Val de Loire
-- /articles/evenements/festi-di-natali-2026-a-bonifacio-le-marche-de-noel-en-famille/ | Festi di Natali 2026 à Bonifacio: le marché de Noël en famille | evenements | Bonifacio, Corse-du-Sud, Corse
-- /articles/evenements/patrimoine-jeux-bonifacio-famille-2026/ | Patrimoine en Jeux à Bonifacio: deux soirées gratuites en famille en août | evenements | Bonifacio, Corse-du-Sud, Corse
-- /articles/voyages/bonifacio-en-famille-ou-dormir-selon-votre-programme/ | Bonifacio en famille: où dormir selon votre programme | voyages | Bonifacio, Corse-du-Sud, Corse
-- /articles/activites/palais-fesch-a-ajaccio-decouvrir-la-peinture-en-famille/ | Palais Fesch à Ajaccio: découvrir la peinture en famille | activites | Ajaccio, Corse-du-Sud, Corse
-- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
-- /articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations | evenements | Reims, Marne, Grand Est
-- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/ville-de-noel-d-arras-2026-en-famille-grande-roue-patinoire-et-horaires/ | Ville de Noël d’Arras 2026 en famille: horaires, attractions et budget | evenements | Arras, Pas-de-Calais, Hauts-de-France
-- /articles/evenements/marche-de-noel-de-bordeaux-2026-en-famille-dates-animations-et-acces/ | Marché de Noël de Bordeaux 2026 en famille: horaires, animations et budget | evenements | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/parentalite/maison-des-parents-aux-pennes-mirabeau-ateliers-gratuits-et-accueil-des-familles/ | Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles | parentalite | Les Pennes-Mirabeau, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/l-ilot-des-familles-a-tarbes-quels-ateliers-pour-les-parents-d-enfants-de-0-a-6-ans/ | L'îlot des Familles à Tarbes: quels ateliers pour les parents d'enfants de 0 à 6 ans? | parentalite | Tarbes, Hautes-Pyrénées, Occitanie
-- /articles/sorties/musee-calisson-aix-visite-enfants-2026/ | Musée du Calisson à Aix-en-Provence: une enquête gourmande pour les enfants en 2026 | sorties | Aix-en-Provence, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/parents-d-ados-dans-l-yonne-contacter-la-maison-des-adolescents/ | Parents d’ados dans l’Yonne: contacter la Maison des adolescents | parentalite | Yonne, Bourgogne-Franche-Comté
-- /articles/sorties/zoo-de-la-fleche-en-famille-tarifs-2026-duree-et-conseils-de-visite/ | Zoo de La Flèche en famille: tarifs 2026, durée et conseils de visite | sorties | La Flèche, Sarthe, Pays de la Loire
-- /articles/evenements/halloween-2026-au-zoo-de-la-fleche-entree-offerte-aux-enfants-deguises/ | Halloween 2026 au Zoo de La Flèche: tarifs, jeux et entrée offerte aux enfants déguisés | evenements | La Flèche, Sarthe, Pays de la Loire
-- /articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/ | Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026 | maison | Caen, Calvados, Normandie
-- /articles/maison/decheteries-mobiles-a-lyon-que-peut-on-deposer-et-quand-preferer-une-decheterie-fixe/ | Déchèteries mobiles à Lyon: que peut-on déposer et quand préférer une déchèterie fixe? | maison | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/activites/musee-soulages-a-rodez-les-activites-famille-a-reserver-pour-l-ete-2026/ | Musée Soulages à Rodez en famille: que faire en septembre 2026? | activites | Rodez, Aveyron, Occitanie
-- /articles/evenements/journees-europeennes-du-patrimoine-2026-en-famille-dates-programme-et-conseils/ | Journées européennes du patrimoine 2026 en famille: dates, programme et conseils | evenements
-- /articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/ | SnowWorld Amnéville en famille: luge, bouées ou ski ? | activites | Amnéville, Moselle, Grand Est
-- /articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/ | Luminescences 2026-2027 au zoo d'Amnéville: billets, pass annuel et horaires | evenements | Amnéville, Moselle, Grand Est
-- /articles/sorties/chateau-de-sierck-en-famille-tarifs-2026-jeux-et-conseils-de-visite/ | Château de Sierck en famille: tarifs 2026, jeux et conseils de visite | sorties | Sierck-les-Bains, Moselle, Grand Est
-- /articles/sorties/musee-cour-or-metz-ateliers-famille-ete-2026/ | Musée de La Cour d’Or à Metz en famille: prochains ateliers en septembre 2026 | sorties | Metz, Moselle, Grand Est
+- /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | Noël 2026 à Toulon en famille: marché, patinoire et horaires | evenements | Toulon, Var, Provence-Alpes-Côte d’Azur
+- /articles/activites/grottes-de-thouzon-avec-des-enfants-preparer-la-visite-sous-terre/ | Grottes de Thouzon avec des enfants: préparer la visite sous terre | activites | Le Thor, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/evenements/equita-lyon-2026-en-famille-village-enfants-billets-et-spectacles/ | Equita Lyon 2026 avec des enfants: billets, Village Enfants et spectacles | evenements | Chassieu, Rhône, Auvergne-Rhône-Alpes
 - /articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/ | Noël 2026 à Quimper en famille: village, concert et animations gratuites | evenements | Quimper, Finistère, Bretagne
-- /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | Noël 2026 à Paris La Défense en famille: marché, animations et patinoire | evenements | Puteaux, Hauts-de-Seine, Île-de-France
-- /articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/ | Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils | evenements | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/sorties/musee-de-la-bd-a-angouleme-en-famille-tarifs-horaires-et-conseils-de-visite/ | Musée de la BD à Angoulême en famille: tarifs, horaires et conseils de visite | sorties | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/voyages/ou-dormir-a-angouleme-avec-des-enfants-pour-visiter-la-ville-a-pied/ | Où dormir à Angoulême avec des enfants pour visiter la ville à pied | voyages | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/parentalite/decouvrir-la-bd-avec-ses-enfants-a-angouleme/ | Découvrir la BD avec ses enfants à Angoulême | parentalite | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille | evenements | Nevers, Nièvre, Bourgogne-Franche-Comté
-- /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
 - /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | Noël à Caen 2026 en famille: marché de Noël et visite illuminée | evenements | Caen, Calvados, Normandie
-- /articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/ | Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants | evenements | Le Mans, Sarthe, Pays de la Loire
-- /articles/voyages/le-mans-sans-voiture-avec-des-enfants-ou-dormir-et-comment-organiser-un-week-end/ | Le Mans sans voiture avec des enfants: où dormir et comment organiser un week-end | voyages | Le Mans, Sarthe, Pays de la Loire
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/activites/parc-animalier-des-angles-en-famille-quel-circuit-choisir-et-comment-preparer-la-visite/ | Parc animalier des Angles en famille: quel circuit choisir et comment préparer la visite ? | activites | Les Angles, Pyrénées-Orientales, Occitanie
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
-- /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille | evenements | Champs-sur-Marne, Seine-et-Marne, Île-de-France
-- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
-- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
-- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
-- /articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/ | Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille | evenements | Eckbolsheim, Bas-Rhin, Grand Est
-- /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | Visite Disney à Strasbourg au 5e Lieu: dates et billets de Noël 2026 | activites | Strasbourg, Bas-Rhin, Grand Est
-- /articles/vie-pratique/parking-relais-a-strasbourg-en-famille-comment-choisir-son-p-r-et-son-forfait/ | Parking-relais à Strasbourg en famille: comment choisir son P+R et son forfait | vie-pratique | Strasbourg, Bas-Rhin, Grand Est
-- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
-- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
-- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
-- /articles/evenements/salon-du-livre-jeunesse-de-montreuil-2026-billet-gratuit-et-visite-en-famille/ | Salon du livre jeunesse de Montreuil 2026: billets gratuits, horaires et visite en famille | evenements | Montreuil, Seine-Saint-Denis, Île-de-France
-- /articles/evenements/festival-marmoe-2026-a-montreuil-spectacles-et-ateliers-selon-l-age-des-enfants/ | Festival MARMOE 2026 à Montreuil: spectacles, ateliers et sorties jusqu'au 29 novembre | evenements | Montreuil, Seine-Saint-Denis, Île-de-France
-- /articles/evenements/festival-du-livre-de-colmar-2026-en-famille-dates-ateliers-et-acces/ | Festival du Livre de Colmar 2026 en famille: dates, horaires et animations jeunesse | evenements | Colmar, Haut-Rhin, Grand Est
-- /articles/evenements/foire-du-livre-de-brive-2026-en-famille-quel-jour-venir-avec-les-enfants/ | Foire du livre de Brive 2026 en famille: dates, auteurs jeunesse et conseils de visite | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
-- /articles/vie-pratique/gare-de-perpignan-en-famille-correspondances-bagages-et-trajets-tardifs/ | Gare de Perpignan en famille: correspondances, bagages et trajets tardifs | vie-pratique | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/evenements/noel-a-chambord-2026-avec-des-enfants-quand-venir-et-que-prevoir/ | Noël à Chambord 2026 avec des enfants: quand venir et que prévoir | evenements | Chambord, Loir-et-Cher, Centre-Val de Loire
+- /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/ | Noël 2026 à Rochefort-en-Terre avec des enfants: village et illuminations | evenements | Rochefort-en-Terre, Morbihan, Bretagne
+- /articles/activites/nuits-de-branfere-2026-preparer-une-sortie-en-famille-dans-le-morbihan/ | Nuits de Branféré 2026: préparer une sortie en famille dans le Morbihan | activites | Le Guerno, Morbihan, Bretagne
+- /articles/evenements/semaine-du-golfe-2027-en-famille-ou-voir-les-bateaux/ | Semaine du Golfe 2027 en famille: où voir les bateaux ? | evenements | Morbihan, Bretagne
+- /articles/voyages/belle-ile-en-mer-en-famille-sans-voiture-ferry-et-deplacements/ | Belle-Île-en-Mer en famille sans voiture: ferry et déplacements | voyages | Le Palais, Morbihan, Bretagne
+- /articles/sorties/cite-de-la-voile-eric-tabarly-en-famille-quel-parcours-selon-l-age/ | Cité de la Voile Éric Tabarly en famille: quel parcours selon l'âge? | sorties | Lorient, Morbihan, Bretagne
+- /articles/bons-plans/les-terres-de-natae-les-reductions-famille-a-connaitre-avant-de-reserver/ | Les Terres de Nataé: les réductions famille à connaître avant de réserver | bons-plans | Pont-Scorff, Morbihan, Bretagne
+- /articles/parentalite/mode-de-garde-a-vannes-quand-contacter-le-relais-petite-enfance/ | Mode de garde à Vannes: quand contacter le Relais Petite Enfance ? | parentalite | Vannes, Morbihan, Bretagne
+- /articles/cuisine/gouter-breton-aux-halles-des-lices-a-vannes-quoi-acheter-et-quand-venir/ | Goûter breton aux Halles des Lices à Vannes: quoi acheter et quand venir? | cuisine | Vannes, Morbihan, Bretagne
+- /articles/maison/fsl-dans-le-morbihan-jusqu-a-1-200-pour-entrer-dans-un-logement/ | FSL dans le Morbihan: jusqu'à 1 200 € pour entrer dans un logement | maison | Vannes, Morbihan, Bretagne
+- /articles/evenements/festival-interceltique-lorient-2026-en-famille/ | Festival Interceltique de Lorient 2026: quels rendez-vous choisir avec des enfants ? | evenements | Lorient, Morbihan, Bretagne
 - /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | Luminiscence à Lille en famille: préparer sa soirée à la Treille | evenements | Lille, Nord, Hauts-de-France
-- /articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/ | Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille? | vie-pratique | Pas-de-Calais, Hauts-de-France
-- /articles/voyages/domaine-de-dienne-en-famille-quel-hebergement-insolite-choisir/ | Domaine de Dienné en famille: quel hébergement insolite choisir? | voyages | Dienné, Vienne, Nouvelle-Aquitaine
-- /articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/ | Repair Cafés en Touraine: où faire réparer ses objets en famille ? | maison | Indre-et-Loire, Centre-Val de Loire
-- /articles/sorties/aux-saintes-decouvrir-la-voile-en-famille-a-bord-de-saga/ | Aux Saintes, découvrir la voile en famille à bord de Saga | sorties | Terre-de-Haut, Guadeloupe, Guadeloupe
-- /articles/maison/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin/ | Composter au Havre Seine Métropole: les solutions avec ou sans jardin | maison | Seine-Maritime, Normandie
 - /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/activites/chateau-du-haut-koenigsbourg-en-famille-explorer-la-vie-au-moyen-age/ | Château du Haut-Koenigsbourg en famille: explorer la vie au Moyen Âge | activites | Orschwiller, Bas-Rhin, Grand Est
-- /articles/bons-plans/chateau-d-aubenas-en-famille-gratuites-forfait-et-pass-annuel/ | Château d'Aubenas en famille: gratuités, forfait et pass annuel | bons-plans | Aubenas, Ardèche, Auvergne-Rhône-Alpes
 - /articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/ | Médiévales de Provins 2027 en famille: dates, billets et conseils | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/voyages/chaumont-photo-sur-loire-2026-2027-decouvrir-la-photographie-en-famille/ | Chaumont-Photo-sur-Loire 2026-2027: découvrir la photographie en famille | voyages | Chaumont-sur-Loire, Loir-et-Cher, Centre-Val de Loire
-- /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille | bons-plans | Bas-Rhin, Grand Est
-- /articles/sorties/oceanopolis-a-brest-en-famille-quels-espaces-visiter-et-comment-s-organiser/ | Océanopolis à Brest en famille: quels espaces visiter et comment s’organiser | sorties | Brest, Finistère, Bretagne
-- /articles/maison/composter-en-famille-au-pays-basque-quelle-solution-choisir-selon-son-logement/ | Composter en famille au Pays Basque: quelle solution choisir selon son logement ? | maison | Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/activites/musee-de-la-nacre-a-meru-en-famille-des-dominos-aux-ateliers-creatifs/ | Musée de la Nacre à Méru en famille: des dominos aux ateliers créatifs | activites | Méru, Oise, Hauts-de-France
 - /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes en février 2027: que choisir pendant les vacances ? | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/sorties/abbaye-de-cluny-avec-des-enfants-retrouver-une-eglise-presque-disparue/ | Abbaye de Cluny avec des enfants: retrouver une église presque disparue | sorties | Cluny, Saône-et-Loire, Bourgogne-Franche-Comté
-- /articles/vie-pratique/location-de-velos-familiaux-a-bourg-en-bresse-tester-le-cargo-au-quotidien/ | Location de vélos familiaux à Bourg-en-Bresse: tester le cargo au quotidien | vie-pratique | Bourg-en-Bresse, Ain, Auvergne-Rhône-Alpes
-- /articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/ | À Lyon, découvrir l’impression sur soie en famille chez Brochier | activites | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/ | Visiter le Théâtre antique d’Orange en famille | voyages | Orange, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/accompagnement-a-la-scolarite-dans-l-herault-comment-le-clas-aide-les-familles/ | Accompagnement à la scolarité dans l'Hérault: comment le CLAS aide les familles | parentalite | Hérault, Occitanie
-- /articles/sorties/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/ | Illusion Nantes en famille: jouer avec les trompe-l’œil | sorties | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/vie-pratique/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/ | Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ? | vie-pratique | Territoire de Belfort, Bourgogne-Franche-Comté
-- /articles/activites/seaquarium-du-grau-du-roi-en-famille-decouvrir-la-vie-marine-hors-saison/ | Seaquarium du Grau-du-Roi en famille: découvrir la vie marine hors saison | activites | Le Grau-du-Roi, Gard, Occitanie
-- /articles/vie-pratique/mediatheques-escales-dans-les-vosges-emprunter-des-livres-et-des-jeux-en-famille/ | Médiathèques Escales dans les Vosges: emprunter des livres et des jeux en famille | vie-pratique | Vosges, Grand Est
-- /articles/voyages/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite/ | Alligator Bay en famille: découvrir les reptiles et préparer sa visite | voyages | Beauvoir, Manche, Normandie
-- /articles/bons-plans/musee-des-beaux-arts-de-draguignan-en-famille-gratuites-et-ateliers/ | Musée des Beaux-Arts de Draguignan en famille: gratuités et ateliers | bons-plans | Draguignan, Var, Provence-Alpes-Côte d’Azur
-- /articles/cuisine/pastis-landais-maison-la-recette-du-gouter-sans-alcool-ajoute/ | Pastis landais maison: la recette du goûter sans alcool ajouté | cuisine | Landes, Nouvelle-Aquitaine
 
 ### Historique Radar lié
 
-- opportunity | /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | 2026-10-19T06:36:34.978Z
-- opportunity | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-10-28T21:29:26.054Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
-- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
-- opportunity | /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | 2026-11-01T01:35:08.448Z
+- refresh | /articles/voyages/belle-ile-en-mer-en-famille-sans-voiture-ferry-et-deplacements/ | 2026-11-11T14:37:08.889Z
+- opportunity | /articles/evenements/equita-lyon-2026-en-famille-village-enfants-billets-et-spectacles/ | 2026-10-21T10:43:46.144Z
+- refresh | /articles/activites/grottes-de-thouzon-avec-des-enfants-preparer-la-visite-sous-terre/ | 2026-11-10T09:32:01.095Z
 - opportunity | /articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/ | 2026-11-01T18:35:45.871Z
 - refresh | /articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/ | 2026-11-15T12:33:21.761Z
 - opportunity | /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | 2026-10-31T10:28:17.432Z
 - refresh | /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | 2026-11-16T04:35:04.037Z
-- opportunity | /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | 2026-11-03T09:41:24.597Z
-- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
 - opportunity | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-10-30T21:26:32.584Z
 - refresh | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-11-23T07:35:53.457Z
 - opportunity | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-10-30T18:26:56.039Z
-- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-11-17T09:28:43.094Z
-- refresh | /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | 2026-11-29T22:27:58.478Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
-- opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
-- refresh | /articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/ | 2026-11-08T07:28:43.032Z
-- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
-- opportunity | /articles/evenements/salon-du-livre-jeunesse-de-montreuil-2026-billet-gratuit-et-visite-en-famille/ | 2026-10-15T05:30:56.094Z
-- refresh | /articles/sorties/sentier-des-salines-de-montjoly-en-famille-mangrove-oiseaux-et-plage/ | 2026-11-30T14:33:51.725Z
-- refresh | /articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/ | 2026-11-09T17:37:32.610Z
-- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
-- refresh | /articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/ | 2026-11-30T08:37:37.808Z
-- opportunity | /articles/evenements/ville-de-noel-d-arras-2026-en-famille-grande-roue-patinoire-et-horaires/ | 2026-10-29T20:30:33.011Z
-- refresh | /articles/evenements/ville-de-noel-d-arras-2026-en-famille-grande-roue-patinoire-et-horaires/ | 2026-11-23T13:28:43.287Z
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-20261130-1600-bons-plans-vendee-pays-de-la-loire-titre-de-travail-la-roche-sur-yon-e
-- HEAD: publication: phase 3 20261130-1600-bons-plans-vendee-pays-de-la-loire-titre-de-travail-la-roche-sur-yon-e
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
----
-category: "bons-plans"
-title: "La Roche-sur-Yon en famille: une journée gratuite ou à petit prix, même en hiver"
-subtitle: "Animaux mécaniques, musée, médiathèque et baignade selon la météo et le jour de visite."
-summary: "Deux parcours gratuits à La Roche-sur-Yon avec les enfants, entre animaux mécaniques, musée et médiathèque, et une alternative à la piscine."
-keywords:
-  - "sorties gratuites La Roche-sur-Yon"
-  - "La Roche-sur-Yon en famille"
-  - "animaux mécaniques place Napoléon"
-  - "activités enfants Vendée hiver"
-location:
-  city: "La Roche-sur-Yon"
-  department: "Vendée"
-  region: "Pays de la Loire"
-sources:
-  - title: "Office de tourisme: les animaux de la place"
-    url: "https://www.destination-larochesuryon.fr/patrimoine-culturel/les-animaux-de-la-place/"
-  - title: "Tourisme régional: calendrier des animaux mécaniques"
-    url: "https://www.atlantic-loire-valley.com/visits/gardens/les-animaux-de-la-place"
-  - title: "Ville: musée municipal Espace Malraux"
-    url: "https://larochesuryon.fr/musee-de-la-roche-sur-yon/"
-  - title: "Billetterie municipale: accès gratuit au musée"
-    url: "https://billetterie.larochesuryon.fr/agenda/928-Les-dimanches-au-musee"
-  - title: "Agglomération: médiathèques"
-    url: "https://larochesuryon.fr/mediatheques/"
-  - title: "Agglomération: piscines et tarifs"
-    url: "https://larochesuryon.fr/piscines/"
-  - title: "Office de tourisme: adresse du complexe aquatique"
-    url: "https://www.destination-larochesuryon.fr/loisir/complexe-aquatique/"
----
-
-À La Roche-sur-Yon, en Vendée, les enfants peuvent faire bouger des animaux mécaniques géants en plein centre-ville, puis découvrir des albums ou des œuvres d'art à l'abri du froid. Ces activités permanentes permettent de composer une sortie sans payer d'entrée, même hors des vacances scolaires. Et si toute la famille préfère se dépenser, le complexe aquatique propose une alternative payante.
-
-## Place Napoléon: un bestiaire que les enfants peuvent animer
-
-Autour des bassins de la place centrale, les sculptures imaginées par François Delarozière et la compagnie La Machine prennent vie grâce à des commandes accessibles au public. Un crocodile, un hippopotame ou encore un ibis font partie de ce bestiaire insolite. Chercher les manettes et observer les mouvements obtenus devient un jeu à part entière.
-
-La découverte libre est gratuite. Pour la période du 2 novembre au 31 décembre 2026, le [calendrier touristique régional](https://www.atlantic-loire-valley.com/visits/gardens/les-animaux-de-la-place) indique un fonctionnement quotidien de 10 h à 18 h. Les horaires des périodes suivantes restent à vérifier: ils changent selon la saison. Tous les animaux ne sont pas nécessairement disponibles en même temps, notamment en cas d'entretien ou de panne.
-
-Pendant les vacances scolaires, des visites accompagnées par l'équipe chargée de l'entretien sont régulièrement proposées. Pour connaître les prochaines dates, les modalités et l'état de fonctionnement des animaux, consultez la [fiche de l'office de tourisme](https://www.destination-larochesuryon.fr/patrimoine-culturel/les-animaux-de-la-place/) ou contactez-le au 02 51 36 00 85.
-
-## Mercredi ou samedi: les animaux et une pause lecture
-
-Commencez par la place Napoléon lorsqu'il ne pleut pas, puis rejoignez la médiathèque Benjamin-Rabier, esplanade Jeannie-Mazurelle. Elle accueille les lecteurs de 10 h à 18 h le mercredi et le samedi, et de midi à 18 h le mardi, le jeudi et le vendredi.
-
-L'entrée et la consultation sur place sont libres, sans carte d'abonné. Avec de jeunes enfants, quelques albums choisis ensemble peuvent constituer une vraie pause au chaud. Les 4-8 ans peuvent aussi profiter des séances « Croqueurs d'histoires » lorsqu'elles figurent au programme. Vérifiez la date et les conditions de participation auprès de la médiathèque au 02 51 47 48 60.
-
-### Peut-on emprunter gratuitement quand on habite ailleurs?
-
-Oui. La carte du réseau est gratuite pendant un an, y compris pour les personnes qui résident hors de l'agglomération. Pour l'obtenir, présentez une pièce d'identité (le livret de famille est accepté pour les enfants) et un justificatif de domicile de moins de trois mois.
-
-Les quotas varient selon le lieu de résidence. Un abonné extérieur à l'agglomération peut notamment emprunter cinq livres, deux revues et un jeu ou jouet pour trois semaines. Les habitants disposent d'autres possibilités, détaillées sur la [page des médiathèques de l'agglomération](https://larochesuryon.fr/mediatheques/). Pour une famille simplement de passage en Vendée, la lecture sur place reste souvent préférable: elle évite de devoir rapporter les documents après le séjour.
-
-## Dimanche: du bestiaire mécanique aux animaux dessinés
-
-La médiathèque centrale étant fermée le dimanche, choisissez plutôt le musée municipal, installé à l'Espace Malraux, au 17 rue du Président-de-Gaulle.
-
-Le [musée de La Roche-sur-Yon](https://larochesuryon.fr/musee-de-la-roche-sur-yon/) présente notamment des œuvres du peintre Paul Baudry et de l'illustrateur Benjamin Rabier. Ce dernier, connu pour ses dessins d'animaux, offre un joli fil conducteur après la découverte des sculptures de la place Napoléon. Avec les plus jeunes, cherchez les animaux dans les œuvres exposées et laissez-les choisir leur dessin préféré plutôt que de vouloir parcourir toutes les salles.
-
-Le musée ouvre de 11 h à 18 h le samedi et le dimanche, et de 13 h à 18 h du mardi au vendredi. Il ferme le lundi et les jours fériés. La [billetterie municipale](https://billetterie.larochesuryon.fr/agenda/928-Les-dimanches-au-musee) confirme la gratuité de l'entrée libre. Certaines rencontres et visites accompagnées gratuites nécessitent néanmoins un billet: renseignez-vous sur le programme avant de venir, au 02 51 47 48 35.
-
-Ces deux parcours ne nécessitent aucun budget d'entrée en visite libre. Prévoyez seulement les éventuels frais de déplacement et de repas. Si la météo est mauvaise, inversez l'ordre des visites pour profiter de la première éclaircie sur la place.
-
-## Quand il pleut toute la journée: la piscine à partir de 4 € par enfant
-
-Le complexe aquatique, [impasse des Olympiades](https://www.destination-larochesuryon.fr/loisir/complexe-aquatique/), possède un espace familial intérieur avec pataugeoire, bassins ludiques, rivière et toboggans. C'est une option intéressante pour remplacer la partie extérieure du programme.
-
-Les tarifs affichés par l'agglomération au 30 novembre 2026 sont de 5,50 € par adulte, 4 € pour les 3-17 ans et zéro euro avant 3 ans. L'entrée famille coûte 15 € pour quatre personnes, dont deux adultes au maximum. Pour deux adultes et deux enfants de 3 à 17 ans, elle permet d'économiser 4 € sur les entrées individuelles. Avec un enfant de moins de trois ans, les entrées séparées reviennent au même prix; avec deux enfants de moins de trois ans, elles sont moins chères.
-
-Les horaires généraux du mercredi sont de 14 h à 19 h; le samedi, de 10 h à 13 h puis de 14 h 30 à 19 h; le dimanche, de 9 h à 13 h puis de 14 h 30 à 18 h. Les espaces ludiques peuvent suivre des créneaux différents: consultez les horaires détaillés des bassins et équipements sur la [page officielle des piscines](https://larochesuryon.fr/piscines/) avant de partir, notamment pendant les vacances.
-
-Les moins de dix ans doivent être accompagnés dans l'établissement par un adulte en tenue de bain ayant payé son entrée. Emportez des maillots conformes au règlement (ni short ni caleçon de bain) et une pièce d'un euro pour le casier. Les bassins doivent être libérés quinze minutes avant la fermeture.
-
-## Prolonger la sortie sans multiplier les trajets
-
-Pour un week-end en Vendée avec un jeune enfant, le [Campanile PRIME La Roche-sur-Yon Centre Gare](https://www.booking.com/hotel/fr/campanile-la-roche-sur-yon-centre-gare.fr.html) propose notamment une chambre double avec un lit supplémentaire pour un enfant jusqu'à 10 ans. Situé près de la gare, à environ 900 mètres de la place Napoléon, il permet de rejoindre les activités du centre à pied. Comparez le prix total pour votre famille aux dates souhaitées, petit-déjeuner compris si vous le prenez sur place.
-
-Pour compléter le week-end, découvrez aussi nos [idées de sorties en famille en Vendée](https://www.fam-space.fr/destinations/pays-de-la-loire/vendee/).
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
