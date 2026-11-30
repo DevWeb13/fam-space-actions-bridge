@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,25 +59,18 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Sentier des Salines de Montjoly en famille: mangrove, oiseaux et plage"
-subtitle: Une promenade nature à Rémire-Montjoly, entre observatoire et passerelle dans la mangrove
-summary: "En Guyane, découvrez les Salines de Montjoly avec les enfants: plage, marais, oiseaux, mangrove et précautions pour préparer la balade."
+subtitle: "Une promenade nature à Rémire-Montjoly: accès à la mangrove et règles à respecter"
+summary: "Préparez une balade familiale aux Salines de Montjoly: mangrove, oiseaux, plage, accès à la passerelle et interdiction des chiens."
 slug: sentier-des-salines-de-montjoly-en-famille-mangrove-oiseaux-et-plage
 status: published
 publishedAt: 2026-11-10T01:58:44+01:00
 updatedAt: null
 category: sorties
-readingTime: 3
+readingTime: 4
 location:
   city: Rémire-Montjoly
   department: Guyane
@@ -90,13 +93,21 @@ sources:
     url: https://www.intramuros.org/remire-montjoly/decouvrir/10907
   - title: Office français de la biodiversité - Restauration des Salines de Montjoly
     url: https://ofb.gouv.fr/restauration-du-site-naturel-protege-des-salines-de-montjoly
+  - title: Association Kwata - Salines de Montjoly
+    url: https://kwata.net/salines-de-montjoly/
+  - title: Association Kwata - Lettre tortues marines juillet 2025
+    url: https://kwata.net/wp-content/uploads/2025/09/Tortues-Est_juillet-2025_reduit.pdf
+  - title: Mairie de Rémire-Montjoly - Interdiction des chiens sur les plages
+    url: https://remire-montjoly.fr/rappel-lacces-aux-plages-est-strictement-interdit-aux-chiens-meme-tenus-en-laisse/
+  - title: France-Guyane - Fermeture partielle du sentier le 6 février 2025
+    url: https://www.franceguyane.fr/pratique/travaux-circulation/remire-montjoly-une-partie-du-sentier-des-salines-fermee-1022807.php
 affiliate:
   enabled: true
   type: travel
   destination: Rémire-Montjoly
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(11)/sentier-des-salines-de-montjoly-en-famille-mangrove-oiseaux-et-plage/index.md
   targetSha: 4709a2b7a9a4962f8598db700e0b4887feb71832
@@ -120,44 +131,62 @@ radar:
     focusQueries:
       - salines de montjoly
       - sortie famille
+reviewAt: 2027-02-01
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [G.Mannaerts](https://commons.wikimedia.org/wiki/File:Salines_Montjoly.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Actualiser le guide familial du sentier des Salines de Montjoly (Rémire-Montjoly, Guyane) sur deux décisions pratiques absentes ou trop implicites: **l'interdiction des chiens** et **la vérification effective de l'accès à la passerelle de mangrove**, puis enrichir légèrement l'observation de la faune avec la ressource du gestionnaire.
+À Rémire-Montjoly, près de Cayenne, les Salines offrent une sortie nature où les enfants peuvent découvrir, en un même lieu, la plage, les dunes, les oiseaux du marais et la mangrove. Le [Conservatoire du littoral](https://m.conservatoire-du-littoral.fr/siteLittoralMobile/548/66-saline-de-montjoly-973_guyane.htm) présente ce site protégé d'environ 63 hectares comme ouvert au public. Avant de partir, vérifiez l'accès à la passerelle de mangrove.
 
-## Pourquoi cette mission
+## Que voir sur le sentier des Salines ?
 
-Le snapshot GSC signale 21 impressions du 21 au 23 novembre puis 5 du 26 au 28 novembre, avec signal `uncertain`: aucune perte de classement démontrée. La baisse ne motive donc pas, seule, un refresh. **La lacune éditoriale indépendante est vérifiée**: le guide ne dit pas que l'association gestionnaire Kwata a annoncé en juillet 2025 l'interdiction des chiens sur les Salines, comme sur la plage. La mairie interdit aussi explicitement les chiens sur les plages, même en laisse. Une fermeture de la passerelle de mangrove a été annoncée en février 2025 après affaissement du platelage; le guide évoque l'incertitude d'accès sans expliquer l'enjeu. Ne pas transformer cette ancienne fermeture en fermeture actuelle sans preuve plus récente.
+<!-- article-image-body:01 -->
 
-## Décision du lecteur
+![Ponton en bois traversant le milieu humide des Salines de Montjoly](/images/articles/2026/11/sentier-des-salines-de-montjoly-en-famille-mangrove-oiseaux-et-plage-body-01.webp)
 
-Permettre aux parents de décider **avant le déplacement** s'ils doivent laisser leur chien ailleurs, quelle partie du sentier ils peuvent parcourir, et comment profiter de l'observation de la mangrove et des oiseaux sans exposer leurs enfants à une passerelle éventuellement fermée.
+*Photo: [Didwin973](https://commons.wikimedia.org/wiki/File:Salinesmontjoly.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Faits à traiter
+<!-- /article-image-body:01 -->
 
-- **Chiens:** confirmer la règle actuelle auprès de Kwata et du texte municipal 2025-396/06/DUDD/RM référencé sur sa page; la lettre Kwata de juillet 2025 affirme que les chiens sont désormais interdits sur le site, et la mairie indique l'interdiction sur la plage même tenus en laisse. Ne pas supposer que les anciennes tolérances « chien en laisse » sont encore valables; signaler les exceptions légales seulement si elles sont confirmées.
-- **Passerelle:** une portion d'accès à la mangrove a été déclarée interdite « jusqu'à nouvel ordre » le 6 février 2025 en raison d'un affaissement. Chercher une décision de réouverture ou une information actuelle de Kwata/mairie; **en l'absence de confirmation, ne dire ni qu'elle est ouverte ni qu'elle reste fermée**, et orienter vers le gestionnaire avant le départ.
-- **Faune:** le site Kwata propose un guide illustré de la faune des Salines; si son accès est fonctionnel, l'utiliser comme idée concrète d'observation des oiseaux avec les enfants, sans inventer des espèces garanties.
-- **Préserver intégralement** les explications utiles sur la plage, les dunes, le marais, les observatoires, les tortues, la mangrove, la météo, la poussette/porte-bébé, l'absence de garantie concernant la baignade et les installations, l'image body et ses crédits, les contacts de vérification, le maillage vers Rémire-Montjoly et l'hébergement existant. Ne pas ajouter de durée, de tarif, de parking ou de facilité d'accès non confirmés.
+**La plage et les dunes.** Le trait de côte évolue sous l'effet de la mer et des apports de sédiments. Derrière le sable, les plantes du cordon dunaire participent à la protection du milieu. Avec les enfants, restez sur les passages existants pour éviter de piétiner la végétation.
 
-## Sources de départ
+**Le marais et les oiseaux.** En arrière de la plage, une zone humide accueille des oiseaux. Le petit observatoire décrit par le [Conservatoire d'espaces naturels de Guyane](https://www.cen-guyane.org/les-espaces-naturels-geres-de-guyane/domaines-du-conservatoire-du-littoral-menu/salines-de-montjoly/) permet de prendre le temps de regarder. Des jumelles peuvent être utiles, sans garantie d'apercevoir une espèce particulière. La [page de Kwata](https://kwata.net/salines-de-montjoly/) présente aussi un guide illustré de la faune locale, utile pour préparer une activité de reconnaissance avec les enfants.
 
-- https://kwata.net/salines-de-montjoly/ (gestionnaire, règlement, arrêté 2025 et guide de faune)
-- https://kwata.net/wp-content/uploads/2025/09/Tortues-Est_juillet-2025_reduit.pdf (interdiction des chiens sur le site)
-- https://remire-montjoly.fr/rappel-lacces-aux-plages-est-strictement-interdit-aux-chiens-meme-tenus-en-laisse/ (interdiction sur les plages)
-- https://www.intramuros.org/remire-montjoly/decouvrir/10907 (présentation communale du sentier)
-- https://www.cen-guyane.org/les-espaces-naturels-geres-de-guyane/domaines-du-conservatoire-du-littoral-menu/salines-de-montjoly/ (gestionnaire et aménagements)
-- https://remire-montjoly.fr/sentier-des-salines-avis-aux-usagers/ (ancienne restriction, ne pas la présenter comme actuelle)
+**La mangrove.** Une passerelle aménagée traverse ce milieu humide. On peut y observer les racines et la végétation sans quitter le cheminement. Une fermeture de la passerelle a été annoncée le 6 février 2025 après un affaissement du bois. Sa réouverture n'est pas confirmée au 30 novembre 2026. Vérifiez son état auprès du gestionnaire avant de prévoir une traversée et respectez les barrières et panneaux.
 
-## Affiliation
+Avec de jeunes enfants, quelques arrêts d'observation suffisent souvent. Mieux vaut adapter la promenade à leur rythme que prévoir impérativement un parcours complet.
 
-Sortie nature sans achat de billet. **Conserver la suggestion de logement Hello Appart à Rémire-Montjoly via Booking.com** si l'offre existante est toujours pertinente et vérifiable. Aucun produit d'attraction à forcer.
+## Peut-on venir avec un chien?
 
-## Continuations internes
+Non. Dans sa [lettre de juillet 2025](https://kwata.net/wp-content/uploads/2025/09/Tortues-Est_juillet-2025_reduit.pdf), Kwata indique que les chiens sont désormais interdits sur le site des Salines. La [mairie rappelle](https://remire-montjoly.fr/rappel-lacces-aux-plages-est-strictement-interdit-aux-chiens-meme-tenus-en-laisse/) que cette interdiction concerne aussi les plages communales, même en laisse. Elle contribue notamment à protéger les tortues et leurs nids. Pour une situation particulière, renseignez-vous auprès du gestionnaire.
 
-- Préserver le lien pertinent vers la destination Rémire-Montjoly pour les familles qui cherchent une autre promenade.
-- Pas de nouvel article sur la seule interdiction des chiens: corriger cette information dans le guide du sentier et ne pas doubler le contenu existant.
+## Quand venir et comment respecter la faune ?
+
+Le matin ou en fin d'après-midi, les températures sont généralement plus agréables pour marcher et observer les oiseaux. Leur présence varie selon les conditions du moment.
+
+La plage des Salines est aussi un lieu de ponte de tortues marines, notamment des tortues luth, olivâtres et vertes, selon le Conservatoire du littoral. Si vous en apercevez une, gardez vos distances, n'utilisez pas de lumière dirigée vers elle et respectez les consignes locales. Une rencontre ne doit jamais être considérée comme garantie.
+
+## Préparer une balade avec des enfants
+
+Emportez de l'eau, des chaussures qui tiennent aux pieds, des protections contre le soleil et les moustiques. Après la pluie, certaines portions naturelles peuvent être boueuses ou glissantes.
+
+**Avec une poussette**, ne comptez pas sur un cheminement entièrement accessible: sable, sol naturel et passerelle peuvent rendre la progression difficile. L'accessibilité continue du sentier n'a pas pu être confirmée. Pour un bébé, un porte-bébé adapté peut être plus pratique selon les conditions.
+
+La plage se découvre ici comme un milieu naturel. Ne supposez pas que la baignade y soit surveillée ou sans danger: renseignez-vous séparément sur les conditions locales avant toute mise à l'eau.
+
+## Accès et informations à vérifier avant de partir
+
+Le site se trouve sur le littoral de Rémire-Montjoly, dans l'agglomération de Cayenne. La [fiche de la commune](https://www.intramuros.org/remire-montjoly/decouvrir/10907) aide à localiser le sentier. Aucune durée de boucle, ouverture quotidienne, disponibilité de parking ou présence de sanitaires n'est garantie ici.
+
+Vérifiez les éventuelles restrictions et l'état de la passerelle auprès de la mairie (05 94 35 90 00) ou de l'association Kwata, gestionnaire mentionné par le Conservatoire d'espaces naturels de Guyane. L'[Office français de la biodiversité](https://ofb.gouv.fr/restauration-du-site-naturel-protege-des-salines-de-montjoly) décrit également un projet de restauration écologique du site, avec retrait de végétaux envahissants et renaturation de certains secteurs. Des interventions peuvent donc modifier ponctuellement les conditions de visite.
+
+## Et si vous restez quelques jours à Rémire-Montjoly ?
+
+Le [guide Fam Space de Rémire-Montjoly](https://www.fam-space.fr/destinations/guyane/remire-montjoly/) permet de compléter cette sortie, notamment par la découverte du sentier du Rorota.
+
+Pour un séjour dans le secteur, [Hello Appart sur Rémire-Montjoly, sur Booking.com](https://www.booking.com/hotel/gf/hello-appart.fr.html) est une piste de logement à examiner. Vérifiez sur la fiche la présence de deux chambres, d'une cuisine équipée et d'un parking, ainsi que la capacité, les tarifs et les disponibilités aux dates envisagées.
 
 ## Article source exact à préserver et améliorer
 
