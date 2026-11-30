@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261130-1959-categorie-sorties-localisation-romorantin-lanthenay-loir-et-cher-centr",
+  "lastProcessedCommit": "444ec22d65ccfa733a836b20d4607298a9aae02b"
 }
