@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Noël 2026 à Toulon en famille: marché, patinoire et horaires"
-subtitle: "Place de la Liberté et place d'Armes: animations, horaires et budget à prévoir avec des enfants"
-summary: "Noël 2026 à Toulon, du 27 novembre au 3 janvier: deux places à visiter, tarifs de la patinoire et de la crèche, horaires du Père Noël et conseils avec des enfants."
+subtitle: Ateliers gratuits, patinoire, spectacles et parkings pour Noël 2026 avec des enfants
+summary: "Noël 2026 à Toulon: ateliers enfants, spectacle des Halles, arrivée du Père Noël, prix de la patinoire et parkings gratuits à certaines dates."
 category: evenements
 location:
   city: Toulon
@@ -71,14 +74,24 @@ image:
   src: /images/articles/2026/10/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants.webp
   alt: Place de la Liberté à Toulon photographiée en été, lieu prévu pour le marché de Noël 2026
 sources:
-  - title: Ville de Toulon - Marché de Noël et horaires du Père Noël
+  - title: Ville de Toulon - Dossier de presse Noël 2026 et calendrier
+    url: https://toulon.fr/sites/default/files/2026-11/Dossier-Presse-No%C3%ABl.pdf
+  - title: Ville de Toulon - Magazine Noël 2026 et parkings
+    url: https://toulon.fr/sites/default/files/2026-11/Magazine%20No%C3%ABl%202026%20Basse%20D%C3%A9finition.pdf
+  - title: Ville de Toulon - Marché de Noël et Père Noël
     url: https://toulon.fr/agenda/marche-de-noel
-  - title: Ville de Toulon - Patinoire du Village des Enfants et tarifs
-    url: https://toulon.fr/agenda/village-des-enfants-la-patinoire
-  - title: Ville de Toulon - Crèche animée et tarifs
-    url: https://toulon.fr/agenda/la-creche-animee
   - title: Ville de Toulon - Village des Enfants
     url: https://toulon.fr/agenda/le-village-des-enfants
+  - title: Ville de Toulon - Patinoire et tarifs
+    url: https://toulon.fr/agenda/village-des-enfants-la-patinoire
+  - title: Ville de Toulon - Crèche animée
+    url: https://toulon.fr/agenda/la-creche-animee
+  - title: Ville de Toulon - Atelier de Noël du 9 décembre
+    url: https://toulon.fr/agenda/atelier-creatif-realisation-de-gravure-sur-bois-et-sapin-de-noel
+  - title: Ville de Toulon - Son et lumière sur les Halles
+    url: https://toulon.fr/agenda/son-et-lumiere-sur-les-halles
+  - title: Ville de Toulon - Dispositif parking malin
+    url: https://toulon.fr/deplacement-et-stationnement
 eventEndsAt: 2027-01-03
 reviewAt: 2026-11-25
 topic:
@@ -92,14 +105,14 @@ slug: noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants
 status: published
 publishedAt: 2026-10-31T10:28:17.323Z
 updatedAt: 2026-11-16T04:35:03.962Z
-readingTime: 4
+readingTime: 6
 affiliate:
   enabled: true
   type: travel
   destination: Toulon
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/index.md
   targetSha: 1c88941c2f25729fab73b5cfe7dcaa6638be5e03
@@ -125,43 +138,94 @@ radar:
       - activités en famille
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Place_Libert%C3%A9_Toulon_2.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Actualiser le guide Noël 2026 à Toulon grâce au programme municipal détaillé publié le 23 novembre, postérieur au dernier refresh du 16 novembre. Enrichir les choix familiaux sans créer un autre article.
+Du **27 novembre 2026 au 3 janvier 2027**, Toulon propose plusieurs façons de fêter Noël en famille. Pour une balade entre les chalets, commencez **place de la Liberté**; pour la patinoire et les ateliers enfants, choisissez **la place d'Armes**. La place Monsenergue et les Halles ajoutent cette année une étape gourmande et un spectacle gratuit. Le budget dépend surtout des attractions payantes, et certaines animations ne se tiennent qu'à des dates précises.
 
-## Pourquoi cette mission
+## Place de la Liberté: marché, crèche animée et Père Noël
 
-Le snapshot affiche 47 impressions du 1er au 3 novembre contre 9 du 26 au 28 novembre, signal `uncertain`: aucune perte de classement démontrée. La justification est indépendante: l'article réduit encore les animations à des déambulations non datées et présente les food-trucks de Monsenergue comme hypothétiques. La Ville a maintenant publié des ateliers enfants, des spectacles gratuits, un itinéraire de fête et des offres de parking précis. Ces informations changent réellement le choix du jour et le budget.
+Le [marché de Noël](https://toulon.fr/agenda/marche-de-noel) compte **58 chalets**, dont 35 consacrés à la restauration et 23 à l'artisanat, en plus du chalet du Père Noël. La balade au milieu des chalets est libre; une **piste de luge** et un **sapin-manège** sont prévus pour les enfants. Leurs tarifs, ainsi que celui des photos avec le Père Noël, ne sont pas précisés dans les informations municipales consultées.
 
-## Décision du lecteur
+Au cœur du marché, la **crèche provençale animée** présente un spectacle de **26 minutes** avec santons et décors. Les billets coûtent **3 € pour un adulte**, **1 € de 6 à 12 ans** et sont **gratuits avant 6 ans**. Pour deux adultes et deux enfants de 6 à 12 ans, prévoyez donc **8 €** pour cette visite.
 
-Permettre à une famille de choisir **quand et où aller** selon l'âge des enfants, les activités gratuites ou payantes et le trajet entre les lieux, sans manquer les rendez-vous datés.
+Pour rencontrer le Père Noël et déposer une lettre dans sa boîte, les horaires annoncés au chalet sont:
 
-## Faits à traiter
+- **Du 28 novembre au 17 décembre:** mercredi, samedi et dimanche de **13 h à 20 h**; lundi, mardi, jeudi et vendredi de **17 h à 20 h**.
+- **Du 18 au 24 décembre:** de **13 h à 20 h**, sauf les **23 et 24 décembre**, où l'accueil s'achève à **18 h**.
 
-- **Place d'Armes:** ateliers créatifs **gratuits** pour les **3-12 ans**, **14 h-18 h** les jours programmés, environ **15 à 25 minutes**, capacité d'environ **dix enfants par séance**. Vérifier la liste de dates dans le dossier municipal et les fiches de l'agenda (notamment 2, 9, 16, 21 à 23 et 26 à 30 décembre), sans promettre des ateliers chaque jour ni une place garantie. Conserver patinoire, gants, tarifs et manèges.
-- **Halles, place Vincent-Raspail:** **son et lumière gratuit** du **11 au 24 décembre, de 18 h à 20 h**, environ **8 minutes toutes les 15 minutes**. **24 décembre à 15 h, Carré du Port:** arrivée du Père Noël par la mer suivie d'une parade; événement différent du chalet photo de la place de la Liberté. Privilégier ces repères majeurs plutôt qu'un inventaire de toutes les parades.
-- **Place Monsenergue:** le dossier final confirme le **sapin de 13 mètres et huit food-trucks du 27 novembre au 3 janvier**; remplacer la réserve obsolète sur leur présence par une information datée, sans promettre que chaque commerce ouvre à tout moment.
-- **Stationnement:** le magazine municipal annonce le stationnement gratuit **les dimanches 13 et 20 décembre de 9 h à 20 h** aux parkings **Liberté, Facultés, place d'Armes et Porte d'Italie**; **deux heures offertes le samedi** sur certains parkings et autres offres limitées selon le jour. Vérifier précisément le périmètre et les plages avant rédaction pour ne pas généraliser à tous les parkings.
-- **Conserver** les dates du **27 novembre au 3 janvier**, horaires normaux et exceptions, tarifs crèche (**3 €/adulte, 1 €/6-12 ans, gratuit avant 6 ans**) et patinoire (**2,50 € / 30 min patins compris; gants obligatoires**), Père Noël place de la Liberté, toilettes et réserves bébé/poussette, photo et image body avec crédits, lien gare de Toulon, Mont Faron et hébergement Booking.com existant. Réévaluer le sous-titre et le résumé seulement s'ils gagnent en utilité. `eventEndsAt` doit rester au **3 janvier 2027**.
+La fiche municipale fait se chevaucher les deux périodes au 18 décembre; la seconde plage est retenue pour ce jour. Si votre déplacement dépend d'une séance photo, vérifiez le créneau et le prix avant de venir.
 
-## Sources de départ
+## Place d'Armes: patinoire, manèges et ateliers gratuits
 
-- https://toulon.fr/sites/default/files/2026-11/Dossier-Presse-No%C3%ABl.pdf (dossier officiel, dévoilé le 23 novembre: calendrier, ateliers, Monsenergue, spectacle)
-- https://toulon.fr/sites/default/files/2026-11/Magazine%20No%C3%ABl%202026%20Basse%20D%C3%A9finition.pdf (magazine municipal, programme et offres de parking)
-- https://toulon.fr/agenda/atelier-creatif-realisation-de-gravure-sur-bois-et-sapin-de-noel (atelier du 9 décembre, gratuit)
-- https://toulon.fr/agenda/son-et-lumiere-sur-les-halles (spectacle gratuit)
-- https://toulon.fr/agenda/marche-de-noel (marché et horaires)
-- https://toulon.fr/agenda/village-des-enfants-la-patinoire (tarifs et sécurité)
+Le [Village des Enfants](https://toulon.fr/agenda/le-village-des-enfants) réunit **cinq manèges**, **sept chalets gourmands** et des jeux tels que la pêche aux canards et le jeu de pince. Les restrictions d'âge ou de taille et les prix de chaque attraction ne sont pas détaillés dans la présentation de la Ville.
 
-## Affiliation
+La **patinoire de 600 m²**, avec des patinettes pour les plus jeunes, affiche les tarifs suivants:
 
-Ne pas forcer de lien pour les attractions municipales: aucune offre de billetterie partenaire précise vérifiée. Conserver l'appartement familial Booking.com déjà présent; ne pas garantir la disposition des lits ni la disponibilité.
+- **2,50 € les 30 minutes**, location de patins comprise;
+- **2,50 € l'heure** sans location de patins;
+- **5,50 €** pour une entrée couplée à une paire de gants.
 
-## Continuations internes
+**Les gants sont obligatoires.** Pour les moins de **12 ans**, le casque est recommandé et mis à disposition à l'accueil avec une charlotte. Deux enfants patinant 30 minutes avec des patins loués paient ainsi **5 € au total**, hors gants si vous devez en acheter. Pensez à prendre des gants pour éviter cette dépense.
 
-- Préserver les liens utiles vers la gare de Toulon pour l'arrivée en train et le Mont Faron pour prolonger le séjour; ne pas redévelopper leurs contenus.
-- Intégrer le nouveau programme dans la page Noël existante, sans article séparé sur de petites animations gratuites.
+Autre possibilité pour les **3-12 ans**: des **ateliers créatifs gratuits**, organisés dans un chalet de la place d'Armes, **de 14 h à 18 h aux dates prévues**. Les séances durent environ **15 à 25 minutes**, avec **une dizaine d'enfants au maximum**, encadrés par deux animateurs. Le programme prévoit notamment les **2, 9 et 16 décembre**, puis les **21, 22, 23 et 26 au 30 décembre**. On y retrouve par exemple la confection de biscuits, de décorations et de petits objets. Les places ne sont pas garanties: arrivez assez tôt et consultez la [fiche d'un atelier de la Ville](https://toulon.fr/agenda/atelier-creatif-realisation-de-gravure-sur-bois-et-sapin-de-noel) pour confirmer votre date.
+
+## Deux rendez-vous gratuits à ne pas manquer
+
+**Du 11 au 24 décembre, place Vincent-Raspail**, la façade des Halles accueille un [son et lumière gratuit](https://toulon.fr/agenda/son-et-lumiere-sur-les-halles). Les projections sont prévues **de 18 h à 20 h**, **toutes les 15 minutes**; chaque spectacle dure environ **8 minutes**. C'est une activité courte à ajouter à la promenade avec des enfants qui fatiguent vite.
+
+**Le jeudi 24 décembre à 15 h, au Carré du Port**, le Père Noël doit **arriver par la mer**, suivi d'une grande parade. Cet événement est distinct des rencontres au chalet photo de la place de la Liberté. Si vous voulez assister à son arrivée, ne la confondez pas avec les horaires habituels du chalet.
+
+D'autres déambulations et spectacles sont prévus dans le centre et les quartiers, notamment au Mourillon, au Pont-du-Las et à Saint-Jean-du-Var. Le [calendrier du programme municipal](https://toulon.fr/sites/default/files/2026-11/Dossier-Presse-No%C3%ABl.pdf) permet de choisir le jour plutôt que de compter sur une animation à chaque passage.
+
+## Place Monsenergue: une pause pour manger
+
+À proximité du Village des Enfants, la **place Monsenergue** accueille désormais un **sapin de 13 mètres entouré de huit food-trucks**, annoncés dans le programme municipal **du 27 novembre au 3 janvier**. C'est une possibilité supplémentaire pour faire une pause entre les attractions et la promenade. L'annonce de la présence des food-trucks ne garantit toutefois pas les horaires de chaque commerçant.
+
+## Horaires d'ouverture et jours particuliers
+
+Pour le marché, la crèche, le Village des Enfants et la patinoire, les horaires municipaux communiqués sont:
+
+- **Du lundi au jeudi et le dimanche:** de **10 h 30 à 21 h 30**.
+- **Vendredi et samedi:** de **10 h 30 à 22 h 30**.
+- **24 et 31 décembre:** de **10 h 30 à 18 h 30**.
+- **25 décembre:** de **15 h 30 à 20 h 30**.
+- **1er janvier 2027:** de **15 h 30 à 18 h 30**.
+
+Le **27 novembre**, jour de lancement, avait une plage de **10 h 30 à 22 h 30**. Les créneaux du Père Noël, des ateliers et du son et lumière sont **distincts de ces horaires d'ouverture**. Des adaptations restent possibles en fonction de la météo ou des impératifs d'organisation.
+
+## Venir en voiture: quand le parking est-il gratuit?
+
+Le [magazine Noël 2026 de la Ville](https://toulon.fr/sites/default/files/2026-11/Magazine%20No%C3%ABl%202026%20Basse%20D%C3%A9finition.pdf) précise des offres limitées à certains parcs et créneaux:
+
+- **Dimanches 13 et 20 décembre, de 9 h à 20 h:** stationnement **gratuit** aux parkings **Liberté, Facultés, place d'Armes et Porte d'Italie**.
+- **Le samedi, parking Liberté:** **deux heures offertes par entrée**, de **8 h à minuit**.
+- **Le samedi, parkings place d'Armes, Facultés et Delaune (Pont-du-Las):** **deux heures offertes par entrée**, de **8 h à 20 h**.
+
+D'autres offres sont annoncées, notamment **gratuité à Delaune les mercredis 16 et 23 décembre de 9 h à 20 h**, et des créneaux spécifiques à Porte d'Italie, Peiresc et Lafayette. Vérifiez la signalétique et les conditions du parking choisi; **la gratuité ne s'applique pas à tous les parkings ni à toutes les heures**. Pour les règles habituelles hors opérations de Noël, la Ville détaille aussi son [dispositif de stationnement « parking malin »](https://toulon.fr/deplacement-et-stationnement).
+
+Si vous venez **en train**, le guide de la [gare de Toulon avec des enfants](https://www.fam-space.fr/articles/vie-pratique/gare-de-toulon-avec-des-enfants-bagages-parking-et-correspondances/) permet de préparer les correspondances, l'arrivée avec des bagages et l'accès aux toilettes avec nurserie.
+
+## Poussette, toilettes et repas avec les enfants
+
+<!-- article-image-body:01 -->
+
+![Gare ferroviaire de Toulon, point d'arrivée des familles venant en train](/images/articles/2026/10/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants-body-01.webp)
+
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Gare_Toulon_2.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le règlement prévoit des **toilettes pour les visiteurs**, nettoyées quotidiennement. Leur emplacement exact, la présence de **tables à langer** et l'accessibilité de tous les cheminements ne sont pas confirmés. Avec une poussette, les abords des manèges peuvent être chargés aux heures de pointe: prévoyez de quoi changer et nourrir un bébé sans dépendre de services non annoncés.
+
+Des chalets gourmands sont installés sur les places principales, en complément des food-trucks de Monsenergue. Pour une visite en soirée avec de jeunes enfants, un passage par les ateliers avant **18 h**, puis par les illuminations ou le spectacle des Halles, permet de profiter des animations sans multiplier les allers-retours.
+
+## Passer un week-end à Toulon
+
+Pour un séjour plus long, l'[Appartement T3 climatisé, cœur de Toulon, sur Booking.com](https://www.booking.com/hotel/fr/appartement-t3-coeur-de-toulon.fr.html) est présenté près de la gare et propose une **cuisine équipée**, avec une capacité annoncée **jusqu'à quatre personnes**. La fiche de cet hébergement n'a pas permis de confirmer de manière fiable **la disposition des lits** ni les **disponibilités aux dates de Noël**: contrôlez ces deux points, ainsi que le tarif total, avant de réserver.
+
+Pour compléter le séjour, le [Mont Faron en famille](https://www.fam-space.fr/articles/sorties/mont-faron-en-famille-telepherique-parc-animalier-et-conseils-2026/) offre une autre idée de sortie; consultez les horaires hivernaux du téléphérique avant de l'inclure dans votre programme.
 
 ## Article source exact à préserver et améliorer
 
