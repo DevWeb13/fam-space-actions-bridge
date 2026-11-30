@@ -1,336 +1,158 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T08:02:49.525Z",
-  "dataThrough": "2026-11-27",
-  "from": "2026-10-31",
+  "generatedAt": "2026-11-30T06:32:01.254Z",
+  "dataThrough": "2026-11-28",
+  "from": "2026-11-01",
   "refresh": [
     {
-      "url": "/articles/evenements/noel-a-bayeux-2026-en-famille-marche-ou-galopades/",
-      "title": "Noël à Bayeux 2026 en famille: marché et Galopades",
-      "category": "evenements",
-      "publishedAt": "2026-10-30T15:36:05.268Z",
+      "url": "/articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/",
+      "title": "Transport scolaire en Ariège: gratuité liO, inscription et aide si aucun car ne dessert votre domicile",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-06T13:59:34+01:00",
       "location": {
-        "city": "Bayeux",
-        "department": "Calvados",
-        "region": "Normandie"
+        "city": "",
+        "department": "Ariège",
+        "region": "Occitanie"
+      },
+      "ageDays": 24,
+      "rapidDrop": true,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-11-26",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 32,
+      "recentImpressions": 7,
+      "score": 75,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.25,
+      "focusQueries": [
+        "lio ariege",
+        "transport scolaire",
+        "transport scolaire foix"
+      ]
+    },
+    {
+      "url": "/articles/activites/grottes-de-sare-en-famille-visite-tarifs-et-conseils-pratiques/",
+      "title": "Grottes de Sare en famille: visite, tarifs et conseils pratiques",
+      "category": "activites",
+      "publishedAt": "2026-11-03T13:02:45+01:00",
+      "location": {
+        "city": "Sare",
+        "department": "Pyrénées-Atlantiques",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 27,
+      "rapidDrop": true,
+      "peakStart": "2026-11-08",
+      "peakEnd": "2026-11-10",
+      "recentStart": "2026-11-26",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "les grottes de sare",
+        "avis sur grottes de sare",
+        "billets pour grottes de sare",
+        "visite tarif grotte de sare"
+      ]
+    },
+    {
+      "url": "/articles/sorties/sentier-des-salines-de-montjoly-en-famille-mangrove-oiseaux-et-plage/",
+      "title": "Sentier des Salines de Montjoly en famille: mangrove, oiseaux et plage",
+      "category": "sorties",
+      "publishedAt": "2026-11-10T01:58:44+01:00",
+      "location": {
+        "city": "Rémire-Montjoly",
+        "department": "Guyane",
+        "region": "Guyane"
+      },
+      "ageDays": 20,
+      "rapidDrop": true,
+      "peakStart": "2026-11-21",
+      "peakEnd": "2026-11-23",
+      "recentStart": "2026-11-26",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 21,
+      "recentImpressions": 5,
+      "score": 48,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "salines de montjoly",
+        "sortie famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/",
+      "title": "Noël 2026 à Toulon en famille: marché, patinoire et horaires",
+      "category": "evenements",
+      "publishedAt": "2026-10-31T10:28:17.323Z",
+      "location": {
+        "city": "Toulon",
+        "department": "Var",
+        "region": "Provence-Alpes-Côte d’Azur"
       },
       "ageDays": 30,
       "rapidDrop": true,
       "peakStart": "2026-11-01",
       "peakEnd": "2026-11-03",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 84,
-      "recentImpressions": 0,
-      "score": 252,
+      "recentStart": "2026-11-26",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 47,
+      "recentImpressions": 9,
+      "score": 149,
       "signal": "uncertain",
-      "basis": "Visibilité récente : 84 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "marche de noel bayeux 2026",
-        "galopades bayeux 2026"
-      ]
-    },
-    {
-      "url": "/articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/",
-      "title": "Luminescences 2026-2027 au zoo d'Amnéville: billets, pass annuel et horaires",
-      "category": "evenements",
-      "publishedAt": "2026-10-22T09:37:18.454Z",
-      "location": {
-        "city": "Amnéville",
-        "department": "Moselle",
-        "region": "Grand Est"
-      },
-      "ageDays": 38,
-      "rapidDrop": false,
-      "peakStart": "2026-11-06",
-      "peakEnd": "2026-11-12",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 205,
-      "recentImpressions": 91,
-      "score": 114,
-      "signal": "uncertain",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "basis": "Visibilité récente : 47 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
       "impressionRatio": 1,
       "focusQueries": [
-        "tarifs exacts",
-        "quel est le tarif"
+        "marche noel toulon 2026",
+        "activités en famille"
       ]
     },
     {
-      "url": "/articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/",
-      "title": "Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite",
-      "category": "sorties",
-      "publishedAt": "2026-08-23T10:46:58+02:00",
-      "location": {
-        "city": "Paris",
-        "department": "Paris",
-        "region": "Île-de-France"
-      },
-      "ageDays": 98,
-      "rapidDrop": false,
-      "peakStart": "2026-11-09",
-      "peakEnd": "2026-11-15",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 484,
-      "recentImpressions": 393,
-      "score": 91,
-      "signal": "uncertain",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.692,
-      "focusQueries": [
-        "cité des enfants",
-        "cité des enfants tarifs",
-        "billets cite des sciences",
-        "cite des sciences paris tarifs",
-        "cité des enfant"
-      ]
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "url": "/articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/",
+      "title": "Noël 2026 à Rochefort-en-Terre avec des enfants: village et illuminations",
       "category": "evenements",
-      "publishedAt": "2026-10-16T17:46:42.359Z",
+      "publishedAt": "2026-10-22T00:03:36+02:00",
       "location": {
-        "city": "Lumigny-Nesles-Ormeaux",
-        "department": "Seine-et-Marne",
-        "region": "Île-de-France"
-      },
-      "ageDays": 44,
-      "rapidDrop": false,
-      "peakStart": "2026-11-11",
-      "peakEnd": "2026-11-17",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 525,
-      "recentImpressions": 445,
-      "score": 80,
-      "signal": "uncertain",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 1 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 1,
-      "positionDelta": -0.912,
-      "impressionRatio": 0.764,
-      "focusQueries": [
-        "lumigny safari lumiere tarif",
-        "luminy illumination",
-        "tarifs des billets",
-        "luminy lumiere",
-        "2an"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/",
-      "title": "Parc floral d’Orléans gratuit en hiver: horaires et sortie avec les enfants",
-      "category": "bons-plans",
-      "publishedAt": "2026-10-26T22:02:51+01:00",
-      "location": {
-        "city": "Orléans",
-        "department": "Loiret",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 34,
-      "rapidDrop": false,
-      "peakStart": "2026-10-31",
-      "peakEnd": "2026-11-06",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 87,
-      "recentImpressions": 9,
-      "score": 78,
-      "signal": "uncertain",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "parc floral de la source gratuit",
-        "parc floral gratuit"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
-      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
-      "category": "evenements",
-      "publishedAt": "2026-09-24T05:57:30+02:00",
-      "location": {
-        "city": "Saint-Goazec",
-        "department": "Finistère",
+        "city": "Rochefort-en-Terre",
+        "department": "Morbihan",
         "region": "Bretagne"
       },
-      "ageDays": 66,
+      "ageDays": 39,
       "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 623,
-      "recentImpressions": 1116,
-      "score": 61.6,
-      "signal": "search_potential",
-      "basis": "Page visible avec 1116 impressions, 5 clics et une position moyenne de 8.713 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
+      "peakStart": "2026-11-01",
+      "peakEnd": "2026-11-07",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 290,
+      "recentImpressions": 22,
+      "score": 268,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": null,
+      "impressionRatio": 0.018,
       "focusQueries": [
-        "Noël à Trévarez 2026",
-        "Trévarez en famille"
-      ]
-    },
-    {
-      "url": "/articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/",
-      "title": "Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations",
-      "category": "evenements",
-      "publishedAt": "2026-10-20T00:30:38.892Z",
-      "location": {
-        "city": "Reims",
-        "department": "Marne",
-        "region": "Grand Est"
-      },
-      "ageDays": 40,
-      "rapidDrop": false,
-      "peakStart": "2026-11-13",
-      "peakEnd": "2026-11-19",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 153,
-      "recentImpressions": 93,
-      "score": 60,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "marché de Noël Reims 2026 famille",
-        "marché de Noël Reims enfants horaires",
-        "marché de Noël Reims grande roue"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
-      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
-      "category": "cuisine",
-      "publishedAt": "2026-11-09T02:03:08+01:00",
-      "location": {
-        "city": "Sarlat-la-Canéda",
-        "department": "Dordogne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 20,
-      "rapidDrop": false,
-      "peakStart": "2026-11-10",
-      "peakEnd": "2026-11-16",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 127,
-      "recentImpressions": 74,
-      "score": 53,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Fête de la Truffe Sarlat 2027",
-        "Sarlat en famille janvier",
-        "truffe noire du Périgord"
-      ]
-    },
-    {
-      "url": "/articles/evenements/festi-di-natali-2026-a-bonifacio-le-marche-de-noel-en-famille/",
-      "title": "Festi di Natali 2026 à Bonifacio: le marché de Noël en famille",
-      "category": "evenements",
-      "publishedAt": "2026-11-07T01:59:12+01:00",
-      "location": {
-        "city": "Bonifacio",
-        "department": "Corse-du-Sud",
-        "region": "Corse"
-      },
-      "ageDays": 22,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 141,
-      "recentImpressions": 89,
-      "score": 52,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Festi di Natali Bonifacio 2026",
-        "marché de Noël Bonifacio famille",
-        "Noël Corse-du-Sud enfants"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/",
-      "title": "Noël à Pau 2026 en famille: marchés, village et illuminations",
-      "category": "evenements",
-      "publishedAt": "2026-10-19T11:02:20+02:00",
-      "location": {
-        "city": "Pau",
-        "department": "Pyrénées-Atlantiques",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 41,
-      "rapidDrop": false,
-      "peakStart": "2026-11-10",
-      "peakEnd": "2026-11-16",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 99,
-      "recentImpressions": 49,
-      "score": 50,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Noël à Pau 2026 en famille",
-        "marché de Noël Pau enfants"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/maison-des-parents-aux-pennes-mirabeau-ateliers-gratuits-et-accueil-des-familles/",
-      "title": "Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles",
-      "category": "parentalite",
-      "publishedAt": "2026-10-16T14:09:03+02:00",
-      "location": {
-        "city": "Les Pennes-Mirabeau",
-        "department": "Bouches-du-Rhône",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 44,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 47,
-      "recentImpressions": 32,
-      "score": 50,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Maison des Parents Les Pennes-Mirabeau",
-        "Maison Câlins accueil enfants parents",
-        "ateliers parentalité gratuits Bouches-du-Rhône"
+        "rochefort en terre noel 2026",
+        "marché de noel rochefort en terre 2026",
+        "rochefort en terre marche de noel 2026",
+        "noel rochefort en terre 2026",
+        "rochefort en terre noel"
       ]
     },
     {
@@ -343,17 +165,17 @@
         "department": "Loire",
         "region": "Auvergne-Rhône-Alpes"
       },
-      "ageDays": 32,
+      "ageDays": 33,
       "rapidDrop": false,
-      "peakStart": "2026-10-31",
-      "peakEnd": "2026-11-06",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 68,
-      "recentImpressions": 69,
-      "score": 41.9,
-      "signal": "search_potential",
-      "basis": "Page visible avec 69 impressions, 0 clics et une position moyenne de 6.71 sur sept jours; intention de recherche à examiner.",
+      "peakStart": "2026-11-15",
+      "peakEnd": "2026-11-21",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 77,
+      "recentImpressions": 49,
+      "score": 63,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
       "positionDelta": null,
       "impressionRatio": null,
@@ -361,6 +183,214 @@
         "marché de Noël Saint-Étienne 2026",
         "marché de Noël Saint-Étienne horaires",
         "Noël à Sainté avec enfants"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/",
+      "title": "Parc floral d’Orléans gratuit en hiver: horaires et sortie avec les enfants",
+      "category": "bons-plans",
+      "publishedAt": "2026-10-26T22:02:51+01:00",
+      "location": {
+        "city": "Orléans",
+        "department": "Loiret",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 35,
+      "rapidDrop": false,
+      "peakStart": "2026-11-01",
+      "peakEnd": "2026-11-07",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 65,
+      "recentImpressions": 10,
+      "score": 55,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Parc floral Orléans gratuit hiver 2026 2027",
+        "Parc floral de La Source enfants",
+        "sortie gratuite famille Loiret"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festi-di-natali-2026-a-bonifacio-le-marche-de-noel-en-famille/",
+      "title": "Festi di Natali 2026 à Bonifacio: le marché de Noël en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-07T01:59:12+01:00",
+      "location": {
+        "city": "Bonifacio",
+        "department": "Corse-du-Sud",
+        "region": "Corse"
+      },
+      "ageDays": 23,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 141,
+      "recentImpressions": 86,
+      "score": 55,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Festi di Natali Bonifacio 2026",
+        "marché de Noël Bonifacio famille",
+        "Noël Corse-du-Sud enfants"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "location": {
+        "city": "Sarlat-la-Canéda",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 21,
+      "rapidDrop": false,
+      "peakStart": "2026-11-10",
+      "peakEnd": "2026-11-16",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 127,
+      "recentImpressions": 79,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Fête de la Truffe Sarlat 2027",
+        "Sarlat en famille janvier",
+        "truffe noire du Périgord"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations",
+      "category": "evenements",
+      "publishedAt": "2026-10-20T00:30:38.892Z",
+      "location": {
+        "city": "Reims",
+        "department": "Marne",
+        "region": "Grand Est"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-13",
+      "peakEnd": "2026-11-19",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 153,
+      "recentImpressions": 105,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Reims 2026 famille",
+        "marché de Noël Reims enfants horaires",
+        "marché de Noël Reims grande roue"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/maison-des-parents-aux-pennes-mirabeau-ateliers-gratuits-et-accueil-des-familles/",
+      "title": "Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles",
+      "category": "parentalite",
+      "publishedAt": "2026-10-16T14:09:03+02:00",
+      "location": {
+        "city": "Les Pennes-Mirabeau",
+        "department": "Bouches-du-Rhône",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 45,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 47,
+      "recentImpressions": 34,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Maison des Parents Les Pennes-Mirabeau",
+        "Maison Câlins accueil enfants parents",
+        "ateliers parentalité gratuits Bouches-du-Rhône"
+      ]
+    },
+    {
+      "url": "/articles/sorties/zoo-de-la-fleche-en-famille-tarifs-2026-duree-et-conseils-de-visite/",
+      "title": "Zoo de La Flèche en famille: tarifs 2026, durée et conseils de visite",
+      "category": "sorties",
+      "publishedAt": "2026-08-23T08:58:55+02:00",
+      "location": {
+        "city": "La Flèche",
+        "department": "Sarthe",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 99,
+      "rapidDrop": false,
+      "peakStart": "2026-11-15",
+      "peakEnd": "2026-11-21",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 226,
+      "recentImpressions": 182,
+      "score": 44,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Zoo de La Flèche famille",
+        "Zoo de La Flèche tarifs 2026"
+      ]
+    },
+    {
+      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
+      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
+      "category": "maison",
+      "publishedAt": "2026-09-10T02:02:32+02:00",
+      "location": {
+        "city": "Caen",
+        "department": "Calvados",
+        "region": "Normandie"
+      },
+      "ageDays": 81,
+      "rapidDrop": false,
+      "peakStart": "2026-11-15",
+      "peakEnd": "2026-11-21",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 186,
+      "recentImpressions": 144,
+      "score": 42,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "déchèterie Caen la mer",
+        "QR code déchèterie Caen"
       ]
     },
     {
@@ -373,12 +403,12 @@
         "department": "Moselle",
         "region": "Grand Est"
       },
-      "ageDays": 28,
+      "ageDays": 29,
       "rapidDrop": false,
       "peakStart": "2026-11-14",
       "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
       "peakImpressions": 72,
       "recentImpressions": 67,
       "score": 40,
@@ -395,23 +425,23 @@
       ]
     },
     {
-      "url": "/articles/vie-pratique/cantine-au-college-en-essonne-obtenir-son-tarif-2026-2027-sans-refaire-la-mauvaise-demarche/",
-      "title": "Cantine au collège en Essonne: obtenir son tarif 2026-2027 sans refaire la mauvaise démarche",
-      "category": "vie-pratique",
-      "publishedAt": "2026-09-13T16:03:15+02:00",
+      "url": "/articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/",
+      "title": "Noël 2026 à Quimper en famille: village, concert et animations gratuites",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T18:35:45.768Z",
       "location": {
-        "city": "Évry-Courcouronnes",
-        "department": "Essonne",
-        "region": "Île-de-France"
+        "city": "Quimper",
+        "department": "Finistère",
+        "region": "Bretagne"
       },
-      "ageDays": 77,
+      "ageDays": 29,
       "rapidDrop": false,
-      "peakStart": "2026-11-03",
-      "peakEnd": "2026-11-09",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 187,
-      "recentImpressions": 148,
+      "peakStart": "2026-11-12",
+      "peakEnd": "2026-11-18",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 106,
+      "recentImpressions": 67,
       "score": 39,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
@@ -419,37 +449,9 @@
       "positionDelta": null,
       "impressionRatio": null,
       "focusQueries": [
-        "tarif cantine collège Essonne 2026-2027",
-        "restauration scolaire Essonne"
-      ]
-    },
-    {
-      "url": "/articles/sorties/zoo-de-la-fleche-en-famille-tarifs-2026-duree-et-conseils-de-visite/",
-      "title": "Zoo de La Flèche en famille: tarifs 2026, durée et conseils de visite",
-      "category": "sorties",
-      "publishedAt": "2026-08-23T08:58:55+02:00",
-      "location": {
-        "city": "La Flèche",
-        "department": "Sarthe",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 98,
-      "rapidDrop": false,
-      "peakStart": "2026-11-12",
-      "peakEnd": "2026-11-18",
-      "recentStart": "2026-11-21",
-      "recentEnd": "2026-11-27",
-      "peakImpressions": 219,
-      "recentImpressions": 181,
-      "score": 38,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Zoo de La Flèche famille",
-        "Zoo de La Flèche tarifs 2026"
+        "Noël Quimper 2026 famille",
+        "village de Noël Quimper 2026",
+        "animations gratuites Noël Quimper enfants"
       ]
     }
   ],
@@ -458,96 +460,96 @@
       "url": "/articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/",
       "title": "Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils",
       "category": "evenements",
-      "recentImpressions": 1162,
-      "recentClicks": 26,
-      "recentPosition": 5.715,
-      "retention": 4.007
+      "recentImpressions": 1833,
+      "recentClicks": 37,
+      "recentPosition": 5.704,
+      "retention": 6.321
     },
     {
       "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
       "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
       "category": "evenements",
-      "recentImpressions": 826,
-      "recentClicks": 16,
-      "recentPosition": 6.253,
-      "retention": 1.856
+      "recentImpressions": 1239,
+      "recentClicks": 29,
+      "recentPosition": 6.4,
+      "retention": 2.784
     },
     {
       "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
       "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
       "category": "evenements",
-      "recentImpressions": 416,
-      "recentClicks": 15,
-      "recentPosition": 7.365,
-      "retention": 1.272
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 445,
-      "recentClicks": 12,
-      "recentPosition": 7.416,
-      "retention": 0.848
+      "recentImpressions": 469,
+      "recentClicks": 20,
+      "recentPosition": 7.222,
+      "retention": 1.367
     },
     {
       "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
       "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
       "category": "evenements",
-      "recentImpressions": 306,
+      "recentImpressions": 309,
+      "recentClicks": 11,
+      "recentPosition": 3.46,
+      "retention": 0.769
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 432,
       "recentClicks": 10,
-      "recentPosition": 3.67,
-      "retention": 0.761
+      "recentPosition": 7.185,
+      "retention": 0.823
     },
     {
       "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
       "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
       "category": "evenements",
-      "recentImpressions": 429,
-      "recentClicks": 9,
-      "recentPosition": 7.161,
-      "retention": 1.865
-    },
-    {
-      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
-      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
-      "category": "maison",
-      "recentImpressions": 98,
-      "recentClicks": 6,
-      "recentPosition": 6.235,
-      "retention": 0.907
+      "recentImpressions": 430,
+      "recentClicks": 8,
+      "recentPosition": 7.251,
+      "retention": 1.87
     },
     {
       "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
       "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
       "category": "evenements",
-      "recentImpressions": 1116,
-      "recentClicks": 5,
-      "recentPosition": 8.713,
-      "retention": 1.791
-    },
-    {
-      "url": "/articles/evenements/salon-du-livre-jeunesse-de-montreuil-2026-billet-gratuit-et-visite-en-famille/",
-      "title": "Salon du livre jeunesse de Montreuil 2026: billets gratuits, horaires et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 435,
-      "recentClicks": 5,
-      "recentPosition": 7.048,
-      "retention": 3.816
+      "recentImpressions": 989,
+      "recentClicks": 6,
+      "recentPosition": 8.96,
+      "retention": 1.12
     },
     {
       "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
       "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
       "category": "evenements",
-      "recentImpressions": 136,
+      "recentImpressions": 195,
+      "recentClicks": 6,
+      "recentPosition": 4.759,
+      "retention": 2.955
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 101,
+      "recentClicks": 6,
+      "recentPosition": 6.515,
+      "retention": 0.935
+    },
+    {
+      "url": "/articles/evenements/salon-du-livre-jeunesse-de-montreuil-2026-billet-gratuit-et-visite-en-famille/",
+      "title": "Salon du livre jeunesse de Montreuil 2026: billets gratuits, horaires et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 493,
       "recentClicks": 5,
-      "recentPosition": 4.794,
-      "retention": 2.061
+      "recentPosition": 7.039,
+      "retention": 3.913
     }
   ],
   "excluded": {
-    "expired": 203,
-    "cooling": 72
+    "expired": 208,
+    "cooling": 71
   },
   "warnings": [
     "Diagnostics par requêtes : 5/5.",
