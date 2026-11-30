@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261130-1204-vie-pratique-allier-auvergne-rhone-alpes-montlucon-et-ses-environs-san",
+  "lastProcessedCommit": "0ec7937921f111dfcfda56ba10628a1f7319b9b7"
 }
