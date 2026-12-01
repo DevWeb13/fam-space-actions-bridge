@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -14,7 +14,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Département: Yvelines
 - Région: Île-de-France
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "activites"
@@ -47,13 +47,13 @@ Pourquoi cette maison semble-t-elle flotter au-dessus du jardin ? À Poissy, dan
 
 ## Un livret pour mener l'enquête
 
-À l'accueil, demandez le livret gratuit destiné aux 8-14 ans. Le [Centre des monuments nationaux](https://www.villa-savoye.fr/visiter/visites-et-activites) propose douze pièces à explorer à travers des énigmes. La visite est autonome: chacun peut avancer à son rythme, discuter des réponses et revenir sur un détail qui l'intrigue.
+À l'accueil, demandez le livret gratuit destiné aux 8-14 ans. Le Centre des monuments nationaux propose douze pièces à explorer à travers des énigmes. La visite est autonome: chacun peut avancer à son rythme, discuter des réponses et revenir sur un détail qui l'intrigue.
 
 Prévoyez environ une heure à une heure et demie, selon l'intérêt des enfants. Avec les plus jeunes, privilégiez quelques observations visuelles plutôt que de chercher à terminer toutes les énigmes.
 
 ## Cinq idées à retrouver dans la maison
 
-La villa, inscrite au patrimoine mondial en 2016, rassemble cinq principes que l'architecte a expérimentés au cours de sa carrière. Son [histoire officielle](https://www.villa-savoye.fr/decouvrir/histoire-de-la-villa-savoye) permet de comprendre leur origine. Transformez-les en petits défis:
+La villa, inscrite au patrimoine mondial en 2016, rassemble cinq principes que l'architecte a expérimentés au cours de sa carrière. Son histoire officielle permet de comprendre leur origine. Transformez-les en petits défis:
 
 - **Les pilotis:** repérez les colonnes qui soutiennent l'étage. Que pourrait-on faire dans l'espace ainsi dégagé au niveau du jardin ?
 - **Les fenêtres en bandeau:** comparez ces longues ouvertures horizontales aux fenêtres de votre logement. Comment changent-elles la vue sur le paysage ?
@@ -61,7 +61,7 @@ La villa, inscrite au patrimoine mondial en 2016, rassemble cinq principes que l
 - **La façade libre:** observez les formes et les ouvertures extérieures. Les murs de façade ne jouent plus nécessairement le rôle de support principal.
 - **Le toit-terrasse:** réfléchissez à ce que l'on pourrait installer sur un toit plat pour en faire un espace de vie.
 
-Dans le hall, cherchez aussi les deux chemins qui permettent de monter: l'escalier en spirale et la rampe. Cette dernière constitue un élément central de la [promenade architecturale](https://www.villa-savoye.fr/decouvrir/une-promenade-architecturale). En suivant le parcours autorisé, les enfants peuvent observer comment les perspectives évoluent progressivement.
+Dans le hall, cherchez aussi les deux chemins qui permettent de monter: l'escalier en spirale et la rampe. Cette dernière constitue un élément central de la promenade architecturale. En suivant le parcours autorisé, les enfants peuvent observer comment les perspectives évoluent progressivement.
 
 ## Construire sa propre villa à la maison
 
@@ -73,21 +73,47 @@ L'objectif n'est pas de reproduire fidèlement la villa Savoye, mais de comprend
 
 ## Préparer la visite à Poissy
 
-Les [informations pratiques du monument](https://www.villa-savoye.fr/visiter/informations-pratiques) indiquent les horaires suivants:
+Les informations pratiques du monument indiquent les horaires suivants:
 
 - De septembre à avril: 10 h à 17 h.
 - Du 2 mai à fin août: 10 h à 18 h.
 - Fermeture le lundi ainsi que les 1er janvier, 1er mai et 25 décembre. Dernière admission une demi-heure avant la fermeture.
 
+Pour réserver la visite, vous pouvez consulter les [billets d'entrée de la villa Savoye sur Tiqets](https://www.tiqets.com/fr/activites-attractions-poissy-c66736/billets-pour-villa-savoye-billet-d-entree-p1002099/). Sélectionnez votre date et contrôlez les tarifs et les éventuelles gratuités avant de valider.
+
 Au 1er décembre 2026, l'entrée individuelle coûte 9 €. Les mineurs bénéficient de la gratuité, ainsi que certains jeunes adultes de 18 à 25 ans selon leur nationalité ou leur résidence. Deux adultes au plein tarif accompagnant leurs enfants mineurs paient donc 18 € pour la visite autonome. Un changement tarifaire est annoncé pour début 2027: vérifiez le prix avant votre déplacement.
 
 La villa se situe au 82 rue de Villiers, à Poissy. Depuis la gare, desservie par le RER A et le Transilien J, le bus 6503 permet de rejoindre l'arrêt Villa Savoye. Consultez les horaires de transport pour votre jour de visite.
 
-Si vous venez avec un bébé, attention: les poussettes sont interdites à l'intérieur. Évitez également les bagages volumineux, qui ne peuvent pas être déposés en consigne. Malgré la présence d'une rampe, l'intérieur n'est pas accessible en fauteuil roulant. La [page consacrée à l'accessibilité](https://www.villa-savoye.fr/visiter/visiteurs-en-situation-de-handicap) détaille les possibilités d'accueil et de stationnement adapté.
+Si vous venez avec un bébé, attention: les poussettes sont interdites à l'intérieur. Évitez également les bagages volumineux, qui ne peuvent pas être déposés en consigne. Malgré la présence d'une rampe, l'intérieur n'est pas accessible en fauteuil roulant. La page consacrée à l'accessibilité détaille les possibilités d'accueil et de stationnement adapté.
 
-## Affiliation et parcours du lecteur
+## Prolonger la découverte à Poissy
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Si la visite s'inscrit dans un séjour dans les Yvelines, l'[Aparthotel Adagio Access Carrières-sous-Poissy sur Booking.com](https://www.booking.com/hotel/fr/adagio-access-carrieres-sous-poissy.fr.html) propose des appartements avec kitchenette, dont une configuration pour quatre personnes. Il se situe dans la commune voisine: vérifiez la capacité adaptée à votre famille, le trajet jusqu'à la villa et le prix total aux dates choisies avant de réserver.
+
+Pour une autre sortie avec les enfants dans la même ville, notre article sur le [musée du Jouet de Poissy](https://www.fam-space.fr/articles/voyages/musee-du-jouet-de-poissy-en-famille-visite-tarifs-et-exposition-sur-le-precinema/) présente les collections, l'exposition sur les images en mouvement et les informations pratiques.
+
+## Lecture éditoriale
+
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -111,29 +137,19 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -162,4 +178,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
