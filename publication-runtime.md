@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,96 +14,126 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Vaucluse
 - Région: Provence-Alpes-Côte d’Azur
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail :** « Lieux d’accueil enfants-parents dans le Vaucluse : où jouer et rencontrer d’autres familles avec un tout-petit ? »
-
-**Angle principal :** faire découvrir les LAEP aux familles du Vaucluse et les aider à trouver un accueil adapté à proximité, sans confondre ce dispositif avec un mode de garde.
-
-Un lieu d’accueil enfants-parents (LAEP) est un espace de jeux, de rencontre et d’écoute où l’enfant vient avec son parent ou un adulte référent, qui reste présent. Les conditions d’âge et les horaires varient selon les structures : ce n’est ni une crèche ni une garderie.
-
-## Besoin du lecteur
-
-Comprendre à quoi sert un LAEP, ce qu’on peut y faire, qui peut venir, si l’accueil est gratuit, s’il faut s’inscrire, comment se déroule la première visite et pourquoi le parent accompagne l’enfant. Repérer des lieux et des ressources dans différentes parties du Vaucluse, vérifier les modalités locales et éviter un déplacement inutile pendant les fermetures.
-
-## Valeur éditoriale
-
-- Expliquer clairement la différence entre LAEP, relais petite enfance (RPE), crèche et atelier parent-enfant. Le RPE accompagne notamment les familles dans leurs recherches de mode de garde ; le LAEP accueille ensemble parents et enfants pour le jeu et l’échange.
-- Comparer plusieurs exemples vérifiés : La Courtéchelle, La Parenthèse et Les Rêveuses à Avignon (CCAS) ; La Mosaïque à Cavaillon et à Coustellet (LMV) ; La Roulotte qui papote, itinérante autour de Carpentras (CAF).
-- Montrer les différences pratiques : la CAF décrit un dispositif généralement ouvert aux moins de six ans, mais les LAEP du CCAS d’Avignon annoncent un accueil de 0 à 4 ans et La Mosaïque accueille les moins de cinq ans. Ne pas généraliser un âge unique à toutes les structures.
-- Présenter les possibilités de jeu libre, socialisation progressive, échanges entre parents, présence d’accueillants, arrivée sans inscription lorsque c’est annoncé, et les vérifications utiles avant de partir.
-- Point de vigilance d’actualité : La Mosaïque annonce une fermeture le 18 décembre 2026 et du 21 décembre 2026 au 1er janvier 2027 inclus. Ne pas recopier des horaires comme permanents sans vérifier la date de publication.
-- La valeur Fam Space est un guide clair pour une première visite et une comparaison utile de lieux, plutôt qu’une simple réécriture d’un annuaire officiel.
-
-Autres sujets étudiés et moins prioritaires pour cette affectation : ludothèques et relais petite enfance. Aucun doublon avec les titres récents fournis par le runtime n’a été relevé pour cet angle.
-
-## Affiliation
-
-**Aucune piste partenaire naturellement pertinente vérifiée pour cet article.** L’activité principale est un accueil parental de proximité, gratuit dans les structures confirmées et sans réservation marchande. Des hébergements et billets touristiques existent à Avignon sur les plateformes partenaires, mais ne répondent pas à la demande du parent qui recherche un LAEP ; aucun lien d’hôtel, de billet, de transport ou de visite touristique ne doit être ajouté artificiellement.
-
-## Sources de départ
-
-- CAF, définition, conditions d’accueil et finalité des LAEP : https://caf.fr/professionnels/offres-et-services/dispositifs-partenaires/lieu-d-accueil-enfants-parents
-- CAF, présentation pour les familles : https://caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep
-- CCAS d’Avignon, lieux, âges, coordonnées et informations pratiques : https://www.ccas-avignon.fr/nos-missions/grandir-ensemble/les-lieux-d-accueil-enfants-parents-laep/
-- CCAS d’Avignon, rôle distinct du relais petite enfance : https://www.ccas-avignon.fr/nos-missions/grandir-ensemble/le-relais-petite-enfance/
-- Luberon Monts de Vaucluse Agglomération, La Mosaïque à Cavaillon et Coustellet, horaires et fermetures 2026 : https://www.luberonmontsdevaucluse.fr/acces/mes-demarches/petite-enfance/la-mosaique-et-le-soutien-a-la-parentalite/
-- CAF, reportage sur La Roulotte qui papote dans le Comtat Venaissin : https://www.caf.fr/allocataires/vies-de-famille/articles/la-roulotte-qui-papote-ou-l-art-de-souffler-ensemble
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "parentalite"
+title: "Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ?"
+subtitle: "Des espaces de jeu et de rencontre pour les familles, d'Avignon au Comtat Venaissin"
+summary: "Découvrez les LAEP du Vaucluse, leurs conditions d'accueil et plusieurs adresses gratuites pour jouer avec votre enfant et rencontrer d'autres parents."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "LAEP Vaucluse"
+  - "lieux accueil enfants parents"
+  - "parentalité Vaucluse"
+  - "petite enfance Avignon"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Vaucluse"
+  region: "Provence-Alpes-Côte d’Azur"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "CAF - Lieu d'accueil enfants-parents"
+    url: "https://www.caf.fr/professionnels/offres-et-services/dispositifs-partenaires/lieu-d-accueil-enfants-parents"
+  - title: "CCAS d'Avignon - Les lieux d'accueil enfants parents"
+    url: "https://www.ccas-avignon.fr/nos-missions/grandir-ensemble/les-lieux-d-accueil-enfants-parents-laep/"
+  - title: "Luberon Monts de Vaucluse Agglomération - La Mosaïque"
+    url: "https://www.luberonmontsdevaucluse.fr/acces/mes-demarches/petite-enfance/la-mosaique-et-le-soutien-a-la-parentalite/"
+  - title: "CAF - La Roulotte qui papote"
+    url: "https://www.caf.fr/allocataires/vies-de-famille/articles/la-roulotte-qui-papote-ou-l-art-de-souffler-ensemble"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Envie de sortir de la maison avec votre bébé, de lui faire découvrir de nouveaux jeux ou simplement de discuter avec d'autres parents ? Dans le Vaucluse, les lieux d'accueil enfants-parents (LAEP) proposent des espaces où les tout-petits explorent et rencontrent d'autres enfants en présence de leur accompagnant. Plusieurs structures gratuites existent notamment à Avignon, dans le Luberon et autour de Carpentras.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Comment se déroule une visite dans un LAEP ?
+
+Contrairement à une crèche, un LAEP ne prend pas votre enfant en charge pendant votre absence. Vous restez avec lui, tandis que des accueillants sont disponibles pour les familles. Il ne s'agit pas non plus d'un relais petite enfance, qui peut notamment vous renseigner sur les modes de garde.
+
+Votre enfant peut choisir un jeu, observer les autres ou rester près de vous le temps de se familiariser avec les lieux. Vous pouvez participer à ses découvertes, discuter avec les adultes présents ou poser une question aux accueillants. Il n'est pas nécessaire de rencontrer une difficulté particulière pour venir.
+
+La [CAF présente les LAEP](https://www.caf.fr/professionnels/offres-et-services/dispositifs-partenaires/lieu-d-accueil-enfants-parents) comme des accueils libres, sans inscription, destinés aux enfants de moins de six ans accompagnés d'un adulte référent. L'accès peut être gratuit ou demander une petite participation selon le lieu. Les structures présentées ci-dessous sont gratuites, mais leurs limites d'âge diffèrent.
+
+## Trois adresses à Avignon
+
+Le [CCAS d'Avignon](https://www.ccas-avignon.fr/nos-missions/grandir-ensemble/les-lieux-d-accueil-enfants-parents-laep/) propose trois lieux avec deux professionnels présents pendant les séances. Son accueil habituel concerne les enfants de 0 à 4 ans, avec une particularité à La Parenthèse.
+
+- **La Courtéchelle**, 5 rue Collège de la Croix: accueil en matinée les mardis, jeudis et vendredis, et en après-midi les lundis et mercredis. Des samedis sont également proposés selon le calendrier. Téléphone: 04 90 85 92 24.
+- **La Parenthèse**, centre social Espace Pluriel, 1 rue Paul Poncet: accueille les enfants jusqu'à 6 ans. Créneaux le matin les lundis et vendredis, l'après-midi les autres jours ouvrés. Téléphone: 06 40 27 17 85.
+- **Les Rêveuses**, 6 rue des Rêveuses à Montfavet: accueil les lundis et mardis matin ainsi que le jeudi après-midi. Téléphone: 06 77 48 07 22.
+
+Le CCAS publie également des informations sur des ateliers ponctuels et les samedis de La Courtéchelle. Consultez le calendrier correspondant avant de prévoir une visite le week-end.
+
+## La Mosaïque à Cavaillon et Coustellet
+
+Ce dispositif de Luberon Monts de Vaucluse Agglomération reçoit les enfants de moins de cinq ans avec leur accompagnant, ainsi que les futurs parents. Vous pouvez venir sans réserver et choisir la durée de votre visite pendant les heures d'accueil.
+
+Deux implantations permettent de choisir le secteur le plus pratique:
+
+- **Cavaillon**, Maison de la Petite Enfance, 191 allée Roch Pape: lundi matin et après-midi, mercredi et vendredi matin, jeudi après-midi.
+- **Coustellet**, multi-accueil Les Petits Pas, 39 chemin du Sarret à Cabrières-d'Avignon: mardi et jeudi matin.
+
+Les créneaux habituels sont de 9 h à 11 h 45 le matin et de 14 h à 16 h 45 l'après-midi. Pour joindre l'équipe: 04 90 76 06 63.
+
+**Attention aux vacances de fin d'année 2026:** la [page officielle de La Mosaïque](https://www.luberonmontsdevaucluse.fr/acces/mes-demarches/petite-enfance/la-mosaique-et-le-soutien-a-la-parentalite/) annonce une fermeture le 18 décembre, puis du 21 décembre au 1er janvier 2027 inclus.
+
+## Autour de Carpentras: un accueil itinérant
+
+Si vous habitez dans le Comtat Venaissin, La Roulotte qui papote offre une autre possibilité. Le dispositif se déplace entre plusieurs communes, ce qui évite de devoir systématiquement rejoindre Carpentras.
+
+Dans son [reportage de juillet 2026 sur La Roulotte qui papote](https://www.caf.fr/allocataires/vies-de-famille/articles/la-roulotte-qui-papote-ou-l-art-de-souffler-ensemble), la CAF décrit un accueil gratuit réparti sur sept sites de l'agglomération, notamment à Carpentras, Mazan et Caromb, pour les jeunes enfants jusqu'à six ans selon les modalités locales. Renseignez-vous auprès de l'agglomération Ventoux Comtat Venaissin pour connaître le lieu et le créneau du jour.
+
+## Préparer une première visite près de chez vous
+
+Si votre commune ne figure pas parmi ces exemples, demandez à votre mairie ou à son service petite enfance quel LAEP dessert votre secteur. Le portail monenfant.fr, indiqué par la CAF, permet également de rechercher les structures référencées.
+
+Avant de partir, vérifiez l'âge accepté, le créneau d'ouverture et les éventuelles fermetures pendant les vacances scolaires. Pour une première rencontre, vous pouvez prévoir une visite courte et prolonger si votre enfant se sent à l'aise. Il n'a pas besoin de participer immédiatement aux jeux collectifs: l'intérêt du lieu est justement de lui permettre de découvrir un nouvel environnement à son rythme.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -132,4 +162,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
