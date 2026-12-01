@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261201-0400-activites-poissy-yvelines-ile-de-france-titre-de-travail-petits-archit",
+  "lastProcessedCommit": "d137fb360948880f00d37e0746136a16ce35e97a"
 }
