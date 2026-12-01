@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,95 +14,96 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Département: Ariège
 - Région: Occitanie
 
-### Articles publiés récemment
-
-- 2026-11-06: Transport scolaire en Ariège: gratuité liO, inscription et aide si aucun car ne dessert votre domicile
-- 2026-10-05: Parc animalier de Lapenne en famille: à pied ou avec la visite en tracteur ?
-- 2026-09-10: Foire de la Barguillère à Foix: samedi ou dimanche avec des enfants ?
-- 2026-08-26: Foix comme camp de base en Ariège: château, Labouiche et Ax-les-Thermes
-- 2026-08-09: Tarascon-sur-Ariège en famille: Niaux, Parc de la Préhistoire ou les deux, quel budget prévoir
-- 2026-07-27: Packs Ariège 2026: jusqu'à cinq sites au prix de trois
-
-Ne reproduis pas les mêmes sujets.
-
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour une affectation locale, choisis un sujet concernant tout le département ou une commune ou un lieu de ce département.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Cherche plusieurs sujets avant de choisir. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Penser aussi au potentiel d'affiliation
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-À qualité éditoriale comparable, privilégie clairement le sujet qui possède une piste d'affiliation naturelle et vérifiée. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Si un excellent sujet n'a réellement aucune offre partenaire pertinente après vérification, il peut rester publiable. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+
+**Titre de travail :** « Composter en Ariège : les solutions pour les familles, avec ou sans jardin »
+
+**Angle principal :** aider une famille ariégeoise à choisir une solution concrète de tri des déchets alimentaires en fonction de son logement et de sa commune, plutôt que de présenter un tarif unique trompeur pour tout le département.
+
+Depuis le 1er janvier 2024, les ménages doivent trier leurs biodéchets à la source ; cela ne signifie pas qu'ils doivent tous acheter un composteur. En Ariège, les solutions proposées par les collectivités diffèrent selon leur territoire de collecte : kit individuel subventionné pour un jardin, compostage partagé de quartier ou de résidence, et autres dispositifs locaux. Un article durable, utile aussi bien aux familles en maison qu'en appartement.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+
+Comprendre quelles matières séparer du reste de la poubelle, choisir entre composteur individuel, site partagé ou solution adaptée à un appartement, identifier le service compétent selon sa commune, connaître les conditions et tarifs réellement annoncés pour obtenir un kit, savoir où se renseigner et adopter les bons gestes pour éviter odeurs, erreurs de tri et déplacements inutiles.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+
+- **Comparer des offres locales sans généraliser les prix.** SMECTOM du Plantaurel : kit comprenant composteur en bois et bioseau à **22 €**, uniquement sur son territoire à compétence collecte ; modèle 400 L ou 570 L selon foyer et extérieurs, avec modalités de paiement et de retrait propres aux permanences. Communauté de communes de la Haute Ariège (CCHA) : kit bois + bioseau + guide à **20 €**, justificatif de domicile à fournir, retraits à Luzenac, Carcanières ou Arconac selon secteur. Portes d'Ariège Pyrénées : **10 €** pour un composteur 400 L retiré à la déchèterie de Saverdun, réservé aux habitants de **Brie, Canté, Justiniac, Labatut, Lissac, Mazères, Montaut, Saint-Quirc et Saverdun** ; les autres communes de la CCPAP sont renvoyées vers le SMECTOM. Tarifs et disponibilité à reconfirmer lors de la rédaction.
+- **Sans jardin :** expliquer les points de compostage partagés et comment les repérer ou demander une installation. Sur le territoire SMECTOM, demande de site partagé avec au moins trois foyers intéressés, un espace enherbé d'au moins 5 m² et un ou plusieurs référents ; en Haute Ariège, charte utilisateur et bioseau pour accéder aux sites partagés. Mentionner aussi le lombricompostage en appartement comme solution possible, sans le présenter comme obligatoire.
+- **Un guide de démarrage familial :** déchets acceptés selon le dispositif, matières sèches, brassage et humidité, installation adaptée aux enfants et distinction entre compostage à domicile et collecte/tri organisé par la collectivité. Vérifier les consignes particulières des sites collectifs plutôt que promettre que tous les restes peuvent y être déposés.
+- **L'apport Fam Space :** un parcours « ma commune / mon logement / ma solution », les démarches de retrait comparées, les précautions pratiques et les liens officiels utiles. Les résultats actuels des moteurs de recherche répondent surtout par fiches distinctes de chaque collectivité ou guides nationaux ; éviter de recopier une seule fiche.
+- Les articles Ariège récemment fournis abordent tourisme et transport scolaire : pas de doublon de sujet ou de lieu/angle avec ce dossier.
+- Autres candidats examinés : rénovation énergétique et accompagnement local (ALEDA/France Rénov', sujet pertinent mais plus complexe et réglementaire) ; équipements d'habitat/confort de la maison (moins précis pour l'affectation locale). Le compostage offre davantage d'informations locales simples, croisables et immédiatement actionnables.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+
+**Aucune offre partenaire réellement pertinente à intégrer.** Le lecteur cherche une solution domestique ou collective de tri des biodéchets près de chez lui, non une activité touristique à réserver. Les partenaires disponibles dans le runtime proposent hébergement, location de vacances, billets, city pass, location de voiture/vélo, transferts, consigne ou vols : aucune de ces catégories ne correspond naturellement à l'achat d'un kit municipal ou à l'accès à un composteur de quartier. Les mêmes limites s'appliquent aux pistes de rénovation énergétique examinées. Ne pas inventer de lien partenaire ni ajouter d'hébergement sans lien avec le besoin.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+- SMECTOM du Plantaurel, kit à 22 €, volumes, permanences et modalités de paiement : https://www.smectom.fr/compostage-individuel/
+- SMECTOM du Plantaurel, compostage partagé et conditions pour demander un site : https://www.smectom.fr/compostage-partage/
+- Communauté de communes de la Haute Ariège, kit à 20 €, retrait et aires partagées : https://cc-hauteariege.fr/amenagement-du-territoire/dechets-menagers-et-assimiles
+- Communauté de communes des Portes d'Ariège Pyrénées, offre à 10 € et liste précise des neuf communes éligibles (8 avril 2026) : https://ccpap.fr/environnement/compost-un-geste-simple-utile-et-economique-avec-des-equipements-a-prix-reduit/
+- Service-Public.fr, tri des biodéchets depuis le 1er janvier 2024 et cadre applicable aux ménages : https://www.service-public.fr/particuliers/vosdroits/F16217
+- ADEME, solutions pour les foyers sans jardin : https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/composter-dechets-appartement
+- ADEME, choix entre composteur classique, lombricomposteur et bokashi : https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/choisir-composteur-lombricomposteur-bokashi
+- ADEME, gestes pour réussir son compost : https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/regles-pour-reussir-compost
+
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département assigné"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,30 +116,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
