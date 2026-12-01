@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès"
-subtitle: Grande roue à l'Hôtel-de-Ville, artisans place Dorian et horaires particuliers à Noël
-summary: "Du 21 novembre au 31 décembre 2026, découvrez le marché de Noël de Saint-Étienne en famille. Les chalets de la place Dorian ouvrent seulement certains jours jusqu'au 23 décembre: voici comment choisir sa visite."
+subtitle: "Grande roue, patinoire, Père Noël et Sainte-Barbe: tarifs et horaires pour choisir sa sortie"
+summary: Du 21 novembre au 31 décembre 2026, trois places accueillent les festivités de Noël à Saint-Étienne. Retrouvez les tarifs des manèges, les horaires des chalets et le programme des 4 et 5 décembre.
 category: evenements
 location:
   city: Saint-Étienne
@@ -79,6 +82,22 @@ sources:
     url: https://www.reseau-stas.fr/
   - title: Saint-Étienne Métropole - Transports en commun et accessibilité
     url: https://www.saint-etienne-metropole.fr/habiter-se-deplacer/deplacement-et-mobilite/en-transports-en-commun
+  - title: Village des chalets, horaires et tarifs
+    url: https://www.saint-etienne.fr/H%C3%B4tel-de-Ville
+  - title: Attractions Jean-Jaurès
+    url: https://www.saint-etienne.fr/mini-site/le-programme-de-noel-saint-etienne-arrive-le-13-novembre/agenda/noel-sur-la-place-jean
+  - title: Chalets créatifs
+    url: https://www.saint-etienne.fr/agenda/les-chalets-creatifs-de-la-place-dorian
+  - title: Atelier du Père Noël
+    url: https://www.saint-etienne.fr/agenda/latelier-du-pere-noel-0
+  - title: Féeries de Noël
+    url: https://www.saint-etienne.fr/agenda/les-feeries-de-noel-0
+  - title: Sainte-Barbe vendredi
+    url: https://www.saint-etienne.fr/mini-site/sainte-barbe/agenda/feu-dartifice-animations
+  - title: Sainte-Barbe samedi
+    url: https://www.saint-etienne.fr/mini-site/sainte-barbe/agenda/bal-des-petits-mineurs-animations
+  - title: Programme municipal complet
+    url: https://www.saint-etienne.fr/sites/default/files/media/downloads/2026-sainte_magie_de_noel-programme_web_page.pdf
 eventEndsAt: 2026-12-31
 reviewAt: 2026-11-19
 topic:
@@ -91,14 +110,14 @@ slug: marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces
 status: published
 publishedAt: 2026-10-28T18:37:08.909Z
 updatedAt: 2026-11-14T19:29:50.056Z
-readingTime: 4
+readingTime: 6
 affiliate:
   enabled: true
   type: travel
   destination: Saint-Étienne
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/index.md
   targetSha: cb9100c9ba9f162d4c92ef90d193128e7e80b74f
@@ -125,34 +144,90 @@ radar:
       - Noël à Sainté avec enfants
 ---
 
-## Mission retenue
-Actualiser le guide existant du marché de Noël de Saint-Étienne.
+<!-- article-image-credit -->
+*Photo: [Touam (Hervé Agnoux)](https://commons.wikimedia.org/wiki/File:No%C3%ABl-D%C3%A9co.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Les candidats à chute rapide ont déjà été actualisés le 30 novembre (Ariège, Sare, Montjoly, Toulon). Le programme municipal de Saint-Étienne mis à jour le 25 novembre contredit deux horaires de l'article actuel: nocturne le vendredi 4 décembre et fermeture à 18 h le 25 décembre. La cause de la baisse GSC reste inconnue.
+Le **marché de Noël de Saint-Étienne 2026 se déroule du 21 novembre au 31 décembre** dans le centre-ville. Aux chalets des places de l'Hôtel-de-Ville et Jean-Jaurès s'ajoute un espace d'artisans et de producteurs **place Dorian**, qui n'ouvre pas tous les jours. Pour les manèges et la glisse, privilégiez Jean-Jaurès; pour les cadeaux artisanaux, choisissez un jour d'ouverture de Dorian.
 
-## Décision du lecteur
-Choisir entre les attractions des petits, les chalets et la Sainte-Barbe sans se tromper de jour.
+## Trois places à découvrir, mais pas les mêmes jours
 
-## Faits à traiter
-- Corriger la nocturne du 5 au 4 décembre, jusqu'à 23 h; le 25 décembre, 14 h à 18 h selon participation des commerçants.
-- Le 4 décembre, défilé annoncé à 19 h 30 place Jean-Jaurès, feu d'artifice à 20 h 45 au Puits Couriot; le 5 décembre, animations et bal des petits mineurs de 14 h à 18 h. Vérifier les fiches les plus récentes.
-- Grande roue de 30 mètres, espace gourmand, près de 50 chalets à Hôtel-de-Ville; place Jean-Jaurès, patinoire, sapin merveilleux et luge. Vérifier tarifs, âges et horaires propres dans le programme complet.
-- Place Dorian: mercredi et dimanche 10 h 30-20 h, samedi 10 h 30-21 h 30, chalets créatifs et atelier du Père Noël; vérifier la date de fin.
-- Vérifier la gratuité STAS le samedi annoncée au programme. Préserver les conseils bébé, accès, images et crédits, dates de fin, horaires ordinaires et exceptions des 24 et 31 décembre.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- https://www.saint-etienne.fr/mini-site/Noel
-- https://www.saint-etienne.fr/H%C3%B4tel-de-Ville
-- https://www.saint-etienne.fr/mini-site/sainte-barbe
-- https://www.saint-etienne.fr/mini-site/sainte-barbe/agenda/feu-dartifice-animations
-- https://www.saint-etienne.fr/sites/default/files/media/downloads/2026-sainte_magie_de_noel-programme_web_page.pdf
+![Vue de la place Jean-Jaurès à Saint-Étienne en juin 2025, hors marché de Noël](/images/articles/2026/10/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces-body-01.webp)
 
-## Affiliation
-Conserver l'offre Booking.com existante après vérification de la fiche; rechercher une billetterie partenaire uniquement pour une attraction précise si disponible, sans forcer.
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Place_Jean_Jaur%C3%A8s_-_Saint-%C3%89tienne_(FR42)_-_2025-06-29_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-Conserver le lien vers le Pass 4 musées de Saint-Étienne pour une pause culturelle.
+<!-- /article-image-body:01 -->
+
+Les trois places se rejoignent à pied. À l'Hôtel-de-Ville, près de 50 chalets proposent cadeaux et spécialités gourmandes. Des tables et bancs permettent de faire une pause, avec du mobilier adapté aux personnes à mobilité réduite.
+
+La [fiche municipale du village des chalets](https://www.saint-etienne.fr/H%C3%B4tel-de-Ville) indique les tarifs suivants:
+
+- Grande roue de 30 mètres: 6 € par adulte, 5 € pour les moins de 10 ans.
+- Carrousel: 2,50 € le tour, 7 € les quatre places.
+
+## Place Jean-Jaurès: patinoire et manèges
+
+Le [programme de Jean-Jaurès](https://www.saint-etienne.fr/mini-site/le-programme-de-noel-saint-etienne-arrive-le-13-novembre/agenda/noel-sur-la-place-jean) permet de préparer le budget des enfants:
+
+- Patinoire: 3 €, matériel compris. Gants obligatoires; vêtements imperméables conseillés.
+- Luge: dès 3 ans sans accompagnateur, 1 € la descente ou 5 € les six.
+- Sapin merveilleux: accessible aux tout-petits, 3 € par ticket ou 10 € les quatre.
+- Lutin Park: 2 € le tour ou 5 € les quatre.
+- Petit train: 45 minutes, 4 € par adulte, 3 € par enfant, gratuit avant 3 ans. Une formule à 5 € associe un trajet et deux descentes de luge.
+
+Les horaires propres à chaque attraction sont à vérifier sur place.
+
+## Place Dorian: artisans et Père Noël
+
+Les [chalets créatifs](https://www.saint-etienne.fr/agenda/les-chalets-creatifs-de-la-place-dorian) restent ouverts jusqu'au 23 décembre, les mercredis et dimanches de 10 h 30 à 20 h, les samedis jusqu'à 21 h 30 et exceptionnellement le vendredi 4 décembre de 14 h à 23 h.
+
+Pour rencontrer le Père Noël, son [atelier](https://www.saint-etienne.fr/agenda/latelier-du-pere-noel-0) annonce notamment les mercredis 2, 9, 16 et 23 décembre de 14 h à 19 h, le 4 décembre de 16 h à 20 h et les samedis 5 et 19 décembre de 14 h à 20 h. Les séances photo soutiennent une association locale.
+
+Les [spectacles de rue](https://www.saint-etienne.fr/agenda/les-feeries-de-noel-0) sont annoncés les week-ends jusqu'au 20 décembre, de 14 h à 17 h, sous réserve de la météo.
+
+## Horaires des chalets principaux et exceptions de décembre
+
+La Ville annonce pour les chalets des places de l'Hôtel-de-Ville et Jean-Jaurès:
+
+- **Du dimanche au jeudi:** 10 h 30 à 20 h.
+- **Vendredi et samedi:** 10 h 30 à 21 h 30.
+- **Vendredi 4 décembre, Sainte-Barbe:** jusqu'à 23 h.
+- **Jeudi 24 et jeudi 31 décembre:** fermeture à 18 h.
+- **Vendredi 25 décembre:** 14 h à 18 h, sur la base du volontariat des exposants. Tous les chalets ne seront donc pas forcément ouverts.
+
+L'accès au marché est libre; les achats et attractions sont payants. Les horaires des chalets ne garantissent pas ceux des manèges.
+
+## Sainte-Barbe: vendredi soir ou samedi après-midi?
+
+Le [vendredi 4 décembre](https://www.saint-etienne.fr/mini-site/sainte-barbe/agenda/feu-dartifice-animations), le rendez-vous du défilé est fixé à 19 h 30 place Jean-Jaurès, puis le feu d'artifice à 20 h 45 au Puits Couriot.
+
+Le [samedi 5 décembre](https://www.saint-etienne.fr/mini-site/sainte-barbe/agenda/bal-des-petits-mineurs-animations), le bal gratuit des petits mineurs se déroule de 14 h à 18 h à La Commune Mazerat, avec goûter offert aux enfants. Deux représentations gratuites de Germinal sont annoncées à l'Hôtel-de-Ville à 15 h 30 et 17 h 30. Cette journée est une alternative au feu d'artifice tardif pour les plus jeunes.
+
+## Venir en tram, en voiture ou avec une poussette
+
+<!-- article-image-body:02 -->
+
+![Tramway de Saint-Étienne photographié à la station Place Jean-Jaurès en 2020](/images/articles/2026/10/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces-body-02.webp)
+
+*Photo: [Smiley.toerist](https://commons.wikimedia.org/wiki/File:Saint-%C3%89tienne_tram_2020_2.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Les arrêts **Hôtel de Ville** et **Place Jean Jaurès** desservent les secteurs principaux du marché. Consultez les [itinéraires et informations trafic de la STAS](https://www.reseau-stas.fr/) pour choisir votre ligne et vérifier le retour, surtout les 4, 5, 24, 25 et 31 décembre. La nocturne du 4 décembre ne garantit pas un tram à 23 h. Le [programme municipal](https://www.saint-etienne.fr/sites/default/files/media/downloads/2026-sainte_magie_de_noel-programme_web_page.pdf) rappelle que le réseau STAS est gratuit le samedi.
+
+En voiture, mieux vaut choisir un parking public puis terminer à pied plutôt que de chercher une place devant les chalets. Le tram peut être pratique avec une poussette: Saint-Étienne Métropole présente les aménagements d'accessibilité de son réseau. Sur le marché, la foule et les files peuvent cependant gêner la circulation.
+
+## Avec un bébé: repas, change et pauses
+
+La sortie se déroule principalement dehors. Prévoyez vêtements chauds et solution autonome pour le repas ou le change: **les annonces municipales ne confirment ni table à langer ni micro-ondes accessibles aux visiteurs**. Une poussette peut être moins maniable lorsque les allées sont chargées; adaptez la durée à l'âge des enfants.
+
+Pour une pause culturelle à l'abri, notre [guide du Pass 4 musées de Saint-Étienne](https://www.fam-space.fr/articles/bons-plans/pass-4-musees-a-saint-etienne-est-il-interessant-pour-une-famille/) détaille les gratuités pour les jeunes et les cas où le pass vaut réellement le coût.
+
+## Passer la nuit à Saint-Étienne en famille
+
+Pour prolonger la sortie en week-end, le [Residhotel St Etienne Centre sur Booking.com](https://www.booking.com/hotel/fr/residhotel-st-etienne-centre.fr.html) est situé dans le centre historique, près de l'arrêt Hôtel de Ville. Ses logements proposent une kitchenette avec réfrigérateur et micro-ondes, utile pour les repas des enfants. Choisissez un logement dont la capacité correspond à toute la famille, plutôt qu'un studio prévu pour deux, et vérifiez avant réservation la disponibilité, les conditions et la possibilité d'un lit bébé.
 
 ## Article source exact à préserver et améliorer
 
