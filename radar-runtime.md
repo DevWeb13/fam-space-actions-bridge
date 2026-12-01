@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations"
-subtitle: "Du 25 novembre au 27 décembre: les chalets, les activités pour enfants et les accès."
-summary: "Marché de Noël de Reims 2026: horaires, petit train, grande roue, Regalia, foire et conseils pour venir en famille."
+subtitle: "Du 25 novembre au 27 décembre: Père Noël, petit train gratuit, horaires et accès."
+summary: "Marché de Noël de Reims 2026: horaires des chalets et du Père Noël, petit train gratuit, grande roue, Regalia, foire et parkings-relais."
 category: evenements
 location:
   city: Reims
@@ -75,8 +78,16 @@ sources:
     url: https://www.reims.fr/la-ville-de-reims/festivals-et-evenements/le-marche-de-noel-de-reims
   - title: Ville de Reims - Foire de Noël et des Rois
     url: https://www.reims.fr/la-ville-de-reims/festivals-et-evenements/le-marche-de-noel-de-reims/la-foire-de-noel-et-des-rois
+  - title: Département de la Marne - Marché de Noël 2026
+    url: https://www.marne.fr/agenda/marche-de-noel-de-reims/
+  - title: Explore Grand Est - Marché de Noël de Reims
+    url: https://www.explore-grandest.com/visitez-reims-et-son-marche-de-noel/
+  - title: Département de la Marne - Foire de Noël et des Rois
+    url: https://www.marne.fr/agenda/la-foire-de-noel-et-des-rois/
   - title: Grand Reims Mobilités - Parkings relais
     url: https://grandreims-mobilites.fr/fr/zo2-Parkings-Relais.html
+  - title: Grand Reims Mobilités - Gratuité des parkings pendant Noël
+    url: https://grandreims-mobilites.fr/fr/a/LOM9
   - title: Novotel Suites Reims Centre - Suites
     url: https://novotel-suites-reims.com/fr/suites.html
 eventEndsAt: 2026-12-27
@@ -97,7 +108,7 @@ affiliate:
   destination: Reims
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/index.md
   targetSha: b145e2bb72addad7f3dc0103f00a02832c057817
@@ -126,34 +137,99 @@ radar:
       - celui de reims
 ---
 
-## Mission retenue
-Corriger et compléter le guide existant du marché de Noël 2026 de Reims à partir des horaires et animations publiés pour l'édition actuelle.
+Le **marché de Noël de Reims 2026** se déroule du **25 novembre au 27 décembre** sur les **hautes Promenades Jean-Louis Schneiter** et l'**esplanade de la porte de Mars**, près de la gare Reims Centre. L'entrée est libre. Le marché compte environ **150 chalets**, des espaces d'artisanat et des animations pour enfants. La grande roue et la foire sont des attractions distinctes, payantes.
 
-## Pourquoi cette mission
-L'article sur master annonce les horaires du Père Noël et le prix du petit train comme inconnus, alors que le Département de la Marne publie les horaires du chalet du Père Noël et du train et confirme la gratuité de ce dernier. Explore Grand Est confirme aussi des horaires de marché divergents de l'article: **jeudi 11 h 30-22 h** (et non 21 h), ainsi qu'une exception **vendredi 11 décembre** pour Regalia (au lieu du samedi 12). Ces lacunes peuvent faire manquer une animation ou arriver après sa fermeture. La baisse d'impressions GSC reste de cause inconnue; l'amélioration est justifiée indépendamment. Le sujet est déjà traité dans cette page: aucun doublon à créer.
+## Horaires des chalets en 2026
 
-## Décision du lecteur
-Savoir à quelle heure partir selon le jour et l'âge des enfants, quelles animations sont gratuites, lesquelles sont payantes et comment combiner à pied le Village des Oursons, la grande roue et éventuellement Regalia sans confusion de lieux ni de dates.
+<!-- article-image-body:01 -->
 
-## Faits à traiter
-- Compléter la section enfants avec le **petit train gratuit**, le Village des Oursons et le Père Noël présent jusqu'au 24 décembre inclus. Horaires annoncés pour Père Noël et train: lundi, mardi, jeudi, vendredi 15 h-19 h; mercredi 11 h 30-19 h; samedi, dimanche et 21-23 décembre 11 h-19 h; 24 décembre 11 h-18 h. Ne pas garantir l'absence de file ni la gratuité d'une photo.
-- Corriger et harmoniser les horaires du marché: du 25 novembre au 20 décembre, jeudi et vendredi 11 h 30-22 h; conserver les autres horaires et les exceptions du 21 au 27 décembre, dont fermeture le 25. Vérifier les différences entre les sources avant toute formulation définitive.
-- Ajouter seulement les animations qui aident vraiment à choisir: dôme (semaine 14 h-16 h 30 puis 17 h-19 h 30; week-end 10 h-12 h également), chorale des 5, 12 et 19 décembre à 17 h 30 et animations musicales certains mercredis et vendredis; ne pas produire un catalogue exhaustif.
-- Corriger Regalia: séances gratuites les vendredis et samedis à 20 h jusqu'au 2 janvier 2027, **sauf le vendredi 11 décembre** selon Explore Grand Est. Vérifier cette exception et ne pas recopier l'ancienne réserve du samedi 12 décembre.
-- Pour la foire distincte, la page officielle du Département annonce du 5 décembre 2026 au 3 janvier 2027, avec parades les 13 et 23 décembre; son indication de tarif réduit le 3 décembre précède la date d'ouverture: ne pas la présenter sans résolution de cette contradiction. Préserver la distinction entre foire, marché, grande roue et Regalia.
-- Préserver les tarifs grande roue 8 € adulte / 6 € enfant et le budget type (sous réserve de confirmation), l'accès libre aux chalets, les cinq visuels/crédits existants, les conseils P+R et l'obligation d'un titre valide pour sortir (à revérifier), ainsi que la suite familiale Novotel sur Booking.com et le lien vers le musée automobile. Vérifier la liste des P+R, différente selon les opérateurs; ne pas supprimer un site encore valide sans preuve.
+![Stand de vin chaud installé au marché de Noël de Reims, photographié en décembre 2024.](/images/articles/2026/10/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces-body-01.webp)
 
-## Sources de départ
-- Département de la Marne, programme Marché de Noël 2026, horaires du chalet, du train et animations: https://www.marne.fr/agenda/marche-de-noel-de-reims/
-- Explore Grand Est, horaires détaillés, Regalia, train gratuit et animations: https://www.explore-grandest.com/visitez-reims-et-son-marche-de-noel/
-- Département de la Marne, Foire de Noël et des Rois 2026-2027: https://www.marne.fr/agenda/la-foire-de-noel-et-des-rois/
-- Ville de Reims, Marché de Noël: https://www.reims.fr/la-ville-de-reims/festivals-et-evenements/le-marche-de-noel-de-reims
+*Photo: [Lucas Tabary-Maujean](https://commons.wikimedia.org/wiki/File:Stand_de_vin_chaud_au_march%C3%A9_de_No%C3%ABl_de_Reims_(PTX1199).jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Affiliation
-L'entrée du marché, le petit train et Regalia sont gratuits; ne pas chercher à les monétiser. Conserver le Novotel Suites Reims Centre pour les familles qui choisissent un séjour, sans promettre de prix ni de chambres disponibles.
+<!-- /article-image-body:01 -->
 
-## Continuations internes
-Conserver le lien vers le guide du Musée Automobile Reims-Champagne pour prolonger le séjour; ne pas développer ce musée dans l'article. Pas de nouvelle page Noël à Reims.
+Selon le [programme du Département de la Marne](https://www.marne.fr/agenda/marche-de-noel-de-reims/), publié le 1er décembre, **du 25 novembre au 20 décembre**:
+
+- **Lundi:** 14h-20h.
+- **Mardi et mercredi:** 11h30-21h.
+- **Jeudi et vendredi:** 11h30-22h.
+- **Samedi:** 10h-22h.
+- **Dimanche:** 10h-20h.
+
+**Du 21 au 27 décembre**, les horaires changent:
+
+- **Lundi 21:** 11h-20h.
+- **Mardi 22 et mercredi 23:** 11h-21h.
+- **Jeudi 24:** 11h-18h.
+- **Vendredi 25:** **fermé**.
+- **Samedi 26:** 10h-22h.
+- **Dimanche 27:** 10h-18h, dernier jour.
+
+Une matinée de week-end convient aux familles avec de jeunes enfants; pour profiter des lumières, privilégiez la fin d'après-midi. Avant le 21 décembre, **le marché n'ouvre pas avant 14h le lundi**.
+
+## Petit train et animations pour les enfants
+
+<!-- article-image-body:02 -->
+
+![La porte de Mars, arc antique de Reims près de l'esplanade accueillant une partie du marché de Noël.](/images/articles/2026/10/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces-body-02.webp)
+
+*Photo: [Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens . Example: © Ad Meskens / Wikimedia Commons If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated. This image is not in the public domain. A statement such as "From Wikimedia Commons" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license.](https://commons.wikimedia.org/wiki/File:Reims_Porte_de_Mars_03.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Au Village des Oursons, le **petit train est gratuit**. Le chalet du Père Noël et le train suivent les créneaux suivants jusqu'au 24 décembre:
+
+- Lundi, mardi, jeudi et vendredi: 15h-19h.
+- Mercredi: 11h30-19h.
+- Samedi, dimanche et du 21 au 23 décembre: 11h-19h.
+- Jeudi 24 décembre: 11h-18h.
+
+Le Père Noël ne sera plus présent après le 24 décembre. Le tarif éventuel des photos et les conditions d'âge du train ne sont pas précisés.
+
+Le dôme d'animations accueille les visiteurs en semaine de 14h à 16h30 puis de 17h à 19h30, avec un créneau supplémentaire de 10h à 12h le week-end. Une chorale chante à 17h30 les samedis 5, 12 et 19 décembre; des groupes musicaux animent aussi les mercredis et vendredis après-midi. Vérifiez les horaires particuliers du dôme pendant les fêtes.
+
+Avec des petits, arrivez vers 11h un samedi ou un dimanche pour commencer par le train et le Père Noël, puis déjeuner près des chalets. Le village des artisans et la Boutique #rémoise complètent la promenade.
+
+## Grande roue et Regalia: tarifs et dates
+
+<!-- article-image-body:03 -->
+
+![Projection lumineuse du spectacle Regalia sur la façade de la cathédrale de Reims en 2022.](/images/articles/2026/10/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces-body-03.webp)
+
+*Photo: [Schokifaktor](https://commons.wikimedia.org/wiki/File:Regalia_Reims.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+La **grande roue** se trouve **place Drouet-d'Erlon**. Elle est annoncée du **14 novembre 2026 au 10 janvier 2027**, de **10h à 22h**, à **8 € par adulte** et **6 € par enfant**, soit **28 € pour deux adultes et deux enfants** aux tarifs annoncés. Vérifiez les conditions d'âge et les prix définitifs avant de partir.
+
+Le spectacle son et lumière **Regalia**, projeté sur la **cathédrale**, est **gratuit**. Le [programme touristique régional](https://www.explore-grandest.com/visitez-reims-et-son-marche-de-noel/) annonce des projections à 20h les vendredis et samedis jusqu'au **2 janvier 2027**, avec une exception le vendredi 11 décembre. Comptez environ dix minutes de spectacle. Une information municipale antérieure indiquait plutôt le 12 décembre comme exception: vérifiez la séance avant de prévoir une soirée spécialement les 11 ou 12 décembre.
+
+Depuis le marché, poursuivez à pied vers la place Drouet-d'Erlon pour la grande roue, puis vers le parvis de la cathédrale si vous souhaitez assister à Regalia. Prévoyez une pause repas et des vêtements chauds si vous restez jusqu'à 20h.
+
+## Et la foire de Noël et des Rois?
+
+La [foire de Noël et des Rois](https://www.reims.fr/la-ville-de-reims/festivals-et-evenements/le-marche-de-noel-de-reims/la-foire-de-noel-et-des-rois) est une **fête foraine distincte**, située **chaussée Bocquaine**, près du stade Delaune. Le [Département de la Marne](https://www.marne.fr/agenda/la-foire-de-noel-et-des-rois/) annonce une ouverture du **5 décembre 2026 au 3 janvier 2027**, un feu d'artifice le 5 décembre à 21h et des parades les 13 et 23 décembre. Une ancienne indication municipale mentionnait le 4 janvier comme date de fin: vérifiez avant de prévoir une visite à cette date. Les prix et horaires des manèges restent à contrôler.
+
+## Budget et accès depuis la gare
+
+<!-- article-image-body:04 -->
+
+![Façade de la gare Reims Centre, point d'arrivée à pied pour rejoindre les hautes Promenades.](/images/articles/2026/10/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces-body-04.webp)
+
+*Photo: [Dguendel](https://commons.wikimedia.org/wiki/File:Reims,_the_main_railway_station.JPG) - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:04 -->
+
+**La promenade dans le marché est gratuite**; les achats aux chalets et les manèges sont facultatifs et payants. Regalia est gratuit. Depuis la **gare Reims Centre**, les hautes Promenades sont accessibles à pied, ce qui facilite une visite sans voiture.
+
+Pour les automobilistes, les parkings-relais **Thillois, Neufchâtel, Hôpital Debré et Belges** sont ouverts **24h/24**. Le réseau annonce le [stationnement gratuit du 25 novembre au 27 décembre 2026](https://grandreims-mobilites.fr/fr/a/LOM9), à condition de voyager avec un titre de transport validé. Le trajet en bus ou tram reste payant selon le titre utilisé. La hauteur maximale des parkings est de 2,10 m. Pour en sortir, le [réseau Grand Reims Mobilités](https://grandreims-mobilites.fr/fr/zo2-Parkings-Relais.html) demande un **titre de transport compatible et validé** à présenter à la barrière. **Les tickets SMS et les abonnements Presto n'ouvrent pas la barrière**. Vérifiez le titre choisi et les horaires des transports pour le retour.
+
+## Où dormir à Reims avec des enfants?
+
+Pour une nuit près de la gare, le [**Novotel Suites Reims Centre sur Booking.com**](https://www.booking.com/hotel/fr/suitenovotel-reims-centre.fr.html), **1 rue Édouard Mignot**, propose des suites de **30 m²** avec kitchenette. Les catégories **Supérieure** et **Exécutive** sont annoncées pour **deux adultes et deux enfants**, contrairement à la catégorie « Suite » classique, prévue pour trois personnes. Un lit bébé est proposé sur demande. Vérifiez les couchages, les âges acceptés, le prix, la disponibilité et les conditions d'annulation avant réservation.
+
+Pour prolonger le séjour avec une visite à l'intérieur, découvrez notre guide du [**Musée Automobile Reims-Champagne en famille**](/articles/activites/musee-automobile-reims-champagne-en-famille-que-voir-et-comment-preparer-sa-visite/).
 
 ## Article source exact à préserver et améliorer
 
