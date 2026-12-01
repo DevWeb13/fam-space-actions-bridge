@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,379 +8,1105 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-## Candidat validé de la phase précédente
-
----
-title: "Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès"
-subtitle: "Grande roue, patinoire, Père Noël et Sainte-Barbe: tarifs et horaires pour choisir sa sortie"
-summary: Du 21 novembre au 31 décembre 2026, trois places accueillent les festivités de Noël à Saint-Étienne. Retrouvez les tarifs des manèges, les horaires des chalets et le programme des 4 et 5 décembre.
-category: evenements
-location:
-  city: Saint-Étienne
-  department: Loire
-  region: Auvergne-Rhône-Alpes
-image:
-  src: /images/articles/2026/10/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces.webp
-  alt: Chalet de décorations au marché de Noël de Saint-Étienne, photographié en 2019
-sources:
-  - title: Ville de Saint-Étienne - Magazine municipal de novembre 2026, page 15
-    url: https://www.saint-etienne.fr/sites/default/files/media/downloads/116-2026-mag_vse_web.pdf
-  - title: Ville de Saint-Étienne - Marché de Noël 2026, dates et horaires des chalets
-    url: https://connect.saint-etienne.fr/demarche/417/4
-  - title: STAS - Itinéraires, horaires et informations trafic
-    url: https://www.reseau-stas.fr/
-  - title: Saint-Étienne Métropole - Transports en commun et accessibilité
-    url: https://www.saint-etienne-metropole.fr/habiter-se-deplacer/deplacement-et-mobilite/en-transports-en-commun
-  - title: Village des chalets, horaires et tarifs
-    url: https://www.saint-etienne.fr/H%C3%B4tel-de-Ville
-  - title: Attractions Jean-Jaurès
-    url: https://www.saint-etienne.fr/mini-site/le-programme-de-noel-saint-etienne-arrive-le-13-novembre/agenda/noel-sur-la-place-jean
-  - title: Chalets créatifs
-    url: https://www.saint-etienne.fr/agenda/les-chalets-creatifs-de-la-place-dorian
-  - title: Atelier du Père Noël
-    url: https://www.saint-etienne.fr/agenda/latelier-du-pere-noel-0
-  - title: Féeries de Noël
-    url: https://www.saint-etienne.fr/agenda/les-feeries-de-noel-0
-  - title: Sainte-Barbe vendredi
-    url: https://www.saint-etienne.fr/mini-site/sainte-barbe/agenda/feu-dartifice-animations
-  - title: Sainte-Barbe samedi
-    url: https://www.saint-etienne.fr/mini-site/sainte-barbe/agenda/bal-des-petits-mineurs-animations
-  - title: Programme municipal complet
-    url: https://www.saint-etienne.fr/sites/default/files/media/downloads/2026-sainte_magie_de_noel-programme_web_page.pdf
-eventEndsAt: 2026-12-31
-reviewAt: 2026-11-19
-topic:
-  key: evenements|saint-etienne|marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces|2026
-  keywords:
-    - marché de Noël Saint-Étienne 2026
-    - marché de Noël Saint-Étienne horaires
-    - Noël à Sainté avec enfants
-slug: marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces
-status: published
-publishedAt: 2026-10-28T18:37:08.909Z
-updatedAt: 2026-11-14T19:29:50.056Z
-readingTime: 6
-affiliate:
-  enabled: true
-  type: travel
-  destination: Saint-Étienne
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/evenements/(2026)/(10)/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/index.md
-  targetSha: cb9100c9ba9f162d4c92ef90d193128e7e80b74f
-  targetUrl: /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/
-  decision: Choisir le bon jour et la bonne place selon les attractions des enfants, les horaires exceptionnels et les festivités de la Sainte-Barbe.
-  affiliationPotential: Conserver le Residhotel St Etienne Centre sur Booking.com sous réserve de capacité et disponibilité; marché libre, aucune billetterie partenaire confirmée.
-  gsc:
-    retrievedAt: 2026-11-30T06:32:01.254Z
-    dataThrough: 2026-11-28
-    signal: needs_query_check
-    basis: Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.
-    peakStart: 2026-11-15
-    peakEnd: 2026-11-21
-    recentStart: 2026-11-22
-    recentEnd: 2026-11-28
-    peakImpressions: 77
-    recentImpressions: 49
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - marché de Noël Saint-Étienne 2026
-      - marché de Noël Saint-Étienne horaires
-      - Noël à Sainté avec enfants
----
-
-<!-- article-image-credit -->
-*Photo: [Touam (Hervé Agnoux)](https://commons.wikimedia.org/wiki/File:No%C3%ABl-D%C3%A9co.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Le **marché de Noël de Saint-Étienne 2026 se déroule du 21 novembre au 31 décembre** dans le centre-ville. Aux chalets des places de l'Hôtel-de-Ville et Jean-Jaurès s'ajoute un espace d'artisans et de producteurs **place Dorian**, qui n'ouvre pas tous les jours. Pour les manèges et la glisse, privilégiez Jean-Jaurès; pour les cadeaux artisanaux, choisissez un jour d'ouverture de Dorian.
-
-## Trois places à découvrir, mais pas les mêmes jours
-
-<!-- article-image-body:01 -->
-
-![Vue de la place Jean-Jaurès à Saint-Étienne en juin 2025, hors marché de Noël](/images/articles/2026/10/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces-body-01.webp)
-
-*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Place_Jean_Jaur%C3%A8s_-_Saint-%C3%89tienne_(FR42)_-_2025-06-29_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Les trois places se rejoignent à pied. À l'Hôtel-de-Ville, près de 50 chalets proposent cadeaux et spécialités gourmandes. Des tables et bancs permettent de faire une pause, avec du mobilier adapté aux personnes à mobilité réduite.
-
-La [fiche municipale du village des chalets](https://www.saint-etienne.fr/H%C3%B4tel-de-Ville) indique les tarifs suivants:
-
-- Grande roue de 30 mètres: 6 € par adulte, 5 € pour les moins de 10 ans.
-- Carrousel: 2,50 € le tour, 7 € les quatre places.
-
-## Place Jean-Jaurès: patinoire et manèges
-
-Le [programme de Jean-Jaurès](https://www.saint-etienne.fr/mini-site/le-programme-de-noel-saint-etienne-arrive-le-13-novembre/agenda/noel-sur-la-place-jean) permet de préparer le budget des enfants:
-
-- Patinoire: 3 €, matériel compris. Gants obligatoires; vêtements imperméables conseillés.
-- Luge: dès 3 ans sans accompagnateur, 1 € la descente ou 5 € les six.
-- Sapin merveilleux: accessible aux tout-petits, 3 € par ticket ou 10 € les quatre.
-- Lutin Park: 2 € le tour ou 5 € les quatre.
-- Petit train: 45 minutes, 4 € par adulte, 3 € par enfant, gratuit avant 3 ans. Une formule à 5 € associe un trajet et deux descentes de luge.
-
-Les horaires propres à chaque attraction sont à vérifier sur place.
-
-## Place Dorian: artisans et Père Noël
-
-Les [chalets créatifs](https://www.saint-etienne.fr/agenda/les-chalets-creatifs-de-la-place-dorian) restent ouverts jusqu'au 23 décembre, les mercredis et dimanches de 10 h 30 à 20 h, les samedis jusqu'à 21 h 30 et exceptionnellement le vendredi 4 décembre de 14 h à 23 h.
-
-Pour rencontrer le Père Noël, son [atelier](https://www.saint-etienne.fr/agenda/latelier-du-pere-noel-0) annonce notamment les mercredis 2, 9, 16 et 23 décembre de 14 h à 19 h, le 4 décembre de 16 h à 20 h et les samedis 5 et 19 décembre de 14 h à 20 h. Les séances photo soutiennent une association locale.
-
-Les [spectacles de rue](https://www.saint-etienne.fr/agenda/les-feeries-de-noel-0) sont annoncés les week-ends jusqu'au 20 décembre, de 14 h à 17 h, sous réserve de la météo.
-
-## Horaires des chalets principaux et exceptions de décembre
-
-La Ville annonce pour les chalets des places de l'Hôtel-de-Ville et Jean-Jaurès:
-
-- **Du dimanche au jeudi:** 10 h 30 à 20 h.
-- **Vendredi et samedi:** 10 h 30 à 21 h 30.
-- **Vendredi 4 décembre, Sainte-Barbe:** jusqu'à 23 h.
-- **Jeudi 24 et jeudi 31 décembre:** fermeture à 18 h.
-- **Vendredi 25 décembre:** 14 h à 18 h, sur la base du volontariat des exposants. Tous les chalets ne seront donc pas forcément ouverts.
-
-L'accès au marché est libre; les achats et attractions sont payants. Les horaires des chalets ne garantissent pas ceux des manèges.
-
-## Sainte-Barbe: vendredi soir ou samedi après-midi?
-
-Le [vendredi 4 décembre](https://www.saint-etienne.fr/mini-site/sainte-barbe/agenda/feu-dartifice-animations), le rendez-vous du défilé est fixé à 19 h 30 place Jean-Jaurès, puis le feu d'artifice à 20 h 45 au Puits Couriot.
-
-Le [samedi 5 décembre](https://www.saint-etienne.fr/mini-site/sainte-barbe/agenda/bal-des-petits-mineurs-animations), le bal gratuit des petits mineurs se déroule de 14 h à 18 h à La Commune Mazerat, avec goûter offert aux enfants. Deux représentations gratuites de Germinal sont annoncées à l'Hôtel-de-Ville à 15 h 30 et 17 h 30. Cette journée est une alternative au feu d'artifice tardif pour les plus jeunes.
-
-## Venir en tram, en voiture ou avec une poussette
-
-<!-- article-image-body:02 -->
-
-![Tramway de Saint-Étienne photographié à la station Place Jean-Jaurès en 2020](/images/articles/2026/10/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces-body-02.webp)
-
-*Photo: [Smiley.toerist](https://commons.wikimedia.org/wiki/File:Saint-%C3%89tienne_tram_2020_2.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Les arrêts **Hôtel de Ville** et **Place Jean Jaurès** desservent les secteurs principaux du marché. Consultez les [itinéraires et informations trafic de la STAS](https://www.reseau-stas.fr/) pour choisir votre ligne et vérifier le retour, surtout les 4, 5, 24, 25 et 31 décembre. La nocturne du 4 décembre ne garantit pas un tram à 23 h. Le [programme municipal](https://www.saint-etienne.fr/sites/default/files/media/downloads/2026-sainte_magie_de_noel-programme_web_page.pdf) rappelle que le réseau STAS est gratuit le samedi.
-
-En voiture, mieux vaut choisir un parking public puis terminer à pied plutôt que de chercher une place devant les chalets. Le tram peut être pratique avec une poussette: Saint-Étienne Métropole présente les aménagements d'accessibilité de son réseau. Sur le marché, la foule et les files peuvent cependant gêner la circulation.
-
-## Avec un bébé: repas, change et pauses
-
-La sortie se déroule principalement dehors. Prévoyez vêtements chauds et solution autonome pour le repas ou le change: **les annonces municipales ne confirment ni table à langer ni micro-ondes accessibles aux visiteurs**. Une poussette peut être moins maniable lorsque les allées sont chargées; adaptez la durée à l'âge des enfants.
-
-Pour une pause culturelle à l'abri, notre [guide du Pass 4 musées de Saint-Étienne](https://www.fam-space.fr/articles/bons-plans/pass-4-musees-a-saint-etienne-est-il-interessant-pour-une-famille/) détaille les gratuités pour les jeunes et les cas où le pass vaut réellement le coût.
-
-## Passer la nuit à Saint-Étienne en famille
-
-Pour prolonger la sortie en week-end, le [Residhotel St Etienne Centre sur Booking.com](https://www.booking.com/hotel/fr/residhotel-st-etienne-centre.fr.html) est situé dans le centre historique, près de l'arrêt Hôtel de Ville. Ses logements proposent une kitchenette avec réfrigérateur et micro-ondes, utile pour les repas des enfants. Choisissez un logement dont la capacité correspond à toute la famille, plutôt qu'un studio prévu pour deux, et vérifiez avant réservation la disponibilité, les conditions et la possibilité d'un lit bébé.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/evenements/(2026)/(10)/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/index.md
-
----
-title: "Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès"
-subtitle: Grande roue à l'Hôtel-de-Ville, artisans place Dorian et horaires particuliers à Noël
-summary: "Du 21 novembre au 31 décembre 2026, découvrez le marché de Noël de Saint-Étienne en famille. Les chalets de la place Dorian ouvrent seulement certains jours jusqu'au 23 décembre: voici comment choisir sa visite."
-category: evenements
-location:
-  city: Saint-Étienne
-  department: Loire
-  region: Auvergne-Rhône-Alpes
-image:
-  src: /images/articles/2026/10/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces.webp
-  alt: Chalet de décorations au marché de Noël de Saint-Étienne, photographié en 2019
-sources:
-  - title: Ville de Saint-Étienne - Magazine municipal de novembre 2026, page 15
-    url: https://www.saint-etienne.fr/sites/default/files/media/downloads/116-2026-mag_vse_web.pdf
-  - title: Ville de Saint-Étienne - Marché de Noël 2026, dates et horaires des chalets
-    url: https://connect.saint-etienne.fr/demarche/417/4
-  - title: STAS - Itinéraires, horaires et informations trafic
-    url: https://www.reseau-stas.fr/
-  - title: Saint-Étienne Métropole - Transports en commun et accessibilité
-    url: https://www.saint-etienne-metropole.fr/habiter-se-deplacer/deplacement-et-mobilite/en-transports-en-commun
-eventEndsAt: 2026-12-31
-reviewAt: 2026-11-19
-topic:
-  key: evenements|saint-etienne|marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces|2026
-  keywords:
-    - marché de Noël Saint-Étienne 2026
-    - marché de Noël Saint-Étienne horaires
-    - Noël à Sainté avec enfants
-slug: marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces
-status: published
-publishedAt: 2026-10-28T18:37:08.909Z
-updatedAt: 2026-11-14T19:29:50.056Z
-readingTime: 4
-affiliate:
-  enabled: true
-  type: travel
-  destination: Saint-Étienne
----
-
-<!-- article-image-credit -->
-*Photo: [Touam (Hervé Agnoux)](https://commons.wikimedia.org/wiki/File:No%C3%ABl-D%C3%A9co.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Le **marché de Noël de Saint-Étienne 2026 se déroule du 21 novembre au 31 décembre** dans le centre-ville. Aux chalets des places de l'Hôtel-de-Ville et Jean-Jaurès s'ajoute un espace d'artisans et de producteurs **place Dorian**, qui n'ouvre pas tous les jours. La grande roue est annoncée place de l'Hôtel-de-Ville.
-
-## Trois places à découvrir, mais pas les mêmes jours
-
-<!-- article-image-body:01 -->
-
-![Vue de la place Jean-Jaurès à Saint-Étienne en juin 2025, hors marché de Noël](/images/articles/2026/10/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces-body-01.webp)
-
-*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Place_Jean_Jaur%C3%A8s_-_Saint-%C3%89tienne_(FR42)_-_2025-06-29_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Les chalets principaux sont installés **places de l'Hôtel-de-Ville et Jean-Jaurès**, accessibles à pied l'une depuis l'autre. La Ville annonce aussi une **grande roue place de l'Hôtel-de-Ville**, sans préciser son tarif ni ses horaires propres dans le programme consulté.
-
-**Place Dorian**, des chalets réunissent artisans, créateurs et producteurs locaux. Ils sont annoncés **les mercredis, samedis et dimanches du 21 novembre au 23 décembre 2026**. Pour découvrir ces stands et chercher des cadeaux locaux, privilégiez l'un de ces jours. Les horaires détaillés propres à cet espace ne sont pas confirmés séparément.
-
-Le [magazine municipal de novembre 2026, page 15](https://www.saint-etienne.fr/sites/default/files/media/downloads/116-2026-mag_vse_web.pdf) présente ces espaces. La promenade entre les chalets ne fait pas l'objet d'une billetterie annoncée; prévoyez un budget pour les achats, gourmandises et attractions.
-
-## Horaires des chalets principaux et exceptions de décembre
-
-La Ville annonce pour les chalets des places de l'Hôtel-de-Ville et Jean-Jaurès:
-
-- **Du dimanche au jeudi:** 10 h 30 à 20 h.
-- **Vendredi et samedi:** 10 h 30 à 21 h 30.
-- **Samedi 5 décembre, Sainte-Barbe:** jusqu'à 23 h.
-- **Jeudi 24 et jeudi 31 décembre:** fermeture à 18 h.
-- **Vendredi 25 décembre:** 14 h à 19 h, sur la base du volontariat des exposants. Tous les chalets ne seront donc pas forcément ouverts.
-
-Ces horaires ne doivent pas être appliqués automatiquement aux chalets de la place Dorian ni à la grande roue. Pour les illuminations avec de jeunes enfants, la fin d'après-midi peut être pratique. Le 5 décembre, vérifiez séparément le programme de la Sainte-Barbe: la nocturne des chalets ne garantit pas une animation précise.
-
-## Venir en tram, en voiture ou avec une poussette
-
-<!-- article-image-body:02 -->
-
-![Tramway de Saint-Étienne photographié à la station Place Jean-Jaurès en 2020](/images/articles/2026/10/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces-body-02.webp)
-
-*Photo: [Smiley.toerist](https://commons.wikimedia.org/wiki/File:Saint-%C3%89tienne_tram_2020_2.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Les arrêts **Hôtel de Ville** et **Place Jean Jaurès** desservent les secteurs principaux du marché. Consultez les [itinéraires et informations trafic de la STAS](https://www.reseau-stas.fr/) pour choisir votre ligne et vérifier le retour, surtout les 5, 24, 25 et 31 décembre. La fermeture des chalets à 23 h le 5 décembre ne garantit pas un tram à cette heure.
-
-En voiture, mieux vaut choisir un parking public puis terminer à pied plutôt que de chercher une place devant les chalets. Le tram peut être pratique avec une poussette: Saint-Étienne Métropole présente les aménagements d'accessibilité de son réseau. Sur le marché, la foule et les files peuvent cependant gêner la circulation.
-
-## Avec un bébé: repas, change et pauses
-
-La sortie se déroule principalement dehors. Prévoyez vêtements chauds et solution autonome pour le repas ou le change: **les annonces municipales ne confirment ni table à langer ni micro-ondes accessibles aux visiteurs**. Une poussette peut être moins maniable lorsque les allées sont chargées; adaptez la durée à l'âge des enfants.
-
-Pour une pause culturelle à l'abri, notre [guide du Pass 4 musées de Saint-Étienne](https://www.fam-space.fr/articles/bons-plans/pass-4-musees-a-saint-etienne-est-il-interessant-pour-une-famille/) détaille les gratuités pour les jeunes et les cas où le pass vaut réellement le coût.
-
-## Passer la nuit à Saint-Étienne en famille
-
-Pour prolonger la sortie en week-end, le [Residhotel St Etienne Centre sur Booking.com](https://www.booking.com/hotel/fr/residhotel-st-etienne-centre.fr.html) est situé dans le centre historique, près de l'arrêt Hôtel de Ville. Ses logements proposent une kitchenette avec réfrigérateur et micro-ondes, utile pour les repas des enfants. Choisissez un logement dont la capacité correspond à toute la famille, plutôt qu'un studio prévu pour deux, et vérifiez avant réservation la disponibilité, les conditions et la possibilité d'un lit bébé.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/bons-plans/pass-4-musees-a-saint-etienne-est-il-interessant-pour-une-famille/ | Pass 4 musées à Saint-Étienne: est-il intéressant pour une famille? | bons-plans | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
-- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
-- /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
-- /articles/evenements/marche-de-noel-de-bordeaux-2026-en-famille-dates-animations-et-acces/ | Marché de Noël de Bordeaux 2026 en famille: horaires, animations et budget | evenements | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations | evenements | Reims, Marne, Grand Est
-- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
-- /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès | evenements | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
-- /articles/evenements/festival-tete-de-mioche-2027-a-l-horme-quels-spectacles-choisir-avec-les-enfants/ | Festival Tête de mioche 2027 à L'Horme: quels spectacles choisir avec les enfants ? | evenements | L'Horme, Loire, Auvergne-Rhône-Alpes
-- /articles/voyages/charlieu-en-famille-abbaye-musees-et-balades-dans-la-loire/ | Charlieu en famille: abbaye, musées et balades dans la Loire | voyages | Charlieu, Loire, Auvergne-Rhône-Alpes
-- /articles/sorties/chateau-de-boutheon-avec-des-enfants-chateau-parc-ou-billet-couple/ | Château de Bouthéon avec des enfants: château, parc ou billet couplé? | sorties | Andrézieux-Bouthéon, Loire, Auvergne-Rhône-Alpes
-- /articles/activites/escape-game-du-chateau-de-la-roche-en-famille-alerte-submersion-des-10-ans/ | Escape game du Château de la Roche en famille: Alerte Submersion dès 10 ans | activites | Saint-Priest-la-Roche, Loire, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/cantine-et-periscolaire-a-roanne-les-demarches-avant-la-rentree-2026/ | Cantine et périscolaire à Roanne: les démarches avant la rentrée 2026 | vie-pratique | Roanne, Loire, Auvergne-Rhône-Alpes
-- /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | Luminiscence à Lille en famille: préparer sa soirée à la Treille | evenements | Lille, Nord, Hauts-de-France
-- /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/ | Médiévales de Provins 2027 en famille: dates, billets et conseils | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes en février 2027: que choisir pendant les vacances ? | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille/ | Cité immersive des Fables à Paris: découvrir La Fontaine en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/sculptures-sur-glace-et-neige-a-valloire-en-janvier-2027/ | Sculptures sur glace et neige à Valloire en janvier 2027 | evenements | Valloire, Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/seraphine-louis-a-metz-decouvrir-l-exposition-avec-les-enfants/ | Séraphine Louis à Metz: découvrir l’exposition avec les enfants | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/ | Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ? | evenements | Lozère, Occitanie
-
-### Historique Radar lié
-
-- opportunity | /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | 2026-10-19T13:54:07.745Z
-- opportunity | /articles/evenements/marche-de-noel-de-bordeaux-2026-en-famille-dates-animations-et-acces/ | 2026-10-21T07:36:18.372Z
-- opportunity | /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | 2026-10-29T11:32:05.289Z
-- refresh | /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | 2026-11-17T16:35:11.281Z
-- opportunity | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-10-29T00:28:19.695Z
-- refresh | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-11-17T19:34:24.194Z
-- opportunity | /articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/ | 2026-10-20T00:30:38.975Z
-- opportunity | /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | 2026-10-28T18:37:09.008Z
-- refresh | /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | 2026-11-14T19:29:50.155Z
-- opportunity | /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | 2026-10-19T06:36:34.978Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-30T06:32:01.254Z",
+  "dataThrough": "2026-11-28",
+  "from": "2026-11-01",
+  "refresh": [
+    {
+      "url": "/articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/",
+      "title": "Transport scolaire en Ariège: gratuité liO, inscription et aide si aucun car ne dessert votre domicile",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-06T13:59:34+01:00",
+      "location": {
+        "city": "",
+        "department": "Ariège",
+        "region": "Occitanie"
+      },
+      "ageDays": 24,
+      "rapidDrop": true,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-11-26",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 32,
+      "recentImpressions": 7,
+      "score": 75,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.25,
+      "focusQueries": [
+        "lio ariege",
+        "transport scolaire",
+        "transport scolaire foix"
+      ]
+    },
+    {
+      "url": "/articles/activites/grottes-de-sare-en-famille-visite-tarifs-et-conseils-pratiques/",
+      "title": "Grottes de Sare en famille: visite, tarifs et conseils pratiques",
+      "category": "activites",
+      "publishedAt": "2026-11-03T13:02:45+01:00",
+      "location": {
+        "city": "Sare",
+        "department": "Pyrénées-Atlantiques",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 27,
+      "rapidDrop": true,
+      "peakStart": "2026-11-08",
+      "peakEnd": "2026-11-10",
+      "recentStart": "2026-11-26",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "les grottes de sare",
+        "avis sur grottes de sare",
+        "billets pour grottes de sare",
+        "visite tarif grotte de sare"
+      ]
+    },
+    {
+      "url": "/articles/sorties/sentier-des-salines-de-montjoly-en-famille-mangrove-oiseaux-et-plage/",
+      "title": "Sentier des Salines de Montjoly en famille: mangrove, oiseaux et plage",
+      "category": "sorties",
+      "publishedAt": "2026-11-10T01:58:44+01:00",
+      "location": {
+        "city": "Rémire-Montjoly",
+        "department": "Guyane",
+        "region": "Guyane"
+      },
+      "ageDays": 20,
+      "rapidDrop": true,
+      "peakStart": "2026-11-21",
+      "peakEnd": "2026-11-23",
+      "recentStart": "2026-11-26",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 21,
+      "recentImpressions": 5,
+      "score": 48,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "salines de montjoly",
+        "sortie famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/",
+      "title": "Noël 2026 à Toulon en famille: marché, patinoire et horaires",
+      "category": "evenements",
+      "publishedAt": "2026-10-31T10:28:17.323Z",
+      "location": {
+        "city": "Toulon",
+        "department": "Var",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 30,
+      "rapidDrop": true,
+      "peakStart": "2026-11-01",
+      "peakEnd": "2026-11-03",
+      "recentStart": "2026-11-26",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 47,
+      "recentImpressions": 9,
+      "score": 149,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 47 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 1,
+      "focusQueries": [
+        "marche noel toulon 2026",
+        "activités en famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/",
+      "title": "Noël 2026 à Rochefort-en-Terre avec des enfants: village et illuminations",
+      "category": "evenements",
+      "publishedAt": "2026-10-22T00:03:36+02:00",
+      "location": {
+        "city": "Rochefort-en-Terre",
+        "department": "Morbihan",
+        "region": "Bretagne"
+      },
+      "ageDays": 39,
+      "rapidDrop": false,
+      "peakStart": "2026-11-01",
+      "peakEnd": "2026-11-07",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 290,
+      "recentImpressions": 22,
+      "score": 268,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.018,
+      "focusQueries": [
+        "rochefort en terre noel 2026",
+        "marché de noel rochefort en terre 2026",
+        "rochefort en terre marche de noel 2026",
+        "noel rochefort en terre 2026",
+        "rochefort en terre noel"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/",
+      "title": "Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T18:37:08.909Z",
+      "location": {
+        "city": "Saint-Étienne",
+        "department": "Loire",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 33,
+      "rapidDrop": false,
+      "peakStart": "2026-11-15",
+      "peakEnd": "2026-11-21",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 77,
+      "recentImpressions": 49,
+      "score": 63,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Saint-Étienne 2026",
+        "marché de Noël Saint-Étienne horaires",
+        "Noël à Sainté avec enfants"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/",
+      "title": "Parc floral d’Orléans gratuit en hiver: horaires et sortie avec les enfants",
+      "category": "bons-plans",
+      "publishedAt": "2026-10-26T22:02:51+01:00",
+      "location": {
+        "city": "Orléans",
+        "department": "Loiret",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 35,
+      "rapidDrop": false,
+      "peakStart": "2026-11-01",
+      "peakEnd": "2026-11-07",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 65,
+      "recentImpressions": 10,
+      "score": 55,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Parc floral Orléans gratuit hiver 2026 2027",
+        "Parc floral de La Source enfants",
+        "sortie gratuite famille Loiret"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festi-di-natali-2026-a-bonifacio-le-marche-de-noel-en-famille/",
+      "title": "Festi di Natali 2026 à Bonifacio: le marché de Noël en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-07T01:59:12+01:00",
+      "location": {
+        "city": "Bonifacio",
+        "department": "Corse-du-Sud",
+        "region": "Corse"
+      },
+      "ageDays": 23,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 141,
+      "recentImpressions": 86,
+      "score": 55,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Festi di Natali Bonifacio 2026",
+        "marché de Noël Bonifacio famille",
+        "Noël Corse-du-Sud enfants"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "location": {
+        "city": "Sarlat-la-Canéda",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 21,
+      "rapidDrop": false,
+      "peakStart": "2026-11-10",
+      "peakEnd": "2026-11-16",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 127,
+      "recentImpressions": 79,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Fête de la Truffe Sarlat 2027",
+        "Sarlat en famille janvier",
+        "truffe noire du Périgord"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations",
+      "category": "evenements",
+      "publishedAt": "2026-10-20T00:30:38.892Z",
+      "location": {
+        "city": "Reims",
+        "department": "Marne",
+        "region": "Grand Est"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-13",
+      "peakEnd": "2026-11-19",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 153,
+      "recentImpressions": 105,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Reims 2026 famille",
+        "marché de Noël Reims enfants horaires",
+        "marché de Noël Reims grande roue"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/maison-des-parents-aux-pennes-mirabeau-ateliers-gratuits-et-accueil-des-familles/",
+      "title": "Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles",
+      "category": "parentalite",
+      "publishedAt": "2026-10-16T14:09:03+02:00",
+      "location": {
+        "city": "Les Pennes-Mirabeau",
+        "department": "Bouches-du-Rhône",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 45,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 47,
+      "recentImpressions": 34,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Maison des Parents Les Pennes-Mirabeau",
+        "Maison Câlins accueil enfants parents",
+        "ateliers parentalité gratuits Bouches-du-Rhône"
+      ]
+    },
+    {
+      "url": "/articles/sorties/zoo-de-la-fleche-en-famille-tarifs-2026-duree-et-conseils-de-visite/",
+      "title": "Zoo de La Flèche en famille: tarifs 2026, durée et conseils de visite",
+      "category": "sorties",
+      "publishedAt": "2026-08-23T08:58:55+02:00",
+      "location": {
+        "city": "La Flèche",
+        "department": "Sarthe",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 99,
+      "rapidDrop": false,
+      "peakStart": "2026-11-15",
+      "peakEnd": "2026-11-21",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 226,
+      "recentImpressions": 182,
+      "score": 44,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Zoo de La Flèche famille",
+        "Zoo de La Flèche tarifs 2026"
+      ]
+    },
+    {
+      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
+      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
+      "category": "maison",
+      "publishedAt": "2026-09-10T02:02:32+02:00",
+      "location": {
+        "city": "Caen",
+        "department": "Calvados",
+        "region": "Normandie"
+      },
+      "ageDays": 81,
+      "rapidDrop": false,
+      "peakStart": "2026-11-15",
+      "peakEnd": "2026-11-21",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 186,
+      "recentImpressions": 144,
+      "score": 42,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "déchèterie Caen la mer",
+        "QR code déchèterie Caen"
+      ]
+    },
+    {
+      "url": "/articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/",
+      "title": "SnowWorld Amnéville en famille: luge, bouées ou ski ?",
+      "category": "activites",
+      "publishedAt": "2026-11-01T00:58:13+01:00",
+      "location": {
+        "city": "Amnéville",
+        "department": "Moselle",
+        "region": "Grand Est"
+      },
+      "ageDays": 29,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 72,
+      "recentImpressions": 67,
+      "score": 40,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "SnowWorld Amnéville en famille",
+        "luge Amnéville",
+        "tubing Amnéville",
+        "ski indoor Moselle"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/",
+      "title": "Noël 2026 à Quimper en famille: village, concert et animations gratuites",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T18:35:45.768Z",
+      "location": {
+        "city": "Quimper",
+        "department": "Finistère",
+        "region": "Bretagne"
+      },
+      "ageDays": 29,
+      "rapidDrop": false,
+      "peakStart": "2026-11-12",
+      "peakEnd": "2026-11-18",
+      "recentStart": "2026-11-22",
+      "recentEnd": "2026-11-28",
+      "peakImpressions": 106,
+      "recentImpressions": 67,
+      "score": 39,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël Quimper 2026 famille",
+        "village de Noël Quimper 2026",
+        "animations gratuites Noël Quimper enfants"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/",
+      "title": "Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils",
+      "category": "evenements",
+      "recentImpressions": 1833,
+      "recentClicks": 37,
+      "recentPosition": 5.704,
+      "retention": 6.321
+    },
+    {
+      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
+      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
+      "category": "evenements",
+      "recentImpressions": 1239,
+      "recentClicks": 29,
+      "recentPosition": 6.4,
+      "retention": 2.784
+    },
+    {
+      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
+      "category": "evenements",
+      "recentImpressions": 469,
+      "recentClicks": 20,
+      "recentPosition": 7.222,
+      "retention": 1.367
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 309,
+      "recentClicks": 11,
+      "recentPosition": 3.46,
+      "retention": 0.769
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 432,
+      "recentClicks": 10,
+      "recentPosition": 7.185,
+      "retention": 0.823
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "recentImpressions": 430,
+      "recentClicks": 8,
+      "recentPosition": 7.251,
+      "retention": 1.87
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 989,
+      "recentClicks": 6,
+      "recentPosition": 8.96,
+      "retention": 1.12
+    },
+    {
+      "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
+      "category": "evenements",
+      "recentImpressions": 195,
+      "recentClicks": 6,
+      "recentPosition": 4.759,
+      "retention": 2.955
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 101,
+      "recentClicks": 6,
+      "recentPosition": 6.515,
+      "retention": 0.935
+    },
+    {
+      "url": "/articles/evenements/salon-du-livre-jeunesse-de-montreuil-2026-billet-gratuit-et-visite-en-famille/",
+      "title": "Salon du livre jeunesse de Montreuil 2026: billets gratuits, horaires et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 493,
+      "recentClicks": 5,
+      "recentPosition": 7.039,
+      "retention": 3.913
+    }
+  ],
+  "excluded": {
+    "expired": 208,
+    "cooling": 71
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const lastRefresh = history
+      .filter((item) => item.url === page && item.mode === "refresh")
+      .map((item) => item.publishedAt)
+      .sort()
+      .at(-1);
+    const cooling = Boolean(
+      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+    );
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || cooling
+        ? 0
+        : Math.max(rapidScore, weeklyDecline, clickPotentialScore) +
+          (reviewDue ? 35 : 0);
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
