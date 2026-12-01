@@ -674,9 +674,9 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/sorties/zoo-de-la-fleche-en-famille-tarifs-2026-duree-et-conseils-de-visite/ | Zoo de La Flèche en famille: tarifs 2026, durée et conseils de visite | sorties | La Flèche, Sarthe, Pays de la Loire
 - /articles/evenements/halloween-2026-au-zoo-de-la-fleche-entree-offerte-aux-enfants-deguises/ | Halloween 2026 au Zoo de La Flèche: tarifs, jeux et entrée offerte aux enfants déguisés | evenements | La Flèche, Sarthe, Pays de la Loire
 - /articles/parentalite/maison-des-parents-aux-pennes-mirabeau-ateliers-gratuits-et-accueil-des-familles/ | Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles | parentalite | Les Pennes-Mirabeau, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/ | Maison pour les parents à Mulhouse: des ateliers pour mieux vivre le quotidien familial | parentalite | Mulhouse, Haut-Rhin, Grand Est
 - /articles/parentalite/l-ilot-des-familles-a-tarbes-quels-ateliers-pour-les-parents-d-enfants-de-0-a-6-ans/ | L'îlot des Familles à Tarbes: quels ateliers pour les parents d'enfants de 0 à 6 ans? | parentalite | Tarbes, Hautes-Pyrénées, Occitanie
 - /articles/sorties/musee-calisson-aix-visite-enfants-2026/ | Musée du Calisson à Aix-en-Provence: une enquête gourmande pour les enfants en 2026 | sorties | Aix-en-Provence, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/parents-d-ados-dans-l-yonne-contacter-la-maison-des-adolescents/ | Parents d’ados dans l’Yonne: contacter la Maison des adolescents | parentalite | Yonne, Bourgogne-Franche-Comté
 - /articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/ | Odyssée Lumineuse 2026-2027 à Paris: billets, dates et visite en famille | evenements | Paris, Paris, Île-de-France
 - /articles/activites/jeux-nature-gratuits-au-parc-floral-de-paris-le-18-novembre-2026-quel-jeu-selon-l-age/ | Jeux nature gratuits au Parc floral de Paris le 18 novembre 2026 | activites | Paris, Paris, Île-de-France
 - /articles/evenements/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille/ | Féeries de Noël 2026 à Paris: billets, patinoire et parcours en famille | evenements | Paris, Paris, Île-de-France
@@ -738,6 +738,10 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/sorties/espace-des-sciences-a-rennes-avec-des-enfants-expositions-experiences-et-planetarium/ | Espace des sciences à Rennes avec des enfants: expositions, expériences et planétarium | sorties | Rennes, Ille-et-Vilaine, Bretagne
 - /articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/ | Noël à Brive 2026 en famille: animations, dates et parcours | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
 - /articles/evenements/foire-du-livre-de-brive-2026-en-famille-quel-jour-venir-avec-les-enfants/ | Foire du livre de Brive 2026 en famille: dates, auteurs jeunesse et conseils de visite | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
+- /articles/activites/petits-architectes-a-la-villa-savoye-de-poissy-une-visite-en-famille/ | Petits architectes à la villa Savoye de Poissy: une visite en famille | activites | Poissy, Yvelines, Île-de-France
+- /articles/sorties/romorantin-en-famille-deux-musees-entre-nature-de-sologne-et-voitures-matra/ | Romorantin en famille: deux musées entre nature de Sologne et voitures Matra | sorties | Romorantin-Lanthenay, Loir-et-Cher, Centre-Val de Loire
+- /articles/bons-plans/la-roche-sur-yon-en-famille-une-journee-gratuite-ou-a-petit-prix-meme-en-hiver/ | La Roche-sur-Yon en famille: une journée gratuite ou à petit prix, même en hiver | bons-plans | La Roche-sur-Yon, Vendée, Pays de la Loire
+- /articles/voyages/ilet-chancel-en-famille-kayak-iguanes-et-vestiges/ | Îlet Chancel en famille: kayak, iguanes et vestiges | voyages | Le Robert, Martinique, Martinique
 - /articles/sorties/hell-bourg-en-famille-decouvrir-les-cases-creoles-avec-un-guide/ | Hell-Bourg en famille: découvrir les cases créoles avec un guide | sorties | Salazie, La Réunion, La Réunion
 - /articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/ | Montluçon sans voiture: bus Maelis et transport à la demande en famille | vie-pratique | Montluçon, Allier, Auvergne-Rhône-Alpes
 - /articles/activites/chateau-de-fontainebleau-en-famille-decouvrir-la-vie-des-souverains/ | Château de Fontainebleau en famille: découvrir la vie des souverains | activites | Fontainebleau, Seine-et-Marne, Île-de-France
@@ -745,6 +749,7 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/vie-pratique/gare-de-perpignan-en-famille-correspondances-bagages-et-trajets-tardifs/ | Gare de Perpignan en famille: correspondances, bagages et trajets tardifs | vie-pratique | Perpignan, Pyrénées-Orientales, Occitanie
 - /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | Luminiscence à Lille en famille: préparer sa soirée à la Treille | evenements | Lille, Nord, Hauts-de-France
 - /articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/ | Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille? | vie-pratique | Pas-de-Calais, Hauts-de-France
+- /articles/voyages/iles-du-salut-depuis-kourou-visiter-l-ile-royale-en-famille/ | Îles du Salut depuis Kourou: visiter l'île Royale en famille | voyages | Guyane, Guyane
 - /articles/voyages/domaine-de-dienne-en-famille-quel-hebergement-insolite-choisir/ | Domaine de Dienné en famille: quel hébergement insolite choisir? | voyages | Dienné, Vienne, Nouvelle-Aquitaine
 - /articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/ | Repair Cafés en Touraine: où faire réparer ses objets en famille ? | maison | Indre-et-Loire, Centre-Val de Loire
 - /articles/sorties/aux-saintes-decouvrir-la-voile-en-famille-a-bord-de-saga/ | Aux Saintes, découvrir la voile en famille à bord de Saga | sorties | Terre-de-Haut, Guadeloupe, Guadeloupe
@@ -762,20 +767,14 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes en février 2027: que choisir pendant les vacances ? | evenements | Nantes, Loire-Atlantique, Pays de la Loire
 - /articles/sorties/abbaye-de-cluny-avec-des-enfants-retrouver-une-eglise-presque-disparue/ | Abbaye de Cluny avec des enfants: retrouver une église presque disparue | sorties | Cluny, Saône-et-Loire, Bourgogne-Franche-Comté
 - /articles/vie-pratique/location-de-velos-familiaux-a-bourg-en-bresse-tester-le-cargo-au-quotidien/ | Location de vélos familiaux à Bourg-en-Bresse: tester le cargo au quotidien | vie-pratique | Bourg-en-Bresse, Ain, Auvergne-Rhône-Alpes
-- /articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/ | À Lyon, découvrir l’impression sur soie en famille chez Brochier | activites | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/ | Visiter le Théâtre antique d’Orange en famille | voyages | Orange, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/accompagnement-a-la-scolarite-dans-l-herault-comment-le-clas-aide-les-familles/ | Accompagnement à la scolarité dans l'Hérault: comment le CLAS aide les familles | parentalite | Hérault, Occitanie
-- /articles/sorties/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/ | Illusion Nantes en famille: jouer avec les trompe-l’œil | sorties | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/vie-pratique/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/ | Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ? | vie-pratique | Territoire de Belfort, Bourgogne-Franche-Comté
-- /articles/activites/seaquarium-du-grau-du-roi-en-famille-decouvrir-la-vie-marine-hors-saison/ | Seaquarium du Grau-du-Roi en famille: découvrir la vie marine hors saison | activites | Le Grau-du-Roi, Gard, Occitanie
 
 ### Historique Radar lié
 
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
 - opportunity | /articles/evenements/noel-2026-a-chambery-en-famille-marche-village-ou-fabrique-de-noel/ | 2026-11-01T09:37:48.790Z
 - refresh | /articles/evenements/noel-2026-a-chambery-en-famille-marche-village-ou-fabrique-de-noel/ | 2026-11-17T01:29:09.873Z
 - opportunity | /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | 2026-11-01T01:35:08.448Z
 - opportunity | /articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/ | 2026-11-01T18:35:45.871Z
+- refresh | /articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/ | 2026-12-01T15:27:55.115Z
 - refresh | /articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/ | 2026-11-15T12:33:21.761Z
 - refresh | /articles/evenements/noel-2026-a-rochefort-en-terre-avec-des-enfants-village-et-illuminations/ | 2026-11-30T20:35:45.622Z
 - opportunity | /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | 2026-11-03T09:41:24.597Z
@@ -803,81 +802,6 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - refresh | /articles/activites/visiter-le-chateau-de-la-rochefoucauld-en-famille-parcours-tarifs-et-conseils/ | 2026-11-08T22:29:18.327Z
 
 ## Travaux éditoriaux en cours
-
-### Publication en cours
-
-- Branche: automation/publication-20261201-1418-titre-de-travail-lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-j
-- HEAD: publication: phase 3 20261201-1418-titre-de-travail-lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-j
-
----
-category: "parentalite"
-title: "Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ?"
-subtitle: "Des espaces de jeu et de rencontre pour les familles, d'Avignon au Comtat Venaissin"
-summary: "Découvrez les LAEP du Vaucluse, leurs conditions d'accueil et plusieurs adresses gratuites pour jouer avec votre enfant et rencontrer d'autres parents."
-keywords:
-  - "LAEP Vaucluse"
-  - "lieux accueil enfants parents"
-  - "parentalité Vaucluse"
-  - "petite enfance Avignon"
-location:
-  department: "Vaucluse"
-  region: "Provence-Alpes-Côte d’Azur"
-sources:
-  - title: "CAF - Lieu d'accueil enfants-parents"
-    url: "https://www.caf.fr/professionnels/offres-et-services/dispositifs-partenaires/lieu-d-accueil-enfants-parents"
-  - title: "CCAS d'Avignon - Les lieux d'accueil enfants parents"
-    url: "https://www.ccas-avignon.fr/nos-missions/grandir-ensemble/les-lieux-d-accueil-enfants-parents-laep/"
-  - title: "Luberon Monts de Vaucluse Agglomération - La Mosaïque"
-    url: "https://www.luberonmontsdevaucluse.fr/acces/mes-demarches/petite-enfance/la-mosaique-et-le-soutien-a-la-parentalite/"
-  - title: "CAF - La Roulotte qui papote"
-    url: "https://www.caf.fr/allocataires/vies-de-famille/articles/la-roulotte-qui-papote-ou-l-art-de-souffler-ensemble"
----
-
-Envie de sortir de la maison avec votre bébé, de lui faire découvrir de nouveaux jeux ou simplement de discuter avec d'autres parents ? Dans le Vaucluse, les lieux d'accueil enfants-parents (LAEP) proposent des espaces où les tout-petits explorent et rencontrent d'autres enfants en présence de leur accompagnant. Plusieurs structures gratuites existent notamment à Avignon, dans le Luberon et autour de Carpentras.
-
-## Comment se déroule une visite dans un LAEP ?
-
-Contrairement à une crèche, un LAEP ne prend pas votre enfant en charge pendant votre absence. Vous restez avec lui, tandis que des accueillants sont disponibles pour les familles. Il ne s'agit pas non plus d'un relais petite enfance, qui peut notamment vous renseigner sur les modes de garde.
-
-Votre enfant peut choisir un jeu, observer les autres ou rester près de vous le temps de se familiariser avec les lieux. Vous pouvez participer à ses découvertes, discuter avec les adultes présents ou poser une question aux accueillants. Il n'est pas nécessaire de rencontrer une difficulté particulière pour venir.
-
-La [CAF présente les LAEP](https://www.caf.fr/professionnels/offres-et-services/dispositifs-partenaires/lieu-d-accueil-enfants-parents) comme des accueils libres, sans inscription, destinés aux enfants de moins de six ans accompagnés d'un adulte référent. L'accès peut être gratuit ou demander une petite participation selon le lieu. Les structures présentées ci-dessous sont gratuites, mais leurs limites d'âge diffèrent.
-
-## Trois adresses à Avignon
-
-Le [CCAS d'Avignon](https://www.ccas-avignon.fr/nos-missions/grandir-ensemble/les-lieux-d-accueil-enfants-parents-laep/) propose trois lieux avec deux professionnels présents pendant les séances. Son accueil habituel concerne les enfants de 0 à 4 ans, avec une particularité à La Parenthèse.
-
-- **La Courtéchelle**, 5 rue Collège de la Croix: accueil en matinée les mardis, jeudis et vendredis, et en après-midi les lundis et mercredis. Des samedis sont également proposés selon le calendrier. Téléphone: 04 90 85 92 24.
-- **La Parenthèse**, centre social Espace Pluriel, 1 rue Paul Poncet: accueille les enfants jusqu'à 6 ans. Créneaux le matin les lundis et vendredis, l'après-midi les autres jours ouvrés. Téléphone: 06 40 27 17 85.
-- **Les Rêveuses**, 6 rue des Rêveuses à Montfavet: accueil les lundis et mardis matin ainsi que le jeudi après-midi. Téléphone: 06 77 48 07 22.
-
-Le CCAS publie également des informations sur des ateliers ponctuels et les samedis de La Courtéchelle. Consultez le calendrier correspondant avant de prévoir une visite le week-end.
-
-## La Mosaïque à Cavaillon et Coustellet
-
-Ce dispositif de Luberon Monts de Vaucluse Agglomération reçoit les enfants de moins de cinq ans avec leur accompagnant, ainsi que les futurs parents. Vous pouvez venir sans réserver et choisir la durée de votre visite pendant les heures d'accueil.
-
-Deux implantations permettent de choisir le secteur le plus pratique:
-
-- **Cavaillon**, Maison de la Petite Enfance, 191 allée Roch Pape: lundi matin et après-midi, mercredi et vendredi matin, jeudi après-midi.
-- **Coustellet**, multi-accueil Les Petits Pas, 39 chemin du Sarret à Cabrières-d'Avignon: mardi et jeudi matin.
-
-Les créneaux habituels sont de 9 h à 11 h 45 le matin et de 14 h à 16 h 45 l'après-midi. Pour joindre l'équipe: 04 90 76 06 63.
-
-**Attention aux vacances de fin d'année 2026:** la [page officielle de La Mosaïque](https://www.luberonmontsdevaucluse.fr/acces/mes-demarches/petite-enfance/la-mosaique-et-le-soutien-a-la-parentalite/) annonce une fermeture le 18 décembre, puis du 21 décembre au 1er janvier 2027 inclus.
-
-## Autour de Carpentras: un accueil itinérant
-
-Si vous habitez dans le Comtat Venaissin, La Roulotte qui papote offre une autre possibilité. Le dispositif se déplace entre plusieurs communes, ce qui évite de devoir systématiquement rejoindre Carpentras.
-
-Dans son [reportage de juillet 2026 sur La Roulotte qui papote](https://www.caf.fr/allocataires/vies-de-famille/articles/la-roulotte-qui-papote-ou-l-art-de-souffler-ensemble), la CAF décrit un accueil gratuit réparti sur sept sites de l'agglomération, notamment à Carpentras, Mazan et Caromb, pour les jeunes enfants jusqu'à six ans selon les modalités locales. Renseignez-vous auprès de l'agglomération Ventoux Comtat Venaissin pour connaître le lieu et le créneau du jour.
-
-## Préparer une première visite près de chez vous
-
-Si votre commune ne figure pas parmi ces exemples, demandez à votre mairie ou à son service petite enfance quel LAEP dessert votre secteur. Le portail [monenfant.fr](https://monenfant.fr/), indiqué par la CAF, permet également de rechercher les structures référencées.
-
-Avant de partir, vérifiez l'âge accepté, le créneau d'ouverture et les éventuelles fermetures pendant les vacances scolaires. Pour une première rencontre, vous pouvez prévoir une visite courte et prolonger si votre enfant se sent à l'aise. Il n'a pas besoin de participer immédiatement aux jeux collectifs: l'intérêt du lieu est justement de lui permettre de découvrir un nouvel environnement à son rythme.
-
 
 ### Destination en cours
 
