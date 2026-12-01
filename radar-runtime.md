@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Noël 2026 à Quimper en famille: village, concert et animations gratuites"
-subtitle: Dates, lieux, âges et inscriptions pour quatre rendez-vous de décembre
-summary: À Quimper, le village de Noël est annoncé du 3 au 31 décembre 2026, un concert gratuit a lieu le 4 décembre et deux animations jeunesse sont prévues le 16 décembre. Horaires, lieux et âges à vérifier avant de venir en famille.
+subtitle: Horaires du marché, Père Noël, projections et ateliers pour enfants
+summary: À Quimper, le village de Noël ouvre du 4 au 31 décembre 2026, sauf le 25. Découvrez les horaires, les animations gratuites, les projections et les rendez-vous en médiathèque pour préparer votre sortie.
 category: evenements
 location:
   city: Quimper
@@ -71,8 +74,10 @@ image:
   src: /images/articles/2026/11/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits.webp
   alt: Place Terre-au-Duc à Quimper et ses maisons anciennes, photographiées hors période de Noël.
 sources:
-  - title: Ville de Quimper - Appel à candidature pour le Village de Noël 2026
-    url: https://www.quimper.bzh/1591-autorisation-d-occupation-du-domaine-public.htm
+  - title: Ville de Quimper - Quimper & Merveilles, programme actualisé le 1er décembre 2026
+    url: https://www.quimper.bzh/actualite/52599/151-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm
+  - title: Ville de Quimper - Concert de Noël des cuivres
+    url: https://www.quimper.bzh/evenement/52921/151-concert-de-noel-des-cuivres.htm
   - title: Conservatoire de Quimper - Concert de Noël des cuivres du 4 décembre
     url: https://conservatoire.quimper.bzh/actualite/51652/857-4-dec.-concert-de-noel-des-cuivres.htm
   - title: Ville de Quimper - Atelier cré'actif spécial Noël du 16 décembre
@@ -83,7 +88,7 @@ sources:
     url: https://acceslibre.beta.gouv.fr/app/29-quimper/a/bibliotheque-mediatheque/erp/mediatheque-alain-gerard/
   - title: Acceslibre - Médiathèque d'Ergué-Armel
     url: https://acceslibre.beta.gouv.fr/app/29-quimper/a/bibliotheque-mediatheque/erp/mediatheque-dergue-armel/
-eventEndsAt: 2026-12-31
+eventEndsAt: 2027-01-03
 topic:
   key: evenements|quimper|noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits|2026
   keywords:
@@ -101,7 +106,7 @@ affiliate:
   destination: Quimper
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/index.md
   targetSha: b8a835f545806fa9de574236baf50262e8615be3
@@ -127,32 +132,72 @@ radar:
       - quimper noël 2026
 ---
 
-## Mission retenue
-Actualiser le guide Noël 2026 à Quimper à partir du programme définitif « Quimper & Merveilles », publié par la Ville et mis à jour le 1er décembre.
+<!-- article-image-credit -->
+*Photo: [Moreau.henri](https://commons.wikimedia.org/wiki/File:Quimper_104_La_place_Terre-au-Duc.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article actuellement sur master utilise l'ancien appel à candidatures et annonce le village dès le 3 décembre sans horaires. Le programme municipal actualisé confirme le **4 au 31 décembre, sauf le 25**, fournit les horaires par période et révèle plusieurs animations familiales absentes. Le snapshot signale un rapidDrop (diagnostic « uncertain »): aucune causalité SEO n'est établie; la lacune éditoriale est indépendamment vérifiée. Le sujet est déjà publié: pas de nouvel article en doublon.
+À Quimper, les festivités Quimper & Merveilles se déroulent du **4 décembre 2026 au 3 janvier 2027**. Pour une sortie avec de jeunes enfants, privilégiez le marché en journée, les illuminations en début de soirée ou les lectures en médiathèque. Pendant les vacances, un village hivernal complète les animations du centre.
 
-## Décision du lecteur
-Savoir quel jour venir avec un enfant, à quelle heure et sur quelle place, choisir des activités gratuites selon son âge et distinguer un programme du centre-ville d'un atelier en médiathèque sur inscription.
+## Le village de Noël: dates et horaires
 
-## Faits à traiter
-- Corriger l'ouverture: village place Terre-au-Duc du 4 au 31 décembre, fermé le 25, quinze exposants; horaires du 4 au 18 puis du 19 au 31 et exceptions des 4, 11, 18, 24, 27, 31 décembre. Distinguer ce village des festivités « Quimper & Merveilles » qui durent jusqu'au 3 janvier.
-- Rendre utiles quelques choix gratuits vérifiés: illuminations dès le 27 novembre, visites du Père Noël les après-midi annoncés, jeu de l'oie animé place Saint-Corentin, mapping gratuit du 11 au 31 selon ses jours précis, et « La Station » esplanade François-Mitterrand du 19 au 31 (fermée le 25). Distinguer entrée gratuite, dépenses facultatives (photo Père Noël à 4 €) et horaires détaillés.
-- Vérifier le concert du 4 décembre avant d'affirmer un lieu ou une heure: la page municipale individuelle affiche 18 h-19 h et Terre-au-Duc / esplanade François-Mitterrand; le programme général actualisé annonce 18 h 30-19 h place Saint-Corentin. Présenter cette divergence explicitement si elle persiste plutôt que d'inventer une certitude.
-- Préserver les deux animations des médiathèques le 16 décembre: horaires, lieux différents, gratuité, réservation de l'atelier, numéros, contradictions d'âge déjà documentées; conserver les informations d'accès, sanitaires, les deux images et tous leurs crédits, le lien utile vers Trévarez et l'hébergement familial Expedia. Ne pas traiter les données d'une fiche partenaire comme une preuve du programme municipal.
-- Éviter la simple énumération de tout le programme; guider les familles entre marché, animations et lieux.
+Place Terre-au-Duc, le marché accueille quinze exposants du **4 au 31 décembre, sauf le 25**. L'entrée est libre; cadeaux, crêpes et autres consommations sont payants.
 
-## Sources de départ
-- Ville de Quimper, programme « Quimper & Merveilles » mis à jour le 1er décembre 2026: https://www.quimper.bzh/actualite/52599/151-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm
-- Ville de Quimper, fiche du concert des cuivres mise à jour le 30 novembre: https://www.quimper.bzh/evenement/52921/151-concert-de-noel-des-cuivres.htm
-- Ville de Quimper, atelier créatif et Heure du conte du 16 décembre: https://www.quimper.bzh/evenement/52619/151-atelier-cre-actif-special-noel.htm et https://www.quimper.bzh/evenement/52183/151-heure-du-conte.htm
+Selon le [programme municipal actualisé le 1er décembre](https://www.quimper.bzh/actualite/52599/151-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm), voici les horaires:
 
-## Affiliation
-L'offre actuelle de l'Hôtel de la Gare sur Expedia.fr existe toujours et propose une chambre familiale de quatre personnes. La conserver après contrôle du lien; ne pas en ajouter artificiellement.
+- Du 4 au 18 décembre: 11 h 30-19 h du lundi au jeudi, 11 h 30-21 h du vendredi au dimanche. Exceptions: le 4, 16 h-22 h; les 11 et 18, 11 h 30-22 h.
+- Du 19 au 31 décembre: 11 h 30-20 h du lundi au jeudi, 11 h 30-21 h du vendredi au dimanche. Les 24 et 31, fermeture à 17 h ou 21 h selon les chalets; le 27, fermeture à 22 h.
 
-## Continuations internes
-Conserver le renvoi actuel vers Noël à Trévarez pour la sortie illuminée payante dans le Finistère. Pas de nouvelle page Noël Quimper: rafraîchir l'article existant.
+## Où rencontrer le Père Noël et jouer gratuitement?
+
+Le Père Noël circule entre Terre-au-Duc, Saint-Corentin, l'esplanade François-Mitterrand et les rues piétonnes les après-midi des **4, 5, 12, 13, 16, 19, 20, 21, 23 et 24 décembre**. La rencontre est gratuite; la photo en cabine à Terre-au-Duc coûte 4 €.
+
+Place Saint-Corentin, un jeu de l'oie géant consacré à l'art propose des défis avec des animateurs de 14 h à 17 h les 12 et 13 décembre, puis du 19 au 31, hors 25. La météo peut modifier ces créneaux.
+
+À partir du 19 décembre, La Station, esplanade François-Mitterrand, propose notamment curling, jeux d'arcade et espaces de détente. L'entrée est gratuite; restauration et boissons sont disponibles sur place. Ouverture de midi à 21 h du 19 au 23 et du 26 au 30, de 11 h à 18 h 30 les 24 et 31. Fermeture le 25. Les conditions propres à chaque activité, notamment les âges, restent à vérifier.
+
+## Illuminations et projections: quelle soirée choisir?
+
+Les décorations lumineuses sont allumées du 27 novembre au 3 janvier, de 16 h à 23 h (jusqu'à 1 h les 24 et 31 décembre).
+
+Pour voir les portraits animés du spectacle gratuit Le Grand Mix, rendez-vous place Saint-Corentin les 11, 12, 13, 18 à 23 et 26 à 31 décembre. Les projections se succèdent toutes les quinze minutes entre 19 h et 21 h, sauf le 27 où deux séances sont prévues à 21 h 30 et 21 h 45. Avec un enfant qui se couche tôt, choisissez plutôt un autre soir.
+
+## Vendredi 4 décembre: lancement et concert de cuivres
+
+Le programme général annonce le lancement officiel à 17 h 30 place Terre-au-Duc, puis le concert gratuit du Conservatoire de 18 h 30 à 19 h place Saint-Corentin. La [fiche individuelle du concert](https://www.quimper.bzh/evenement/52921/151-concert-de-noel-des-cuivres.htm), mise à jour le 30 novembre, indique cependant 18 h-19 h et mentionne Terre-au-Duc et l'esplanade François-Mitterrand. Privilégiez le programme général, plus récent, et confirmez le rendez-vous auprès du Conservatoire au 02 98 95 46 54 avant de vous déplacer. L'entrée est libre, dans la limite des places disponibles.
+
+## Mercredi 16 décembre: conte le matin, atelier l'après-midi
+
+<!-- article-image-body:01 -->
+
+![Bâtiment de la médiathèque Alain-Gérard à Quimper, photographié en 2022, où se tient le conte annoncé.](/images/articles/2026/11/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits-body-01.webp)
+
+<!-- /article-image-body:01 -->
+
+**À 11 h 15, l'Heure du conte** se tient à la **médiathèque Alain-Gérard**, esplanade Julien-Gracq. La séance est **gratuite**. Son descriptif vise les **3 à 8 ans**, alors que les champs d'âge de la même fiche indiquent **4 à 10 ans**. Pour un enfant de 3 ans ou de 9-10 ans, faites confirmer l'admission au **02 98 98 86 60**. Aucune réservation obligatoire n'est mentionnée sur la fiche; la capacité d'accueil reste à vérifier.
+
+**À 15 h, l'atelier créatif spécial Noël** a lieu à la **médiathèque d'Ergué-Armel, 18 rue Roger-Salengro**. Les enfants réalisent une décoration de lutin en papier cartonné. L'activité est **gratuite, mais sur inscription préalable**. Le texte annonce **à partir de 6 ans**, tandis que le champ d'âge indique **4 ans minimum**: pour un enfant de 4 ou 5 ans, confirmez les conditions et l'inscription au **02 98 98 40 81**.
+
+Les deux animations ne se déroulent **pas dans la même médiathèque**. Si vous prévoyez les deux, il faut rejoindre Ergué-Armel après la séance du matin à Alain-Gérard.
+
+Pour les plus petits, le programme municipal annonce aussi des lectures et comptines gratuites à Penhars le 16 décembre à 10 h 30, ainsi que deux séances Bébés lecteurs à Alain-Gérard le 18 décembre à 9 h 30 et 10 h 30.
+
+## Poussettes, accès et sanitaires
+
+Les animations du centre sont réparties sur trois sites. Les deux médiathèques sont situées à des adresses différentes. Les sanitaires et espaces de change des installations temporaires ne sont pas confirmés.
+
+D'après la fiche collaborative Acceslibre, **Alain-Gérard** dispose d'une entrée de plain-pied, d'un ascenseur et de **toilettes adaptées**. Aucun espace de change bébé n'y est confirmé. À **Ergué-Armel**, Acceslibre indique une entrée de plain-pied, mais sa fiche est peu renseignée: elle ne permet pas de confirmer les sanitaires ou les équipements pour bébés. Ces données d'accessibilité peuvent évoluer; renseignez-vous auprès des établissements si elles conditionnent votre venue.
+
+Pour une autre sortie de Noël dans le Finistère, le [parcours illuminé de Trévarez](https://www.fam-space.fr/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/) fait l'objet d'un guide distinct avec horaires, tarifs et réservation.
+
+## Dormir à Quimper près de la gare
+
+<!-- article-image-body:02 -->
+
+![Façade et entrée de la gare ferroviaire de Quimper, photographiées en 2009.](/images/articles/2026/11/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits-body-02.webp)
+
+<!-- /article-image-body:02 -->
+
+Pour un séjour avec arrivée en train, l'[Hôtel de la Gare sur Expedia.fr](https://www.expedia.fr/Quimper-Hotel-Hotel-De-La-Gare.h13415908.Description-Hotel) présente une **chambre familiale pour quatre personnes** (17 m²): selon la configuration, un lit double et un canapé-lit double, ou deux lits simples et un canapé-lit double. Indiquez les dates du séjour et l'âge des enfants pour vérifier le prix, la disponibilité et la configuration effectivement proposée.
 
 ## Article source exact à préserver et améliorer
 
