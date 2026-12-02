@@ -1,94 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T07:36:00.000Z",
+  "generatedAt": "2026-12-02T06:34:21.007Z",
   "dataThrough": "2026-11-29",
   "from": "2026-11-02",
   "refresh": [
     {
-      "url": "/articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/",
-      "title": "LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents",
+      "url": "/articles/parentalite/maisons-des-1000-premiers-jours-a-paris-deux-adresses-pour-les-parents-et-les-bebes/",
+      "title": "Maisons des 1000 premiers jours à Paris: deux adresses pour les parents et les bébés",
       "category": "parentalite",
-      "publishedAt": "2026-11-19T02:31:25+01:00",
+      "publishedAt": "2026-11-09T06:06:02+01:00",
       "location": {
-        "city": "",
-        "department": "",
-        "region": "Martinique"
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
       },
-      "ageDays": 12,
+      "ageDays": 23,
       "rapidDrop": true,
-      "peakStart": "2026-11-23",
-      "peakEnd": "2026-11-25",
+      "peakStart": "2026-11-10",
+      "peakEnd": "2026-11-12",
       "recentStart": "2026-11-27",
       "recentEnd": "2026-11-29",
-      "peakImpressions": 29,
-      "recentImpressions": 4,
-      "score": 75,
+      "peakImpressions": 64,
+      "recentImpressions": 0,
+      "score": 192,
       "signal": "uncertain",
-      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "basis": "Visibilité récente : 64 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
       "impressionRatio": 0,
       "focusQueries": [
-        "laep martinique"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-2026-a-chambery-en-famille-marche-village-ou-fabrique-de-noel/",
-      "title": "Noël 2026 à Chambéry en famille: marchés, parade et ateliers",
-      "category": "evenements",
-      "publishedAt": "2026-11-01T09:37:48.682Z",
-      "location": {
-        "city": "Chambéry",
-        "department": "Savoie",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-11-03",
-      "peakEnd": "2026-11-05",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-11-29",
-      "peakImpressions": 35,
-      "recentImpressions": 10,
-      "score": 110,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 35 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "marché de noël chambéry",
-        "noël à chambéry",
-        "marché de noël chambéry 2026"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/",
-      "title": "Noël 2026 à Quimper en famille: village, concert et animations gratuites",
-      "category": "evenements",
-      "publishedAt": "2026-11-01T18:35:45.768Z",
-      "location": {
-        "city": "Quimper",
-        "department": "Finistère",
-        "region": "Bretagne"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-11-12",
-      "peakEnd": "2026-11-14",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-11-29",
-      "peakImpressions": 49,
-      "recentImpressions": 14,
-      "score": 105,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 49 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.143,
-      "focusQueries": [
-        "quimper noel 2026",
-        "quimper noël 2026"
+        "maison des 1000 premiers jours paris 20",
+        "maison des 1000 premiers jours paris",
+        "la maison des 1000 premiers jours paris",
+        "maison des 1000 premiers jours paris 18"
       ]
     },
     {
@@ -101,7 +45,7 @@
         "department": "Moselle",
         "region": "Grand Est"
       },
-      "ageDays": 28,
+      "ageDays": 29,
       "rapidDrop": true,
       "peakStart": "2026-11-05",
       "peakEnd": "2026-11-07",
@@ -118,6 +62,37 @@
       "focusQueries": []
     },
     {
+      "url": "/articles/evenements/noel-2026-a-chambery-en-famille-marche-village-ou-fabrique-de-noel/",
+      "title": "Noël 2026 à Chambéry en famille: marchés, parade et ateliers",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T09:37:48.682Z",
+      "location": {
+        "city": "Chambéry",
+        "department": "Savoie",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 31,
+      "rapidDrop": false,
+      "peakStart": "2026-11-02",
+      "peakEnd": "2026-11-08",
+      "recentStart": "2026-11-23",
+      "recentEnd": "2026-11-29",
+      "peakImpressions": 44,
+      "recentImpressions": 10,
+      "score": 69,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "marché de noël chambéry",
+        "marché de noël chambéry 2026",
+        "noël à chambéry",
+        "pépellin"
+      ]
+    },
+    {
       "url": "/articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/",
       "title": "Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations",
       "category": "evenements",
@@ -127,7 +102,7 @@
         "department": "Marne",
         "region": "Grand Est"
       },
-      "ageDays": 42,
+      "ageDays": 43,
       "rapidDrop": false,
       "peakStart": "2026-11-13",
       "peakEnd": "2026-11-19",
@@ -143,10 +118,39 @@
       "impressionRatio": 0.667,
       "focusQueries": [
         "marché de noël reims itinéraire",
-        "marché de noel reims 2026",
-        "les horaires",
         "a reims",
-        "celui de reims"
+        "celui de reims",
+        "dans la marne",
+        "et reims ?"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/",
+      "title": "Noël à Chartres 2026 en famille: marché et illuminations",
+      "category": "evenements",
+      "publishedAt": "2026-10-30T18:26:55.934Z",
+      "location": {
+        "city": "Chartres",
+        "department": "Eure-et-Loir",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 33,
+      "rapidDrop": false,
+      "peakStart": "2026-11-02",
+      "peakEnd": "2026-11-08",
+      "recentStart": "2026-11-23",
+      "recentEnd": "2026-11-29",
+      "peakImpressions": 32,
+      "recentImpressions": 14,
+      "score": 51.457,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "chartres noel 2026",
+        "marché de noel chartres 2026"
       ]
     },
     {
@@ -159,7 +163,7 @@
         "department": "Dordogne",
         "region": "Nouvelle-Aquitaine"
       },
-      "ageDays": 22,
+      "ageDays": 23,
       "rapidDrop": false,
       "peakStart": "2026-11-10",
       "peakEnd": "2026-11-16",
@@ -189,7 +193,7 @@
         "department": "Sarthe",
         "region": "Pays de la Loire"
       },
-      "ageDays": 100,
+      "ageDays": 101,
       "rapidDrop": false,
       "peakStart": "2026-11-15",
       "peakEnd": "2026-11-21",
@@ -218,7 +222,7 @@
         "department": "Bouches-du-Rhône",
         "region": "Provence-Alpes-Côte d’Azur"
       },
-      "ageDays": 46,
+      "ageDays": 47,
       "rapidDrop": false,
       "peakStart": "2026-11-16",
       "peakEnd": "2026-11-22",
@@ -248,7 +252,7 @@
         "department": "Paris",
         "region": "Île-de-France"
       },
-      "ageDays": 36,
+      "ageDays": 37,
       "rapidDrop": false,
       "peakStart": "2026-11-08",
       "peakEnd": "2026-11-14",
@@ -270,6 +274,36 @@
       ]
     },
     {
+      "url": "/articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/",
+      "title": "Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T00:28:19.615Z",
+      "location": {
+        "city": "Grenoble",
+        "department": "Isère",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 34,
+      "rapidDrop": false,
+      "peakStart": "2026-11-02",
+      "peakEnd": "2026-11-08",
+      "recentStart": "2026-11-23",
+      "recentEnd": "2026-11-29",
+      "peakImpressions": 20,
+      "recentImpressions": 4,
+      "score": 41.217,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Grenoble 2026",
+        "Père Noël Grenoble 2026",
+        "marché de Noël Grenoble horaires famille"
+      ]
+    },
+    {
       "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
       "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
       "category": "maison",
@@ -279,7 +313,7 @@
         "department": "Calvados",
         "region": "Normandie"
       },
-      "ageDays": 82,
+      "ageDays": 83,
       "rapidDrop": false,
       "peakStart": "2026-11-15",
       "peakEnd": "2026-11-21",
@@ -308,7 +342,7 @@
         "department": "Ardennes",
         "region": "Grand Est"
       },
-      "ageDays": 40,
+      "ageDays": 41,
       "rapidDrop": false,
       "peakStart": "2026-11-07",
       "peakEnd": "2026-11-13",
@@ -338,7 +372,7 @@
         "department": "Haute-Savoie",
         "region": "Auvergne-Rhône-Alpes"
       },
-      "ageDays": 33,
+      "ageDays": 34,
       "rapidDrop": false,
       "peakStart": "2026-11-08",
       "peakEnd": "2026-11-14",
@@ -360,6 +394,37 @@
       ]
     },
     {
+      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T11:32:05.183Z",
+      "location": {
+        "city": "Clermont-Ferrand",
+        "department": "Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 34,
+      "rapidDrop": false,
+      "peakStart": "2026-11-16",
+      "peakEnd": "2026-11-22",
+      "recentStart": "2026-11-23",
+      "recentEnd": "2026-11-29",
+      "peakImpressions": 15,
+      "recentImpressions": 25,
+      "score": 37.5,
+      "signal": "search_potential",
+      "basis": "Page visible avec 25 impressions, 0 clics et une position moyenne de 9.24 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Clermont-Ferrand 2026",
+        "marché de Noël place de Jaude horaires",
+        "Noël Clermont-Ferrand enfants",
+        "animations marché de Noël Clermont-Ferrand 2026"
+      ]
+    },
+    {
       "url": "/articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/",
       "title": "SnowWorld Amnéville en famille: luge, bouées ou ski ?",
       "category": "activites",
@@ -369,7 +434,7 @@
         "department": "Moselle",
         "region": "Grand Est"
       },
-      "ageDays": 30,
+      "ageDays": 31,
       "rapidDrop": false,
       "peakStart": "2026-11-14",
       "peakEnd": "2026-11-20",
@@ -388,65 +453,6 @@
         "luge Amnéville",
         "tubing Amnéville",
         "ski indoor Moselle"
-      ]
-    },
-    {
-      "url": "/articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/",
-      "title": "Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille",
-      "category": "sorties",
-      "publishedAt": "2026-09-27T14:41:35+02:00",
-      "location": {
-        "city": "Bordeaux",
-        "department": "Gironde",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 65,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-23",
-      "recentEnd": "2026-11-29",
-      "peakImpressions": 98,
-      "recentImpressions": 61,
-      "score": 37,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Planète Préhistorique Bordeaux enfants",
-        "Bassins des Lumières dinosaures"
-      ]
-    },
-    {
-      "url": "/articles/voyages/agen-en-famille-pont-canal-terra-aventura-et-idees-pour-un-week-end/",
-      "title": "Agen en famille: pont-canal, Tèrra Aventura et idées pour un week-end",
-      "category": "voyages",
-      "publishedAt": "2026-10-15T13:34:26+02:00",
-      "location": {
-        "city": "Agen",
-        "department": "Lot-et-Garonne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 47,
-      "rapidDrop": false,
-      "peakStart": "2026-11-08",
-      "peakEnd": "2026-11-14",
-      "recentStart": "2026-11-23",
-      "recentEnd": "2026-11-29",
-      "peakImpressions": 37,
-      "recentImpressions": 0,
-      "score": 37,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Agen en famille",
-        "pont-canal d'Agen",
-        "Tèrra Aventura Agen"
       ]
     }
   ],
@@ -544,7 +550,7 @@
   ],
   "excluded": {
     "expired": 210,
-    "cooling": 71
+    "cooling": 66
   },
   "warnings": [
     "Diagnostics par requêtes : 5/5.",
