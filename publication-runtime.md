@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -14,7 +14,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Département: Corse-du-Sud
 - Région: Corse
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "vie-pratique"
@@ -85,9 +85,9 @@ Ajaccio est également un point de départ maritime. Les ferries rejoignent la g
 
 Le taxi ne remporte pas systématiquement la comparaison sur le prix. En revanche, il peut éviter le cumul **bus + marche + correspondance** lorsqu’une famille voyage avec un bébé, une poussette, plusieurs bagages ou un hébergement éloigné du centre. Il permet aussi de réserver un trajet à une heure précise, sous réserve de disponibilité.
 
-Les [taxis de l’aéroport présentés par Ajaccio Radio Taxis](https://www.taxis-ajaccio.fr/services/taxi-aeroport-ajaccio) assurent des prises en charge au terminal et des trajets vers la ville. L’entreprise décrit plusieurs types de véhicules, dont des breaks et des monospaces adaptés aux familles et aux valises. Cela **ne garantit pas** que le modèle souhaité ou un siège enfant sera disponible sans réservation.
+Pour un trajet réservé avant le vol, vous pouvez [consulter les transferts depuis l’aéroport d’Ajaccio proposés par Welcome Pickups](https://www.welcomepickups.com/ajaccio/). Le service permet de réserver une prise en charge à l’aéroport jusqu’à votre destination. Cela ne garantit pas automatiquement un véhicule assez grand pour toutes les valises ni la fourniture d’un siège enfant: précisez vos besoins lors de la réservation et vérifiez ce qui est confirmé avant de payer.
 
-Pour obtenir un prix et éviter un véhicule trop petit, utilisez la [demande de devis ou de réservation](https://www.taxis-ajaccio.fr/reserver-course-ajaccio) en donnant l’adresse exacte, l’horaire du vol, le nombre d’adultes et d’enfants, les valises, la poussette et les éventuels sièges enfants nécessaires. Demandez aussi comment le chauffeur gère un retard d’avion. Aucun montant de taxi « forfaitaire » n’est à supposer sans réponse du prestataire.
+Pour comparer le devis à la navette et éviter un véhicule trop petit, indiquez l’adresse exacte, l’horaire du vol, le nombre d’adultes et d’enfants, les valises, la poussette et les éventuels sièges enfants nécessaires. Vérifiez aussi les conditions en cas de retard de l’avion. Aucun montant de transfert « forfaitaire » n’est à supposer sans devis adapté à votre trajet.
 
 Pour une famille de quatre voyageurs tous payants, **32 € est le budget bus de référence à l’aller**. Un taxi à comparer à cette somme peut devenir raisonnable s’il vous dépose directement à la porte de votre hébergement. À l’inverse, avec deux jeunes enfants gratuits et des sacs faciles à porter, la navette reste souvent le choix le plus économique.
 
@@ -95,9 +95,9 @@ Pour une famille de quatre voyageurs tous payants, **32 € est le budget bus de
 
 Le trajet se complique lorsque l’hébergement ne laisse entrer les voyageurs que plusieurs heures après leur arrivée ou lorsqu’un ferry repart en fin de journée. Avant de prévoir une visite à pied d’Ajaccio, demandez à votre hébergement s’il accepte les bagages avant l’arrivée ou après le départ.
 
-Si ce n’est pas possible, cherchez une **consigne à bagages proche de votre véritable point de correspondance**, sans supposer qu’il existe une bagagerie dans chaque gare ou au terminal. Vérifiez le prix total, les heures d’ouverture, l’adresse, la taille maximale des objets acceptés et les conditions de retrait. Une consigne éloignée peut faire perdre davantage de temps qu’elle n’en fait gagner.
+Si ce n’est pas possible, vous pouvez [chercher une consigne Radical Storage près du port d’Ajaccio](https://radicalstorage.com/fr/consigne-a-bagages/ajaccio/port-dajaccio), où des points de dépôt sont proposés aussi vers la gare. La réservation s’effectue en ligne; vérifiez pour votre date le prix total, les horaires du point choisi, les objets acceptés et les conditions de retrait. L’adresse exacte est communiquée lors de la réservation. Une consigne éloignée de votre véritable correspondance peut faire perdre davantage de temps qu’elle n’en fait gagner.
 
-Avec une poussette, gardez aussi à portée de main l’essentiel pour le trajet: eau, change, petit encas et documents de transport. Les grosses valises peuvent rester fermées jusqu’à l’arrivée à destination.
+Avec une poussette, gardez aussi à portée de main l’essentiel pour le trajet: eau, change, petit encas et documents de transport. Les grosses valises peuvent rester fermées jusqu’à l’arrivée à destination. Pour organiser la suite du séjour à pied ou en bus, consultez notre [guide d’Ajaccio en famille](https://www.fam-space.fr/destinations/corse/corse-du-sud/ajaccio/).
 
 ## La bonne décision avant de débarquer
 
@@ -108,9 +108,27 @@ Avec une poussette, gardez aussi à portée de main l’essentiel pour le trajet
 
 Le point qui évite le plus de mauvaises surprises reste simple: **vérifier le dernier trajet disponible et l’adresse d’arrivée réelle**, plutôt que de choisir uniquement le mode de transport affiché comme le moins cher.
 
-## Affiliation et parcours du lecteur
+## Lecture éditoriale
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -134,29 +152,19 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -185,4 +193,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
