@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261202-0602-arriver-a-ajaccio-en-famille-sans-voiture-navette-taxi-et-bagages-guid",
+  "lastProcessedCommit": "4ec84e5ff7d253a84551ef044508cfa78db56b44"
 }
