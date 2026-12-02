@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Noël à Chartres 2026 en famille: marché et illuminations"
-subtitle: Dates, horaires et promenade courte autour de la cathédrale
-summary: "Marché du 4 au 24 décembre, illuminations de Noël dès fin novembre: horaires, dates à privilégier et conseils pratiques pour une sortie avec les enfants."
+subtitle: Horaires du marché, Père Noël, contes gratuits et promenade illuminée
+summary: "Marché du 4 au 24 décembre 2026, rencontres avec le Père Noël, contes dès 5 ans et illuminations jusqu'au 3 janvier: choisissez votre sortie en famille à Chartres."
 category: evenements
 location:
   city: Chartres
@@ -91,6 +94,14 @@ sources:
     url: https://www.chartresenlumieres.com/fr/informations-pratiques/faq/detail/combien-de-temps-faut-il-pour-voir-chartres-en-lumieres
   - title: Chartres en lumières - Venir à Chartres
     url: https://www.chartresenlumieres.com/fr/informations-pratiques/faq/detail/comment-venir-a-chartres
+  - title: Ville de Chartres - Rencontre avec le Père Noël
+    url: https://www.chartres.fr/agenda/detail/rencontre-avec-le-pere-noel-noel-a-chartres-2026
+  - title: Ville de Chartres - Contes Les secrets de Noël
+    url: https://www.chartres.fr/agenda/detail/contes-pour-enfants-les-secrets-de-noel-noel-a-chartres-2026
+  - title: Ville de Chartres - Mékanibulle
+    url: https://www.chartres.fr/agenda/detail/spectacle-deambulatoire-la-mekanibulle-noel-a-chartres
+  - title: Ville de Chartres - Lutins musiciens
+    url: https://www.chartres.fr/agenda/detail/spectacle-deambulatoire-lutins-musiciens-de-noel-noel-a-chartres
 eventEndsAt: 2027-01-03
 reviewAt: 2026-11-20
 topic:
@@ -111,7 +122,7 @@ affiliate:
   destination: Chartres
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/index.md
   targetSha: b660bf573b111bfcf8fb6789798ab908ef900c47
@@ -137,38 +148,84 @@ radar:
       - marché de noel chartres 2026
 ---
 
-## Mission retenue
-Actualiser le guide Noël 2026 à Chartres, consacré au marché de Noël du 4 au 24 décembre, aux illuminations et aux sorties familiales gratuites autour du centre-ville.
+<!-- article-image-credit -->
+*Photo: [PtrQs](https://commons.wikimedia.org/wiki/File:LaLumiere_CathedraleDeChartres_DSC08351.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le diagnostic GSC reste incertain : la baisse d'impressions ne prouve aucune perte de classement. L'article présente cependant une lacune utile et indépendante : il n'indique ni les rencontres avec le Père Noël ni les contes par âge, et les deux organisateurs publient des horaires contradictoires pour le 24 décembre. Le guide peut réellement mieux aider à choisir sa soirée. Les articles de Metz et Chambéry ont déjà été actualisés les 2 et 1er décembre ; ne pas les retoucher simplement pour leur score GSC.
+À Chartres, le **marché de Noël se tient du 4 au 24 décembre 2026** et les projections festives se poursuivent jusqu'au 3 janvier 2027. Pour associer chalets, rencontre avec le Père Noël et illuminations, privilégiez une sortie avant le 24 décembre.
 
-## Décision du lecteur
-Savoir quelle date permet de rencontrer le Père Noël ou d'assister à une animation adaptée aux enfants, puis choisir un circuit court entre marché et illuminations tout en évitant les horaires incertains.
+## Où se trouve le marché et quels sont ses horaires ?
 
-## Faits à traiter
-- **Père Noël, place des Épars :** 5 décembre 14 h-20 h ; 9, 13, 16, 20 et 23 décembre 14 h-18 h ; 12 et 19 décembre 14 h-19 h. Rencontre gratuite, boîte aux lettres à proximité. Les horaires sont ceux de la fiche 2026 de la Ville, pas ceux de toute la période d'ouverture des chalets.
-- **Contes « Les secrets de Noël », dès 5 ans :** 9 décembre à 15 h 30 à l'Hôtel de Ville ; 12 décembre à 10 h 30 au Musée des Beaux-Arts ; 16 décembre à 15 h 30 à la bibliothèque Louis-Aragon. Gratuit, sans réservation dans la limite des places disponibles. La représentation du 2 décembre est passée ou imminente : éviter une promesse de disponibilité tardive.
-- **Animations gratuites utiles pour choisir le jour :** Mékanibulle le 12 décembre de 17 h à 18 h 30, départ place des Halles ; lutins musiciens le dimanche 13 décembre, quatre passages entre 14 h 30 et 18 h ; ne retenir que quelques exemples concrets, sans recopier l'agenda entier.
-- **Divergence à signaler explicitement :** l'article indique une fin de marché le 24 décembre à **16 h**, conforme aux Vitrines de Chartres ; la fiche actuelle de la **Ville de Chartres annonce 17 h**. Ne pas remplacer un horaire par l'autre comme s'il était certain : conseiller de vérifier auprès des organisateurs avant de prévoir cette journée. Vérifier également l'annonce de nocturne du 12 décembre à 22 h, absente de la fiche municipale actuellement consultée (la Ville précise le 19 décembre).
-- **Préserver** dates générales, emplacements, horaires ordinaires, gratuité du marché et des projections, itinéraire court cathédrale/musée, précautions poussette et bébé, Filibus, gare, logement Booking.com, photos, crédits et liens internes existants. Alléger les informations d'inauguration du 27 novembre devenues inutiles sans perdre le contexte.
+Les chalets et animations occupent les places du Cygne, Marceau et des Épars. L'entrée est gratuite; gourmandises et cadeaux restent payants. La [Ville](https://www.chartres.fr/agenda/detail/marche-de-noel-de-chartres-noel-a-chartres) et [Les Vitrines de Chartres](https://www.vitrines-chartres.com/agenda/marche-de-noel-de-chartres-2025-148.html) annoncent les horaires suivants:
 
-## Sources de départ
-- Ville de Chartres, programme complet : https://www.chartres.fr/noel-a-chartres/
-- Ville de Chartres, marché (horaires dont le 24 décembre) : https://www.chartres.fr/agenda/detail/marche-de-noel-de-chartres-noel-a-chartres
-- Vitrines de Chartres, marché (horaire divergent) : https://www.vitrines-chartres.com/agenda/marche-de-noel-de-chartres-2025-148.html
-- Ville de Chartres, rencontre Père Noël : https://www.chartres.fr/agenda/detail/rencontre-avec-le-pere-noel-noel-a-chartres-2026
-- Ville de Chartres, contes enfants : https://www.chartres.fr/agenda/detail/contes-pour-enfants-les-secrets-de-noel-noel-a-chartres-2026
-- Ville de Chartres, Mékanibulle : https://www.chartres.fr/agenda/detail/spectacle-deambulatoire-la-mekanibulle-noel-a-chartres
-- Ville de Chartres, lutins musiciens : https://www.chartres.fr/agenda/detail/spectacle-deambulatoire-lutins-musiciens-de-noel-noel-a-chartres
+- Du dimanche au jeudi: 12 h à 19 h.
+- Vendredi: 12 h à 20 h.
+- Samedi: 10 h à 20 h, avec nocturne le **19 décembre jusqu'à 22 h**.
+- Jeudi 24 décembre: ouverture à 10 h, fermeture à 16 h selon les commerçants et à 17 h selon la Ville. Par prudence, arrivez avant 16 h.
 
-## Affiliation
-Conserver le lien Booking.com existant pour un éventuel week-end à Chartres, sans lui attribuer une offre non vérifiée. Le marché, les contes et les spectacles cités sont annoncés gratuits.
+La Ville indique que certains exposants restent jusqu'au 31 décembre, sans garantir la présence de tous les chalets. Les horaires actuels des deux organisateurs ne prévoient plus de nocturne le 12 décembre.
 
-## Continuations internes
-- Donner un petit choix de dates selon l'âge et les envies, sans transformer l'article en calendrier exhaustif.
-- Faire vérifier les horaires contradictoires du 24 décembre et l'éventuelle nocturne du 12 décembre avant toute formulation définitive.
-- Préserver l'orientation vers les illuminations et le lien d'hébergement existant ; ne pas créer un second article pour ces animations du même Noël.
+## Quand rencontrer le Père Noël ?
+
+La [rencontre gratuite place des Épars](https://www.chartres.fr/agenda/detail/rencontre-avec-le-pere-noel-noel-a-chartres-2026) est annoncée aux créneaux suivants:
+
+- 5 décembre: 14 h à 20 h.
+- 9, 13, 16, 20 et 23 décembre: 14 h à 18 h.
+- 12 et 19 décembre: 14 h à 19 h.
+
+Une boîte aux lettres permet également aux enfants de déposer leur courrier.
+
+## Quelles animations choisir avec les enfants ?
+
+- **4 et 5 décembre:** fanfare pour l'ouverture du marché, puis anges sur échasses le samedi.
+- **9, 12 et 16 décembre:** [contes Les secrets de Noël](https://www.chartres.fr/agenda/detail/contes-pour-enfants-les-secrets-de-noel-noel-a-chartres-2026), dès 5 ans, gratuits sans réservation dans la limite des places disponibles. Rendez-vous le 9 à 15 h 30 à l'Hôtel de Ville, le 12 à 10 h 30 au Musée des Beaux-Arts et le 16 à 15 h 30 à la bibliothèque Louis-Aragon.
+- **12 décembre:** [Mékanibulle](https://www.chartres.fr/agenda/detail/spectacle-deambulatoire-la-mekanibulle-noel-a-chartres), spectacle de rue gratuit de 17 h à 18 h 30, départ place des Halles.
+- **13 décembre:** [lutins musiciens](https://www.chartres.fr/agenda/detail/spectacle-deambulatoire-lutins-musiciens-de-noel-noel-a-chartres), quatre passages entre 14 h 30 et 18 h.
+- **20 décembre:** Petit Chartr'Train gratuit, sans réservation, de 10 h 30 à 13 h puis de 14 h à 18 h 30, avec arrêts places Marceau, Billard et des Épars.
+
+Pour les horaires des déambulations et les éventuelles modifications, consultez le [programme municipal](https://www.chartres.fr/noel-a-chartres/).
+
+## Voir les illuminations sans parcourir toute la ville
+
+<!-- article-image-body:01 -->
+
+![Halle du marché aux légumes de Chartres éclairée de couleurs pendant Chartres en lumières en 2015](/images/articles/2026/10/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir-body-01.webp)
+
+*Photo: [PtrQs](https://commons.wikimedia.org/wiki/File:20150927_ChartresFrance_MarcheAuxLegumes_Illuminated_DSC08420_PtrQs.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Les scénographies de Noël ont débuté le 27 novembre, après le lancement de la saison générale le 11 avril. Les projections sont **gratuites**, diffusées en boucle dès la tombée de la nuit et jusqu'à **23 h à partir du 25 octobre 2026**: aucune séance à réserver.
+
+Avec de jeunes enfants, regardez les **portails de la cathédrale**, puis éventuellement la **façade du musée des Beaux-Arts**, à proximité. Les deux sites accueillent des scénographies de Noël. Cette promenade suggérée évite la descente vers les ponts et lavoirs de la basse-ville.
+
+Le circuit complet représente **5 à 7 km**. Au portail royal, les deux scénographies durent environ **30 minutes** au total; les autres projections animées durent généralement **3 à 5 minutes**. Une visite courte reste donc possible.
+
+## Avec une poussette ou un bébé
+
+Le centre ancien comporte des pavés et des dénivelés, surtout en direction de la basse-ville. Rester près de la cathédrale limite les montées et descentes avec une poussette.
+
+Les informations publiées ne confirment **ni table à langer, ni micro-ondes, ni espace de repas bébé au marché**. Si vous en avez besoin, identifiez un lieu adapté avant la visite.
+
+## Venir, prévoir son budget ou rester dormir
+
+<!-- article-image-body:02 -->
+
+![Façade de la gare ferroviaire de Chartres photographiée en juin 2020](/images/articles/2026/10/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir-body-02.webp)
+
+*Photo: [Benjamin Smith](https://commons.wikimedia.org/wiki/File:Gare_de_Chartres_-_01.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+La **gare de Chartres se trouve à environ cinq minutes à pied du centre-ville**, selon Chartres en lumières. Des trains relient notamment Paris-Montparnasse à Chartres: vérifiez le dernier départ pour le retour. En voiture, tenez compte des animations et restrictions de circulation avant de choisir un parking.
+
+Les dimanches **13 et 20 décembre**, la Ville annonce une **offre Filibus spécifique l'après-midi** pour rejoindre le centre. Consultez [les circuits et horaires](https://www.chartres.fr/noel-a-chartres/): cette annonce ne garantit pas la gratuité des bus.
+
+L'entrée au marché et les projections coûtent **0 € de billets**; transports, achats et repas restent à votre charge.
+
+Pour un week-end sur place, le [Campanile PRIME - Chartres Centre Gare Cathédrale sur Booking.com](https://www.booking.com/hotel/fr/inter-chatelet.fr.html) offre une option près de la gare et du centre. Plusieurs configurations existent, notamment pour trois personnes: vérifiez couchages, accueil d'un bébé, prix et disponibilités selon votre famille.
+
+Les horaires pouvant évoluer, consultez le programme des organisateurs avant votre départ.
 
 ## Article source exact à préserver et améliorer
 
