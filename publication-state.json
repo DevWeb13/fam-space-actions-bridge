@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261202-1506-titre-de-travail-gaufres-seches-de-dunkerque-preparer-les-gaufres-d-et",
+  "lastProcessedCommit": "3e96f781ec7178af7f65618dece79b15fedb0898"
 }
