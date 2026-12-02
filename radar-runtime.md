@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles"
-subtitle: Ateliers sur inscription en novembre 2026 et Maison Câlins en accès libre pour les 0-5 ans
-summary: Aux Pennes-Mirabeau, quatre ateliers gratuits en novembre 2026 et un accueil libre à Maison Câlins pour les enfants de 0 à 5 ans.
+subtitle: Ateliers gratuits en décembre 2026 et accueil libre des 0-5 ans à Maison Câlins
+summary: "Massage bébé, goûter de Noël, éveil musical et créations en famille aux Pennes-Mirabeau : dates, âges, inscriptions et horaires de Maison Câlins."
 slug: maison-des-parents-aux-pennes-mirabeau-ateliers-gratuits-et-accueil-des-familles
 status: published
 publishedAt: 2026-10-16T14:09:03+02:00
@@ -84,16 +87,14 @@ image:
 sources:
   - title: Ville des Pennes-Mirabeau - Présentation de la Maison des Parents
     url: https://pennes-mirabeau.org/index.php/def-mdp
-  - title: Ville des Pennes-Mirabeau - Programme des ateliers parentalité
-    url: https://pennes-mirabeau.org/index.php/actu-mdp/314-parentalite
-  - title: Ville des Pennes-Mirabeau - Team Parents du 17 novembre
-    url: https://pennes-mirabeau.org/index.php/agenda/276-team17nov
-  - title: Ville des Pennes-Mirabeau - Massage bébé du 19 novembre
-    url: https://pennes-mirabeau.org/index.php/agenda/286-massage19nov
-  - title: Ville des Pennes-Mirabeau - Portage en écharpe du 24 novembre
-    url: https://pennes-mirabeau.org/index.php/agenda/288-portage24nov
-  - title: Ville des Pennes-Mirabeau - Bien-être du 25 novembre
-    url: https://pennes-mirabeau.org/index.php/agenda/199-bien-etre25nov
+  - title: Ville des Pennes-Mirabeau - Massage bébé du 7 décembre
+    url: https://pennes-mirabeau.org/index.php/agenda/286-massage7dec
+  - title: Ville des Pennes-Mirabeau - Goûter du 15 décembre
+    url: https://pennes-mirabeau.org/index.php/agenda/200-gouter15dec
+  - title: Ville des Pennes-Mirabeau - Éveil musical du 21 décembre
+    url: https://pennes-mirabeau.org/index.php/agenda/262-eveil21dec
+  - title: Ville des Pennes-Mirabeau - Découvertes créatives du 22 décembre
+    url: https://pennes-mirabeau.org/index.php/agenda/74-famill22dec
   - title: Ville des Pennes-Mirabeau - Maison Câlins
     url: https://www.pennes-mirabeau.org/index.php/infos-mdp/134-calins
   - title: Ville des Pennes-Mirabeau - Convention Maison Câlins 2024-2026
@@ -102,10 +103,10 @@ sources:
     url: https://www.pennes-mirabeau.org/index.php/mdp
   - title: Ville des Pennes-Mirabeau - Guide municipal 2025-2026
     url: https://pennes-mirabeau.org/images/pdf/actu/25-26guide.pdf
-reviewAt: 2026-11-26
+reviewAt: 2026-12-23
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(10)/maison-des-parents-aux-pennes-mirabeau-ateliers-gratuits-et-accueil-des-familles/index.md
   targetSha: 0267546d94e25fa91cf9a2526b63cf1cd5285232
@@ -132,38 +133,38 @@ radar:
       - ateliers parentalité gratuits Bouches-du-Rhône
 ---
 
-## Mission retenue
-Actualiser le guide de la Maison des Parents et de Maison Câlins, parc Saint-Georges, impasse Merlusse, quartier de La Gavotte aux Pennes-Mirabeau. La Maison propose des ateliers parents-enfants sur inscription ; Maison Câlins est un LAEP gratuit en accueil libre pour les 0-5 ans, pas une crèche.
+<!-- article-image-credit -->
+*Photo: [kallerna](https://commons.wikimedia.org/wiki/File:Les_Pennes-Mirabeau.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Les seuls ateliers détaillés dans l'article actuel se sont terminés en novembre, alors que la Ville publie quatre ateliers gratuits en décembre, dont le premier le 7. Le diagnostic GSC demeure incertain : il ne prouve aucune perte de classement. L'amélioration est justifiée indépendamment par les rendez-vous datés, les âges concernés et la réservation obligatoire. Les autres candidats en tête de liste (Paris, Metz, Chambéry, Reims et Chartres) viennent d'être actualisés ; ne pas leur appliquer un rafraîchissement artificiel.
+Aux Pennes-Mirabeau, dans le quartier de La Gavotte, la Maison des Parents propose des rencontres et des activités gratuites aux familles. En décembre 2026, quatre rendez-vous permettent de partager un moment avec son enfant. Dans les mêmes locaux, Maison Câlins accueille les tout-petits accompagnés, sans inscription.
 
-## Décision du lecteur
-Choisir selon l'âge et l'envie de l'enfant, réserver la séance sur la fiche officielle et distinguer un atelier ponctuel du créneau sans inscription de Maison Câlins.
+## Les ateliers gratuits de décembre 2026
 
-## Faits à traiter
-- **Lundi 7 décembre, 16 h 30-17 h 30 :** massage bébé, parents avec enfants **0-3 ans**, animé par une infirmière puéricultrice ; gratuit, formulaire de réservation sur la fiche de la Ville.
-- **Mardi 15 décembre, 16 h 30-18 h :** goûter partagé de Noël, ouvert aux familles ; gratuit, **réservation obligatoire** via le formulaire officiel.
-- **Lundi 21 décembre, 10 h-11 h :** éveil musical et comptines de Noël pour parents avec enfants **0-6 ans** ; gratuit, réservation obligatoire.
-- **Mardi 22 décembre, 15 h-16 h 30 :** découvertes créatives (collage, peinture et Noël), pour parents et enfants **1-6 ans** ; gratuit, réservation obligatoire.
-- **Vigilance calendrier :** sur les fiches du 21 et du 22, l'intitulé de date en tête et l'agenda municipal concordent sur **lundi 21** et **mardi 22**, mais le texte descriptif dit par erreur « mercredi ». Ne pas recopier cette contradiction ; faire confirmer par la Maison au 04 91 67 17 31 en cas de doute.
-- Préserver l'adresse, les contacts, les âges, les conditions d'accueil libre de Maison Câlins (lundi et jeudi 9 h-12 h selon sa fiche), la distinction avec les ateliers, la prudence sur les horaires contradictoires de la Maison des Parents, la photo, son crédit et les informations pratiques toujours utiles. Remplacer le programme périmé de novembre, sans effacer l'information de fond.
+Créée par la Ville avec la CAF des Bouches-du-Rhône, la [Maison des Parents](https://pennes-mirabeau.org/index.php/def-mdp) accompagne les parents d'enfants jusqu'à 17 ans et les futurs parents selon les rendez-vous. Elle propose également de la documentation et des conférences.
 
-## Sources de départ
-- Ville des Pennes-Mirabeau, atelier massage bébé 7 décembre : https://pennes-mirabeau.org/index.php/agenda/286-massage7dec
-- Ville des Pennes-Mirabeau, goûter partagé 15 décembre : https://pennes-mirabeau.org/index.php/agenda/200-gouter15dec
-- Ville des Pennes-Mirabeau, éveil musical 21 décembre : https://pennes-mirabeau.org/index.php/agenda/262-eveil21dec
-- Ville des Pennes-Mirabeau, découvertes créatives 22 décembre : https://pennes-mirabeau.org/index.php/agenda/74-famill22dec
-- Agenda officiel des manifestations : https://pennes-mirabeau.org/index.php/agenda?filter_category=2&filter_from=2026-11-28
-- Présentation et accueil de Maison Câlins : https://www.pennes-mirabeau.org/index.php/infos-mdp/134-calins
+- **Lundi 7 décembre, de 16 h 30 à 17 h 30:** massage bébé avec une infirmière puéricultrice, pour les parents et enfants de 0 à 3 ans. [Inscription au massage bébé](https://pennes-mirabeau.org/index.php/agenda/286-massage7dec).
+- **Mardi 15 décembre, de 16 h 30 à 18 h:** goûter partagé sur le thème de Noël, ouvert aux familles. [Inscription au goûter](https://pennes-mirabeau.org/index.php/agenda/200-gouter15dec).
+- **Lundi 21 décembre, de 10 h à 11 h:** découverte des sons et comptines de Noël pour les parents et enfants de 0 à 6 ans. [Inscription à l'éveil musical](https://pennes-mirabeau.org/index.php/agenda/262-eveil21dec).
+- **Mardi 22 décembre, de 15 h à 16 h 30:** peinture, collage et créations de Noël pour les parents et enfants de 1 à 6 ans. Les frères et sœurs plus âgés sont également bienvenus. [Inscription aux découvertes créatives](https://pennes-mirabeau.org/index.php/agenda/74-famill22dec).
 
-## Affiliation
-Aucune offre commerciale pertinente, et aucun hébergement à ajouter à un service de proximité pour les parents.
+**La réservation est obligatoire pour les quatre ateliers**, via le formulaire de chaque fiche municipale, sous réserve de places disponibles. Les descriptions des deux derniers ateliers comportent une incohérence sur le jour de la semaine; les dates affichées dans les calendriers correspondent bien au lundi 21 et au mardi 22 décembre 2026. Confirmez ces rendez-vous auprès de la Maison des Parents au 04 91 67 17 31 avant de vous déplacer.
 
-## Continuations internes
-- Donner un accès clair au formulaire propre à chaque atelier, avec l'âge et le caractère obligatoire de l'inscription ; ne pas supposer qu'il reste des places.
-- Préserver un renvoi distinct vers Maison Câlins, sans présenter les horaires d'un atelier comme des horaires d'accueil libre.
-- Ne pas créer de nouvel article pour quatre ateliers du même lieu : actualiser celui-ci et prévoir de retirer les dates une fois passées.
+## Maison Câlins: accueil libre des 0-5 ans
+
+Maison Câlins est un lieu d'accueil enfants-parents (LAEP) gratuit, anonyme et confidentiel. Les enfants de la naissance à 5 ans viennent avec un parent ou un adulte référent qui reste sur place. Ce n'est pas un mode de garde.
+
+Des jeux, des livres, un coin bébé et des équipements de motricité permettent aux enfants de découvrir un nouvel environnement. Les adultes peuvent échanger avec les professionnels et les autres parents, le temps de quelques minutes ou d'une matinée.
+
+La [fiche municipale de Maison Câlins](https://www.pennes-mirabeau.org/index.php/infos-mdp/134-calins) affiche désormais **mercredi et jeudi, de 9 h à 12 h, sans inscription**. La convention municipale 2024-2026 mentionnait le lundi et le jeudi. Pour confirmer les jours d'accueil, notamment pendant les vacances scolaires, contactez le 06 27 41 15 19.
+
+## Adresse et horaires de la Maison des Parents
+
+**Adresse commune:** parc Saint-Georges, impasse Merlusse, quartier de La Gavotte, 13170 Les Pennes-Mirabeau.
+
+**Contact:** [maisondesparents@vlpm.com](mailto:maisondesparents@vlpm.com), 04 91 67 17 31 pour les ateliers; le 06 84 20 53 69 figure également dans la présentation générale.
+
+Pour l'accueil hors ateliers, la [page municipale de la Maison des Parents](https://www.pennes-mirabeau.org/index.php/mdp) annonce une ouverture le lundi, mardi et jeudi de 14 h à 18 h, le mercredi de 13 h à 18 h, et une fermeture le vendredi. Le guide municipal 2025-2026 indique des horaires différents: lundi, mardi et jeudi de 13 h à 17 h 30, mercredi de 9 h à 12 h puis de 13 h à 17 h 30. Confirmez le créneau par téléphone avant une visite hors atelier.
 
 ## Article source exact à préserver et améliorer
 
