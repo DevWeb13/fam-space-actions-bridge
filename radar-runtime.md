@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -48,13 +58,6 @@ Pour une sortie, une activité, une visite, un événement, un voyage ou une des
 Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -98,10 +101,18 @@ sources:
     url: https://www.paris.fr/evenements/mon-premier-atelier-sante-environnement-pour-bien-demarrer-avec-votre-bebe-101801
   - title: CAF de Paris - Les lieux d'accueil enfants-parents
     url: https://www.caf.fr/allocataires/caf-de-paris/offre-de-service/vie-personnelle/les-lieux-d-accueil-enfants-parents
-reviewAt: 2026-12-17
+  - title: Ville de Paris - Groupe de parole futurs parents du 18e
+    url: https://www.paris.fr/evenements/groupe-de-parole-futurs-parents-du-18eme-109010
+  - title: Ville de Paris - Parole de femmes
+    url: https://www.paris.fr/evenements/parole-de-femmes-maison-des-1000-premiers-jours-du-20eme-109021
+  - title: Ville de Paris - Parole d'hommes et co-parents
+    url: https://www.paris.fr/evenements/parole-d-hommes-et-co-parent-e-s-101658
+  - title: Ville de Paris - Exposition Formes et Couleurs en Folie
+    url: https://www.paris.fr/evenements/formes-et-couleurs-en-folie-s-installe-a-la-maison-des-1000-premiers-jours-128030
+reviewAt: 2026-12-04
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(11)/maisons-des-1000-premiers-jours-a-paris-deux-adresses-pour-les-parents-et-les-bebes/index.md
   targetSha: 4d34515fe48533d9cce0df39c18c27bd01b7fc7f
@@ -129,38 +140,74 @@ radar:
       - maison des 1000 premiers jours paris 18
 ---
 
-## Mission retenue
-Actualiser le guide des deux Maisons des 1000 premiers jours à Paris (16 rue Cavé, 18e ; 9 passage des Tourelles, 20e). Il s'agit de lieux gratuits d'accueil, de soutien et d'activités pour futurs parents et familles avec tout-petits, et non de crèches ni de consultations médicales.
+<!-- article-image-credit -->
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Passage_Tourelles_-_Paris_XX_(FR75)_-_2021-06-10_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le signal GSC est une baisse rapide d'impressions, **sans cause SEO démontrée**. Le refresh se justifie indépendamment par de nouveaux rendez-vous officiels et par une exposition non mentionnés dans l'article : le lecteur ne peut actuellement pas choisir ces activités ni distinguer leurs réservations.
+À Paris, deux **Maisons des 1000 premiers jours** accueillent gratuitement les futurs parents, les familles de tout-petits et leurs proches, dans les 18e et 20e arrondissements. On peut y rencontrer d'autres parents, jouer avec son enfant, poser des questions sur la grossesse ou le développement de bébé et participer à des activités.
 
-## Décision du lecteur
-Identifier la bonne Maison et son créneau, distinguer accueil libre, groupe de parole et atelier sur inscription, puis trouver le contact ou le lien officiel pour participer.
+Ces lieux municipaux ne sont ni des crèches où laisser son enfant ni des cabinets de consultation médicale. La différence essentielle avant de se déplacer: **l'accueil libre ne nécessite pas de réservation, mais certains ateliers imposent une inscription**. Les places et les programmes peuvent changer.
 
-## Faits à traiter
-- **18e, réunion autour de la naissance** : lundi 7 décembre 2026, 14 h-16 h, gratuite et en entrée libre, sans confirmation de présence, pour futurs parents ; autres dates 2027 selon la fiche. **Réunion pour futurs et jeunes papas** : jeudi 10 décembre, 17 h-19 h, avec intervenants de PMI ; demander confirmation des modalités de participation à la Maison si non précisées.
-- **20e, « Parole de femmes »** : vendredi 4 décembre, 10 h-12 h ; gratuit mais **réservation obligatoire**, groupe animé par des sages-femmes. **« Parole d'hommes et co-parents »** : vendredi 18 décembre, 18 h 30-20 h 30 ; gratuit et **sur réservation**. Ces horaires d'ateliers ne sont pas ceux de l'accueil libre.
-- **20e, « Formes et Couleurs en Folie ! »** : exposition gratuite sur place du 26 novembre 2026 au 31 mars 2027, pensée pour les futurs parents et les familles avec jeunes enfants ; vérifier les heures d'accès à la Maison avant de conseiller une visite.
-- Vérifier les fermetures de fin décembre : la fiche du 20e comporte des formulations divergentes (à partir du 28 décembre ou fermeture exceptionnelle dès le 25 décembre), et signale une fermeture à 16 h le 24 décembre. Présenter l'incertitude et renvoyer au contact officiel, sans inventer de certitude.
-- **Préserver** les deux adresses, âges accueillis, horaires habituels, contacts, accès, équipements, ateliers déjà annoncés encore à venir, distinction accueil libre / inscription, alternative LAEP pour les 3-5 ans, images et crédits. Ne pas rallonger par une liste exhaustive d'événements déjà terminés.
+## Dans le 18e: 16 rue Cavé
 
-## Sources de départ
-- Ville de Paris, Maison du 18e : https://www.paris.fr/lieux/maison-des-1000-premiers-jours-du-18eme-arrondissement-20653
-- Ville de Paris, groupe de parole futurs parents du 18e : https://www.paris.fr/evenements/groupe-de-parole-futurs-parents-du-18eme-109010
-- Mairie du 18e, réunions futurs et jeunes papas : https://mairie18.paris.fr/pages/relais-info-familles-12283
-- Ville de Paris, Maison du 20e : https://www.paris.fr/lieux/maison-des-1000-premiers-jours-du-20eme-arrondissement-20652
-- Ville de Paris, Parole de femmes : https://www.paris.fr/evenements/parole-de-femmes-maison-des-1000-premiers-jours-du-20eme-109021
-- Ville de Paris, Parole d'hommes et co-parents : https://www.paris.fr/evenements/parole-d-hommes-et-co-parent-e-s-101658
-- Ville de Paris, exposition Formes et Couleurs : https://www.paris.fr/evenements/formes-et-couleurs-en-folie-s-installe-a-la-maison-des-1000-premiers-jours-128030
+<!-- article-image-body:01 -->
 
-## Affiliation
-Aucune offre partenaire naturelle ; ne pas ajouter de lien commercial ni d'hébergement artificiel.
+![Vue de la rue Cavé dans le 18e arrondissement de Paris, sans montrer la Maison](/images/articles/2026/11/maisons-des-1000-premiers-jours-a-paris-deux-adresses-pour-les-parents-et-les-bebes-body-01.webp)
 
-## Continuations internes
-- Donner priorité à la différence pratique entre accueil libre et séances réservées ; les heures en soirée des groupes ne prolongent pas l'ouverture publique habituelle.
-- Pour les enfants trop âgés pour ces Maisons, conserver le renvoi aux LAEP parisiens sans transformer le guide en annuaire.
-- Conserver les liens et illustrations existants ; vérifier les dates proches de publication avant d'afficher les séances, sans extrapoler une cause à la baisse GSC.
+*Photo: [Mbzt](https://commons.wikimedia.org/wiki/File:P1330182_Paris_XVIII_rue_Cave_rwk.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+La [Maison du 18e](https://www.paris.fr/lieux/maison-des-1000-premiers-jours-du-18eme-arrondissement-20653) se trouve au rez-de-chaussée du Pôle santé Goutte d'Or, près des métros La Chapelle et Barbès. Elle accueille principalement les futurs parents et les familles d'enfants de **0 à 2 ans**.
+
+**Accueil libre habituel:** mardi, mercredi et jeudi de **9 h 30 à 12 h 30** et de **14 h à 17 h 30**. Les autres jours dépendent du programme.
+
+**Attention aux exceptions:** fermeture du **25 décembre 2026 au 1er janvier 2027 inclus**.
+
+**Contact:** 01 53 41 18 99 ou maison1000jours18@paris.fr. La Ville confirme toilettes, **table à langer** et accès aux personnes à mobilité réduite.
+
+### Quels ateliers réserver dans le 18e ?
+
+- **Santé environnement:** le **22 décembre 2026**, de **10 h à 12 h**. Gratuit, **réservation obligatoire** via la [page de l'atelier municipal](https://www.paris.fr/evenements/mon-premier-atelier-sante-environnement-a-la-maison-des-1000-premiers-jours-du-18eme-116240). Destiné aux futurs parents et parents de nouveau-nés, il aborde notamment les produits d'hygiène, les jouets et les produits ménagers.
+- **Gestes qui sauvent pour bébé:** le **17 décembre 2026**, de **10 h à 12 h**. Gratuit, **inscription obligatoire auprès de la Maison**, selon la [fiche officielle](https://www.paris.fr/evenements/gestes-qui-sauvent-maison-des-1000-premiers-jours-du-18eme-106067).
+- **Ateliers créatifs parents-enfants:** les mercredis programmés jusqu'au **16 décembre**, de **15 h 45 à 17 h 15**, dès **6 mois** et jusqu'à l'entrée à l'école. Inscription par courriel à maison1000jours18@paris.fr; la [Ville précise qu'une participation libre le jour même est possible](https://www.paris.fr/evenements/ateliers-creatifs-parents-enfants-maison-des-1000-jours-18eme-109749). Ce n'est donc pas la même règle que pour les deux ateliers précédents.
+
+Le [groupe de parole des futurs parents](https://www.paris.fr/evenements/groupe-de-parole-futurs-parents-du-18eme-109010) se réunit le **7 décembre 2026 de 14 h à 16 h**, gratuitement et sans inscription. Les échanges portent sur la naissance, les premiers soins et le retour à la maison. D'autres séances sont programmées en 2027, notamment le 11 janvier.
+
+Les activités habituelles comprennent aussi comptines, rencontres et groupes de parole. Vérifiez le programme et les disponibilités avant de vous rendre à une séance précise.
+
+## Dans le 20e: 9 passage des Tourelles
+
+La [Maison du 20e](https://www.paris.fr/lieux/maison-des-1000-premiers-jours-du-20eme-arrondissement-20652), près du métro **Porte des Lilas**, s'adresse aux futurs parents et aux familles d'enfants de **moins de deux à trois ans**.
+
+**Accueil libre habituel:**
+- Lundi: **14 h à 17 h 30**.
+- Mardi, mercredi et jeudi: **9 h 30 à 12 h 30** et **14 h à 17 h 30**.
+- Vendredi: **9 h 30 à 12 h 30**.
+- Samedi et dimanche: fermé.
+
+**Fermeture de fin d'année:** le 24 décembre, fermeture à 16 h. la fiche municipale annonce une fermeture à partir du **28 décembre**, tandis que sa rubrique d'horaires exceptionnels indique une fermeture du **25 décembre 2026 au 1er janvier 2027**. Par prudence, vérifiez directement auprès de l'équipe pour cette période.
+
+**Contact:** 01 84 82 19 02 ou maison1000jours20@paris.fr. La Ville indique un fauteuil d'allaitement, des toilettes adultes et enfants, une **table à langer** et un accès aux personnes à mobilité réduite.
+
+Les familles peuvent y trouver comptines, peinture parent-bébé et rencontres thématiques. Pour l'atelier gratuit **santé environnement**, une séance est annoncée le **17 décembre 2026**, de **17 h 30 à 19 h 30**, **sur inscription** via le [programme municipal](https://www.paris.fr/evenements/mon-premier-atelier-sante-environnement-pour-bien-demarrer-avec-votre-bebe-101801). Cet horaire est celui de l'atelier, **pas une extension garantie de l'accueil libre**. Consultez le planning mensuel sur la fiche de la Maison ou contactez l'équipe avant de venir.
+
+### Rencontres et exposition dans le 20e
+
+- [Parole de femmes](https://www.paris.fr/evenements/parole-de-femmes-maison-des-1000-premiers-jours-du-20eme-109021): le **4 décembre de 10 h à 12 h**, puis le 8 janvier 2027. Des sages-femmes accompagnent les échanges sur l'arrivée de bébé. Gratuit, réservation obligatoire via la fiche municipale.
+- [Parole d'hommes et co-parents](https://www.paris.fr/evenements/parole-d-hommes-et-co-parent-e-s-101658): le **18 décembre de 18 h 30 à 20 h 30**, puis le 22 janvier 2027. Rencontre gratuite entre parents et futurs parents, sur réservation.
+
+L'exposition gratuite [Formes et Couleurs en Folie !](https://www.paris.fr/evenements/formes-et-couleurs-en-folie-s-installe-a-la-maison-des-1000-premiers-jours-128030) présente des créations contemporaines jusqu'au **31 mars 2027**. Elle invite les familles à observer ensemble les formes et les couleurs. Vérifiez les heures d'accès auprès de la Maison avant de venir.
+
+## Quelle Maison choisir avec bébé ?
+
+Pour une visite spontanée, choisissez d'abord celle qui est la plus proche et ouverte au moment voulu. Le **18e** propose un accueil libre du mardi au jeudi; le **20e** ajoute le lundi après-midi et le vendredi matin. Pour une activité spécifique, le programme, l'âge requis et la réservation comptent davantage que l'arrondissement.
+
+Les deux adresses disposent d'une table à langer et sont indiquées accessibles aux personnes à mobilité réduite. Les fiches ne détaillent pas toutes les conditions de circulation et de stationnement des poussettes: contactez l'équipe si vous avez une contrainte particulière.
+
+## Et si votre enfant a déjà 3 à 5 ans ?
+
+La [CAF de Paris recense 34 lieux d'accueil enfants-parents (LAEP)](https://www.caf.fr/allocataires/caf-de-paris/offre-de-service/vie-personnelle/les-lieux-d-accueil-enfants-parents). Ces espaces de jeu et de rencontre gratuits, sans inscription, accueillent les enfants de moins de 6 ans accompagnés d'un adulte. Ils peuvent être plus adaptés aux enfants qui dépassent l'âge habituellement accueilli dans les Maisons des 1000 premiers jours. Vérifiez les jours et horaires de chaque LAEP avant votre visite.
 
 ## Article source exact à préserver et améliorer
 
