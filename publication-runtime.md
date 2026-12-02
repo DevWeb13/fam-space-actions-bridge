@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,84 +14,127 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Aude
 - Région: Occitanie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Titre de travail : « Abbaye de Fontfroide en famille : une chasse au trésor au cœur du Moyen Âge ». Découvrir près de Narbonne un ancien ensemble monastique cistercien à travers son architecture, ses espaces de vie et une activité d'observation proposée aux familles. Angle : choisir entre visite autonome, chasse au trésor et visite guidée selon les enfants, notamment pendant les vacances d'hiver.
-
-## Besoin du lecteur
-
-Comprendre la vie quotidienne des moines à travers le cloître, le réfectoire et l'église ; savoir comment organiser une visite ludique, combien de temps prévoir, quel billet choisir, quelles parties sont accessibles avec de jeunes enfants et comment adapter le parcours aux conditions hivernales.
-
-## Valeur éditoriale
-
-Comparer les formules sans confondre les activités scolaires avec celles ouvertes aux familles. La chasse au trésor est annoncée pour 1 h à 1 h 30 et la FAQ indique un supplément de 5 € à l'accueil : vérifier ses modalités précises, notamment le nombre de livrets et les âges, avant de chiffrer. La grille officielle affiche 14 € adulte, 10 € de 6 à 25 ans, 42 € pour deux adultes et deux enfants en visite libre ; une autre mention de 14,50 € apparaît sur la même page, à clarifier avant publication. Comparer les coûts pour différentes familles. Expliquer concrètement les fonctions des espaces monastiques et proposer des observations simples sans inventer les énigmes du jeu. Vérifier poussettes, escaliers, jardins saisonniers et restauration. Horaires d'hiver annoncés 10 h 30-17 h, dernière entrée 30 minutes avant fermeture ; fermeture les 25 décembre, 1er janvier et du 4 au 10 janvier 2027. Le marché de Noël 2026 est annulé : ne pas le présenter comme une activité disponible. Dinosauria à Espéraza a été envisagé mais sa saison régulière est terminée et son site indique actuellement une fermeture. Écarter Carcassonne, Sigean et le gouffre de Cabrespine déjà traités. Fontfroide apporte une activité autonome distincte du week-end général à Narbonne.
-
-## Affiliation
-
-Recherche de billetterie Fontfroide sur GetYourGuide, Tiqets, Klook, WeGoTrip et KKday : aucune offre équivalente identifiée dans les résultats consultés. Billetterie officielle https://www.billetweb.fr/pro/abbayedefontfroide à utiliser si nécessaire après vérification des modalités. Pour les familles venant de loin, Booking.com propose l'ibis budget Narbonne Sud A9/A61, avec chambre familiale annoncée pour quatre personnes : https://www.booking.com/hotel/fr/etap-narbonne-sud.fr.html . Option pratique pour une étape dans le secteur sud de Narbonne, sans prétendre à une disponibilité ou à un tarif pour des dates non renseignées. Revérifier la capacité et la pertinence en phase affiliation.
-
-## Sources de départ
-
-- Exploitant, parcours, tarifs et horaires : https://www.fontfroide.com/visiter-labbaye-de-fontfroide/
-- Exploitant, FAQ et supplément chasse au trésor : https://www.fontfroide.com/faq/
-- Exploitant, annonce d'annulation du marché de Noël : https://www.fontfroide.com/
-- Office de tourisme de Carcassonne, calendrier daté 2026 et prestations : https://www.tourisme-carcassonne.fr/activite-loisir/abbaye-de-fontfroide/
-- Tourisme départemental, horaires et informations pratiques : https://www.audetourisme.com/en/fiche/narbonne/abbaye-de-fontfroide_TFOPCULAR0110000015/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Abbaye de Fontfroide en famille: une chasse au trésor au cœur du Moyen Âge"
+subtitle: "Choisir son parcours et préparer une visite près de Narbonne"
+summary: "Explorez l’abbaye de Fontfroide avec vos enfants: chasse au trésor, vie des moines, tarifs familiaux et conseils pour organiser votre visite."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "abbaye de Fontfroide en famille"
+  - "chasse au trésor Fontfroide"
+  - "activité enfants Narbonne"
+  - "visite abbaye Aude"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Narbonne"
+  department: "Aude"
+  region: "Occitanie"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Abbaye de Fontfroide: visites, tarifs et horaires"
+    url: "https://www.fontfroide.com/visiter-labbaye-de-fontfroide/"
+  - title: "Abbaye de Fontfroide: questions fréquentes"
+    url: "https://www.fontfroide.com/faq/"
+  - title: "Office de tourisme de Carcassonne: abbaye de Fontfroide"
+    url: "https://www.tourisme-carcassonne.fr/activite-loisir/abbaye-de-fontfroide/"
+  - title: "Billetterie officielle de Fontfroide"
+    url: "https://www.billetweb.fr/pro/abbayedefontfroide"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Au milieu des collines boisées des Corbières, à quelques kilomètres du centre de Narbonne, l’abbaye de Fontfroide offre un décor idéal pour découvrir le Moyen Âge autrement qu’à travers un manuel scolaire. Dans cet ancien monastère cistercien, les enfants peuvent explorer les lieux où les religieux priaient, mangeaient et se réunissaient, mais aussi partir à la recherche d’indices grâce à une chasse au trésor.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Remonter le temps dans les salles de l’abbaye
+
+Les bâtiments permettent de raconter une journée de la communauté monastique à partir de ce que l’on voit. Le cloître, galerie entourant une cour, reliait les principaux espaces de vie. Dans le réfectoire, les religieux prenaient leurs repas; dans la salle capitulaire, ils se réunissaient pour discuter des affaires de la communauté. L’église était consacrée à la prière.
+
+Avec les enfants, cherchez les différences entre les ouvertures arrondies et pointues, observez les colonnes du cloître et comparez la hauteur des salles. Pourquoi une église est-elle si haute alors que les autres pièces ont des proportions plus modestes ? Ces questions donnent du sens aux pierres sans transformer la promenade en cours d’histoire.
+
+Fontfroide ne raconte pas seulement le Moyen Âge. Comme le rappelle [l’office de tourisme de Carcassonne](https://www.tourisme-carcassonne.fr/activite-loisir/abbaye-de-fontfroide/), Gustave Fayet, artiste et collectionneur, a acquis le monument en 1908. Les jardins et le patrimoine artistique témoignent aussi de cette seconde vie.
+
+## Chasse au trésor, visite libre ou visite guidée ?
+
+**La chasse au trésor** est particulièrement intéressante pour les enfants qui aiment résoudre des énigmes et observer les détails. Comptez entre une heure et une heure et demie. Le jeu est proposé à l’accueil avec un supplément annoncé de 5 €. Les modalités exactes de partage du support et les tranches d’âge ne sont pas précisées dans la [FAQ de l’abbaye](https://www.fontfroide.com/faq/): demandez à l’équipe quelle formule convient à votre fratrie avant de payer. Un adulte peut lire les consignes aux enfants qui ne lisent pas encore.
+
+**La visite libre** convient mieux aux familles avec un tout-petit ou des enfants qui préfèrent explorer sans contrainte. Vous pouvez consacrer davantage de temps aux espaces qui les intriguent et raccourcir la promenade si nécessaire.
+
+**La visite guidée** présente un intérêt supplémentaire pour les enfants déjà curieux d’histoire et les adolescents. Prévoyez environ une heure à une heure et demie: les durées diffèrent selon les indications du site et de sa FAQ. Vérifiez le créneau et la durée au moment de réserver.
+
+## Quel budget prévoir ?
+
+Voici les montants de la grille de visite libre consultée le 3 décembre 2026 sur la [page officielle des visites](https://www.fontfroide.com/visiter-labbaye-de-fontfroide/):
+
+- Adulte: 14 €.
+- Jeune de 6 à 25 ans: 10 €.
+- Enfant de moins de 6 ans: gratuit.
+- Forfait pour deux adultes et deux enfants: 42 €.
+
+Pour deux adultes accompagnés de deux enfants payants, le forfait économise 6 € sur les billets individuels. Avec un enfant de 4 ans et un autre de 9 ans, les entrées individuelles reviennent en revanche à 38 €. Pour un parent seul avec deux enfants payants, prévoyez 34 €, hors jeu.
+
+La grille de visite guidée annonce 17,50 € par adulte, 12 € par jeune et 51 € pour le forfait familial. Une autre rubrique du site mentionne toutefois une entrée adulte à 14,50 € avant supplément de guidage, contre 14 € dans la grille. Les montants ci-dessus sont donc des repères, à confirmer sur la [billetterie officielle](https://www.billetweb.fr/pro/abbayedefontfroide) avant achat. Le tarif exact à l’âge de 6 ans mérite également confirmation, les deux tranches affichées se chevauchant à cet âge.
+
+## Préparer une visite en hiver
+
+En décembre 2026, le monument accueille les visiteurs de 10 h 30 à 17 h, sauf le 25 décembre. La dernière admission est à 16 h 30, mais arriver avant 15 h est préférable pour profiter du parcours sans se presser. Le 1er janvier et la période du 4 au 10 janvier 2027 sont également annoncés comme jours de fermeture sur la page officielle.
+
+Même si une partie de la visite se déroule à l’intérieur, prévoyez des vêtements chauds et des chaussures qui accrochent bien sur la pierre humide. Le cloître est ouvert sur sa cour et les jardins n’offrent pas le même spectacle en hiver qu’au printemps. Gardez la promenade extérieure facultative si le temps se dégrade.
+
+## Venir avec une poussette ou un jeune enfant
+
+Les anciens pavements et les passages gravillonnés peuvent rendre les déplacements avec de petites roues inconfortables. Les jardins en terrasses et le dortoir des convers à l’étage ne sont pas accessibles en fauteuil roulant, selon la FAQ officielle. Pour un bébé, un porte-bébé peut donc être plus pratique qu’une poussette sur ces portions. L’abbaye dispose néanmoins de rampes et d’un ascenseur entre la billetterie et la boutique.
+
+Le site se trouve sur la route départementale 613, à Narbonne. Le stationnement des visiteurs est gratuit. En dehors de juillet et août, aucun bus ne dessert l’abbaye depuis Narbonne selon l’exploitant: prévoyez une voiture ou un taxi si vous arrivez en train.
+
+Pour prolonger la sortie, le domaine possède un restaurant et annonce également un espace de restauration rapide. Vérifiez leur ouverture à la date choisie, particulièrement en basse saison. Si vous souhaitez déjeuner au restaurant, mieux vaut réserver.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -120,4 +163,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
