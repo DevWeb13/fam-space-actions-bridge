@@ -524,3 +524,4 @@ automation/image-20261202-0732-efb5898-four-hero|bc1199c04dc9821262e37d8f1aff1d2
 automation/image-20261202-1416-83bc2f7-three-hero|e0eade39b526e5c13a238f46fa55feab4c5c3216
 automation/image-20261202-1416-83bc2f7-three-hero|f2141fd542d517bddc0884de07e27640f88de557
 automation/image-hero-20261203-e62fe4a-candidate-v1|9902463d3a5cfccf284c686947ba07f5fb3e71a1
+automation/image-hero-20261203-e62fe4a-candidate-v1|6cdbdc047cf0c136e8a7e8282cab6555f9a5c6e3
