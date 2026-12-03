@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,78 +14,132 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: La Réunion
 - Région: La Réunion
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Explorer les tunnels de lave de la coulée de 2004 à Sainte-Rose en famille. Titre de travail : « Tunnels de lave à Sainte-Rose : quelle exploration choisir avec des enfants ? ». Dans le Grand Brûlé, des galeries formées par le refroidissement de la lave du Piton de la Fournaise se découvrent avec des professionnels diplômés en spéléologie.
-
-## Besoin du lecteur
-Comprendre la formation des tunnels, choisir un parcours adapté à l'âge et à l'aisance des enfants dans l'obscurité, anticiper la durée, le budget, l'équipement et les conditions de réservation. Distinguer une exploration souterraine d'une promenade sur la route des laves.
-
-## Valeur éditoriale
-Comparer deux exemples concrets : Bazaltik annonce un parcours découverte dès 6 ans (environ 2h30) et sportif dès 10 ans (3h30) ; Spéléo' Lave annonce respectivement 3h30 et 4h30 dès 6 et 10 ans. Les seuils et durées varient selon le prestataire, ne pas généraliser. Expliquer les passages courbés, l'obscurité, l'absence d'accès poussette, le matériel et la nécessité de confirmer météo, accès, tarifs et disponibilité auprès du guide. Ne jamais encourager une exploration autonome. Sujet distinct de la Cité du Volcan déjà traitée : ici expérience physique accompagnée dans une coulée réelle. Jardin des parfums et épices également envisagé (visites quotidiennes annoncées), mais angle souterrain plus distinctif. Kélonia moins prioritaire compte tenu des sujets récents sur les musées et le milieu marin.
-
-## Affiliation
-Recherche GetYourGuide, Tiqets, Klook et KKday : aucune fiche précise de réservation du parcours 2004 confirmée dans les résultats obtenus ; ne pas inventer d'offre ni conclure à une absence absolue. Hébergement secondaire vérifié sur Booking.com : sélection d'hébergements à Sainte-Rose comprenant Matilona, Ô Balcon et La kazolie : https://www.booking.com/city/re/sainte-rose.fr.html . Utile pour un séjour dans l'Est, pas pour une simple sortie locale. Vérifier capacité familiale et disponibilités avant de recommander un établissement précis. Aucun prix ni créneau garanti.
-
-## Sources de départ
-- Office de tourisme de l'Est, parcours et conditions : https://reunionest.fr/lest-de-lile-de-la-reunion/les-volcans-et-pitons-de-lest-de-la-reunion/tunnel-de-lave
-- Comité réunionnais du tourisme, Bazaltik : https://www.reunion.fr/offres/bazaltik-reunion-saint-gilles-les-bains-saint-paul-fr-2710707/
-- Comité réunionnais du tourisme, Spéléo' Lave : https://www.reunion.fr/offres/speleo-lave-saint-joseph-fr-558360/
-- Comité réunionnais du tourisme, contexte et accès routier : https://www.reunion.fr/organisez/vos-activites/le-tour-de-l-ile-de-la-reunion/route-des-laves/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Tunnels de lave à Sainte-Rose: quelle exploration choisir avec des enfants ?"
+subtitle: "Une initiation à la spéléologie dans les galeries de la coulée de 2004."
+summary: "Explorez les tunnels de lave de Sainte-Rose en famille: parcours guidés, âges minimums, tarifs et conseils pour préparer cette sortie volcanique."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "tunnels de lave Sainte-Rose"
+  - "tunnel de lave Réunion enfant"
+  - "coulée 2004"
+  - "spéléologie en famille"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Sainte-Rose"
+  department: "La Réunion"
+  region: "La Réunion"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Bazaltik, parcours découverte de la coulée 2004"
+    url: "https://bazaltikreunion.re/parcours-tunnel/tunnel-lave-coulee-2004-reunion/"
+  - title: "Bazaltik, parcours sportif de la coulée 2004"
+    url: "https://bazaltikreunion.re/parcours-tunnel/tunnel-lave-coulee-2004-sportif/"
+  - title: "Spéléo' Lave, explorations et tarifs"
+    url: "https://speleolave.fr/"
+  - title: "Île de La Réunion Tourisme, Bazaltik"
+    url: "https://www.reunion.fr/offres/bazaltik-reunion-saint-gilles-les-bains-saint-paul-fr-2710707/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Dans le Grand Brûlé, sur le versant oriental du Piton de la Fournaise, les coulées volcaniques cachent un paysage invisible depuis la route: des galeries souterraines où la lave circulait autrefois. À Sainte-Rose, des guides de spéléologie proposent de pénétrer dans le réseau formé lors de l'éruption de 2004. Certaines formules accueillent les enfants dès 6 ans.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Contrairement à une promenade sur les anciennes coulées, cette sortie implique de progresser dans l'obscurité, sur un sol irrégulier. Le choix du parcours compte donc autant que l'âge des enfants.
+
+## Comment la lave a formé ces galeries
+
+Lorsque la surface d'une coulée refroidit, elle peut former une croûte solide sous laquelle la lave continue de circuler. Lorsque l'alimentation cesse et que la lave s'évacue, un conduit vide peut subsister.
+
+À l'intérieur, les enfants peuvent observer des reliefs laissés par la roche fondue, notamment des pointes suspendues aux plafonds et des formes évoquant des cascades pétrifiées. Les explications du guide permettent de relier ces curiosités à l'activité du volcan. Le réseau de 2004 est présenté par [Île de La Réunion Tourisme](https://www.reunion.fr/offres/bazaltik-reunion-saint-gilles-les-bains-saint-paul-fr-2710707/) comme le plus vaste réseau souterrain de l'île. Une visite n'en parcourt qu'une partie.
+
+## Deux guides, plusieurs niveaux de difficulté
+
+Les âges minimums et les tarifs ci-dessous sont ceux affichés par les prestataires lors de la consultation du 4 décembre 2026. Ils peuvent évoluer.
+
+### Bazaltik: une découverte dès 6 ans
+
+Le [parcours découverte de Bazaltik](https://bazaltikreunion.re/parcours-tunnel/tunnel-lave-coulee-2004-reunion/) couvre environ un kilomètre, principalement en position debout. Il faut parfois se baisser, mais les passages les plus étroits sont facultatifs.
+
+- Âge minimum: 6 ans.
+- Durée indicative: environ 2 à 2 h 30 selon les fiches.
+- Tarif: 50 € par adulte, 40 € par enfant de moins de 12 ans.
+
+Pour deux adultes et deux enfants de 7 et 9 ans, comptez 180 € au tarif affiché.
+
+Le [parcours sportif](https://bazaltikreunion.re/parcours-tunnel/tunnel-lave-coulee-2004-sportif/) double approximativement la distance et demande davantage d'endurance. Il est proposé dès 10 ans, à 70 € par adulte et 50 € pour les enfants de 10 à 12 ans. La fiche du guide indique environ 2 h 30, tandis que la fiche touristique annonce 3 h 30: faites préciser le temps total à prévoir avant de réserver.
+
+### Spéléo' Lave: trois façons d'explorer la coulée
+
+Le [site de Spéléo' Lave](https://speleolave.fr/) présente trois formules dans le tunnel de 2004:
+
+- Découverte: dès 8 ans, 3 h, 55 € par adulte et 35 € par enfant de moins de 14 ans.
+- Exploration sportive: dès 8 ans, 3 h 30, 60 € par adulte et 40 € par enfant de moins de 14 ans.
+- Grande traversée: dès 10 ans, 4 h, 70 € par adulte et 50 € par enfant de moins de 14 ans.
+
+L'exploration sportive comprend des galeries secondaires plus basses et moins spacieuses. La grande traversée exige davantage d'effort et comporte une marche de retour.
+
+## Votre enfant est-il prêt à descendre sous terre ?
+
+L'âge autorisé ne suffit pas pour déterminer si une visite conviendra. Un enfant qui aime marcher peut être surpris par l'obscurité ou la nécessité de s'accroupir. Pour une première expérience, privilégiez la formule découverte et demandez au guide si les passages bas sont obligatoires.
+
+Si votre enfant supporte mal les espaces confinés ou présente des difficultés de mobilité, parlez-en au prestataire avant de réserver. Les parcours ne permettent pas de circuler avec une poussette. Avec un tout-petit, mieux vaut prévoir une autre activité avec un adulte accompagnant.
+
+## Préparer le rendez-vous et son équipement
+
+Bazaltik indique un rendez-vous au parking de la coulée de 2001, bien que l'exploration concerne celle de 2004. Demandez le point de rencontre exact à votre guide et prévoyez le temps de route nécessaire.
+
+Prévoyez un pantalon, des chaussures fermées offrant une bonne adhérence, de l'eau et une tenue de rechange. Bazaltik fournit notamment le casque, l'éclairage, les gants et les protections des genoux. Vérifiez le matériel inclus auprès du prestataire choisi.
+
+Réservez avant de vous déplacer et confirmez les conditions d'accès, notamment en cas de fortes pluies ou d'activité volcanique. Les créneaux ne sont pas garantis et les consignes des autorités peuvent entraîner une modification ou une annulation de la sortie. Ne pénétrez jamais dans une galerie sans accompagnement professionnel.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,4 +168,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
