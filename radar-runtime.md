@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -48,13 +58,6 @@ Pour une sortie, une activité, une visite, un événement, un voyage ou une des
 Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -92,13 +95,17 @@ sources:
     url: https://www.chateau-fort-sedan.fr/informations-pratiques/
   - title: Château fort de Sedan - Escape game Dans l'ombre de la conspiration
     url: https://www.chateau-fort-sedan.fr/escape-game/
+  - title: Château fort de Sedan - Le Château des Contes, L'Étoile de Noël
+    url: https://www.chateau-fort-sedan.fr/evenements/chateau-des-contes-de-noel/
+  - title: Château fort de Sedan - Animations thématiques et FAQ
+    url: https://www.chateau-fort-sedan.fr/animations-thematiques/
 affiliate:
   enabled: true
   type: travel
   destination: Sedan
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(10)/chateau-fort-de-sedan-en-famille-parcours-tarifs-et-conseils-de-visite/index.md
   targetSha: 843932fa02f2eb41f0d0fda383c359ce3f13def2
@@ -123,36 +130,99 @@ radar:
       - château fort de Sedan en famille
       - visite château fort Sedan
       - parcours immersif Sedan
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
-Actualiser l'article permanent « Château fort de Sedan en famille » avec un encadré pratique et daté sur « Le Château des Contes : L'Étoile de Noël », parcours d'énigmes intégré à la visite du 19 décembre 2026 au 3 janvier 2027.
+Dans les Ardennes, près de la frontière belge, le château fort de Sedan se visite en famille entre tours, salles historiques et scènes immersives. Le circuit raconte l'histoire des princes de Sedan en faisant parcourir un château parmi les plus vastes d'Europe.
 
-## Pourquoi cette mission
-L'article sur `master`, actualisé le 7 novembre, évoque les animations de vacances sans expliquer cette édition de Noël, dont les billets sont en vente depuis le 1er décembre. Le snapshot GSC signale 49 impressions puis 10, sans cause établie: l'intérêt du refresh repose sur cette lacune vérifiée, pas sur une prétendue perte de classement.
+Construit à partir de 1424 et agrandi au fil des générations, l'ensemble couvre environ **35 000 m²**. Ses murs épais, ses passages et ses points de vue sur Sedan permettent de comprendre comment les fortifications ont évolué avec les techniques de défense. L'histoire de la forteresse retrace ces transformations.
 
-## Décision du lecteur
-Déterminer si la visite immersive de Noël convient à ses enfants, comparer le prix réel des billets par âge, réserver le bon créneau et éviter les jours de fermeture.
+## Le parcours immersif dans la forteresse
 
-## Faits à traiter
-- Du 19 décembre 2026 au 3 janvier 2027, fermé les 25 décembre et 1er janvier. Billetterie de 10 h à 17 h, fermeture du site à 18 h; les 24 et 31 décembre, billetterie de 10 h à 14 h 30 et fermeture à 16 h.
-- Jeu d'énigmes avec livret sur le parcours; français et néerlandais; plusieurs niveaux. Durée indicative d'environ 1 h 30, plus si l'on souhaite aussi découvrir l'histoire. Prévoir un stylo. Réservation fortement conseillée, créneaux toutes les 30 minutes.
-- Tarifs spécifiques annoncés: 14 € à partir de 16 ans, 11 € de 7 à 15 ans, 8 € de 4 à 6 ans, gratuit avant 4 ans. Le billet comprend la visite et l'animation, même si la famille ne résout pas les énigmes: ne pas promettre un tarif ordinaire moins cher pendant l'événement. Préférence de fréquentation indiquée par le château: 10 h à 13 h.
-- Bien distinguer ces informations saisonnières de la grille tarifaire et des visites guidées ordinaires déjà expliquées. Privilégier la fiche **dédiée à L'Étoile de Noël** en cas de divergence avec la présentation générique des animations thématiques.
-- Préserver la description du parcours permanent, les quelque 300 marches, l'impossibilité d'utiliser une poussette ou un fauteuil dans le circuit, le conseil porte-bébé, les services, l'escape game distinct, les calculs comparatifs de tarifs hors événement, les photos et crédits, les deux hôtels et le lien vers Charleville-Mézières. Éviter les répétitions et dater clairement l'encadré.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Château fort de Sedan, fiche de l'événement: https://www.chateau-fort-sedan.fr/evenements/chateau-des-contes-de-noel/
-- Château fort de Sedan, animations thématiques et FAQ (billet combiné, durée, affluence): https://www.chateau-fort-sedan.fr/animations-thematiques/
-- Château fort de Sedan, visites ordinaires: https://www.chateau-fort-sedan.fr/visite/
-- Château fort de Sedan, tarifs et accessibilité: https://www.chateau-fort-sedan.fr/informations-pratiques/
+![Vue d'un espace intérieur du château fort de Sedan photographié en janvier 2024.](/images/articles/2026/10/chateau-fort-de-sedan-en-famille-parcours-tarifs-et-conseils-de-visite-body-01.webp)
 
-## Affiliation
-Conserver les deux solutions d'hébergement déjà présentes avec leurs liens Booking.com. Aucun partenaire de billetterie confirmé pour l'animation: ne pas remplacer une information pratique par un lien d'achat non vérifié.
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Ch%C3%A2teau_Sedan_-_Sedan_(FR08)_-_2024-01-27_-_11.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-- Éviter un deuxième article sur le même parcours de Noël: ce renseignement pratique complète ici la visite du château.
-- Prévoir de retirer ou d'archiver l'encadré de saison après le 3 janvier 2027 sans appauvrir les conseils permanents.
+<!-- /article-image-body:01 -->
+
+Le parcours permanent « L'Épopée des Princes de Sedan », inauguré en 2024, ajoute trois séquences scénographiées au circuit historique. Il occupe environ 3 000 m² de la forteresse.
+
+Dans **« Le puits des légendes »**, les visiteurs entrent dans un univers inspiré des récits ardennais et suivent Charlotte de La Marck dans une quête autour de l'épée Flamberge. Aux tours jumelles, **« La forteresse assiégée »** utilise sons, décors et dispositifs interactifs pour évoquer la vie des défenseurs d'un château médiéval. Puis **« Le mariage princier »**, dans le logis princier, entraîne le visiteur à la Renaissance, autour de l'union de Charlotte de La Marck et d'Henri de La Tour d'Auvergne.
+
+Ces scènes donnent vie à l'histoire pour les enfants, tandis que salles, remparts et passages permettent de découvrir la forteresse elle-même. 
+
+## Visite libre, guide ou animations: que choisir avec des enfants ?
+
+**La visite libre** est le choix le plus souple. Elle est proposée toute l'année, selon le calendrier d'ouverture, avec des panneaux explicatifs sur le circuit. On peut avancer à son rythme, prendre le temps de regarder l'architecture et s'arrêter plus longtemps dans les séquences qui plaisent aux enfants. Un livret, dont une version enfant en français, ou un audioguide permettent d'aller plus loin, moyennant supplément.
+
+**La visite guidée** conviendra davantage aux familles dont les enfants aiment écouter des récits et poser des questions. L'organisateur annonce notamment des départs à 15h les mercredis et week-ends de mai-juin et septembre-octobre, sous réserve de disponibilité, mais pas durant les petites vacances scolaires. Des créneaux différents sont prévus en été. Vérifiez les formules et dates des visites avant de faire votre choix; il ne faut pas compter sur une visite guidée tous les jours.
+
+**Les spectacles et animations de vacances** forment encore une troisième expérience. Leur programmation et leur tarif varient selon la période. La présence d'un parcours immersif permanent ne signifie donc pas qu'un spectacle de chevalerie est organisé le jour de votre venue.
+
+Avec de jeunes enfants, mieux vaut privilégier la visite libre si vous voulez maîtriser le rythme. Avec des plus grands passionnés d'histoire, la visite guidée peut apporter davantage, à condition qu'ils soient à l'aise avec la durée et la marche.
+
+## Noël 2026-2027: un jeu d'énigmes dans le château
+
+Du **19 décembre 2026 au 3 janvier 2027**, « Le Château des Contes : L'Étoile de Noël » invite les enfants à résoudre des énigmes inspirées des contes. Le livret existe en français et en néerlandais, avec plusieurs niveaux de difficulté. Emportez un stylo.
+
+Le billet comprend le parcours de visite et le jeu, même si vous choisissez de ne pas résoudre les énigmes. Comptez environ **1 h 30** pour le jeu, davantage pour découvrir aussi l'histoire de la forteresse.
+
+- **Horaires:** billetterie de 10 h à 17 h, fermeture à 18 h.
+- **24 et 31 décembre:** dernières entrées à 14 h 30, fermeture à 16 h.
+- **25 décembre et 1er janvier:** fermé.
+- **Tarifs:** 14 € dès 16 ans, 11 € de 7 à 15 ans, 8 € de 4 à 6 ans, gratuit avant 4 ans. Deux adultes et deux enfants de 4 à 6 ans paient ainsi 44 € en billets individuels.
+
+La réservation est fortement conseillée, avec des départs toutes les 30 minutes. Le château recommande de venir entre 10 h et 13 h pour éviter les périodes les plus fréquentées. Consultez la [fiche officielle de L'Étoile de Noël](https://www.chateau-fort-sedan.fr/evenements/chateau-des-contes-de-noel/) pour préparer votre visite.
+
+## Environ 300 marches: ce qu'il faut savoir avant de venir
+
+<!-- article-image-body:02 -->
+
+![Vue sur le château fort de Sedan depuis ses remparts en août 2017, illustrant les niveaux du site.](/images/articles/2026/10/chateau-fort-de-sedan-en-famille-parcours-tarifs-et-conseils-de-visite-body-02.webp)
+
+*Photo: [Thierry Grenot](https://commons.wikimedia.org/wiki/File:Chateau_fort_de_Sedan_depuis_les_ramparts.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+**Le circuit comporte environ 300 marches** et n'est **pas accessible aux poussettes ni aux fauteuils roulants**. Pour un enfant qui ne marche pas encore, le château recommande un porte-bébé; avec de jeunes marcheurs, mieux vaut anticiper la fatigue et les nombreux escaliers.
+
+La cour, l'accueil, le café, la boutique, les toilettes et la salle audiovisuelle sont accessibles aux personnes à mobilité réduite. En revanche, **seules la billetterie et la salle audiovisuelle sont accessibles dans le cadre de la visite**: ces espaces ne remplacent pas le circuit historique. Le film de présentation dure environ six minutes.
+
+Des chaussures adaptées aux marches et aux sols anciens sont utiles, même pour les plus grands.
+
+## Tarifs: la période change le budget
+
+Le château affiche plusieurs grilles tarifaires. Pour la **visite ordinaire hors vacances scolaires et animations**, comptez **12 € par adulte** et **8,50 € de 7 à 15 ans**. Les 4-6 ans et les moins de 4 ans entrent gratuitement dans cette formule.
+
+Lors des **petites vacances scolaires avec animations**, les tarifs annoncés passent à **14 € par adulte**, **11 € de 7 à 15 ans** et **8 € de 4 à 6 ans**. En **juillet-août**, ils sont respectivement de **16 €**, **12 €** et **10 €**. L'entrée reste gratuite pour les moins de 4 ans quelle que soit la formule.
+
+Cette variation est importante avec un enfant de 4 à 6 ans, dont l'entrée devient payante pendant les animations. Le **forfait « famille nombreuse » pour deux adultes et deux enfants** coûte **39 € hors vacances et animations**, **46 € pendant les petites vacances avec animations** et **52 € en juillet-août**. Le supplément par enfant est respectivement de **2 €, 3 € ou 3 €**.
+
+**Comparez les formules:** hors animations, deux adultes et deux enfants de 7 à 15 ans paient **41 € en billets séparés**, contre **39 € en forfait** sous réserve d'éligibilité. Avec deux enfants de 4 à 6 ans, les billets séparés coûtent seulement **24 €**, leurs entrées étant gratuites: le forfait reviendrait **15 € plus cher**. Le château l'appelle « famille nombreuse » sans détailler les justificatifs requis sur sa grille: confirmez les conditions auprès de la billetterie et vérifiez les tarifs applicables à votre date.
+
+Les suppléments annoncés restent de **3 € pour la visite guidée**, **2 € pour le livret** et **3 € pour l'audioguide**. Le château affiche aussi un **Pass Princier famille à 99 €**, valable un an pour deux parents et deux enfants de 4 à 15 ans, avec **10 € par enfant supplémentaire**: il intéresse surtout les familles qui prévoient plusieurs visites.
+
+Les horaires ne sont pas identiques toute l'année: selon le jour, l'ouverture peut être de 12h à 18h, de 10h à 18h ou de 10h à 19h, avec des jours de fermeture. Le dernier billet est vendu une heure avant la fermeture. Vérifiez donc le jour choisi sur le calendrier du château, plutôt que de vous fier à une amplitude générale.
+
+## L'escape game est une activité séparée
+
+Le château propose aussi **« Dans l'ombre de la conspiration »**, un jeu d'énigmes inspiré de l'histoire de la principauté de Sedan. Il ne fait pas partie automatiquement du billet de visite.
+
+Cet escape game est **interdit aux moins de 10 ans**, les mineurs doivent être accompagnés d'un adulte et la réservation est obligatoire. L'activité est déconseillée aux personnes claustrophobes ou sensibles à la pénombre; elle ne convient pas aux poussettes ni aux personnes à mobilité réduite. C'est une option à envisager séparément avec des préadolescents ou adolescents qui apprécient les énigmes, pas une étape incontournable de la sortie familiale.
+
+## Organiser la sortie à Sedan
+
+Le château se trouve **cour du Château, à Sedan (08200)**. La gare est annoncée à environ **1,9 km**; le réseau de bus TAC dessert Sedan et Charleville-Mézières. En voiture, les accès indiqués passent notamment par l'A34 et l'E44. Pensez à vérifier votre itinéraire avant de partir.
+
+Pour déjeuner ou faire une pause, le **Café La Marck**, dans la cour, propose boissons et restauration. L'organisateur signale aussi des espaces verts autour de la forteresse pour pique-niquer par beau temps. Les toilettes avec table à langer sont accessibles gratuitement dans la cour.
+
+Après la visite, une promenade dans le vieux Sedan, au pied des remparts, permet de prolonger la découverte si les enfants ont encore envie de marcher.
+
+Pour prolonger la sortie en week-end, [l'Hôtel Le Château Fort de Sedan](https://www.booking.com/hotel/fr/hotellerielechateaufort.fr.html) permet de dormir dans la forteresse. Il propose différentes chambres, dont des configurations familiales selon les disponibilités. [Le Saint Michel, au pied du château](https://www.booking.com/hotel/fr/le-saint-michel.fr.html) est une autre option avec chambres familiales et restaurant. Vérifiez le nombre de couchages, les prix et les disponibilités pour vos dates.
+
+Si vous restez une deuxième journée dans les Ardennes, le [parc animalier gratuit de Charleville-Mézières](https://www.fam-space.fr/articles/bons-plans/parc-animalier-de-charleville-mezieres-une-sortie-gratuite-toute-l-annee/) offre une promenade de nature avec plusieurs parcours, en complément de la visite historique.
 
 ## Article source exact à préserver et améliorer
 
