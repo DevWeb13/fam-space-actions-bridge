@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,18 +59,11 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: Près de Saint-Florent, découvrir la Corse en ULM avec un ado
-subtitle: Appareil, paysages, budget et météo pour préparer un premier vol avec un adolescent
+subtitle: Appareils, âge, tarifs et lieux de départ pour préparer un premier vol avec un adolescent
 summary: Près de Saint-Florent, un vol en ULM révèle le golfe et le maquis. Les repères pour choisir l’appareil et préparer cette expérience avec un ado.
 slug: pres-de-saint-florent-decouvrir-la-corse-en-ulm-avec-un-ado
 status: published
@@ -89,13 +92,15 @@ sources:
     url: https://www.corsica-saintflorent.com/lagriate/
   - title: Résidence Catalina, hébergements et services
     url: https://www.residence-catalina.com/
+  - title: GetYourGuide, conditions et rendez-vous de l'offre de vol ULM
+    url: https://www.getyourguide.com/fr-fr/saint-florent-l164597/vol-en-ulm-en-haute-corse-t1076496/
 affiliate:
   enabled: true
   type: travel
   destination: Haute-Corse
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/voyages/(2026)/(11)/pres-de-saint-florent-decouvrir-la-corse-en-ulm-avec-un-ado/index.md
   targetSha: ba9f738673cbd407b16400eae3ecb38699e239b3
@@ -124,32 +129,69 @@ radar:
       - ulm corse
 ---
 
-## Mission retenue
-Refresh ciblé du guide de vol en ULM autour de Saint-Florent avec un adolescent. Clarifier les lieux de départ, la saison des appareils et l'organisation du rendez-vous, sans refaire tout l'article.
+<!-- article-image-credit -->
+*Photo: [Pierre Bona](https://commons.wikimedia.org/wiki/File:Saint-Florent_panorama_du_port.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le snapshot GSC signale une baisse rapide de 23 à 7 impressions sur les fenêtres comparées, avec diagnostic `uncertain`: aucune cause SEO démontrée. L'article déjà publié explique l'âge et le tarif, mais se contente de demander de confirmer le point de départ. L'opérateur Altore précise pourtant plusieurs plateformes différentes: cette lacune concrète peut faire perdre du temps à une famille.
+À proximité de Saint-Florent, en Haute-Corse, un vol découverte en ULM permet d’observer le golfe, les plages et les reliefs avec un pilote aux commandes. Pour un adolescent curieux d’aviation ou de paysages, c’est une autre façon de découvrir cette partie de la Corse. Avant de réserver, deux particularités comptent: chaque passager vole seul avec son pilote, et le rendez-vous dépend de la météo.
 
-## Décision du lecteur
-Savoir si l'adolescent remplit les conditions de l'offre, quel appareil et quelle période choisir, où se rendre effectivement après confirmation du rendez-vous et comment gérer un éventuel report météo.
+## Choisir l’appareil pour un premier vol
 
-## Faits à traiter
-- Distinguer les plateformes Altore: plage de la Roya à Saint-Florent pour l'ULM hydro **de juin à septembre**, Domaine Aliso Rossi à environ 10 minutes de Saint-Florent et Lac de Padule à environ 15 minutes. L'opérateur choisit le site selon les conditions; aucune plateforme ne doit être annoncée comme garantie pour tous les vols.
-- L'offre GetYourGuide présente comme point de rendez-vous l'accès à la plateforme proche du Domaine Aliso Rossi depuis le rond-point du Leclerc, tandis que l'opérateur exploite plusieurs sites. Après achat, le client doit téléphoner pour confirmer date, heure et emplacement exact avant de prendre la route. Le transport vers la plateforme n'est pas compris dans l'offre. Éviter de reproduire un itinéraire long et fragile.
-- Distinguer le canal partenaire (14 ans minimum, 100 kg maximum selon l'offre) de l'opérateur (âge minimal de 12 ans, limite 100 kg): ne pas prétendre qu'un jeune de 12 ou 13 ans est éligible via GetYourGuide.
-- Pour les réservations directes seulement, Altore conseille de téléphoner environ cinq à six jours avant le vol souhaité, avec ajustement météo; ne pas appliquer automatiquement ce délai au parcours GetYourGuide.
-- Préserver les deux types d'ULM disponibles toute l'année sous réserve de météo, le fait qu'un ULM ne transporte qu'un passager avec pilote, les itinéraires et durées, les montants avec leur date et les différences selon le canal, la vidéo optionnelle, la marge météo et les conseils d'attente, les images et licences, l'hébergement Catalina et le lien vers Murato. Alléger les répétitions plutôt que rallonger l'article.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Exploitant Altore, plateformes, saisons, conditions et tarifs: https://www.altore.com/ulm
-- Offre partenaire réellement identifiée, lieu de rendez-vous et restrictions: https://www.getyourguide.com/fr-fr/saint-florent-l164597/vol-en-ulm-en-haute-corse-t1076496/
+![Autogire DTA J-RO avec rotor, illustrant ce type d'ULM sans représenter Altore](/images/articles/2026/11/pres-de-saint-florent-decouvrir-la-corse-en-ulm-avec-un-ado-body-01.webp)
 
-## Affiliation
-Conserver le vol GetYourGuide pour l'activité principale et la Résidence Catalina sur Booking.com pour une famille qui reste plusieurs nuits. Comparer les prestations sans suggérer que les offres à 135 € directement et à partir de 195 € via GetYourGuide sont interchangeables.
+*Photo: [Pmau](https://commons.wikimedia.org/wiki/File:Autogire_J-RO_DTA_-_img_40649.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-- Ne pas créer de nouvel article sur les pistes ULM: cette précision relève du guide existant.
-- Laisser le guide de la balade gourmande à Murato traiter la sortie alternative au sol, sans la redévelopper ici.
+<!-- /article-image-body:01 -->
+
+Chez Altore, l’opérateur local, le multiaxe ressemble à un petit avion et possède une cabine chauffée. L’autogire, reconnaissable à son rotor, demande de bien se couvrir hors été. Les deux volent toute l’année lorsque les conditions le permettent. De juin à septembre, Altore propose aussi un ULM hydro, un bateau volant adapté à la découverte du golfe.
+
+Avant l’achat, faites préciser l’appareil prévu et laissez votre ado poser ses questions. La découverte du cockpit et l’observation du littoral peuvent l’attirer différemment. S’il hésite, une discussion avec le pilote sera plus utile qu’un cadeau surprise.
+
+**Chaque appareil accueille un pilote et un seul passager.** Pour voler tous les deux, un parent et son adolescent doivent donc réserver deux places dans des ULM distincts. Des départs en parallèle sont possibles, à confirmer avec l’opérateur. Sinon, demandez comment s’organisent les vols successifs et l’attente au sol.
+
+## Du golfe au maquis de l’Agriate
+
+<!-- article-image-body:02 -->
+
+![Plage de Saleccia dans le désert des Agriates en Haute-Corse](/images/articles/2026/11/pres-de-saint-florent-decouvrir-la-corse-en-ulm-avec-un-ado-body-02.webp)
+
+*Photo: [Scata2b](https://commons.wikimedia.org/wiki/File:Plage_de_Saleccia_.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+En trente minutes, les parcours proposés par Altore permettent notamment de découvrir le Nebbiu et le golfe de Saint-Florent, ou de rejoindre l’Agriate. Une heure ouvre des possibilités plus étendues vers le Cap Corse ou L’Île-Rousse. L’itinéraire dépend toutefois de l’appareil et des conditions du jour.
+
+Pour choisir, indiquez au pilote ce que vous aimeriez surtout observer: plages, villages ou reliefs. Une première expérience n’exige pas forcément le circuit le plus long.
+
+À l’ouest du golfe, l’Agriate offre davantage qu’un paysage de plages sauvages. Cette étendue de maquis et de crêtes possède aussi un passé agricole et pastoral. L’[office de tourisme de Saint-Florent](https://www.corsica-saintflorent.com/lagriate/) rappelle qu’elle fut surnommée le «grenier à blé» par les habitants du Cap Corse et accueillait les transhumances. De quoi regarder autrement ce territoire souvent appelé «désert des Agriates».
+
+## Quel budget et quelles conditions de réservation?
+
+Au 3 décembre 2026, le [vol de trente minutes avec Altore sur GetYourGuide](https://www.getyourguide.com/fr-fr/saint-florent-l164597/vol-en-ulm-en-haute-corse-t1076496/) est affiché **à partir de 195 € par personne**, soit 390 € pour un parent et un ado à ce tarif. Le briefing et le vol avec pilote sont compris. Les photos et vidéos sont proposées en option.
+
+Cette offre est accessible **dès 14 ans** et exclut les personnes pesant plus de 100 kg. Altore annonce, pour ses propres réservations, un âge minimum de 12 ans. Pour la réservation présentée ici, retenez les conditions de GetYourGuide, sans supposer que le seuil de l’opérateur s’y applique.
+
+Les prix diffèrent également selon le canal: Altore affiche directement 135 € pour trente minutes et 220 € pour une heure en multiaxe ou autogire. Ces montants ne suffisent pas à établir que les formules sont identiques. Comparez l’appareil, la durée de vol, les prestations et les conditions d’annulation avant de payer.
+
+## Prévoir le rendez-vous et une marge météo
+
+Altore utilise trois lieux de départ selon l'appareil et la météo:
+
+- La plage de la Roya à Saint-Florent, pour l'ULM hydro de juin à septembre.
+- Le domaine Aliso Rossi, à environ 10 minutes de Saint-Florent selon l'opérateur.
+- Le lac de Padule, à environ 15 minutes de Saint-Florent selon l'opérateur.
+
+La fiche GetYourGuide indique un rendez-vous près du domaine Aliso Rossi, accessible depuis le rond-point du Leclerc. Après réservation, téléphonez à l'opérateur pour convenir du jour et de l'heure et confirmer la plateforme exacte. Le transport jusqu'au site reste à votre charge. Demandez aussi combien de temps prévoir sur place, briefing et installation compris.
+
+Pour une réservation directe, Altore recommande de prendre contact par téléphone au plus tôt cinq à six jours avant le vol souhaité, afin de tenir compte des prévisions météo. En été, les départs sont privilégiés le matin et en fin de journée.
+
+Placez de préférence l’activité au début du séjour pour conserver une possibilité de report. Demandez aussi ce qui est prévu si aucun nouveau créneau ne convient avant votre départ, notamment pour le remboursement. Cette souplesse facilite l’organisation sans garantir le décollage.
+
+Pour passer plusieurs nuits sur place, la [Résidence Catalina à Saint-Florent sur Booking.com](https://www.booking.com/hotel/fr/residence-catalina.fr.html) propose une piste pratique avec ses appartements équipés d’une cuisine et ses parkings privés. L’établissement annonce une ouverture toute l’année. Renseignez vos dates et l’âge de votre ado, puis vérifiez les couchages et les conditions d’annulation du logement choisi.
+
+Pour une autre journée dans le Nebbiu, notre guide de la [balade gourmande autour de la châtaigne à Murato](/articles/cuisine/a-nebbiulinca-a-murato-faut-il-reserver-la-balade-gourmande-autour-de-la-chataigne/) présente une découverte au sol, elle aussi à organiser sur réservation.
 
 ## Article source exact à préserver et améliorer
 
