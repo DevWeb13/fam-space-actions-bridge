@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261203-0944-sujet-preparer-un-pilao-mahorais-au-poulet-a-la-maison",
+  "lastProcessedCommit": "9ab9877b760c25a3a2f3e7368beedd191ab95848"
 }
