@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,98 +14,93 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Département: Cher
 - Région: Centre-Val de Loire
 
-### Articles publiés récemment
-
-- 2026-11-16: Bourges en famille à petit budget: musées, cathédrale et jardins
-- 2026-11-08: Lieux d’accueil enfants-parents dans le Cher: où aller avec son tout-petit ?
-- 2026-10-14: Au Creux de l'Oreille 2026 à Noirlac: spectacles et ateliers en famille du 17 au 22 octobre
-- 2026-10-08: Galette aux pommes de terre du Berry: une recette à faire en famille
-- 2026-09-11: Encombrants à Bourges: quand sortir meubles et gros objets
-- 2026-08-28: Carte famille de Bourges: qui peut l'obtenir et à quoi sert-elle?
-- 2026-08-10: Bourges en famille: où dormir pour visiter sans voiture
-- 2026-07-27: Week-end en famille au lac de Sidiailles: activités, baignade et budget
-- 2026-07-23: Guinguette des familles 2026 à Rians: les rendez-vous à ne pas manquer jusqu’au 12 août
-
-Ne reproduis pas les mêmes sujets.
-
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour une affectation locale, choisis un sujet concernant tout le département ou une commune ou un lieu de ce département.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Cherche plusieurs sujets avant de choisir. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Penser aussi au potentiel d'affiliation
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-À qualité éditoriale comparable, privilégie clairement le sujet qui possède une piste d'affiliation naturelle et vérifiée. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Si un excellent sujet n'a réellement aucune offre partenaire pertinente après vérification, il peut rester publiable. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+**Sujet :** économiser sur les sorties et déplacements en famille dans le Cher grâce aux tarifs du réseau Rémi (cars Rémi 18 et trains Rémi).
+
+**Titre de travail :** « Dans le Cher, voyager en famille moins cher avec Rémi : billets, pass et réductions pour les sorties ».
+
+**Angle :** aider une famille du Cher, ou venue y passer un week-end, à choisir la formule réellement adaptée entre billet de car à l'unité, carte de voyages, réductions enfants et jeunes, Pass Rémi Découverte et avantages dans des sites touristiques. Rémi est le réseau régional de trains et de cars du Centre-Val de Loire ; le service Rémi 18 dessert les communes du Cher. L'article doit donner des conseils de choix et de préparation de trajet, et non recopier un catalogue tarifaire.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+Comprendre quelles économies sont possibles selon l'âge des enfants, le nombre de voyageurs, le nombre de trajets et la durée du séjour ; distinguer train et car (leurs tarifs ne se calculent pas toujours de la même façon) ; savoir quand un pass de groupe vaut la peine par rapport à des billets individuels ; repérer les réductions supplémentaires sur présentation d'un billet Rémi dans le Cher ; vérifier lignes, correspondances et horaires avant de réserver une sortie. Ne jamais présenter le pass comme automatiquement rentable ni laisser croire qu'un billet de car ordinaire donne accès à n'importe quel train.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+- **Des solutions qui ne répondent pas aux mêmes besoins :** car départemental Rémi à **3,40 € le trajet** ou carte de 10 voyages à **24 €** (tarifs affichés par Rémi fin 2026) ; tarif du train variable selon le parcours. La carte Rémi Solidaire permet, sous conditions, un billet de car départemental à **1 €**. Ne pas traiter ces prix comme des tarifs de train.
+- **Voyage en famille sur plusieurs trajets :** le **Pass Rémi Découverte** coûte **45 € pour deux jours** ou **60 € pour trois jours**, pour **une à cinq personnes**, sur le réseau de trains et de cars Rémi dans le Centre-Val de Loire, hors Île-de-France. Présenter aussi l'existence de la version **Plus**, distincte et plus chère pour les trajets de/vers l'Île-de-France. Vérifier les conditions exactes du titre, les lignes admissibles et les dates au moment de publier ; ne pas suggérer le pass pour un seul petit aller-retour sans comparaison.
+- **Selon l'âge :** en train Rémi, moins de 4 ans gratuit sans siège attribué, de 4 à moins de 12 ans demi-tarif sans carte. La carte **Rémi Liberté Jeune gratuite de 4 à 14 ans** ouvre des réductions supplémentaires, pouvant se cumuler avec le demi-tarif des moins de 12 ans ; pour les 15-25 ans éligibles, la carte **Rémi YEP'S** peut donner accès à la gratuité les week-ends et jours fériés, sous conditions et selon les places disponibles. Ne pas transposer mécaniquement toutes les règles « train » à toutes les lignes de car.
+- **Double économie peu évidente :** Rémi annonce des réductions auprès de partenaires touristiques avec un billet de moins de 24 h ou un Pass Découverte valide. Sa page dédiée au **Cher** cite notamment le Musée municipal de Vierzon, le Musée des Fours Banaux, l'Espace Rollinat et le Musée de la Porcelaine de Foëcy. Pour chaque exemple éventuellement retenu, faire vérifier à la rédaction le montant réel de la réduction, les jours d'ouverture, l'adéquation familiale et la possibilité d'accès depuis la gare ou l'arrêt ; la page Rémi ne donne pas systématiquement le montant de la remise.
+- **La différence Fam Space :** guider trois cas concrets sans inventer des horaires ni promettre une économie automatique : petite sortie locale en car, trajet en train avec enfant, escapade de deux ou trois jours en petit groupe. Prévenir qu'un bon tarif ne compense pas une absence de retour de car un dimanche ou un jour férié ; donner les liens pour construire l'itinéraire et acheter un titre. Ne pas refaire l'article déjà publié « Bourges en famille à petit budget » (16 novembre) ni l'article sur l'hébergement sans voiture (10 août) : ici, l'objet central est **le choix des titres et avantages Rémi à l'échelle du Cher**.
+- **Autres candidats examinés :** abbaye de Noirlac (gratuité moins de 12 ans mais fermeture annuelle du 21 décembre au 31 janvier ; lieu déjà traité en octobre) ; château d'Ainay-le-Vieil (tarifs enfants et Pass Privilège Jacques Cœur, mais saison 2026 terminée le 27 septembre, prochaines dates à confirmer). Le sujet Rémi est plus durable et plus immédiatement exploitable en décembre.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+- **Action principale :** achat des billets, cartes et pass Rémi auprès du réseau ou de TER, **sans partenaire d'affiliation correspondant dans la liste disponible**. Ne pas faire passer une offre de billetterie touristique pour un billet de transport. Les recherches sur **GetYourGuide, Tiqets, Klook et KKday** n'ont pas fait ressortir de réservation équivalente au titre Rémi ou de réduction Rémi exploitable pour les sorties considérées.
+- **Hébergement secondaire naturel seulement pour une escapade avec nuitée à Bourges : Booking.com**, **Hôtel The Originals City Le Berry**, en face de la gare de Bourges, proposant sur sa fiche des chambres familiales de quatre et cinq personnes (également six personnes). **URL de l'offre vérifiée :** https://www.booking.com/hotel/fr/hotel-le-berry.fr.html . Disponibilité et prix **non vérifiés pour un séjour précis** ; ne pas promettre un tarif ni imposer cet hôtel à une famille faisant seulement une sortie à la journée. Cette piste est facultative et doit rester discrète pour ne pas dupliquer le guide Fam Space déjà consacré à l'hébergement à Bourges.
+- Les réductions obtenues par présentation d'un billet Rémi chez les partenaires touristiques sont **des avantages officiels du transporteur**, et non des offres d'affiliation Fam Space. Ne pas fabriquer de lien rémunéré.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
+- Rémi, catalogue des billets, cartes et tarifs (car départemental, carte 10 voyages, Pass Découverte, Solidaire, YEP'S) : https://www.remi-centrevaldeloire.fr/billets-et-offres
+- TER Rémi, conditions du Pass Rémi Découverte et tarifs 2/3 jours : https://www.ter.sncf.com/centre-val-de-loire/tarifs-cartes/billets-reduction/pass-remi-decouverte
+- TER Rémi, tarifs enfants, carte Liberté Jeune et YEP'S : https://www.ter.sncf.com/centre-val-de-loire/tarifs-cartes/tarifs-enfants
+- TER Rémi, conditions d'accès aux avantages chez les partenaires touristiques : https://www.ter.sncf.com/centre-val-de-loire/decouvrir/partenaires-touristiques/lien-carte-touristique
+- TER Rémi, partenaires touristiques identifiés dans le Cher : https://www.ter.sncf.com/centre-val-de-loire/decouvrir/partenaires-touristiques/partenaires-touristiques-cher-18
+- Rémi, itinéraires et informations voyageurs, notamment Rémi 18 : https://www.remi-centrevaldeloire.fr/
+- Abbaye de Noirlac, horaires et fermeture saisonnière (candidat écarté) : https://www.abbayedenoirlac.fr/fr/horaires-tarifs-et-services
+- Château d'Ainay-le-Vieil, conditions et tarifs saison 2026 (candidat écarté) : https://chateau-ainaylevieil.fr/informations-pratiques/
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département assigné"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -118,30 +113,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
