@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Grand Noël 2026 à Vaux-le-Vicomte en famille: billets, offre enfant et animations"
-subtitle: "Du 14 novembre au 3 janvier: comparer jardin seul et château, anticiper les suppléments et organiser le retour"
-summary: "Grand Noël 2026-2027 à Vaux-le-Vicomte: tarifs jardin seul et château, offre enfant des 14, 15, 21 et 22 novembre, animations, projection, accessibilité et navette en famille."
+title: "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?"
+subtitle: "Jardin seul, château, navette depuis Paris: tarifs, animations et retour après la projection jusqu'au 3 janvier"
+summary: "Grand Noël 2026-2027 à Vaux-le-Vicomte: comparez jardin seul, château et navette de Paris, calculez le budget familial et préparez la projection sans rater le retour."
 category: evenements
 location:
   city: Maincy
@@ -101,7 +104,7 @@ affiliate:
   destination: Maincy
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/index.md
   targetSha: 01aac0ec04b5634bf1d709585a29695d306747f5
@@ -128,37 +131,88 @@ radar:
       - Grand Noël Maincy patinoire Odyssée Nordique
 ---
 
-## Mission retenue
-Actualiser l'article Grand Noël 2026-2027 au château de Vaux-le-Vicomte (Maincy) pour les familles qui réservent maintenant, notamment celles sans voiture.
+**Jusqu'au 3 janvier 2027**, le château de Vaux-le-Vicomte, à Maincy en Seine-et-Marne, accueille son **Grand Noël**: salons décorés sur le thème du voyage, automates, jardin illuminé et projection sur la façade. Pour vivre l'ensemble de la fête avec des enfants, comptez **environ quatre heures, voire davantage**, selon les pauses et les activités choisies.
 
-## Pourquoi cette mission
-Les deux articles à chute rapide (ULM Saint-Florent et ateliers parfum Grasse) ont déjà été réellement améliorés sur master le 3 décembre. Mini World Lyon a déjà connu deux refreshs. Pour Vaux-le-Vicomte, le snapshot indique 168 puis 123 impressions hebdomadaires, mais la cause SEO reste indéterminée : ne pas attribuer la baisse à une perte de position. La lacune éditoriale est indépendante et vérifiée : le titre, le sous-titre et une longue section mettent encore en avant la gratuité d'un billet enfant, offre limitée aux 14, 15, 21 et 22 novembre 2026, donc expirée le 3 décembre. Une formule partenaire avec navette aller-retour depuis Paris est désormais vérifiable et répond à une vraie décision pratique.
+Trois façons d'organiser la sortie: **jardin seul** pour les animations extérieures et les lumières, **château et jardin** pour découvrir aussi les salons, ou **château et jardin avec navette aller-retour depuis Paris** pour éviter de conduire. La réservation du billet d'entrée **en ligne est obligatoire**. La patinoire et le spectacle immersif sont en supplément.
 
-## Décision du lecteur
-Comparer les trois modalités réellement pertinentes pour sa date, estimer le coût de la sortie avec ses enfants et organiser visite, projection et retour sans croire qu'une promotion de novembre est encore accessible.
+## Jardin seul ou château et jardin: quel budget?
 
-## Faits à traiter
-- Recentrer titre, sous-titre, début d'article et budget sur les billets encore utiles ; signaler clairement en une phrase que l'offre enfant des deux premiers week-ends de novembre est terminée. Ne pas conserver une simulation promotionnelle comme budget actuel.
-- Conserver la distinction essentielle entre jardin seul (sans salons du château), château et jardin, et option château et jardin avec navette Paris. Billet jardin seul : tarif enfant non clairement séparé dans la grille publique ; ne pas inventer le total familial. Château et jardin : tarif adulte 25,90 € en semaine ou dès 27,90 € en week-end/vacances, enfant 3-17 ans 20,90 € ou dès 22,90 €, moins de 3 ans gratuit avec réservation.
-- Confirmer les dates jusqu'au 3 janvier 2027, la réservation en ligne et les exceptions de calendrier : 5 et 12 décembre et période du 19 décembre au 2 janvier jusqu'à 21 h selon jours ; 24/31 décembre fermeture à 18 h, 25 décembre/1er janvier fermés.
-- Projection officielle à 18 h, 18 h 30 et 19 h, sauf séance unique 17 h 40 les 24/31 décembre. Navette proposée par Tiqets : départ vers 14 h depuis avenue des Terroirs de France, près du métro Cour Saint-Émilion, château à 16 h 30, retour à 19 h. Le spectacle de 19 h n'est donc pas compatible avec ce retour ; 18 h est plus prudent que 18 h 30, sans promettre une correspondance garantie. Prévenir d'arriver en avance, de vérifier le créneau exact et de télécharger les billets (réseau faible).
-- Patinoire en supplément à 5 € par personne, paiement par carte sur place selon l'organisateur ; spectacle L'Odyssée Nordique distinct. La formule navette Tiqets inclut le château, les jardins, Grand Noël, la projection et le trajet aller-retour, mais exclut patinoire et Odyssée Nordique. Ne pas supposer sa disponibilité ou un prix sans vérifier le panier.
-- Préserver tout ce qui reste exact et utile : budgets ordinaires, activités comprises, limites d'accessibilité et de poussettes, services bébé, horaires de navette, alternative gare de Melun, hébergement à Rubelles, liens internes, images et crédits.
+Le billet **château et jardin** coûte **25,90 € par adulte en semaine**, et **à partir de 27,90 € les week-ends ou pendant les vacances scolaires**. Pour un enfant de **3 à 17 ans**, comptez **20,90 € en semaine**, ou **à partir de 22,90 €** les jours les plus demandés. **Avant 3 ans, l'entrée est gratuite**, mais un billet gratuit doit être réservé.
 
-## Sources de départ
-- Château de Vaux-le-Vicomte, Grand Noël et tarifs : https://vaux-le-vicomte.com/event/le-grand-noel-de-vaux-le-vicomte/
-- Château de Vaux-le-Vicomte, dates exactes de l'offre enfant : https://vaux-le-vicomte.com/en/news/grand-noel-at-vaux-le-vicomte-2026-free-child-ticket/
-- Château de Vaux-le-Vicomte, informations pratiques : https://vaux-le-vicomte.com/preparer-sa-visite-au-chateau-de-vaux-le-vicomte/informations-pratiques/
-- Tiqets, Grand Noël avec transfert aller-retour : https://www.tiqets.com/fr/activites-attractions-maincy-c180111/billets-pour-chateau-de-vaux-le-vicomte-grand-noel-transfert-aller-retour-depuis-paris-p1142170/
-- Tiqets, Grand Noël château et jardin sans transfert : https://www.tiqets.com/fr/activites-attractions-maincy-c180111/billets-pour-chateau-de-vaux-le-vicomte-grand-noel-entry-ticket-p1142604/
+Pour **deux adultes et deux enfants de 3 à 17 ans**, le total est donc de **93,60 € en semaine**, ou **au moins 101,60 €** les week-ends et vacances, **hors suppléments**. Les prix affichés « à partir de » varient potentiellement selon le créneau.
 
-## Affiliation
-Conserver le lien Tiqets « Grand Noël » château et jardin. Vérifier la formule Tiqets avec navette en tant que conseil utile pour les familles sans voiture, en indiquant clairement ses prestations et contraintes. Conserver l'hébergement Booking.com à Rubelles, sans promettre disponibilité ou prix. Ne pas remplacer un fait officiel par une fiche commerciale.
+Le **jardin seul** coûte **19 € en semaine**, ou **à partir de 20 €** les week-ends et vacances. Il comprend les illuminations, la projection monumentale et les animations extérieures incluses, **mais pas les salons décorés du château**. Pour deux adultes, cela représente **38 € en semaine**, ou **au moins 40 €** le week-end. La grille publique ne distingue pas clairement le tarif « jardin seul » pour les enfants de 3 à 17 ans: impossible de calculer le total d'une famille de quatre sans consulter le panier. N'appliquez pas les tarifs famille habituels hors événement.
 
-## Continuations internes
-- Préserver le lien existant vers Parrot World comme autre sortie, sans développer ce sujet ici.
-- Ne pas créer un second article Grand Noël : le présent article concentre comparatif des billets, projections et transports.
-- En relecture, vérifier que les offres saisonnières expirées ne restent plus présentées comme des économies accessibles, sans effacer les informations encore valables.
+Si votre priorité est la promenade et la projection, le jardin seul peut suffire. Pour découvrir les décors intérieurs, choisissez la formule château et jardin et respectez **le créneau réservé pour la visite des salons**, qui dure environ une heure.
+
+Le [billet « Grand Noël » château et jardin sur Tiqets](https://www.tiqets.com/fr/activites-attractions-maincy-c180111/billets-pour-chateau-de-vaux-le-vicomte-grand-noel-entry-ticket-p1142604/) inclut le château, les jardins et la projection. **Il ne correspond pas au billet jardin seul.** Vérifiez le prix total, les catégories d'âge et les disponibilités pour votre date. Selon sa fiche, il n'est **ni remboursable ni reprogrammable**.
+
+**Attention aux anciennes promotions:** l'offre « 2 adultes + 1 enfant gratuit » était réservée aux **14, 15, 21 et 22 novembre 2026**. Elle est terminée et ne doit pas servir au calcul d'un budget pour décembre 2026 ou janvier 2027.
+
+## Que comprennent les billets, et à quelle heure voir la projection?
+
+<!-- article-image-body:01 -->
+
+![Grand Salon du château de Vaux-le-Vicomte photographié en 2017, sans les décors du Grand Noël 2026](/images/articles/2026/10/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget-body-01.webp)
+
+*Photo: [Zairon](https://commons.wikimedia.org/wiki/File:Maincy_Ch%C3%A2teau_de_Vaux-le-Vicomte_Innen_Grand_Salon_7.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Dans les salons, les familles qui ont réservé la formule **château et jardin** parcourent les décors de Noël sur le thème du tour du monde. Dans le jardin, plusieurs activités sont **comprises dans l'entrée**:
+
+- Le **« passeport du petit voyageur »**, chasse au trésor dès **3 ans**, de **10 h 30 à 18 h 30**.
+- La **veillée gourmande autour des guimauves**, de **12 h à 18 h 30**.
+- Le **bosquet des vœux**, de **10 h 30 à 18 h 30**.
+- La **fabrique postale solidaire**, pour envoyer des cartes à des personnes isolées.
+
+La **projection monumentale**, sur la façade du château, dure environ **huit minutes**. Les séances annoncées par [le domaine](https://vaux-le-vicomte.com/event/le-grand-noel-de-vaux-le-vicomte/) sont à **18 h, 18 h 30 et 19 h**, avec des projections supplémentaires lors des soirées prolongées. **Les 24 et 31 décembre**, une séance unique est annoncée à **17 h 40**. Consultez les horaires de votre date et les annonces du château: les activités extérieures peuvent être suspendues pour des raisons météorologiques ou techniques.
+
+## Patinoire et Odyssée Nordique: les suppléments à anticiper
+
+La **patinoire en glace** est annoncée de **11 h à 19 h 30**, sous réserve des jours où le domaine ferme plus tôt et des conditions sur place. Elle coûte **5 € par personne**, à payer **par carte bancaire sur place**, sans réservation en ligne. Pour quatre personnes qui patinent, ajoutez donc **20 €** au budget. Des patinettes et des aides à la glisse sont disponibles pour les enfants; les **gants sont fortement recommandés** et les mineurs doivent être accompagnés d'un adulte.
+
+**« L'Odyssée Nordique »** est un spectacle immersif déambulatoire dans le château, **dès 6 ans**. Il dure environ **une heure debout**, sur **réservation séparée en ligne**. Le domaine indique **14,90 € à partir de 13 ans** et **10,90 € pour les moins de 12 ans**. La grille ne précise pas le prix à **12 ans**: contrôlez-le dans le panier. Ce spectacle n'est accessible **ni aux fauteuils roulants ni aux poussettes**. **L'accès au dôme et la location de costumes** sont également payants.
+
+## Calendrier: quand venir avec les enfants?
+
+<!-- article-image-body:02 -->
+
+![Perspective des jardins à la française de Vaux-le-Vicomte en septembre 2010, de jour et sans illuminations de Noël](/images/articles/2026/10/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget-body-02.webp)
+
+<!-- /article-image-body:02 -->
+
+- **Jusqu'au 18 décembre**, le domaine ouvre principalement **du mercredi au dimanche, de 10 h 30 à 20 h**, avec un dernier accès à **19 h**. **Les 5 et 12 décembre**, il ferme à **21 h**.
+- **Du 19 décembre au 2 janvier**, il ouvre généralement **de 10 h 30 à 21 h**, hors jours d'exception; dernier accès annoncé à **19 h**.
+- **Les 24 et 31 décembre**, ouverture **de 10 h 30 à 18 h**, dernier accès **16 h**.
+- **Les 25 décembre et 1er janvier**, le domaine est **fermé**.
+- **Le 3 janvier**, ouverture **de 10 h 30 à 20 h**, dernier accès **19 h**.
+
+Si vous venez par vos propres moyens, arriver dans l'après-midi laisse le temps de voir le jardin avant la projection. Prévoyez des chaussures confortables et des vêtements chauds: une grande partie de la visite se déroule dehors.
+
+## Sans voiture: quel billet et quelle navette depuis Paris?
+
+Pour les familles sans voiture, [Tiqets propose une formule « Grand Noël » avec navette aller-retour depuis Paris](https://www.tiqets.com/fr/activites-attractions-maincy-c180111/billets-pour-chateau-de-vaux-le-vicomte-grand-noel-transfert-aller-retour-depuis-paris-p1142170/). Elle comprend **le transfert, l'entrée au château, les jardins, Grand Noël et la projection**. La patinoire et **L'Odyssée Nordique** n'y sont pas incluses. Comparez le prix total pour chaque membre de la famille et les dates disponibles avec un billet séparé et vos frais de transport. La fiche Tiqets indique une formule **non remboursable et non reprogrammable**.
+
+Pour l'horaire habituel, le rendez-vous est à l'arrêt **« Terroirs de France »**, avenue des Terroirs de France, près du métro **Cour Saint-Émilion (ligne 14)**. Le **départ de Paris est à 14 h**, le créneau de **visite intérieure à 16 h 30** et le **départ retour du château à 19 h**. Présentez-vous **au moins 15 minutes avant le départ de Paris et 10 minutes avant le retour**. Téléchargez vos billets ou faites-en une capture avant le déplacement: la couverture mobile autour du domaine est limitée.
+
+**La projection de 19 h est incompatible avec une navette qui repart à 19 h.** Celle de **18 h 30** laisse très peu de marge entre la fin du spectacle et l'embarquement: privilégiez **18 h**, après avoir vérifié le lieu du départ et le temps de marche.
+
+**Exception importante les 24 et 31 décembre:** le château annonce un départ de navette de Paris **à 13 h** et un retour **à 18 h**. La projection unique à **17 h 40** se termine peu avant le départ: ne comptez pas pouvoir l'enchaîner avec la navette sans confirmation explicite. La fiche Tiqets présente un horaire général: **vérifiez les indications de votre date avant de réserver**.
+
+Vous pouvez aussi emprunter la **ligne R depuis Paris-Gare-de-Lyon jusqu'à Melun**, puis prendre un **taxi ou VTC** pour les **10 à 15 minutes** de trajet annoncées jusqu'au château. Le domaine évoque une solution de navette depuis Melun, mais sans horaire de retour Grand Noël 2026 confirmé dans les informations consultées: ne prévoyez pas votre soirée sur la base d'horaires d'une ancienne saison. En voiture, un **parking gratuit** est disponible à Maincy, avec un peu de marche jusqu'à l'entrée.
+
+## Accessibilité, poussettes et repas
+
+Pour le Grand Noël, **le jardin est annoncé accessible aux personnes à mobilité réduite**, mais les **pavés et graviers** peuvent compliquer les déplacements en fauteuil ou avec une poussette. L'accès au château comporte **environ trente marches**; le parcours intérieur de Noël et **L'Odyssée Nordique** ne sont donc pas accessibles aux personnes à mobilité réduite. La formule **jardin seul** permet d'éviter l'intérieur sans garantir un sol facile partout. Des **voiturettes électriques** sont proposées à la location selon disponibilité; des **places de parking réservées** et des **toilettes accessibles** se trouvent près de l'entrée.
+
+Les **poussettes et les parapluies ne sont pas admis dans le château**; un stationnement pour poussettes est prévu dans la coursive. Le **Relais de l'Écureuil** propose une restauration en libre-service et un **menu enfant**, avec **chaises hautes et micro-ondes**. Les poussettes restent à l'extérieur de ce restaurant. Les **tables à langer** se trouvent dans les toilettes femmes de la Cour de l'Écureuil, à l'entrée. Le kiosque du jardin et le chalet de la patinoire offrent aussi des pauses gourmandes.
+
+## Dormir près du château pour éviter un retour tardif
+
+Pour une famille qui vient de loin ou veut profiter de la soirée sans reprendre la route vers Paris, l'[ibis Styles Melun à Rubelles sur Booking.com](https://www.booking.com/hotel/fr/ibis-styles-melun.fr.html) constitue une option. L'hôtel confirme des **suites familiales pour quatre personnes**, avec **un grand lit et deux lits simples**, ainsi qu'un **parking privé gratuit** et le petit-déjeuner inclus dans ses tarifs. L'hôtel est à **Rubelles, et non dans le domaine**: prévoyez le trajet entre les deux. Vérifiez le prix, les disponibilités et la configuration pour vos dates et l'âge des enfants.
+
+Pour une autre sortie en Seine-et-Marne, notre guide [Parrot World en famille](/articles/activites/parrot-world-en-famille-tarifs-2026-duree-et-conseils-pour-la-visite/) permet de préparer une journée au parc animalier.
 
 ## Article source exact à préserver et améliorer
 
@@ -294,13 +348,13 @@ Pour une autre sortie dans le département, consultez notre guide [**Parrot Worl
 ### Articles proches préparés mécaniquement
 
 - /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | Noël à Provins 2026: marché médiéval, animations et visites en famille | evenements | Provins, Seine-et-Marne, Île-de-France
+- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
+- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
+- /articles/evenements/marche-de-noel-de-cusset-2026-en-famille-quel-jour-choisir/ | Marché de Noël de Cusset 2026 en famille: quel jour choisir? | evenements | Cusset, Allier, Auvergne-Rhône-Alpes
 - /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | Noël 2026 à Paris La Défense en famille: marché, animations et patinoire | evenements | Puteaux, Hauts-de-Seine, Île-de-France
-- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/ | Noël 2026 à Quimper en famille: village, concert et animations gratuites | evenements | Quimper, Finistère, Bretagne
 - /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
-- /articles/evenements/marche-de-noel-de-bordeaux-2026-en-famille-dates-animations-et-acces/ | Marché de Noël de Bordeaux 2026 en famille: horaires, animations et budget | evenements | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations | evenements | Reims, Marne, Grand Est
+- /articles/evenements/contes-et-histoires-2026-comment-choisir-un-monument-a-visiter-avec-les-enfants/ | Contes et Histoires 2026: comment choisir un monument à visiter avec les enfants | evenements
+- /articles/evenements/noel-a-toulouse-2026-quel-marche-choisir-avec-les-enfants-et-combien-coute-la-patinoire/ | Noël à Toulouse 2026 en famille: marchés, Père Noël et patinoire | evenements | Toulouse, Haute-Garonne, Occitanie
 - /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte en famille: billets, offre enfant et animations | evenements | Maincy, Seine-et-Marne, Île-de-France
 - /articles/activites/chateau-de-fontainebleau-en-famille-decouvrir-la-vie-des-souverains/ | Château de Fontainebleau en famille: découvrir la vie des souverains | activites | Fontainebleau, Seine-et-Marne, Île-de-France
 - /articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/ | Médiévales de Provins 2027 en famille: dates, billets et conseils | evenements | Provins, Seine-et-Marne, Île-de-France
@@ -310,7 +364,7 @@ Pour une autre sortie dans le département, consultez notre guide [**Parrot Worl
 - /articles/voyages/disneyland-paris-en-rer-a-avec-des-enfants-trajet-et-tickets-en-2026/ | Disneyland Paris en RER A avec des enfants: trajet et tarifs 2026 | voyages | Chessy, Seine-et-Marne, Île-de-France
 - /articles/evenements/marie-antoinette-a-fontainebleau-2026-2027-exposition-ou-visite-guidee-avec-les-enfants/ | Marie-Antoinette à Fontainebleau 2026-2027: exposition, visites et tarifs en famille | evenements | Fontainebleau, Seine-et-Marne, Île-de-France
 - /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille | evenements | Champs-sur-Marne, Seine-et-Marne, Île-de-France
-- /articles/bons-plans/chateau-de-champs-sur-marne-en-famille-gratuites-tarifs-et-dates-a-eviter/ | Château de Champs-sur-Marne en famille: gratuités, tarifs et dates à éviter | bons-plans | Champs-sur-Marne, Seine-et-Marne, Île-de-France
+- /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | Noël à Provins 2026: marché médiéval, animations et visites en famille | evenements | Provins, Seine-et-Marne, Île-de-France
 - /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
 - /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | Luminiscence à Lille en famille: préparer sa soirée à la Treille | evenements | Lille, Nord, Hauts-de-France
 - /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
@@ -318,7 +372,6 @@ Pour une autre sortie dans le département, consultez notre guide [**Parrot Worl
 
 ### Historique Radar lié
 
-- refresh | /articles/bons-plans/chateau-de-champs-sur-marne-en-famille-gratuites-tarifs-et-dates-a-eviter/ | 2026-11-07T10:31:03.300Z
 - opportunity | /articles/voyages/chateau-de-fontainebleau-depuis-paris-en-famille-train-r-bus-3401-et-budget/ | 2026-10-31T16:31:36.357Z
 - opportunity | /articles/voyages/disneyland-paris-en-rer-a-avec-des-enfants-trajet-et-tickets-en-2026/ | 2026-10-31T04:29:30.633Z
 - refresh | /articles/voyages/disneyland-paris-en-rer-a-avec-des-enfants-trajet-et-tickets-en-2026/ | 2026-11-10T06:36:15.602Z
@@ -326,8 +379,9 @@ Pour une autre sortie dans le département, consultez notre guide [**Parrot Worl
 - opportunity | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-10-20T22:29:05.422Z
 - refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-11-14T01:32:47.055Z
 - opportunity | /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | 2026-10-19T13:54:07.745Z
-- opportunity | /articles/evenements/marche-de-noel-de-bordeaux-2026-en-famille-dates-animations-et-acces/ | 2026-10-21T07:36:18.372Z
-- opportunity | /articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/ | 2026-10-20T00:30:38.975Z
+- opportunity | /articles/evenements/marie-antoinette-a-fontainebleau-2026-2027-exposition-ou-visite-guidee-avec-les-enfants/ | 2026-10-27T18:27:41.322Z
+- opportunity | /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | 2026-11-01T01:35:08.448Z
+- opportunity | /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | 2026-10-24T03:31:56.628Z
 
 ### Phases 2 et 3
 
