@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,81 +14,154 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Guadeloupe
 - Région: Guadeloupe
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-**Titre de travail :** « Trouver un mode de garde en Guadeloupe : comment les relais petite enfance accompagnent les parents ».
-Les relais petite enfance (RPE) sont des services gratuits d'information et d'accompagnement des familles et des professionnels. L'angle est le parcours concret d'un parent qui cherche une solution de garde adaptée à ses horaires, son lieu de résidence et son budget, avec des contacts locaux.
-
-## Besoin du lecteur
-Comprendre la différence entre un relais, une crèche, un assistant maternel et un lieu d'accueil enfants-parents (LAEP) ; savoir à quel moment contacter un relais, quelles questions préparer, comment trouver un interlocuteur et quelles démarches envisager ensuite. Ne pas laisser croire qu'un RPE attribue automatiquement une place.
-
-## Valeur éditoriale
-Le guide CAF local 2026 fournit des contacts à Pointe-à-Pitre, Saint-Claude, au Gosier, à Gourbeyre, Morne-à-l'Eau, Grand-Bourg et Sainte-Anne notamment. Le schéma départemental 2026-2030 documente une couverture territoriale inégale et des divergences entre annuaires : ne pas présenter son inventaire 2025 comme exhaustif ou actuel. Vérifier les coordonnées retenues et inviter à confirmer les horaires et le périmètre d'accueil avant déplacement. Expliquer les services gratuits du RPE, la recherche d'un accueil individuel ou collectif, les informations sur les coûts et le statut de parent employeur, sans donner de conseil juridique personnalisé. Proposer une préparation concrète du premier contact (date souhaitée, horaires, secteur, besoins particuliers), puis les outils officiels pour poursuivre la recherche.
-Autres sujets étudiés : LAEP (intéressant mais moins directement orienté vers la recherche d'une garde), caravane de la parentalité au Gosier (dates retrouvées en juin et juillet 2026, déjà passées). Aucun doublon avec les sujets récents fournis, essentiellement touristiques ; l'article de Marie-Galante porte sur un patrimoine et non sur les services aux parents.
-
-## Affiliation
-Aucune offre pertinente identifiée. Recherche ciblée des services et ateliers de parentalité en Guadeloupe sur GetYourGuide, Tiqets, Klook et KKday : aucune prestation correspondant à l'accompagnement gratuit des RPE n'est ressortie. Les partenaires d'hébergement, de transport et de visites ne répondent pas au besoin de garde locale ; aucun lien commercial ni hébergement à ajouter.
-
-## Sources de départ
-- CAF, missions et gratuité des relais petite enfance : https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/relais-petite-enfance-rpe
-- CAF Guadeloupe et Saint-Martin, contacts utiles 2026, rubrique modes de garde : https://caf.fr/sites/default/files/medias/971/Supportsdecom-documents/Infos%20pratiques%20caf/2026_CONTACTS_UTILES.pdf#page=6
-- Département de la Guadeloupe, schéma départemental de l'enfance, des familles et de la jeunesse 2026-2030, diagnostic territorial des RPE : https://www.cg971.fr/wp-content/uploads/2026/06/20260529_PDF_Guadeloupe-CD-Schema-Complet-VSPQR_chartee_VF.pdf#page=176
-- CAF, distinction avec les LAEP : https://caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep
-- Portail officiel de recherche des modes d'accueil : https://monenfant.fr/que-recherchez-vous
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "parentalite"
+title: "Mode de garde en Guadeloupe: comment les relais petite enfance aident les parents"
+subtitle: "À qui s’adresser, quelles questions poser et où trouver les contacts utiles dans l’archipel."
+summary: "Crèche ou assistant maternel en Guadeloupe ? Découvrez le rôle gratuit des relais petite enfance, les contacts CAF 2026 et les démarches pour chercher un accueil."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "mode de garde Guadeloupe"
+  - "relais petite enfance Guadeloupe"
+  - "RPE Guadeloupe"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Guadeloupe"
+  region: "Guadeloupe"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "CAF, Relais petite enfance: missions, accueil et gratuité"
+    url: "https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/relais-petite-enfance-rpe"
+  - title: "CAF de la Guadeloupe et de Saint-Martin, Contacts utiles 2026, page 6"
+    url: "https://www.caf.fr/sites/default/files/medias/971/Supportsdecom-documents/Infos%20pratiques%20caf/2026_CONTACTS_UTILES.pdf#page=6"
+  - title: "Département de la Guadeloupe, Schéma départemental de l’enfance, des familles et de la jeunesse 2026-2030, page 176"
+    url: "https://www.cg971.fr/wp-content/uploads/2026/06/20260529_PDF_Guadeloupe-CD-Schema-Complet-VSPQR_chartee_VF.pdf#page=176"
+  - title: "CAF, Lieu d’accueil enfants-parents (LAEP)"
+    url: "https://caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep"
+  - title: "Monenfant.fr, Trouver un mode d’accueil"
+    url: "https://monenfant.fr/que-recherchez-vous"
+  - title: "Ville du Gosier, Planning d’activités du relais de Montauban, octobre 2026"
+    url: "https://www.villedugosier.fr/vivre-au-gosier/education-enfance/actualites/article/planning-d-activites-du-relais-parents-enfants-de-montauban-rpe-9375"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Une crèche près de chez soi, une assistante maternelle compatible avec des horaires décalés, une solution pour reprendre le travail: chercher un accueil pour son jeune enfant en Guadeloupe peut vite devenir compliqué. Les **relais petite enfance** (RPE) sont justement là pour aider les familles à s’orienter, gratuitement. On peut les contacter avant même d’avoir choisi entre une crèche et un accueil individuel.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Attention à une distinction essentielle: **le relais ne garde pas les enfants et n’attribue pas automatiquement une place**. Il aide à comprendre les possibilités, à identifier des interlocuteurs et à préparer les démarches. La [CAF explique le rôle des RPE](https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/relais-petite-enfance-rpe), ouverts aux parents et futurs parents comme aux professionnels de la petite enfance.
+
+## Ce que le relais peut faire pour votre recherche
+
+Un premier échange permet de confronter votre situation aux solutions existantes dans votre secteur. Le relais peut notamment:
+
+- vous présenter les accueils collectifs et individuels et leurs différences;
+- vous orienter dans la recherche d’un assistant maternel ou d’une autre solution adaptée;
+- expliquer les éléments de coût et les aides possibles, à vérifier selon votre situation;
+- vous renseigner sur les premières démarches lorsque vous devenez **parent employeur** d’un assistant maternel ou d’une garde à domicile;
+- vous accompagner si vos horaires sont atypiques ou si votre enfant a des besoins d’accueil particuliers.
+
+Certains relais organisent également des temps de rencontre et des ateliers d’éveil avec les professionnels. Ce n’est toutefois pas la même chose qu’une inscription en crèche. Au Gosier, par exemple, la [ville présente les activités du relais de Montauban](https://www.villedugosier.fr/vivre-au-gosier/education-enfance/actualites/article/planning-d-activites-du-relais-parents-enfants-de-montauban-rpe-9375): elles donnent une idée de ce qui peut se passer dans un RPE, sans remplacer la prise de contact pour rechercher un accueil.
+
+## Crèche, assistant maternel, MAM ou LAEP: ce qui change
+
+**La crèche ou le multi-accueil** reçoit plusieurs jeunes enfants dans une structure collective, encadrés par une équipe de professionnels. Les modalités d’admission, les horaires et les places varient selon les établissements: c’est directement auprès de la structure ou du service compétent qu’il faut vérifier une disponibilité.
+
+**L’assistant maternel agréé** accueille généralement les enfants à son domicile. Plusieurs professionnels peuvent aussi travailler au sein d’une **maison d’assistants maternels (MAM)**. Dans ces formules, les parents doivent examiner avec le professionnel les jours d’accueil, les horaires, le contrat et le coût restant à leur charge.
+
+**La garde à domicile** se déroule chez la famille. Elle peut répondre à certaines contraintes, mais ses conditions et son coût ne sont pas ceux d’une crèche. Le relais peut éclairer le choix sans décider à votre place.
+
+**Le lieu d’accueil enfants-parents (LAEP)** a un tout autre objectif: on y vient **avec son enfant** pour jouer, échanger et rencontrer d’autres familles. Ce n’est pas une garde où l’on dépose son enfant avant de partir travailler. La [CAF précise le fonctionnement des LAEP](https://caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep), destinés aux jeunes enfants accompagnés d’un adulte référent.
+
+## Les contacts de relais signalés en Guadeloupe en 2026
+
+Le [guide *Contacts utiles 2026* de la CAF de Guadeloupe et de Saint-Martin, page 6](https://www.caf.fr/sites/default/files/medias/971/Supportsdecom-documents/Infos%20pratiques%20caf/2026_CONTACTS_UTILES.pdf#page=6) mentionne les neuf points de contact ci-dessous. **Ces coordonnées proviennent du guide, pas d’une confirmation téléphonique effectuée pour cet article.** Avant de vous déplacer, demandez si le service reçoit toujours à cette adresse, sur rendez-vous, et quelles communes il accompagne.
+
+- **Baie-Mahault:** Le Mahot Enchanté, 5 boulevard de la Réconciliation, Belcourt. Tél.: **0590 26 74 22**.
+- **Pointe-à-Pitre:** Le Relais d’I-Genius, 11 résidence Caraïbes B, Lauricisque. Tél.: **0590 47 37 10** ou **0590 23 01 36**.
+- **Le Gosier:** RPE Espace Montauban, 1 rue de l’Atlantique, Pointe de la Verdure. Tél.: **0690 24 64 09** ou **0769 62 16 63**.
+- **Morne-à-l’Eau:** Les Bras Ouverts, 28 rue Léon Blum. Tél.: **0690 65 93 12**.
+- **Le Moule:** Les Lilas, 16 rue des Œillets. Contact indiqué: **maiavillage.secretariat@gmail.com**.
+- **Saint-Claude:** Enfance pour Tous, quartier Fond Vaillant. Tél.: **0590 98 61 41**.
+- **Gourbeyre:** Ti Moun Goubè, marina de Rivière-Sens, bâtiment SIG2, boulevard Amédée Valeau. Tél.: **0590 95 77 90**.
+- **Grand-Bourg, Marie-Galante:** MAG’ASP, rue Frantz Fanon, section Tivoli. Tél.: **0690 64 78 39**.
+- **Sainte-Anne:** RPE Lyannaj / LAEP Bik an Fanmi, Valette. Tél.: **0590 93 27 90** ou **0690 50 79 63**.
+
+Cette liste ne signifie **ni qu’il reste des places d’accueil dans ces communes, ni que chaque RPE intervient uniquement dans la commune de son adresse**.
+
+Les annuaires ne sont d’ailleurs pas parfaitement concordants. Le [schéma départemental 2026-2030, page 176](https://www.cg971.fr/wp-content/uploads/2026/06/20260529_PDF_Guadeloupe-CD-Schema-Complet-VSPQR_chartee_VF.pdf#page=176) relève un écart entre les **neuf relais recensés dans un état territorial de 2025** et les **sept affichés alors sur monenfant.fr**. Les intitulés de certaines structures diffèrent aussi selon les documents. Le guide CAF 2026 constitue donc un point de départ utile, pas un annuaire garanti exhaustif ou définitivement à jour.
+
+## Vous ne trouvez pas de relais dans votre commune ?
+
+Commencez par une recherche sur le portail officiel [monenfant.fr](https://monenfant.fr/que-recherchez-vous), qui permet de chercher des solutions d’accueil et des interlocuteurs. Vous pouvez aussi contacter **le service petite enfance de votre mairie**, **le centre communal d’action sociale (CCAS)** ou **la protection maternelle et infantile (PMI)** de votre secteur.
+
+C’est particulièrement utile si vous habitez une commune absente de la liste, si vous cherchez une solution à proximité de votre lieu de travail plutôt que de votre domicile, ou si un premier contact reste sans réponse. La [CAF Guadeloupe recommande précisément ces relais d’orientation dans son guide](https://www.caf.fr/sites/default/files/medias/971/Supportsdecom-documents/Infos%20pratiques%20caf/2026_CONTACTS_UTILES.pdf#page=6).
+
+## Comment préparer votre premier appel
+
+Vous n’avez pas besoin d’un dossier compliqué pour expliquer votre recherche. Les informations qui feront gagner du temps sont surtout:
+
+- **L’âge de l’enfant** et la date à laquelle l’accueil devrait commencer;
+- **Les jours et les horaires nécessaires**, en précisant les trajets, les changements de planning et les besoins très tôt le matin ou en soirée;
+- **Le secteur souhaité**, autour du domicile, du travail ou sur un trajet régulier;
+- **Le type de garde envisagé**, si vous avez déjà une préférence, et ce que vous souhaitez comparer;
+- **Les contraintes importantes**, notamment si l’enfant a besoin d’un accueil adapté.
+
+Vous pouvez poser directement trois questions: *Quels modes d’accueil sont possibles dans mon secteur ? Qui contacter pour connaître les disponibilités réelles ? Quelles démarches et aides dois-je vérifier avant de m’engager ?*
+
+Pour un accueil individuel, demandez également des précisions sur le **contrat**, les déclarations et le **coût après aides éventuelles**. Le relais informe et oriente, mais le montant des aides dépend de la situation familiale et du mode d’accueil. Il ne faut donc pas confondre la **gratuité du conseil apporté par le RPE** avec la **gratuité d’un mode de garde**.
+
+## Après le relais: passer à une solution concrète
+
+Si une crèche vous intéresse, renseignez-vous auprès de l’établissement ou du guichet d’inscription concerné sur les places, les critères d’admission et le calendrier. Si vous privilégiez un assistant maternel, échangez avec plusieurs professionnels sur leurs disponibilités, leurs horaires, l’accueil quotidien et les conditions du contrat.
+
+L’objectif du premier contact avec le relais n’est pas d’obtenir une promesse de place: c’est de repartir avec **un choix plus clair, les bonnes coordonnées et les prochaines démarches adaptées à votre famille**.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -117,4 +190,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
