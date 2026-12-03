@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -51,952 +50,282 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Ateliers parfum à Grasse en famille: lesquels choisir selon l'âge ?"
+subtitle: Découvrir les odeurs dès 4 ans, créer son flacon ou visiter une parfumerie sans se ruiner
+summary: À Grasse, les enfants peuvent reconnaître des senteurs, composer leur parfum ou visiter une usine. Âges, prix et idées de demi-journée en famille.
+slug: ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age
+status: published
+publishedAt: 2026-11-20T17:58:31+01:00
+updatedAt: null
+category: activites
+readingTime: 5
+location:
+  city: Grasse
+  department: Alpes-Maritimes
+  region: Provence-Alpes-Côte d’Azur
+topic:
+  key: activites|grasse|ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age|2026
+  keywords:
+    - atelier parfum Grasse enfant
+    - parfumerie Grasse en famille
+    - visite usine parfum Grasse gratuite
+image:
+  src: /images/articles/2026/11/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age.webp
+  alt: Vue extérieure du Musée international de la parfumerie à Grasse, au printemps
+sources:
+  - title: Pays de Grasse Tourisme - Le Petit Parfumeur Molinard
+    url: https://www.paysdegrassetourisme.fr/le-petit-parfumeur-parfumerie-molinard-7235540/
+  - title: Fragonard - FAQ ateliers et visites
+    url: https://usines-parfum.fragonard.com/contact/
+  - title: Fragonard - Usine historique
+    url: https://usines-parfum.fragonard.com/usines/usine-historique/
+  - title: Fragonard - Ateliers 2026
+    url: https://www.fragonard.com/fr-int/ateliers-2026
+  - title: Expérience Côte d’Azur - Atelier enfant Fragonard
+    url: https://www.experiencecotedazur.com/grasse/atelier-enfant-a-grasse-sans-creation-de-parfum%2Bparfumerie-fragonard
+  - title: Galimard - Atelier de création à Grasse
+    url: https://www.galimard.com/produit/atelier-de-creation-de-parfum-a-grasse-particuliers-2
+  - title: Destination Côte d’Azur - Musée international de la parfumerie
+    url: https://cotedazurfrance.fr/offres/musee-international-de-la-parfumerie-grasse-fr-3001129/
+  - title: Fragonard - Visites guidées gratuites
+    url: https://usines-parfum.fragonard.com/visite/
+affiliate:
+  enabled: true
+  type: travel
+  destination: Grasse
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/activites/(2026)/(11)/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age/index.md
+  targetSha: efcd4b2b558bda74db6ee9bd0a268cb9c10b2fc0
+  targetUrl: /articles/activites/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age/
+  decision: Choisir un véritable atelier adapté à l'âge et au budget des enfants, en distinguant création, simple découverte, prix de l'accompagnant et réservation.
+  affiliationPotential: Conserver l'atelier Fragonard déjà identifié sur Tiqets et l'hébergement Booking.com à Grasse. L'atelier Pause Cologne de Galimard n'a pas d'offre partenaire équivalente vérifiée; ne pas inventer de lien affilié.
+  gsc:
+    retrievedAt: 2026-12-03T10:45:23.799Z
+    dataThrough: 2026-12-01
+    signal: uncertain
+    basis: "Visibilité récente : 23 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
+    peakStart: 2026-11-22
+    peakEnd: 2026-11-24
+    recentStart: 2026-11-29
+    recentEnd: 2026-12-01
+    peakImpressions: 23
+    recentImpressions: 8
+    commonQueries: 0
+    positionDelta: null
+    impressionRatio: 0.5
+    focusQueries:
+      - parfum enfant grasse
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+Améliorer le comparatif des ateliers de parfum à Grasse pour les familles, surtout entre 5 et 11 ans, en intégrant une formule familiale absente et en levant les ambiguïtés de coût et d'âge.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+Le snapshot GSC signale une visibilité passée de 23 à 8 impressions sur deux fenêtres de trois jours, mais son diagnostic `uncertain` ne démontre aucune cause SEO. L'intérêt du refresh est indépendant: l'article omet la « Pause Cologne » de Galimard, accessible dès 5 ans, plus courte et moins chère que l'atelier de création classique. Il laisse aussi des questions concrètes sur l'accompagnement et les différences entre formules.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+Déterminer ce que l'enfant fabrique ou découvre selon son âge, combien paieront réellement les participants et leurs accompagnants, et quelles réservations sont nécessaires avant de se déplacer.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+- **Galimard Pause Cologne:** au 73 route de Cannes, visite de l'Usine-Musée puis mélange de 3 à 5 eaux de Cologne, flacon de 15 ml; **dès 5 ans**, environ **1 h à 1 h 15**, **18 € par création**, minimum **deux ateliers payants par réservation** (soit 36 € pour deux créations), accompagnant en visite seule gratuit; réservation en ligne nécessaire et parking gratuit annoncé. Ne pas confondre ce lieu avec le Studio des Fragrances, 5 route de Pégomas.
+- **Galimard atelier classique:** au Studio, à partir de **8 ans** selon la fiche actuelle, adulte accompagnateur **conseillé**, non décrit comme obligatoire pour les 8 ans et plus; **65 € adulte / 55 € moins de 15 ans / 10 € accompagnant sans création**, un maximum par création. Le guide de 2022 parle d'enfants de moins de 8 ans accompagnés impérativement: ne pas utiliser cette phrase ancienne pour promettre qu'ils sont admis à l'atelier classique actuel. Signaler si nécessaire la divergence et privilégier la fiche active. L'accompagnant ne crée pas un deuxième flacon.
+- Pour la création classique, ajouter seulement si utile le cadre décisionnel: capacité à lire/écrire et manipuler une éprouvette, rendez-vous à l'heure sans admission tardive, modification/annulation sans frais jusqu'à 24 h avant la séance (selon les conditions officielles du canal de réservation).
+- **Molinard Petit Parfumeur:** 4-8 ans, 30 min, 18 essences, flacon 30 ml, 32 €, au 60 boulevard Victor-Hugo; activité encadrée par un ambassadeur Molinard. Ne pas prétendre qu'un parent doit obligatoirement payer ou participer sans confirmation officielle; vérifier la règle d'accompagnement avant de la formuler comme obligation.
+- **Fragonard:** préserver la distinction entre « Petit Parfumeur » (découverte sans création), mini-atelier et atelier cologne, sans confondre leurs conditions d'âge. La FAQ mentionne mini-atelier dès 8 ans mais contient une réponse générale ambiguë pour les moins de 12 ans: demander confirmation pour les 8-11 ans, sans inventer d'interdiction universelle.
+- Préserver les tarifs des visites gratuites et du Musée international de la parfumerie, les horaires, l'accessibilité, les parcours proposés par âge, toutes les images et crédits, le lien Tiqets vers l'atelier de Fragonard et l'hébergement Booking.com. Remplacer plutôt que dupliquer les conseils redondants.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+- Galimard, Pause Cologne: https://www.galimard.com/produit/atelier-pause-cologne-a-grasse-2
+- Galimard, création classique et âge: https://www.galimard.com/produit/atelier-de-creation-de-parfum-a-grasse-particuliers-2
+- Galimard, modalités et annulation: https://www.galimard.com/faq
+- Molinard via Pays de Grasse Tourisme: https://www.paysdegrassetourisme.fr/le-petit-parfumeur-parfumerie-molinard-7235540/
+- Fragonard, FAQ ateliers: https://usines-parfum.fragonard.com/contact/
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+Conserver le billet Fragonard sur Tiqets pour l'offre précise de création de 12 ml et visite guidée; ne pas le présenter comme équivalent à « Petit Parfumeur », Pause Cologne ou création classique Galimard. Conserver l'hébergement sur Booking.com, pertinent pour un séjour en famille. Aucun partenaire Pause Cologne vérifié.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+- Rester sur l'article comparatif existant; ne pas créer un doublon de guide à Grasse.
+- Conserver les lieux distincts et les besoins de déplacement sans ajouter de longue nouvelle section.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+## Article source exact à préserver et améliorer
 
-## Catégories éditoriales autorisées
+Chemin: src/routes/articles/activites/(2026)/(11)/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age/index.md
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+---
+title: "Ateliers parfum à Grasse en famille: lesquels choisir selon l'âge ?"
+subtitle: Découvrir les odeurs dès 4 ans, créer son flacon ou visiter une parfumerie sans se ruiner
+summary: À Grasse, les enfants peuvent reconnaître des senteurs, composer leur parfum ou visiter une usine. Âges, prix et idées de demi-journée en famille.
+slug: ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age
+status: published
+publishedAt: 2026-11-20T17:58:31+01:00
+updatedAt: null
+category: activites
+readingTime: 5
+location:
+  city: Grasse
+  department: Alpes-Maritimes
+  region: Provence-Alpes-Côte d’Azur
+topic:
+  key: activites|grasse|ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age|2026
+  keywords:
+    - atelier parfum Grasse enfant
+    - parfumerie Grasse en famille
+    - visite usine parfum Grasse gratuite
+image:
+  src: "/images/articles/2026/11/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age.webp"
+  alt: "Vue extérieure du Musée international de la parfumerie à Grasse, au printemps"
+sources:
+  - title: Pays de Grasse Tourisme - Le Petit Parfumeur Molinard
+    url: https://www.paysdegrassetourisme.fr/le-petit-parfumeur-parfumerie-molinard-7235540/
+  - title: Fragonard - FAQ ateliers et visites
+    url: https://usines-parfum.fragonard.com/contact/
+  - title: Fragonard - Usine historique
+    url: https://usines-parfum.fragonard.com/usines/usine-historique/
+  - title: Fragonard - Ateliers 2026
+    url: https://www.fragonard.com/fr-int/ateliers-2026
+  - title: Expérience Côte d’Azur - Atelier enfant Fragonard
+    url: https://www.experiencecotedazur.com/grasse/atelier-enfant-a-grasse-sans-creation-de-parfum%2Bparfumerie-fragonard
+  - title: Galimard - Atelier de création à Grasse
+    url: https://www.galimard.com/produit/atelier-de-creation-de-parfum-a-grasse-particuliers-2
+  - title: Destination Côte d’Azur - Musée international de la parfumerie
+    url: https://cotedazurfrance.fr/offres/musee-international-de-la-parfumerie-grasse-fr-3001129/
+  - title: Fragonard - Visites guidées gratuites
+    url: https://usines-parfum.fragonard.com/visite/
+affiliate:
+  enabled: true
+  type: travel
+  destination: Grasse
+---
+<!-- article-image-credit -->
+*Photo: [Hugues1817](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_International_de_la_parfumerie_de_Grasse.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Snapshot GSC préparé
+À Grasse, dans les Alpes-Maritimes, les familles peuvent découvrir le parfum autrement qu'en boutique: reconnaître des odeurs, observer les étapes de fabrication ou composer une fragrance à emporter. Selon l'âge et l'envie de l'enfant, une courte initiation ou un atelier de création sera plus adapté. Voici comment choisir, avec des visites gratuites pour compléter la sortie.
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-03T10:45:23.799Z",
-  "dataThrough": "2026-12-01",
-  "from": "2026-11-04",
-  "refresh": [
-    {
-      "url": "/articles/voyages/pres-de-saint-florent-decouvrir-la-corse-en-ulm-avec-un-ado/",
-      "title": "Près de Saint-Florent, découvrir la Corse en ULM avec un ado",
-      "category": "voyages",
-      "publishedAt": "2026-11-23T05:03:01+01:00",
-      "location": {
-        "city": "",
-        "department": "Haute-Corse",
-        "region": "Corse"
-      },
-      "ageDays": 10,
-      "rapidDrop": true,
-      "peakStart": "2026-11-25",
-      "peakEnd": "2026-11-27",
-      "recentStart": "2026-11-29",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 23,
-      "recentImpressions": 7,
-      "score": 48,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.059,
-      "focusQueries": [
-        "corsica ulm saint florent",
-        "vol touristique / ulm corse-du-sud",
-        "vol touristique / ulm haute-corse",
-        "vol touristique ulm haute-corse",
-        "ulm corse"
-      ]
-    },
-    {
-      "url": "/articles/activites/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age/",
-      "title": "Ateliers parfum à Grasse en famille: lesquels choisir selon l'âge ?",
-      "category": "activites",
-      "publishedAt": "2026-11-20T17:58:31+01:00",
-      "location": {
-        "city": "Grasse",
-        "department": "Alpes-Maritimes",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 13,
-      "rapidDrop": true,
-      "peakStart": "2026-11-22",
-      "peakEnd": "2026-11-24",
-      "recentStart": "2026-11-29",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 23,
-      "recentImpressions": 8,
-      "score": 45,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.5,
-      "focusQueries": [
-        "parfum enfant grasse"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/mini-world-lyon-en-famille-tarifs-duree-et-conseils-pour-la-visite/",
-      "title": "Mini World Lyon: quel billet choisir en famille et combien de temps prévoir ?",
-      "category": "bons-plans",
-      "publishedAt": "2026-09-25T06:00:59+02:00",
-      "location": {
-        "city": "Vaulx-en-Velin",
-        "department": "Rhône",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 69,
-      "rapidDrop": false,
-      "peakStart": "2026-11-07",
-      "peakEnd": "2026-11-13",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 211,
-      "recentImpressions": 100,
-      "score": 111,
-      "signal": "uncertain",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.396,
-      "focusQueries": [
-        "combien de temps pour visiter mini world lyon",
-        "mini world lyon",
-        "billets pour mini world lyon",
-        "mini world lyon tarif",
-        "duree visite mini world lyon"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
-      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
-      "category": "cuisine",
-      "publishedAt": "2026-11-09T02:03:08+01:00",
-      "location": {
-        "city": "Sarlat-la-Canéda",
-        "department": "Dordogne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 24,
-      "rapidDrop": false,
-      "peakStart": "2026-11-10",
-      "peakEnd": "2026-11-16",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 127,
-      "recentImpressions": 77,
-      "score": 50,
-      "signal": "uncertain",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.182,
-      "focusQueries": [
-        "fete de la truffe sarlat 2027",
-        "marché de la truffe sarlat 2027",
-        "fete de la truffe 2027 sarlat",
-        "fête de la truffe sarlat 2026",
-        "la truff hivernale 2027"
-      ]
-    },
-    {
-      "url": "/articles/evenements/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille/",
-      "title": "Féeries de Noël 2026 à Paris: billets, patinoire et parcours en famille",
-      "category": "evenements",
-      "publishedAt": "2026-10-27T13:28:21.002Z",
-      "location": {
-        "city": "Paris",
-        "department": "Paris",
-        "region": "Île-de-France"
-      },
-      "ageDays": 37,
-      "rapidDrop": false,
-      "peakStart": "2026-11-18",
-      "peakEnd": "2026-11-24",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 149,
-      "recentImpressions": 101,
-      "score": 48,
-      "signal": "uncertain",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.667,
-      "focusQueries": [
-        "feerie de noel parc andre citroen",
-        "feeries de noel",
-        "du 31 décembre au 2 janvier",
-        "jardin des plantes en voie d'illumination",
-        "jardin des plantes illuminations 2027"
-      ]
-    },
-    {
-      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
-      "title": "Grand Noël 2026 à Vaux-le-Vicomte en famille: billets, offre enfant et animations",
-      "category": "evenements",
-      "publishedAt": "2026-10-20T22:29:05.320Z",
-      "location": {
-        "city": "Maincy",
-        "department": "Seine-et-Marne",
-        "region": "Île-de-France"
-      },
-      "ageDays": 44,
-      "rapidDrop": false,
-      "peakStart": "2026-11-17",
-      "peakEnd": "2026-11-23",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 168,
-      "recentImpressions": 123,
-      "score": 45,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Grand Noël Vaux-le-Vicomte 2026 famille",
-        "Vaux-le-Vicomte Noël 2026 billet enfant offert",
-        "Grand Noël Maincy patinoire Odyssée Nordique"
-      ]
-    },
-    {
-      "url": "/articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/",
-      "title": "SnowWorld Amnéville en famille: luge, bouées ou ski ?",
-      "category": "activites",
-      "publishedAt": "2026-11-01T00:58:13+01:00",
-      "location": {
-        "city": "Amnéville",
-        "department": "Moselle",
-        "region": "Grand Est"
-      },
-      "ageDays": 32,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 72,
-      "recentImpressions": 68,
-      "score": 41.8,
-      "signal": "search_potential",
-      "basis": "Page visible avec 68 impressions, 0 clics et une position moyenne de 6.5 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "SnowWorld Amnéville en famille",
-        "luge Amnéville",
-        "tubing Amnéville",
-        "ski indoor Moselle"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/",
-      "title": "Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille",
-      "category": "evenements",
-      "publishedAt": "2026-10-26T18:32:56.624Z",
-      "location": {
-        "city": "Champs-sur-Marne",
-        "department": "Seine-et-Marne",
-        "region": "Île-de-France"
-      },
-      "ageDays": 38,
-      "rapidDrop": false,
-      "peakStart": "2026-11-18",
-      "peakEnd": "2026-11-24",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 113,
-      "recentImpressions": 72,
-      "score": 41,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Noël des Siècles 2026 Champs-sur-Marne",
-        "billets Noël des Siècles enfants",
-        "spectacle Noël château de Champs-sur-Marne horaires"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/chartres-en-famille-quelles-specialites-gourmandes-gouter-et-ou-les-trouver/",
-      "title": "Chartres en famille: quelles spécialités gourmandes goûter et où les trouver ?",
-      "category": "cuisine",
-      "publishedAt": "2026-11-09T14:10:08+01:00",
-      "location": {
-        "city": "Chartres",
-        "department": "Eure-et-Loir",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 24,
-      "rapidDrop": false,
-      "peakStart": "2026-11-18",
-      "peakEnd": "2026-11-24",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 151,
-      "recentImpressions": 112,
-      "score": 39,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "spécialités gourmandes Chartres",
-        "mentchikoff Chartres",
-        "Chartres en famille"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-2026-au-puy-du-fou-en-famille-spectacles-et-visite-en-hiver/",
-      "title": "Noël 2026 au Puy du Fou en famille: spectacles et visite en hiver",
-      "category": "evenements",
-      "publishedAt": "2026-11-14T18:25:54+01:00",
-      "location": {
-        "city": "Les Epesses",
-        "department": "Vendée",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 19,
-      "rapidDrop": false,
-      "peakStart": "2026-11-16",
-      "peakEnd": "2026-11-22",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 78,
-      "recentImpressions": 39,
-      "score": 39,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Noël 2026 au Puy du Fou",
-        "Puy du Fou en famille",
-        "spectacles de Noël en Vendée"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-des-alpes-2026-a-annecy-en-famille-marche-patinoire-ou-illuminations/",
-      "title": "Noël des Alpes 2026 à Annecy en famille: marché, patinoire et illuminations",
-      "category": "evenements",
-      "publishedAt": "2026-10-29T05:28:53.367Z",
-      "location": {
-        "city": "Annecy",
-        "department": "Haute-Savoie",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 35,
-      "rapidDrop": false,
-      "peakStart": "2026-11-18",
-      "peakEnd": "2026-11-24",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 27,
-      "recentImpressions": 23,
-      "score": 38.086,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Noël des Alpes Annecy 2026",
-        "marché de Noël Annecy 2026",
-        "patinoire jardins de l'Europe Annecy",
-        "Père Noël Annecy ancienne Grenette"
-      ]
-    },
-    {
-      "url": "/articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/",
-      "title": "Odyssée Lumineuse 2026-2027 à Paris: billets, dates et visite en famille",
-      "category": "evenements",
-      "publishedAt": "2026-10-26T15:30:14.193Z",
-      "location": {
-        "city": "Paris",
-        "department": "Paris",
-        "region": "Île-de-France"
-      },
-      "ageDays": 38,
-      "rapidDrop": false,
-      "peakStart": "2026-11-08",
-      "peakEnd": "2026-11-14",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 20,
-      "recentImpressions": 15,
-      "score": 37.857,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Odyssée Lumineuse Paris 2026 2027",
-        "Parc Floral illuminations enfants",
-        "billets Odyssée Lumineuse daté Open",
-        "Odyssée Lumineuse jours fermeture"
-      ]
-    },
-    {
-      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
-      "title": "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès",
-      "category": "evenements",
-      "publishedAt": "2026-10-29T11:32:05.183Z",
-      "location": {
-        "city": "Clermont-Ferrand",
-        "department": "Puy-de-Dôme",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 35,
-      "rapidDrop": false,
-      "peakStart": "2026-11-18",
-      "peakEnd": "2026-11-24",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 19,
-      "recentImpressions": 20,
-      "score": 37,
-      "signal": "search_potential",
-      "basis": "Page visible avec 20 impressions, 0 clics et une position moyenne de 9.45 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "marché de Noël Clermont-Ferrand 2026",
-        "marché de Noël place de Jaude horaires",
-        "Noël Clermont-Ferrand enfants",
-        "animations marché de Noël Clermont-Ferrand 2026"
-      ]
-    },
-    {
-      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
-      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
-      "category": "maison",
-      "publishedAt": "2026-09-10T02:02:32+02:00",
-      "location": {
-        "city": "Caen",
-        "department": "Calvados",
-        "region": "Normandie"
-      },
-      "ageDays": 84,
-      "rapidDrop": false,
-      "peakStart": "2026-11-15",
-      "peakEnd": "2026-11-21",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 186,
-      "recentImpressions": 149,
-      "score": 37,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "déchèterie Caen la mer",
-        "QR code déchèterie Caen"
-      ]
-    },
-    {
-      "url": "/articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/",
-      "title": "Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille",
-      "category": "sorties",
-      "publishedAt": "2026-09-27T14:41:35+02:00",
-      "location": {
-        "city": "Bordeaux",
-        "department": "Gironde",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 67,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-25",
-      "recentEnd": "2026-12-01",
-      "peakImpressions": 98,
-      "recentImpressions": 61,
-      "score": 37,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Planète Préhistorique Bordeaux enfants",
-        "Bassins des Lumières dinosaures"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/",
-      "title": "Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils",
-      "category": "evenements",
-      "recentImpressions": 1850,
-      "recentClicks": 34,
-      "recentPosition": 5.737,
-      "retention": 3.936
-    },
-    {
-      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
-      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
-      "category": "evenements",
-      "recentImpressions": 1540,
-      "recentClicks": 31,
-      "recentPosition": 7.277,
-      "retention": 3.461
-    },
-    {
-      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
-      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
-      "category": "evenements",
-      "recentImpressions": 659,
-      "recentClicks": 26,
-      "recentPosition": 6.958,
-      "retention": 1.762
-    },
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 301,
-      "recentClicks": 12,
-      "recentPosition": 3.734,
-      "retention": 0.749
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 427,
-      "recentClicks": 8,
-      "recentPosition": 7.063,
-      "retention": 0.813
-    },
-    {
-      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
-      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
-      "category": "voyages",
-      "recentImpressions": 1596,
-      "recentClicks": 7,
-      "recentPosition": 8.286,
-      "retention": 0.96
-    },
-    {
-      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
-      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
-      "category": "evenements",
-      "recentImpressions": 415,
-      "recentClicks": 7,
-      "recentPosition": 7.689,
-      "retention": 1.313
-    },
-    {
-      "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
-      "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
-      "category": "evenements",
-      "recentImpressions": 218,
-      "recentClicks": 6,
-      "recentPosition": 4.812,
-      "retention": 2.396
-    },
-    {
-      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
-      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
-      "category": "maison",
-      "recentImpressions": 85,
-      "recentClicks": 6,
-      "recentPosition": 7.247,
-      "retention": 0.787
-    },
-    {
-      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
-      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
-      "category": "evenements",
-      "recentImpressions": 102,
-      "recentClicks": 5,
-      "recentPosition": 5.951,
-      "retention": 0.596
-    }
-  ],
-  "excluded": {
-    "expired": 211,
-    "cooling": 65
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+## De 4 à 8 ans: sentir ou fabriquer son premier parfum
 
-## Catalogue ciblé (doublons et publications récentes)
+<!-- article-image-body:01 -->
 
-### Articles comparables et publications récentes
+![Vue de la parfumerie Molinard à Grasse photographiée en 1989](/images/articles/2026/11/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age-body-01.webp)
 
-- /articles/voyages/pres-de-saint-florent-decouvrir-la-corse-en-ulm-avec-un-ado/ | Près de Saint-Florent, découvrir la Corse en ULM avec un ado | voyages | Haute-Corse, Corse
-- /articles/parentalite/musee-de-la-corse-a-corte-decouvrir-l-ile-en-famille-par-les-objets-du-quotidien/ | Musée de la Corse à Corte: découvrir l’île en famille par les objets du quotidien | parentalite | Corte, Haute-Corse, Corse
-- /articles/evenements/citatella-in-festa-bastia-2026-famille/ | Citatella in Festa 2026 à Bastia: préparer la fête du 15 août en famille | evenements | Bastia, Haute-Corse, Corse
-- /articles/evenements/festival-film-lama-2026-famille/ | Festival du Film de Lama 2026 en Corse: préparer une soirée cinéma en famille | evenements | Lama, Haute-Corse, Corse
-- /articles/activites/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age/ | Ateliers parfum à Grasse en famille: lesquels choisir selon l'âge ? | activites | Grasse, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+*Photo: [Christof Halbe](https://commons.wikimedia.org/wiki/File:Grasse,_Parfumerie_Molinard.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+**Fragonard, pour jouer avec les odeurs dès 4 ans.** L'atelier « Petit Parfumeur » s'adresse aux 4-7 ans accompagnés d'un adulte. Il comprend environ 20 minutes de découverte olfactive et une visite d'environ 30 minutes de la Fabrique des Fleurs, au 17 route de Cannes. **L'enfant ne crée pas de parfum.** La [fiche Expérience Côte d'Azur](https://www.experiencecotedazur.com/grasse/atelier-enfant-a-grasse-sans-creation-de-parfum%2Bparfumerie-fragonard) mentionne 11 € par duo, mais signale que l'offre n'est plus disponible à la réservation sur cette plateforme. Ne prévoyez pas le déplacement sans avoir confirmé une séance accessible.
+
+**Molinard, pour repartir avec un flacon dès 4 ans.** L'atelier « Le Petit Parfumeur » est conçu pour les 4-8 ans. Pendant 30 minutes, l'enfant utilise 18 essences pour créer une eau de parfum et personnaliser son flacon de 30 ml. [Pays de Grasse Tourisme](https://www.paysdegrassetourisme.fr/le-petit-parfumeur-parfumerie-molinard-7235540/) annonce **32 € par enfant**, avec des séances à 10 h, 15 h et 17 h, selon les disponibilités. Rendez-vous au 60 boulevard Victor-Hugo. Vérifiez auprès de Molinard les conditions de présence d'un parent.
+
+Pour les plus jeunes, la différence est essentielle: Fragonard propose une découverte des senteurs, Molinard une création à emporter.
+
+## Dès 8 ans: composer une fragrance
+
+<!-- article-image-body:02 -->
+
+![Vue de la parfumerie Galimard à Grasse](/images/articles/2026/11/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age-body-02.webp)
+
+*Photo: [Weefemwe](https://commons.wikimedia.org/wiki/File:Parfumerie_Galimard.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Fragonard propose un mini-atelier dès 8 ans et un atelier cologne dès 12 ans. Sa [FAQ](https://usines-parfum.fragonard.com/contact/) précise que chaque personne entrant dans la salle doit avoir une place payante, y compris un adulte qui ne compose pas. Il faut réserver et arriver environ 15 minutes avant le début de la séance. Les ateliers pour enfants se tiennent principalement pendant certaines vacances scolaires hors été: consultez les créneaux avant de partir.
+
+**Galimard, pour une création plus approfondie.** Au Studio des Fragrances, 5 route de Pégomas, les participants composent leur parfum à partir d'un orgue de 126 notes et repartent avec un flacon de 100 ml. La séance dure **1 h 30 à 1 h 45**. L'atelier est accessible dès 8 ans, avec la présence d'un adulte conseillée pour les enfants. Galimard affiche **65 € par adulte**, **55 € pour les moins de 15 ans** et **10 € pour un accompagnant non créateur**, dans la limite d'un par création. Les séances sont sur réservation et les retardataires ne sont pas admis. Cette formule convient surtout aux enfants assez patients et aux adolescents intéressés par la création.
+
+**Une formule plus courte chez Fragonard:** [l'atelier « Fleur de l'année » avec visite de la Fabrique des Fleurs, proposé sur Tiqets](https://www.tiqets.com/fr/grasse-attractions-c66941/tickets-for-perfume-workshop-guided-tour-perfume-factory-grasse-p1031834/) associe la création d'un flacon de 12 ml et une visite guidée, pour environ 45 minutes. Il ne s'agit pas du « Petit Parfumeur » pour les 4-7 ans. Vérifiez l'âge minimum et les créneaux affichés avant d'acheter.
+
+## Deux visites pour découvrir le parfum à petit prix
+
+<!-- article-image-body:03 -->
+
+![Orgue à parfum et flacons exposés au Musée international de la parfumerie de Grasse](/images/articles/2026/11/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age-body-03.webp)
+
+*Photo: [LhuA](https://commons.wikimedia.org/wiki/File:Orgue_%C3%A0_parfum_-_Mus%C3%A9e_international_de_la_parfumerie_-_Grasse.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+**L'usine historique Fragonard, gratuite.** Au 20 boulevard Fragonard, on découvre les techniques de fabrication, les machines et les flacons. La [visite guidée gratuite](https://usines-parfum.fragonard.com/visite/) dure environ 30 à 45 minutes. Une famille n'a pas besoin de réserver: elle se présente à l'accueil, où les départs sont organisés selon l'affluence. L'usine historique est fermée le 25 décembre.
+
+**Le Musée international de la parfumerie.** Au 2 boulevard du Jeu de Ballon, le musée retrace l'histoire du parfum et présente des matières premières, des objets et des techniques. Selon la [fiche touristique actualisée le 20 octobre 2026](https://cotedazurfrance.fr/offres/musee-international-de-la-parfumerie-grasse-fr-3001129/), l'entrée est à **6 € par adulte et gratuite pour les moins de 18 ans**. L'ouverture est annoncée de 10 h à 18 h de septembre à juin, avec des fermetures exceptionnelles certains premiers lundis du mois. Le site dispose d'aménagements d'accessibilité, notamment pour les personnes en fauteuil roulant.
+
+L'usine permet d'observer la fabrication; le musée élargit la découverte à l'histoire et aux usages du parfum. Une seule visite peut suffire après un atelier.
+
+## Trois idées de demi-journée en famille
+
+**De 4 à 7 ans:** privilégiez Molinard pour créer un flacon, ou Fragonard si une séance de découverte olfactive est effectivement proposée. Complétez par une promenade dans le centre plutôt que par un deuxième atelier.
+
+**De 8 à 11 ans:** choisissez un mini-atelier Fragonard selon le calendrier, puis une visite d'usine gratuite. Pour une sortie moins coûteuse, le musée est une bonne alternative à l'atelier payant.
+
+**Avec un adolescent:** réservez une séance de création chez Galimard si le temps passé à composer lui plaît. Une pause dans Grasse ensuite sera plus agréable qu'une succession d'ateliers.
+
+## Préparer le déplacement
+
+Les lieux ne sont pas tous voisins. L'usine historique et le musée sont dans le centre, tandis que la Fabrique des Fleurs et le Studio Galimard sont plus éloignés. Évitez de prévoir tous les trajets à pied. Pour le musée, la [fiche Destination Côte d'Azur](https://cotedazurfrance.fr/offres/musee-international-de-la-parfumerie-grasse-fr-3001129/) mentionne les parkings Cours Honoré Cresp, Notre-Dame-des-Fleurs et La Foux, ainsi que l'arrêt de bus Thouron.
+
+Les ateliers exigent généralement une réservation, contrairement à la visite familiale gratuite de Fragonard. Les tarifs, horaires et âges indiqués ont été contrôlés en novembre 2026, mais les créneaux et conditions peuvent changer. Si votre famille est sensible aux odeurs fortes, préférez une seule activité olfactive dans la journée.
+
+## Rester à Grasse pour le week-end
+
+Pour visiter le musée et l'usine historique à votre rythme, dormir en centre-ville peut être pratique. L'[Appartement de charme au cœur de Grasse sur Booking.com](https://www.booking.com/hotel/fr/appartement-de-charme-au-coeur-de-grasse.fr.html) annonce trois chambres, une cuisine équipée et un parking privé gratuit. Vérifiez le prix total, la capacité et les disponibilités pour vos dates avant de réserver.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/cuisine/ateliers-cuisine-parent-enfant-a-paris-lesquels-choisir-selon-l-age-et-le-budget/ | Ateliers cuisine parent-enfant à Paris: lesquels choisir selon l’âge et le budget ? | cuisine | Paris, Paris, Île-de-France
 - /articles/sorties/toussaint-2026-au-louvre-lens-quelle-activite-choisir-selon-l-age/ | Toussaint 2026 au Louvre-Lens: quelle activité choisir selon l'âge? | sorties | Lens, Pas-de-Calais, Hauts-de-France
 - /articles/parentalite/maison-des-1-000-premiers-jours-a-grasse-peut-on-venir-sans-rendez-vous/ | Maison des 1 000 premiers jours à Grasse: peut-on venir sans rendez-vous? | parentalite | Grasse, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/bons-plans/mini-world-lyon-en-famille-tarifs-duree-et-conseils-pour-la-visite/ | Mini World Lyon: quel billet choisir en famille et combien de temps prévoir ? | bons-plans | Vaulx-en-Velin, Rhône, Auvergne-Rhône-Alpes
-- /articles/evenements/halloween-2026-a-mini-world-lyon-la-chasse-aux-31-mechants-en-famille/ | Halloween 2026 à Mini World Lyon: la Chasse aux 31 Méchants en famille | evenements | Vaulx-en-Velin, Rhône, Auvergne-Rhône-Alpes
-- /articles/sorties/chateau-de-kerjean-avec-des-enfants-combien-de-temps-prevoir-et-quel-billet-choisir/ | Château de Kerjean avec des enfants: combien de temps prévoir et quel billet choisir? | sorties | Saint-Vougay, Finistère, Bretagne
-- /articles/voyages/paleosite-de-saint-cesaire-en-famille-combien-de-temps-prevoir-en-2026/ | Paléosite de Saint-Césaire en famille: combien de temps prévoir en 2026? | voyages | Saint-Césaire, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
-- /articles/evenements/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille/ | Féeries de Noël 2026 à Paris: billets, patinoire et parcours en famille | evenements | Paris, Paris, Île-de-France
-- /articles/activites/atelier-laine-cardee-de-noel-a-paris-le-2-decembre-2026-creer-ses-decorations-des-7-ans/ | Atelier laine cardée de Noël à Paris le 2 décembre 2026: décorations dès 7 ans | activites | Paris, Paris, Île-de-France
-- /articles/activites/jeux-nature-gratuits-au-parc-floral-de-paris-le-18-novembre-2026-quel-jeu-selon-l-age/ | Jeux nature gratuits au Parc floral de Paris le 18 novembre 2026 | activites | Paris, Paris, Île-de-France
-- /articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/ | Odyssée Lumineuse 2026-2027 à Paris: billets, dates et visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte en famille: billets, offre enfant et animations | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | Noël à Provins 2026: marché médiéval, animations et visites en famille | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | Noël 2026 à Paris La Défense en famille: marché, animations et patinoire | evenements | Puteaux, Hauts-de-Seine, Île-de-France
-- /articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/ | SnowWorld Amnéville en famille: luge, bouées ou ski ? | activites | Amnéville, Moselle, Grand Est
-- /articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/ | Luminescences 2026-2027 au zoo d'Amnéville: billets, pass annuel et horaires | evenements | Amnéville, Moselle, Grand Est
-- /articles/sorties/chateau-de-sierck-en-famille-tarifs-2026-jeux-et-conseils-de-visite/ | Château de Sierck en famille: tarifs 2026, jeux et conseils de visite | sorties | Sierck-les-Bains, Moselle, Grand Est
-- /articles/sorties/musee-cour-or-metz-ateliers-famille-ete-2026/ | Musée de La Cour d’Or à Metz en famille: prochains ateliers en septembre 2026 | sorties | Metz, Moselle, Grand Est
-- /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille | evenements | Champs-sur-Marne, Seine-et-Marne, Île-de-France
-- /articles/bons-plans/chateau-de-champs-sur-marne-en-famille-gratuites-tarifs-et-dates-a-eviter/ | Château de Champs-sur-Marne en famille: gratuités, tarifs et dates à éviter | bons-plans | Champs-sur-Marne, Seine-et-Marne, Île-de-France
-- /articles/evenements/la-legende-des-chevaliers-a-provins-en-famille-tarifs-horaires-et-conseils-2026/ | La Légende des Chevaliers à Provins en famille: tarifs, horaires et conseils 2026 | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/activites/chateau-de-fontainebleau-en-famille-decouvrir-la-vie-des-souverains/ | Château de Fontainebleau en famille: découvrir la vie des souverains | activites | Fontainebleau, Seine-et-Marne, Île-de-France
-- /articles/cuisine/chartres-en-famille-quelles-specialites-gourmandes-gouter-et-ou-les-trouver/ | Chartres en famille: quelles spécialités gourmandes goûter et où les trouver ? | cuisine | Chartres, Eure-et-Loir, Centre-Val de Loire
-- /articles/cuisine/apres-une-cueillette-en-eure-et-loir-5-recettes-faciles-a-faire-avec-les-enfants/ | Après une cueillette en Eure-et-Loir: 5 recettes faciles à faire avec les enfants | cuisine | Chartres, Eure-et-Loir, Centre-Val de Loire
-- /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
-- /articles/vie-pratique/accueil-periscolaire-a-chartres-forfait-ou-carte-occasionnelle-en-2026-2027/ | Accueil périscolaire à Chartres: forfait ou carte occasionnelle en 2026-2027 ? | vie-pratique | Chartres, Eure-et-Loir, Centre-Val de Loire
-- /articles/evenements/noel-2026-au-puy-du-fou-en-famille-spectacles-et-visite-en-hiver/ | Noël 2026 au Puy du Fou en famille: spectacles et visite en hiver | evenements | Les Epesses, Vendée, Pays de la Loire
-- /articles/voyages/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Puy du Fou en famille en 2026: combien de jours, quel hôtel et quel budget prévoir | voyages | Les Epesses, Vendée, Pays de la Loire
-- /articles/bons-plans/la-roche-sur-yon-en-famille-une-journee-gratuite-ou-a-petit-prix-meme-en-hiver/ | La Roche-sur-Yon en famille: une journée gratuite ou à petit prix, même en hiver | bons-plans | La Roche-sur-Yon, Vendée, Pays de la Loire
-- /articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/ | Noël à Nantes 2026: marché de Noël et Voyage en hiver en famille | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/noel-des-alpes-2026-a-annecy-en-famille-marche-patinoire-ou-illuminations/ | Noël des Alpes 2026 à Annecy en famille: marché, patinoire et illuminations | evenements | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/fete-du-lac-annecy-2026-en-famille/ | Fête du lac d’Annecy 2026: préparer la soirée avec des enfants | evenements | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/bus-a-annecy-avec-des-enfants-quel-ticket-choisir-et-comment-eviter-les-galeres/ | Bus à Annecy avec des enfants: quel ticket choisir et comment éviter les galères | vie-pratique | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
-- /articles/evenements/creations-savoir-faire-2026-a-paris-en-famille-quel-jour-et-quels-ateliers-choisir/ | Créations & savoir-faire 2026 à Paris en famille: billets, ateliers et dates | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/parentalite/creche-a-clermont-ferrand-quand-deposer-la-pre-inscription-et-comment-la-faire/ | Crèche à Clermont-Ferrand: quand déposer la pré-inscription et comment la faire | parentalite | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/activites/l-aventure-michelin-en-famille-a-clermont-ferrand/ | L’Aventure Michelin en famille à Clermont-Ferrand | activites | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/ | Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026 | maison | Caen, Calvados, Normandie
-- /articles/maison/decheteries-mobiles-a-lyon-que-peut-on-deposer-et-quand-preferer-une-decheterie-fixe/ | Déchèteries mobiles à Lyon: que peut-on déposer et quand préférer une déchèterie fixe? | maison | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/activites/musee-soulages-a-rodez-les-activites-famille-a-reserver-pour-l-ete-2026/ | Musée Soulages à Rodez en famille: que faire en septembre 2026? | activites | Rodez, Aveyron, Occitanie
-- /articles/evenements/journees-europeennes-du-patrimoine-2026-en-famille-dates-programme-et-conseils/ | Journées européennes du patrimoine 2026 en famille: dates, programme et conseils | evenements
-- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/sorties/cite-du-vin-a-bordeaux-en-famille-tarifs-duree-et-conseils-de-visite/ | Cité du Vin à Bordeaux en famille: tarifs, durée et conseils de visite | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/sorties/visites-famille-art-deco-bordeaux-2026/ | Art déco à Bordeaux: deux visites en famille au MusBA en 2026 | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/bons-plans/bordeaux-citypass-en-famille-quel-pass-choisir-pour-economiser/ | Bordeaux CityPass en famille: quel pass choisir pour économiser ? | bons-plans | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/ | Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils | evenements | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/sorties/musee-de-la-bd-a-angouleme-en-famille-tarifs-horaires-et-conseils-de-visite/ | Musée de la BD à Angoulême en famille: tarifs, horaires et conseils de visite | sorties | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/voyages/ou-dormir-a-angouleme-avec-des-enfants-pour-visiter-la-ville-a-pied/ | Où dormir à Angoulême avec des enfants pour visiter la ville à pied | voyages | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/parentalite/decouvrir-la-bd-avec-ses-enfants-a-angouleme/ | Découvrir la BD avec ses enfants à Angoulême | parentalite | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille | evenements | Nevers, Nièvre, Bourgogne-Franche-Comté
-- /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | Noël à Caen 2026 en famille: marché de Noël et visite illuminée | evenements | Caen, Calvados, Normandie
-- /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | Noël à Pau 2026 en famille: marchés, village et illuminations | evenements | Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/ | Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants | evenements | Le Mans, Sarthe, Pays de la Loire
-- /articles/voyages/le-mans-sans-voiture-avec-des-enfants-ou-dormir-et-comment-organiser-un-week-end/ | Le Mans sans voiture avec des enfants: où dormir et comment organiser un week-end | voyages | Le Mans, Sarthe, Pays de la Loire
-- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/activites/parc-animalier-des-angles-en-famille-quel-circuit-choisir-et-comment-preparer-la-visite/ | Parc animalier des Angles en famille: quel circuit choisir et comment préparer la visite ? | activites | Les Angles, Pyrénées-Orientales, Occitanie
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
-- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
-- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
-- /articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/ | Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille | evenements | Eckbolsheim, Bas-Rhin, Grand Est
-- /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | Visite Disney à Strasbourg au 5e Lieu: dates et billets de Noël 2026 | activites | Strasbourg, Bas-Rhin, Grand Est
-- /articles/vie-pratique/parking-relais-a-strasbourg-en-famille-comment-choisir-son-p-r-et-son-forfait/ | Parking-relais à Strasbourg en famille: comment choisir son P+R et son forfait | vie-pratique | Strasbourg, Bas-Rhin, Grand Est
-- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
-- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
-- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
-- /articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/ | Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille | evenements | Sigean, Aude, Occitanie
-- /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | Réserve Africaine de Sigean: combien de temps prévoir entre safari et visite à pied ? | sorties | Sigean, Aude, Occitanie
-- /articles/evenements/chambly-kids-festival-2027-quatre-spectacles-pour-les-enfants-dates-et-ages/ | Chambly Kids Festival 2027: quatre spectacles pour les enfants, dates et âges | evenements | Chambly, Oise, Hauts-de-France
-- /articles/evenements/festival-tete-de-mioche-2027-a-l-horme-quels-spectacles-choisir-avec-les-enfants/ | Festival Tête de mioche 2027 à L'Horme: quels spectacles choisir avec les enfants ? | evenements | L'Horme, Loire, Auvergne-Rhône-Alpes
+- /articles/cuisine/ateliers-de-cuisine-pour-enfants-a-montpellier-ou-aller-selon-leur-age/ | Ateliers de cuisine pour enfants à Montpellier: où aller selon leur âge? | cuisine | Montpellier, Hérault, Occitanie
+- /articles/cuisine/ateliers-cuisine-et-patisserie-en-ardeche-avec-des-enfants-trois-adresses-selon-leur-age/ | Ateliers cuisine et pâtisserie en Ardèche avec des enfants: trois adresses selon leur âge | cuisine | Ardèche, Auvergne-Rhône-Alpes
+- /articles/bons-plans/musees-gratuits-autour-de-rouen-lesquels-choisir-avec-des-enfants/ | Musées gratuits autour de Rouen: lesquels choisir avec des enfants ? | bons-plans | Rouen, Seine-Maritime, Normandie
+- /articles/activites/port-aux-cerises-a-draveil-quelle-activite-choisir-selon-l-age-des-enfants/ | Port aux Cerises à Draveil: quelle activité choisir selon l'âge des enfants? | activites | Draveil, Essonne, Île-de-France
+- /articles/cuisine/ateliers-de-patisserie-parent-enfant-en-bretagne-quelle-formule-choisir/ | Ateliers de pâtisserie parent-enfant en Bretagne: quelle formule choisir? | cuisine | Bretagne
+- /articles/activites/ateliers-parfum-a-grasse-en-famille-lesquels-choisir-selon-l-age/ | Ateliers parfum à Grasse en famille: lesquels choisir selon l'âge ? | activites | Grasse, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/vie-pratique/littoral-des-alpes-maritimes-en-famille-se-deplacer-sans-voiture/ | Littoral des Alpes-Maritimes en famille: se déplacer sans voiture | vie-pratique | Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/ | Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux | activites | Nice, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/evenements/fete-du-citron-2027-a-menton-en-famille-que-voir-et-combien-prevoir/ | Fête du Citron 2027 à Menton en famille: que voir et combien prévoir ? | evenements | Menton, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/evenements/noel-2026-a-cannes-en-famille-marche-du-centre-ou-village-du-palm-beach/ | Noël 2026 à Cannes en famille: marché du centre et Palm Beach | evenements | Cannes, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/evenements/festival-international-des-jeux-de-cannes-2027-en-famille-quel-jour-et-quel-billet-choisir/ | Festival des Jeux de Cannes 2027 en famille: billets, âges et visite | evenements | Cannes, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/voyages/iles-de-lerins-en-famille-quelle-ile-choisir-et-comment-organiser-la-traversee/ | Îles de Lérins en famille: quelle île choisir et comment organiser la traversée ? | voyages | Cannes, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/evenements/festival-enfantillages-2026-a-valbonne-spectacles-gratuits-et-cinema-selon-l-age/ | Festival Enfantillages 2026 à Valbonne: spectacles et cinéma en famille | evenements | Valbonne, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/evenements/noel-a-nice-2026-en-famille-village-spectacles-gratuits-et-creche-que-choisir/ | Noël à Nice 2026 en famille: village, spectacles et crèche | evenements | Nice, Alpes-Maritimes, Provence-Alpes-Côte d'Azur
+- /articles/sorties/villa-ephrussi-de-rothschild-en-famille-que-voir-dans-la-villa-et-les-jardins/ | Villa Ephrussi de Rothschild en famille: que voir dans la villa et les jardins? | sorties | Saint-Jean-Cap-Ferrat, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
 - /articles/activites/abbaye-de-fontfroide-en-famille-une-chasse-au-tresor-au-coeur-du-moyen-age/ | Abbaye de Fontfroide en famille: une chasse au trésor au cœur du Moyen Âge | activites | Narbonne, Aude, Occitanie
 - /articles/activites/aquarium-marin-de-tregastel-en-famille-decouvrir-les-animaux-de-la-manche/ | Aquarium marin de Trégastel en famille: découvrir les animaux de la Manche | activites | Trégastel, Côtes-d'Armor, Bretagne
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
-- /articles/voyages/chateau-de-montsoreau-en-famille-entre-loire-et-art-contemporain/ | Château de Montsoreau en famille: entre Loire et art contemporain | voyages | Montsoreau, Maine-et-Loire, Pays de la Loire
-- /articles/sorties/le-musee-d-art-et-d-archeologie-d-aurillac-en-famille-parapluies-et-tresors-du-cantal/ | Le musée d’art et d’archéologie d’Aurillac en famille: parapluies et trésors du Cantal | sorties | Aurillac, Cantal, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/arriver-a-ajaccio-en-famille-sans-voiture-navette-taxi-et-bagages/ | Arriver à Ajaccio en famille sans voiture: navette, taxi et bagages | vie-pratique | Ajaccio, Corse-du-Sud, Corse
-- /articles/sorties/chateau-et-remparts-de-carcassonne-en-famille-preparer-la-visite-en-hiver/ | Château et remparts de Carcassonne en famille: préparer la visite en hiver | sorties | Carcassonne, Aude, Occitanie
 - /articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/ | Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature | activites | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
-- /articles/maison/composter-en-ariege-quelles-solutions-avec-ou-sans-jardin/ | Composter en Ariège: quelles solutions avec ou sans jardin ? | maison | Ariège, Occitanie
 - /articles/activites/futuroscope-en-famille-choisir-les-attractions-selon-la-taille-et-les-envies/ | Futuroscope en famille: choisir les attractions selon la taille et les envies | activites | Chasseneuil-du-Poitou, Vienne, Nouvelle-Aquitaine
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ? | parentalite | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/activites/petits-architectes-a-la-villa-savoye-de-poissy-une-visite-en-famille/ | Petits architectes à la villa Savoye de Poissy: une visite en famille | activites | Poissy, Yvelines, Île-de-France
-- /articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/ | Maison pour les parents à Mulhouse: des ateliers pour mieux vivre le quotidien familial | parentalite | Mulhouse, Haut-Rhin, Grand Est
-- /articles/sorties/romorantin-en-famille-deux-musees-entre-nature-de-sologne-et-voitures-matra/ | Romorantin en famille: deux musées entre nature de Sologne et voitures Matra | sorties | Romorantin-Lanthenay, Loir-et-Cher, Centre-Val de Loire
-- /articles/voyages/ilet-chancel-en-famille-kayak-iguanes-et-vestiges/ | Îlet Chancel en famille: kayak, iguanes et vestiges | voyages | Le Robert, Martinique, Martinique
-- /articles/sorties/hell-bourg-en-famille-decouvrir-les-cases-creoles-avec-un-guide/ | Hell-Bourg en famille: découvrir les cases créoles avec un guide | sorties | Salazie, La Réunion, La Réunion
-- /articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/ | Montluçon sans voiture: bus Maelis et transport à la demande en famille | vie-pratique | Montluçon, Allier, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/ | Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances | vie-pratique | Vannes, Morbihan, Bretagne
-- /articles/vie-pratique/gare-de-perpignan-en-famille-correspondances-bagages-et-trajets-tardifs/ | Gare de Perpignan en famille: correspondances, bagages et trajets tardifs | vie-pratique | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | Luminiscence à Lille en famille: préparer sa soirée à la Treille | evenements | Lille, Nord, Hauts-de-France
-- /articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/ | Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille? | vie-pratique | Pas-de-Calais, Hauts-de-France
-- /articles/voyages/iles-du-salut-depuis-kourou-visiter-l-ile-royale-en-famille/ | Îles du Salut depuis Kourou: visiter l'île Royale en famille | voyages | Guyane, Guyane
-- /articles/voyages/domaine-de-dienne-en-famille-quel-hebergement-insolite-choisir/ | Domaine de Dienné en famille: quel hébergement insolite choisir? | voyages | Dienné, Vienne, Nouvelle-Aquitaine
-- /articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/ | Repair Cafés en Touraine: où faire réparer ses objets en famille ? | maison | Indre-et-Loire, Centre-Val de Loire
-- /articles/sorties/aux-saintes-decouvrir-la-voile-en-famille-a-bord-de-saga/ | Aux Saintes, découvrir la voile en famille à bord de Saga | sorties | Terre-de-Haut, Guadeloupe, Guadeloupe
-- /articles/maison/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin/ | Composter au Havre Seine Métropole: les solutions avec ou sans jardin | maison | Seine-Maritime, Normandie
-- /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
 
 ### Historique Radar lié
 
-- refresh | /articles/bons-plans/mini-world-lyon-en-famille-tarifs-duree-et-conseils-pour-la-visite/ | 2026-11-02T16:35:39.647Z
-- refresh | /articles/bons-plans/mini-world-lyon-en-famille-tarifs-duree-et-conseils-pour-la-visite/ | 2026-11-18T11:35:44.875Z
-- opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
-- opportunity | /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | 2026-11-01T01:35:08.448Z
-- opportunity | /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | 2026-11-03T09:41:24.597Z
-- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
-- opportunity | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-10-30T21:26:32.584Z
-- refresh | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-11-23T07:35:53.457Z
-- opportunity | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-10-30T18:26:56.039Z
-- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-11-17T09:28:43.094Z
-- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-12-02T12:28:07.855Z
-- opportunity | /articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/ | 2026-10-24T15:27:41.430Z
-- refresh | /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | 2026-11-29T22:27:58.478Z
-- opportunity | /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | 2026-10-24T03:31:56.628Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
-- opportunity | /articles/evenements/noel-des-alpes-2026-a-annecy-en-famille-marche-patinoire-ou-illuminations/ | 2026-10-29T05:28:53.475Z
-- opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
-- opportunity | /articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/ | 2026-10-26T15:30:14.299Z
-- refresh | /articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/ | 2026-11-14T08:33:55.465Z
-- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
-- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-10-02T18:25:59.965Z
-- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-11-21T13:54:20.292Z
-- refresh | /articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/ | 2026-11-09T17:37:32.610Z
-- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
-- opportunity | /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | 2026-10-11T11:27:54.175Z
+- opportunity | /articles/evenements/festival-enfantillages-2026-a-valbonne-spectacles-gratuits-et-cinema-selon-l-age/ | 2026-10-26T03:35:31.605Z
+- refresh | /articles/evenements/festival-enfantillages-2026-a-valbonne-spectacles-gratuits-et-cinema-selon-l-age/ | 2026-11-23T16:28:22.944Z
+- opportunity | /articles/evenements/festival-international-des-jeux-de-cannes-2027-en-famille-quel-jour-et-quel-billet-choisir/ | 2026-10-28T09:26:08.391Z
+- opportunity | /articles/evenements/noel-2026-a-cannes-en-famille-marche-du-centre-ou-village-du-palm-beach/ | 2026-10-31T22:36:58.800Z
+- refresh | /articles/evenements/noel-2026-a-cannes-en-famille-marche-du-centre-ou-village-du-palm-beach/ | 2026-11-17T13:33:26.086Z
+- opportunity | /articles/evenements/noel-a-nice-2026-en-famille-village-spectacles-gratuits-et-creche-que-choisir/ | 2026-10-25T04:31:33.540Z
+- refresh | /articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/ | 2026-11-27T09:00:22.858Z
 - opportunity | /articles/sorties/toussaint-2026-au-louvre-lens-quelle-activite-choisir-selon-l-age/ | 2026-10-07T19:13:00.627Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-06T21:35:30.246Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-20261203-1306-titre-de-travail-trouver-un-mode-de-garde-en-guadeloupe-comment-les-re
-- HEAD: publication: phase 1 titre-de-travail-trouver-un-mode-de-garde-en-guadeloupe-comment-les-re
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
-## Sujet retenu
-**Titre de travail :** « Trouver un mode de garde en Guadeloupe : comment les relais petite enfance accompagnent les parents ».
-Les relais petite enfance (RPE) sont des services gratuits d'information et d'accompagnement des familles et des professionnels. L'angle est le parcours concret d'un parent qui cherche une solution de garde adaptée à ses horaires, son lieu de résidence et son budget, avec des contacts locaux.
-
-## Besoin du lecteur
-Comprendre la différence entre un relais, une crèche, un assistant maternel et un lieu d'accueil enfants-parents (LAEP) ; savoir à quel moment contacter un relais, quelles questions préparer, comment trouver un interlocuteur et quelles démarches envisager ensuite. Ne pas laisser croire qu'un RPE attribue automatiquement une place.
-
-## Valeur éditoriale
-Le guide CAF local 2026 fournit des contacts à Pointe-à-Pitre, Saint-Claude, au Gosier, à Gourbeyre, Morne-à-l'Eau, Grand-Bourg et Sainte-Anne notamment. Le schéma départemental 2026-2030 documente une couverture territoriale inégale et des divergences entre annuaires : ne pas présenter son inventaire 2025 comme exhaustif ou actuel. Vérifier les coordonnées retenues et inviter à confirmer les horaires et le périmètre d'accueil avant déplacement. Expliquer les services gratuits du RPE, la recherche d'un accueil individuel ou collectif, les informations sur les coûts et le statut de parent employeur, sans donner de conseil juridique personnalisé. Proposer une préparation concrète du premier contact (date souhaitée, horaires, secteur, besoins particuliers), puis les outils officiels pour poursuivre la recherche.
-Autres sujets étudiés : LAEP (intéressant mais moins directement orienté vers la recherche d'une garde), caravane de la parentalité au Gosier (dates retrouvées en juin et juillet 2026, déjà passées). Aucun doublon avec les sujets récents fournis, essentiellement touristiques ; l'article de Marie-Galante porte sur un patrimoine et non sur les services aux parents.
-
-## Affiliation
-Aucune offre pertinente identifiée. Recherche ciblée des services et ateliers de parentalité en Guadeloupe sur GetYourGuide, Tiqets, Klook et KKday : aucune prestation correspondant à l'accompagnement gratuit des RPE n'est ressortie. Les partenaires d'hébergement, de transport et de visites ne répondent pas au besoin de garde locale ; aucun lien commercial ni hébergement à ajouter.
-
-## Sources de départ
-- CAF, missions et gratuité des relais petite enfance : https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/relais-petite-enfance-rpe
-- CAF Guadeloupe et Saint-Martin, contacts utiles 2026, rubrique modes de garde : https://caf.fr/sites/default/files/medias/971/Supportsdecom-documents/Infos%20pratiques%20caf/2026_CONTACTS_UTILES.pdf#page=6
-- Département de la Guadeloupe, schéma départemental de l'enfance, des familles et de la jeunesse 2026-2030, diagnostic territorial des RPE : https://www.cg971.fr/wp-content/uploads/2026/06/20260529_PDF_Guadeloupe-CD-Schema-Complet-VSPQR_chartee_VF.pdf#page=176
-- CAF, distinction avec les LAEP : https://caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep
-- Portail officiel de recherche des modes d'accueil : https://monenfant.fr/que-recherchez-vous
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
