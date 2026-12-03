@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261203-2300-explorer-les-tunnels-de-lave-de-la-coulee-de-2004-a-sainte-rose-en-fam",
+  "lastProcessedCommit": "d6c7d015aa29b0b43f3c03610356f897a1e629ba"
 }
