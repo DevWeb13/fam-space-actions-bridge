@@ -525,3 +525,4 @@ automation/image-20261202-1416-83bc2f7-three-hero|e0eade39b526e5c13a238f46fa55fe
 automation/image-20261202-1416-83bc2f7-three-hero|f2141fd542d517bddc0884de07e27640f88de557
 automation/image-hero-20261203-e62fe4a-candidate-v1|9902463d3a5cfccf284c686947ba07f5fb3e71a1
 automation/image-hero-20261203-e62fe4a-candidate-v1|6cdbdc047cf0c136e8a7e8282cab6555f9a5c6e3
+automation/image-hero-20261203-a28aa0f-pilao-mucem-compost-1253|8670385826fa4f362d07eeb013666b88530db9e1
