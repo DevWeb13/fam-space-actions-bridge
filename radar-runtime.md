@@ -753,6 +753,11 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | Réserve Africaine de Sigean: combien de temps prévoir entre safari et visite à pied ? | sorties | Sigean, Aude, Occitanie
 - /articles/evenements/chambly-kids-festival-2027-quatre-spectacles-pour-les-enfants-dates-et-ages/ | Chambly Kids Festival 2027: quatre spectacles pour les enfants, dates et âges | evenements | Chambly, Oise, Hauts-de-France
 - /articles/evenements/festival-tete-de-mioche-2027-a-l-horme-quels-spectacles-choisir-avec-les-enfants/ | Festival Tête de mioche 2027 à L'Horme: quels spectacles choisir avec les enfants ? | evenements | L'Horme, Loire, Auvergne-Rhône-Alpes
+- /articles/vie-pratique/aller-a-la-neige-sans-voiture-depuis-nice-en-famille-les-bus-de-l-hiver-2026-2027/ | Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027 | vie-pratique | Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/voyages/saint-malo-avec-des-ados-le-jeu-de-piste-dans-le-sillage-du-corsaire/ | Saint-Malo avec des ados: le jeu de piste Dans le sillage du Corsaire | voyages | Saint-Malo, Ille-et-Vilaine, Bretagne
+- /articles/sorties/tunnels-de-lave-a-sainte-rose-quelle-exploration-choisir-avec-des-enfants/ | Tunnels de lave à Sainte-Rose: quelle exploration choisir avec des enfants ? | sorties | Sainte-Rose, La Réunion, La Réunion
+- /articles/bons-plans/dans-le-cher-voyager-en-famille-moins-cher-avec-remi-billets-pass-et-reductions/ | Dans le Cher, voyager en famille moins cher avec Rémi: billets, pass et réductions | bons-plans | Cher, Centre-Val de Loire
+- /articles/voyages/le-hameau-duboeuf-en-famille-collections-cinemas-et-spectacle-de-la-gare/ | Le Hameau Dubœuf en famille: collections, cinémas et spectacle de la Gare | voyages | Romanèche-Thorins, Saône-et-Loire, Bourgogne-Franche-Comté
 - /articles/sorties/la-ferme-aux-crocodiles-en-famille-une-sortie-d-hiver-a-pierrelatte/ | La Ferme aux Crocodiles en famille: une sortie d’hiver à Pierrelatte | sorties | Pierrelatte, Drôme, Auvergne-Rhône-Alpes
 - /articles/parentalite/mode-de-garde-en-guadeloupe-comment-les-relais-petite-enfance-aident-les-parents/ | Mode de garde en Guadeloupe: comment les relais petite enfance aident les parents | parentalite | Guadeloupe, Guadeloupe
 - /articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/ | Pilao mahorais au poulet: une recette familiale de riz aux épices | cuisine | Mayotte, Mayotte
@@ -776,21 +781,15 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/voyages/ilet-chancel-en-famille-kayak-iguanes-et-vestiges/ | Îlet Chancel en famille: kayak, iguanes et vestiges | voyages | Le Robert, Martinique, Martinique
 - /articles/sorties/hell-bourg-en-famille-decouvrir-les-cases-creoles-avec-un-guide/ | Hell-Bourg en famille: découvrir les cases créoles avec un guide | sorties | Salazie, La Réunion, La Réunion
 - /articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/ | Montluçon sans voiture: bus Maelis et transport à la demande en famille | vie-pratique | Montluçon, Allier, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/ | Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances | vie-pratique | Vannes, Morbihan, Bretagne
-- /articles/vie-pratique/gare-de-perpignan-en-famille-correspondances-bagages-et-trajets-tardifs/ | Gare de Perpignan en famille: correspondances, bagages et trajets tardifs | vie-pratique | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | Luminiscence à Lille en famille: préparer sa soirée à la Treille | evenements | Lille, Nord, Hauts-de-France
-- /articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/ | Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille? | vie-pratique | Pas-de-Calais, Hauts-de-France
-- /articles/voyages/iles-du-salut-depuis-kourou-visiter-l-ile-royale-en-famille/ | Îles du Salut depuis Kourou: visiter l'île Royale en famille | voyages | Guyane, Guyane
 
 ### Historique Radar lié
 
-- opportunity | /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | 2026-10-19T06:36:34.978Z
-- refresh | /articles/bons-plans/mini-world-lyon-en-famille-tarifs-duree-et-conseils-pour-la-visite/ | 2026-11-02T16:35:39.647Z
 - refresh | /articles/bons-plans/mini-world-lyon-en-famille-tarifs-duree-et-conseils-pour-la-visite/ | 2026-11-18T11:35:44.875Z
 - opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
 - opportunity | /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | 2026-11-03T09:41:24.597Z
 - opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
 - refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
+- refresh | /articles/evenements/noel-2026-au-puy-du-fou-en-famille-spectacles-et-visite-en-hiver/ | 2026-12-04T17:28:57.489Z
 - opportunity | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-10-30T21:26:32.584Z
 - refresh | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-11-23T07:35:53.457Z
 - opportunity | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-10-30T18:26:56.039Z
@@ -800,6 +799,7 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - refresh | /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | 2026-11-29T22:27:58.478Z
 - refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
 - opportunity | /articles/evenements/noel-des-alpes-2026-a-annecy-en-famille-marche-patinoire-ou-illuminations/ | 2026-10-29T05:28:53.475Z
+- refresh | /articles/evenements/noel-des-alpes-2026-a-annecy-en-famille-marche-patinoire-ou-illuminations/ | 2026-12-04T13:35:57.705Z
 - opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
 - opportunity | /articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/ | 2026-10-26T15:30:14.299Z
 - refresh | /articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/ | 2026-11-14T08:33:55.465Z
@@ -816,6 +816,94 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
 
 ## Travaux éditoriaux en cours
+
+### Publication en cours
+
+- Branche: automation/publication-20261204-1901-titre-de-travail-musee-grevin-a-paris-en-famille-des-heros-de-dessins-
+- HEAD: publication: phase 2 20261204-1901-titre-de-travail-musee-grevin-a-paris-en-famille-des-heros-de-dessins-
+
+---
+category: "sorties"
+title: "Musée Grévin à Paris en famille: que voir et quel billet choisir?"
+subtitle: "Des personnages de dessins animés aux scènes historiques, une visite pour plusieurs générations"
+summary: "Découvrez les univers du musée Grévin avec vos enfants, les tarifs familiaux et les différences entre les billets classiques et l'offre One Piece."
+keywords:
+  - "musée Grévin en famille"
+  - "musée Grévin enfants"
+  - "tarif famille musée Grévin Paris"
+location:
+  city: "Paris"
+  department: "Paris"
+  region: "Île-de-France"
+sources:
+  - title: "Musée Grévin - Visiter avec des enfants"
+    url: "https://www.grevin-paris.com/vous-venez-avec-des-enfants"
+  - title: "Musée Grévin - Héros de fiction"
+    url: "https://www.grevin-paris.com/heros-de-fiction"
+  - title: "Musée Grévin - Tarifs en caisse"
+    url: "https://www.grevin-paris.com/tarifs-caisse"
+  - title: "Musée Grévin - Offres et conditions"
+    url: "https://www.grevin-paris.com/nos-offres"
+  - title: "Musée Grévin - Questions fréquentes"
+    url: "https://www.grevin-paris.com/faq"
+  - title: "Musée Grévin - Préparer sa visite"
+    url: "https://www.grevin-paris.com/preparez-votre-visite"
+---
+
+Sur les Grands Boulevards, dans le 9e arrondissement de Paris, le musée Grévin rassemble des personnages de cire grandeur nature dans des décors consacrés au cinéma, au sport, aux dessins animés et à l'histoire. L'intérêt pour une famille est de pouvoir partager une même sortie avec des enfants qui n'ont pas forcément les mêmes passions. On vient autant pour reconnaître ses héros que pour prendre des photos et découvrir des personnages inconnus.
+
+## Quels univers découvrir selon l'âge des enfants?
+
+Pour les plus jeunes, les personnages familiers constituent un bon point de départ. Le musée présente notamment la Pat' Patrouille, le Petit Prince et Miraculous dans son [parcours destiné aux familles](https://www.grevin-paris.com/vous-venez-avec-des-enfants). Les enfants peuvent s'amuser à reconnaître les personnages avant que les adultes ne leur donnent leur nom.
+
+Avec des enfants plus grands, les univers du manga, du football et de la musique prennent davantage de place dans la visite. Chacun peut choisir les personnalités avec lesquelles il aimerait poser. Les parents peuvent aussi retrouver Astérix et Obélix ou Maestro, le personnage d'Il était une fois... La Vie. Ce dernier accompagne une présentation des coulisses de la fabrication des statues, décrite dans la [galerie des héros de fiction](https://www.grevin-paris.com/heros-de-fiction).
+
+Les collections évoluent: si votre enfant souhaite absolument voir un personnage précis, vérifiez sa présence auprès du musée avant de réserver.
+
+## Des scènes historiques à explorer ensemble
+
+Grévin ne se limite pas aux célébrités contemporaines. Le parcours historique évoque notamment la préhistoire, la Gaule, la cour de Louis XIV et la Libération de Paris. Ces décors peuvent donner un visage à des personnages rencontrés dans les livres scolaires.
+
+Avec un enfant qui commence à apprendre l'histoire, proposez-lui de repérer une époque qu'il connaît et d'expliquer ce qu'il en sait. Certaines scènes historiques peuvent impressionner les plus sensibles: inutile de s'y attarder si elles les mettent mal à l'aise.
+
+## Combien coûte une visite au musée Grévin en famille?
+
+Voici les [tarifs affichés en caisse](https://www.grevin-paris.com/tarifs-caisse) au 4 décembre 2026:
+
+- Adultes à partir de 19 ans: 28 €.
+- Enfants et adolescents de 5 à 18 ans: 19,80 €.
+- Moins de 5 ans: entrée gratuite.
+- Offre famille pour quatre visiteurs, dont au moins deux enfants: 79 €. Les enfants supplémentaires bénéficient d'un tarif de 15,80 €.
+
+Pour deux adultes et deux enfants de 5 ans ou plus, le forfait famille permet d'économiser 16,60 € par rapport aux entrées individuelles. En revanche, si l'un des deux enfants a moins de 5 ans, les billets séparés reviennent à 75,80 € au plein tarif: ne choisissez pas automatiquement le forfait.
+
+Les familles nombreuses peuvent également bénéficier de tarifs réduits sur justificatif, directement en caisse. Comparez les possibilités selon la composition de votre famille.
+
+## Billet daté, mercredi ou pass annuel: les autres possibilités
+
+Le billet classique non daté permet de choisir ultérieurement son jour de visite, dans les 365 jours suivant l'achat. Le billet daté peut être moins cher, mais ne permet pas de changer de date ou d'obtenir un remboursement. Son prix varie selon la fréquentation attendue. Les prix minimaux mis en avant par le musée correspondent à des tarifs observés antérieurement en 2026, pas à une garantie pour votre date.
+
+Si vous habitez en région parisienne, deux autres formules méritent votre attention:
+
+- L'offre Kids Days propose une entrée enfant à 10 € associée à un billet adulte daté, certains mercredis hors vacances scolaires de toutes les zones et jours fériés. Il faut réserver en ligne au moins trois jours avant.
+- Le pass annuel individuel coûte 49 € pour un adulte et 35 € pour un enfant. Il permet de revenir pendant un an et peut être intéressant dès deux visites au plein tarif.
+
+Les conditions détaillées et les restrictions figurent dans les [offres du musée](https://www.grevin-paris.com/nos-offres).
+
+## One Piece: attention à la différence entre visite et carte collector
+
+Si votre adolescent collectionne les cartes One Piece, ne confondez pas l'entrée classique et l'offre spéciale. Au 4 décembre 2026, le musée affiche un billet One Piece à 28 € par adulte et 19,80 € par enfant payant. Il comprend la visite complète et une carte promotionnelle Luffy Grévin pour chaque détenteur présent âgé d'au moins 5 ans.
+
+Cette formule est limitée en nombre de places, nominative et liée à un créneau précis. Il faut se présenter dans les 30 minutes suivant l'heure choisie. Les billets classiques et le pass annuel ne donnent pas droit à cette carte. Vérifiez que l'offre est toujours proposée avant de promettre ce souvenir à votre enfant.
+
+## Préparer la sortie sans courir
+
+Comptez environ une heure et demie dans le musée, davantage si vous prenez votre temps devant les décors. Le circuit se parcourt dans un seul sens. Comme le musée n'autorise ni repas à l'intérieur ni retour après une sortie, mieux vaut prévoir la pause déjeuner avant ou après la visite.
+
+Les photos sont autorisées, mais les statues ne doivent pas être touchées. Un vestiaire à 2 € accueille notamment les poussettes. Une table à langer est disponible dans les toilettes situées après l'espace The Voice. Le musée indique être accessible en fauteuil roulant; son registre d'accessibilité est disponible depuis la [foire aux questions](https://www.grevin-paris.com/faq).
+
+Le musée se trouve au **10 boulevard Montmartre, Paris 9e**, près de la station Grands Boulevards (métro 8 et 9). Pour limiter l'attente, privilégiez le début de journée et consultez les [horaires du jour](https://www.grevin-paris.com/preparez-votre-visite). Même avec un billet classique acheté à l'avance, une attente à l'extérieur reste possible. Prévoyez donc un peu de marge avant votre prochaine activité.
+
 
 ### Destination en cours
 
