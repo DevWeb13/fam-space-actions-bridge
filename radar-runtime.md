@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Noël des Alpes 2026 à Annecy en famille: marché, patinoire et illuminations"
-subtitle: Du 26 novembre au 3 janvier, les lieux à connaître et les informations pratiques à vérifier
-summary: "Marché de Noël gratuit au bord du lac, patinoire aux Jardins de l'Europe, Père Noël et illuminations: préparer Noël des Alpes 2026-2027 à Annecy avec des enfants."
+subtitle: Horaires de la patinoire, du Père Noël et des fêtes du 26 novembre au 3 janvier
+summary: "Noël des Alpes à Annecy: marché gratuit, horaires de la patinoire et du manège, rencontres avec le Père Noël, ouvertures des fêtes et illuminations en famille."
 category: evenements
 location:
   city: Annecy
@@ -97,7 +100,7 @@ affiliate:
   destination: Annecy
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/noel-des-alpes-2026-a-annecy-en-famille-marche-patinoire-ou-illuminations/index.md
   targetSha: 6cb02e88b45c492baf6594db45a83404a2fa3580
@@ -125,35 +128,82 @@ radar:
       - Père Noël Annecy ancienne Grenette
 ---
 
-## Mission retenue
-Actualiser « Noël des Alpes 2026 à Annecy en famille », marché de Noël, patinoire et illuminations du 26 novembre 2026 au 3 janvier 2027, avec les horaires officiels publiés depuis sa rédaction.
+À Annecy, **Noël des Alpes se déroule du 26 novembre 2026 au 3 janvier 2027 inclus**. Le marché de Noël s'installe près du lac, la patinoire aux Jardins de l'Europe et le Père Noël place de l'Ancienne Grenette. Trois bâtiments du centre historique doivent également s'illuminer. Voici comment organiser la visite avec les enfants selon les horaires publiés pour cette édition.
 
-## Pourquoi cette mission
-Les deux articles à chute rapide (ULM Saint-Florent et ateliers parfum Grasse) ont été actualisés le 3 décembre, Mini World Lyon a déjà reçu deux refreshs et plusieurs autres candidats de la shortlist ont été actualisés récemment. Pour Annecy, la baisse GSC reste un signal « needs_query_check », sans preuve d'un recul de classement. En revanche, la lacune éditoriale est réelle et vérifiée : l'article dit encore que les horaires de la patinoire et du Père Noël ne sont pas connus, alors que l'office de tourisme les a publiés pour 2026-2027. La sortie est en cours, et une erreur d'horaire peut provoquer un déplacement inutile avec les enfants.
+## Le marché de Noël: une balade gratuite au bord du lac
 
-## Décision du lecteur
-Identifier ce qui se visite gratuitement, décider s'il vaut mieux venir pour rencontrer le Père Noël, patiner ou voir les lumières, et organiser la visite selon les jours et horaires spécifiques, notamment à Noël et au Nouvel An.
+Les chalets sont annoncés sur les **quais de Vicenza, de Bayreuth et Napoléon III, jusqu'aux Jardins de l'Europe**. L'accès au marché est gratuit; prévoyez un budget pour les achats, la restauration et les attractions dont le prix n'est pas confirmé.
 
-## Faits à traiter
-- Préserver les dates générales **26 novembre 2026–3 janvier 2027**, l'implantation des chalets entre les quais de Vicenza, Bayreuth, Napoléon III et les Jardins de l'Europe, et la gratuité d'accès au marché.
-- **Patinoire et manège sapin** selon l'office de tourisme, informations mises à jour par la Ville : **du dimanche au mercredi 11 h–21 h**, **du jeudi au samedi 11 h–22 h** ; exceptions **24 décembre 11 h–20 h**, **25 décembre 15 h–22 h**, **31 décembre 11 h–20 h**, **1er janvier 15 h–22 h**. Ne pas traiter l'accès libre à la zone festive comme une gratuité du patinage : **prix 2026, location des patins, aides et conditions d'âge non confirmés sur la source officielle consultée** ; inviter à les vérifier auprès de l'exploitant.
-- **Père Noël place de l'Ancienne Grenette** : **mercredi 14 h–19 h**, **samedi 14 h–19 h 30**, **dimanche 14 h–19 h**, selon la fiche officielle. Vérifier les dates de fin et éventuelles séances spéciales avant de promettre une rencontre le 24 ou le 25 décembre.
-- **Zone festive des Jardins de l'Europe** : programme quotidien gratuit publié par la Ville (DJ, soirée givrée lundi 18 h–21 h, après-ski mercredi 18 h–21 h, Christmas Party jeudi 18 h–22 h, etc.), avec horaires spécifiques annoncés pour certains jours. Ne pas confondre animations de soirée et plage d'ouverture de la patinoire. Indiquer aux familles de jeunes enfants que les animations sonores et tardives ne remplacent pas une promenade plus calme.
-- **Illuminations du Conservatoire, de la porte Sainte-Claire et de Notre-Dame-de-Liesse** : fiche récente de l'office de tourisme **27 novembre–3 janvier, 17 h–minuit, dates à confirmer**, coupure du son à **21 h 30**. Distinguer dates à confirmer de plages validées, sans inventer de garanties.
-- Conserver les conseils existants pour le trajet depuis la gare, les pavés/poussette, les besoins bébé, l'hébergement Booking.com et les images avec leurs crédits.
+C'est une sortie facile à adapter à la fatigue des plus petits: la promenade peut être écourtée sans avoir réservé une activité. En revanche, les horaires précis des différents secteurs, notamment les **24, 25 et 31 décembre ainsi que le 1er janvier**, ne sont pas encore détaillés sur la fiche 2026 de l'office de tourisme. Consultez le [programme de Noël des Alpes](https://www.lac-annecy.com/fete-et-manifestation/noel-des-alpes-annecy/) avant de partir: les horaires de la patinoire ci-dessous ne s'appliquent pas nécessairement aux chalets.
 
-## Sources de départ
-- Office de tourisme du lac d'Annecy, fiche 2026 mise à jour par la Ville, horaires patinoire/Père Noël : https://www.lac-annecy.com/fete-et-manifestation/noel-des-alpes-annecy/
-- Ville d'Annecy, programme et horaires de la zone festive : https://www.annecy.fr/annuaires/agendas/detail/noel-des-alpes-zone-festive
-- Office de tourisme, illuminations des bâtiments historiques 2026-2027 : https://www.lac-annecy.com/fete-et-manifestation/noel-des-alpes-illuminations-des-batiments-historiques-annecy/
-- Hébergement familial conservé, Booking.com : https://www.booking.com/hotel/fr/apartment-6-people-in-the-heart-of-annecy.fr.html
+## La patinoire: aux Jardins de l'Europe
 
-## Affiliation
-Conserver le conseil d'hébergement familial déjà présent pour les familles qui prolongent le séjour, en rappelant le deuxième étage sans ascenseur et la nécessité de vérifier les disponibilités. Le marché et les animations libres ne justifient pas de lien d'achat ; aucune offre vérifiée de patinoire sur les partenaires billets disponibles.
+<!-- article-image-body:01 -->
 
-## Continuations internes
-- Préserver le lien vers le guide Fam Space des bus d'Annecy pour les titres et les P+R, sans recopier ses tarifs.
-- Ne pas créer de nouvel article concurrent sur Noël des Alpes ou sur la même patinoire : enrichir le guide existant.
+![Panorama des Jardins de l'Europe à Annecy en été, hors installation de patinoire](/images/articles/2026/10/noel-des-alpes-2026-a-annecy-en-famille-marche-patinoire-ou-illuminations-body-01.webp)
+
+*Photo: [Tiia Monto](https://commons.wikimedia.org/wiki/File:Annecy_-_Jardins_de_l%27Europe.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Aux Jardins de l'Europe, la patinoire et le manège sapin suivent les horaires annoncés par la Ville via l'office de tourisme:
+
+- Du dimanche au mercredi: **11 h à 21 h**.
+- Du jeudi au samedi: **11 h à 22 h**.
+- Les 24 et 31 décembre: **11 h à 20 h**.
+- Les 25 décembre et 1er janvier: **15 h à 22 h**.
+
+La zone festive accueille aussi des animations. Pour une première sortie avec de jeunes enfants, privilégiez la journée si vous souhaitez éviter l'ambiance sonore des soirées.
+
+**Tarif d'entrée, location des patins, âge minimal et aides aux débutants** ne sont pas détaillés dans la fiche officielle consultée le 4 décembre. Demandez ces renseignements à l'exploitant avant de prévoir une séance. L'accès libre au marché ne garantit pas la gratuité de la patinoire: ne reprenez pas les tarifs d'une autre année pour calculer votre budget.
+
+## Le Père Noël: place de l'Ancienne Grenette
+
+Le **Père Noël** est annoncé place de l'Ancienne Grenette, dans la vieille ville. Les rencontres sont annoncées le **mercredi et le dimanche de 14 h à 19 h**, ainsi que le **samedi de 14 h à 19 h 30**. La fiche ne précise pas la dernière date de présence ni de séance spéciale le 24 ou le 25 décembre: vérifiez avant de vous déplacer spécialement.
+
+Des spectacles, concerts, ateliers et déambulations complètent les festivités. Pour associer rencontre et illuminations, un mercredi ou un week-end en fin d'après-midi permet de viser les deux activités, sous réserve de confirmation du programme.
+
+## Les illuminations: trois lieux du centre historique
+
+<!-- article-image-body:03 -->
+
+![Façade de l'église Notre-Dame-de-Liesse à Annecy, hors illuminations de Noël](/images/articles/2026/10/noel-des-alpes-2026-a-annecy-en-famille-marche-patinoire-ou-illuminations-body-03.webp)
+
+*Photo: [Nukri Komin](https://commons.wikimedia.org/wiki/File:%C3%89glise_Notre-Dame-de-Liesse_d%27Annecy.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+<!-- article-image-body:02 -->
+
+![Porte Sainte-Claire et son horloge dans la vieille ville d'Annecy, hors illuminations](/images/articles/2026/10/noel-des-alpes-2026-a-annecy-en-famille-marche-patinoire-ou-illuminations-body-02.webp)
+
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Porte_Ste_Claire_Annecy_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Trois installations sont annoncées au **Conservatoire**, à la **tour de l'horloge de la porte Sainte-Claire** et à l'**église Notre-Dame-de-Liesse**. Leur accès est libre.
+
+La [fiche des illuminations](https://www.lac-annecy.com/fete-et-manifestation/noel-des-alpes-illuminations-des-batiments-historiques-annecy/) annonce désormais du **27 novembre au 3 janvier, de 17 h à minuit**, mais indique toujours que les dates restent à confirmer. Ces créneaux restent donc provisoires: ils ne garantissent pas que les trois sites fonctionneront chaque soir. Avec de jeunes enfants, vous pouvez limiter la promenade à un ou deux bâtiments plutôt que de prévoir toute la boucle.
+
+## Accès, poussette et besoins des bébés
+
+<!-- article-image-body:04 -->
+
+![Bâtiment voyageurs de la gare ferroviaire d'Annecy photographié en 2020](/images/articles/2026/10/noel-des-alpes-2026-a-annecy-en-famille-marche-patinoire-ou-illuminations-body-04.webp)
+
+*Photo: [Remontees](https://commons.wikimedia.org/wiki/File:Bv-gare-annecy.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:04 -->
+
+Depuis la **gare d'Annecy**, le centre-ville se rejoint à pied avant de poursuivre vers les quais et les Jardins de l'Europe. Certaines rues de la vieille ville sont pavées: une poussette maniable ou un porte-bébé peut faciliter le trajet. Prévoyez des vêtements chauds pour une visite au bord du lac.
+
+Pour choisir les titres de transport et les parkings relais, consultez notre guide [Bus à Annecy avec des enfants: quel ticket choisir et comment éviter les galères](/articles/vie-pratique/bus-a-annecy-avec-des-enfants-quel-ticket-choisir-et-comment-eviter-les-galeres/). L'Espace Sibra, au **21 rue de la Gare**, se situe près des gares routière et SNCF.
+
+Les informations disponibles pour 2026 ne précisent pas les **tables à langer, toilettes adaptées, espaces pour nourrir un bébé ni les possibilités de réchauffer un repas** sur le marché. Ne comptez pas sur ces équipements sans confirmation; pour une pause au chaud, vérifiez les services du café ou restaurant choisi.
+
+## Dormir à Annecy pour prolonger la sortie
+
+Pour un week-end en famille, [Le Pâquier - MyCosyApart sur Booking.com](https://www.booking.com/hotel/fr/apartment-6-people-in-the-heart-of-annecy.fr.html) est un appartement de **trois chambres avec cuisine équipée**, dans la vieille ville, près du lac. Un **lit bébé gratuit peut être demandé**, sous réserve de disponibilité. Point important avec une poussette et des bagages: le logement se trouve au **deuxième étage sans ascenseur**. Vérifiez la capacité adaptée à votre famille, les tarifs et les conditions de réservation pour vos dates.
 
 ## Article source exact à préserver et améliorer
 
