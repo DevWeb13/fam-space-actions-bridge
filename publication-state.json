@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261204-1103-ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromois",
+  "lastProcessedCommit": "16e93f3882551e200f09f6fd08d033806970235e"
 }
