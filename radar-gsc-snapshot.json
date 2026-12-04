@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T10:45:23.799Z",
+  "generatedAt": "2026-12-04T07:47:24.250Z",
   "dataThrough": "2026-12-01",
   "from": "2026-11-04",
   "refresh": [
@@ -14,7 +14,7 @@
         "department": "Haute-Corse",
         "region": "Corse"
       },
-      "ageDays": 10,
+      "ageDays": 11,
       "rapidDrop": true,
       "peakStart": "2026-11-25",
       "peakEnd": "2026-11-27",
@@ -46,7 +46,7 @@
         "department": "Alpes-Maritimes",
         "region": "Provence-Alpes-Côte d’Azur"
       },
-      "ageDays": 13,
+      "ageDays": 14,
       "rapidDrop": true,
       "peakStart": "2026-11-22",
       "peakEnd": "2026-11-24",
@@ -74,7 +74,7 @@
         "department": "Rhône",
         "region": "Auvergne-Rhône-Alpes"
       },
-      "ageDays": 69,
+      "ageDays": 70,
       "rapidDrop": false,
       "peakStart": "2026-11-07",
       "peakEnd": "2026-11-13",
@@ -106,7 +106,7 @@
         "department": "Dordogne",
         "region": "Nouvelle-Aquitaine"
       },
-      "ageDays": 24,
+      "ageDays": 25,
       "rapidDrop": false,
       "peakStart": "2026-11-10",
       "peakEnd": "2026-11-16",
@@ -138,7 +138,7 @@
         "department": "Paris",
         "region": "Île-de-France"
       },
-      "ageDays": 37,
+      "ageDays": 38,
       "rapidDrop": false,
       "peakStart": "2026-11-18",
       "peakEnd": "2026-11-24",
@@ -170,7 +170,7 @@
         "department": "Seine-et-Marne",
         "region": "Île-de-France"
       },
-      "ageDays": 44,
+      "ageDays": 45,
       "rapidDrop": false,
       "peakStart": "2026-11-17",
       "peakEnd": "2026-11-23",
@@ -200,7 +200,7 @@
         "department": "Moselle",
         "region": "Grand Est"
       },
-      "ageDays": 32,
+      "ageDays": 33,
       "rapidDrop": false,
       "peakStart": "2026-11-14",
       "peakEnd": "2026-11-20",
@@ -231,7 +231,7 @@
         "department": "Seine-et-Marne",
         "region": "Île-de-France"
       },
-      "ageDays": 38,
+      "ageDays": 39,
       "rapidDrop": false,
       "peakStart": "2026-11-18",
       "peakEnd": "2026-11-24",
@@ -261,7 +261,7 @@
         "department": "Eure-et-Loir",
         "region": "Centre-Val de Loire"
       },
-      "ageDays": 24,
+      "ageDays": 25,
       "rapidDrop": false,
       "peakStart": "2026-11-18",
       "peakEnd": "2026-11-24",
@@ -291,7 +291,7 @@
         "department": "Vendée",
         "region": "Pays de la Loire"
       },
-      "ageDays": 19,
+      "ageDays": 20,
       "rapidDrop": false,
       "peakStart": "2026-11-16",
       "peakEnd": "2026-11-22",
@@ -321,7 +321,7 @@
         "department": "Haute-Savoie",
         "region": "Auvergne-Rhône-Alpes"
       },
-      "ageDays": 35,
+      "ageDays": 36,
       "rapidDrop": false,
       "peakStart": "2026-11-18",
       "peakEnd": "2026-11-24",
@@ -352,7 +352,7 @@
         "department": "Paris",
         "region": "Île-de-France"
       },
-      "ageDays": 38,
+      "ageDays": 39,
       "rapidDrop": false,
       "peakStart": "2026-11-08",
       "peakEnd": "2026-11-14",
@@ -383,7 +383,7 @@
         "department": "Puy-de-Dôme",
         "region": "Auvergne-Rhône-Alpes"
       },
-      "ageDays": 35,
+      "ageDays": 36,
       "rapidDrop": false,
       "peakStart": "2026-11-18",
       "peakEnd": "2026-11-24",
@@ -414,7 +414,7 @@
         "department": "Calvados",
         "region": "Normandie"
       },
-      "ageDays": 84,
+      "ageDays": 85,
       "rapidDrop": false,
       "peakStart": "2026-11-15",
       "peakEnd": "2026-11-21",
@@ -443,7 +443,7 @@
         "department": "Gironde",
         "region": "Nouvelle-Aquitaine"
       },
-      "ageDays": 67,
+      "ageDays": 68,
       "rapidDrop": false,
       "peakStart": "2026-11-14",
       "peakEnd": "2026-11-20",
@@ -557,7 +557,7 @@
   ],
   "excluded": {
     "expired": 211,
-    "cooling": 65
+    "cooling": 62
   },
   "warnings": [
     "Diagnostics par requêtes : 5/5.",
