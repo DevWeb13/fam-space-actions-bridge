@@ -3685,6 +3685,28 @@
       "feedImageUrl": "https://www.fam-space.fr/images/articles/2026/12/chateau-et-remparts-de-carcassonne-en-famille-preparer-la-visite-en-hiver.webp",
       "feedPubDate": "Wed, 02 Dec 2026 13:20:21 GMT",
       "source": "pinterest-v2"
+    },
+    "aquarium-marin-de-tregastel-en-famille-decouvrir-les-animaux-de-la-manche": {
+      "id": "1314472035081859_122134852257477492",
+      "at": "2026-12-04T08:57:32.392Z",
+      "productionSha": "09d969dd6e67a629b4e46ad7eedcac810b7b972a",
+      "mode": "hero",
+      "kind": "feed",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Aquarium_of_Tr%C3%A9gastel.jpg/1920px-Aquarium_of_Tr%C3%A9gastel.jpg",
+      "feedImageUrl": "https://www.fam-space.fr/images/articles/2026/12/aquarium-marin-de-tregastel-en-famille-decouvrir-les-animaux-de-la-manche.webp",
+      "feedPubDate": "Thu, 03 Dec 2026 06:33:56 GMT",
+      "source": "pinterest-v2"
+    },
+    "chateau-de-montsoreau-en-famille-entre-loire-et-art-contemporain": {
+      "id": "1314472035081859_122134852317477492",
+      "at": "2026-12-04T08:57:36.655Z",
+      "productionSha": "09d969dd6e67a629b4e46ad7eedcac810b7b972a",
+      "mode": "hero",
+      "kind": "feed",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/CastleMontsoreau.jpg/1920px-CastleMontsoreau.jpg",
+      "feedImageUrl": "https://www.fam-space.fr/images/articles/2026/12/chateau-de-montsoreau-en-famille-entre-loire-et-art-contemporain.webp",
+      "feedPubDate": "Thu, 03 Dec 2026 06:33:57 GMT",
+      "source": "pinterest-v2"
     }
   }
 }
