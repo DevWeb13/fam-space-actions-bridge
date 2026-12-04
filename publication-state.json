@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261204-2302-titre-de-travail-garder-sa-maison-fraiche-en-martinique-ventilation-om",
+  "lastProcessedCommit": "89f63403e175b3b810be26bed83625cd29f77984"
 }
