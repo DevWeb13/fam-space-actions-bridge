@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261204-1901-titre-de-travail-musee-grevin-a-paris-en-famille-des-heros-de-dessins-",
+  "lastProcessedCommit": "bf483a663265148a1d9bb5ee804787c7fc9d7ed6"
 }
