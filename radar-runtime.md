@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Féeries de Noël 2026 à Paris: billets, patinoire et parcours en famille"
-subtitle: "Au parc André-Citroën: deux activités à réserver séparément, tarifs 2026 et conseils avec enfants"
-summary: "Du 4 décembre 2026 au 2 janvier 2027, les Féeries de Noël proposent un parcours lumineux au parc André-Citroën. Billets désormais en vente, prix, horaires et patinoire Patins en Folie dès le 21 novembre: comment choisir et organiser sa sortie."
+subtitle: "Féeries et Patins en Folie: jours d'ouverture distincts, vrais tarifs, billets et accès avec des enfants"
+summary: "Au parc André-Citroën à Paris, les Féeries de Noël 2026-2027 et Patins en Folie ont deux calendriers et deux billets. Dates fermées, horaires de vacances, packs famille, patins et accès: choisir sa sortie sans surprise."
 category: evenements
 location:
   city: Paris
@@ -71,14 +74,18 @@ image:
   src: /images/articles/2026/10/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille.webp
   alt: Vue du parc André-Citroën à Paris en journée, hors parcours lumineux de Noël
 sources:
-  - title: "Féeries de Noël: informations officielles, accès et FAQ"
+  - title: "Féeries de Noël: site officiel actualisé, calendrier, FAQ et accès"
+    url: https://feeriedenoelparis.fr/
+  - title: "Féeries de Noël: site historique de l'organisateur et détails du spectacle"
     url: https://leparcenchante.fr/
-  - title: "Féeries de Noël: billets et tarifs 2026-2027 sur Fever"
+  - title: "Féeries de Noël: dates et billets sur Fever"
     url: https://feverup.com/m/814646
-  - title: "Patins en Folie: horaires, tarifs et conditions 2026"
+  - title: "Patins en Folie: horaires datés, règles et tarifs indicatifs"
     url: https://patinsenfolie.com/
-  - title: "Patins en Folie saison 3: billetterie Fever"
+  - title: "Patins en Folie: billets, conditions et tarifs du créneau sur Fever"
     url: https://feverup.com/m/825958
+  - title: Billet combiné Féeries de Noël et Patins en Folie sur Fever
+    url: https://feverup.com/m/830075?c=bundle1
 eventEndsAt: 2027-01-02
 topic:
   key: evenements|paris|les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille|2026
@@ -99,7 +106,7 @@ affiliate:
   destination: Paris
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille/index.md
   targetSha: 8d37873e090800ff440e20f53fe4e527fd74148f
@@ -128,36 +135,72 @@ radar:
       - jardin des plantes illuminations 2027
 ---
 
-## Mission retenue
-Actualiser le guide « Féeries de Noël 2026 à Paris » au parc André-Citroën, parcours lumineux du 4 décembre 2026 au 2 janvier 2027, et sa comparaison avec la patinoire distincte « Patins en Folie ».
+<!-- article-image-credit -->
+*Photo: [Guilhem Vellut from Paris, France](https://commons.wikimedia.org/wiki/File:Parc_Andr%C3%A9_Citro%C3%ABn_@_Paris_(28133119066).jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Les deux articles à chute rapide (ULM Saint-Florent et ateliers parfum Grasse) ont déjà été actualisés sur master le 3 décembre. Mini World Lyon a déjà eu deux refreshs et la Fête de la Truffe de Sarlat vient aussi d'être revue. Pour les Féeries, le snapshot GSC signale une baisse d'impressions (149 puis 101) sans démontrer de recul de classement : le signal reste « uncertain ». La lacune éditoriale indépendante est vérifiée : **le guide donne encore les horaires généraux de la patinoire antérieurs au 4 décembre**, alors que l'exploitant publie des plages spécifiques du 4 au 18 décembre et pendant les vacances. **Le parcours lumineux ferme les 24, 25 et 31 décembre, mais la patinoire reste ouverte**, un choix crucial pour éviter un déplacement inutile. Les Féeries commencent aujourd'hui, 4 décembre.
+Au parc André-Citroën, dans le 15e arrondissement de Paris, deux activités d'hiver cohabitent: **les Féeries de Noël**, promenade-spectacle lumineuse annoncée du **4 décembre 2026 au 2 janvier 2027**, et **Patins en Folie**, patinoire extérieure ouverte depuis le **21 novembre 2026** et programmée jusqu'au **3 janvier 2027**. Vous pouvez choisir l'une, l'autre ou les deux, mais **le billet des Féeries ne comprend pas la patinoire**: prévoyez un billet distinct ou une formule combinée.
 
-## Décision du lecteur
-Savoir quelle activité est accessible le jour choisi, comparer billet daté, liberté, pack famille/groupe ou combiné sans payer inutilement, et prévoir les horaires, l'équipement et l'accès correspondant à chaque expérience.
+**Attention aux fêtes**: les Féeries ferment les **24, 25 et 31 décembre**, tandis que Patins en Folie annonce une ouverture à horaires réduits ces trois jours. Vérifiez donc la disponibilité de chaque expérience avant d'organiser votre soirée. La [billetterie Fever des Féeries](https://feverup.com/m/814646) affiche un premier créneau le 4 décembre, bien que l'une des pages de l'organisateur mentionne le 3 décembre: fiez-vous à la date effectivement vendue et confirmée sur votre billet.
 
-## Faits à traiter
-- Distinguer strictement les calendriers : **Féeries du 4 décembre au 2 janvier**, 18 h–22 h selon l'organisateur, fermées les lundis et mardis hors vacances et les **24, 25, 31 décembre**. **Patinoire du 4 au 18 décembre** : mardi-vendredi 12 h–22 h, samedi-dimanche 10 h–22 h, lundi fermé. **Du 19 décembre au 3 janvier** : tous les jours 10 h–22 h, sauf **24 et 25 décembre 10 h–19 h** et **31 décembre 10 h–20 h**. Les deux activités ont leurs propres billets, horaires et points d'entrée.
-- La fiche Fever des Féeries confirme les billets plein, réduit, liberté et pack d'au moins quatre personnes ; comparer le vrai total pour la famille, mentionner la gratuité des moins de 3 ans avec justificatif. L'organisateur explique qu'un retard sur un billet daté peut être accepté **à une autre heure le même jour** et qu'un billet liberté garantit l'accès à une date/heure choisies ; vérifier la cohérence avec les conditions affichées lors de l'achat de l'édition Noël (certaines FAQ portent encore les anciens noms « Parc Enchanté / Parc de l'Étrange »). Ne pas annoncer une gratuité ni des remises non garanties. Le combiné avec patinoire existe sur Fever mais l'accès à la glace n'est pas compris dans le seul billet des Féeries.
-- Préserver les repères utiles déjà présents : durée environ une heure, parcours extérieur, bruit et effets pyrotechniques, créneaux feux d'artifice de 19 h 30/21 h susceptibles de changer, poussettes/PMR avec limites, pas de consigne, météo, réservation distincte pour patiner, gants obligatoires et location de patins comprise, tarifs par âge et selon l'heure, transport et **entrées différentes**.
-- Décrire explicitement le cas d'une famille qui vient le **24, 25 ou 31 décembre** : patinoire possible suivant le créneau, mais **pas de Féeries**, même si l'on souhaite acheter un billet combiné. Ne pas confondre 2 janvier, dernière date des Féeries, et 3 janvier, période de patinoire.
-- Conserver l'hôtel familial Adagio Paris Centre Tour Eiffel, sans promettre de disponibilité, et le lien interne vers l'Odyssée Lumineuse au Parc floral.
+## Féeries de Noël: que découvre-t-on avec les enfants ?
 
-## Sources de départ
-- Exploitant des Féeries, horaires, accès et conditions : https://leparcenchante.fr/
-- Exploitant de Patins en Folie, nouveaux horaires datés et conditions : https://patinsenfolie.com/
-- Billetterie Féeries (Fever) : https://feverup.com/m/814646
-- Billetterie Patins en Folie (Fever) : https://feverup.com/m/825958
-- Hébergement familial existant : https://www.booking.com/hotel/fr/pierre-vacacnces-city-paris-tour-eiffel.fr.html
+Le spectacle raconte un voyage fantastique vers le Pôle Nord, avec illuminations, acteurs costumés, créatures lumineuses, projections et effets sonores. La [présentation récente de l'organisateur](https://feeriedenoelparis.fr/) et la billetterie évoquent **1,5 km et 14 univers**, tandis que l'ancien site indique 1,3 km et que le site de la patinoire parle de 16 tableaux. Pour les familles, retenez surtout **environ une heure de marche**, à prolonger si vous vous arrêtez devant les scènes et au Village des Souhaits.
 
-## Affiliation
-Aucune offre du même spectacle identifiée sur les plateformes partenaires de visites consultées : ne pas substituer une autre activité à la réservation principale. Garder l'offre Booking.com existante à proximité raisonnable pour un séjour en famille. Les billetteries Fever servent à vérifier la disponibilité et les tarifs de l'expérience, sans les décrire comme des partenaires affiliés.
+Tous les âges sont admis. Le parcours est annoncé **accessible aux poussettes et fauteuils roulants**, mais le relief comporte des pentes et passages qui peuvent poser problème. Avec un tout-petit, prévoyez des chaussures adaptées, une poussette maniable et du temps. C'est une activité en plein air: le sol peut être boueux, les températures basses et les effets pyrotechniques ou sonores surprenants pour un enfant sensible au bruit.
 
-## Continuations internes
-- Préserver le lien vers le guide Fam Space des transports à Paris pour les titres de transport, sans redévelopper les forfaits.
-- Préserver le lien vers l'Odyssée Lumineuse au Parc floral comme autre parcours lumineux, sans confondre ses dates et sa billetterie.
-- Garder un seul article pour les Féeries et la patinoire au parc André-Citroën : corriger l'information actuelle plutôt que créer un doublon.
+L'ancienne FAQ annonce des feux d'artifice vers **19 h 30 et 21 h**, sans garantie que ces horaires ou effets soient maintenus chaque soir: la météo peut les modifier. Ne construisez donc pas toute la sortie autour d'un horaire de final non confirmé.
+## Féeries de Noël: quels jours et quels billets choisir ?
+
+L'[organisateur](https://feeriedenoelparis.fr/) annonce une ouverture **de 18 h à 22 h** jusqu'au **2 janvier 2027**, sauf les lundis et mardis hors vacances scolaires et les **24, 25 et 31 décembre**. Une autre page mentionne un début au 3 décembre, mais Fever propose les séances à partir du **4 décembre**. La dernière admission intervient au plus tard trente minutes après le dernier créneau commercialisé; pour ne pas manquer les scènes, arrivez à l'heure indiquée sur votre réservation.
+
+Sur la [billetterie Fever des Féeries](https://feverup.com/m/814646), pour une séance consultée le 4 décembre, les montants affichés sont:
+- **22,90 €** le billet plein tarif et **17,90 €** le billet réduit, notamment pour les étudiants, moins de 26 ans, personnes en situation de handicap et accompagnateurs;
+- **26,90 €** le plein tarif « liberté » et **21,90 €** le réduit liberté;
+- **17,90 € par personne** en pack groupe à partir de **quatre billets**, ou **21,90 € par personne** pour le pack groupe liberté.
+
+Ces prix sont des exemples de séance, **pas des tarifs garantis pour toutes les dates**. Pour quatre personnes au tarif groupe cité, prévoyez **71,60 €** pour le seul parcours lumineux, hors éventuels frais; comparez à la réservation individuelle si plusieurs membres de la famille bénéficient d'une réduction. **Les enfants de moins de 3 ans entrent gratuitement**, avec justificatif demandé à l'entrée.
+
+**Billet daté ou liberté?** Le billet daté fixe le jour et un créneau, non modifiables selon les conditions habituelles. La FAQ de l'organisateur prévoit toutefois qu'un retard d'horaire **le même jour** reste possible: le créneau donne un accès prioritaire dans la demi-heure suivante, sans transformer le billet en entrée valable n'importe quel jour. Le billet **liberté** permet de choisir son jour et son heure d'entrée sans réservation préalable et l'organisateur indique en garantir l'accès même si les créneaux ordinaires sont complets. Il est donc surtout utile si vous voulez garder cette flexibilité; ne le payez pas plus cher uniquement par crainte d'arriver quelques minutes après votre créneau daté. Contrôlez les conditions exactes au paiement.
+## Patins en Folie: horaires, âge et prix
+
+Sur **600 m² de vraie glace**, les séances durent environ **45 à 60 minutes**. La patinoire a ouvert le 21 novembre et son [calendrier officiel](https://patinsenfolie.com/) distingue trois périodes:
+
+- **Du 4 au 18 décembre**: mardi à vendredi **12 h-22 h**, samedi et dimanche **10 h-22 h**, **fermée le lundi**.
+- **Du 19 décembre au 3 janvier**: **10 h-22 h tous les jours**, sauf les **24 et 25 décembre (10 h-19 h)** et le **31 décembre (10 h-20 h)**.
+- Pour chaque jour, seuls les **créneaux réellement proposés** sur Fever permettent de réserver; la plage générale n'assure pas une place.
+
+La FAQ de l'organisateur indique une grille de référence **avant 16 h 30** à **10 €** pour les enfants de moins de 8 ans, **12 €** pour les juniors et **13 €** pour les adultes, puis **12 €, 13 € et 17 €** à partir de 16 h 30. Toutefois, la [billetterie Fever de Patins en Folie](https://feverup.com/m/825958) propose aussi, pour une séance consultée, **9 € enfant jusqu'à 8 ans**, **11 € junior de 9 à 17 ans**, **12 € adulte**, **37 € le pack famille de quatre personnes (deux adultes maximum)** et **7 € par enfant ou junior ajouté au pack**. Les deux grilles ne concordent pas entièrement, notamment sur l'âge de 8 ans et la dénomination « pack famille »: **le prix et la catégorie à retenir sont ceux du créneau réellement sélectionné dans la billetterie**, avant de payer. Ne supposez ni cumul automatique des réductions ni gratuité d'un enfant sans catégorie de billet correspondante.
+
+La **location des patins est comprise**. Jusqu'à la pointure 28, des **patinettes fixées aux chaussures** sont prévues; de la pointure 28 à 47, des patins classiques sont disponibles. Vous pouvez apporter les vôtres. **Les gants sont obligatoires**, vendus à l'accueil si besoin. Une zone aide les jeunes débutants à découvrir la glisse, mais **la patinoire n'est pas surveillée** et les enfants restent sous la responsabilité de l'accompagnant. L'organisateur impose la présence des parents pour les **moins de 14 ans en journée** et les **moins de 16 ans lors des nocturnes à partir de 17 h**.
+
+**Accessibilité**: la FAQ de l'exploitant indique que la **patinoire elle-même n'est pas accessible aux personnes à mobilité réduite**, tandis que la fiche Fever décrit le **lieu** comme accessible. Cette distinction compte: demandez confirmation à l'organisateur avant d'acheter si l'accès à la glace est nécessaire. Aucun vestiaire ni consigne pour valises n'est annoncé, hormis le dépôt des chaussures et patins.
+
+## Faire les deux activités sans réserver deux fois
+
+L'[offre combinée Patins en Folie + Féeries de Noël sur Fever](https://feverup.com/m/830075?c=bundle1) existe et annonce une réduction par rapport à certains billets séparés. **Vérifiez les deux dates, les deux horaires et le prix final du panier** avant de choisir: le billet d'une seule activité ne donne jamais automatiquement accès à l'autre.
+
+Avec des enfants, une séance de patinoire en journée suivie d'une pause, puis du premier parcours lumineux en soirée peut être plus reposante. Les **24, 25 et 31 décembre**, seule la patinoire est annoncée ouverte: **n'achetez pas un combiné en imaginant voir les Féeries ces jours-là**. Le **3 janvier**, après la fin des Féeries du 2, la patinoire figure encore au programme.
+## Entrées, transports et services sur place
+
+<!-- article-image-body:01 -->
+
+![Panneau indiquant le parc André-Citroën à la station Balard du métro parisien](/images/articles/2026/10/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille-body-01.webp)
+
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Panneau_Parc_Andr%C3%A9_Citro%C3%ABn_Station_Balard_M%C3%A9tro_Paris_-_Paris_XV_(FR75)_-_2026-02-06_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Pour **les Féeries de Noël**, l'entrée est à la grille **rue Balard / rue de la Montagne de l'Espérou**, près du **56 rue Balard**; la sortie est rue de la Montagne de la Fage. Pour **Patins en Folie**, l'entrée de journée se fait au **2 rue Cauchy**. **Après 17 h 30, les informations publiques divergent**: la billetterie Fever et une section du site de la patinoire indiquent une entrée **en face du 56 rue Balard**, mais sa FAQ mentionne **en face du 13 rue de la Montagne de la Fage**. Vérifiez l'indication de votre billet et, en cas de doute, contactez l'organisateur avant le trajet. Ne supposez pas que les deux activités utilisent la même entrée.
+
+En transports en commun, l'organisateur indique le **métro 8 (Balard)**, le **métro 10 (Javel-André Citroën)**, le **RER C (Javel)** et le **tram T3a (Pont du Garigliano)**. Il n'y a pas de parking réservé aux Féeries; le stationnement alentour est limité. Notre [guide des transports parisiens avec des enfants](/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/) permet de comparer les titres selon le reste de votre séjour.
+
+Des **chalets gourmands** proposent boissons chaudes et restauration, sans garantie de carte ni de prix à chaque séance. Ni les Féeries ni la patinoire n'annoncent de consigne pour les bagages: évitez les valises. Les animaux ne sont pas admis aux expériences. La pluie n'entraîne pas automatiquement une annulation des Féeries, mais des vents violents ou un orage peuvent provoquer une fermeture de sécurité: consultez les annonces officielles le jour même. Les conditions de remboursement et de report sont restrictives; vérifiez-les avant de valider des billets non remboursables.
+## Prolonger la sortie à Paris
+
+Pour les familles en séjour, l'[Aparthotel Adagio Paris Centre Tour Eiffel sur Booking.com](https://www.booking.com/hotel/fr/pierre-vacacnces-city-paris-tour-eiffel.fr.html) propose notamment des appartements d'une chambre avec canapé-lit, dont certaines catégories peuvent accueillir quatre personnes. Vérifiez les couchages, la capacité selon l'âge des enfants, le trajet jusqu'au parc et le prix total: aucune disponibilité n'est garantie pour votre date.
+
+Pour une autre promenade lumineuse, l'[Odyssée Lumineuse au Parc Floral](/articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/) possède son propre programme et sa propre billetterie à Vincennes.
 
 ## Article source exact à préserver et améliorer
 
