@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -48,13 +58,6 @@ Pour une sortie, une activité, une visite, un événement, un voyage ou une des
 Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -106,7 +109,7 @@ affiliate:
   destination: Les Epesses
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/noel-2026-au-puy-du-fou-en-famille-spectacles-et-visite-en-hiver/index.md
   targetSha: 179dfc3bd0b089cd86c5b9bd0029b531e849753d
@@ -133,32 +136,86 @@ radar:
       - spectacles de Noël en Vendée
 ---
 
-## Mission retenue
-Actualiser l'article existant sur Noël 2026 au Puy du Fou (19 décembre 2026 au 3 janvier 2027, hors 25 décembre), sans créer un autre sujet.
+<!-- article-image-credit -->
+*Photo: [GoginkLobabi](https://commons.wikimedia.org/wiki/File:Les_%C3%89pesses_-_ch%C3%A2teau_du_Puy-du-Fou.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Les deux articles à chute rapide (ULM Saint-Florent et ateliers parfum Grasse) ont été actualisés les 3 décembre; Sarlat et Féeries de Noël Paris l'ont été le 4. SnowWorld reprend déjà les informations envisagées. Sur Puy du Fou, le recul d'impressions reste de cause inconnue, mais la présentation du 31 décembre est réellement trop incertaine pour une famille qui achète ses billets.
+Aux Epesses, en Vendée, le Puy du Fou propose des spectacles et des villages reconstitués inspirés de différentes époques. Pour Noël 2026, les illuminations, les chants et une nouvelle création autour de la Nativité donnent une autre couleur à la visite. En famille, cette édition hivernale invite à retrouver quelques grands spectacles, puis à découvrir les villages quand les lumières s’allument.
 
-## Décision du lecteur
-Savoir si son jour de visite donne accès au spectacle de Noël recherché, quelle heure de fin d'après-midi viser et ce qu'un réveillon distinct impose de réserver.
+## Les dates à retenir avant de réserver
 
-## Faits à traiter
-- Confirmer auprès du Puy du Fou l'exception du 31 décembre pour « Le Mystère de Noël » avant de transformer l'avertissement vague de l'article en information explicite. L'office de tourisme du Pays de Pouzauges signale un programme spécial le 31; des sources spécialisées indiquent que ce spectacle n'y est pas joué. Ne pas promettre une représentation ce jour-là.
-- Vendée Bocage annonce le spectacle à partir de 17 h 30, avec potentiellement plusieurs représentations: conserver l'instruction de consulter le programme du jour et préciser que l'horaire exact n'est pas garanti.
-- Pour qui envisage la Saint-Sylvestre, distinguer la visite ordinaire du dîner spécial sur réservation (soirée annoncée à partir de 20 h 30, tarif et modalités à recontrôler). Ne pas laisser croire que ces prestations sont incluses dans l'entrée.
-- Préserver les dates, les conseils sur la sensibilité des enfants, les tarifs datés et conditions de réservation, les spectacles absents, le maillage, l'image et ses crédits, les liens commerciaux pertinents. Ne pas extrapoler les tarifs Noël 2027 aux 1er-3 janvier 2027.
+La saison de Noël est annoncée **du 19 décembre 2026 au 3 janvier 2027, sauf le 25 décembre**, de 10 h à 20 h. Vendée Bocage signale aussi une préouverture le vendredi 18 décembre, de 17 h à 21 h 30. Pour cette soirée plus courte, vérifiez le contenu du programme et les conditions du billet proposé.
 
-## Sources de départ
-- Vendée Bocage, Noël 2026 et réveillon: https://www.vendeebocage.fr/puy-du-fou/noel-au-puy-du-fou/
-- Office de tourisme du Pays de Pouzauges, exception du 31 décembre: https://www.tourisme-paysdepouzauges.fr/noel-au-puy-du-fou/
-- Présentation du spectacle par le parc (vérifier le calendrier): https://www.puydufou.com/france/fr/le-mystere-de-noel
+**Le 31 décembre, distinguez la visite du parc et le réveillon.** Au 4 décembre, Vendée Bocage annonce que le dîner de la Saint-Sylvestre à la Table des Ambassadeurs, prévu à partir de 20 h 30, est complet. Cette prestation est distincte du billet d’entrée. D’autres restaurants de la Cité Nocturne annoncent une ouverture pour le dîner, sans garantie de places. Le calendrier détaillé du Mystère de Noël pour le 31 décembre n’a pas pu être confirmé: si ce spectacle motive votre déplacement, privilégiez une autre date après vérification du programme.
 
-## Affiliation
-Le billet 1 jour Tiqets et la chambre familiale Omnubo sur Booking.com figurent déjà dans l'article. Revérifier leur disponibilité et leurs conditions pour les dates de Noël; ne pas en ajouter artificiellement.
+## Les spectacles et les animations de Noël
 
-## Continuations internes
-- Laisser au guide Puy du Fou en famille déjà lié les choix généraux de séjour et de budget hors Noël.
-- Conserver une distinction nette entre la visite de Noël et les prestations du réveillon pour éviter une fausse promesse de billet.
+Dans le Stadium Gallo-Romain, **Le Mystère de Noël** remplace Le Signe du Triomphe. Cette création de 30 minutes met en scène l’histoire de la Nativité, la naissance de Jésus, avec acteurs, danseurs, cavaliers, musique et effets spéciaux. Le récit chrétien constitue donc le sujet du spectacle. Selon [Vendée Bocage](https://www.vendeebocage.fr/puy-du-fou/noel-au-puy-du-fou/), les représentations commencent à partir de **17 h 30**, avec plusieurs séances possibles selon la journée. Le spectacle et les illuminations sont inclus dans le billet d’entrée lorsqu’ils sont programmés.
+
+**Les Noces de Feu**, autour du lac, figurent également au calendrier hivernal du guide officiel du parc, y compris le 31 décembre; vérifiez toutefois le programme actualisé de votre date. Ce rendez-vous associe musique, effets d’eau, feu et lumière.
+
+Entre deux représentations, les villages décorés et les chants permettent de profiter de l’ambiance sans rejoindre une nouvelle tribune. À Chasseloup, **Le Noël du Carillon** propose notamment de reprendre des airs traditionnels avec les chanteurs.
+
+Deux spectacles habituels sont absents de cette saison: **Le Bal des Oiseaux Fantômes** et **Le Signe du Triomphe**. La Cinéscénie, la grande fresque nocturne devant le château, relève du calendrier estival et ne fait pas partie de Noël.
+
+Pour découvrir le parc à une autre période, retrouvez notre [guide du Puy du Fou en famille](/articles/voyages/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/).
+
+## Choisir selon la sensibilité des enfants
+
+<!-- article-image-body:02 -->
+
+![Bâtiment accueillant le spectacle Mousquetaire de Richelieu au Puy du Fou, photographié en 2012](/images/articles/2026/11/noel-2026-au-puy-du-fou-en-famille-spectacles-et-visite-en-hiver-body-02.webp)
+
+<!-- /article-image-body:02 -->
+
+<!-- article-image-body:01 -->
+
+![Scène du spectacle Les Vikings au Puy du Fou, photographiée en septembre 2014 hors saison de Noël](/images/articles/2026/11/noel-2026-au-puy-du-fou-en-famille-spectacles-et-visite-en-hiver-body-01.webp)
+
+*Photo: [Jacques Le Letty](https://commons.wikimedia.org/wiki/File:Puydufou_vikings.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Les décorations de fête ne changent pas le contenu des spectacles habituels. **Les Vikings** comportent des affrontements, des flammes et des cascades. **Mousquetaire de Richelieu** mêle duels, danse et prouesses équestres.
+
+Pour varier les univers, **Le Mime et l’Étoile** transporte les visiteurs sur le tournage d’un film muet. **Le Dernier Panache** suit le destin de Charette, figure des guerres de Vendée. Ces deux spectacles, ainsi que Mousquetaire de Richelieu, se déroulent en intérieur, comme le rappelle Vendée Bocage dans ses conseils pour les jours de pluie.
+
+Être à l’abri ne garantit toutefois pas une histoire apaisante. Avec un enfant sensible aux combats, aux sons ou à l’obscurité, consultez les présentations ensemble avant de choisir vos priorités.
+
+## Une journée qui laisse de la place aux pauses
+
+Pour une première visite hivernale, **deux ou trois grands spectacles de journée, une promenade dans les villages et un rendez-vous nocturne** offrent une base de programme. C’est une proposition de rythme, à ajuster aux horaires et à l’énergie des enfants.
+
+Le guide officiel recommande de consulter le programme sur le site ou l’application du parc **la veille de la visite**. Gardez la fin d’après-midi libre pour rejoindre le Stadium Gallo-Romain avant la séance choisie, puis répartissez les autres spectacles en tenant compte des déplacements.
+
+Un déjeuner assis à l’abri peut servir de vraie coupure. Si vous recherchez du calme, choisissez un repas sans animation et vérifiez les restaurants ouverts à votre date. Un parcours immersif, même couvert, reste une visite à pied et ne remplace pas ce repos.
+
+Pour les attentes et les spectacles dehors, prévoyez des vêtements chauds en plusieurs couches, une protection contre la pluie et des chaussures imperméables. Une couverture peut compléter l’équipement d’un petit en poussette.
+
+Si vous souhaitez voyager sans votre poussette, le [service de location du Puy du Fou](https://w3.puydufou.com/faq-mon-compte/peut-on-louer-une-poussette-au-puy-du-fou-) annonce des modèles pour les **18 mois à 6 ans, jusqu’à 25 kg**. La réservation est recommandée, sous réserve de disponibilité. Pour un nourrisson, prévoyez votre propre équipement adapté.
+
+## Quel budget prévoir pour les entrées?
+
+L’office de tourisme du Pays des Herbiers publie les tarifs Noël 2026 suivants pour des billets datés réservés à l’avance:
+
+- **Un jour:** 42 € par adulte et 31 € par enfant.
+- **Deux jours:** 72 € par adulte et 52 € par enfant.
+
+Le tarif enfant concerne les **3 à 11 ans inclus**. L’entrée est gratuite avant 3 ans. Pour bénéficier de cette grille anticipée, la réservation doit être effectuée au moins 72 heures avant la visite, sous réserve de disponibilité.
+
+Pour deux adultes et deux enfants de 3 à 11 ans, cela représente **146 € pour une journée ou 248 € pour deux jours**, hors repas et hébergement. La deuxième journée ajoute donc 102 € de billets au budget familial.
+
+Vérifiez le montant correspondant à votre date avant paiement, particulièrement pour une visite début janvier. L’existence d’une grille intitulée « Noël 2027 » ne permet pas, à elle seule, de conclure qu’elle s’applique dès le 1er janvier 2027.
+
+Pour une seule journée, vous pouvez consulter le [billet 1 jour au Puy du Fou sur Tiqets](https://www.tiqets.com/fr/activites-attractions-les-epesses-c180481/billets-pour-puy-du-fou-billet-d-entree-p979891/). Vérifiez que votre date de Noël est proposée et comparez le montant total pour toute la famille. La fiche mentionne la saison de Noël, mais les créneaux disponibles et les conditions d’annulation doivent être contrôlés avant paiement: fixez votre journée et votre éventuelle nuit avant de réserver.
+
+## Une nuit pour profiter du soir sans prolonger la route
+
+Dormir à proximité peut être utile si vous souhaitez rester jusqu’aux spectacles nocturnes et que le trajet de retour est long. Cette nuit peut simplement faciliter la fin de journée, sans imposer un deuxième jour dans le parc.
+
+Deux jours permettent en revanche de répartir davantage les spectacles et d’adapter les visites à la météo. Si vous envisagez les hôtels du Puy du Fou, leur calendrier diffère de celui du parc: le guide officiel exclut les nuits des **24 et 25 décembre 2026 ainsi que du 3 janvier 2027**.
+
+À proximité, l’Hôtel Omnubo Collection propose des chambres familiales pour quatre personnes. Vous pouvez consulter les [chambres familiales de l’Omnubo sur Booking.com](https://www.booking.com/hotel/fr/omnubo.fr.html) en renseignant les dates et l’âge de chaque enfant. Comparez le prix avec ou sans petit-déjeuner et vérifiez les conditions d’annulation avant de coordonner la chambre avec vos billets.
 
 ## Article source exact à préserver et améliorer
 
