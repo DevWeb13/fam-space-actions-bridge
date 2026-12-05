@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Transaltitude hiver 2026-2027: partir à la neige en Isère sans voiture"
-subtitle: Cars depuis Grenoble ou Valence TGV, arrêts en station, tarifs familiaux et billets Skiligne
-summary: Comment rejoindre les stations de l'Isère en car avec des enfants, comparer les billets et organiser une journée ou un week-end sans voiture.
+subtitle: Cars depuis Grenoble ou Valence TGV, navettes gratuites, tarifs familiaux et billets Skiligne
+summary: Choisissez votre station de neige en Isère, comparez les billets Transaltitude et organisez vos correspondances en famille, notamment entre Villard-de-Lans et les pistes.
 slug: transaltitude-hiver-2026-2027-partir-a-la-neige-en-isere-sans-voiture
 status: published
 publishedAt: 2026-11-20T21:58:00+01:00
@@ -99,13 +102,15 @@ sources:
     url: https://www.transaltitude.fr/fr/handicap-et-accesibilite/
   - title: Transaltitude - Présentation des services et Skiligne
     url: https://www.transaltitude.fr/fr/
+  - title: Office de tourisme Villard-de-Lans - Navettes et cars Région
+    url: https://www.villarddelans-correnconenvercors.com/sejourner-pratique/pratique/se-deplacer-sur-place/
 affiliate:
   enabled: true
   type: travel
   destination: Isère
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(11)/transaltitude-hiver-2026-2027-partir-a-la-neige-en-isere-sans-voiture/index.md
   targetSha: f87c7a1f3422b9df88e7e5c2d4e4aa1acfb96874
@@ -131,30 +136,117 @@ radar:
       - neige grenoble 2026
 ---
 
-## Mission retenue
-Compléter le guide Transaltitude avec les horaires saisonniers et les solutions de dernier kilomètre.
+<!-- article-image-credit -->
+*Photo: [Remontees](https://commons.wikimedia.org/wiki/File:Le_col_de_Marcieu_en_hiver_avec_un_car_de_l%27ancienne_ligne_Transis%C3%A8re_6550_attendant_son_d%C3%A9part.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Après les refresh précédents du PAL et de Cherrueix, Transaltitude est un candidat prioritaire en baisse rapide (24 puis 4 impressions). Cause inconnue. Lacune indépendante: le guide ne donne ni les jours précis de circulation vers Côte 2000 ni la navette gratuite reliant effectivement le village au domaine.
+Envie de faire découvrir la neige aux enfants sans prendre la voiture ? **Transaltitude** relie Grenoble à plusieurs stations de l'Isère en car, pour une journée de ski, une promenade ou un séjour. Certaines destinations du Vercors sont aussi accessibles depuis **Valence TGV**. L'essentiel est de choisir un arrêt adapté à l'activité prévue, surtout avec de jeunes enfants et des bagages.
 
-## Décision du lecteur
-Choisir une journée neige ou un séjour compatible avec les cars et les correspondances locales.
+Pour l'hiver **2026-2027**, les réservations ont ouvert le **4 novembre 2026**. La [Région Auvergne-Rhône-Alpes](https://www.laregionvoustransporte.fr/actualites/isere/en-hiver-reservez-votre-trajet-vers-les-sommets-2/) annonce **12 stations desservies depuis Grenoble**, de fin novembre à fin avril selon les massifs. Les jours de circulation varient selon la destination.
 
-## Faits à traiter
-- Le PDF Vercors 2026-2027 annonce Grenoble–Côte 2000 du 19 décembre au 28 mars, samedis, dimanches et jours fériés, départ 8 h, arrivée 9 h 10, retour 17 h. Vérifier les conditions et dates avant réservation.
-- L'office de tourisme confirme les navettes gratuites hivernales village–Côte 2000–Glovettes et village–Bois Barbu, ainsi que les cars région T64 et T65 toute l'année. Expliquer leur intérêt pour les familles logées au village, sans garantir une correspondance non vérifiée.
-- Préserver les tarifs, arrêts, bagages, accessibilité, Skiligne, conseils météo, images et crédits existants. Vérifier les horaires spécifiques d'Autrans avant toute généralisation.
+## Trois destinations, trois façons de partir
 
-## Sources de départ
-- https://www.transaltitude.fr/wp-content/uploads/2026/11/VERC.pdf
-- https://www.transaltitude.fr/fr/station/villard-de-lans/
-- https://www.villarddelans-correnconenvercors.com/sejourner-pratique/pratique/se-deplacer-sur-place/
+<!-- article-image-body:03 -->
 
-## Affiliation
-Conserver les deux pistes existantes Booking.com et Abritel après contrôle de leurs fiches; disponibilité et caractéristiques non revérifiées pendant ce passage. Ne pas inventer de billetterie partenaire.
+![Gare de départ du télésiège du Lièvre Blanc à l'Alpe d'Huez sous la neige en avril 2026](/images/articles/2026/11/transaltitude-hiver-2026-2027-partir-a-la-neige-en-isere-sans-voiture-body-03.webp)
 
-## Continuations internes
-Le guide Chamrousse existant peut prendre le relais pour le choix du secteur de cette station, sans développer un second guide dans cet article.
+<!-- /article-image-body:03 -->
+
+<!-- article-image-body:02 -->
+
+![Vue du village d'Autrans et de son paysage enneigé depuis les tremplins de saut à ski](/images/articles/2026/11/transaltitude-hiver-2026-2027-partir-a-la-neige-en-isere-sans-voiture-body-02.webp)
+
+*Photo: [Honzach](https://commons.wikimedia.org/wiki/File:View_of_Autrans_from_the_ski_jumps.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+<!-- article-image-body:01 -->
+
+![Gare d'arrivée de la télécabine Côte 2000 à Villard-de-Lans, photographiée en été](/images/articles/2026/11/transaltitude-hiver-2026-2027-partir-a-la-neige-en-isere-sans-voiture-body-01.webp)
+
+*Photo: [Patafisik](https://commons.wikimedia.org/wiki/File:T%C3%A9l%C3%A9cabine_Cote_2000,_Villard-de-Lans.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+### Villard-de-Lans: village ou domaine skiable ?
+
+Dans le Vercors, Villard-de-Lans convient aussi bien à une découverte de la neige qu'à une sortie au ski. Mais les arrêts ne sont pas les mêmes selon le départ:
+
+- **Depuis Grenoble:** le car dessert **Côte 2000**, au pied du domaine skiable, et non le centre du village.
+- **Depuis Valence TGV:** les arrêts **Gare routière** et **Côte 2000** sont annoncés.
+
+Le trajet depuis Grenoble dure environ **1 heure**. Pour choisir une journée de sortie, consultez les horaires saisonniers accessibles depuis la [fiche Villard-de-Lans](https://www.transaltitude.fr/fr/station/villard-de-lans/): les cars Transaltitude ne circulent pas nécessairement tous les jours.
+
+L'[office de tourisme](https://www.villarddelans-correnconenvercors.com/sejourner-pratique/pratique/se-deplacer-sur-place/) annonce deux navettes gratuites en hiver: l'une relie le village à Côte 2000 et aux Glovettes pour le ski alpin, l'autre rejoint Bois Barbu pour le ski nordique. Les cars Région T64 et T65 relient également Grenoble au village toute l'année. La T64 dessert aussi Corrençon. Ces solutions permettent de choisir un logement au village ou de prévoir une sortie hors des jours de circulation de Transaltitude. Vérifiez les horaires de chaque ligne et la dernière correspondance du retour avant de partir.
+
+### Autrans: ski de fond, ski alpin ou village
+
+À Autrans, le bon arrêt dépend directement de l'activité. Depuis Grenoble, Transaltitude dessert le **Foyer de Ski de Fond** et la **station de ski alpin La Sure**. Depuis Valence TGV, il dessert **Autrans Le Village**.
+
+Le trajet indicatif depuis Grenoble est de **1 h 15**. Certaines circulations comportent une correspondance à **Lans-en-Vercors, Office de tourisme**. Autre détail utile: l'exploitant précise qu'il n'y a **pas de location de matériel de ski à La Sure**, mais au village. Anticipez donc votre équipement avant de monter. Les précisions figurent sur la [fiche Autrans](https://www.transaltitude.fr/fr/station/autrans/).
+
+### Alpe d'Huez: bien repérer son quartier
+
+À l'Alpe d'Huez, les arrêts annoncés comprennent **Paganon**, **Parking les Bergers**, **AgorAlp** et **L'Éclose**. Le trajet depuis Grenoble est estimé à **1 h 45**, parfois avec une correspondance à **Bourg-d'Oisans**.
+
+Pour éviter une longue traversée de la station avec les enfants, choisissez l'arrêt le plus proche de votre location de matériel, de votre activité ou de votre hébergement. Des **modifications de desserte sont signalées en mars 2027** à l'occasion de Tomorrowland Winter: consultez la [fiche Alpe d'Huez](https://www.transaltitude.fr/fr/station/lalpe-dhuez/) pour vos dates.
+
+D'autres destinations, dont Les 2 Alpes, Gresse-en-Vercors et Vaujany, figurent dans le [catalogue Transaltitude](https://www.transaltitude.fr/fr/). Toutes ne sont pas desservies chaque jour.
+
+## Combien coûte le trajet en famille ?
+
+Pour **Villard-de-Lans et Autrans au départ de Grenoble**, les tarifs web publiés pour 2026-2027 comprennent:
+
+- **31,50 €** l'aller-retour plein tarif;
+- **28 €** l'aller-retour réduit pour les moins de 26 ans et les plus de 70 ans;
+- **20 €** l'aller-retour « journée », à effectuer le même jour;
+- **114 €** l'aller-retour **TRIBU**, pour cinq personnes voyageant ensemble.
+
+Les abonnés cars Région disposent d'un autre tarif réduit, sous conditions. Les **moins de 3 ans voyagent gratuitement**, mais leur place doit être réservée.
+
+**Exemple:** pour deux adultes et deux enfants de 6 et 10 ans faisant l'aller-retour dans la journée depuis Grenoble, quatre billets « journée » reviennent à **80 €** au tarif web affiché. Pour cinq voyageurs, comparez le total des billets individuels au forfait TRIBU: ce dernier n'est pas toujours le moins cher.
+
+**Depuis Valence TGV**, les montants sont plus élevés pour ces deux destinations: **60 €** l'aller-retour plein tarif et **56 €** au tarif réduit sur le web. Aucune formule « journée » n'est affichée pour ce départ. Ces prix sont ceux des [fiches Villard-de-Lans](https://www.transaltitude.fr/fr/station/villard-de-lans/) et [Autrans](https://www.transaltitude.fr/fr/station/autrans/), pas ceux de toutes les stations.
+
+### Skiligne: le car et le forfait de ski ensemble
+
+**Skiligne** regroupe le transport aller-retour et un forfait de ski à la journée, alpin ou nordique selon le domaine. Les offres affichées commencent à **21 € pour Autrans** et **50 € pour l'Alpe d'Huez**. Le prix dépend de l'offre choisie et des conditions applicables.
+
+Cette formule peut être intéressante lorsque toute la famille skie. Pour une promenade, de la luge ou un parent non-skieur, comparez avec le billet de car seul. Retrouvez les [offres Skiligne](https://www.transaltitude.fr/fr/) avant de réserver.
+
+## Réservation: les vérifications utiles
+
+La [réservation en ligne](https://www.transaltitude.fr/fr/reserver-son-billet/) garantit une place dans le car choisi. Prévoyez un billet pour **chaque voyageur**, y compris les enfants de moins de 3 ans, et réservez bien le retour. Le billet peut être présenté sur téléphone ou imprimé.
+
+Avant de payer, contrôlez **la date, les horaires aller-retour, l'arrêt exact et les correspondances**. L'achat à bord dépend des conditions de vente et des places restantes: ne comptez pas dessus pour organiser un retour familial.
+
+Depuis **Valence TGV**, le départ des cars vers le Vercors se fait à la gare routière côté **parking Alpes / P1**. Prévoyez une marge après l'arrivée du train.
+
+## Skis, valises et poussette: que peut-on emporter ?
+
+Le [pack bagages inclus](https://www.transaltitude.fr/fr/bagages/) comprend:
+
+- Un sac ou une valise en soute de **20 kg maximum**, dont les trois dimensions additionnées ne dépassent pas **150 cm**.
+- Un bagage à main de **50 × 35 × 20 cm** maximum.
+- Une paire de chaussures de ski et une paire de skis ou un snowboard.
+
+Chaque bagage doit être étiqueté avec le nom et un numéro de contact. Les housses de ski à roulettes sont interdites. Un bagage supplémentaire réservé coûte **50 €**. Pour une **poussette ou une luge**, demandez confirmation à l'exploitant avant de réserver: leur acceptation ne doit pas être présumée.
+
+Pour un voyageur en fauteuil roulant, la [page accessibilité](https://www.transaltitude.fr/fr/handicap-et-accesibilite/) demande de sélectionner une **« Place UFR »** au moins **48 heures à l'avance**. Cette page comporte encore une référence à une ancienne saison: confirmez directement les modalités pour 2026-2027.
+
+## Journée neige ou week-end sans voiture ?
+
+Pour une première journée avec de jeunes enfants, choisissez un arrêt proche de l'activité et un retour compatible avec leur rythme. Vérifiez aussi l'enneigement et l'ouverture des pistes ou espaces de luge: la circulation du car ne garantit pas celle des activités.
+
+Pour un week-end dans le Vercors, les départs depuis Valence TGV peuvent être pratiques. Attention toutefois à la distance entre le dernier arrêt et le logement, surtout si vous transportez plusieurs sacs.
+
+### Deux logements à Villard-de-Lans
+
+Le [studio Villard je t'aime aux Chalets du Village](https://www.booking.com/hotel/fr/villard-je-t-aime-residence-les-chalets-du-village-2-studios-cabine.fr.html) est une autre piste: vérifiez la capacité et les équipements de la formule proposée avant de réserver. L'[appartement près du Luge Park](https://www.abritel.fr/location-vacances/p2465495), également prévu pour quatre personnes, dispose d'une chambre; les pistes de ski alpin sont à environ 3 km.
+
+Ces deux adresses sont au village. Repérez l'arrêt de navette le plus proche du logement et vérifiez les horaires du premier et du dernier trajet. L'annonce Abritel précise que les draps et serviettes ne sont pas fournis et qu'une caution de 400 € est demandée: tenez-en compte si vous voyagez en car. Tarifs et disponibilités des hébergements dépendent des dates.
+
+Pour confirmer un trajet, une correspondance ou un équipement particulier, Transaltitude indique le **04 8000 7000**, du lundi au samedi de **8 h à 19 h**.
 
 ## Article source exact à préserver et améliorer
 
