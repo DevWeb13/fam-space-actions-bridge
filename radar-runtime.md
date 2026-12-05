@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Le PAL 2027 en famille: une ou deux journées entre animaux et attractions ?"
-subtitle: Billets, calendrier 2027, tailles d'accès et hébergements dans l'Allier
-summary: Une ou deux journées au PAL en 2027 ? Vérifiez les jours d'ouverture avec attractions, distinguez l'offre Été indien aux Lodges et préparez billets, enfants et hébergement.
+title: "Le PAL 2027 en famille: ouverture, billets et Pass Saison"
+subtitle: Une ou deux journées entre animaux et attractions, ou plusieurs visites dans la saison
+summary: Le PAL annonce sa saison 2027 à partir du 10 avril selon l'office de tourisme. Comparez les billets, le Pass Saison, les tailles d'accès et les hébergements.
 slug: le-pal-2027-en-famille-une-ou-deux-journees-entre-animaux-et-attractions
 status: published
 publishedAt: 2026-11-05T13:02:56+01:00
@@ -96,13 +99,17 @@ sources:
     url: https://www.lepal.com/preparer-votre-visite/application
   - title: Le PAL - séjours
     url: https://www.lepal.com/sejours/toutes-les-offres
+  - title: Office de tourisme Moulins et sa région - Le PAL
+    url: https://explore.moulins-tourisme.com/fr/activites/le-pal-parc-dattractions-et-animalier
+  - title: Le PAL - Pass Saison
+    url: https://www.lepal.com/preparer-votre-visite/page/pass-saison
 affiliate:
   enabled: true
   type: travel
   destination: Saint-Pourçain-sur-Besbre
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/activites/(2026)/(11)/le-pal-2027-en-famille-une-ou-deux-journees-entre-animaux-et-attractions/index.md
   targetSha: e84b441323f1bc7b35368bebc120a146c9c75946
@@ -131,33 +138,85 @@ radar:
       - entre pal
 ---
 
-## Mission retenue
-Refresh du guide existant « Le PAL 2027 en famille », pour répondre concrètement à la date d'ouverture et à la comparaison des trois durées d'accès au parc.
+<!-- article-image-credit -->
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Le_Pal_-_2016.10.23_-_%C3%89l%C3%A9phants_3.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Parmi les pages à baisse rapide, Cherrueix (44 puis 5 impressions en trois jours) reste un signal « uncertain » sans lacune indépendante suffisamment établie: l'article explique déjà le fonctionnement, les tarifs, les précautions de marée et le séjour. Le PAL (34 puis 10 impressions, diagnostic « uncertain ») répond insuffisamment aux requêtes ciblées « ouverture Le PAL 2027 » et « date ouverture Le PAL 2027 »: la date n'est pas donnée malgré une information 2027 désormais publiée. Une nouvelle offre de pass saison visible sur le site du parc n'est pas comparée aux billets 1 et 2 jours.
+Au PAL, dans l'Allier, une même sortie permet d'observer des girafes, de découvrir des animaux de cinq continents et de profiter de manèges. Situé à Saint-Pourçain-sur-Besbre, près de Dompierre-sur-Besbre, ce parc de 40 hectares réunit **31 attractions et environ 1 000 animaux**. Avec des enfants, faut-il prévoir une journée ou prolonger la visite ? Tout dépend de leurs tailles, de leurs envies, du trajet et surtout des dates choisies: **un séjour aux Lodges à l'automne n'équivaut pas à une journée classique avec attractions**.
 
-## Décision du lecteur
-Déterminer les dates de visite possibles en 2027 et le titre d'entrée le plus adapté aux visites envisagées, sans confondre calendrier du parc classique et offres spéciales aux Lodges.
+## Ouverture du PAL en 2027: à partir du 10 avril
 
-## Faits à traiter
-- L'office de tourisme Moulins & sa région annonce une ouverture à compter du 10 avril 2027, ce que corroborent les offres officielles de séjours débutant le 10 avril. Énoncer cette date avec la bonne attribution, puis inviter à vérifier le calendrier précis sur le site du parc avant tout achat. Les fins de saison divergent selon les sources externes: ne pas publier une date de fermeture non confirmée.
-- La page officielle Le PAL présente le Pass Saison 2027 « à partir de » 94 € adulte et 79 € enfant sur le web (104 € / 89 € sur place). Vérifier la période de validité et les modalités avant de comparer au billet Malin 1 jour, au Liberté 1 jour et au Passion 2 jours; illustrer la rentabilité selon le nombre de visites sans supposer un prix daté constant.
-- Conserver les règles de tailles et âges, le Babyswitch, les prix déjà décrits sous réserve de vérification, les idées de parcours, les services, les précautions de transport, les photos et crédits, le maillage pertinent et les offres d'hébergement.
-- Distinguer strictement l'Été indien 2027 (clients des Lodges et parc animalier, sans promesse de manèges) de l'ouverture habituelle.
+L'[office de tourisme de Moulins](https://explore.moulins-tourisme.com/fr/activites/le-pal-parc-dattractions-et-animalier) annonce le **samedi 10 avril 2027** comme début de saison. Pour visiter à la fois le parc animalier et les attractions, choisissez un jour indiqué comme ouvert sur le [calendrier officiel du PAL](https://www.lepal.com/preparer-votre-visite/calendrier-et-horaires). Consultez les horaires précis de vos dates, particulièrement si vous envisagez deux jours consécutifs. Ne déduisez pas une ouverture au public de la seule disponibilité d'un hébergement.
 
-## Sources de départ
-- Office de tourisme Moulins & sa région, Le PAL (dates 2027): https://explore.moulins-tourisme.com/fr/activites/le-pal-parc-dattractions-et-animalier
-- Le PAL, calendrier officiel: https://www.lepal.com/preparer-votre-visite/calendrier-et-horaires
-- Le PAL, tarifs et Pass Saison: https://www.lepal.com/
-- Le PAL, offres de séjours 2027: https://www.lepal.com/sejours/toutes-les-offres
+Le PAL annonce également une **offre « Été indien » du 9 octobre au 6 novembre 2027** aux Lodges. Pendant cette période, les résidents bénéficient d'une expérience spécifique dans le **parc animalier réservé aux clients des Lodges**, avec des échanges autour des animaux. Ce n'est **ni un billet d'entrée classique ni une promesse d'accès aux manèges**. Les dates et prestations du séjour doivent être vérifiées sur la [page officielle des séjours](https://www.lepal.com/sejours/toutes-les-offres). Si les attractions sont essentielles à vos enfants, retenez uniquement des journées où le calendrier confirme l'ouverture habituelle du parc.
 
-## Affiliation
-Conserver les propositions Booking.com proches du PAL déjà intégrées à l'article après vérification de leur pertinence. Aucune billetterie partenaire du parc identifiée de manière fiable: ne pas en inventer.
+## Animaux et attractions: comment organiser la visite ?
 
-## Continuations internes
-- Laisser au guide existant les recommandations détaillées sur la taille des enfants, le parcours et l'organisation des pauses, sans supprimer ces informations.
-- Pour chaque date de séjour, faire primer le calendrier officiel sur la simple disponibilité d'une chambre aux Lodges.
+<!-- article-image-body:01 -->
+
+![Montagnes russes Le Twist dans le parc d'attractions Le PAL.](/images/articles/2026/11/le-pal-2027-en-famille-une-ou-deux-journees-entre-animaux-et-attractions-body-01.webp)
+
+*Photo: [Freddo](https://commons.wikimedia.org/wiki/File:Le_Twist_au_PAL.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Pour une première journée, choisissez quelques attractions prioritaires avant d'arriver. Les plus jeunes apprécieront souvent d'alterner manèges adaptés et observation des animaux, tandis que les plus grands voudront parfois commencer par les attractions à sensations.
+
+Le parc propose aussi des présentations animalières et des animations pédagogiques, comprises dans le billet d'entrée classique. Consultez leurs horaires sur place: ils peuvent guider votre parcours sans vous obliger à traverser le parc plusieurs fois. Les [informations officielles du PAL](https://www.lepal.com/) présentent ses différents univers.
+
+L'[application du parc](https://www.lepal.com/preparer-votre-visite/application) affiche notamment les temps d'attente, les horaires d'animations, le plan et les tailles d'accès aux attractions. Elle aide à ajuster le programme en fonction de l'affluence.
+
+## La taille des enfants change les possibilités
+
+Les restrictions d'accès aux attractions reposent sur des tailles minimales ou maximales propres à chaque manège. Vérifiez-les avant la visite, surtout si un enfant attend avec impatience une attraction précise.
+
+**La taille sert aussi à calculer le tarif, mais selon des règles distinctes:**
+
+- Moins de 1 mètre, chaussures comprises: entrée gratuite.
+- À partir de 1 mètre et jusqu'à 9 ans inclus: tarif enfant.
+- Dès 10 ans: tarif adulte.
+
+Le parc décrit également un dispositif de **Babyswitch** pour les familles dont un enfant ne peut pas accéder à une attraction. Les conditions sont spécifiques: adressez-vous à l'opérateur avant de faire la queue, plutôt que de supposer que les deux adultes pourront se relayer automatiquement. La [FAQ officielle pour les tout-petits](https://www.lepal.com/a-propos/faq/nos-tout-petits) précise ce fonctionnement.
+
+## Une journée ou deux jours au PAL ?
+
+**Une journée** convient à une famille qui accepte de sélectionner ses activités. Commencez par les attractions les plus attendues, réservez du temps aux animaux et gardez des pauses pour les repas. Chercher à tout faire risque de transformer la visite en course.
+
+**Deux jours consécutifs** sont plus confortables si vous venez de loin, si les enfants ont des envies très différentes ou si vous souhaitez profiter pleinement des espaces animaliers et des manèges. Vous pouvez répartir les deux univers entre les journées, sans suivre un parcours rigide, à condition que **les deux dates soient ouvertes au public**.
+
+Pour dormir près du parc, deux adresses à Dompierre-sur-Besbre peuvent convenir selon la composition de la famille: [L'Auberge de l'Olive sur Booking.com](https://www.booking.com/searchresults.fr.html?ss=L%27Auberge%20de%20l%27Olive%20Dompierre-sur-Besbre), pour une chambre, et [la maison « Logement, idéal famille, amis, tout y est ! » sur Booking.com](https://www.booking.com/hotel/fr/maison-ideale-famille-amis-tout-y-est.fr.html), avec cuisine et plusieurs chambres. Vérifiez la fiche exacte, la capacité, le tarif et la disponibilité aux dates souhaitées en 2027.
+
+Le PAL dispose aussi de ses propres hébergements immersifs, les Lodges et l'hôtel Savana RESERVE. Les prestations et les billets éventuellement inclus varient selon la formule: comparez le coût total du séjour et **les accès effectivement compris**, notamment pour l'Été indien, avant de choisir.
+
+## Billets 2027: une journée, deux jours ou Pass Saison ?
+
+La [billetterie officielle](https://www.lepal.com/preparer-votre-visite/tarifs-et-achats-des-billets) affiche les prix suivants pour 2027. Les conditions détaillées et les disponibilités restent à vérifier au moment de l’achat.
+
+- **Billet Malin, une journée datée**: à partir de 33 € par adulte et 28 € par enfant selon les prix 2027 affichés. Achat en ligne au plus tard la veille de la visite.
+- **Billet Liberté, une journée non datée**: 41 € par adulte et 35 € par enfant en ligne (42 € et 36 € sur place), selon les prix 2027 affichés.
+- **Billet Passion, deux jours consécutifs datés**: 59 € par adulte et 49 € par enfant en ligne (69 € et 57 € sur place), selon les prix 2027 affichés.
+
+- **Pass Saison**: à partir de 94 € par adulte et 79 € par enfant en ligne (104 € et 89 € sur place). Le parc propose trois formules donnant accès au parc pendant ses jours d'ouverture de la saison. Comparez les avantages et conditions sur la [page des Pass Saison](https://www.lepal.com/preparer-votre-visite/page/pass-saison).
+
+Pour deux journées consécutives, le Passion coûte moins cher que deux Liberté. Pour trois journées séparées, trois Liberté en ligne reviennent à 123 € par adulte ou 105 € par enfant, contre un pass à partir de 94 € ou 79 €. Même trois billets Malin au tarif minimum représentent 99 € ou 84 €. Si vous envisagez un week-end puis une troisième visite, comparez toutefois le prix du Passion ajouté à celui du billet de la troisième journée: le pass n'est pas systématiquement moins cher.
+
+Consultez la billetterie officielle pour les **prix, disponibilités et conditions détaillées applicables en 2027**. Les billets de visite classique ne doivent pas être confondus avec l'offre réservée aux résidents des Lodges.
+
+## Poussette, repas et trajet: les points pratiques
+
+<!-- article-image-body:02 -->
+
+![Train touristique circulant dans le parc Le PAL.](/images/articles/2026/11/le-pal-2027-en-famille-une-ou-deux-journees-entre-animaux-et-attractions-body-02.webp)
+
+*Photo: [Freddo](https://commons.wikimedia.org/wiki/File:Train_du_parc_Le_PAL.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Le parc dispose d'aires de pique-nique, de restaurants et de parkings gratuits. Une poussette est proposée à la location pour **9 € par jour**, avec une empreinte bancaire de **50 €**, selon la FAQ officielle; vérifiez ces montants pour 2027. Des espaces de change sont installés dans les sanitaires, à l'exception de ceux de la Place de la Gaieté. Des bracelets d'identification gratuits pour les enfants sont disponibles à l'entrée.
+
+Le PAL se rejoint surtout en voiture. Pour venir en train, renseignez-vous sur les correspondances depuis la gare de Dompierre-Sept-Fons et sur les éventuelles navettes à la date de votre visite: leur fonctionnement n'est pas à présumer pour 2027. Retrouvez les renseignements sur la [page d'accès et de services](https://www.lepal.com/preparer-votre-visite/page/acces-et-services).
+
+Si vous prévoyez deux jours, choisissez d'abord les dates d'ouverture et le billet adapté, puis réservez votre nuit: cela évite de payer un hébergement pour une journée où le parc serait fermé.
 
 ## Article source exact à préserver et améliorer
 
@@ -289,14 +348,14 @@ Si vous prévoyez deux jours, choisissez d'abord les dates d'ouverture et le bil
 
 ### Articles proches préparés mécaniquement
 
-- /articles/activites/le-pal-ou-touroparc-en-famille-quel-parc-choisir-en-2026/ | Le PAL ou Touroparc en famille: quel parc choisir en 2026? | activites
-- /articles/voyages/parc-asterix-en-famille-en-2026-une-ou-deux-journees-quel-hotel-et-quel-budget-prevoir/ | Parc Astérix en famille en 2026: une ou deux journées, quel hôtel et quel budget prévoir | voyages | Plailly, Oise, Hauts-de-France
-- /articles/sorties/sortie-ferme-pedagogique-en-famille/ | Ferme pédagogique en famille: comment choisir une visite adaptée aux enfants | sorties
-- /articles/voyages/azay-le-rideau-en-famille-une-journee-entre-chateau-et-troglodytes/ | Azay-le-Rideau en famille: une journée entre château et troglodytes | voyages | Azay-le-Rideau, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/journees-europeennes-patrimoine-2026-en-famille/ | Journées du patrimoine 2026: choisir une visite adaptée aux enfants | evenements
-- /articles/sorties/le-sourou-a-roura-en-famille-une-journee-entre-pirogue-kayak-et-foret/ | Le Sourou à Roura en famille: une journée entre pirogue, kayak et forêt | sorties | Roura, Guyane, Guyane
-- /articles/evenements/festival-les-martinelles-2026-en-famille/ | Les Martinelles à Saint-Martin-de-Ré: deux journées gratuites pour les enfants | evenements | Saint-Martin-de-Ré, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/sorties/romorantin-en-famille-deux-musees-entre-nature-de-sologne-et-voitures-matra/ | Romorantin en famille: deux musées entre nature de Sologne et voitures Matra | sorties | Romorantin-Lanthenay, Loir-et-Cher, Centre-Val de Loire
+- /articles/activites/o-fun-park-en-famille-en-basse-saison-2026-activites-tarifs-et-ages/ | O'Fun Park en famille en basse saison 2026: activités, tarifs et âges | activites | Le Bernard, Vendée, Pays de la Loire
+- /articles/maison/saison-cyclonique-en-guadeloupe-comment-preparer-sa-maison-en-famille/ | Saison cyclonique en Guadeloupe: comment préparer sa maison en famille | maison | Basse-Terre, Guadeloupe, Guadeloupe
+- /articles/bons-plans/la-roche-jagu-en-famille-a-l-automne-hiver-2026-parc-gratuit-tarifs-et-jours-d-ouverture/ | La Roche-Jagu en famille à l'automne-hiver 2026: parc gratuit, tarifs et jours d'ouverture | bons-plans | Ploëzal, Côtes-d'Armor, Bretagne
+- /articles/sorties/ile-de-brehat-en-famille-hors-saison-bateau-balades-et-marees/ | Île de Bréhat en famille hors saison: bateau, balades et marées | sorties | Île-de-Bréhat, Côtes-d'Armor, Bretagne
+- /articles/voyages/cassis-en-famille-hors-saison-calanques-en-bateau-et-balades/ | Cassis en famille hors saison: calanques en bateau et balades | voyages | Cassis, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/maison/saison-des-pluies-a-mayotte-preparer-sa-maison-en-famille/ | Saison des pluies à Mayotte: préparer sa maison en famille | maison | Mayotte, Mayotte
+- /articles/voyages/honfleur-en-famille-hors-saison-que-faire-le-temps-d-un-week-end/ | Honfleur en famille hors saison: que faire le temps d'un week-end ? | voyages | Honfleur, Calvados, Normandie
+- /articles/activites/seaquarium-du-grau-du-roi-en-famille-decouvrir-la-vie-marine-hors-saison/ | Seaquarium du Grau-du-Roi en famille: découvrir la vie marine hors saison | activites | Le Grau-du-Roi, Gard, Occitanie
 - /articles/activites/le-pal-2027-en-famille-une-ou-deux-journees-entre-animaux-et-attractions/ | Le PAL 2027 en famille: une ou deux journées entre animaux et attractions ? | activites | Saint-Pourçain-sur-Besbre, Allier, Auvergne-Rhône-Alpes
 - /articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/ | Montluçon sans voiture: bus Maelis et transport à la demande en famille | vie-pratique | Montluçon, Allier, Auvergne-Rhône-Alpes
 - /articles/evenements/marche-de-noel-de-cusset-2026-en-famille-quel-jour-choisir/ | Marché de Noël de Cusset 2026 en famille: quel jour choisir? | evenements | Cusset, Allier, Auvergne-Rhône-Alpes
