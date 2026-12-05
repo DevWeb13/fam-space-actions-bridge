@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Crozant en famille: un week-end dans la Vallée des Peintres"
-subtitle: Une balade entre deux rivières, des ruines médiévales et des paysages qui ont inspiré les artistes
-summary: "Dans le nord de la Creuse, découvrez Crozant avec les enfants: sentier des peintres, panoramas, visites saisonnières et idées pour un week-end."
+subtitle: Sentier des peintres de 4 km, panorama de la Fileuse et visites selon la saison
+summary: À Crozant, choisissez une balade adaptée aux enfants, découvrez les panoramas de la Vallée des Peintres et préparez votre séjour malgré la fermeture de la forteresse.
 slug: crozant-en-famille-un-week-end-dans-la-vallee-des-peintres
 status: published
 publishedAt: 2026-11-21T01:57:27+01:00
@@ -90,13 +93,15 @@ sources:
     url: https://www.destinationvalleedelacreuse.fr/offres/musees-et-centres-dinterpretation/musee-hotel-lepinat/
   - title: Tourisme Creuse - Petit train touristique de la Vallée des Peintres
     url: https://www.tourisme-creuse.com/pays-dunois/decouvrir/petit-train-touristique-de-la-vallee-des-peintres/
+  - title: Office de tourisme de la Vallée de la Creuse - Le Rocher de la Fileuse
+    url: https://www.destinationvalleedelacreuse.fr/offres/balades-randos/le-rocher-de-la-fileuse/
 affiliate:
   enabled: true
   type: travel
   destination: Crozant
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/voyages/(2026)/(11)/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres/index.md
   targetSha: b49c977d65c21ffdd81da2238a9ad411a2a22c3d
@@ -123,37 +128,72 @@ radar:
       - vallée des peintres crozant
       - la vallée des peintres
       - vallée des peintres creuse
+reviewAt: 2027-03-20
 ---
 
-## Mission retenue
-Amélioration utile du guide existant « Crozant en famille: un week-end dans la Vallée des Peintres ». Clarifier le choix entre sentier facile et panorama escarpé, avec un programme familial réaliste pendant la fermeture de la forteresse.
+<!-- article-image-credit -->
+*Photo: [Daniel Jolivet](https://commons.wikimedia.org/wiki/File:Crozant_(Creuse)._(17638984171).jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article fait partie des pages « rapidDrop » (28 impressions sur trois jours de pointe contre 8 récemment). Le signal GSC est « uncertain »: la baisse ne prouve pas une perte de classement. Une lacune indépendante a toutefois été vérifiée: le guide ne distingue pas le rocher de la Fileuse, point de vue remarquable situé à Saint-Plantaire dans l'Indre, du sentier des peintres de Crozant. Cette confusion peut conduire à conseiller à une famille une randonnée nettement plus longue et escarpée.
+À Crozant, dans le nord de la Creuse, les ruines d'une forteresse dominent la rencontre de la Creuse et de la Sédelle. Les vallées boisées, les rochers et les reflets de l'eau ont inspiré des peintres comme Claude Monet et Armand Guillaumin. Aujourd'hui, ces paysages se découvrent en famille au fil d'une promenade, avec la possibilité de prolonger la sortie sur deux jours.
 
-## Décision du lecteur
-Savoir quelle promenade est réellement accessible au groupe et quels panoramas admirer en restant hors de l'enceinte fermée, puis choisir un programme de sortie compatible avec l'âge et les capacités des enfants.
+**À savoir avant de partir:** la forteresse est fermée pour travaux depuis le 1er septembre 2026. Sa réouverture est envisagée au printemps 2027, sans date confirmée. Les panoramas restent l'intérêt principal d'une visite pendant cette période, sous réserve des accès autorisés.
 
-## Faits à traiter
-- Maintenir clairement la fermeture de la forteresse pour travaux depuis septembre 2026, avec réouverture seulement envisagée au printemps 2027, sans date définitive. Ne pas présenter comme accessibles les jeux ou parcours situés à l'intérieur; le site officiel publie encore leurs descriptions générales.
-- Conserver le sentier des peintres CZ1 à Crozant: boucle balisée de 4 km, environ 60 m de dénivelé, 45 minutes annoncées par l'office de tourisme mais davantage à prévoir avec les enfants. Signaler les chemins naturels, les glissades possibles et l'absence de garantie pour les poussettes.
-- Expliquer le rocher de la Fileuse comme **option distincte**, côté Saint-Plantaire (Indre), avec falaises abruptes et vue sur la forteresse. L'office de tourisme décrit un itinéraire autour de Fougères de 13,6 km / 3 h 30 et la mairie un parcours Fougères-Crozant de 14 km / 3 h 30: ne jamais assimiler cette marche au petit circuit de 4 km, ni recommander l'accès au bord des rochers avec de jeunes enfants. Éviter de promettre un accès court sans source précise ni conseil de l'office de tourisme.
-- Préserver les repères sur le musée Hôtel Lépinat et le petit train, tous deux saisonniers; conserver les panoramas autorisés comme intérêt principal en hiver et les conseils météo et chaussures adaptées.
-- Préserver les deux images et crédits, les autres informations exactes et les hébergements de proximité existants.
+## Le sentier des peintres: une boucle de 4 km
 
-## Sources de départ
-- Tourisme Creuse, sentier des peintres CZ1: https://www.tourisme-creuse.com/offres/circuit-pedestre-le-sentier-des-peintres-cz1-crozant-fr-4073562/
-- Tourisme Creuse, forteresse médiévale, fermeture et réouverture: https://www.tourisme-creuse.com/pays-dunois/decouvrir/sites-a-visiter/forteresse-medievale-de-crozant/
-- Office de tourisme de la Vallée de la Creuse, rocher de la Fileuse: https://www.destinationvalleedelacreuse.fr/offres/toutes-les-activites/rocher-de-la-fileuse/
-- Office de tourisme, randonnée du rocher de la Fileuse: https://www.destinationvalleedelacreuse.fr/offres/balades-randos/le-rocher-de-la-fileuse/
-- Mairie de Saint-Plantaire, randonnée Fougères-Crozant: https://saint-plantaire.fr/index.php/accueil-mairie-de-saint-plantaire/8-decouvrir-la-commune/46-randonnee-fougeres-crozant
+<!-- article-image-body:01 -->
 
-## Affiliation
-Conserver les deux hébergements déjà présentés: Gîte l'escapade sur Booking.com, fiche indiquant trois chambres et lit bébé sur demande (ne pas affirmer la gratuité sans vérification), et petite maison proche de la vallée sur Abritel. Vérifier conditions et capacité à la date retenue; ne pas transformer le guide en catalogue ni inventer d'offre de visite affiliée.
+![La rivière Sédelle bordée de végétation à Crozant dans la Creuse](/images/articles/2026/11/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres-body-01.webp)
 
-## Continuations internes
-- Distinguer les deux circuits sans dupliquer un guide de randonnée complet; orienter vers les fiches officielles pour les tracés.
-- Ne pas présenter les descriptions de visites intérieures de la forteresse comme des activités disponibles durant les travaux.
+*Photo: [Peyot](https://commons.wikimedia.org/wiki/File:La_Sedelle_-_Crozant_(Creuse).JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le [sentier des peintres CZ1](https://www.tourisme-creuse.com/offres/circuit-pedestre-le-sentier-des-peintres-cz1-crozant-fr-4073562/) est une boucle de **4 km**, classée facile par l'office de tourisme, avec environ **60 m de dénivelé positif**. La fiche annonce **45 minutes de marche**; avec des enfants, prévoyez plutôt une heure et demie ou davantage pour profiter des arrêts.
+
+Depuis Crozant, suivez le **balisage jaune marqué d'une palette de peintre**. Des panneaux présentent les artistes venus travailler dans la vallée. Téléchargez la fiche ou la trace du circuit avant de partir pour retrouver facilement l'itinéraire.
+
+La promenade se prête à un petit jeu d'observation: choisir un panorama, comparer les couleurs de l'eau et des arbres, puis imaginer ce que chacun peindrait. Le paysage change avec la lumière, comme dans les tableaux qui ont fait connaître la vallée.
+
+**Avec de jeunes enfants**, vous pouvez préférer un aller-retour plus court depuis le village plutôt que la boucle entière. Les chemins naturels peuvent être humides et glissants. Prévoyez des chaussures adaptées et ne comptez pas sur une poussette pour effectuer le circuit: son accessibilité n'est pas confirmée.
+
+## La forteresse: des ruines à admirer de l'extérieur
+
+Sur un éperon rocheux au-dessus de la confluence, les vestiges médiévaux offrent un décor impressionnant. Leur position permet aussi d'expliquer aux enfants pourquoi les fortifications étaient souvent bâties en hauteur, au-dessus des voies de passage.
+
+La [page de la forteresse](https://www.tourisme-creuse.com/pays-dunois/decouvrir/sites-a-visiter/forteresse-medievale-de-crozant/) confirme la fermeture pour travaux depuis septembre 2026 et une réouverture envisagée au printemps 2027. Respectez les clôtures et les déviations éventuelles: les points de vue extérieurs ne donnent pas accès à l'enceinte. Le site intérieur est par ailleurs signalé comme inaccessible aux poussettes et aux personnes à mobilité réduite.
+
+## Le rocher de la Fileuse: une randonnée à part
+
+Pour admirer la forteresse depuis l'autre côté de la vallée, le rocher de la Fileuse se situe à Saint-Plantaire, dans l'Indre. Le [circuit du rocher de la Fileuse](https://www.destinationvalleedelacreuse.fr/offres/balades-randos/le-rocher-de-la-fileuse/) part de la plage de Fougères et couvre **13,6 km en 3 h 30** selon l'office de tourisme. Le terrain est vallonné et escarpé: ce n'est pas un prolongement de la petite boucle de Crozant.
+
+Réservez cette randonnée aux marcheurs suffisamment entraînés. Avec de jeunes enfants, privilégiez le sentier de 4 km et les points de vue autorisés du village. Restez à distance des falaises et demandez à l'office de tourisme si un accès plus court et adapté existe avant de vous engager.
+
+## Deux découvertes à garder pour la saison touristique
+
+<!-- article-image-body:02 -->
+
+![Tableau de la vallée de la Sédelle à Crozant peint par Armand Guillaumin en 1907](/images/articles/2026/11/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres-body-02.webp)
+
+*Photo: [José Luiz](https://commons.wikimedia.org/wiki/File:%27The_Valley_of_the_Sedelle,_Crozant%27_(1907)_by_Armand_Guillaumin_-_Museo_Soumaya_-_Mexico_2024.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+La Vallée des Peintres ne se limite pas aux paysages. À Crozant, le [musée Hôtel Lépinat](https://www.destinationvalleedelacreuse.fr/offres/musees-et-centres-dinterpretation/musee-hotel-lepinat/), au 5 rue Armand Guillaumin, raconte l'histoire des artistes qui ont fréquenté la région. **Sa saison 2026 s'est terminée le 11 novembre**. Consultez les prochaines dates d'ouverture avant de prévoir une visite.
+
+Le [petit train touristique de la Vallée des Peintres](https://www.tourisme-creuse.com/pays-dunois/decouvrir/petit-train-touristique-de-la-vallee-des-peintres/) propose une balade commentée d'environ **une heure** au départ du bourg de Crozant. Sa saison 2026 allait du **1er avril au 2 novembre**. Il ne faut donc pas compter dessus pour une sortie hivernale; les dates de la prochaine saison restent à vérifier.
+
+## Organiser une journée ou un week-end
+
+**En une journée**, commencez par les vues sur la forteresse et le village, puis parcourez le sentier des peintres si les conditions le permettent. Gardez du temps pour les pauses et le déjeuner, sans chercher à multiplier les visites.
+
+**Sur deux jours**, consacrez la première journée à Crozant et à la balade. Le lendemain, les familles habituées aux longues randonnées peuvent envisager le circuit de la Fileuse si le terrain et la météo le permettent. Avec les plus petits, préférez une découverte tranquille des environs ou le musée et le petit train en saison.
+
+En automne et en hiver, les sols peuvent être glissants et les visites intérieures saisonnières ne constituent pas un repli assuré. Vérifiez l'état du parcours et la météo avant de vous déplacer. Pour un enfant en poussette ou une personne ayant des difficultés à marcher, demandez conseil à l'office de tourisme sur les points de vue réellement accessibles.
+
+## Où dormir pour profiter de la vallée ?
+
+Pour passer une nuit à Crozant, le [Gîte l'escapade sur Booking.com](https://www.booking.com/hotel/fr/gite-l-escapade-crozant.fr.html) propose trois chambres, une cuisine et un parking. Un lit bébé gratuit est annoncé sur demande pour les enfants de 0 à 3 ans, sous réserve de disponibilité. Pour une famille de quatre personnes, la [petite maison près de la Vallée des Peintres sur Abritel](https://www.abritel.fr/location-vacances/p2401111) est une autre piste, avec deux chambres et une cuisine. Vérifiez les caractéristiques, les tarifs et les disponibilités correspondant à vos dates avant de réserver.
 
 ## Article source exact à préserver et améliorer
 
