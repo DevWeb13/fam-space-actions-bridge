@@ -662,10 +662,10 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/bons-plans/le-mont-saint-michel-en-famille-a-petit-prix-en-automne-et-en-hiver/ | Le Mont-Saint-Michel en famille à petit prix en automne et en hiver | bons-plans | Le Mont-Saint-Michel, Manche, Normandie
 - /articles/evenements/terra-aletia-saint-malo-famille-2026/ | Terra Aletia 2026 à Saint-Malo: un voyage immersif dans l’univers des corsaires | evenements | Saint-Malo, Ille-et-Vilaine, Bretagne
 - /articles/voyages/mont-saint-michel-en-famille-en-2026-une-journee-ou-un-week-end-ou-dormir-et-quel-budget-prevoir/ | Mont-Saint-Michel en famille en 2026: une journée ou un week-end, où dormir et quel budget prévoir | voyages | Le Mont-Saint-Michel, Manche, Normandie
-- /articles/activites/le-pal-2027-en-famille-une-ou-deux-journees-entre-animaux-et-attractions/ | Le PAL 2027 en famille: une ou deux journées entre animaux et attractions ? | activites | Saint-Pourçain-sur-Besbre, Allier, Auvergne-Rhône-Alpes
-- /articles/activites/le-pal-ou-touroparc-en-famille-quel-parc-choisir-en-2026/ | Le PAL ou Touroparc en famille: quel parc choisir en 2026? | activites
-- /articles/voyages/parc-asterix-en-famille-en-2026-une-ou-deux-journees-quel-hotel-et-quel-budget-prevoir/ | Parc Astérix en famille en 2026: une ou deux journées, quel hôtel et quel budget prévoir | voyages | Plailly, Oise, Hauts-de-France
-- /articles/sorties/sortie-ferme-pedagogique-en-famille/ | Ferme pédagogique en famille: comment choisir une visite adaptée aux enfants | sorties
+- /articles/activites/le-pal-2027-en-famille-une-ou-deux-journees-entre-animaux-et-attractions/ | Le PAL 2027 en famille: ouverture, billets et Pass Saison | activites | Saint-Pourçain-sur-Besbre, Allier, Auvergne-Rhône-Alpes
+- /articles/activites/o-fun-park-en-famille-en-basse-saison-2026-activites-tarifs-et-ages/ | O'Fun Park en famille en basse saison 2026: activités, tarifs et âges | activites | Le Bernard, Vendée, Pays de la Loire
+- /articles/maison/saison-cyclonique-en-guadeloupe-comment-preparer-sa-maison-en-famille/ | Saison cyclonique en Guadeloupe: comment préparer sa maison en famille | maison | Basse-Terre, Guadeloupe, Guadeloupe
+- /articles/bons-plans/la-roche-jagu-en-famille-a-l-automne-hiver-2026-parc-gratuit-tarifs-et-jours-d-ouverture/ | La Roche-Jagu en famille à l'automne-hiver 2026: parc gratuit, tarifs et jours d'ouverture | bons-plans | Ploëzal, Côtes-d'Armor, Bretagne
 - /articles/vie-pratique/transaltitude-hiver-2026-2027-partir-a-la-neige-en-isere-sans-voiture/ | Transaltitude hiver 2026-2027: partir à la neige en Isère sans voiture | vie-pratique | Isère, Auvergne-Rhône-Alpes
 - /articles/cuisine/3-recettes-de-l-isere-faciles-a-preparer-en-famille/ | 3 recettes de l'Isère faciles à préparer en famille | cuisine | Grenoble, Isère, Auvergne-Rhône-Alpes
 - /articles/voyages/chamrousse-en-famille-quel-secteur-choisir-pour-l-hiver-2026-2027/ | Chamrousse en famille: quel secteur choisir pour l'hiver 2026-2027? | voyages | Chamrousse, Isère, Auvergne-Rhône-Alpes
@@ -746,6 +746,10 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/ | Noël à Brive 2026 en famille: animations, dates et parcours | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
 - /articles/evenements/foire-du-livre-de-brive-2026-en-famille-quel-jour-venir-avec-les-enfants/ | Foire du livre de Brive 2026 en famille: dates, auteurs jeunesse et conseils de visite | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
 - /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | Noël 2026 à Paris La Défense en famille: marché, animations et patinoire | evenements | Puteaux, Hauts-de-Seine, Île-de-France
+- /articles/sorties/musee-grevin-a-paris-en-famille-que-voir-et-quel-billet-choisir/ | Musée Grévin à Paris en famille: que voir et quel billet choisir? | sorties | Paris, Paris, Île-de-France
+- /articles/bons-plans/deux-musees-a-perigueux-en-famille-gratuites-et-billet-jumele/ | Deux musées à Périgueux en famille: gratuités et billet jumelé | bons-plans | Périgueux, Dordogne, Nouvelle-Aquitaine
+- /articles/evenements/noel-2026-a-loches-en-famille-la-belle-et-la-bete-au-logis-royal/ | Noël 2026 à Loches en famille: La Belle et la Bête au Logis royal | evenements | Loches, Indre-et-Loire, Centre-Val de Loire
+- /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/ | Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille | cuisine | Drôme, Auvergne-Rhône-Alpes
 - /articles/vie-pratique/aller-a-la-neige-sans-voiture-depuis-nice-en-famille-les-bus-de-l-hiver-2026-2027/ | Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027 | vie-pratique | Alpes-Maritimes, Provence-Alpes-Côte d’Azur
 - /articles/voyages/saint-malo-avec-des-ados-le-jeu-de-piste-dans-le-sillage-du-corsaire/ | Saint-Malo avec des ados: le jeu de piste Dans le sillage du Corsaire | voyages | Saint-Malo, Ille-et-Vilaine, Bretagne
 - /articles/sorties/tunnels-de-lave-a-sainte-rose-quelle-exploration-choisir-avec-des-enfants/ | Tunnels de lave à Sainte-Rose: quelle exploration choisir avec des enfants ? | sorties | Sainte-Rose, La Réunion, La Réunion
@@ -772,10 +776,6 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/ | Maison pour les parents à Mulhouse: des ateliers pour mieux vivre le quotidien familial | parentalite | Mulhouse, Haut-Rhin, Grand Est
 - /articles/sorties/romorantin-en-famille-deux-musees-entre-nature-de-sologne-et-voitures-matra/ | Romorantin en famille: deux musées entre nature de Sologne et voitures Matra | sorties | Romorantin-Lanthenay, Loir-et-Cher, Centre-Val de Loire
 - /articles/bons-plans/la-roche-sur-yon-en-famille-une-journee-gratuite-ou-a-petit-prix-meme-en-hiver/ | La Roche-sur-Yon en famille: une journée gratuite ou à petit prix, même en hiver | bons-plans | La Roche-sur-Yon, Vendée, Pays de la Loire
-- /articles/voyages/ilet-chancel-en-famille-kayak-iguanes-et-vestiges/ | Îlet Chancel en famille: kayak, iguanes et vestiges | voyages | Le Robert, Martinique, Martinique
-- /articles/sorties/hell-bourg-en-famille-decouvrir-les-cases-creoles-avec-un-guide/ | Hell-Bourg en famille: découvrir les cases créoles avec un guide | sorties | Salazie, La Réunion, La Réunion
-- /articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/ | Montluçon sans voiture: bus Maelis et transport à la demande en famille | vie-pratique | Montluçon, Allier, Auvergne-Rhône-Alpes
-- /articles/activites/chateau-de-fontainebleau-en-famille-decouvrir-la-vie-des-souverains/ | Château de Fontainebleau en famille: découvrir la vie des souverains | activites | Fontainebleau, Seine-et-Marne, Île-de-France
 
 ### Historique Radar lié
 
@@ -815,28 +815,96 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 ### Publication en cours
 
 - Branche: automation/publication-20261205-1103-angers-city-pass-en-famille-comment-organiser-un-week-end-culturel-san
-- HEAD: publication: phase 1 angers-city-pass-en-famille-comment-organiser-un-week-end-culturel-san
+- HEAD: publication: phase 2 20261205-1103-angers-city-pass-en-famille-comment-organiser-un-week-end-culturel-san
 
-## Sujet retenu
-Angers City Pass en famille : comment organiser un week-end culturel sans trop dépenser ? Le pass touristique de Destination Angers permet de choisir plusieurs visites dans Angers et ses environs sur 24, 48 ou 72 heures. Angle : combiner visites payantes, gratuités des enfants et sorties libres, sans acheter un pass inutile.
+---
+category: "bons-plans"
+title: "Angers City Pass en famille: quand est-il vraiment rentable ?"
+subtitle: "Château, musées et sorties gratuites pour un week-end à petit budget"
+summary: "Comparez le City Pass d’Angers, les billets individuels et les gratuités pour organiser un week-end culturel en famille sans dépenses inutiles."
+keywords:
+  - "Angers City Pass famille"
+  - "visiter Angers pas cher"
+  - "musées gratuits Angers"
+  - "week-end Angers enfants"
+location:
+  city: "Angers"
+  department: "Maine-et-Loire"
+  region: "Pays de la Loire"
+sources:
+  - title: "Destination Angers - Angers City Pass"
+    url: "https://www.destination-angers.com/tourisme/sejour-facile-angers/angers-city-pass/"
+  - title: "Destination Angers - Conditions du pass 24 heures"
+    url: "https://boutique.destination-angers.com/angers-city-pass/angers-city-pass/angers-city-pass-24h"
+  - title: "Musées d’Angers - Tarifs"
+    url: "https://musees.angers.fr/infos-pratiques/tarifs/index.html"
+  - title: "Musées d’Angers - Horaires"
+    url: "https://musees.angers.fr/infos-pratiques/horaires/"
+  - title: "Château d’Angers - Informations pratiques"
+    url: "https://www.chateau-angers.fr/visiter/informations-pratiques"
+  - title: "Destination Angers - Activités gratuites avec les enfants"
+    url: "https://www.destination-angers.com/tourisme/inspirations/angers-en-famille/activites-gratuites-avec-enfants-angers/"
+---
 
-## Besoin du lecteur
-Comprendre les formules, choisir des visites adaptées aux enfants, comparer le coût réel pour les adultes et les enfants, organiser un séjour hivernal réaliste en tenant compte des fermetures et des réservations.
+À Angers, dans le Maine-et-Loire, le City Pass touristique permet de réunir plusieurs visites sur un même billet: château médiéval, musées et autres découvertes dans les environs. Mais avec des enfants, les entrées gratuites changent considérablement le calcul. Avant de choisir une formule, mieux vaut construire son programme: un week-end culturel peut parfois revenir moins cher sans pass.
 
-## Valeur éditoriale
-Tarifs hiver confirmés le 5 décembre 2026 jusqu'au 31 mars 2027 : 19, 26 et 35 euros pour respectivement 3, 4 et 6 sites. Les visites guidées de Destination Angers ne consomment pas le quota. Le pass est nominatif, déclenché à la première visite, valable six mois après achat avant activation et non proposé aux enfants. Comparer avec les gratuités des musées municipaux pour les moins de 26 ans et pour tous de 17h à 18h, le billet découverte à 12 euros et le pass Tapisserie à 15 euros. Vérifier séparément les conditions du château. Proposer des exemples de journées avec muséum, galerie David et musée Jean-Lurçat, en recalculant les coûts et en vérifiant leur inclusion et ouverture. Ne pas reprendre les exemples estivaux de la boutique sans vérifier les fermetures saisonnières. Musée-château de Villevêque temporairement fermé. Les musées gratuits et les rallyes patrimoniaux gratuits ont aussi été étudiés, mais le pass permet un traitement plus complet du budget d'un séjour. Ne pas refaire les articles récents sur Soleils d'hiver, Terra Botanica ou Monument Jeu d'Enfant.
+## Quel pass choisir cet hiver ?
 
-## Affiliation
-Recherche du pass auprès de Go City, Tiqets, GetYourGuide et Klook : aucune offre exacte confirmée. Besoin secondaire naturel pour un séjour de plusieurs jours : Booking.com, Appart'City Confort Angers, appartements avec cuisine et options familiales, https://www.booking.com/hotel/fr/appart-city-angers.fr.html ; vérifier capacité et prix aux dates du lecteur, ne pas annoncer de disponibilité ou de tarif garanti. La cuisine permet de maîtriser le budget repas. Ne pas présenter cet hébergement comme nécessaire pour les habitants locaux.
+Les [formules de Destination Angers](https://www.destination-angers.com/tourisme/sejour-facile-angers/angers-city-pass/) affichent les prix suivants jusqu’au 31 mars 2027:
 
-## Sources de départ
-- Destination Angers, formules, tarifs et bonus : https://www.destination-angers.com/tourisme/sejour-facile-angers/angers-city-pass/
-- Boutique officielle, quotas et prix : https://boutique.destination-angers.com/angers-city-pass/angers-city-pass/
-- Conditions du pass : https://boutique.destination-angers.com/angers-city-pass/angers-city-pass/angers-city-pass-24h
-- Musées d'Angers, tarifs : https://musees.angers.fr/infos-pratiques/tarifs/index.html
-- Horaires et fermetures : https://musees.angers.fr/infos-pratiques/horaires/
-- Activités familiales : https://musees.angers.fr/activites/enfants-ados-famille/index.html
-- Alternatives gratuites : https://www.destination-angers.com/tourisme/inspirations/angers-en-famille/activites-gratuites-avec-enfants-angers/
+- 24 heures: 19 € pour trois sites au maximum.
+- 48 heures: 26 € pour quatre sites.
+- 72 heures: 35 € pour six sites.
+
+Les visites guidées de l’office de tourisme ne prennent pas de place dans ce quota. Elles peuvent rendre le forfait intéressant si vous souhaitez découvrir la ville avec un guide plutôt que seulement visiter des musées.
+
+D’après les [conditions de la boutique](https://boutique.destination-angers.com/angers-city-pass/angers-city-pass/angers-city-pass-24h), le billet est personnel, utilisable une seule fois dans chaque lieu et activable dans les six mois suivant l’achat. Sa durée commence lors de la première visite. Les enfants n’ont pas de formule dédiée: vérifiez leurs tarifs auprès de chaque établissement. Pensez aussi à réserver les visites guidées qui vous intéressent.
+
+## Les gratuités qui changent le budget familial
+
+Les [musées municipaux d’Angers](https://musees.angers.fr/infos-pratiques/tarifs/index.html) accueillent gratuitement les moins de 26 ans. Pour les autres visiteurs, l’accès est également gratuit pendant la dernière heure d’ouverture, de 17 h à 18 h.
+
+Au château, les règles sont différentes. Le [Centre des monuments nationaux](https://www.chateau-angers.fr/visiter/informations-pratiques) indique un tarif hivernal de 11 € par adulte pour 2026, susceptible d’évoluer en 2027. Les moins de 18 ans en famille entrent gratuitement, ainsi que les jeunes de 18 à 25 ans remplissant les conditions de nationalité ou de séjour précisées sur le site officiel. Emportez les justificatifs nécessaires.
+
+Le château est particulièrement intéressant avec des enfants qui aiment les histoires de chevaliers: les fortifications et les scènes de la Tapisserie de l’Apocalypse offrent deux façons très différentes de découvrir le Moyen Âge.
+
+## Trois programmes pour comparer les dépenses
+
+Les montants ci-dessous concernent deux adultes au plein tarif et deux enfants mineurs, hors transport, repas et animations payantes. Ils reposent sur les prix consultés le 5 décembre 2026.
+
+### Une journée entre château et musées
+
+Commencez par le château, puis découvrez les fossiles et les animaux naturalisés du muséum des Sciences naturelles. Terminez par la galerie David d’Angers, où les sculptures occupent une ancienne abbatiale.
+
+Ces trois lieux figurent dans la sélection du City Pass 24 heures. Les billets individuels coûtent respectivement 11 €, 4 € et 4 € par adulte, soit 38 € pour la famille: exactement le prix de deux pass. En visitant la galerie après 17 h, le total descend à 30 €. Le pass devient surtout intéressant si vous profitez également d’une visite guidée ou d’autres avantages.
+
+### Deux jours autour des tapisseries et du patrimoine
+
+Associez le château au musée Jean-Lurçat et de la Tapisserie contemporaine, situé de l’autre côté de la Maine. Les enfants peuvent comparer les récits médiévaux du premier avec les compositions modernes du second.
+
+Le Pass Tapisserie, vendu 15 € par adulte, revient à 30 € pour la famille. Ajoutez le muséum et la galerie David d’Angers à 4 € chacun par adulte: le total atteint 46 €, contre 52 € pour deux City Pass de 48 heures. Si une visite de musée se déroule pendant l’heure gratuite, l’écart augmente encore.
+
+### Un week-end consacré aux musées
+
+Si le château ne fait pas partie de votre programme, le billet découverte des musées municipaux coûte 12 € par adulte et permet une entrée dans chacun des six établissements concernés, sous réserve de leur ouverture. Pour le muséum, la galerie David et le musée Jean-Lurçat seuls, il est déjà moins cher que les trois billets séparés (14 € par adulte).
+
+Le budget familial est alors de 24 €, sans obligation de multiplier les visites pour rentabiliser un forfait touristique plus coûteux.
+
+## Préparer les visites sans mauvaise surprise
+
+Le muséum, la galerie David, le musée Jean-Lurçat et le musée des Beaux-Arts ouvrent habituellement de 10 h à 18 h du mardi au dimanche. La billetterie ferme à 17 h 45. Ils sont notamment fermés le 25 décembre et le 1er janvier. Le musée-château de Villevêque est temporairement fermé: consultez les [horaires actualisés](https://musees.angers.fr/infos-pratiques/horaires/) avant de l’intégrer au programme.
+
+Au château, la journée hivernale se termine normalement à 17 h 30, avec une dernière admission à 16 h 45. Les 24 et 31 décembre, la fermeture intervient une heure plus tôt. Le monument est fermé à Noël et au Nouvel An.
+
+Pour les autres sites du pass, vérifiez les calendriers saisonniers avant l’achat, surtout si vous comptez sortir du centre-ville. Un lieu présent dans la sélection n’est pas nécessairement ouvert le jour de votre séjour.
+
+## Garder du temps pour les découvertes gratuites
+
+Entre deux visites, proposez aux enfants de chercher les personnages sculptés sur les maisons anciennes ou de résoudre les énigmes d’un rallye patrimonial. L’office de tourisme rassemble plusieurs [parcours et sorties gratuites en famille](https://www.destination-angers.com/tourisme/inspirations/angers-en-famille/activites-gratuites-avec-enfants-angers/), notamment dans le quartier historique et celui de la Doutre.
+
+Si vous séjournez plusieurs jours à Angers, un hébergement avec cuisine peut aussi réduire le budget des repas. Côté déplacements, le City Pass donne accès à un ticket de bus et tram de 24 heures à 2 €, à acheter à l’office de tourisme. Comparez néanmoins ce supplément aux trajets réellement nécessaires.
+
+Le bon choix dépend finalement des visites payantes que les adultes souhaitent faire et des avantages qu’ils utiliseront réellement. Avec de jeunes enfants, mieux vaut prévoir deux découvertes appréciées de tous et une promenade que courir après six entrées pour amortir un forfait.
 
 
 ### Destination en cours
