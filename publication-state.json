@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261205-0358-lieux-d-accueil-enfants-parents-en-eure-et-loir-jouer-ensemble-et-renc",
+  "lastProcessedCommit": "cdd9fa3dbcb0efbb5449ecd532c383e23d5535be"
 }
