@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -51,963 +50,250 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Crozant en famille: un week-end dans la Vallée des Peintres"
+subtitle: Une balade entre deux rivières, des ruines médiévales et des paysages qui ont inspiré les artistes
+summary: "Dans le nord de la Creuse, découvrez Crozant avec les enfants: sentier des peintres, panoramas, visites saisonnières et idées pour un week-end."
+slug: crozant-en-famille-un-week-end-dans-la-vallee-des-peintres
+status: published
+publishedAt: 2026-11-21T01:57:27+01:00
+updatedAt: null
+category: voyages
+readingTime: 4
+location:
+  city: Crozant
+  department: Creuse
+  region: Nouvelle-Aquitaine
+topic:
+  key: voyages|crozant|crozant-en-famille-un-week-end-dans-la-vallee-des-peintres|2026
+  keywords:
+    - Crozant en famille
+    - Vallée des Peintres Creuse
+    - sentier des peintres Crozant
+image:
+  src: /images/articles/2026/11/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres.webp
+  alt: Ruines de la forteresse de Crozant sur l'éperon dominant la vallée
+sources:
+  - title: Tourisme Creuse - Circuit pédestre Le sentier des peintres CZ1
+    url: https://www.tourisme-creuse.com/offres/circuit-pedestre-le-sentier-des-peintres-cz1-crozant-fr-4073562/
+  - title: Tourisme Creuse - Forteresse médiévale de Crozant
+    url: https://www.tourisme-creuse.com/pays-dunois/decouvrir/sites-a-visiter/forteresse-medievale-de-crozant/
+  - title: Office de tourisme de la Vallée de la Creuse - Musée Hôtel Lépinat
+    url: https://www.destinationvalleedelacreuse.fr/offres/musees-et-centres-dinterpretation/musee-hotel-lepinat/
+  - title: Tourisme Creuse - Petit train touristique de la Vallée des Peintres
+    url: https://www.tourisme-creuse.com/pays-dunois/decouvrir/petit-train-touristique-de-la-vallee-des-peintres/
+affiliate:
+  enabled: true
+  type: travel
+  destination: Crozant
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/voyages/(2026)/(11)/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres/index.md
+  targetSha: b49c977d65c21ffdd81da2238a9ad411a2a22c3d
+  targetUrl: /articles/voyages/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres/
+  decision: Choisir une balade adaptée aux enfants autour de Crozant malgré la fermeture de la forteresse, en distinguant le sentier des peintres de 4 km du rocher de la Fileuse situé sur un autre itinéraire, puis organiser une journée ou un week-end réaliste.
+  affiliationPotential: Conserver les deux hébergements existants, Gîte l'escapade sur Booking.com (trois chambres et lit bébé sur demande) et la petite maison sur Abritel, sous réserve de revérifier leurs équipements et disponibilités aux dates de séjour; aucune billetterie d'activité partenaire vérifiée.
+  gsc:
+    retrievedAt: 2026-12-05T07:31:59.238Z
+    dataThrough: 2026-12-03
+    signal: uncertain
+    basis: "Visibilité récente : 28 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
+    peakStart: 2026-11-22
+    peakEnd: 2026-11-24
+    recentStart: 2026-12-01
+    recentEnd: 2026-12-03
+    peakImpressions: 28
+    recentImpressions: 8
+    commonQueries: 0
+    positionDelta: null
+    impressionRatio: 0.059
+    focusQueries:
+      - vallée des peintres
+      - crozant la vallée des peintres
+      - vallée des peintres crozant
+      - la vallée des peintres
+      - vallée des peintres creuse
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+Amélioration utile du guide existant « Crozant en famille: un week-end dans la Vallée des Peintres ». Clarifier le choix entre sentier facile et panorama escarpé, avec un programme familial réaliste pendant la fermeture de la forteresse.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+L'article fait partie des pages « rapidDrop » (28 impressions sur trois jours de pointe contre 8 récemment). Le signal GSC est « uncertain »: la baisse ne prouve pas une perte de classement. Une lacune indépendante a toutefois été vérifiée: le guide ne distingue pas le rocher de la Fileuse, point de vue remarquable situé à Saint-Plantaire dans l'Indre, du sentier des peintres de Crozant. Cette confusion peut conduire à conseiller à une famille une randonnée nettement plus longue et escarpée.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+Savoir quelle promenade est réellement accessible au groupe et quels panoramas admirer en restant hors de l'enceinte fermée, puis choisir un programme de sortie compatible avec l'âge et les capacités des enfants.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+- Maintenir clairement la fermeture de la forteresse pour travaux depuis septembre 2026, avec réouverture seulement envisagée au printemps 2027, sans date définitive. Ne pas présenter comme accessibles les jeux ou parcours situés à l'intérieur; le site officiel publie encore leurs descriptions générales.
+- Conserver le sentier des peintres CZ1 à Crozant: boucle balisée de 4 km, environ 60 m de dénivelé, 45 minutes annoncées par l'office de tourisme mais davantage à prévoir avec les enfants. Signaler les chemins naturels, les glissades possibles et l'absence de garantie pour les poussettes.
+- Expliquer le rocher de la Fileuse comme **option distincte**, côté Saint-Plantaire (Indre), avec falaises abruptes et vue sur la forteresse. L'office de tourisme décrit un itinéraire autour de Fougères de 13,6 km / 3 h 30 et la mairie un parcours Fougères-Crozant de 14 km / 3 h 30: ne jamais assimiler cette marche au petit circuit de 4 km, ni recommander l'accès au bord des rochers avec de jeunes enfants. Éviter de promettre un accès court sans source précise ni conseil de l'office de tourisme.
+- Préserver les repères sur le musée Hôtel Lépinat et le petit train, tous deux saisonniers; conserver les panoramas autorisés comme intérêt principal en hiver et les conseils météo et chaussures adaptées.
+- Préserver les deux images et crédits, les autres informations exactes et les hébergements de proximité existants.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+- Tourisme Creuse, sentier des peintres CZ1: https://www.tourisme-creuse.com/offres/circuit-pedestre-le-sentier-des-peintres-cz1-crozant-fr-4073562/
+- Tourisme Creuse, forteresse médiévale, fermeture et réouverture: https://www.tourisme-creuse.com/pays-dunois/decouvrir/sites-a-visiter/forteresse-medievale-de-crozant/
+- Office de tourisme de la Vallée de la Creuse, rocher de la Fileuse: https://www.destinationvalleedelacreuse.fr/offres/toutes-les-activites/rocher-de-la-fileuse/
+- Office de tourisme, randonnée du rocher de la Fileuse: https://www.destinationvalleedelacreuse.fr/offres/balades-randos/le-rocher-de-la-fileuse/
+- Mairie de Saint-Plantaire, randonnée Fougères-Crozant: https://saint-plantaire.fr/index.php/accueil-mairie-de-saint-plantaire/8-decouvrir-la-commune/46-randonnee-fougeres-crozant
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+Conserver les deux hébergements déjà présentés: Gîte l'escapade sur Booking.com, fiche indiquant trois chambres et lit bébé sur demande (ne pas affirmer la gratuité sans vérification), et petite maison proche de la vallée sur Abritel. Vérifier conditions et capacité à la date retenue; ne pas transformer le guide en catalogue ni inventer d'offre de visite affiliée.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+- Distinguer les deux circuits sans dupliquer un guide de randonnée complet; orienter vers les fiches officielles pour les tracés.
+- Ne pas présenter les descriptions de visites intérieures de la forteresse comme des activités disponibles durant les travaux.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+## Article source exact à préserver et améliorer
 
-## Catégories éditoriales autorisées
+Chemin: src/routes/articles/voyages/(2026)/(11)/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres/index.md
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+---
+title: "Crozant en famille: un week-end dans la Vallée des Peintres"
+subtitle: Une balade entre deux rivières, des ruines médiévales et des paysages qui ont inspiré les artistes
+summary: "Dans le nord de la Creuse, découvrez Crozant avec les enfants: sentier des peintres, panoramas, visites saisonnières et idées pour un week-end."
+slug: crozant-en-famille-un-week-end-dans-la-vallee-des-peintres
+status: published
+publishedAt: 2026-11-21T01:57:27+01:00
+updatedAt: null
+category: voyages
+readingTime: 4
+location:
+  city: Crozant
+  department: Creuse
+  region: Nouvelle-Aquitaine
+topic:
+  key: voyages|crozant|crozant-en-famille-un-week-end-dans-la-vallee-des-peintres|2026
+  keywords:
+    - Crozant en famille
+    - Vallée des Peintres Creuse
+    - sentier des peintres Crozant
+image:
+  src: "/images/articles/2026/11/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres.webp"
+  alt: "Ruines de la forteresse de Crozant sur l'éperon dominant la vallée"
+sources:
+  - title: Tourisme Creuse - Circuit pédestre Le sentier des peintres CZ1
+    url: https://www.tourisme-creuse.com/offres/circuit-pedestre-le-sentier-des-peintres-cz1-crozant-fr-4073562/
+  - title: Tourisme Creuse - Forteresse médiévale de Crozant
+    url: https://www.tourisme-creuse.com/pays-dunois/decouvrir/sites-a-visiter/forteresse-medievale-de-crozant/
+  - title: Office de tourisme de la Vallée de la Creuse - Musée Hôtel Lépinat
+    url: https://www.destinationvalleedelacreuse.fr/offres/musees-et-centres-dinterpretation/musee-hotel-lepinat/
+  - title: Tourisme Creuse - Petit train touristique de la Vallée des Peintres
+    url: https://www.tourisme-creuse.com/pays-dunois/decouvrir/petit-train-touristique-de-la-vallee-des-peintres/
+affiliate:
+  enabled: true
+  type: travel
+  destination: Crozant
+---
+<!-- article-image-credit -->
+*Photo: [Daniel Jolivet](https://commons.wikimedia.org/wiki/File:Crozant_(Creuse)._(17638984171).jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Snapshot GSC préparé
+À Crozant, dans le nord de la Creuse, les ruines d'une forteresse dominent la rencontre de la Creuse et de la Sédelle. Les vallées boisées, les rochers et les reflets de l'eau ont inspiré des peintres comme Claude Monet et Armand Guillaumin. Aujourd'hui, ces paysages se découvrent en famille au fil d'une promenade, avec la possibilité de prolonger la sortie sur deux jours.
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-05T07:31:59.238Z",
-  "dataThrough": "2026-12-03",
-  "from": "2026-11-06",
-  "refresh": [
-    {
-      "url": "/articles/voyages/cherrueix-en-famille-decouvrir-le-char-a-voile-dans-la-baie-du-mont-saint-michel/",
-      "title": "Cherrueix en famille: découvrir le char à voile dans la baie du Mont-Saint-Michel",
-      "category": "voyages",
-      "publishedAt": "2026-11-23T22:02:40+01:00",
-      "location": {
-        "city": "Cherrueix",
-        "department": "Ille-et-Vilaine",
-        "region": "Bretagne"
-      },
-      "ageDays": 12,
-      "rapidDrop": true,
-      "peakStart": "2026-11-25",
-      "peakEnd": "2026-11-27",
-      "recentStart": "2026-12-01",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 44,
-      "recentImpressions": 5,
-      "score": 117,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 44 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.027,
-      "focusQueries": [
-        "centre de char à voile char en baie",
-        "char en baie",
-        "char à voile cherrueix",
-        "char a voile cherrueix",
-        "char à voile mont saint michel"
-      ]
-    },
-    {
-      "url": "/articles/activites/le-pal-2027-en-famille-une-ou-deux-journees-entre-animaux-et-attractions/",
-      "title": "Le PAL 2027 en famille: une ou deux journées entre animaux et attractions ?",
-      "category": "activites",
-      "publishedAt": "2026-11-05T13:02:56+01:00",
-      "location": {
-        "city": "Saint-Pourçain-sur-Besbre",
-        "department": "Allier",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-11-06",
-      "peakEnd": "2026-11-08",
-      "recentStart": "2026-12-01",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 34,
-      "recentImpressions": 10,
-      "score": 72,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 34 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.167,
-      "focusQueries": [
-        "le pal ouverture 2027",
-        "ouverture le pal 2027",
-        "ouverture pal 2027",
-        "date ouverture le pal 2027",
-        "entre pal"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/transaltitude-hiver-2026-2027-partir-a-la-neige-en-isere-sans-voiture/",
-      "title": "Transaltitude hiver 2026-2027: partir à la neige en Isère sans voiture",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-20T21:58:00+01:00",
-      "location": {
-        "city": "",
-        "department": "Isère",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 15,
-      "rapidDrop": true,
-      "peakStart": "2026-11-22",
-      "peakEnd": "2026-11-24",
-      "recentStart": "2026-12-01",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 24,
-      "recentImpressions": 4,
-      "score": 60,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 24 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "neige",
-        "neige grenoble 2026"
-      ]
-    },
-    {
-      "url": "/articles/voyages/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres/",
-      "title": "Crozant en famille: un week-end dans la Vallée des Peintres",
-      "category": "voyages",
-      "publishedAt": "2026-11-21T01:57:27+01:00",
-      "location": {
-        "city": "Crozant",
-        "department": "Creuse",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 14,
-      "rapidDrop": true,
-      "peakStart": "2026-11-22",
-      "peakEnd": "2026-11-24",
-      "recentStart": "2026-12-01",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 28,
-      "recentImpressions": 8,
-      "score": 60,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 28 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.059,
-      "focusQueries": [
-        "vallée des peintres",
-        "crozant la vallée des peintres",
-        "vallée des peintres crozant",
-        "la vallée des peintres",
-        "vallée des peintres creuse"
-      ]
-    },
-    {
-      "url": "/articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/",
-      "title": "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?",
-      "category": "evenements",
-      "publishedAt": "2026-11-21T05:58:01+01:00",
-      "location": {
-        "city": "",
-        "department": "Lozère",
-        "region": "Occitanie"
-      },
-      "ageDays": 14,
-      "rapidDrop": true,
-      "peakStart": "2026-11-24",
-      "peakEnd": "2026-11-26",
-      "recentStart": "2026-12-01",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 23,
-      "recentImpressions": 1,
-      "score": 66,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": []
-    },
-    {
-      "url": "/articles/evenements/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye/",
-      "title": "Musée Maurice Denis en famille: découvrir les Nabis à Saint-Germain-en-Laye",
-      "category": "evenements",
-      "publishedAt": "2026-11-17T20:57:01+01:00",
-      "location": {
-        "city": "Saint-Germain-en-Laye",
-        "department": "Yvelines",
-        "region": "Île-de-France"
-      },
-      "ageDays": 18,
-      "rapidDrop": false,
-      "peakStart": "2026-11-20",
-      "peakEnd": "2026-11-26",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 209,
-      "recentImpressions": 134,
-      "score": 75,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "musée Maurice Denis en famille",
-        "exposition Maurice Denis collectionneur",
-        "Saint-Germain-en-Laye enfants"
-      ]
-    },
-    {
-      "url": "/articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/",
-      "title": "SnowWorld Amnéville en famille: luge, bouées ou ski ?",
-      "category": "activites",
-      "publishedAt": "2026-11-01T00:58:13+01:00",
-      "location": {
-        "city": "Amnéville",
-        "department": "Moselle",
-        "region": "Grand Est"
-      },
-      "ageDays": 34,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 72,
-      "recentImpressions": 82,
-      "score": 43.2,
-      "signal": "search_potential",
-      "basis": "Page visible avec 82 impressions, 0 clics et une position moyenne de 6.366 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "SnowWorld Amnéville en famille",
-        "luge Amnéville",
-        "tubing Amnéville",
-        "ski indoor Moselle"
-      ]
-    },
-    {
-      "url": "/articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/",
-      "title": "Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille",
-      "category": "sorties",
-      "publishedAt": "2026-09-27T14:41:35+02:00",
-      "location": {
-        "city": "Bordeaux",
-        "department": "Gironde",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 69,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 98,
-      "recentImpressions": 57,
-      "score": 41,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Planète Préhistorique Bordeaux enfants",
-        "Bassins des Lumières dinosaures"
-      ]
-    },
-    {
-      "url": "/articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/",
-      "title": "Odyssée Lumineuse 2026-2027 à Paris: billets, dates et visite en famille",
-      "category": "evenements",
-      "publishedAt": "2026-10-26T15:30:14.193Z",
-      "location": {
-        "city": "Paris",
-        "department": "Paris",
-        "region": "Île-de-France"
-      },
-      "ageDays": 40,
-      "rapidDrop": false,
-      "peakStart": "2026-11-08",
-      "peakEnd": "2026-11-14",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 20,
-      "recentImpressions": 15,
-      "score": 37.857,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Odyssée Lumineuse Paris 2026 2027",
-        "Parc Floral illuminations enfants",
-        "billets Odyssée Lumineuse daté Open",
-        "Odyssée Lumineuse jours fermeture"
-      ]
-    },
-    {
-      "url": "/articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/",
-      "title": "Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations",
-      "category": "evenements",
-      "publishedAt": "2026-10-28T15:29:23.280Z",
-      "location": {
-        "city": "Avignon",
-        "department": "Vaucluse",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 38,
-      "rapidDrop": false,
-      "peakStart": "2026-11-08",
-      "peakEnd": "2026-11-14",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 7,
-      "recentImpressions": 23,
-      "score": 37.3,
-      "signal": "search_potential",
-      "basis": "Page visible avec 23 impressions, 0 clics et une position moyenne de 7.565 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "marché de Noël Avignon 2026",
-        "Noël Avignon place de l'Horloge",
-        "marché de Noël des commerçants Avignon horaires"
-      ]
-    },
-    {
-      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
-      "title": "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès",
-      "category": "evenements",
-      "publishedAt": "2026-10-29T11:32:05.183Z",
-      "location": {
-        "city": "Clermont-Ferrand",
-        "department": "Puy-de-Dôme",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 37,
-      "rapidDrop": false,
-      "peakStart": "2026-11-19",
-      "peakEnd": "2026-11-25",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 21,
-      "recentImpressions": 19,
-      "score": 36.9,
-      "signal": "search_potential",
-      "basis": "Page visible avec 19 impressions, 0 clics et une position moyenne de 9.368 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "marché de Noël Clermont-Ferrand 2026",
-        "marché de Noël place de Jaude horaires",
-        "Noël Clermont-Ferrand enfants",
-        "animations marché de Noël Clermont-Ferrand 2026"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/",
-      "title": "Marché de Noël d’Orléans 2026 en famille: horaires, lieux et manèges",
-      "category": "evenements",
-      "publishedAt": "2026-10-25T07:29:46.951Z",
-      "location": {
-        "city": "Orléans",
-        "department": "Loiret",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 41,
-      "rapidDrop": false,
-      "peakStart": "2026-11-15",
-      "peakEnd": "2026-11-21",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 10,
-      "recentImpressions": 14,
-      "score": 36.4,
-      "signal": "search_potential",
-      "basis": "Page visible avec 14 impressions, 0 clics et une position moyenne de 6.214 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "marché de Noël Orléans 2026",
-        "Noël Orléans enfants",
-        "manèges Orléans janvier 2027"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-a-aix-en-provence-2026-en-famille-marches-santons-ou-maneges/",
-      "title": "Noël à Aix-en-Provence 2026 en famille: marchés, santons et manèges",
-      "category": "evenements",
-      "publishedAt": "2026-10-25T15:16:03.486Z",
-      "location": {
-        "city": "Aix-en-Provence",
-        "department": "Bouches-du-Rhône",
-        "region": "Provence-Alpes-Côte d'Azur"
-      },
-      "ageDays": 41,
-      "rapidDrop": false,
-      "peakStart": "2026-11-12",
-      "peakEnd": "2026-11-18",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 10,
-      "recentImpressions": 7,
-      "score": 35.7,
-      "signal": "search_potential",
-      "basis": "Page visible avec 7 impressions, 0 clics et une position moyenne de 7.714 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Noël Aix-en-Provence 2026 en famille",
-        "marché de Noël Aix-en-Provence 2026 horaires",
-        "foire aux santons Aix 2026",
-        "manèges Noël Aix 2026",
-        "marché des 13 desserts Aix 2026"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/ludotheque-du-choletais-jouer-sur-place-et-emprunter-en-famille/",
-      "title": "Ludothèque du Choletais: jouer sur place et emprunter en famille",
-      "category": "parentalite",
-      "publishedAt": "2026-10-25T02:35:14+02:00",
-      "location": {
-        "city": "Cholet",
-        "department": "Maine-et-Loire",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 41,
-      "rapidDrop": false,
-      "peakStart": "2026-11-19",
-      "peakEnd": "2026-11-25",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 6,
-      "recentImpressions": 6,
-      "score": 35.6,
-      "signal": "search_potential",
-      "basis": "Page visible avec 6 impressions, 0 clics et une position moyenne de 7.333 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "ludothèque du Choletais",
-        "jeux en famille à Cholet",
-        "emprunter des jeux"
-      ]
-    },
-    {
-      "url": "/articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/",
-      "title": "Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël",
-      "category": "evenements",
-      "publishedAt": "2026-10-29T00:28:19.615Z",
-      "location": {
-        "city": "Grenoble",
-        "department": "Isère",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 37,
-      "rapidDrop": false,
-      "peakStart": "2026-11-14",
-      "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-27",
-      "recentEnd": "2026-12-03",
-      "peakImpressions": 7,
-      "recentImpressions": 5,
-      "score": 35.5,
-      "signal": "search_potential",
-      "basis": "Page visible avec 5 impressions, 0 clics et une position moyenne de 10 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "marché de Noël Grenoble 2026",
-        "Père Noël Grenoble 2026",
-        "marché de Noël Grenoble horaires famille"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
-      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
-      "category": "evenements",
-      "recentImpressions": 1688,
-      "recentClicks": 29,
-      "recentPosition": 7.676,
-      "retention": 3.24
-    },
-    {
-      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
-      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
-      "category": "evenements",
-      "recentImpressions": 749,
-      "recentClicks": 28,
-      "recentPosition": 6.672,
-      "retention": 1.863
-    },
-    {
-      "url": "/articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/",
-      "title": "Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils",
-      "category": "evenements",
-      "recentImpressions": 1493,
-      "recentClicks": 27,
-      "recentPosition": 5.754,
-      "retention": 1.85
-    },
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 326,
-      "recentClicks": 15,
-      "recentPosition": 4.11,
-      "retention": 0.811
-    },
-    {
-      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
-      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
-      "category": "voyages",
-      "recentImpressions": 1664,
-      "recentClicks": 11,
-      "recentPosition": 8.135,
-      "retention": 1.001
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 458,
-      "recentClicks": 9,
-      "recentPosition": 7.013,
-      "retention": 0.872
-    },
-    {
-      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
-      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
-      "category": "evenements",
-      "recentImpressions": 418,
-      "recentClicks": 7,
-      "recentPosition": 7.667,
-      "retention": 1.058
-    },
-    {
-      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
-      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
-      "category": "evenements",
-      "recentImpressions": 255,
-      "recentClicks": 6,
-      "recentPosition": 5.961,
-      "retention": 0.988
-    },
-    {
-      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
-      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
-      "category": "maison",
-      "recentImpressions": 132,
-      "recentClicks": 6,
-      "recentPosition": 6.773,
-      "retention": 1.222
-    },
-    {
-      "url": "/articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/",
-      "title": "Noël à Brive 2026 en famille: animations, dates et parcours",
-      "category": "evenements",
-      "recentImpressions": 239,
-      "recentClicks": 5,
-      "recentPosition": 8.774,
-      "retention": 1.106
-    }
-  ],
-  "excluded": {
-    "expired": 211,
-    "cooling": 70
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+**À savoir avant de partir:** la forteresse est fermée pour travaux depuis le 1er septembre 2026. Sa réouverture est envisagée au printemps 2027, sans date confirmée. Les panoramas restent l'intérêt principal d'une visite pendant cette période, sous réserve des accès autorisés.
 
-## Catalogue ciblé (doublons et publications récentes)
+## Le sentier des peintres: une boucle de 4 km
 
-### Articles comparables et publications récentes
+<!-- article-image-body:01 -->
 
-- /articles/voyages/cherrueix-en-famille-decouvrir-le-char-a-voile-dans-la-baie-du-mont-saint-michel/ | Cherrueix en famille: découvrir le char à voile dans la baie du Mont-Saint-Michel | voyages | Cherrueix, Ille-et-Vilaine, Bretagne
-- /articles/bons-plans/le-mont-saint-michel-en-famille-a-petit-prix-en-automne-et-en-hiver/ | Le Mont-Saint-Michel en famille à petit prix en automne et en hiver | bons-plans | Le Mont-Saint-Michel, Manche, Normandie
-- /articles/evenements/terra-aletia-saint-malo-famille-2026/ | Terra Aletia 2026 à Saint-Malo: un voyage immersif dans l’univers des corsaires | evenements | Saint-Malo, Ille-et-Vilaine, Bretagne
-- /articles/voyages/mont-saint-michel-en-famille-en-2026-une-journee-ou-un-week-end-ou-dormir-et-quel-budget-prevoir/ | Mont-Saint-Michel en famille en 2026: une journée ou un week-end, où dormir et quel budget prévoir | voyages | Le Mont-Saint-Michel, Manche, Normandie
-- /articles/activites/le-pal-2027-en-famille-une-ou-deux-journees-entre-animaux-et-attractions/ | Le PAL 2027 en famille: ouverture, billets et Pass Saison | activites | Saint-Pourçain-sur-Besbre, Allier, Auvergne-Rhône-Alpes
-- /articles/activites/o-fun-park-en-famille-en-basse-saison-2026-activites-tarifs-et-ages/ | O'Fun Park en famille en basse saison 2026: activités, tarifs et âges | activites | Le Bernard, Vendée, Pays de la Loire
-- /articles/maison/saison-cyclonique-en-guadeloupe-comment-preparer-sa-maison-en-famille/ | Saison cyclonique en Guadeloupe: comment préparer sa maison en famille | maison | Basse-Terre, Guadeloupe, Guadeloupe
-- /articles/bons-plans/la-roche-jagu-en-famille-a-l-automne-hiver-2026-parc-gratuit-tarifs-et-jours-d-ouverture/ | La Roche-Jagu en famille à l'automne-hiver 2026: parc gratuit, tarifs et jours d'ouverture | bons-plans | Ploëzal, Côtes-d'Armor, Bretagne
-- /articles/vie-pratique/transaltitude-hiver-2026-2027-partir-a-la-neige-en-isere-sans-voiture/ | Transaltitude hiver 2026-2027: partir à la neige en Isère sans voiture | vie-pratique | Isère, Auvergne-Rhône-Alpes
-- /articles/cuisine/3-recettes-de-l-isere-faciles-a-preparer-en-famille/ | 3 recettes de l'Isère faciles à préparer en famille | cuisine | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/voyages/chamrousse-en-famille-quel-secteur-choisir-pour-l-hiver-2026-2027/ | Chamrousse en famille: quel secteur choisir pour l'hiver 2026-2027? | voyages | Chamrousse, Isère, Auvergne-Rhône-Alpes
-- /articles/parentalite/laep-a-grenoble-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Grenoble: où aller avec un enfant de moins de 6 ans? | parentalite | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/voyages/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres/ | Crozant en famille: un week-end dans la Vallée des Peintres | voyages | Crozant, Creuse, Nouvelle-Aquitaine
+![La rivière Sédelle bordée de végétation à Crozant dans la Creuse](/images/articles/2026/11/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres-body-01.webp)
+
+*Photo: [Peyot](https://commons.wikimedia.org/wiki/File:La_Sedelle_-_Crozant_(Creuse).JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le [sentier des peintres CZ1](https://www.tourisme-creuse.com/offres/circuit-pedestre-le-sentier-des-peintres-cz1-crozant-fr-4073562/) est une boucle de **4 km**, classée facile par l'office de tourisme, avec environ **60 m de dénivelé positif**. La fiche annonce **45 minutes de marche**; avec des enfants, prévoyez plutôt une heure et demie ou davantage pour profiter des arrêts.
+
+Depuis Crozant, suivez le **balisage jaune marqué d'une palette de peintre**. Des panneaux présentent les artistes venus travailler dans la vallée. Téléchargez la fiche ou la trace du circuit avant de partir pour retrouver facilement l'itinéraire.
+
+La promenade se prête à un petit jeu d'observation: choisir un panorama, comparer les couleurs de l'eau et des arbres, puis imaginer ce que chacun peindrait. Le paysage change avec la lumière, comme dans les tableaux qui ont fait connaître la vallée.
+
+**Avec de jeunes enfants**, vous pouvez préférer un aller-retour plus court depuis le village plutôt que la boucle entière. Les chemins naturels peuvent être humides et glissants. Prévoyez des chaussures adaptées et ne comptez pas sur une poussette pour effectuer le circuit: son accessibilité n'est pas confirmée.
+
+## La forteresse: des ruines à admirer de l'extérieur
+
+Sur un éperon rocheux au-dessus de la confluence, les vestiges médiévaux offrent un décor impressionnant. Leur position permet aussi d'expliquer aux enfants pourquoi les fortifications étaient souvent bâties en hauteur, au-dessus des voies de passage.
+
+La [page de la forteresse](https://www.tourisme-creuse.com/pays-dunois/decouvrir/sites-a-visiter/forteresse-medievale-de-crozant/) confirme la fermeture pour travaux depuis septembre 2026 et une réouverture envisagée au printemps 2027. Respectez les clôtures et les déviations éventuelles: les points de vue extérieurs ne donnent pas accès à l'enceinte. Le site intérieur est par ailleurs signalé comme inaccessible aux poussettes et aux personnes à mobilité réduite.
+
+## Deux découvertes à garder pour la saison touristique
+
+<!-- article-image-body:02 -->
+
+![Tableau de la vallée de la Sédelle à Crozant peint par Armand Guillaumin en 1907](/images/articles/2026/11/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres-body-02.webp)
+
+*Photo: [José Luiz](https://commons.wikimedia.org/wiki/File:%27The_Valley_of_the_Sedelle,_Crozant%27_(1907)_by_Armand_Guillaumin_-_Museo_Soumaya_-_Mexico_2024.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+La Vallée des Peintres ne se limite pas aux paysages. À Crozant, le [musée Hôtel Lépinat](https://www.destinationvalleedelacreuse.fr/offres/musees-et-centres-dinterpretation/musee-hotel-lepinat/), au 5 rue Armand Guillaumin, raconte l'histoire des artistes qui ont fréquenté la région. **Sa saison 2026 s'est terminée le 11 novembre**. Consultez les prochaines dates d'ouverture avant de prévoir une visite.
+
+Le [petit train touristique de la Vallée des Peintres](https://www.tourisme-creuse.com/pays-dunois/decouvrir/petit-train-touristique-de-la-vallee-des-peintres/) propose une balade commentée d'environ **une heure** au départ du bourg de Crozant. Sa saison 2026 allait du **1er avril au 2 novembre**. Il ne faut donc pas compter dessus pour une sortie hivernale; les dates de la prochaine saison restent à vérifier.
+
+## Organiser une journée ou un week-end
+
+**En une journée**, commencez par les vues sur la forteresse et le village, puis parcourez le sentier des peintres si les conditions le permettent. Gardez du temps pour les pauses et le déjeuner, sans chercher à multiplier les visites.
+
+**Sur deux jours**, consacrez la première journée à Crozant et à la balade. Le lendemain, explorez les environs à votre rythme ou ajoutez le musée ou le petit train pendant leur période d'ouverture, après vérification des horaires.
+
+En automne et en hiver, les sols peuvent être glissants et les visites intérieures saisonnières ne constituent pas un repli assuré. Vérifiez l'état du parcours et la météo avant de vous déplacer. Pour un enfant en poussette ou une personne ayant des difficultés à marcher, demandez conseil à l'office de tourisme sur les points de vue réellement accessibles.
+
+## Où dormir pour profiter de la vallée ?
+
+Pour passer une nuit à Crozant, le [Gîte l'escapade sur Booking.com](https://www.booking.com/hotel/fr/gite-l-escapade-crozant.fr.html) propose trois chambres, une cuisine et un parking. Pour une famille de quatre personnes, la [petite maison près de la Vallée des Peintres sur Abritel](https://www.abritel.fr/location-vacances/p2401111) est une autre piste, avec deux chambres et une cuisine. Vérifiez les caractéristiques, les tarifs et les disponibilités correspondant à vos dates avant de réserver.
+
+Avant le départ, consultez une dernière fois la [fiche du sentier](https://www.tourisme-creuse.com/offres/circuit-pedestre-le-sentier-des-peintres-cz1-crozant-fr-4073562/) et les [informations sur les travaux de la forteresse](https://www.tourisme-creuse.com/pays-dunois/decouvrir/sites-a-visiter/forteresse-medievale-de-crozant/): les conditions d'accès peuvent évoluer.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/voyages/le-mans-sans-voiture-avec-des-enfants-ou-dormir-et-comment-organiser-un-week-end/ | Le Mans sans voiture avec des enfants: où dormir et comment organiser un week-end | voyages | Le Mans, Sarthe, Pays de la Loire
 - /articles/voyages/mulhouse-sans-voiture-avec-des-enfants-comment-organiser-2-jours/ | Mulhouse sans voiture avec des enfants: comment organiser 2 jours | voyages | Mulhouse, Haut-Rhin, Grand Est
 - /articles/voyages/ou-dormir-a-angouleme-avec-des-enfants-pour-visiter-la-ville-a-pied/ | Où dormir à Angoulême avec des enfants pour visiter la ville à pied | voyages | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/ | Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ? | evenements | Lozère, Occitanie
-- /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/bons-plans/pass-lozere-comment-profiter-des-reductions-en-famille/ | Pass'Lozère: comment profiter des réductions en famille | bons-plans | Mende, Lozère, Occitanie
-- /articles/evenements/bedecine-2026-a-illzach-en-famille-ateliers-et-spectacles-selon-l-age/ | Bédéciné 2026 à Illzach en famille: ateliers, spectacles et billets | evenements | Illzach, Haut-Rhin, Grand Est
-- /articles/evenements/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye/ | Musée Maurice Denis en famille: découvrir les Nabis à Saint-Germain-en-Laye | evenements | Saint-Germain-en-Laye, Yvelines, Île-de-France
-- /articles/voyages/musee-du-jouet-de-poissy-en-famille-visite-tarifs-et-exposition-sur-le-precinema/ | Musée du Jouet de Poissy en famille: visite, tarifs et exposition sur le précinéma | voyages | Poissy, Yvelines, Île-de-France
-- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
-- /articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/ | SnowWorld Amnéville en famille: luge, bouées ou ski ? | activites | Amnéville, Moselle, Grand Est
-- /articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/ | Luminescences 2026-2027 au zoo d'Amnéville: billets, pass annuel et horaires | evenements | Amnéville, Moselle, Grand Est
-- /articles/sorties/chateau-de-sierck-en-famille-tarifs-2026-jeux-et-conseils-de-visite/ | Château de Sierck en famille: tarifs 2026, jeux et conseils de visite | sorties | Sierck-les-Bains, Moselle, Grand Est
-- /articles/sorties/musee-cour-or-metz-ateliers-famille-ete-2026/ | Musée de La Cour d’Or à Metz en famille: prochains ateliers en septembre 2026 | sorties | Metz, Moselle, Grand Est
-- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/sorties/cite-du-vin-a-bordeaux-en-famille-tarifs-duree-et-conseils-de-visite/ | Cité du Vin à Bordeaux en famille: tarifs, durée et conseils de visite | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/sorties/visites-famille-art-deco-bordeaux-2026/ | Art déco à Bordeaux: deux visites en famille au MusBA en 2026 | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/bons-plans/bordeaux-citypass-en-famille-quel-pass-choisir-pour-economiser/ | Bordeaux CityPass en famille: quel pass choisir pour économiser ? | bons-plans | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/ | Odyssée Lumineuse 2026-2027 à Paris: billets, dates et visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/activites/jeux-nature-gratuits-au-parc-floral-de-paris-le-18-novembre-2026-quel-jeu-selon-l-age/ | Jeux nature gratuits au Parc floral de Paris le 18 novembre 2026 | activites | Paris, Paris, Île-de-France
-- /articles/evenements/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille/ | Féeries de Noël 2026 à Paris: billets, patinoire et parcours en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/creations-savoir-faire-2026-a-paris-en-famille-quel-jour-et-quels-ateliers-choisir/ | Créations & savoir-faire 2026 à Paris en famille: billets, ateliers et dates | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | Noël 2026 à Toulon en famille: marché, patinoire et horaires | evenements | Toulon, Var, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/creche-a-clermont-ferrand-quand-deposer-la-pre-inscription-et-comment-la-faire/ | Crèche à Clermont-Ferrand: quand déposer la pré-inscription et comment la faire | parentalite | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/activites/l-aventure-michelin-en-famille-a-clermont-ferrand/ | L’Aventure Michelin en famille à Clermont-Ferrand | activites | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/ | Marché de Noël d’Orléans 2026 en famille: horaires, lieux et manèges | evenements | Orléans, Loiret, Centre-Val de Loire
-- /articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/ | Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges | evenements | Montpellier, Hérault, Occitanie
-- /articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/ | Parc floral d’Orléans gratuit en hiver: horaires et sortie avec les enfants | bons-plans | Orléans, Loiret, Centre-Val de Loire
-- /articles/evenements/noel-a-aix-en-provence-2026-en-famille-marches-santons-ou-maneges/ | Noël à Aix-en-Provence 2026 en famille: marchés, santons et manèges | evenements | Aix-en-Provence, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur
-- /articles/cuisine/food-tour-a-aix-en-provence-avec-des-enfants-lequel-choisir-en-2026/ | Food tour à Aix-en-Provence avec des enfants: lequel choisir en 2026? | cuisine | Aix-en-Provence, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
-- /articles/evenements/foire-aux-santons-de-marseille-2026-en-famille-quand-venir-et-que-voir/ | Foire aux santons de Marseille 2026: horaires et visite en famille | evenements | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/ludotheque-du-choletais-jouer-sur-place-et-emprunter-en-famille/ | Ludothèque du Choletais: jouer sur place et emprunter en famille | parentalite | Cholet, Maine-et-Loire, Pays de la Loire
-- /articles/vie-pratique/ludotheques-dans-le-gers-ou-jouer-et-emprunter-des-jeux-en-famille/ | Ludothèques dans le Gers: où jouer et emprunter des jeux en famille | vie-pratique | Auch, Gers, Occitanie
-- /articles/vie-pratique/ludotheques-en-sarthe-ou-jouer-et-emprunter-des-jeux-avec-les-enfants/ | Ludothèques en Sarthe: où jouer et emprunter des jeux avec les enfants ? | vie-pratique | Sarthe, Pays de la Loire
-- /articles/vie-pratique/ludotheques-du-val-de-marne-ou-jouer-en-famille-et-emprunter-des-jeux/ | Ludothèques du Val-de-Marne: où jouer en famille et emprunter des jeux ? | vie-pratique | Val-de-Marne, Île-de-France
-- /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
-- /articles/evenements/marche-de-noel-de-bordeaux-2026-en-famille-dates-animations-et-acces/ | Marché de Noël de Bordeaux 2026 en famille: horaires, animations et budget | evenements | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille | evenements | Nevers, Nièvre, Bourgogne-Franche-Comté
-- /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
-- /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | Noël à Caen 2026 en famille: marché de Noël et visite illuminée | evenements | Caen, Calvados, Normandie
-- /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | Noël à Pau 2026 en famille: marchés, village et illuminations | evenements | Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/ | Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants | evenements | Le Mans, Sarthe, Pays de la Loire
-- /articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/ | Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils | evenements | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/sorties/musee-de-la-bd-a-angouleme-en-famille-tarifs-horaires-et-conseils-de-visite/ | Musée de la BD à Angoulême en famille: tarifs, horaires et conseils de visite | sorties | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/parentalite/decouvrir-la-bd-avec-ses-enfants-a-angouleme/ | Découvrir la BD avec ses enfants à Angoulême | parentalite | Angoulême, Charente, Nouvelle-Aquitaine
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/activites/parc-animalier-des-angles-en-famille-quel-circuit-choisir-et-comment-preparer-la-visite/ | Parc animalier des Angles en famille: quel circuit choisir et comment préparer la visite ? | activites | Les Angles, Pyrénées-Orientales, Occitanie
-- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
-- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
-- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
-- /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille | evenements | Champs-sur-Marne, Seine-et-Marne, Île-de-France
-- /articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/ | Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille | evenements | Sigean, Aude, Occitanie
-- /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | Réserve Africaine de Sigean: combien de temps prévoir entre safari et visite à pied ? | sorties | Sigean, Aude, Occitanie
-- /articles/evenements/chambly-kids-festival-2027-quatre-spectacles-pour-les-enfants-dates-et-ages/ | Chambly Kids Festival 2027: quatre spectacles pour les enfants, dates et âges | evenements | Chambly, Oise, Hauts-de-France
-- /articles/evenements/festival-tete-de-mioche-2027-a-l-horme-quels-spectacles-choisir-avec-les-enfants/ | Festival Tête de mioche 2027 à L'Horme: quels spectacles choisir avec les enfants ? | evenements | L'Horme, Loire, Auvergne-Rhône-Alpes
-- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
-- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
-- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
-- /articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/ | Noël à Brive 2026 en famille: animations, dates et parcours | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
-- /articles/evenements/foire-du-livre-de-brive-2026-en-famille-quel-jour-venir-avec-les-enfants/ | Foire du livre de Brive 2026 en famille: dates, auteurs jeunesse et conseils de visite | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
-- /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | Noël 2026 à Paris La Défense en famille: marché, animations et patinoire | evenements | Puteaux, Hauts-de-Seine, Île-de-France
-- /articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/ | Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit? | parentalite | Eure-et-Loir, Centre-Val de Loire
-- /articles/activites/depuis-sagone-decouvrir-le-maquis-corse-en-4x4-avec-des-enfants/ | Depuis Sagone, découvrir le maquis corse en 4x4 avec des enfants | activites | Corse-du-Sud, Corse
-- /articles/maison/garder-sa-maison-fraiche-en-martinique-ombre-ventilation-et-brasseurs-d-air/ | Garder sa maison fraîche en Martinique: ombre, ventilation et brasseurs d'air | maison | Martinique, Martinique
-- /articles/sorties/musee-grevin-a-paris-en-famille-que-voir-et-quel-billet-choisir/ | Musée Grévin à Paris en famille: que voir et quel billet choisir? | sorties | Paris, Paris, Île-de-France
-- /articles/bons-plans/deux-musees-a-perigueux-en-famille-gratuites-et-billet-jumele/ | Deux musées à Périgueux en famille: gratuités et billet jumelé | bons-plans | Périgueux, Dordogne, Nouvelle-Aquitaine
-- /articles/evenements/noel-2026-a-loches-en-famille-la-belle-et-la-bete-au-logis-royal/ | Noël 2026 à Loches en famille: La Belle et la Bête au Logis royal | evenements | Loches, Indre-et-Loire, Centre-Val de Loire
-- /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/ | Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille | cuisine | Drôme, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/aller-a-la-neige-sans-voiture-depuis-nice-en-famille-les-bus-de-l-hiver-2026-2027/ | Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027 | vie-pratique | Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/voyages/week-end-au-lac-des-settons-ou-dormir-et-que-faire-avec-des-enfants/ | Week-end au lac des Settons: où dormir et que faire avec des enfants | voyages | Montsauche-les-Settons, Nièvre, Bourgogne-Franche-Comté
+- /articles/cuisine/week-end-gourmand-a-felletin-en-famille-marche-specialites-creusoises-et-bonnes-adresses/ | Week-end gourmand à Felletin en famille: marché, spécialités creusoises et bonnes adresses | cuisine | Felletin, Creuse, Nouvelle-Aquitaine
+- /articles/voyages/lyons-la-foret-avec-des-enfants-journee-ou-week-end-dans-le-village-et-la-foret/ | Lyons-la-Forêt avec des enfants: journée ou week-end dans le village et la forêt? | voyages | Lyons-la-Forêt, Eure, Normandie
+- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/voyages/week-end-a-belfort-sans-voiture-avec-des-enfants-ou-dormir-et-comment-s-organiser/ | Week-end à Belfort sans voiture avec des enfants: où dormir et comment s'organiser | voyages | Belfort, Territoire de Belfort, Bourgogne-Franche-Comté
+- /articles/voyages/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres/ | Crozant en famille: un week-end dans la Vallée des Peintres | voyages | Crozant, Creuse, Nouvelle-Aquitaine
+- /articles/sorties/cite-de-la-tapisserie-a-aubusson-en-famille-miyazaki-oeuvres-et-visite/ | Cité de la tapisserie à Aubusson en famille: Miyazaki, œuvres et visite | sorties | Aubusson, Creuse, Nouvelle-Aquitaine
+- /articles/bons-plans/loups-de-chabrieres-en-famille-quel-pass-choisir-en-2026/ | Loups de Chabrières en famille: préparer la visite en 2026 | bons-plans | Sainte-Feyre, Creuse, Nouvelle-Aquitaine
+- /articles/parentalite/trouver-un-mode-de-garde-a-gueret-a-quoi-sert-le-relais-petite-enfance/ | Trouver un mode de garde à Guéret: à quoi sert le Relais Petite Enfance? | parentalite | Guéret, Creuse, Nouvelle-Aquitaine
 - /articles/voyages/saint-malo-avec-des-ados-le-jeu-de-piste-dans-le-sillage-du-corsaire/ | Saint-Malo avec des ados: le jeu de piste Dans le sillage du Corsaire | voyages | Saint-Malo, Ille-et-Vilaine, Bretagne
-- /articles/sorties/tunnels-de-lave-a-sainte-rose-quelle-exploration-choisir-avec-des-enfants/ | Tunnels de lave à Sainte-Rose: quelle exploration choisir avec des enfants ? | sorties | Sainte-Rose, La Réunion, La Réunion
-- /articles/bons-plans/dans-le-cher-voyager-en-famille-moins-cher-avec-remi-billets-pass-et-reductions/ | Dans le Cher, voyager en famille moins cher avec Rémi: billets, pass et réductions | bons-plans | Cher, Centre-Val de Loire
 - /articles/voyages/le-hameau-duboeuf-en-famille-collections-cinemas-et-spectacle-de-la-gare/ | Le Hameau Dubœuf en famille: collections, cinémas et spectacle de la Gare | voyages | Romanèche-Thorins, Saône-et-Loire, Bourgogne-Franche-Comté
-- /articles/sorties/la-ferme-aux-crocodiles-en-famille-une-sortie-d-hiver-a-pierrelatte/ | La Ferme aux Crocodiles en famille: une sortie d’hiver à Pierrelatte | sorties | Pierrelatte, Drôme, Auvergne-Rhône-Alpes
-- /articles/parentalite/mode-de-garde-en-guadeloupe-comment-les-relais-petite-enfance-aident-les-parents/ | Mode de garde en Guadeloupe: comment les relais petite enfance aident les parents | parentalite | Guadeloupe, Guadeloupe
-- /articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/ | Pilao mahorais au poulet: une recette familiale de riz aux épices | cuisine | Mayotte, Mayotte
-- /articles/evenements/manger-les-images-au-mucem-avec-les-enfants-des-8-ans/ | « Manger les images » au Mucem avec les enfants dès 8 ans | evenements | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/maison/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin/ | Composter en Charente-Maritime: quelles solutions avec ou sans jardin ? | maison | Charente-Maritime, Nouvelle-Aquitaine
-- /articles/activites/abbaye-de-fontfroide-en-famille-une-chasse-au-tresor-au-coeur-du-moyen-age/ | Abbaye de Fontfroide en famille: une chasse au trésor au cœur du Moyen Âge | activites | Narbonne, Aude, Occitanie
-- /articles/activites/aquarium-marin-de-tregastel-en-famille-decouvrir-les-animaux-de-la-manche/ | Aquarium marin de Trégastel en famille: découvrir les animaux de la Manche | activites | Trégastel, Côtes-d'Armor, Bretagne
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
 - /articles/voyages/chateau-de-montsoreau-en-famille-entre-loire-et-art-contemporain/ | Château de Montsoreau en famille: entre Loire et art contemporain | voyages | Montsoreau, Maine-et-Loire, Pays de la Loire
-- /articles/sorties/le-musee-d-art-et-d-archeologie-d-aurillac-en-famille-parapluies-et-tresors-du-cantal/ | Le musée d’art et d’archéologie d’Aurillac en famille: parapluies et trésors du Cantal | sorties | Aurillac, Cantal, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/arriver-a-ajaccio-en-famille-sans-voiture-navette-taxi-et-bagages/ | Arriver à Ajaccio en famille sans voiture: navette, taxi et bagages | vie-pratique | Ajaccio, Corse-du-Sud, Corse
-- /articles/sorties/chateau-et-remparts-de-carcassonne-en-famille-preparer-la-visite-en-hiver/ | Château et remparts de Carcassonne en famille: préparer la visite en hiver | sorties | Carcassonne, Aude, Occitanie
-- /articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/ | Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature | activites | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
-- /articles/maison/composter-en-ariege-quelles-solutions-avec-ou-sans-jardin/ | Composter en Ariège: quelles solutions avec ou sans jardin ? | maison | Ariège, Occitanie
-- /articles/activites/futuroscope-en-famille-choisir-les-attractions-selon-la-taille-et-les-envies/ | Futuroscope en famille: choisir les attractions selon la taille et les envies | activites | Chasseneuil-du-Poitou, Vienne, Nouvelle-Aquitaine
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ? | parentalite | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/activites/petits-architectes-a-la-villa-savoye-de-poissy-une-visite-en-famille/ | Petits architectes à la villa Savoye de Poissy: une visite en famille | activites | Poissy, Yvelines, Île-de-France
+- /articles/voyages/ilet-chancel-en-famille-kayak-iguanes-et-vestiges/ | Îlet Chancel en famille: kayak, iguanes et vestiges | voyages | Le Robert, Martinique, Martinique
+- /articles/voyages/iles-du-salut-depuis-kourou-visiter-l-ile-royale-en-famille/ | Îles du Salut depuis Kourou: visiter l'île Royale en famille | voyages | Guyane, Guyane
+- /articles/voyages/domaine-de-dienne-en-famille-quel-hebergement-insolite-choisir/ | Domaine de Dienné en famille: quel hébergement insolite choisir? | voyages | Dienné, Vienne, Nouvelle-Aquitaine
+- /articles/voyages/chaumont-photo-sur-loire-2026-2027-decouvrir-la-photographie-en-famille/ | Chaumont-Photo-sur-Loire 2026-2027: découvrir la photographie en famille | voyages | Chaumont-sur-Loire, Loir-et-Cher, Centre-Val de Loire
+- /articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/ | Visiter le Théâtre antique d’Orange en famille | voyages | Orange, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/voyages/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite/ | Alligator Bay en famille: découvrir les reptiles et préparer sa visite | voyages | Beauvoir, Manche, Normandie
+- /articles/voyages/samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski/ | Samoëns en famille cet hiver: un premier séjour à la neige avec ou sans ski | voyages | Samoëns, Haute-Savoie, Auvergne-Rhône-Alpes
 
 ### Historique Radar lié
 
-- opportunity | /articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/ | 2026-10-29T08:29:37.767Z
-- opportunity | /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | 2026-10-19T06:36:34.978Z
-- opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
-- opportunity | /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | 2026-11-01T01:35:08.448Z
-- opportunity | /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | 2026-10-31T10:28:17.432Z
-- refresh | /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | 2026-11-16T04:35:04.037Z
-- refresh | /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | 2026-11-30T17:33:30.388Z
-- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
-- opportunity | /articles/evenements/noel-a-aix-en-provence-2026-en-famille-marches-santons-ou-maneges/ | 2026-10-25T15:16:03.590Z
-- opportunity | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-10-30T21:26:32.584Z
-- refresh | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-11-23T07:35:53.457Z
-- opportunity | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-10-30T18:26:56.039Z
-- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-11-17T09:28:43.094Z
-- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-12-02T12:28:07.855Z
-- opportunity | /articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/ | 2026-10-25T07:29:47.050Z
-- refresh | /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | 2026-11-29T22:27:58.478Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
-- opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
-- opportunity | /articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/ | 2026-10-26T15:30:14.299Z
-- refresh | /articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/ | 2026-11-14T08:33:55.465Z
-- refresh | /articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/ | 2026-11-08T07:28:43.032Z
-- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
-- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-10-02T18:25:59.965Z
-- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-11-21T13:54:20.292Z
-- refresh | /articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/ | 2026-11-09T17:37:32.610Z
-- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-06T21:35:30.246Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
+- Aucun historique lié.
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-20261205-1636-titre-de-travail-a-bastia-decouvrir-les-seismes-en-famille-a-la-casa-d
-- HEAD: publication: phase 1 titre-de-travail-a-bastia-decouvrir-les-seismes-en-famille-a-la-casa-d
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
-## Sujet retenu
-
-**Titre de travail :** « À Bastia, découvrir les séismes en famille à la Casa di e Scenze ».
-
-**Angle :** une sortie scientifique interactive pour les familles, de décembre 2026 à juillet 2027 : quel âge pour en profiter, quelles expériences essayer, comment distinguer l'exposition libre des ateliers à réserver et quel budget prévoir ?
-
-**Contexte :** A Casa di e Scenze (« la Maison des sciences ») est un lieu municipal de découverte scientifique situé rue Pierre-et-Marie-Curie, dans le quartier de Lupino à Bastia, en Haute-Corse. L'exposition *Tic Tac Tectonique, quand la Terre tremble*, accueillie du **19 septembre 2026 au 17 juillet 2027**, explique les séismes à travers des expériences et manipulations, plutôt qu'une simple visite de panneaux. C'est une sortie durable, pas une animation qui se termine dans les prochains jours.
-
-## Besoin du lecteur
-
-Savoir ce que les enfants vont réellement faire : comprendre le mouvement des plaques, tester les ondes sismiques et le sismographe, découvrir les constructions parasismiques et les bons réflexes. Choisir la visite selon l'âge (parcours libre recommandé **dès 5 ans**, mais ateliers d'éveil proposés aux **3-7 ans**, activités spécifiques pour les plus grands), réserver une activité si nécessaire, anticiper horaires, transport et prix, sans confondre l'exposition et les événements ponctuels.
-
-## Valeur éditoriale
-
-- **Pourquoi cette sortie mérite un article :** il existe plusieurs manipulations distinctes (ondes, sismographe, magnitude, construction parasismique) ; Fam Space peut traduire ces propositions en conseils concrets selon l'âge, sans reproduire la présentation institutionnelle. Le thème résonne avec le territoire corse, mais rester pédagogique, sans dramatisation ni conseil de sécurité improvisé.
-- **Âge et budget :** visite libre accessible **à partir de 5 ans** ; **5 € plein tarif**, **2,50 € pour les 7-18 ans/étudiants**, **gratuit pour les 0-6 ans**. Un enfant de 5-6 ans peut donc visiter gratuitement malgré l'âge recommandé. Tarif social affiché à **1 €** ; ateliers et éveils généralement **2 €** selon format. Les tarifs des activités et la nécessité de réservation doivent être vérifiés au moment de l'inscription. Exemple pertinent : deux adultes avec deux enfants de 5 et 9 ans, **12,50 €** pour l'exposition seule (avant autres réductions).
-- **Ne pas confondre les formats :** l'exposition en autonomie est différente des éveils scientifiques 3-7 ans avec accompagnant, des visites contées 5-7 ans et des ateliers 8-14 ans. Pour les animations, jauge limitée et inscription par billetterie officielle ; consulter le programme actualisé.
-- **Horaires et accès :** site officiel de la Casa : de septembre à juin **mardi, jeudi, vendredi 14 h-17 h ; mercredi et samedi 9 h-12 h et 14 h-18 h** ; en juillet **mardi-samedi 8 h-16 h**. Fermeture de caisse une heure avant la fermeture ; jours fériés fermés. **Point de vigilance à résoudre à la rédaction :** la communication municipale de septembre 2026 annonçait également une ouverture le **lundi**, contrairement à la page d'horaires actuelle de la structure. Ne **pas** conseiller le lundi sans confirmation directe. Accès par bus ligne 1 (arrêt Santa Maria Maddalé ou Caisse d'Épargne à Lupino), parking gratuit devant le lieu.
-- **Temporalité :** l'exposition se termine le **17 juillet 2027**. Les animations du programme septembre-décembre 2026 ne doivent pas être présentées comme toujours disponibles en 2027. Pas de date de fin artificielle pour l'établissement lui-même.
-- **Alternatives vérifiées puis écartées :** Parc Galea à Taglio-Isolaccio (saison 2026 terminée le 25 octobre), petit train touristique de Bastia (activité d'avril à octobre) ; promenade du Vieux-Port, Mantinum et Aldilonda (possible en hiver, mais déjà largement décrite dans le guide « Bastia en famille » de l'office de tourisme). Le Musée de Bastia, également envisagé, ferme pendant les vacances scolaires de Noël et les dimanches/lundis en basse saison. Aucun sujet récemment publié dans la rotation Haute-Corse ne couvre la Casa di e Scenze, la science expérimentale ou les séismes.
-
-## Affiliation
-
-- **Activité principale :** recherche ciblée de billetterie pour *A Casa di e Scenze* ou *Tic Tac Tectonique* chez **GetYourGuide**, **Tiqets**, **Klook**, **WeGoTrip** et **KKday** : **aucune offre identique, précise et vérifiable trouvée**. Ne pas substituer une autre attraction de Corse. La billetterie est gérée directement par la structure via https://casadiescenze-bastia.notre-billetterie.com/ ; ce lien est **officiel et non affilié**, indispensable si l'article parle d'ateliers à réservation.
-- **Besoin secondaire naturel pour les familles qui viennent passer un week-end à Bastia :** **Booking.com, « Appartement Bastia au pied du Vieux Port »**, au **13 rue Chanoine Letteron, 20200 Bastia** : fiche indexée indiquant **deux chambres, salon et cuisine équipée**. URL exacte : https://www.booking.com/hotel/fr/appartement-bastia-au-pied-du-vieux-port.fr.html . Il est dans le centre historique, **pas à côté de la Casa di e Scenze, située à Lupino** ; le proposer seulement, et discrètement, pour un séjour qui combine l'exposition avec la découverte de Bastia. L'accès direct Booking peut opposer un contrôle anti-robot : **tarifs, disponibilités et capacité autorisée selon composition familiale non vérifiés**.
-- Aucune affiliation artificielle : l'intérêt principal de l'article doit rester l'expérience scientifique, ses tarifs modestes et l'organisation familiale.
-
-## Sources de départ
-
-- **Ville de Bastia, exposition « Tic Tac Tectonique », calendrier, contenu, âges et tarifs :** https://www.bastia.corsica/blog/2026/09/10/mostra-tic-tac-tectonique-quandi-a-terra-move/
-- **A Casa di e Scenze, horaires actualisés, tarifs, accès et contact :** https://casadiescenze.bastia.corsica/tarifs-horaires/
-- **A Casa di e Scenze, programme septembre-décembre 2026 et inscriptions :** https://casadiescenze.bastia.corsica/le-programme-septembredecembre-2026/
-- **A Casa di e Scenze, présentation des expositions :** https://casadiescenze.bastia.corsica/expositions/
-- **A Casa di e Scenze, précisions sur les âges et la réservation des activités :** https://casadiescenze.bastia.corsica/nos-nouveaux-tarifs/
-- **Office de tourisme de Bastia, présentation de la Casa di e Scenze :** https://www.bastia-tourisme.com/que-faire/a-casa-di-e-scenze/
-- **Office de tourisme de Bastia, idées de sorties avec enfants pour comparer les alternatives :** https://www.bastia-tourisme.com/bastia-en-famille/
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
