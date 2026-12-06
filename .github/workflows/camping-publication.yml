@@ -3,14 +3,14 @@ name: Publication Camping
 on:
   push:
     branches: [main]
-    paths: [camping-request.md]
+    paths: [camping-request.md, camping-runtime.md, .github/workflows/camping-publication.yml]
   workflow_dispatch:
     inputs:
       operation:
-        description: Initialiser le circuit ou transférer le brouillon validé
+        description: Reprendre la préparation ou transférer le brouillon validé
         type: choice
-        options: [initialize, finalize]
-        default: initialize
+        options: [prepare, finalize]
+        default: prepare
 
 permissions:
   contents: write

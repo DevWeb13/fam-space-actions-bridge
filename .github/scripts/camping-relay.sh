@@ -15,18 +15,19 @@ case "$mode" in
     marker="$(git show "origin/main:$request")"
     if [ "$event" = push ]; then
       [ "$(git rev-parse "$commit:$request")" = "$current" ] || exit 0
-      [ "$marker" != '# Ready' ] || exit 0
-      # Le fichier est une donnée Markdown, jamais une commande.
-      git show "origin/main:$request" > "$RUNNER_TEMP/camping-input.md"
-      operation=advance
-      if [ "$marker" = 'Camping INITIALIZE' ] &&
-         [ "$(git show "origin/main:$runtime" | sed -n '1p')" = '# Camping · non initialisé' ]; then
-        operation=initialize
+      if [ "$marker" = '# Ready' ]; then
+        # Première phase préparée par le bridge à l’intégration, pas par ChatGPT.
+        git show "origin/main:$runtime" | grep -Fxq '<!-- camping:prepare -->' || exit 0
+        operation=prepare
+      else
+        # Le fichier est une donnée Markdown, jamais une commande.
+        git show "origin/main:$request" > "$RUNNER_TEMP/camping-input.md"
+        operation=advance
       fi
     else
       [ "$event" = workflow_dispatch ] || exit 1
       [ "$marker" = '# Ready' ] || { echo "::error::Une requête Camping est en cours."; exit 1; }
-      case "$operation" in initialize|finalize) ;; *) exit 1 ;; esac
+      case "$operation" in prepare|finalize) ;; *) exit 1 ;; esac
     fi
     printf 'operation=%s\nblob=%s\n' "$operation" "$current" >> "$GITHUB_OUTPUT"
     ;;
