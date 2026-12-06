@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,90 +14,137 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Loire
 - Région: Auvergne-Rhône-Alpes
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Planétarium de Saint-Étienne en famille: quelles séances choisir selon l'âge des enfants?
-
-Activité scientifique permanente dans la Loire, associant projection immersive sous un dôme et médiation astronomique. Angle: préparer une première découverte de l'espace en famille, en choisissant un film adapté aux enfants et en comprenant le déroulement de la séance. Trois nouveautés annoncées le 27 novembre 2026 renforcent l'intérêt actuel.
-
-## Besoin du lecteur
-
-Comprendre la différence avec une séance de cinéma ordinaire, choisir selon l'âge et les centres d'intérêt, prévoir le budget, réserver et organiser l'accès. Expliquer que les séances ne sont pas adaptées aux moins de 5 ans et que les âges par film sont des recommandations.
-
-## Valeur éditoriale
-
-- Comparer les thèmes accessibles dès 5 ans (fusées, dinosaures), dès 7 ans (planètes, constellations) et dès 9 ans (trous noirs, Apollo), sans recopier les synopsis.
-- Expliquer la projection d'environ 30 minutes suivie d'une médiation et d'échanges, pour une durée totale supérieure à une heure.
-- Comparer séances classiques et 3D: deux adultes non résidents et deux enfants au tarif réduit, soit 29,60 euros en classique ou 39,60 euros en 3D selon les tarifs affichés. Revérifier les tarifs 2027 si disponibles.
-- Préciser réservation conseillée, arrivée anticipée, impossibilité d'entrer après le début, deux places PMR, accès en transports et calendrier des séances. Vérifier les dates exactes plutôt que promettre un film chaque jour.
-- Sujet distinct du pass musées et des autres articles récents. Couriot écarté en raison des restrictions de visite de la galerie et du train; musée d'Art et d'Industrie moins distinct du récent article sur le pass.
-
-## Affiliation
-
-- Billetterie: recherche sur GetYourGuide, Tiqets, Klook, Wegotrip et KKday sans offre correspondante identifiée. Conserver la billetterie officielle.
-- Hébergement: Booking.com, Fauriel Aimé, 115 cours Fauriel, appartement avec cuisine, chambre et canapé-lit, capacité affichée de quatre personnes, enfants acceptés, sans lit bébé fourni. Offre pertinente pour un week-end; prix et disponibilité selon dates, dépôt de garantie annoncé de 250 euros. https://www.booking.com/hotel/fr/fauriel-saint-etienne.fr.html
-
-## Sources de départ
-
-- Séances publiques, films, âges et lien vers la billetterie: https://planetarium.saint-etienne.fr/seances/seances-publiques/
-- Tarifs: https://planetarium.saint-etienne.fr/seances/seances-publiques/tarifs/
-- Adresse, accès, fermetures et horaires: https://planetarium.saint-etienne.fr/chns/
-- Nouveautés 2026 et programme de Noël: https://planetarium.saint-etienne.fr/2026-nf/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Planétarium de Saint-Étienne en famille: quelles séances choisir selon l'âge des enfants?"
+subtitle: "Des premiers voyages en fusée aux mystères des trous noirs"
+summary: "Choisissez une séance du planétarium de Saint-Étienne adaptée à vos enfants, dès 5 ans, et préparez votre sortie avec les tarifs et conseils de réservation."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "planétarium Saint-Étienne"
+  - "astronomie en famille"
+  - "sortie enfants Loire"
+  - "activité scientifique"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Saint-Étienne"
+  department: "Loire"
+  region: "Auvergne-Rhône-Alpes"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Planétarium de Saint-Étienne: séances publiques"
+    url: "https://planetarium.saint-etienne.fr/seances/seances-publiques/"
+  - title: "Planétarium de Saint-Étienne: tarifs"
+    url: "https://planetarium.saint-etienne.fr/seances/seances-publiques/tarifs/"
+  - title: "Planétarium de Saint-Étienne: accès et horaires"
+    url: "https://planetarium.saint-etienne.fr/chns/"
+  - title: "Planétarium de Saint-Étienne: nouveautés 2026"
+    url: "https://planetarium.saint-etienne.fr/2026-nf/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Observer les anneaux de Saturne, comprendre comment une fusée décolle ou découvrir ce qui se cache derrière une étoile filante: au planétarium de Saint-Étienne, dans la Loire, les enfants explorent l'espace sous un écran en forme de dôme. Cette sortie scientifique en intérieur associe spectacle et découverte, avec plusieurs films conçus pour différents âges.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Une séance qui va au-delà du cinéma
+
+Le film occupe environ la première demi-heure. Un médiateur prend ensuite le relais pour explorer le ciel et répondre aux questions du public. Prévoyez un peu plus d'une heure sur place, hors accueil.
+
+Les images enveloppent le spectateur, ce qui rend la découverte particulièrement immersive. Pour une première visite avec un enfant sensible à l'obscurité ou aux impressions de mouvement, une projection classique peut être préférable à la 3D.
+
+Le planétarium indique que ses séances ne conviennent pas aux moins de 5 ans. Au-delà, les âges recommandés correspondent principalement à la difficulté des sujets abordés.
+
+## Quel film choisir avec les enfants?
+
+### Dès 5 ans: les fusées et les dinosaures
+
+**3-2-1 Décollage !** constitue une bonne introduction pour les petits passionnés de machines et d'expériences. Une aventure animée sert de point de départ pour comprendre la propulsion des fusées.
+
+**Dinosaures, une histoire de survie** intéressera davantage les enfants attirés par les animaux préhistoriques. Le film permet notamment de faire le lien entre l'évolution des espèces et les oiseaux actuels.
+
+### Dès 7 ans: les planètes et les constellations
+
+**La Grande Aventure du système solaire**, proposée depuis octobre 2026, invite à comparer les mondes qui entourent notre Soleil. C'est un choix intéressant pour les enfants qui commencent à connaître le nom des planètes.
+
+**One Sky, légendes du ciel** offre une approche différente, mêlant astronomie et récits issus de plusieurs cultures. À privilégier si votre enfant aime les histoires autant que les sciences.
+
+### Dès 9 ans: les grandes questions de l'espace
+
+**Des étoiles aux trous noirs, l'univers invisible dévoilé** s'adresse aux jeunes curieux qui veulent comprendre comment les scientifiques étudient des phénomènes impossibles à observer directement à l'œil nu.
+
+**L'Aventure Apollo 3D** conviendra plutôt aux passionnés de conquête spatiale et d'histoire des missions lunaires.
+
+Pour une fratrie d'âges différents, choisissez d'abord un sujet accessible au plus jeune. La médiation qui accompagne le film permet aussi aux aînés d'approfondir leurs connaissances.
+
+Consultez le [catalogue des séances publiques](https://planetarium.saint-etienne.fr/seances/seances-publiques/) pour retrouver les films et accéder au calendrier de réservation. Tous les titres ne sont pas projetés chaque jour.
+
+## Quel budget prévoir?
+
+Voici les [tarifs officiels](https://planetarium.saint-etienne.fr/seances/seances-publiques/tarifs/) affichés au 6 décembre 2026 pour une séance:
+
+- Projection classique: 8,40 € au plein tarif non-résident, 7,60 € au plein tarif résident et 6,40 € au tarif réduit.
+- Projection 3D: respectivement 11 €, 9,90 € et 8,80 €.
+
+Les moins de 25 ans bénéficient du tarif réduit sur justificatif. Le tarif résident concerne Saint-Étienne, Saint-Victor, Rochetaillée et Terrenoire, également sur justificatif.
+
+Pour deux adultes non-résidents et deux enfants au tarif réduit, comptez **29,60 € en classique ou 39,60 € en 3D**. Le supplément de 10 € pour la famille peut aider à choisir entre les deux formats.
+
+Les chèques-vacances sont acceptés. Vérifiez la grille tarifaire avant de réserver, notamment pour une visite en 2027.
+
+## Réserver et rejoindre le planétarium
+
+La salle dispose de 82 places, dont deux emplacements pour fauteuils roulants. Un ascenseur est disponible. Réservez de préférence avant votre déplacement, particulièrement pendant les vacances scolaires, et arrivez 10 à 15 minutes en avance: une fois la projection commencée, l'entrée n'est plus possible. Les billets achetés en ligne ne sont ni échangeables ni remboursables.
+
+Le planétarium se trouve à l'Espace Fauriel, au 28 rue Pierre et Dominique Ponchardier, à Saint-Étienne. En bus, les arrêts les plus proches sont Centre de Congrès (M6) et Résidence Guinard (M2). Retrouvez les [informations d'accès et les horaires](https://planetarium.saint-etienne.fr/chns/) ou contactez l'accueil au 04 77 33 43 01 pour préparer une visite nécessitant un aménagement particulier.
+
+Pour les vacances de Noël 2026, le programme est accessible depuis l'[annonce des nouveautés du 27 novembre](https://planetarium.saint-etienne.fr/2026-nf/). Le planétarium ferme le 25 décembre et le 1er janvier. Choisissez votre créneau dans le calendrier des projections plutôt que de vous fier aux horaires de l'accueil téléphonique.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -126,4 +173,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
