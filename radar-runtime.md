@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -48,13 +58,6 @@ Pour une sortie, une activité, une visite, un événement, un voyage ou une des
 Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -100,9 +103,13 @@ sources:
     url: https://rouen.fr/fr/deliberation/2026-02-12/5-6
   - title: Catalogue Rouen Bibliothèques
     url: https://bibliotheques.rouen.fr/
+  - title: Magazine municipal Texto 31, collections et services
+    url: https://rouen.fr/sites/default/files/publication/texto_31_web.pdf#page=14
+  - title: Bibliothèque municipale et patrimoniale Villon
+    url: https://rouen.fr/adresse/bibliotheque-villon
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(11)/bibliotheques-de-rouen-emprunter-gratuitement-outils-instruments-et-jeux/index.md
   targetSha: c9944b4d623df8566e0d4ee074fb917a6f6ee44f
@@ -128,37 +135,45 @@ radar:
       - bibliothèque espace du palais rouen
 ---
 
-## Mission retenue
-Actualiser le guide des prêts d'objets dans les bibliothèques rouennaises.
+À Rouen, la carte des bibliothèques municipales est gratuite, même pour les familles qui n'habitent pas la ville. Elle permet d'emprunter des livres, mais aussi des jeux, des jeux vidéo et certains objets. **Attention toutefois aux outils de bricolage et de jardinage:** la bricothèque relève de conditions particulières. Voici comment choisir le bon établissement sans confondre prêt à domicile et activité sur place.
 
-## Pourquoi cette mission
-Le kig ha farz a déjà été réécrit, comme le montre le catalogue actuel. Le candidat Rouen présente une baisse d'impressions dont la cause reste indéterminée. Lacune indépendante : le guide ne localise pas clairement le prêt de jeux de société et laisse entendre que les consoles du Châtelet ne sont pas nécessairement empruntables, alors que des publications municipales documentent ce service.
+## Que peut-on emprunter gratuitement?
 
-## Décision du lecteur
-Savoir où chercher un jeu de société ou une console à emprunter et comment éviter un déplacement inutile.
+Selon la [grille tarifaire adoptée en octobre 2026](https://rouen.fr/fr/deliberation/2026-10-08/1-29), la carte individuelle gratuite couvre les livres, revues, CD, DVD, jeux, jeux vidéo et objets comme les boîtes à histoires, liseuses, instruments de musique ou ustensiles de cuisine, **hors outillage et outils de jardinage**. La durée prévue pour ces prêts est d'un mois, renouvelable une fois. La présence d'une catégorie dans le règlement ne signifie pas que chaque bibliothèque possède tous ces objets.
 
-## Faits à traiter
-- Le magazine municipal Texto 31 documente le prêt de jeux de société à la Grand'Mare et Simone-de-Beauvoir, ainsi que le prêt de consoles au Châtelet et à Parment. Confirmer le maintien actuel via le catalogue ou les fiches du réseau avant de présenter ces services comme disponibles aujourd'hui. Ne pas promettre un stock précis.
-- La fiche actuelle du Châtelet indique les consoles réservées aux adultes. Distinguer le prêt documenté de la salle de jeux vidéo de Saint-Sever.
-- Parment : mardi et jeudi 12h-19h, mercredi 10h-19h, vendredi 12h-18h, samedi 10h-18h, horaires de vacances variables ; accueil et toilettes accessibles, téléphone 02 76 08 80 88.
-- Préciser que les six établissements sélectionnés ne représentent pas tout le réseau : Villon est également une bibliothèque municipale patrimoniale.
-- Préserver les conditions d'inscription, la grille d'octobre 2026, les exceptions de la bricothèque, les anciens et nouveaux noms, les règles de retour et d'accompagnement, ainsi que les autres services utiles déjà décrits. Ne pas reprendre les anciens tarifs des magazines.
+Pour les outils de la bricothèque, la gratuité est réservée, sur justificatif, aux étudiants, aux moins de 26 ans, aux familles nombreuses, aux demandeurs d'emploi et aux bénéficiaires des minima sociaux (RSA, ASPA, AAH). Depuis le 1er novembre 2026, le service est également ouvert aux associations et structures rouennaises. La grille ne précise pas de tarif alternatif pour les autres particuliers: **ne présumez donc pas que le prêt d'outils est gratuit pour tous** et demandez confirmation à Parment avant de vous déplacer. La durée indiquée pour la bricothèque est également d'un mois, renouvelable une fois.
 
-## Sources de départ
-- https://rouen.fr/sites/default/files/publication/texto_31_web.pdf
-- https://rouen.fr/sites/default/files/publication/texto_33-calameo.pdf
-- https://www.rouen.fr/fr/adresse/bibliotheque-municipale-du-chatelet
-- https://rouen.fr/index.php/fr/adresse/bibliotheque-municipale-roger-parment
-- https://rouen.fr/adresse/bibliotheque-municipale-saint-sever
-- https://rouen.fr/adresse/bibliotheque-villon
-- https://bibliotheques.rouen.fr/
-- https://rouen.fr/fr/deliberation/2026-10-08/1-29
+## Six bibliothèques de proximité selon vos envies
 
-## Affiliation
-Aucune offre pertinente : privilégier les services municipaux gratuits.
+Le réseau comprend aussi la [bibliothèque patrimoniale Villon](https://rouen.fr/adresse/bibliotheque-villon), en centre-ville.
 
-## Continuations internes
-Conserver le lien vers la destination Rouen. Ne pas développer les autres sorties culturelles dans ce guide de prêt.
+**Bricoler: Parment, au centre-ville.** Au premier étage de l'Espace du Palais, 8 allée Eugène-Delacroix, la [bibliothèque Parment](https://rouen.fr/adresse/bibliotheque-municipale-roger-parment) abrite la bricothèque. Demandez quels outils sont disponibles et vérifiez votre éligibilité avant le prêt. Métro Palais de Justice - Gisèle Halimi. Hors vacances scolaires, ouverture le mardi et le jeudi de 12 h à 19 h, le mercredi de 10 h à 19 h, le vendredi de 12 h à 18 h et le samedi de 10 h à 18 h. Accueil et toilettes accessibles aux personnes à mobilité réduite, boucle à induction magnétique. Téléphone du réseau: 02 76 08 80 88.
+
+**Emprunter un instrument ou observer les oiseaux: Madeleine Riffaud (ancienne Grand'Mare).** Au centre André-Malraux, rue François-Couperin, cette [bibliothèque](https://www.rouen.fr/fr/adresse/bibliotheque-municipale-de-la-grandmare) propose des instruments de musique et des kits ornithologiques. Le prêt d'instruments est réservé aux adultes. T2, arrêt Couperin.
+
+**Écouter, apprendre et jouer sur place: Aretha Franklin (ancienne Saint-Sever).** Au premier étage du centre commercial Saint-Sever, 65 avenue de Bretagne, la [bibliothèque](https://rouen.fr/fr/adresse/bibliotheque-municipale-saint-sever) propose partitions, méthodes musicales, MusicLab et espace de jeux vidéo. L'espace de jeux vidéo est une activité sur place: pour emprunter un jeu précis, consultez le catalogue. Métro Saint-Sever.
+
+**Jardiner et échanger: Amélie Bosquet (ancienne Capucins).** Au 21 rue des Capucins, la [bibliothèque](https://rouen.fr/index.php/fr/adresse/bibliotheque-municipale-des-capucins) accueille une grainothèque, une bouturothèque et des bacs de jardinage. On y échange graines et plantes; il ne s'agit pas d'un prêt d'outillage.
+
+**Venir avec un tout-petit: Simone-de-Beauvoir.** Au pôle culturel Grammont, rue Henri-II-de-Plantagenêt, cette [bibliothèque](https://rouen.fr/adresse/bibliotheque-municipale-simone-de-beauvoir) dispose d'une marmothèque pour les 0 à 6 ans accompagnés et de kits ornithologiques.
+
+**Explorer le numérique: Émilie du Châtelet (ancienne Châtelet).** Place du Châtelet, la [bibliothèque](https://rouen.fr/fr/adresse/bibliotheque-municipale-du-chatelet) propose des jeux vidéo et le ChaMaLab, espace de fabrication. Les consoles sont réservées aux adultes. Le prêt à domicile a été documenté par la Ville; sa fiche actuelle mentionne toujours les consoles. Demandez au personnel de confirmer les modalités et la disponibilité avant de venir.
+
+## Où chercher un jeu de société ou une console à emporter?
+
+Le [magazine municipal Texto n° 31](https://rouen.fr/sites/default/files/publication/texto_31_web.pdf#page=14) documente le prêt de jeux de société à la Grand'Mare et à Simone-de-Beauvoir, ainsi que celui de consoles au Châtelet et à Parment. Ces indications permettent de cibler votre recherche, mais les collections peuvent évoluer: les fiches actuelles ne confirment pas toutes ces prestations et le stock n'est pas garanti. Pour un jeu de société, commencez par Madeleine Riffaud ou Simone-de-Beauvoir; pour une console, contactez en priorité Émilie du Châtelet, puis Parment pour vérifier si le service y existe toujours. À Saint-Sever, la salle de jeux vidéo répond plutôt à une envie de jouer sur place.
+
+Les quatre changements de noms ont été décidés en février 2026 pour application au 1er mars. Les anciens noms peuvent encore figurer sur les fiches municipales. [Consulter la délibération](https://rouen.fr/fr/deliberation/2026-02-12/5-6).
+
+## Inscription, réservation et retour: les précautions utiles
+
+La carte est valable un an. Pour l'obtenir, prévoyez une pièce d'identité (ou le livret de famille pour un enfant), un justificatif de domicile de moins de six mois ou une attestation sur l'honneur, et une autorisation parentale pour les moins de 16 ans. Une préinscription est possible sur le [portail Rouen Bibliothèques](https://bibliotheques.rouen.fr/).
+
+Avant d'emprunter un jeu, un instrument ou un kit, vérifiez sa disponibilité et les éventuelles limites d'âge auprès de la bibliothèque. La durée générale d'un mois renouvelable ne garantit ni qu'un exemplaire soit disponible ni qu'une réservation soit possible. **Les objets doivent être rapportés dans leur bibliothèque d'origine**, contrairement aux documents pouvant circuler dans le réseau.
+
+Les enfants de moins de six ans doivent être accompagnés d'un adulte ou d'un frère ou d'une sœur d'au moins 11 ans. Les parents restent responsables de leurs enfants. Depuis le 1er novembre 2026, chaque usager inscrit bénéficie aussi d'un maximum de dix impressions ou photocopies gratuites par mois, conformément à la [délibération municipale](https://rouen.fr/fr/deliberation/2026-10-08/1-29).
+
+Vérifiez les horaires avant votre visite, notamment pendant les vacances scolaires. Pour prolonger la sortie, retrouvez d'autres idées dans notre [guide de Rouen en famille](https://www.fam-space.fr/destinations/normandie/seine-maritime/rouen/).
 
 ## Article source exact à préserver et améliorer
 
