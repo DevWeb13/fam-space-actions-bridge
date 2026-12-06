@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       operation:
-        description: Reprendre la préparation ou transférer le brouillon validé
+        description: Reprendre la préparation ou publier le brouillon validé
         type: choice
         options: [prepare, finalize]
         default: prepare
