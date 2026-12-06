@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261206-0800-lieux-d-accueil-enfants-parents-dans-le-gard-jouer-rencontrer-d-autres",
+  "lastProcessedCommit": "200b6e48ab15f9e438128f66cfabd542a6ec2d09"
 }
