@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,26 +59,19 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Musée Maurice Denis en famille: découvrir les Nabis à Saint-Germain-en-Laye"
-subtitle: Près de 150 œuvres dans l'ancienne maison-atelier du peintre, jusqu'au 31 janvier 2027
-summary: À Saint-Germain-en-Laye, découvrez en famille la collection personnelle de Maurice Denis, les artistes nabis et les informations pratiques pour préparer la visite.
+title: "Musée Maurice Denis en famille: jeux gratuits, ateliers et tarifs"
+subtitle: Livrets-jeux dès 4 ans, enquête dans le jardin et exposition des Nabis jusqu'au 31 janvier 2027
+summary: Quels jeux choisir selon l'âge, combien coûte une visite en famille et faut-il réserver un atelier? Le guide pratique du musée Maurice Denis à Saint-Germain-en-Laye.
 slug: musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye
 status: published
 publishedAt: 2026-11-17T20:57:01+01:00
 updatedAt: null
 eventEndsAt: 2027-01-31
 category: evenements
-readingTime: 3
+readingTime: 5
 location:
   city: Saint-Germain-en-Laye
   department: Yvelines
@@ -91,13 +94,23 @@ sources:
     url: https://www.yvelines.fr/wp-content/uploads/2026/DossierpresseExpositionMauriceDenisCollectionneur.pdf
   - title: "Destination Yvelines: exposition et informations pratiques"
     url: https://www.destination-yvelines.fr/evenement/exposition-maurice-denis-collectionneur-bonnard-gauguin-serusier/
+  - title: "Musée Maurice Denis: jeux de découverte en famille"
+    url: https://www.musee-mauricedenis.fr/maurice-denis/le-musee/le-musee/infos-pratiques/infos-pratiques/activites-agenda/activites-agenda/activites/archives-49/
+  - title: "Musée Maurice Denis: tarifs d'entrée et des ateliers"
+    url: https://www.musee-mauricedenis.fr/infos-pratiques/article/tarifs
+  - title: "Musée Maurice Denis: réservation des ateliers"
+    url: https://billetterie-boutique.musee-mauricedenis.fr/billetterie/ateliers
+  - title: "Musée Maurice Denis: jeu EVA, Les Tisseurs du temps"
+    url: https://www.musee-mauricedenis.fr/activites-agenda/activites/archives-49/article/le-musee-sort-de-ses-murs
+  - title: "Musée Maurice Denis: informations pratiques et accessibilité"
+    url: https://www.musee-mauricedenis.fr/maurice-denis/le-musee/activites-agenda/activites-agenda/maurice-denis/infos-pratiques/infos-pratiques/
 affiliate:
   enabled: true
   type: travel
   destination: Saint-Germain-en-Laye
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye/index.md
   targetSha: 9a14c3eed2acc98de7a58332065711714a084751
@@ -124,35 +137,92 @@ radar:
       - Saint-Germain-en-Laye enfants
 ---
 
-## Mission retenue
-Refresh du guide existant du musée Maurice Denis à Saint-Germain-en-Laye, centré sur les véritables activités familiales proposées par l'établissement pendant l'exposition « Maurice Denis collectionneur », programmée jusqu'au 31 janvier 2027.
+<!-- article-image-credit -->
+*Photo: [Lionel Allorge](https://commons.wikimedia.org/wiki/File:Saint-Germain-en-Laye_Mus%C3%A9e_Maurice_Denis_2011_1.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Après l'examen des articles « rapidDrop », les principaux sujets déjà rafraîchis (Cherrueix, Le PAL, Transaltitude, Crozant) n'appellent pas un nouveau refresh immédiat; pour le festival Contes et Rencontres 2027, le programme général permettant de conseiller des séances aux familles n'est pas encore confirmé. Le musée Maurice Denis présente un signal GSC « needs_query_check » (209 impressions sur la période haute contre 134 sur la période récente), sans preuve de dégradation de classement. Surtout, son article manque une offre familiale concrète et indépendante de ce signal: les livrets-jeux officiels par âge, des ateliers à tarif connu et un jeu géolocalisé.
+Au musée départemental Maurice Denis de **Saint-Germain-en-Laye**, les enfants peuvent découvrir les œuvres en jouant plutôt qu'en enchaînant les salles. Livre de jeux à l'accueil, atelier de création ou enquête numérique dans le jardin: le bon choix dépend surtout de leur âge et du temps disponible.
 
-## Décision du lecteur
-Pouvoir préparer une visite réellement plaisante et adaptée aux enfants de différents âges et distinguer ce qui est gratuit dans le cadre de la visite de ce qui nécessite une réservation et un supplément.
+L'exposition « Maurice Denis collectionneur: Bonnard, Gauguin, Sérusier… » se tient **jusqu'au 31 janvier 2027**. Près de 150 œuvres, peintures, sculptures et estampes, racontent les goûts et les amitiés du peintre dans son ancienne maison-atelier. Voici comment organiser la visite sans confondre **entrée gratuite pour les enfants**, supports de visite offerts et **ateliers payants**.
 
-## Faits à traiter
-- La page officielle « Découvrir en s'amusant » annonce des **supports gratuits à demander à l'accueil**: livret-jeux **4 à 6 ans**, livret-jeux **7 à 11 ans**, enquête dans les jardins **7 à 12 ans**. Il s'agit de dispositifs **officiels**; compléter les jeux d'observation inventés dans le texte sans les confondre avec ces supports. Vérifier la disponibilité au moment de la visite.
-- La grille officielle indique **atelier 3 à 6 ans: 6 €**, **atelier 7 à 17 ans: 10 €**; les ateliers pour adultes ont d'autres tarifs. Le calendrier des vacances scolaires et les activités de décembre doivent être vérifiés via la billetterie pour les dates effectivement ouvertes; ne pas laisser croire qu'un atelier a lieu chaque jour. La boutique présente un atelier de Noël « Estampes » à partir de 10 € sans que des créneaux ni tranches d'âge puissent être garantis ici.
-- Le musée présente aussi l'application gratuite **EVA, Les Tisseurs du temps**, avec une enquête géolocalisée « Désordres au Prieuré » dans son jardin. Ne pas promettre que le jeu est faisable sans smartphone, ni que le jardin est accessible hors horaires du musée; vérifier au besoin les conditions exactes.
-- Conserver les informations exactes déjà publiées sur l'exposition jusqu'au 31 janvier 2027, les artistes Nabis, les horaires de visite, la fermeture du lundi et les 25 décembre/1er janvier, les **10 € / 8 €** d'entrée adulte, la gratuité moins de 18 ans, l'accès en transport, les photographies et leurs crédits. Bien distinguer entrée gratuite des enfants et ateliers payants.
-- Ne pas réintroduire le livret-aventure de l'ancienne exposition Henri-Gabriel Ibels, terminée en mars 2026, comme s'il appartenait à l'exposition courante.
+## Quel jeu choisir selon l'âge des enfants?
 
-## Sources de départ
-- Musée Maurice Denis, activités enfants « Découvrir en s'amusant »: https://www.musee-mauricedenis.fr/maurice-denis/le-musee/le-musee/infos-pratiques/infos-pratiques/activites-agenda/activites-agenda/activites/archives-49/
-- Musée Maurice Denis, tarifs et gratuités: https://www.musee-mauricedenis.fr/infos-pratiques/article/tarifs
-- Musée Maurice Denis, billetterie des ateliers: https://billetterie-boutique.musee-mauricedenis.fr/billetterie/ateliers
-- Musée Maurice Denis, EVA « Les Tisseurs du temps »: https://www.musee-mauricedenis.fr/le-musee/maurice-denis/infos-pratiques/activites-agenda/activites-agenda/activites/archives-49/activites-agenda/activites/archives-49/article/le-musee-sort-de-ses-murs
-- Musée Maurice Denis, exposition en cours et programme: https://www.musee-mauricedenis.fr/activites-agenda/activites/article/infos-pratiques/activites-agenda/infos-pratiques/
+Le musée propose trois **supports officiels gratuits**, à demander à l'accueil, selon la [présentation des activités familiales](https://www.musee-mauricedenis.fr/maurice-denis/le-musee/le-musee/infos-pratiques/infos-pratiques/activites-agenda/activites-agenda/activites/archives-49/):
 
-## Affiliation
-Conserver les deux pistes d'hébergement déjà présentes pour un séjour à Saint-Germain-en-Laye, Appart'City Collection et Cazaudehore (Booking.com), avec confirmation des caractéristiques et disponibilités avant formulation précise. Aucun billet du musée vendu par une plateforme d'affiliation vérifiée; ne pas substituer un lien marchand non pertinent.
+- **De 4 à 6 ans:** un livret-jeux pour observer les œuvres à travers de petites énigmes.
+- **De 7 à 11 ans:** un second livret-jeux, avec des énigmes plus élaborées dans le musée.
+- **De 7 à 12 ans:** une enquête dans les jardins, entre plantes et sculptures, pour découvrir l'extérieur.
 
-## Continuations internes
-- Distinguer les livrets-jeux officiels gratuits des idées spontanées d'observation et du jeu numérique EVA, sans empiler les propositions.
-- Éviter les horaires d'ateliers non sourcés: orienter vers le programme de réservation réellement disponible.
+Ces livrets permettent une visite libre, à son rythme: **pas besoin de réserver un atelier pour en profiter**. Demandez à l'accueil quels supports sont disponibles le jour de votre venue, notamment si les jardins ne sont pas praticables.
+
+Avec un enfant plus jeune, quelques œuvres choisies suffisent souvent. Devant une peinture, demandez-lui de repérer une couleur, un animal ou un visage. C'est une idée d'observation à improviser en famille, **distincte des jeux fournis par le musée**.
+
+## Ateliers artistiques: tarifs et réservation
+
+Pour les enfants qui préfèrent créer plutôt que seulement regarder, le musée organise également des ateliers de pratique artistique. La [grille tarifaire officielle](https://www.musee-mauricedenis.fr/infos-pratiques/article/tarifs) distingue:
+
+- **3 à 6 ans:** 6 € par enfant pour un atelier « tout-petits ».
+- **7 à 17 ans:** 10 € par enfant pour un atelier.
+
+Ces prix ne signifient **pas qu'un atelier est proposé chaque jour**. Les thèmes, les tranches d'âge réellement admises et les places dépendent de chaque séance. Avant de promettre l'activité aux enfants, consultez la [billetterie des ateliers du musée](https://billetterie-boutique.musee-mauricedenis.fr/billetterie/ateliers), qui présente notamment des propositions pour les vacances de Noël. Vérifiez le créneau et les conditions du billet, y compris si l'entrée à l'exposition doit être prise séparément.
+
+Si aucune séance ne correspond à vos dates, les livrets gratuits restent une vraie alternative pour une sortie familiale spontanée.
+
+## Dans le jardin, une enquête sur smartphone
+
+Le musée propose aussi **« Désordres au Prieuré »**, un jeu géolocalisé de l'application gratuite **EVA, Les Tisseurs du temps**. L'histoire transporte les joueurs en 1921 pour retrouver Maurice Denis à travers une enquête dans le jardin. La [présentation officielle du jeu EVA](https://www.musee-mauricedenis.fr/activites-agenda/activites/archives-49/article/le-musee-sort-de-ses-murs) précise qu'il faut télécharger l'application sur un smartphone.
+
+C'est une activité différente du livret papier consacré aux jardins: elle suppose un téléphone compatible et un accès possible au jardin. Vérifiez les conditions d'accès et la météo avant de compter dessus; ne supposez pas que le jardin reste ouvert après la fermeture du musée.
+
+## Que vont découvrir les enfants dans l'exposition?
+
+<!-- article-image-body:01 -->
+
+![Atelier de Maurice Denis dans le Prieuré à Saint-Germain-en-Laye](/images/articles/2026/11/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye-body-01.webp)
+
+*Photo: [Marie-Lan Nguyen](https://commons.wikimedia.org/wiki/File:Workshop_Mus%C3%A9e_Maurice_Denis.jpg) - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Maurice Denis (1870-1943) collectionnait les œuvres d'artistes qu'il admirait, achetait ou recevait en échange. On y croise notamment **Paul Gauguin, Vincent van Gogh, Pierre Bonnard, Paul Sérusier, Édouard Vuillard et Aristide Maillol**. Le [Conseil départemental des Yvelines](https://www.yvelines.fr/kit-communication/maurice-denis-collectionneur-bonnard-gauguin-serusier/) explique comment cette collection éclaire l'univers personnel du peintre.
+
+Denis appartenait au groupe des **Nabis**, des artistes qui expérimentaient des couleurs marquées, des formes simplifiées et une nouvelle manière de composer les images. Pour les plus grands, une question rend la visite plus vivante: « Pourquoi Denis a-t-il voulu garder cette œuvre d'un autre artiste? »
+
+<!-- article-image-body:02 -->
+
+![Intérieur de la chapelle du musée départemental Maurice Denis au Prieuré](/images/articles/2026/11/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye-body-02.webp)
+
+*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%C3%A9partemental_Maurice_Denis_Le_Prieur%C3%A9_-_Chapelle_06.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Entre estampes, sculptures et peintures, comparez les lignes, les gestes et les textures plutôt que de vouloir tout voir. L'ancienne maison-atelier et sa chapelle participent elles aussi à la découverte d'un lieu de vie et de création.
+
+## Combien coûte la visite en famille?
+
+Pour l'entrée au musée et à l'exposition, les tarifs affichés sont de **10 € par adulte au plein tarif**, **8 € au tarif réduit** et **gratuit pour les moins de 18 ans**. Les bénéficiaires des minima sociaux font aussi partie des publics admis gratuitement, sous conditions et justificatifs.
+
+**Exemple:** deux adultes au plein tarif accompagnés de deux enfants mineurs paient **20 € d'entrées** au total, sans atelier. Si les enfants participent à des ateliers, ajoutez leurs tarifs spécifiques en vérifiant les conditions de réservation. Les familles nombreuses figurent parmi les bénéficiaires du tarif réduit.
+
+## Horaires, accès et poussettes
+
+Le musée se trouve au **2 bis, rue Maurice Denis, 78100 Saint-Germain-en-Laye**. L'exposition est programmée du **7 mai 2026 au 31 janvier 2027**.
+
+- **Ouverture:** du mardi au dimanche, de 10 h 30 à 12 h 30 puis de 14 h à 17 h 30. Évacuation des salles dès 12 h et 17 h.
+- **Fermetures:** tous les lundis, y compris fériés, ainsi que les 25 décembre, 1er janvier et 1er mai.
+- **Transports:** gare de Saint-Germain-en-Laye (RER A et correspondances T13), puis trajet à pied; bus R1 ou R2 Sud, arrêt Diderot.
+- **Stationnement:** pas de parking visiteurs habituel. Un accès au parking du personnel est possible pour les personnes à mobilité réduite, à organiser avec le musée.
+- **Accessibilité:** accès partiel au bâtiment, ascenseur, toilettes adaptées et fauteuil roulant à disposition. Avec une poussette ou un besoin spécifique, renseignez-vous avant de venir.
+
+Le **numéro officiel du musée est le 01 39 07 87 87**. Il permet de confirmer les accès, la disponibilité des livrets ou les éventuelles adaptations de programme. Les [informations pratiques du musée](https://www.musee-mauricedenis.fr/maurice-denis/le-musee/activites-agenda/activites-agenda/maurice-denis/infos-pratiques/infos-pratiques/) font foi en cas de changement.
+
+## Prolonger la sortie dans les Yvelines
+
+Pour une famille qui reste une nuit à Saint-Germain-en-Laye, l'[Appart'City Collection Saint Germain en Laye](https://www.booking.com/hotel/fr/appart-city-confort-saint-germain-en-laye.fr.html) dispose de studios et appartements avec kitchenette, intéressants pour préparer un repas d'enfant. Choisissez bien un logement adapté au **nombre réel de voyageurs**; un lit bébé peut être demandé sur réservation.
+
+Le [Cazaudehore](https://www.booking.com/hotel/fr/cazaudehore-la-forestiere.fr.html), en lisière de forêt, propose notamment des chambres familiales communicantes et des équipements pour les bébés. Vérifiez les configurations, tarifs et disponibilités aux dates envisagées.
+
+Pour une autre découverte à proximité, le [musée du Jouet de Poissy en famille](/articles/voyages/musee-du-jouet-de-poissy-en-famille-visite-tarifs-et-exposition-sur-le-precinema/) constitue une idée de seconde sortie, avec ses propres conditions de visite.
 
 ## Article source exact à préserver et améliorer
 
@@ -252,14 +322,14 @@ Pour prolonger la sortie en séjour familial, l'[Appart'City Collection Saint Ge
 
 ### Articles proches préparés mécaniquement
 
+- /articles/activites/musee-de-la-chalosse-en-famille-visite-jeux-et-ateliers/ | Musée de la Chalosse en famille: visite, jeux et ateliers | activites | Montfort-en-Chalosse, Landes, Nouvelle-Aquitaine
 - /articles/voyages/musee-du-jouet-de-poissy-en-famille-visite-tarifs-et-exposition-sur-le-precinema/ | Musée du Jouet de Poissy en famille: visite, tarifs et exposition sur le précinéma | voyages | Poissy, Yvelines, Île-de-France
 - /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
-- /articles/evenements/seraphine-louis-a-metz-decouvrir-l-exposition-avec-les-enfants/ | Séraphine Louis à Metz: découvrir l’exposition avec les enfants | evenements | Metz, Moselle, Grand Est
-- /articles/parentalite/musee-de-la-corse-a-corte-decouvrir-l-ile-en-famille-par-les-objets-du-quotidien/ | Musée de la Corse à Corte: découvrir l’île en famille par les objets du quotidien | parentalite | Corte, Haute-Corse, Corse
 - /articles/activites/musee-de-la-biere-a-stenay-en-famille-parcours-enfants-et-exposition-2026/ | Musée de la Bière à Stenay en famille: parcours enfants et exposition 2026 | activites | Stenay, Meuse, Grand Est
-- /articles/bons-plans/abbaye-de-saint-savin-en-famille-tarifs-gratuites-et-visite-avec-les-enfants/ | Abbaye de Saint-Savin en famille: tarifs, gratuités et visite avec les enfants | bons-plans | Saint-Savin, Vienne, Nouvelle-Aquitaine
-- /articles/evenements/niepce-et-apres-une-exposition-photo-a-decouvrir-en-famille-a-chalon-sur-saone/ | Niépce, et après ? Une exposition photo à découvrir en famille à Chalon-sur-Saône | evenements | Chalon-sur-Saône, Saône-et-Loire, Bourgogne-Franche-Comté
+- /articles/evenements/noel-d-autrefois-2026-au-musee-de-plein-air-quel-jour-venir-en-famille/ | Noël d’autrefois 2026 à Villeneuve-d’Ascq: dates, ateliers et accès en famille | evenements | Villeneuve-d'Ascq, Nord, Hauts-de-France
+- /articles/activites/musee-de-la-ceramique-de-desvres-en-famille-visite-ateliers-et-tarifs/ | Musée de la Céramique de Desvres en famille: visite, ateliers et tarifs | activites | Desvres, Pas-de-Calais, Hauts-de-France
+- /articles/bons-plans/musee-fermat-en-famille-jeux-tarifs-et-visite-avec-des-enfants/ | Musée Fermat en famille: jeux, tarifs et visite avec des enfants | bons-plans | Beaumont-de-Lomagne, Tarn-et-Garonne, Occitanie
+- /articles/activites/musee-de-pont-aven-en-famille-visites-ludiques-et-ateliers-pour-enfants/ | Musée de Pont-Aven en famille: visites ludiques et ateliers pour enfants | activites | Pont-Aven, Finistère, Bretagne
 - /articles/evenements/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye/ | Musée Maurice Denis en famille: découvrir les Nabis à Saint-Germain-en-Laye | evenements | Saint-Germain-en-Laye, Yvelines, Île-de-France
 - /articles/activites/petits-architectes-a-la-villa-savoye-de-poissy-une-visite-en-famille/ | Petits architectes à la villa Savoye de Poissy: une visite en famille | activites | Poissy, Yvelines, Île-de-France
 - /articles/voyages/chateau-de-versailles-depuis-paris-avec-des-enfants-rer-c-train-n-ou-l/ | Château de Versailles depuis Paris avec des enfants: RER C, train N ou L ? | voyages | Versailles, Yvelines, Île-de-France
@@ -277,9 +347,9 @@ Pour prolonger la sortie en séjour familial, l'[Appart'City Collection Saint Ge
 
 ### Historique Radar lié
 
-- refresh | /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | 2026-11-16T22:34:32.585Z
 - opportunity | /articles/voyages/chateau-de-versailles-depuis-paris-avec-des-enfants-rer-c-train-n-ou-l/ | 2026-10-31T07:32:47.278Z
 - opportunity | /articles/sorties/halloween-2026-a-france-miniature-en-famille/ | 2026-10-08T18:25:52.752Z
+- opportunity | /articles/evenements/noel-d-autrefois-2026-au-musee-de-plein-air-quel-jour-venir-en-famille/ | 2026-10-29T17:29:29.382Z
 - opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
 - refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
 - opportunity | /articles/evenements/vacances-royales-2026-a-versailles-animations-napoleon-dates-et-billets-en-famille/ | 2026-10-14T18:43:15.620Z
