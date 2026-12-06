@@ -1,0 +1,97 @@
+name: Publication Camping
+
+on:
+  push:
+    branches: [main]
+    paths: [camping-request.md]
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Initialiser le circuit ou transférer le brouillon validé
+        type: choice
+        options: [initialize, finalize]
+        default: initialize
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fam-space-camping
+  cancel-in-progress: false
+
+jobs:
+  camping:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Récupérer le relais
+        uses: actions/checkout@v4
+        with:
+          path: bridge
+          fetch-depth: 0
+      - name: Vérifier la requête Camping
+        id: request
+        working-directory: bridge
+        env:
+          REQUEST_COMMIT: ${{ github.sha }}
+          MANUAL_OPERATION: ${{ inputs.operation }}
+        run: |
+          bash .github/scripts/camping-relay.sh request "$REQUEST_COMMIT" \
+            "$GITHUB_EVENT_NAME" "$MANUAL_OPERATION"
+      - name: Récupérer Fam Space
+        if: steps.request.outputs.operation != ''
+        uses: actions/checkout@v4
+        with:
+          repository: DevWeb13/fam-space-qwik
+          ref: master
+          token: ${{ secrets.FAM_SPACE_TOKEN }}
+          path: fam-space
+          fetch-depth: 0
+      - name: Préparer Node
+        if: steps.request.outputs.operation != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.1'
+          cache: npm
+          cache-dependency-path: fam-space/package-lock.json
+      - name: Installer et vérifier le circuit
+        if: steps.request.outputs.operation != ''
+        working-directory: fam-space
+        run: |
+          npm ci --no-audit --no-fund
+          bash -n .github/scripts/run-camping-circuit.sh
+          node --test tests/camping-circuit.test.mjs
+          python3 tests/camping-catalogue.test.py
+      - name: Traiter un passage Camping
+        id: camping
+        if: steps.request.outputs.operation != ''
+        continue-on-error: true
+        working-directory: fam-space
+        env:
+          CAMPINGS_AFFILAE_FEED_URL: ${{ secrets.CAMPINGS_AFFILAE_FEED_URL }}
+          CAMPING_RELEASE_ENABLED: ${{ vars.CAMPING_RELEASE_ENABLED }}
+          CAMPING_REVIEW_ARTIFACT: ${{ runner.temp }}/camping-review.md
+          OPERATION: ${{ steps.request.outputs.operation }}
+        run: |
+          bash .github/scripts/run-camping-circuit.sh "$OPERATION" \
+            "$RUNNER_TEMP/camping-input.md"
+      - name: Rendre la phase suivante disponible
+        if: steps.camping.outcome == 'success' || steps.camping.outcome == 'failure'
+        env:
+          REQUEST_BLOB: ${{ steps.request.outputs.blob }}
+          RESULT: ${{ steps.camping.outcome }}
+        run: |
+          (cd fam-space && bash .github/scripts/run-camping-circuit.sh snapshot "$RUNNER_TEMP/camping-runtime.md")
+          (cd bridge && bash .github/scripts/camping-relay.sh sync "$REQUEST_BLOB" "$RESULT")
+      - name: Joindre le candidat de relecture
+        if: steps.camping.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: camping-review
+          path: ${{ runner.temp }}/camping-review.md
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Signaler une phase refusée
+        if: steps.camping.outcome == 'failure'
+        run: exit 1
