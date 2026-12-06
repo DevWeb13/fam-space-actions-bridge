@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Kig ha farz en famille: recette et organisation d'un repas breton"
-subtitle: Deux farz, une grande marmite et un déroulé pour cuisiner sans improviser
-summary: Ingrédients, cuisson des farz noir et blanc, lipig et conseils pour préparer le kig ha farz du Finistère avec les enfants.
+title: "Kig ha farz du Finistère: recette familiale pour 4 à 10 personnes"
+subtitle: Les quantités des deux farz, les sacs de cuisson et les horaires pour réussir ce repas du Léon
+summary: Liste de courses pour 4 à 5 ou 8 à 10 personnes, cuisson du farz noir et blanc, lipig et conseils pour préparer le kig ha farz breton en famille.
 slug: kig-ha-farz-en-famille-recette-et-organisation-d-un-repas-breton
 status: published
 publishedAt: 2026-11-22T13:57:17+01:00
@@ -84,7 +87,7 @@ image:
   alt: Kig ha farz du Léon servi avec farz noir émietté et farz blanc tranché
 sources:
   - title: Office de tourisme Baie de Morlaix - Osez le kig ha farz
-    url: https://www.baiedemorlaix.bzh/fr/s-inspirer/osez-le-kig-ha-farz/
+    url: https://www.baiedemorlaix.bzh/sinspirer/les-100-baie-de-morlaix/gastronomie-baie-de-morlaix/kig-ha-farz/
   - title: Domaine Le Puits de Jeanne - Kig ha farz d'Alain Scarella
     url: https://lepuitsdejeanne.bzh/recettes/kig-ha-farz/
   - title: Anses - En cuisine, le meilleur ingrédient, c'est l'hygiène
@@ -93,7 +96,7 @@ sources:
     url: https://www.anses.fr/fr/article/quest-ce-que-la-listeriose-et-comment-sen-premunir
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/cuisine/(2026)/(11)/kig-ha-farz-en-famille-recette-et-organisation-d-un-repas-breton/index.md
   targetSha: 4a72db209a39fe9a274f4714299650065dfb97c3
@@ -121,28 +124,85 @@ radar:
       - recette kig ha farz finistère
 ---
 
-## Mission retenue
-Améliorer la recette existante du kig ha farz du nord Finistère, sans changer de méthode principale.
+<!-- article-image-credit -->
+*Photo: [Jlandres](https://commons.wikimedia.org/wiki/File:Kig_ha_farz_du_l%C3%A9on.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Premier candidat rapidDrop du snapshot. Les recherches portent sur la recette du Finistère nord. La cause de la baisse reste inconnue. Lacunes indépendantes vérifiées: la liste des ingrédients omet le litre de bouillon nécessaire au farz noir, et le texte ne donne pas les adresses de vente des sacs à farz pourtant indiquées par l'office de tourisme. La technique traditionnelle de brujunage est également documentée par le restaurateur mais peu expliquée dans l'article.
+Originaire du Léon, dans le nord du Finistère, le kig ha farz signifie « viande et farce » en breton. Ce repas ressemble à un pot-au-feu, accompagné de deux préparations de farine cuites dans des sacs de toile et d'une sauce au beurre et aux échalotes, le *lipig*.
 
-## Décision du lecteur
-Préparer une liste de courses complète, adapter les quantités à sa tablée et réussir les deux farz sans improviser le matériel ni les horaires.
+Pour réussir les deux farz sans improviser, prévoyez le matériel avant les courses et environ **4 h 30 de cuisson**, hors préparation. Les recettes varient selon les familles: celle qui suit reprend la méthode de l'[office de tourisme de la baie de Morlaix](https://www.baiedemorlaix.bzh/sinspirer/les-100-baie-de-morlaix/gastronomie-baie-de-morlaix/kig-ha-farz/).
 
-## Faits à traiter
-Préciser que le litre de bouillon du farz noir est prélevé dans les 4 à 5 litres initiaux; proposer des quantités proportionnelles pour une demi-recette en les identifiant comme adaptation, sans diviser automatiquement les temps de cuisson. Ajouter un repère horaire cohérent pour un déjeuner, expliquer le brujunage après refroidissement suffisant, et signaler les pistes locales d'achat de sacs alimentaires (disponibilité à vérifier). Préserver les ingrédients et la méthode Morlaix, les variantes distinctes, le lipig, la sécurité des enfants, les allergènes, la conservation et les crédits photographiques. Ne pas inventer de quantité traditionnelle de beurre ou d'échalotes non précisée par la source.
+## Les ingrédients pour 8 à 10 personnes
 
-## Sources de départ
-- https://www.baiedemorlaix.bzh/sinspirer/les-100-baie-de-morlaix/gastronomie-baie-de-morlaix/kig-ha-farz/
-- https://lepuitsdejeanne.bzh/recettes/kig-ha-farz/
-- Sources Anses déjà présentes, à revérifier pour la conservation et l'hygiène.
+<!-- article-image-body:01 -->
 
-## Affiliation
-Aucune offre naturelle parmi les partenaires autorisés; ne pas transformer une recette domestique en séjour touristique.
+![Farine de sarrasin utilisée pour préparer le farz noir](/images/articles/2026/11/kig-ha-farz-en-famille-recette-et-organisation-d-un-repas-breton-body-01.webp)
 
-## Continuations internes
-Éventuellement une autre recette familiale régionale du catalogue si le lien apporte une idée de repas, sans développer son contenu.
+*Photo: [François Nguyen](https://commons.wikimedia.org/wiki/File:Buckwheat_flour_(1).jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+- **Viandes:** 1,5 kg de bœuf à pot-au-feu (gîte ou macreuse), 700 g de lard frais et un jarret de porc.
+- **Légumes:** 8 carottes, 8 navets, 4 poireaux, 2 oignons, 1 chou frisé et éventuellement 2 branches de céleri.
+- **Bouillon:** 4 à 5 litres d'eau, bouquet garni, poivre et sel selon les viandes.
+- **Farz noir:** 400 g de farine de sarrasin, 2 œufs, beurre salé et 1 litre de bouillon prélevé dans le faitout (pas un litre supplémentaire).
+- **Farz blanc:** 500 g de farine de froment, 4 œufs, 1 litre de lait, sel et sucre facultatif.
+- **Lipig:** beurre, échalotes et une ou deux louches du bouillon. Prévoyez aussi du beurre pour terminer le chou.
+
+### Adapter la recette pour 4 à 5 personnes
+
+Voici une demi-recette proportionnelle, proposée pour une petite tablée et non comme une seconde recette traditionnelle:
+
+- 750 g de bœuf, 350 g de lard frais et un demi-jarret ou un petit jarret selon sa taille.
+- 4 carottes, 4 navets, 2 poireaux, 1 oignon, un demi-chou et éventuellement 1 branche de céleri.
+- 2 à 2,5 litres d'eau comme point de départ, aromates et assaisonnement.
+- Farz noir: 200 g de sarrasin, 1 œuf, beurre salé et 50 cl de bouillon prélevé dans la marmite.
+- Farz blanc: 250 g de froment, 2 œufs, 50 cl de lait, sel et éventuellement sucre.
+- Beurre et échalotes pour le lipig, avec du bouillon selon la consistance souhaitée; beurre pour le chou.
+
+Adaptez le volume d'eau à votre faitout pour que les ingrédients et les sacs restent suffisamment immergés. Ne divisez pas automatiquement les durées de cuisson par deux: la taille des morceaux de viande et des sacs compte davantage que le nombre de convives.
+
+Le froment contient du gluten; les deux farz contiennent des œufs et les préparations au lait ou au beurre contiennent des protéines de lait. Vérifiez aussi les risques de contact croisé entre les farines en cas d'allergie ou de maladie cœliaque.
+
+## Où trouver les sacs à farz ?
+
+L'office de tourisme indique la boucherie Chez Sylvain à Carantec et les boutiques À L'Aise Breizh comme pistes d'achat. Renseignez-vous sur leur stock avant de vous déplacer.
+
+Prévoyez deux sacs de toile conçus pour la cuisson alimentaire, de la ficelle de cuisine, une pince solide et un faitout assez grand pour accueillir viandes, légumes et sacs. Évitez les sacs plastiques ordinaires et les tissus dont l'aptitude à la cuisson n'est pas garantie. Suivez les instructions d'entretien du fabricant avant la première utilisation.
+
+## Préparer le kig ha farz pour un déjeuner à 13 heures
+
+La veille, réunissez les ingrédients et vérifiez la capacité du faitout. Voici un horaire indicatif pour la méthode de Morlaix, avec une marge pour le service.
+
+1. **Vers 7 h 30:** épluchez les légumes et mettez-les dans l'eau avec les aromates, sauf le chou. Lorsque le bouillon frémit, ajoutez le bœuf et le jarret. Prévoyez de démarrer leur cuisson vers 8 h.
+2. **Pendant les 2 h 30 de cuisson:** blanchissez le chou séparément pendant 5 à 6 minutes, égouttez-le et réservez-le pour le terminer au beurre. Prélevez le bouillon nécessaire au farz noir, faites-y fondre le beurre puis laissez tiédir avant de mélanger avec le sarrasin et les œufs. Dans un autre récipient, préparez le farz blanc avec le froment, les œufs, le lait, le sel et éventuellement le sucre.
+3. **Vers 10 h 30:** versez chaque pâte dans son propre sac, sans le remplir à ras bord, puis nouez-le solidement. Immergez les deux sacs et maintenez un léger bouillonnement pendant deux heures.
+4. **Vers 11 h 30:** ajoutez le lard frais à la marmite.
+5. **Vers 12 h 30:** préparez le lipig en faisant revenir les échalotes au beurre puis en ajoutant du bouillon. Terminez le chou au beurre, retirez les sacs avec la pince et vérifiez la cuisson des viandes et des farz avant de servir.
+
+Si la mise en température prend plus de temps, décalez le repas plutôt que de raccourcir la cuisson. Pour déjeuner à midi, avancez le départ d'une heure.
+
+La [recette du Puits de Jeanne](https://lepuitsdejeanne.bzh/recettes/kig-ha-farz/) constitue une variante distincte: ses proportions de pâte diffèrent, certaines viandes cuisent séparément et son lipig comporte de la crème. Suivez une méthode complète plutôt que de mélanger leurs proportions et horaires.
+
+## Brujuner le farz noir et servir le repas
+
+Le farz noir se présente traditionnellement en miettes. Le Puits de Jeanne décrit le *brujunage*: une fois le sac retiré de la marmite et suffisamment refroidi pour être manipulé sans brûlure, roulez-le et malaxez-le doucement, encore fermé, pour fragmenter son contenu. Ouvrez ensuite le sac et versez les miettes dans un plat. Si nécessaire, finissez de les séparer à la fourchette. Le farz blanc, lui, se découpe en tranches.
+
+Servez éventuellement un bol de bouillon en entrée, puis les viandes et les légumes, les deux farz et le lipig à part. Pour les jeunes enfants, choisissez des légumes tendres, de petites portions et des morceaux de viande adaptés, sans os. Goûtez avant de resaler, particulièrement avec du porc salé. Ce plat complet ne nécessite pas d'autre accompagnement.
+
+## Faire participer les enfants en sécurité
+
+Les enfants peuvent trier les légumes lavés, mélanger les ingrédients froids sous surveillance et mettre la table. Réservez aux adultes les viandes crues, la découpe, le faitout, les sacs chauds et la sauce.
+
+Lavez les mains au savon et utilisez des ustensiles distincts pour le cru et le cuit, ou nettoyez-les soigneusement entre les deux. Éloignez les enfants de la vapeur et ne leur faites pas goûter les pâtes crues contenant des œufs. L'[Anses recommande](https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene) notamment une cuisson complète des aliments d'origine animale pour les jeunes enfants et les autres personnes sensibles.
+
+## Conserver et réutiliser les restes
+
+Répartissez rapidement viandes, bouillon, légumes et farz dans de petits récipients peu profonds plutôt que de laisser refroidir toute la marmite. Placez-les au réfrigérateur entre 0 et 4 °C dès qu'ils ne sont plus chauds, au maximum deux heures après la cuisson.
+
+Consommez-les en moins de trois jours ou congelez rapidement les portions destinées à plus tard. Pour les restes servis chauds, l'[Anses conseille une température à cœur supérieure à 70 °C](https://www.anses.fr/fr/article/quest-ce-que-la-listeriose-et-comment-sen-premunir), notamment pour prévenir la listériose.
+
+Le lendemain, le bouillon et les légumes peuvent devenir une soupe, tandis que les viandes se réchauffent dans un peu de bouillon et que les farz se servent en petites portions.
 
 ## Article source exact à préserver et améliorer
 
@@ -249,28 +309,28 @@ Le lendemain, utilisez le bouillon et les légumes pour une soupe, réchauffez l
 
 ### Articles proches préparés mécaniquement
 
-- /articles/voyages/nigloween-2026-en-famille-billets-hotel-et-organisation-du-sejour/ | Nigloween 2026 en famille: billets, hôtel et organisation du séjour | voyages | Dolancourt, Aube, Grand Est
+- /articles/activites/musee-de-pont-aven-en-famille-visites-ludiques-et-ateliers-pour-enfants/ | Musée de Pont-Aven en famille: visites ludiques et ateliers pour enfants | activites | Pont-Aven, Finistère, Bretagne
+- /articles/sorties/chateau-de-kerjean-avec-des-enfants-combien-de-temps-prevoir-et-quel-billet-choisir/ | Château de Kerjean avec des enfants: combien de temps prévoir et quel billet choisir? | sorties | Saint-Vougay, Finistère, Bretagne
+- /articles/activites/espace-des-sciences-de-morlaix-en-famille-que-decouvrir-a-la-manufacture/ | Espace des sciences de Morlaix en famille: que découvrir à la Manufacture? | activites | Morlaix, Finistère, Bretagne
+- /articles/bons-plans/pass-domaines-et-musees-du-finistere-90-ou-pass-decouverte-lequel-choisir/ | Pass Domaines et Musées du Finistère: 90 € ou Pass Découverte, lequel choisir? | bons-plans | Quimper, Finistère, Bretagne
+- /articles/maison/materiaux-de-reemploi-dans-le-finistere-ou-acheter-a-brest-et-quimper/ | Matériaux de réemploi dans le Finistère: où acheter à Brest et Quimper ? | maison | Finistère, Bretagne
+- /articles/evenements/festival-place-aux-momes-roscoff-2026-famille/ | Festival Place aux Mômes 2026 à Roscoff: quatre spectacles gratuits en famille en août | evenements | Roscoff, Finistère, Bretagne
+- /articles/parentalite/cafes-parents-enfants-dans-le-finistere-deux-adresses-pour-jouer-et-faire-une-pause/ | Cafés parents-enfants dans le Finistère: deux adresses pour jouer et faire une pause | parentalite | Finistère, Bretagne
 - /articles/cuisine/garbure-landaise-la-recette-familiale-traditionnelle/ | Garbure landaise: la recette familiale traditionnelle | cuisine | Mont-de-Marsan, Landes, Nouvelle-Aquitaine
-- /articles/cuisine/galette-aux-pommes-de-terre-du-berry-une-recette-a-faire-en-famille/ | Galette aux pommes de terre du Berry: une recette à faire en famille | cuisine | Bourges, Cher, Centre-Val de Loire
-- /articles/cuisine/pastis-landais-maison-la-recette-du-gouter-sans-alcool-ajoute/ | Pastis landais maison: la recette du goûter sans alcool ajouté | cuisine | Landes, Nouvelle-Aquitaine
-- /articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/ | Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille | cuisine | Aigues-Mortes, Gard, Occitanie
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
-- /articles/cuisine/gouter-breton-aux-halles-des-lices-a-vannes-quoi-acheter-et-quand-venir/ | Goûter breton aux Halles des Lices à Vannes: quoi acheter et quand venir? | cuisine | Vannes, Morbihan, Bretagne
-- /articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/ | Ficelle picarde: la recette familiale des crêpes gratinées d'Amiens | cuisine | Amiens, Somme, Hauts-de-France
 - /articles/sorties/oceanopolis-a-brest-en-famille-quels-espaces-visiter-et-comment-s-organiser/ | Océanopolis à Brest en famille: quels espaces visiter et comment s’organiser | sorties | Brest, Finistère, Bretagne
 - /articles/cuisine/kig-ha-farz-en-famille-recette-et-organisation-d-un-repas-breton/ | Kig ha farz en famille: recette et organisation d'un repas breton | cuisine | Finistère, Bretagne
-- /articles/parentalite/cafes-parents-enfants-dans-le-finistere-deux-adresses-pour-jouer-et-faire-une-pause/ | Cafés parents-enfants dans le Finistère: deux adresses pour jouer et faire une pause | parentalite | Finistère, Bretagne
-- /articles/maison/materiaux-de-reemploi-dans-le-finistere-ou-acheter-a-brest-et-quimper/ | Matériaux de réemploi dans le Finistère: où acheter à Brest et Quimper ? | maison | Finistère, Bretagne
 - /articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/ | Noël 2026 à Quimper en famille: village, concert et animations gratuites | evenements | Quimper, Finistère, Bretagne
 - /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
 - /articles/vie-pratique/ouessant-avec-des-enfants-sans-voiture-ferry-bagages-et-deplacements/ | Ouessant avec des enfants sans voiture: ferry, bagages et déplacements | vie-pratique | Ouessant, Finistère, Bretagne
-- /articles/activites/espace-des-sciences-de-morlaix-en-famille-que-decouvrir-a-la-manufacture/ | Espace des sciences de Morlaix en famille: que découvrir à la Manufacture? | activites | Morlaix, Finistère, Bretagne
-- /articles/activites/musee-de-pont-aven-en-famille-visites-ludiques-et-ateliers-pour-enfants/ | Musée de Pont-Aven en famille: visites ludiques et ateliers pour enfants | activites | Pont-Aven, Finistère, Bretagne
 - /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
+- /articles/voyages/ile-de-batz-avec-des-enfants-dormir-sur-l-ile-ou-rester-a-roscoff/ | Île de Batz avec des enfants: dormir sur l'île ou rester à Roscoff? | voyages | Île-de-Batz, Finistère, Bretagne
+- /articles/parentalite/premier-week-end-a-brest-avec-un-bebe-ou-dormir-et-quoi-faire/ | Brest avec un bébé: Océanopolis, téléphérique et séjour sans voiture | parentalite | Brest, Finistère, Bretagne
+- /articles/voyages/crozon-morgat-en-famille-ou-dormir-pour-profiter-des-plages-sans-multiplier-les-trajets/ | Crozon-Morgat en famille: où dormir pour profiter des plages sans multiplier les trajets | voyages | Crozon, Finistère, Bretagne
 - /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/ | Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille | cuisine | Drôme, Auvergne-Rhône-Alpes
 - /articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/ | Pilao mahorais au poulet: une recette familiale de riz aux épices | cuisine | Mayotte, Mayotte
-- /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | Ravioles du Dauphiné: trois repas simples en famille | cuisine | Auvergne-Rhône-Alpes
-- /articles/cuisine/cuisiner-local-en-meurthe-et-moselle-producteurs-paniers-et-idees-de-repas/ | Cuisiner local en Meurthe-et-Moselle: producteurs, paniers et idées de repas | cuisine | Meurthe-et-Moselle, Grand Est
+- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
+- /articles/cuisine/pastis-landais-maison-la-recette-du-gouter-sans-alcool-ajoute/ | Pastis landais maison: la recette du goûter sans alcool ajouté | cuisine | Landes, Nouvelle-Aquitaine
+- /articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/ | Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille | cuisine | Aigues-Mortes, Gard, Occitanie
 
 ### Historique Radar lié
 
