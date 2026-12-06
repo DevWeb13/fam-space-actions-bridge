@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,362 +8,1110 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-## Candidat validé de la phase précédente
-
----
-title: "Musée Maurice Denis en famille: jeux gratuits, ateliers et tarifs"
-subtitle: Livrets-jeux dès 4 ans, enquête dans le jardin et exposition des Nabis jusqu'au 31 janvier 2027
-summary: Quels jeux choisir selon l'âge, combien coûte une visite en famille et faut-il réserver un atelier? Le guide pratique du musée Maurice Denis à Saint-Germain-en-Laye.
-slug: musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye
-status: published
-publishedAt: 2026-11-17T20:57:01+01:00
-updatedAt: null
-eventEndsAt: 2027-01-31
-category: evenements
-readingTime: 5
-location:
-  city: Saint-Germain-en-Laye
-  department: Yvelines
-  region: Île-de-France
-topic:
-  key: evenements|saint-germain-en-laye|musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye|2026
-  keywords:
-    - musée Maurice Denis en famille
-    - exposition Maurice Denis collectionneur
-    - Saint-Germain-en-Laye enfants
-image:
-  src: /images/articles/2026/11/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye.webp
-  alt: Bâtiment du musée départemental Maurice Denis, Le Prieuré, à Saint-Germain-en-Laye
-sources:
-  - title: "Conseil départemental des Yvelines: Maurice Denis collectionneur"
-    url: https://www.yvelines.fr/actualites/sports-culture/maurice-denis-collectionneur-une-immersion-inedite-au-musee-departemental/
-  - title: "Conseil départemental des Yvelines: présentation de l'exposition"
-    url: https://www.yvelines.fr/kit-communication/maurice-denis-collectionneur-bonnard-gauguin-serusier/
-  - title: Dossier de presse officiel de l'exposition
-    url: https://www.yvelines.fr/wp-content/uploads/2026/DossierpresseExpositionMauriceDenisCollectionneur.pdf
-  - title: "Destination Yvelines: exposition et informations pratiques"
-    url: https://www.destination-yvelines.fr/evenement/exposition-maurice-denis-collectionneur-bonnard-gauguin-serusier/
-  - title: "Musée Maurice Denis: jeux de découverte en famille"
-    url: https://www.musee-mauricedenis.fr/maurice-denis/le-musee/le-musee/infos-pratiques/infos-pratiques/activites-agenda/activites-agenda/activites/archives-49/
-  - title: "Musée Maurice Denis: tarifs d'entrée et des ateliers"
-    url: https://www.musee-mauricedenis.fr/infos-pratiques/article/tarifs
-  - title: "Musée Maurice Denis: réservation des ateliers"
-    url: https://billetterie-boutique.musee-mauricedenis.fr/billetterie/ateliers
-  - title: "Musée Maurice Denis: jeu EVA, Les Tisseurs du temps"
-    url: https://www.musee-mauricedenis.fr/activites-agenda/activites/archives-49/article/le-musee-sort-de-ses-murs
-  - title: "Musée Maurice Denis: informations pratiques et accessibilité"
-    url: https://www.musee-mauricedenis.fr/maurice-denis/le-musee/activites-agenda/activites-agenda/maurice-denis/infos-pratiques/infos-pratiques/
-affiliate:
-  enabled: true
-  type: travel
-  destination: Saint-Germain-en-Laye
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/evenements/(2026)/(11)/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye/index.md
-  targetSha: 9a14c3eed2acc98de7a58332065711714a084751
-  targetUrl: /articles/evenements/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye/
-  decision: Choisir une vraie découverte adaptée à l'âge des enfants au musée Maurice Denis, entre visite libre avec livret-jeu gratuit, atelier artistique à réserver ou jeu dans le jardin, puis estimer le budget familial.
-  affiliationPotential: Conserver les deux hébergements existants à Saint-Germain-en-Laye (Appart'City Collection et Cazaudehore via Booking.com), sous réserve de revérifier leurs caractéristiques, capacités et disponibilités; pas de billetterie du musée chez un partenaire affilié vérifiée.
-  gsc:
-    retrievedAt: 2026-12-05T07:31:59.238Z
-    dataThrough: 2026-12-03
-    signal: needs_query_check
-    basis: Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.
-    peakStart: 2026-11-20
-    peakEnd: 2026-11-26
-    recentStart: 2026-11-27
-    recentEnd: 2026-12-03
-    peakImpressions: 209
-    recentImpressions: 134
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - musée Maurice Denis en famille
-      - exposition Maurice Denis collectionneur
-      - Saint-Germain-en-Laye enfants
----
-
-<!-- article-image-credit -->
-*Photo: [Lionel Allorge](https://commons.wikimedia.org/wiki/File:Saint-Germain-en-Laye_Mus%C3%A9e_Maurice_Denis_2011_1.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Au musée départemental Maurice Denis de **Saint-Germain-en-Laye**, les enfants peuvent découvrir les œuvres en jouant plutôt qu'en enchaînant les salles. Livre de jeux à l'accueil, atelier de création ou enquête numérique dans le jardin: le bon choix dépend surtout de leur âge et du temps disponible.
-
-L'exposition « Maurice Denis collectionneur: Bonnard, Gauguin, Sérusier… » se tient **jusqu'au 31 janvier 2027**. Près de 150 œuvres, peintures, sculptures et estampes, racontent les goûts et les amitiés du peintre dans son ancienne maison-atelier. Voici comment organiser la visite sans confondre **entrée gratuite pour les enfants**, supports de visite offerts et **ateliers payants**.
-
-## Quel jeu choisir selon l'âge des enfants?
-
-Le musée propose trois **supports officiels gratuits**, à demander à l'accueil, selon la [présentation des activités familiales](https://www.musee-mauricedenis.fr/maurice-denis/le-musee/le-musee/infos-pratiques/infos-pratiques/activites-agenda/activites-agenda/activites/archives-49/):
-
-- **De 4 à 6 ans:** un livret-jeux pour observer les œuvres à travers de petites énigmes.
-- **De 7 à 11 ans:** un second livret-jeux, avec des énigmes plus élaborées dans le musée.
-- **De 7 à 12 ans:** une enquête dans les jardins, entre plantes et sculptures, pour découvrir l'extérieur.
-
-Ces livrets permettent une visite libre, à son rythme: **pas besoin de réserver un atelier pour en profiter**. Demandez à l'accueil quels supports sont disponibles le jour de votre venue, notamment si les jardins ne sont pas praticables.
-
-Avec un enfant plus jeune, quelques œuvres choisies suffisent souvent. Devant une peinture, demandez-lui de repérer une couleur, un animal ou un visage. C'est une idée d'observation à improviser en famille, **distincte des jeux fournis par le musée**.
-
-## Ateliers artistiques: tarifs et réservation
-
-Pour les enfants qui préfèrent créer plutôt que seulement regarder, le musée organise également des ateliers de pratique artistique. La [grille tarifaire officielle](https://www.musee-mauricedenis.fr/infos-pratiques/article/tarifs) distingue:
-
-- **3 à 6 ans:** 6 € par enfant pour un atelier « tout-petits ».
-- **7 à 17 ans:** 10 € par enfant pour un atelier.
-
-Ces prix ne signifient **pas qu'un atelier est proposé chaque jour**. Les thèmes, les tranches d'âge réellement admises et les places dépendent de chaque séance. Avant de promettre l'activité aux enfants, consultez la [billetterie des ateliers du musée](https://billetterie-boutique.musee-mauricedenis.fr/billetterie/ateliers), qui présente notamment des propositions pour les vacances de Noël. Vérifiez le créneau et les conditions du billet, y compris si l'entrée à l'exposition doit être prise séparément.
-
-Si aucune séance ne correspond à vos dates, les livrets gratuits restent une vraie alternative pour une sortie familiale spontanée.
-
-## Dans le jardin, une enquête sur smartphone
-
-Le musée propose aussi **« Désordres au Prieuré »**, un jeu géolocalisé de l'application gratuite **EVA, Les Tisseurs du temps**. L'histoire transporte les joueurs en 1921 pour retrouver Maurice Denis à travers une enquête dans le jardin. La [présentation officielle du jeu EVA](https://www.musee-mauricedenis.fr/activites-agenda/activites/archives-49/article/le-musee-sort-de-ses-murs) précise qu'il faut télécharger l'application sur un smartphone.
-
-C'est une activité différente du livret papier consacré aux jardins: elle suppose un téléphone compatible et un accès possible au jardin. Vérifiez les conditions d'accès et la météo avant de compter dessus; ne supposez pas que le jardin reste ouvert après la fermeture du musée.
-
-## Que vont découvrir les enfants dans l'exposition?
-
-<!-- article-image-body:01 -->
-
-![Atelier de Maurice Denis dans le Prieuré à Saint-Germain-en-Laye](/images/articles/2026/11/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye-body-01.webp)
-
-*Photo: [Marie-Lan Nguyen](https://commons.wikimedia.org/wiki/File:Workshop_Mus%C3%A9e_Maurice_Denis.jpg) - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Maurice Denis (1870-1943) collectionnait les œuvres d'artistes qu'il admirait, achetait ou recevait en échange. On y croise notamment **Paul Gauguin, Vincent van Gogh, Pierre Bonnard, Paul Sérusier, Édouard Vuillard et Aristide Maillol**. Le [Conseil départemental des Yvelines](https://www.yvelines.fr/kit-communication/maurice-denis-collectionneur-bonnard-gauguin-serusier/) explique comment cette collection éclaire l'univers personnel du peintre.
-
-Denis appartenait au groupe des **Nabis**, des artistes qui expérimentaient des couleurs marquées, des formes simplifiées et une nouvelle manière de composer les images. Pour les plus grands, une question rend la visite plus vivante: « Pourquoi Denis a-t-il voulu garder cette œuvre d'un autre artiste? »
-
-<!-- article-image-body:02 -->
-
-![Intérieur de la chapelle du musée départemental Maurice Denis au Prieuré](/images/articles/2026/11/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye-body-02.webp)
-
-*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%C3%A9partemental_Maurice_Denis_Le_Prieur%C3%A9_-_Chapelle_06.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Entre estampes, sculptures et peintures, comparez les lignes, les gestes et les textures plutôt que de vouloir tout voir. L'ancienne maison-atelier et sa chapelle participent elles aussi à la découverte d'un lieu de vie et de création.
-
-## Combien coûte la visite en famille?
-
-Pour l'entrée au musée et à l'exposition, les tarifs affichés sont de **10 € par adulte au plein tarif**, **8 € au tarif réduit** et **gratuit pour les moins de 18 ans**. Les bénéficiaires des minima sociaux font aussi partie des publics admis gratuitement, sous conditions et justificatifs.
-
-**Exemple:** deux adultes au plein tarif accompagnés de deux enfants mineurs paient **20 € d'entrées** au total, sans atelier. Si les enfants participent à des ateliers, ajoutez leurs tarifs spécifiques en vérifiant les conditions de réservation. Les familles nombreuses figurent parmi les bénéficiaires du tarif réduit.
-
-## Horaires, accès et poussettes
-
-Le musée se trouve au **2 bis, rue Maurice Denis, 78100 Saint-Germain-en-Laye**. L'exposition est programmée du **7 mai 2026 au 31 janvier 2027**.
-
-- **Ouverture:** du mardi au dimanche, de 10 h 30 à 12 h 30 puis de 14 h à 17 h 30. Évacuation des salles dès 12 h et 17 h.
-- **Fermetures:** tous les lundis, y compris fériés, ainsi que les 25 décembre, 1er janvier et 1er mai.
-- **Transports:** gare de Saint-Germain-en-Laye (RER A et correspondances T13), puis trajet à pied; bus R1 ou R2 Sud, arrêt Diderot.
-- **Stationnement:** pas de parking visiteurs habituel. Un accès au parking du personnel est possible pour les personnes à mobilité réduite, à organiser avec le musée.
-- **Accessibilité:** accès partiel au bâtiment, ascenseur, toilettes adaptées et fauteuil roulant à disposition. Avec une poussette ou un besoin spécifique, renseignez-vous avant de venir.
-
-Le **numéro officiel du musée est le 01 39 07 87 87**. Il permet de confirmer les accès, la disponibilité des livrets ou les éventuelles adaptations de programme. Les [informations pratiques du musée](https://www.musee-mauricedenis.fr/maurice-denis/le-musee/activites-agenda/activites-agenda/maurice-denis/infos-pratiques/infos-pratiques/) font foi en cas de changement.
-
-## Prolonger la sortie dans les Yvelines
-
-Pour une famille qui reste une nuit à Saint-Germain-en-Laye, l'[Appart'City Collection Saint Germain en Laye](https://www.booking.com/hotel/fr/appart-city-confort-saint-germain-en-laye.fr.html) dispose de studios et appartements avec kitchenette, intéressants pour préparer un repas d'enfant. Choisissez bien un logement adapté au **nombre réel de voyageurs**; un lit bébé peut être demandé sur réservation.
-
-Le [Cazaudehore](https://www.booking.com/hotel/fr/cazaudehore-la-forestiere.fr.html), en lisière de forêt, propose notamment des chambres familiales communicantes et des équipements pour les bébés. Vérifiez les configurations, tarifs et disponibilités aux dates envisagées.
-
-Pour une autre découverte à proximité, le [musée du Jouet de Poissy en famille](/articles/voyages/musee-du-jouet-de-poissy-en-famille-visite-tarifs-et-exposition-sur-le-precinema/) constitue une idée de seconde sortie, avec ses propres conditions de visite.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/evenements/(2026)/(11)/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye/index.md
-
----
-title: "Musée Maurice Denis en famille: découvrir les Nabis à Saint-Germain-en-Laye"
-subtitle: Près de 150 œuvres dans l'ancienne maison-atelier du peintre, jusqu'au 31 janvier 2027
-summary: À Saint-Germain-en-Laye, découvrez en famille la collection personnelle de Maurice Denis, les artistes nabis et les informations pratiques pour préparer la visite.
-slug: musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye
-status: published
-publishedAt: 2026-11-17T20:57:01+01:00
-updatedAt: null
-eventEndsAt: 2027-01-31
-category: evenements
-readingTime: 3
-location:
-  city: Saint-Germain-en-Laye
-  department: Yvelines
-  region: Île-de-France
-topic:
-  key: evenements|saint-germain-en-laye|musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye|2026
-  keywords:
-    - musée Maurice Denis en famille
-    - exposition Maurice Denis collectionneur
-    - Saint-Germain-en-Laye enfants
-image:
-  src: "/images/articles/2026/11/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye.webp"
-  alt: "Bâtiment du musée départemental Maurice Denis, Le Prieuré, à Saint-Germain-en-Laye"
-sources:
-  - title: "Conseil départemental des Yvelines: Maurice Denis collectionneur"
-    url: https://www.yvelines.fr/actualites/sports-culture/maurice-denis-collectionneur-une-immersion-inedite-au-musee-departemental/
-  - title: "Conseil départemental des Yvelines: présentation de l'exposition"
-    url: https://www.yvelines.fr/kit-communication/maurice-denis-collectionneur-bonnard-gauguin-serusier/
-  - title: Dossier de presse officiel de l'exposition
-    url: https://www.yvelines.fr/wp-content/uploads/2026/DossierpresseExpositionMauriceDenisCollectionneur.pdf
-  - title: "Destination Yvelines: exposition et informations pratiques"
-    url: https://www.destination-yvelines.fr/evenement/exposition-maurice-denis-collectionneur-bonnard-gauguin-serusier/
-affiliate:
-  enabled: true
-  type: travel
-  destination: Saint-Germain-en-Laye
----
-<!-- article-image-credit -->
-*Photo: [Lionel Allorge](https://commons.wikimedia.org/wiki/File:Saint-Germain-en-Laye_Mus%C3%A9e_Maurice_Denis_2011_1.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-À Saint-Germain-en-Laye, le musée départemental Maurice Denis accueille jusqu'au **31 janvier 2027** l'exposition « Maurice Denis collectionneur: Bonnard, Gauguin, Sérusier… ». Près de 150 œuvres, des peintures aux sculptures, révèlent les artistes que Maurice Denis admirait et fréquentait. Une sortie pour découvrir l'art en famille, dans l'ancienne maison-atelier du peintre.
-
-## Maurice Denis, peintre et collectionneur
-
-<!-- article-image-body:01 -->
-
-![Atelier de Maurice Denis dans le Prieuré à Saint-Germain-en-Laye](/images/articles/2026/11/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye-body-01.webp)
-
-*Photo: [Marie-Lan Nguyen](https://commons.wikimedia.org/wiki/File:Workshop_Mus%C3%A9e_Maurice_Denis.jpg) - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Maurice Denis (1870-1943) ne collectionnait pas seulement des objets d'art: il conservait des œuvres achetées, offertes ou échangées avec d'autres artistes. L'exposition fait découvrir notamment Paul Gauguin, Vincent van Gogh, Pierre Bonnard, Paul Sérusier, Édouard Vuillard et Aristide Maillol.
-
-Pour éveiller la curiosité des enfants, une question suffit parfois: « Cette œuvre a-t-elle été créée par Maurice Denis ou par quelqu'un qu'il aimait ? » La [présentation du Conseil départemental des Yvelines](https://www.yvelines.fr/kit-communication/maurice-denis-collectionneur-bonnard-gauguin-serusier/) montre comment cette collection raconte aussi les goûts et les amitiés du peintre.
-
-## Que regarder avec les enfants ?
-
-<!-- article-image-body:02 -->
-
-![Intérieur de la chapelle du musée départemental Maurice Denis au Prieuré](/images/articles/2026/11/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye-body-02.webp)
-
-*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%C3%A9partemental_Maurice_Denis_Le_Prieur%C3%A9_-_Chapelle_06.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Maurice Denis appartenait aux **Nabis**, un groupe d'artistes de la fin du XIXe siècle qui explorait notamment les couleurs, les formes simplifiées et les surfaces peintes. Devant une toile, proposez à votre enfant de choisir la couleur qui l'attire le plus ou de retrouver un détail insolite.
-
-Les estampes invitent à observer les lignes et les cadrages; les sculptures, à regarder les volumes et les gestes. Les plus grands peuvent comparer deux artistes ou imaginer pourquoi Denis a souhaité garder telle œuvre. Le [dossier de presse officiel](https://www.yvelines.fr/wp-content/uploads/2026/DossierpresseExpositionMauriceDenisCollectionneur.pdf) présente la diversité des pièces exposées.
-
-Le cadre participe à la découverte: l'ancienne maison-atelier permet d'imaginer un artiste vivant et travaillant entouré de ses œuvres. Avec de jeunes enfants, choisissez quelques pièces plutôt que de vouloir parcourir toute l'exposition. Ces suggestions sont des idées de visite libre, **pas un jeu de piste officiel**.
-
-## Préparer la visite
-
-Le musée se situe au **2 bis, rue Maurice Denis, 78100 Saint-Germain-en-Laye**. L'exposition est programmée du **7 mai 2026 au 31 janvier 2027**.
-
-- **Horaires:** du mardi au dimanche, de 10 h 30 à 12 h 30 et de 14 h à 17 h 30. L'évacuation des salles commence respectivement à 12 h et à 17 h. Fermeture les 25 décembre et 1er janvier.
-- **Tarifs:** 10 € plein tarif, 8 € tarif réduit. Entrée gratuite pour les moins de 18 ans et les bénéficiaires des minima sociaux, selon les conditions en vigueur.
-- **Accès:** tram T13 jusqu'à Saint-Germain-en-Laye, puis environ dix minutes à pied; bus R1 ou R2 Sud, arrêt Diderot. Aucun parking réservé aux visiteurs.
-
-Ces indications sont détaillées dans la [fiche de Destination Yvelines](https://www.destination-yvelines.fr/evenement/exposition-maurice-denis-collectionneur-bonnard-gauguin-serusier/) et le dossier officiel. Avant le déplacement, confirmez les éventuels changements d'horaires, les conditions d'accès avec une poussette et la programmation des ateliers. Le musée est joignable au **01 30 09 39 89**.
-
-Attention à ne pas confondre cette exposition avec la précédente, consacrée à Henri-Gabriel Ibels, qui proposait un livret aventure spécifique et s'est achevée en mars 2026.
-
-## Dormir à Saint-Germain-en-Laye
-
-Pour prolonger la sortie en séjour familial, l'[Appart'City Collection Saint Germain en Laye](https://www.booking.com/hotel/fr/appart-city-confort-saint-germain-en-laye.fr.html) propose des hébergements avec kitchenette, utiles pour préparer les repas des enfants. Le [Cazaudehore](https://www.booking.com/hotel/fr/cazaudehore-la-forestiere.fr.html), près de la forêt, constitue une autre option pour les familles souhaitant un cadre verdoyant. Vérifiez les capacités d'accueil et les conditions de réservation pour vos dates.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/activites/musee-de-la-chalosse-en-famille-visite-jeux-et-ateliers/ | Musée de la Chalosse en famille: visite, jeux et ateliers | activites | Montfort-en-Chalosse, Landes, Nouvelle-Aquitaine
-- /articles/voyages/musee-du-jouet-de-poissy-en-famille-visite-tarifs-et-exposition-sur-le-precinema/ | Musée du Jouet de Poissy en famille: visite, tarifs et exposition sur le précinéma | voyages | Poissy, Yvelines, Île-de-France
-- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/activites/musee-de-la-biere-a-stenay-en-famille-parcours-enfants-et-exposition-2026/ | Musée de la Bière à Stenay en famille: parcours enfants et exposition 2026 | activites | Stenay, Meuse, Grand Est
-- /articles/evenements/noel-d-autrefois-2026-au-musee-de-plein-air-quel-jour-venir-en-famille/ | Noël d’autrefois 2026 à Villeneuve-d’Ascq: dates, ateliers et accès en famille | evenements | Villeneuve-d'Ascq, Nord, Hauts-de-France
-- /articles/activites/musee-de-la-ceramique-de-desvres-en-famille-visite-ateliers-et-tarifs/ | Musée de la Céramique de Desvres en famille: visite, ateliers et tarifs | activites | Desvres, Pas-de-Calais, Hauts-de-France
-- /articles/bons-plans/musee-fermat-en-famille-jeux-tarifs-et-visite-avec-des-enfants/ | Musée Fermat en famille: jeux, tarifs et visite avec des enfants | bons-plans | Beaumont-de-Lomagne, Tarn-et-Garonne, Occitanie
-- /articles/activites/musee-de-pont-aven-en-famille-visites-ludiques-et-ateliers-pour-enfants/ | Musée de Pont-Aven en famille: visites ludiques et ateliers pour enfants | activites | Pont-Aven, Finistère, Bretagne
-- /articles/evenements/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye/ | Musée Maurice Denis en famille: découvrir les Nabis à Saint-Germain-en-Laye | evenements | Saint-Germain-en-Laye, Yvelines, Île-de-France
-- /articles/activites/petits-architectes-a-la-villa-savoye-de-poissy-une-visite-en-famille/ | Petits architectes à la villa Savoye de Poissy: une visite en famille | activites | Poissy, Yvelines, Île-de-France
-- /articles/voyages/chateau-de-versailles-depuis-paris-avec-des-enfants-rer-c-train-n-ou-l/ | Château de Versailles depuis Paris avec des enfants: RER C, train N ou L ? | voyages | Versailles, Yvelines, Île-de-France
-- /articles/voyages/rambouillet-en-famille-sans-voiture-un-week-end-entre-ferme-chateau-et-trains-miniatures/ | Rambouillet en famille sans voiture: un week-end entre ferme, château et trains miniatures | voyages | Rambouillet, Yvelines, Île-de-France
-- /articles/sorties/chateau-de-breteuil-en-famille-contes-de-perrault-jardins-et-visite-du-chateau/ | Château de Breteuil en famille: contes de Perrault, jardins et visite du château | sorties | Choisel, Yvelines, Île-de-France
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/evenements/vacances-royales-2026-a-versailles-animations-napoleon-dates-et-billets-en-famille/ | Vacances royales 2026 à Versailles: animations Napoléon, dates et billets | evenements | Versailles, Yvelines, Île-de-France
-- /articles/sorties/halloween-2026-a-france-miniature-en-famille/ | Halloween 2026 à France Miniature avec des enfants: billets et visite | sorties | Élancourt, Yvelines, Île-de-France
-- /articles/bons-plans/pass-destination-yvelines-hauts-de-seine-en-famille-comment-profiter-d-au-moins-15-de-reduction/ | Pass Destination Yvelines-Hauts-de-Seine en famille: comment profiter d'au moins 15% de réduction? | bons-plans | Versailles, Yvelines, Île-de-France
-- /articles/parentalite/visiter-le-chateau-de-versailles-avec-un-bebe-poussette-billets-et-parcours/ | Visiter le château de Versailles avec un bébé: poussette, billets et parcours | parentalite | Versailles, Yvelines, Île-de-France
-- /articles/evenements/noel-2026-a-loches-en-famille-la-belle-et-la-bete-au-logis-royal/ | Noël 2026 à Loches en famille: La Belle et la Bête au Logis royal | evenements | Loches, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/manger-les-images-au-mucem-avec-les-enfants-des-8-ans/ | « Manger les images » au Mucem avec les enfants dès 8 ans | evenements | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
-- /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | Luminiscence à Lille en famille: préparer sa soirée à la Treille | evenements | Lille, Nord, Hauts-de-France
-
-### Historique Radar lié
-
-- opportunity | /articles/voyages/chateau-de-versailles-depuis-paris-avec-des-enfants-rer-c-train-n-ou-l/ | 2026-10-31T07:32:47.278Z
-- opportunity | /articles/sorties/halloween-2026-a-france-miniature-en-famille/ | 2026-10-08T18:25:52.752Z
-- opportunity | /articles/evenements/noel-d-autrefois-2026-au-musee-de-plein-air-quel-jour-venir-en-famille/ | 2026-10-29T17:29:29.382Z
-- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
-- opportunity | /articles/evenements/vacances-royales-2026-a-versailles-animations-napoleon-dates-et-billets-en-famille/ | 2026-10-14T18:43:15.620Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T07:31:59.238Z",
+  "dataThrough": "2026-12-03",
+  "from": "2026-11-06",
+  "refresh": [
+    {
+      "url": "/articles/voyages/cherrueix-en-famille-decouvrir-le-char-a-voile-dans-la-baie-du-mont-saint-michel/",
+      "title": "Cherrueix en famille: découvrir le char à voile dans la baie du Mont-Saint-Michel",
+      "category": "voyages",
+      "publishedAt": "2026-11-23T22:02:40+01:00",
+      "location": {
+        "city": "Cherrueix",
+        "department": "Ille-et-Vilaine",
+        "region": "Bretagne"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-11-25",
+      "peakEnd": "2026-11-27",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 44,
+      "recentImpressions": 5,
+      "score": 117,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 44 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.027,
+      "focusQueries": [
+        "centre de char à voile char en baie",
+        "char en baie",
+        "char à voile cherrueix",
+        "char a voile cherrueix",
+        "char à voile mont saint michel"
+      ]
+    },
+    {
+      "url": "/articles/activites/le-pal-2027-en-famille-une-ou-deux-journees-entre-animaux-et-attractions/",
+      "title": "Le PAL 2027 en famille: une ou deux journées entre animaux et attractions ?",
+      "category": "activites",
+      "publishedAt": "2026-11-05T13:02:56+01:00",
+      "location": {
+        "city": "Saint-Pourçain-sur-Besbre",
+        "department": "Allier",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 30,
+      "rapidDrop": true,
+      "peakStart": "2026-11-06",
+      "peakEnd": "2026-11-08",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 34,
+      "recentImpressions": 10,
+      "score": 72,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 34 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.167,
+      "focusQueries": [
+        "le pal ouverture 2027",
+        "ouverture le pal 2027",
+        "ouverture pal 2027",
+        "date ouverture le pal 2027",
+        "entre pal"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/transaltitude-hiver-2026-2027-partir-a-la-neige-en-isere-sans-voiture/",
+      "title": "Transaltitude hiver 2026-2027: partir à la neige en Isère sans voiture",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-20T21:58:00+01:00",
+      "location": {
+        "city": "",
+        "department": "Isère",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 15,
+      "rapidDrop": true,
+      "peakStart": "2026-11-22",
+      "peakEnd": "2026-11-24",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 24,
+      "recentImpressions": 4,
+      "score": 60,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 24 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "neige",
+        "neige grenoble 2026"
+      ]
+    },
+    {
+      "url": "/articles/voyages/crozant-en-famille-un-week-end-dans-la-vallee-des-peintres/",
+      "title": "Crozant en famille: un week-end dans la Vallée des Peintres",
+      "category": "voyages",
+      "publishedAt": "2026-11-21T01:57:27+01:00",
+      "location": {
+        "city": "Crozant",
+        "department": "Creuse",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 14,
+      "rapidDrop": true,
+      "peakStart": "2026-11-22",
+      "peakEnd": "2026-11-24",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 28,
+      "recentImpressions": 8,
+      "score": 60,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 28 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.059,
+      "focusQueries": [
+        "vallée des peintres",
+        "crozant la vallée des peintres",
+        "vallée des peintres crozant",
+        "la vallée des peintres",
+        "vallée des peintres creuse"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/",
+      "title": "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?",
+      "category": "evenements",
+      "publishedAt": "2026-11-21T05:58:01+01:00",
+      "location": {
+        "city": "",
+        "department": "Lozère",
+        "region": "Occitanie"
+      },
+      "ageDays": 14,
+      "rapidDrop": true,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 23,
+      "recentImpressions": 1,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": []
+    },
+    {
+      "url": "/articles/evenements/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye/",
+      "title": "Musée Maurice Denis en famille: découvrir les Nabis à Saint-Germain-en-Laye",
+      "category": "evenements",
+      "publishedAt": "2026-11-17T20:57:01+01:00",
+      "location": {
+        "city": "Saint-Germain-en-Laye",
+        "department": "Yvelines",
+        "region": "Île-de-France"
+      },
+      "ageDays": 18,
+      "rapidDrop": false,
+      "peakStart": "2026-11-20",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-11-27",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 209,
+      "recentImpressions": 134,
+      "score": 75,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "musée Maurice Denis en famille",
+        "exposition Maurice Denis collectionneur",
+        "Saint-Germain-en-Laye enfants"
+      ]
+    },
+    {
+      "url": "/articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/",
+      "title": "SnowWorld Amnéville en famille: luge, bouées ou ski ?",
+      "category": "activites",
+      "publishedAt": "2026-11-01T00:58:13+01:00",
+      "location": {
+        "city": "Amnéville",
+        "department": "Moselle",
+        "region": "Grand Est"
+      },
+      "ageDays": 34,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-27",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 72,
+      "recentImpressions": 82,
+      "score": 43.2,
+      "signal": "search_potential",
+      "basis": "Page visible avec 82 impressions, 0 clics et une position moyenne de 6.366 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "SnowWorld Amnéville en famille",
+        "luge Amnéville",
+        "tubing Amnéville",
+        "ski indoor Moselle"
+      ]
+    },
+    {
+      "url": "/articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/",
+      "title": "Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille",
+      "category": "sorties",
+      "publishedAt": "2026-09-27T14:41:35+02:00",
+      "location": {
+        "city": "Bordeaux",
+        "department": "Gironde",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 69,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-27",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 98,
+      "recentImpressions": 57,
+      "score": 41,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Planète Préhistorique Bordeaux enfants",
+        "Bassins des Lumières dinosaures"
+      ]
+    },
+    {
+      "url": "/articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/",
+      "title": "Odyssée Lumineuse 2026-2027 à Paris: billets, dates et visite en famille",
+      "category": "evenements",
+      "publishedAt": "2026-10-26T15:30:14.193Z",
+      "location": {
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
+      },
+      "ageDays": 40,
+      "rapidDrop": false,
+      "peakStart": "2026-11-08",
+      "peakEnd": "2026-11-14",
+      "recentStart": "2026-11-27",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 20,
+      "recentImpressions": 15,
+      "score": 37.857,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Odyssée Lumineuse Paris 2026 2027",
+        "Parc Floral illuminations enfants",
+        "billets Odyssée Lumineuse daté Open",
+        "Odyssée Lumineuse jours fermeture"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/",
+      "title": "Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T15:29:23.280Z",
+      "location": {
+        "city": "Avignon",
+        "department": "Vaucluse",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 38,
+      "rapidDrop": false,
+      "peakStart": "2026-11-08",
+      "peakEnd": "2026-11-14",
+      "recentStart": "2026-11-27",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 7,
+      "recentImpressions": 23,
+      "score": 37.3,
+      "signal": "search_potential",
+      "basis": "Page visible avec 23 impressions, 0 clics et une position moyenne de 7.565 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Avignon 2026",
+        "Noël Avignon place de l'Horloge",
+        "marché de Noël des commerçants Avignon horaires"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T11:32:05.183Z",
+      "location": {
+        "city": "Clermont-Ferrand",
+        "department": "Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 37,
+      "rapidDrop": false,
+      "peakStart": "2026-11-19",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-11-27",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 21,
+      "recentImpressions": 19,
+      "score": 36.9,
+      "signal": "search_potential",
+      "basis": "Page visible avec 19 impressions, 0 clics et une position moyenne de 9.368 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Clermont-Ferrand 2026",
+        "marché de Noël place de Jaude horaires",
+        "Noël Clermont-Ferrand enfants",
+        "animations marché de Noël Clermont-Ferrand 2026"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/",
+      "title": "Marché de Noël d’Orléans 2026 en famille: horaires, lieux et manèges",
+      "category": "evenements",
+      "publishedAt": "2026-10-25T07:29:46.951Z",
+      "location": {
+        "city": "Orléans",
+        "department": "Loiret",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-15",
+      "peakEnd": "2026-11-21",
+      "recentStart": "2026-11-27",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 10,
+      "recentImpressions": 14,
+      "score": 36.4,
+      "signal": "search_potential",
+      "basis": "Page visible avec 14 impressions, 0 clics et une position moyenne de 6.214 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Orléans 2026",
+        "Noël Orléans enfants",
+        "manèges Orléans janvier 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-aix-en-provence-2026-en-famille-marches-santons-ou-maneges/",
+      "title": "Noël à Aix-en-Provence 2026 en famille: marchés, santons et manèges",
+      "category": "evenements",
+      "publishedAt": "2026-10-25T15:16:03.486Z",
+      "location": {
+        "city": "Aix-en-Provence",
+        "department": "Bouches-du-Rhône",
+        "region": "Provence-Alpes-Côte d'Azur"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-12",
+      "peakEnd": "2026-11-18",
+      "recentStart": "2026-11-27",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 10,
+      "recentImpressions": 7,
+      "score": 35.7,
+      "signal": "search_potential",
+      "basis": "Page visible avec 7 impressions, 0 clics et une position moyenne de 7.714 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël Aix-en-Provence 2026 en famille",
+        "marché de Noël Aix-en-Provence 2026 horaires",
+        "foire aux santons Aix 2026",
+        "manèges Noël Aix 2026",
+        "marché des 13 desserts Aix 2026"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/ludotheque-du-choletais-jouer-sur-place-et-emprunter-en-famille/",
+      "title": "Ludothèque du Choletais: jouer sur place et emprunter en famille",
+      "category": "parentalite",
+      "publishedAt": "2026-10-25T02:35:14+02:00",
+      "location": {
+        "city": "Cholet",
+        "department": "Maine-et-Loire",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-19",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-11-27",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 6,
+      "recentImpressions": 6,
+      "score": 35.6,
+      "signal": "search_potential",
+      "basis": "Page visible avec 6 impressions, 0 clics et une position moyenne de 7.333 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "ludothèque du Choletais",
+        "jeux en famille à Cholet",
+        "emprunter des jeux"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/",
+      "title": "Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T00:28:19.615Z",
+      "location": {
+        "city": "Grenoble",
+        "department": "Isère",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 37,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-27",
+      "recentEnd": "2026-12-03",
+      "peakImpressions": 7,
+      "recentImpressions": 5,
+      "score": 35.5,
+      "signal": "search_potential",
+      "basis": "Page visible avec 5 impressions, 0 clics et une position moyenne de 10 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Grenoble 2026",
+        "Père Noël Grenoble 2026",
+        "marché de Noël Grenoble horaires famille"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
+      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
+      "category": "evenements",
+      "recentImpressions": 1688,
+      "recentClicks": 29,
+      "recentPosition": 7.676,
+      "retention": 3.24
+    },
+    {
+      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
+      "category": "evenements",
+      "recentImpressions": 749,
+      "recentClicks": 28,
+      "recentPosition": 6.672,
+      "retention": 1.863
+    },
+    {
+      "url": "/articles/evenements/gastronomades-2026-a-angouleme-en-famille-faut-il-prevoir-le-week-end/",
+      "title": "Gastronomades 2026 à Angoulême en famille: programme, tarifs et conseils",
+      "category": "evenements",
+      "recentImpressions": 1493,
+      "recentClicks": 27,
+      "recentPosition": 5.754,
+      "retention": 1.85
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 326,
+      "recentClicks": 15,
+      "recentPosition": 4.11,
+      "retention": 0.811
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 1664,
+      "recentClicks": 11,
+      "recentPosition": 8.135,
+      "retention": 1.001
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 458,
+      "recentClicks": 9,
+      "recentPosition": 7.013,
+      "retention": 0.872
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "recentImpressions": 418,
+      "recentClicks": 7,
+      "recentPosition": 7.667,
+      "retention": 1.058
+    },
+    {
+      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
+      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
+      "category": "evenements",
+      "recentImpressions": 255,
+      "recentClicks": 6,
+      "recentPosition": 5.961,
+      "retention": 0.988
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 132,
+      "recentClicks": 6,
+      "recentPosition": 6.773,
+      "retention": 1.222
+    },
+    {
+      "url": "/articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/",
+      "title": "Noël à Brive 2026 en famille: animations, dates et parcours",
+      "category": "evenements",
+      "recentImpressions": 239,
+      "recentClicks": 5,
+      "recentPosition": 8.774,
+      "retention": 1.106
+    }
+  ],
+  "excluded": {
+    "expired": 211,
+    "cooling": 70
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const lastRefresh = history
+      .filter((item) => item.url === page && item.mode === "refresh")
+      .map((item) => item.publishedAt)
+      .sort()
+      .at(-1);
+    const cooling = Boolean(
+      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+    );
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || cooling
+        ? 0
+        : Math.max(rapidScore, weeklyDecline, clickPotentialScore) +
+          (reviewDue ? 35 : 0);
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
