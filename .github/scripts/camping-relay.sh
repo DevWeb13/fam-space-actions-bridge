@@ -19,6 +19,10 @@ case "$mode" in
       # Le fichier est une donnée Markdown, jamais une commande.
       git show "origin/main:$request" > "$RUNNER_TEMP/camping-input.md"
       operation=advance
+      if [ "$marker" = 'Camping INITIALIZE' ] &&
+         [ "$(git show "origin/main:$runtime" | sed -n '1p')" = '# Camping · non initialisé' ]; then
+        operation=initialize
+      fi
     else
       [ "$event" = workflow_dispatch ] || exit 1
       [ "$marker" = '# Ready' ] || { echo "::error::Une requête Camping est en cours."; exit 1; }
