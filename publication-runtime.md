@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,80 +14,131 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Gironde
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Musée de l'Illusion de Bordeaux en famille: expériences, jeux de perception et conseils de visite. Sortie permanente en intérieur à Mériadeck, où les visiteurs expérimentent les perspectives, les reflets et les illusions visuelles. Angle: transformer une sortie ludique en découverte de la perception, adaptée aux enfants et adolescents.
-
-## Besoin du lecteur
-Comprendre ce que l'on fait réellement dans le musée, choisir les expériences selon l'âge et la sensibilité des enfants, prévoir le temps, le budget et les déplacements. Distinguer gratuité des moins de 4 ans et intérêt pédagogique selon la maturité.
-
-## Valeur éditoriale
-Expliquer concrètement les différences entre salle inversée, chaise Beuchet, hologrammes et tunnel Vortex; proposer des jeux d'observation parents-enfants et des alternatives aux installations désorientantes. Prévoir 45 à 90 minutes selon la FAQ, expliquer l'accompagnement obligatoire avant 12 ans, l'accès PMR et le tram A. Tarifs officiels constatés le 6 décembre: 19 € adulte, 13 € enfant 4-15 ans, 49 € famille 2+2, gratuit avant 4 ans. Vérifier les conditions de la promotion adulte/enfant annoncée par le musée avant toute mention, ainsi que les horaires particuliers des fêtes. Ne pas présenter une visite vécue. Les résultats existants décrivent surtout les installations et la billetterie; apporter un parcours familial concret et des conseils selon la sensibilité. Les Bassins des Lumières ont été écartés pour proximité avec l'article Planète Préhistorique et fin prochaine des programmes; le spectacle de la place de la Bourse finit le 3 janvier, trop tôt. Aucun doublon du musée dans la liste récente.
-
-## Affiliation
-Tiqets: billet d'entrée au Musée des illusions de Bordeaux, accès aux installations, réservation par créneau, offre identifiée sur https://www.tiqets.com/fr/activites-attractions-bordeaux-c67101/billets-pour-museum-of-illusions-bordeaux-entry-ticket-p1143113/ . Vérifier prix et conditions famille au moment de la rédaction, sans assimiler le tarif officiel au tarif partenaire.
-Booking.com: Aparthotel Adagio Access Bordeaux Rodesse, dans le quartier Mériadeck, appartements avec cuisine équipée et chambres familiales, utile pour un week-end; https://www.booking.com/hotel/fr/citea-hotels-et-residences.fr.html . Capacité exacte et disponibilité selon dates à vérifier.
-
-## Sources de départ
-- Exploitant, tarifs, horaires habituels et fêtes, accès: https://museedelillusion.fr/contact/bordeaux/
-- Exploitant, installations: https://www.museumofillusions.com/fr/bordeaux/exhibits/
-- Exploitant, FAQ pratique: https://museedelillusion.fr/faq/
-- Exploitant, promotion à vérifier: https://museedelillusion.fr/
-- Office de tourisme, confirmation du caractère permanent et des tarifs: https://www.bordeaux-tourisme.com/patrimoine-culturel/musee-lillusion.html
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Musée de l'Illusion de Bordeaux en famille: expériences et conseils de visite"
+subtitle: "Des jeux de perspective pour découvrir comment notre cerveau interprète les images"
+summary: "Explorez les illusions du musée de Bordeaux avec vos enfants: expériences selon leur âge, conseils pour les plus sensibles, tarifs et accès."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Musée de l'Illusion Bordeaux"
+  - "sortie en famille Bordeaux"
+  - "illusions d'optique enfants"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Bordeaux"
+  department: "Gironde"
+  region: "Nouvelle-Aquitaine"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Musée de l'Illusion Bordeaux: informations pratiques"
+    url: "https://museedelillusion.fr/contact/bordeaux/"
+  - title: "Musée de l'Illusion Bordeaux: installations"
+    url: "https://www.museumofillusions.com/fr/bordeaux/exhibits/"
+  - title: "Musée de l'Illusion: questions fréquentes"
+    url: "https://museedelillusion.fr/faq/"
+  - title: "Bordeaux Tourisme: Musée de l'Illusion"
+    url: "https://www.bordeaux-tourisme.com/patrimoine-culturel/musee-lillusion.html"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Et si votre enfant devenait soudain plus grand que vous sur une photo ? Au Musée de l'Illusion de Bordeaux, dans le quartier de Mériadeck, les jeux de perspective et de miroirs permettent de mettre à l'épreuve ce que nos yeux nous racontent. Cette [sortie accessible toute l'année](https://www.bordeaux-tourisme.com/patrimoine-culturel/musee-lillusion.html) se prête aussi bien à un après-midi pluvieux qu'à une découverte des sciences pendant un séjour en Gironde.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Quelles expériences essayer avec les enfants ?
+
+Le plaisir tient autant à la découverte du trucage qu'à l'effet de surprise. Parmi les [installations présentées par le musée](https://www.museumofillusions.com/fr/bordeaux/exhibits/), quatre expériences permettent notamment d'aborder des mécanismes différents.
+
+- **La salle inversée:** jouez avec le cadrage d'une photographie pour donner l'impression de défier la gravité. Demandez aux enfants de repérer les indices qui révèlent l'orientation réelle de la pièce.
+- **La chaise Beuchet:** la disposition des éléments et le point de vue donnent une impression de changement de taille. Échangez les rôles entre parent et enfant, puis comparez les photos.
+- **Les hologrammes:** déplacez-vous devant une image pour observer comment son apparence évolue avec l'angle de vision.
+- **Le tunnel Vortex:** les repères visuels en mouvement peuvent donner une impression de déséquilibre. Cette expérience est à éviter si votre enfant supporte mal les sensations de vertige.
+
+La salle de l'infini et la table de clonage offrent également l'occasion de chercher comment les reflets multiplient les images. Plutôt que de dévoiler immédiatement le mécanisme, laissez chacun proposer son explication.
+
+## Adapter la visite à l'âge et à la sensibilité de chacun
+
+Avec un enfant de maternelle, privilégiez les effets immédiatement compréhensibles: les reflets, les changements de taille apparente et les photographies amusantes. Il n'est pas nécessaire de lui expliquer toute la science de la perception pour qu'il profite de la sortie.
+
+À l'âge de l'école primaire, transformez les installations en petits défis. Que se passe-t-il lorsqu'on change de place ? Deux objets paraissent-ils toujours aussi grands lorsqu'on les regarde autrement ? L'enfant peut formuler une hypothèse, puis la tester.
+
+Avec des adolescents, essayez de reproduire les illusions photographiques et de comprendre pourquoi elles fonctionnent mieux depuis certains points de vue. C'est aussi une manière de discuter de la différence entre une image convaincante et la réalité.
+
+Ces repères sont des conseils de visite, pas des restrictions d'âge imposées par le musée. Si un enfant est sensible aux mouvements, aux reflets multiples ou aux espaces désorientants, commencez par les images fixes. Ne le poussez pas à entrer dans une installation qui l'inquiète.
+
+## Combien de temps et quel budget prévoir ?
+
+La [FAQ du musée](https://museedelillusion.fr/faq/) estime la durée de visite entre 45 minutes et une heure et demie. Gardez une marge si vous souhaitez prendre plusieurs photos ou refaire certaines expériences. La consommation de nourriture et de boissons n'étant pas autorisée à l'intérieur, prévoyez le goûter après la sortie.
+
+Tarifs habituels relevés le 6 décembre 2026:
+
+- À partir de 16 ans: 19 €.
+- De 4 à 15 ans: 13 €.
+- Avant 4 ans: entrée gratuite, sans billet.
+- Forfait pour deux adultes et deux enfants de 4 à 15 ans: 49 €.
+
+Un adulte avec un enfant de 4 à 15 ans paie donc normalement 32 €. Pour deux adultes et deux enfants de cette tranche d'âge, le forfait familial économise 15 € par rapport aux entrées individuelles.
+
+Le musée annonce également une promotion adulte-enfant en semaine, mais ses conditions détaillées et ses éventuelles exclusions n'ont pas pu être confirmées. Ne comptez pas sur cette réduction avant d'avoir vérifié le montant applicable à votre créneau.
+
+Les enfants de moins de 12 ans doivent rester accompagnés d'un adulte. Les réservations sont conseillées, particulièrement pendant les vacances scolaires: les entrées sans réservation dépendent des places restantes.
+
+## Horaires et accès au musée
+
+Le musée se trouve au 4 rue Bonnaffé, 33000 Bordeaux, face au centre commercial Mériadeck. Il accueille les visiteurs de 10 h à 20 h du dimanche au mercredi et prolonge l'ouverture jusqu'à 22 h du jeudi au samedi.
+
+Pour les fêtes de fin d'année 2026, les 24 et 31 décembre, la fermeture est avancée à 18 h. Le 25 décembre, l'ouverture est prévue à 11 h et la fermeture à 20 h. Le 1er janvier 2027, les horaires annoncés sont 10 h-20 h.
+
+Le tram A dessert l'arrêt Mériadeck. En voiture, le parking du centre commercial constitue une solution proche. Le musée annonce des locaux accessibles aux personnes à mobilité réduite; pour connaître les modalités d'accès à une installation particulière, contactez l'accueil au 05 57 30 74 83.
+
+Retrouvez les [horaires, tarifs et informations d'accessibilité actualisés](https://museedelillusion.fr/contact/bordeaux/) avant votre déplacement.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -116,4 +167,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
