@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261206-1257-planetarium-de-saint-etienne-en-famille-quelles-seances-choisir-selon-",
+  "lastProcessedCommit": "83540ce30fe4627c29b60a1421c99dcb477463cf"
 }
