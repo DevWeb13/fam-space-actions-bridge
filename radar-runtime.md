@@ -744,6 +744,9 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
 - /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
 - /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
+- /articles/activites/planetarium-de-saint-etienne-en-famille-quelles-seances-choisir-selon-l-age-des-enfants/ | Planétarium de Saint-Étienne en famille: quelles séances choisir selon l'âge des enfants? | activites | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-gard-jouer-rencontrer-d-autres-familles-et-trouver-du-soutien/ | Lieux d'accueil enfants-parents dans le Gard: jouer, rencontrer d'autres familles et trouver du soutien | parentalite | Gard, Occitanie
+- /articles/sorties/sea-life-val-d-europe-en-famille-que-voir-et-comment-preparer-la-visite/ | SEA LIFE Val d’Europe en famille: que voir et comment préparer la visite | sorties | Serris, Seine-et-Marne, Île-de-France
 - /articles/voyages/deux-jours-a-cayenne-en-famille-maisons-creoles-musees-et-marche/ | Deux jours à Cayenne en famille: maisons créoles, musées et marché | voyages | Cayenne, Guyane, Guyane
 - /articles/sorties/a-bastia-decouvrir-les-seismes-en-famille-a-la-casa-di-e-scenze/ | À Bastia, découvrir les séismes en famille à la Casa di e Scenze | sorties | Bastia, Haute-Corse, Corse
 - /articles/bons-plans/angers-city-pass-en-famille-quand-est-il-vraiment-rentable/ | Angers City Pass en famille: quand est-il vraiment rentable ? | bons-plans | Angers, Maine-et-Loire, Pays de la Loire
@@ -770,9 +773,6 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
 - /articles/voyages/chateau-de-montsoreau-en-famille-entre-loire-et-art-contemporain/ | Château de Montsoreau en famille: entre Loire et art contemporain | voyages | Montsoreau, Maine-et-Loire, Pays de la Loire
 - /articles/sorties/le-musee-d-art-et-d-archeologie-d-aurillac-en-famille-parapluies-et-tresors-du-cantal/ | Le musée d’art et d’archéologie d’Aurillac en famille: parapluies et trésors du Cantal | sorties | Aurillac, Cantal, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/arriver-a-ajaccio-en-famille-sans-voiture-navette-taxi-et-bagages/ | Arriver à Ajaccio en famille sans voiture: navette, taxi et bagages | vie-pratique | Ajaccio, Corse-du-Sud, Corse
-- /articles/sorties/chateau-et-remparts-de-carcassonne-en-famille-preparer-la-visite-en-hiver/ | Château et remparts de Carcassonne en famille: préparer la visite en hiver | sorties | Carcassonne, Aude, Occitanie
-- /articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/ | Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature | activites | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
 
 ### Historique Radar lié
 
@@ -811,28 +811,28 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 
 ### Publication en cours
 
-- Branche: automation/publication-20261206-1759-musee-de-l-illusion-de-bordeaux-en-famille-experiences-jeux-de-percept
-- HEAD: publication: phase 1 musee-de-l-illusion-de-bordeaux-en-famille-experiences-jeux-de-percept
+- Branche: automation/publication-20261206-2158-composter-en-famille-dans-le-grand-reims-quelles-solutions-avec-ou-san
+- HEAD: publication: phase 1 composter-en-famille-dans-le-grand-reims-quelles-solutions-avec-ou-san
 
 ## Sujet retenu
-Musée de l'Illusion de Bordeaux en famille: expériences, jeux de perception et conseils de visite. Sortie permanente en intérieur à Mériadeck, où les visiteurs expérimentent les perspectives, les reflets et les illusions visuelles. Angle: transformer une sortie ludique en découverte de la perception, adaptée aux enfants et adolescents.
+Composter en famille dans le Grand Reims : quelles solutions avec ou sans jardin ?
+Un guide maison sur les solutions locales de valorisation des déchets alimentaires, du composteur individuel au compostage partagé et aux bornes de collecte. Angle : choisir selon son logement et installer une routine familiale simple, même en hiver.
 
 ## Besoin du lecteur
-Comprendre ce que l'on fait réellement dans le musée, choisir les expériences selon l'âge et la sensibilité des enfants, prévoir le temps, le budget et les déplacements. Distinguer gratuité des moins de 4 ans et intérêt pédagogique selon la maturité.
+Comprendre la différence entre compostage et collecte, savoir comment obtenir un composteur ou rejoindre un dispositif partagé, quels déchets déposer selon la solution et comment organiser le tri quotidien avec les enfants.
 
 ## Valeur éditoriale
-Expliquer concrètement les différences entre salle inversée, chaise Beuchet, hologrammes et tunnel Vortex; proposer des jeux d'observation parents-enfants et des alternatives aux installations désorientantes. Prévoir 45 à 90 minutes selon la FAQ, expliquer l'accompagnement obligatoire avant 12 ans, l'accès PMR et le tram A. Tarifs officiels constatés le 6 décembre: 19 € adulte, 13 € enfant 4-15 ans, 49 € famille 2+2, gratuit avant 4 ans. Vérifier les conditions de la promotion adulte/enfant annoncée par le musée avant toute mention, ainsi que les horaires particuliers des fêtes. Ne pas présenter une visite vécue. Les résultats existants décrivent surtout les installations et la billetterie; apporter un parcours familial concret et des conseils selon la sensibilité. Les Bassins des Lumières ont été écartés pour proximité avec l'article Planète Préhistorique et fin prochaine des programmes; le spectacle de la place de la Bourse finit le 3 janvier, trop tôt. Aucun doublon du musée dans la liste récente.
+Comparer les parcours maison avec jardin, appartement et copropriété. Expliquer la formation gratuite en ligne ou en atelier, les conditions de remise du composteur (volume inférieur à 450 litres, un gratuit par période de cinq ans selon le règlement 2025), le bioseau, les matières sèches et les erreurs courantes. Distinguer les consignes des bornes de celles du compost domestique. Vérifier les tarifs et points de collecte actuels avant rédaction, sans généraliser à toute la Marne. La distribution ponctuelle de mars 2026 est passée et ne doit pas être présentée comme à venir.
 
 ## Affiliation
-Tiqets: billet d'entrée au Musée des illusions de Bordeaux, accès aux installations, réservation par créneau, offre identifiée sur https://www.tiqets.com/fr/activites-attractions-bordeaux-c67101/billets-pour-museum-of-illusions-bordeaux-entry-ticket-p1143113/ . Vérifier prix et conditions famille au moment de la rédaction, sans assimiler le tarif officiel au tarif partenaire.
-Booking.com: Aparthotel Adagio Access Bordeaux Rodesse, dans le quartier Mériadeck, appartements avec cuisine équipée et chambres familiales, utile pour un week-end; https://www.booking.com/hotel/fr/citea-hotels-et-residences.fr.html . Capacité exacte et disponibilité selon dates à vérifier.
+Aucune offre pertinente identifiée : recherche de prestations compostage/jardinage sur GetYourGuide, Tiqets et Klook sans offre correspondante. Le besoin principal relève d'un service public local et non d'une réservation touristique. Les partenaires d'hébergement, location de vacances, transport, vélo, pass et bagages ne répondent pas à ce besoin domestique ; ne pas ajouter de séjour artificiel. Conserver les liens publics utiles.
 
 ## Sources de départ
-- Exploitant, tarifs, horaires habituels et fêtes, accès: https://museedelillusion.fr/contact/bordeaux/
-- Exploitant, installations: https://www.museumofillusions.com/fr/bordeaux/exhibits/
-- Exploitant, FAQ pratique: https://museedelillusion.fr/faq/
-- Exploitant, promotion à vérifier: https://museedelillusion.fr/
-- Office de tourisme, confirmation du caractère permanent et des tarifs: https://www.bordeaux-tourisme.com/patrimoine-culturel/musee-lillusion.html
+- Règlement de collecte du Grand Reims, articles 16.1 et 16.2 : https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Gestion_des_dechets/05_Publications_legales/Reglement_de_collecte_-_fevrier_2025.pdf
+- Guide pratique du compostage du Grand Reims : https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Gestion_des_dechets/03_Objectif_zero_dechet/Compostage/A_telecharger/Guide_du_compostage_A5_20pages_2019.pdf
+- Commune de Prunay-en-Champagne, guide et accompagnement, mise à jour septembre 2026 : https://www.prunay-en-champagne.fr/ordures-menageres/guide-du-compostage
+- Commune de Chamery, consignes et fonctionnement du compostage partagé : https://www.chamery.fr/gestion-des-dechets/
+- Commune de Branscourt, confirmation des modalités de formation et de remise en 2026 (événement passé, ne pas annoncer) : https://branscourt.fr/2026/03/distribution-de-compost-4/
 
 
 ### Destination en cours
