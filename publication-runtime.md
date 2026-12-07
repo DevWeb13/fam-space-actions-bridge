@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,101 +14,134 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Seine-Maritime
 - Région: Normandie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail:** « Du cacao au chocolat: découvrir sa fabrication en famille au musée Hautot de Fécamp ».
-
-**Angle:** une sortie gourmande, courte et accessible qui permet aux enfants de comprendre comment une cabosse et des fèves de cacao deviennent du chocolat, sans confondre découverte du procédé et atelier de fabrication.
-
-**De quoi s'agit-il?** L'Extraordinaire Voyage du Chocolat est un musée-découverte de la chocolaterie Hautot, situé au 851 route de Valmont à Fécamp, sur la côte d'Albâtre en Seine-Maritime. La visite libre présente l'histoire du cacao, sa culture, ses étapes de transformation et les techniques de fabrication, avec notamment une projection donnant à voir les ateliers de la chocolaterie. Ce n'est pas un cours où chaque visiteur fabrique sa tablette. Le musée annonce un accueil toute l'année.
-
-## Besoin du lecteur
-
-Décider si cette activité convient à une famille, découvrir concrètement ce que les enfants vont apprendre, connaître la durée et les conditions réelles d'accès, éviter de confondre gratuité de l'entrée et éventuels achats/dégustations, puis prolonger la découverte du chocolat à la maison avec une observation ou une préparation culinaire simple.
-
-L'article doit aider à organiser une courte visite à Fécamp sans survendre l'expérience. Expliquer le parcours du cacao dans un ordre compréhensible pour des enfants: cacaoyer et cabosse, récolte et préparation des fèves, transformation, chocolat et moulage. Bien différencier une exposition, une projection et une démonstration de fabrication en direct. Évoquer les différences entre chocolat noir, lait et blanc sans inventer d'animations ou d'expériences proposées par le musée.
-
-## Valeur éditoriale
-
-- **Pourquoi cette visite est intéressante:** le parcours relie l'origine tropicale du cacao au chocolat consommé en famille, avec histoire, culture du cacaoyer, transformation des fèves, vidéo-projection sur les ateliers et boutique. C'est l'occasion d'expliquer un aliment familier autrement que par une simple dégustation.
-- **Ce qui est garanti ou non:** visite libre annoncée de 30 à 45 minutes, entrée gratuite pour tous. L'office de tourisme distingue explicitement une **dégustation payante** de la gratuité de l'entrée; ne jamais promettre une dégustation gratuite. Les ateliers saisonniers ne sont pas inclus dans le parcours permanent et ne doivent pas être annoncés sans disponibilité et conditions vérifiées. Ne pas présenter la projection comme la visite d'un atelier de production en fonctionnement.
-- **Informations pratiques:** 851 route de Valmont, 76400 Fécamp. Horaires annoncés par l'exploitant: lundi à samedi 9 h-12 h et 14 h-18 h 30; dimanche fermé sauf en juillet-août de 14 h à 18 h. Dernière entrée 45 minutes avant la fermeture. Parking, accès PMR et visites en anglais annoncés. Les groupes doivent réserver au 02 35 10 30 40. Recommander de vérifier les éventuelles fermetures exceptionnelles sur le site avant le départ.
-- **Conseil aux familles:** visite relativement courte, adaptée à une étape lors d'une journée à Fécamp. Les adultes peuvent poser quelques questions aux enfants à chaque étape et, de retour à la maison, poursuivre avec une petite réalisation au chocolat préparée par un adulte lorsque la chaleur ou des ustensiles coupants sont nécessaires. Ce prolongement est une suggestion Fam Space, **pas** une animation proposée par le musée.
-- **Plus-value par rapport aux pages officielles:** relier le savoir-faire du musée aux questions concrètes des parents (durée, intérêt selon l'âge, gratuit/payant, vraie nature de la visite) et proposer un fil pédagogique simple sans répéter la brochure commerciale. Rester prudent sur l'âge: aucun âge minimal général garanti par les sources.
-- **Actualité:** sujet permanent et disponible en décembre 2026, contrairement aux visites fromagères saisonnières de Bois-Héroult. Il ne recoupe pas les sujets récents fournis, notamment la Foire aux Harengs de Dieppe (dégustation événementielle) et les articles de sorties à Rouen ou Étretat.
-
-**Autres candidats étudiés et non retenus:** « L'apprenti chocolatier » à Rouen, atelier intéressant mais réservé aux 7-11 ans, sessions ponctuelles et enfants sans accompagnant pendant l'atelier; valeur plus ciblée qu'un sujet permanent, et ses prochaines sessions demandent des confirmations au moment de publier. Visites et dégustations de la Ferme de la Quesne à Bois-Héroult: saison 2026 terminée le 14 novembre, donc non pertinentes immédiatement. Les événements ponctuels de Noël commencent dans moins de 30 jours et ne conviennent pas comme sujet principal.
-
-## Affiliation
-
-**Visite principale:** aucune billetterie payante à promouvoir puisque l'entrée du musée est gratuite. Recherches ciblées de l'attraction sur GetYourGuide, Tiqets et Klook: aucune offre de réservation de cette visite identifiée. Ne pas inventer de billet ni d'atelier affilié.
-
-**Besoin secondaire naturel pour les familles qui transforment la visite en week-end sur la côte d'Albâtre:**
-- **Booking.com, hébergements à Fécamp:** https://www.booking.com/city/fr/fecamp.fr.html . Page française vérifiée, avec hôtels et autres logements proposés à la réservation. Insérer éventuellement un seul lien contextualisé vers un séjour à Fécamp; disponibilité et prix dépendent des dates.
-- **Abritel, locations de vacances à Fécamp:** https://www.abritel.fr/d/44626/fecamp . Page française vérifiée proposant des locations de vacances, adaptée notamment aux séjours familiaux. Alternative à Booking.com, non indispensable à cumuler dans le corps.
-
-Ces URL sont les pages publiques vérifiées des partenaires, sans paramètre de tracking confirmé. La présence d'un programme partenaire ne garantit pas qu'un clic sur ces URL brutes soit attribué: utiliser le mécanisme de liens affiliés validé par Fam Space avant publication commerciale. Aucun hébergement n'est nécessaire pour une visite de 30 à 45 minutes à elle seule; ne pas en faire artificiellement une obligation. Pas d'autre offre touristique justifiée pour l'action principale.
-
-## Sources de départ
-
-- **Chocolats Hautot, musée du chocolat, source exploitant (parcours, durée, entrée gratuite, horaires, dernière visite, contact, accessibilité et réservations des groupes):** https://chocolatshautot.com/le-musee-du-chocolat/
-- **Office de tourisme de Fécamp, L'Extraordinaire Voyage du Chocolat (équipements, durée, dégustation payante, saisonnalité du dimanche, adresse):** https://www.fecamptourisme.com/offres/lextraordinaire-voyage-du-chocolat-fecamp-fr-3758562/
-- **Normandie Tourisme, fiche du musée (recoupement officiel des horaires, de la gratuité et de l'intérêt familial):** https://www.normandie-tourisme.fr/sites-lieux-de-visites/lextraordinaire-voyage-du-chocolat/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "cuisine"
+title: "Musée du chocolat à Fécamp: découvrir la fabrication du chocolat en famille"
+subtitle: "De la cabosse à la tablette, une visite gratuite à prolonger en cuisine"
+summary: "À Fécamp, le musée Hautot dévoile les secrets du cacao. Découvrez le parcours gratuit, les horaires et une idée gourmande à réaliser avec les enfants."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "musée du chocolat Fécamp"
+  - "chocolaterie Hautot"
+  - "fabrication du chocolat"
+  - "sortie famille Seine-Maritime"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Fécamp"
+  department: "Seine-Maritime"
+  region: "Normandie"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Chocolats Hautot - Le musée du chocolat"
+    url: "https://chocolatshautot.com/le-musee-du-chocolat/"
+  - title: "Fécamp Tourisme - L'Extraordinaire Voyage du Chocolat"
+    url: "https://www.fecamptourisme.com/offres/lextraordinaire-voyage-du-chocolat-fecamp-fr-3758562/"
+  - title: "Normandie Tourisme - L'Extraordinaire Voyage du Chocolat"
+    url: "https://www.normandie-tourisme.fr/sites-lieux-de-visites/lextraordinaire-voyage-du-chocolat/"
+  - title: "Syndicat du chocolat - Étapes de fabrication"
+    url: "https://www.syndicatduchocolat.fr/etapes-de-fabrication/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Comment les graines d'un fruit tropical deviennent-elles les carrés de chocolat du goûter? À Fécamp, sur la côte d'Albâtre en Seine-Maritime, la chocolaterie Hautot consacre un musée à cette transformation. Baptisé L'Extraordinaire Voyage du Chocolat, il retrace l'histoire du cacao, le travail des cultivateurs et les techniques des chocolatiers.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+L'entrée est gratuite et le parcours se découvre à son rythme en 30 à 45 minutes. Une sortie à envisager avec des enfants curieux de savoir comment sont fabriqués les aliments qu'ils aiment.
+
+## Ce que les enfants découvrent au musée
+
+Le [musée Hautot](https://chocolatshautot.com/le-musee-du-chocolat/) aborde trois grands thèmes: l'histoire du cacao, sa culture et sa transformation. On découvre notamment comment les civilisations anciennes utilisaient le cacao, bien avant l'apparition de nos tablettes modernes.
+
+La partie consacrée au cacaoyer permet de comprendre d'où viennent les fèves. Elles se trouvent à l'intérieur d'un fruit appelé cabosse, et leur préparation commence bien avant leur arrivée chez le chocolatier.
+
+Le parcours se poursuit avec une exposition sur la fabrication et un film consacré aux ateliers Hautot. Il s'agit d'une découverte du savoir-faire par l'image, et non d'une visite garantie des ateliers en activité. La visite libre ne comprend pas non plus de cours de fabrication de chocolat.
+
+## De la fève à la tablette: les étapes à retenir
+
+Pour accompagner les enfants pendant la visite, voici les grandes transformations décrites par le [Syndicat du chocolat](https://www.syndicatduchocolat.fr/etapes-de-fabrication/).
+
+- **Récolter:** les cabosses sont ouvertes pour en extraire les fèves entourées de pulpe.
+- **Préparer:** la fermentation, puis le séchage, contribuent au développement des futurs arômes.
+- **Transformer:** les grains débarrassés de leur enveloppe sont torréfiés et broyés pour obtenir une pâte de cacao.
+- **Affiner:** les ingrédients sont mélangés, puis travaillés pour obtenir une texture fine et homogène.
+- **Mouler:** le chocolat est amené à une température adaptée avant d'être versé dans des moules et refroidi.
+
+Une autre découverte intéressante concerne le beurre de cacao. Cette matière grasse provient des fèves elles-mêmes. Le chocolat blanc en contient, même s'il ne contient pas la partie brune du cacao qui donne sa couleur au chocolat noir. Le chocolat au lait, quant à lui, associe des ingrédients issus du cacao à des produits laitiers et du sucre.
+
+## Préparer sa visite à Fécamp
+
+Le musée accueille les visiteurs toute l'année. Les horaires habituels annoncés par la chocolaterie sont les suivants:
+
+- Du lundi au samedi: 9 h à 12 h et 14 h à 18 h 30.
+- Dimanche: fermé, sauf en juillet et août, de 14 h à 18 h.
+
+La dernière admission intervient 45 minutes avant la fermeture. En semaine, prévoyez donc d'arriver avant 11 h 15 le matin ou 17 h 45 l'après-midi.
+
+**Adresse:** 851 route de Valmont, 76400 Fécamp. Le musée annonce un parking et un accès pour les personnes à mobilité réduite. La réservation est obligatoire pour les groupes, au 02 35 10 30 40.
+
+La [fiche de Normandie Tourisme](https://www.normandie-tourisme.fr/sites-lieux-de-visites/lextraordinaire-voyage-du-chocolat/) indique également la présence de toilettes et d'un espace de pique-nique extérieur. Vérifiez les horaires exceptionnels auprès de la chocolaterie avant de partir, notamment pendant les fêtes.
+
+L'[office de tourisme de Fécamp](https://www.fecamptourisme.com/offres/lextraordinaire-voyage-du-chocolat-fecamp-fr-3758562/) distingue l'entrée gratuite de la dégustation, signalée comme payante. Son tarif n'est pas précisé sur la fiche. Une boutique permet aussi d'acheter des spécialités, sans obligation d'achat.
+
+## Prolonger la découverte en cuisine: des palets au chocolat
+
+De retour à la maison, proposez aux enfants de comparer les ingrédients de trois tablettes, noire, au lait et blanche. Ils pourront repérer le beurre de cacao sur les emballages et observer les différences de couleur.
+
+Pour réaliser une petite création gourmande, prévoyez 100 g de chocolat et quelques garnitures adaptées à l'âge des enfants, par exemple des céréales soufflées.
+
+1. Un adulte fait fondre doucement le chocolat au bain-marie, sans y laisser entrer d'eau.
+2. Sur une feuille de papier cuisson, il dépose de petites cuillerées de chocolat fondu.
+3. Lorsque le chocolat n'est plus brûlant, les enfants décorent les palets avec les garnitures choisies.
+4. Laissez durcir au frais avant de décoller les palets.
+
+Cette recette maison ne reproduit pas toutes les étapes professionnelles de fabrication: elle utilise du chocolat déjà fabriqué. Elle permet néanmoins de découvrir comment celui-ci passe de l'état solide à l'état liquide, puis retrouve sa forme en refroidissant.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -137,4 +170,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
