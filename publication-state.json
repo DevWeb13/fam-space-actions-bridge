@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261207-1037-titre-de-travail-mediatheques-de-l-oise-livres-films-et-activites-nume",
+  "lastProcessedCommit": "4b24b58abfd0e6524db0b8f1d5fc159e4e6d7f95"
 }
