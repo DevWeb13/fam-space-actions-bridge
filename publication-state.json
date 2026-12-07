@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261207-2159-titre-de-travail-chauffage-humidite-et-consommation-en-isere-quels-app",
+  "lastProcessedCommit": "bca250da0fff4294fba54a8663009b45e1220f63"
 }
