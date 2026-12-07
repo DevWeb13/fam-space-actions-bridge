@@ -1,8 +1,12 @@
 name: Publication Camping
 
-# Activation automatique interdite avant accord explicite.
-# Aucun déclencheur push ou schedule sur la branche de maintenance.
+# Uniquement une nouvelle requête éditoriale Camping déclenche un passage.
+# Les commits de code, le runtime et les publications de maintenance ne déclenchent rien.
 on:
+  push:
+    branches: [maintenance/camping-publication]
+    paths:
+      - camping-request.md
   workflow_dispatch:
     inputs:
       operation:

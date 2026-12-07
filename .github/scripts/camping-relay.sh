@@ -56,7 +56,7 @@ case "$mode" in
       git add -- "$runtime" "$request"
       if [ -n "$archive" ]; then git add -- "$archive"; fi
       git diff --cached --quiet && exit 0
-      git commit -m "camping: actualiser le passage"
+      git commit -m "camping: actualiser le passage [skip ci]"
       git push origin HEAD:maintenance/camping-publication && exit 0
     done
     echo "::error::Impossible d’actualiser le relais Camping sans écraser d’autres changements."
