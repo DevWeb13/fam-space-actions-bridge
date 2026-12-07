@@ -1,14 +1,16 @@
 ---
 action: advance
+reviewAt: 2026-12-10
 radarReview:
-  summary: "Forfaits, horaires, âges tarifaires, fermeture annoncée et créneaux revérifiés. Un créneau est complet; aucune disponibilité garantie. Offre GetYourGuide active et Lodge Kunawalu retrouvé dans le catalogue Booking, fiche directe protégée par contrôle antibot. Lien interne public vérifié. Révision du 14 décembre maintenue. Aucun lien concurrent ajouté au corps."
+  summary: "Contrôle final du source exact et du candidat: tarifs, horaires, âge, baignade, accessibilité, repas, fermeture, contacts, liens et hébergement revérifiés. Restriction GetYourGuide reformulée sans interdiction inventée; précision sur accès PMR partiel et différences de remboursement ajoutées. Créneaux des 11 et 13 décembre encore affichés, dont un complet; révision avancée au 10 décembre pour éviter leur péremption. Offres GetYourGuide et Booking conservées sans lien de réservation concurrent dans le corps."
   sources:
     - https://bontikote.com/dormir/le-sourou-roura
     - https://bontikote.com/sorties/journee-carbet-ux2z
+    - https://www.getyourguide.com/cayenne-l142961/carbet-le-sourou-kayaking-hiking-tour-t1005479/
     - https://parcnaturel-guyane.fr/producteur/le-sourou/
     - https://www.destination-parcs.fr/fr/fiche/hebergement-locatif/le-sourou-roura_TFO97310-HLO-20250422172340367/
     - https://bontikote.com/dormir/lodge-kunawalu-roura
-  regressionCheck: "Comparaison intégrale: restrictions de nage et fauteuil, gilets, kayaks, accès PK35, parking, pirogue, sentiers et accompagnement, jeux, repas et matériel, tarifs par âge, fermeture, coordonnées, hébergement, crédit photo et réserve Trésor conservés. Deux conseils redondants retirés sans perte pratique. Budgets distingués des prix partenaires."
+  regressionCheck: "Comparaison ancien/candidat complète: accès PK35, parking, 30 min de pirogue, sentiers de 1 et 2 h, accompagnement, kayak, gilets, accueil enfants, baignade, fauteuil, jeux, repas, liste de matériel, tarifs et âges, fermeture, contacts, Lodge Kunawalu, réserve Trésor et crédit photo préservés. Conseils redondants retirés; ajout des deux formules et du budget familial, des navettes, des conditions d’annulation et de la nuance PMR. Aucune information encore utile du source supprimée."
 ---
 
 <!-- article-image-credit -->
@@ -23,7 +25,9 @@ radarReview:
 
 Indiquez au camp l’âge et le poids de chaque enfant, ainsi que son aisance dans l’eau. Faites confirmer son admission, le matériel adapté et la possibilité de partager un kayak avec un adulte.
 
-Si un enfant ne sait pas nager, ne réservez pas cette offre, même si vous comptez rester à terre. Demandez au camp si sa formule sans kayak peut accueillir votre famille et quelles règles s’appliquent à la baignade. Ne laissez jamais un enfant se baigner sans surveillance rapprochée.
+Si un enfant ne sait pas nager, demandez au camp si la formule sans kayak peut accueillir votre famille. La présence d’activités à terre ne lève pas automatiquement la restriction indiquée par GetYourGuide. Faites préciser les règles de baignade et gardez les enfants sous surveillance rapprochée près de l’eau.
+
+La fiche du camp indique un **accès PMR partiel**, sans confirmer l’accessibilité de l’excursion ni du transfert en pirogue. Demandez des précisions directement à l’équipe avant de réserver.
 
 Une fois ces points vérifiés, vous pouvez [consulter les disponibilités de la journée au Sourou sur GetYourGuide](https://www.getyourguide.com/cayenne-l142961/carbet-le-sourou-kayaking-hiking-tour-t1005479/). La formule comprend l’aller-retour en pirogue, les kayaks et l’accès aux installations du camp.
 
@@ -62,7 +66,7 @@ La fiche de présentation du camp sur Bon Ti Koté distingue deux forfaits journ
 - **Sans kayak:** 30 € par adulte et 15 € par enfant, soit 90 € pour deux adultes et deux enfants au tarif enfant.
 - **Avec kayak:** 35 € par adulte et 15 € par enfant, soit 100 € pour la même famille.
 
-Ces budgets sont indicatifs, hors éventuels frais de service. Pour la journée avec kayak publiée séparément par Le Sourou, le tarif adulte s’applique dès 13 ans et le tarif enfant de 4 à 12 ans. Faites confirmer les tranches d’âge de la formule sans kayak et les conditions d’accueil des moins de 4 ans. Ces forfaits ne sont pas les tarifs GetYourGuide: vérifiez le total de votre réservation.
+Ces budgets sont indicatifs, hors éventuels frais de service. Pour la journée avec kayak publiée séparément par Le Sourou, le tarif adulte s’applique dès 13 ans et le tarif enfant de 4 à 12 ans. Faites confirmer les tranches d’âge de la formule sans kayak et les conditions d’accueil des moins de 4 ans. Ces forfaits ne sont pas les tarifs GetYourGuide: vérifiez le total de votre réservation. Les conditions d’annulation diffèrent aussi: GetYourGuide annonce un remboursement intégral jusqu’à 24 heures avant l’activité; pour la « Journée Carbet » sur Bon Ti Koté, il est annoncé si l’annulation intervient au moins cinq jours avant. Vérifiez toujours les conditions de l’offre choisie.
 
 Au 7 décembre 2026, la journée avec kayak publiée par le camp sur Bon Ti Koté affiche des créneaux les **11 et 13 décembre 2026**, dont l’un est indiqué complet, sans garantie de places restantes pour l’autre. Destination Parcs signale une fermeture pendant les vacances de fin d’année, sans calendrier précis, alors que le camp annonce une ouverture sur réservation. Faites confirmer les dates d’ouverture avant d’organiser votre déplacement.
 
