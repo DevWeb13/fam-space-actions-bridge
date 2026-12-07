@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Ferme des Chanteraines en famille: animaux, ateliers et balade gratuite"
 subtitle: À Villeneuve-la-Garenne, une sortie nature à organiser au rythme des enfants
-summary: "Visite gratuite, animaux, jardin et ateliers sur réservation: les informations pratiques pour découvrir la ferme des Chanteraines en famille."
+summary: "Ferme des Chanteraines gratuite : horaires d'hiver, ateliers de décembre 2026 à réserver selon l'âge, accès et promenade dans le parc."
 slug: ferme-des-chanteraines-en-famille-animaux-ateliers-et-balade-gratuite
 status: published
 publishedAt: 2026-11-21T09:59:21+01:00
@@ -84,10 +87,10 @@ image:
 sources:
   - title: Département des Hauts-de-Seine - La ferme des Chanteraines
     url: https://www.hauts-de-seine.fr/le-parc-des-chanteraines/la-ferme-des-chanteraines
+  - title: Département des Hauts-de-Seine - Vacances à la ferme, décembre 2026
+    url: https://www.hauts-de-seine.fr/agenda/detail/vacances-a-la-ferme
   - title: Destination Hauts-de-Seine - Ferme des Chanteraines
     url: https://destination.hauts-de-seine.fr/cdt92/ferme-des-chanteraines-villeneuve-la-garenne.html
-  - title: Département des Hauts-de-Seine - Décoration de l'arbre de Noël à la ferme
-    url: https://www.hauts-de-seine.fr/toutes-les-actualites/detail/decoration-de-larbre-de-noel-a-la-ferme-du-parc-departemental-des-chanteraines
   - title: Département des Hauts-de-Seine - FAQ du parc des Chanteraines
     url: https://www.hauts-de-seine.fr/faq-parc-departemental-des-chanteraines
   - title: Département des Hauts-de-Seine - Parc des Chanteraines
@@ -98,7 +101,7 @@ affiliate:
   destination: Villeneuve-la-Garenne
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/activites/(2026)/(11)/ferme-des-chanteraines-en-famille-animaux-ateliers-et-balade-gratuite/index.md
   targetSha: 02d8f1aa5f774c7cacb7bdba41b347fa5162f5da
@@ -125,36 +128,78 @@ radar:
       - ferme chantereine
       - ferme de chanteraines villeneuve la garenne
       - ferme de villeneuve la garenne
+reviewAt: 2027-01-02
 ---
 
-## Mission retenue
-Actualiser et rendre plus utile le guide de la ferme pédagogique des Chanteraines à Villeneuve-la-Garenne, sans changer son angle de sortie gratuite en famille.
+<!-- article-image-credit -->
+*Photo: [P.poschadel](https://commons.wikimedia.org/wiki/File:Villeneuve-la-Garenne_(92),_parc_d%C3%A9pt._des_Chanteraines,_ferme_1.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article figure parmi les chutes rapides d'impressions GSC, mais la cause SEO n'est pas établie. Lacune indépendante confirmée : il présente encore l'atelier du **2 décembre 2026** comme « à venir », alors qu'il est passé, et ignore les ateliers officiellement annoncés pour les vacances de décembre.
+À Villeneuve-la-Garenne, la ferme pédagogique des Chanteraines est une sortie **gratuite** pour voir des animaux et découvrir un jardin en permaculture, au cœur d'un grand parc départemental. On peut visiter librement la ferme pendant ses heures d'ouverture, ou inscrire les enfants à un atelier selon les dates et les âges proposés. Une promenade dans les Hautes Bornes complète facilement la visite.
 
-## Décision du lecteur
-Choisir entre une visite libre gratuite aux heures d'ouverture et un atelier daté sur inscription adapté à l'âge des enfants ; savoir où entrer et comment compléter la sortie dans le parc.
+## Observer les animaux et découvrir le jardin
 
-## Faits à traiter
-- Retirer la présentation de l'animation du 2 décembre comme future ; garder l'explication durable « visite libre / atelier sur réservation ».
-- Calendrier officiel à vérifier avant rédaction : **22 décembre** potager d'hiver dès 3 ans ; **24 décembre** équidés dès 5 ans ; **29 décembre** potager d'hiver dès 6 ans ; **31 décembre** oiseaux du parc dès 6 ans. Ateliers annoncés à **10 h**, **1 h 30**, **gratuits sur inscription** par courriel ; ne pas promettre de places disponibles, ni confondre cet horaire spécifique avec l'ouverture ordinaire.
-- Confirmer les horaires d'hiver de la **ferme** : semaine 13 h–16 h 15, week-end 10 h–16 h 15 ; les distinguer de ceux du **parc** (8 h–17 h de novembre à janvier). Conserver le repère d'entrée des Hautes Bornes, 89 boulevard Charles-de-Gaulle, et les indications de transport déjà utiles.
-- Répondre sans extrapoler aux familles cherchant aussi des jeux : distinguer la ferme du grand parc ; l'aire de jeux d'eau du secteur des Fiancés est **estivale**, non une activité disponible en décembre. Utiliser les plans/FAQ officiels plutôt que prétendre que tous les jeux sont près de la ferme.
-- Préserver les descriptions utiles des animaux, du jardin, de la promenade, les précautions d'accessibilité et les liens de sources déjà pertinents. Pas de changement de date cosmétique.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Département, fiche de la ferme, calendrier et horaires : https://www.hauts-de-seine.fr/le-parc-des-chanteraines/la-ferme-des-chanteraines
-- Département, ateliers de vacances (dates, âges, durée, inscription) : https://www.hauts-de-seine.fr/agenda/detail/vacances-a-la-ferme
-- Département, FAQ parc et jeux d'eau saisonniers : https://www.hauts-de-seine.fr/faq-parc-departemental-des-chanteraines
-- Département, parc et entrées : https://www.hauts-de-seine.fr/le-parc-des-chanteraines
+![Abeille domestique posée sur une fleur dans le parc des Chanteraines](/images/articles/2026/11/ferme-des-chanteraines-en-famille-animaux-ateliers-et-balade-gratuite-body-01.webp)
 
-## Affiliation
-L'entrée et les ateliers n'appellent aucune billetterie affiliée. Pour un séjour plus large, conserver au maximum une ou deux offres d'hébergement réellement pertinentes après vérification ; les deux liens Booking.com existants ne garantissent pas la disponibilité aux dates du lecteur. Aucune offre partenaire ne doit remplacer l'information officielle sur la ferme.
+*Photo: [Alexis Lours](https://commons.wikimedia.org/wiki/File:Apis_mellifera_on_a_flower.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-- Garder le lien existant vers la destination Hauts-de-Seine pour préparer d'autres sorties, sans dupliquer sa portée géographique.
-- L'article général « Ferme pédagogique en famille » peut compléter les critères de choix selon l'âge ; ne pas répéter son contenu ici.
+<!-- /article-image-body:01 -->
+
+Moutons, chèvres et autres animaux de ferme vivent dans des bâtiments inspirés des fermes du Vexin, avec notamment une grange, un poulailler et des enclos. Les enfants peuvent les observer à leur rythme ; la présence des animaux dans chaque enclos varie. Une visite libre ne garantit ni animation encadrée ni rencontre avec les soigneurs.
+
+Le jardin en permaculture est l'occasion de découvrir les plantes, les insectes et le travail de la terre. La ferme présente également l'éco-pâturage : moutons et chèvres contribuent à l'entretien de certains espaces verts. La [présentation du Département](https://www.hauts-de-seine.fr/le-parc-des-chanteraines/la-ferme-des-chanteraines) permet de découvrir ces activités avant de venir.
+
+## Visite libre ou atelier : quelles dates en décembre 2026 ?
+
+**Pour voir la ferme sans participer à une animation**, aucune réservation d'atelier n'est nécessaire : il suffit de venir aux horaires de visite libre indiqués plus bas.
+
+Pour une activité encadrée, le [programme officiel des vacances de Noël 2026](https://www.hauts-de-seine.fr/agenda/detail/vacances-a-la-ferme) annonce quatre ateliers :
+
+- **Mardi 22 décembre : potager d'hiver, dès 3 ans.** Découvrir le travail du potager pendant la saison froide.
+- **Jeudi 24 décembre : équidés, dès 5 ans.** Rencontrer chevaux et poneys et comprendre leurs besoins.
+- **Mardi 29 décembre : potager d'hiver, dès 6 ans.** Explorer le jardin et les activités de la maraîchère.
+- **Jeudi 31 décembre : oiseaux du parc, dès 6 ans.** Observer les espèces locales et fabriquer une mangeoire.
+
+Ces quatre séances sont annoncées **à 10 h**, pour **1 h 30**, et sont **gratuites sur inscription** à **fermedeschanteraines-reservations@hauts-de-seine.fr**. Demandez confirmation de votre inscription et des places restantes avant de vous déplacer. **L'horaire de 10 h concerne ces ateliers programmés**, même en semaine : il ne remplace pas l'ouverture ordinaire de la ferme à 13 h du lundi au vendredi. Les enfants restent sous la responsabilité d'un parent ou responsable légal.
+
+Si vous cherchez plutôt une ferme pédagogique selon l'âge, la durée ou les conditions de contact avec les animaux, consultez aussi notre [guide pour choisir une ferme pédagogique en famille](https://www.fam-space.fr/articles/sorties/sortie-ferme-pedagogique-en-famille/).
+
+## Prolonger la sortie dans le parc des Chanteraines
+
+<!-- article-image-body:02 -->
+
+![Vue du lac des Chanteraines depuis le belvédère du parc à Gennevilliers](/images/articles/2026/11/ferme-des-chanteraines-en-famille-animaux-ateliers-et-balade-gratuite-body-02.webp)
+
+<!-- /article-image-body:02 -->
+
+Après la ferme, les allées des **Hautes Bornes** permettent de marcher près des espaces verts et de l'étang. Avec de jeunes enfants, mieux vaut rester dans ce secteur plutôt que chercher à traverser l'ensemble du parc. Des toilettes se trouvent notamment près du lac des Hautes Bornes, et les plans affichés aux entrées aident à se repérer.
+
+Pour les familles qui cherchent des aires de jeux, **le parc est plus vaste que la ferme** et ses installations sont réparties entre plusieurs secteurs. Les jeux d'eau du secteur des Fiancés sont **saisonniers : ils ne fonctionnent pas en décembre**. Repérez les espaces adaptés sur le [plan et la présentation du parc](https://www.hauts-de-seine.fr/le-parc-des-chanteraines) et vérifiez les [informations pratiques](https://www.hauts-de-seine.fr/faq-parc-departemental-des-chanteraines).
+
+Une grande partie des chemins du parc sont stabilisés et accessibles, sans que cela garantisse l'accessibilité de chaque espace de la ferme. Si vous venez avec une poussette ou avez un besoin spécifique, renseignez-vous avant de partir. Le parc peut fermer exceptionnellement en cas d'intempéries.
+
+## Adresse, horaires d'hiver et transports
+
+**Adresse :** entrée des Hautes Bornes, **89 boulevard Charles-de-Gaulle, 92390 Villeneuve-la-Garenne**.
+
+Les [horaires d'hiver publiés par le Département](https://www.hauts-de-seine.fr/le-parc-des-chanteraines/la-ferme-des-chanteraines) pour la **visite libre de la ferme** sont :
+
+- **Lundi à vendredi : 13 h à 16 h 15.**
+- **Samedi et dimanche : 10 h à 16 h 15.**
+
+Une fiche touristique indique une fermeture à 16 h 30, mais la page du Département donne **16 h 15**, horaire plus prudent à retenir. Vérifiez les adaptations éventuelles pour les jours fériés.
+
+Le **parc** a des horaires distincts : **8 h à 17 h de novembre à janvier**. D'après la [FAQ départementale](https://www.hauts-de-seine.fr/faq-parc-departemental-des-chanteraines), la fermeture des portails commence 15 minutes avant l'heure annoncée : prévoyez assez de temps pour rejoindre la sortie avec les enfants.
+
+En transports en commun, le **RER C** dessert la gare de **Gennevilliers**, puis il faut traverser le parc. Le **bus 137** dessert le secteur. Le **tramway T1** donne aussi accès au parc côté Gennevilliers, avec davantage de marche jusqu'à la ferme. Préparez votre trajet jusqu'à **l'entrée des Hautes Bornes**, et non simplement jusqu'au parc.
+
+## Où dormir pour un séjour en Île-de-France ?
+
+Si la ferme s'inscrit dans un séjour de plusieurs jours, deux hébergements à Villeneuve-la-Garenne permettent de rester dans la commune : [Très joli appartement mignon confortable à Paris Villeneuve-la-Garenne](https://www.booking.com/hotel/fr/tres-joli-appartement-mignon-confortable-a-paris-villeneuve-la-garenne.html), qui propose deux chambres, et [Escale Cosy à Villeneuve](https://www.booking.com/hotel/fr/escale-cosy-a-villeneuve.fr.html), avec cuisine privative. Comparez surtout les couchages, l'accès en transports et les prix pour vos dates ; leur disponibilité n'est pas garantie.
+
+Pour compléter votre programme, retrouvez [les sorties en famille dans les Hauts-de-Seine](https://www.fam-space.fr/destinations/ile-de-france/hauts-de-seine/).
 
 ## Article source exact à préserver et améliorer
 
