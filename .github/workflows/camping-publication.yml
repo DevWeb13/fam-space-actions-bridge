@@ -1,13 +1,12 @@
 name: Publication Camping
 
+# Activation automatique interdite avant accord explicite.
+# Aucun déclencheur push ou schedule sur la branche de maintenance.
 on:
-  push:
-    branches: [main]
-    paths: [camping-request.md, camping-runtime.md, .github/workflows/camping-publication.yml]
   workflow_dispatch:
     inputs:
       operation:
-        description: Reprendre la préparation ou publier le brouillon validé
+        description: Préparer ou reprendre manuellement (sans publication)
         type: choice
         options: [prepare, finalize]
         default: prepare
@@ -21,9 +20,9 @@ concurrency:
 
 jobs:
   camping:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/maintenance/camping-publication'
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 60
     steps:
       - name: Récupérer le relais
         uses: actions/checkout@v4
@@ -44,7 +43,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: DevWeb13/fam-space-qwik
-          ref: master
+          ref: maintenance/camping-publication
           token: ${{ secrets.FAM_SPACE_TOKEN }}
           path: fam-space
           fetch-depth: 0
@@ -70,7 +69,6 @@ jobs:
         working-directory: fam-space
         env:
           CAMPINGS_AFFILAE_FEED_URL: ${{ secrets.CAMPINGS_AFFILAE_FEED_URL }}
-          CAMPING_RELEASE_ENABLED: ${{ vars.CAMPING_RELEASE_ENABLED }}
           CAMPING_REVIEW_ARTIFACT: ${{ runner.temp }}/camping-review.md
           OPERATION: ${{ steps.request.outputs.operation }}
         run: |
