@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,352 +8,1106 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-## Candidat validé de la phase précédente
-
----
-title: "Valmorel et Doucy sans ski avec des enfants: luge, snowtubing et séjour d'hiver"
-subtitle: "Luge dès 3 ans, bouées dès 1,25 m: pass piétons, navette gratuite et budget familial pour l'hiver 2026-2027"
-summary: "À Valmorel et Doucy sans skier: comparez luge Gulli, snowtubing et espace gratuit selon l'âge, avec tarifs des remontées, navettes et budget familial."
-slug: valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver
-status: published
-publishedAt: 2026-11-15T01:00:35+01:00
-updatedAt: null
-category: voyages
-readingTime: 6
-location:
-  city: Les Avanchers-Valmorel
-  department: Savoie
-  region: Auvergne-Rhône-Alpes
-topic:
-  key: voyages|les-avanchers-valmorel|valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver|2026
-  keywords:
-    - Valmorel sans ski avec enfants
-    - Doucy luge famille
-    - snowtubing Valmorel
-image:
-  src: /images/articles/2026/11/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver.webp
-  alt: La place du Morel et le front de neige de Valmorel en hiver, en Savoie
-sources:
-  - title: "Valmorel: piste de luge Gulli à Doucy"
-    url: https://www.valmorel.com/piste-de-luge-doucy-aventures/
-  - title: "Valmorel: espace luge de Doucy"
-    url: https://www.valmorel.com/espace-luge-de-doucy/
-  - title: "Valmorel Le Grand Domaine: snowtubing hiver et tarifs"
-    url: https://skipass.valmorel.com/fr/snowtubing-hiver
-  - title: "Pays d'Albertville: snowtubing"
-    url: https://www.pays-albertville.com/fiches/snowtubing/
-  - title: "Valmorel: activités hors ski"
-    url: https://www.valmorel.com/les-activites-hors-ski/
-  - title: "Valmorel Le Grand Domaine: tarifs officiels des pass piétons 2026-2027"
-    url: https://skipass.valmorel.com/fr/tarifs-forfaits-valmorel
-  - title: "Office de tourisme de Valmorel: navettes et liaison Doucy-Valmorel"
-    url: https://www.valmorel.com/guide-et-infos-pratiques/navettes/
-  - title: "Office de tourisme de Valmorel: horaires du snowtubing"
-    url: https://www.valmorel.com/snowtubing/
-affiliate:
-  enabled: true
-  type: travel
-  destination: Les Avanchers-Valmorel
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/voyages/(2026)/(11)/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver/index.md
-  targetSha: 6b689dd52ad0769ed4cb648a88e07b888611f669
-  targetUrl: /articles/voyages/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver/
-  decision: Choisir entre luge gratuite, piste Gulli et snowtubing selon l'âge et la taille de chaque enfant, connaître le coût complet des remontées et rejoindre les deux stations sans voiture.
-  affiliationPotential: Conserver les hébergements existants à Valmorel (Booking.com et Abritel, pages accessibles et pertinentes), en conseillant le secteur selon l'activité; aucun billet snowtubing ou piste Gulli pertinent sur GetYourGuide, Tiqets ou Klook vérifié. Renvoi à la billetterie officielle pour les forfaits piétons et le snowtubing.
-  gsc:
-    retrievedAt: 2026-12-06T09:42:36.910Z
-    dataThrough: 2026-12-04
-    signal: uncertain
-    basis: "Visibilité récente : 24 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
-    peakStart: 2026-11-28
-    peakEnd: 2026-11-30
-    recentStart: 2026-12-02
-    recentEnd: 2026-12-04
-    peakImpressions: 24
-    recentImpressions: 5
-    commonQueries: 0
-    positionDelta: null
-    impressionRatio: 0.333
-    focusQueries:
-      - location luge doucy
-      - snowtubing valmorel
-      - en hiver
-      - parent ou chef de famille organisant un séjour à la montagne pour un groupe aux besoins variés. compare les destinations selon la facilité de réservation, les activités pour enfants, la qualité du ski ou du vtt, les services sur place, la sécurité et le rapport entre variété d’offres et simplicité logistique. où emmener mes enfants à la montagne en hiver sans skier avec des activités ludiques et des parcs pour enfants
----
-
-<!-- article-image-credit -->
-*Photo: [Florian Pépellin](https://commons.wikimedia.org/wiki/File:Place_du_Morel_et_front_de_neige_Valmorel_en_hiver_(f%C3%A9vrier_2026).JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Passer quelques jours à la neige sans skier, c'est possible à **Valmorel et Doucy**, en Savoie. Mais le choix entre une petite piste de luge, une descente de 2,4 km et le snowtubing change beaucoup selon la **taille des enfants** et le **prix des remontées mécaniques**. Pour l'hiver 2026-2027, voici comment choisir une activité, calculer le coût réel et rejoindre les deux stations sans voiture.
-
-## Quelle glisse choisir avec les enfants?
-
-**Pour les tout-petits:** l'[espace luge de Doucy](https://www.valmorel.com/espace-luge-de-doucy/), au cœur de la station, est **gratuit**. Il est annoncé éclairé jusqu'à 20 h, avec une ouverture du 18 décembre 2026 au 10 avril 2027, selon l'enneigement. Une bonne première expérience sous la surveillance d'un adulte, sans télécabine à payer pour cette piste.
-
-**À partir de 3 ans avec un adulte:** la piste **Gulli (Doucy Aventures)** descend sur **2,4 km** depuis le sommet de la télécabine de Combelouvière. Certaines parties sont douces, d'autres plus rapides. Un enfant peut descendre accompagné dès 3 ans; pour partir seul, il doit avoir **plus de 10 ans et mesurer plus de 1,25 m**. La luge accueille **deux personnes maximum**.
-
-**À partir de 1,25 m:** le **snowtubing de Valmorel** permet de glisser en bouée sur deux pistes au sommet de la télécabine de Planchamp, vers 1 900 m d'altitude. Chacun utilise sa propre bouée, même si plusieurs peuvent être reliées; un tapis roulant permet de remonter entre les descentes. Un enfant plus petit ne peut pas participer, quel que soit son âge.
-
-La différence essentielle: la petite piste de Doucy est gratuite, tandis que **Gulli nécessite une remontée et du matériel**; le snowtubing nécessite un billet d'activité et, si vous arrivez à pied depuis la station, une montée à Planchamp.
-
-## Piste Gulli à Doucy: équipement et coût réel
-
-<!-- article-image-body:01 -->
-
-![Vue hivernale du sommet du Cheval Noir depuis le télésiège de Combelouvière, sans montrer la piste de luge](/images/articles/2026/11/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver-body-01.webp)
-
-*Photo: [Rémih](https://commons.wikimedia.org/wiki/File:Cheval_Noir_summit_@_T%C3%A9l%C3%A9si%C3%A8ge_de_Combelouvi%C3%A8re.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-La [piste Gulli](https://www.valmorel.com/piste-de-luge-doucy-aventures/) est annoncée **du 18 décembre 2026 au 10 avril 2027**, sous réserve d'enneigement. Son accès est gratuit, mais **le casque est obligatoire** et il faut **louer une luge homologuée auprès des commerçants**. Prévoyez également un **pass piéton ou forfait de ski** pour emprunter Combelouvière. Vérifiez avec le loueur et les remontées les conditions d'accès, les équipements proposés et le nombre de montées permis, plutôt que de supposer que le tarif de la piste couvre tout.
-
-La règle générale du domaine interdit de circuler en luge sur les autres pistes et cheminements: utilisez uniquement les espaces autorisés, dont la piste Gulli avec son matériel homologué.
-
-## Combien coûte le pass piéton en 2026-2027?
-
-Le [tarif officiel des pass piétons-raquettes](https://skipass.valmorel.com/fr/tarifs-forfaits-valmorel) permet de prendre notamment **Combelouvière à Doucy** et **Planchamp à Valmorel**, sans acheter de forfait de ski complet.
-
-- **Journée individuelle:** **18,90 €** pour les 13-74 ans et **15,30 €** pour les enfants de 5 à 12 ans.
-- **Journée Tribu-famille:** **16,80 €** pour les 13-74 ans et **13,80 €** pour les 5-12 ans, à condition d'acheter **au moins trois pass piétons journée ensemble**, en une seule transaction.
-- **Pass illimité six jours:** **56,10 €** pour les 13-74 ans et **45,90 €** pour les 5-12 ans, une option à examiner si vous utilisez plusieurs fois les remontées.
-
-**Exemple pour deux adultes et deux enfants de 8 et 11 ans:** les quatre pass piétons à la journée reviennent à **61,20 € en tarif Tribu-famille**, contre **68,40 € en tarif individuel**. Pour une descente sur Gulli, il faut **ajouter la location de luge homologuée et les casques** si vous n'en disposez pas. Ces frais de matériel ne sont pas chiffrés par l'exploitant: demandez le prix au loueur avant de partir.
-
-Pour une montée ponctuelle, demandez s'il existe une formule plus adaptée qu'un pass illimité journée. Le site annonce également des forfaits gratuits pour les **moins de 5 ans**, délivrés en caisse sur justificatif: confirmez leur application aux remontées piétonnes avant de calculer le budget avec un tout-petit. Les tarifs publics sont indiqués hors éventuelle **caution de 3 € par carte rechargeable**.
-
-## Snowtubing à Valmorel: ne pas payer deux fois la télécabine
-
-La [billetterie officielle du snowtubing](https://skipass.valmorel.com/fr/snowtubing-hiver) affiche **16,80 € pour 30 minutes**, ou **14,80 € par personne** si au moins trois forfaits de snowtubing sont achetés ensemble. Ces billets seuls ne doivent pas être confondus avec l'accès à la télécabine.
-
-Pour une famille **sans autre forfait de remontées**, le **pack à 27,50 € par personne** comprend **une montée piétonne par Planchamp et 30 minutes de snowtubing**. Ne rajoutez pas un pass journée au prix de ce pack pour la même montée. Exemple: **trois personnes mesurant chacune au moins 1,25 m paient 82,50 €** avec ce pack, sous réserve de disponibilité et du prix confirmé en caisse. Les affichages promotionnels de la page ne correspondent pas toujours au tableau tarifaire: contrôlez l'offre effectivement vendue.
-
-**Sécurité:** gants obligatoires, casque vivement recommandé, activité interdite aux femmes enceintes. L'exploitant annonce une ouverture **du 19 décembre 2026 au 10 avril 2027**, **du mercredi au dimanche, de 11 h à 16 h**, avec possibilité de fermeture météo sans préavis. L'[office de tourisme](https://www.valmorel.com/snowtubing/) donne un début au **18 décembre**: pour réserver, fiez-vous à la confirmation de l'exploitant et à l'état d'ouverture du jour, pas à une date générale du domaine.
-
-## Doucy et Valmorel sans voiture: la navette gratuite
-
-La **Ligne des Cimes** relie **Doucy et Valmorel gratuitement** du **19 décembre 2026 au 10 avril 2027**, selon l'[office de tourisme](https://www.valmorel.com/guide-et-infos-pratiques/navettes/). Elle propose **quatre allers-retours par jour**: pratique pour changer de secteur, mais insuffisant pour improviser tous ses déplacements. Vérifiez l'arrêt, l'heure de départ et surtout le **dernier retour**, avant de prévoir un snowtubing à Valmorel depuis un hébergement à Doucy.
-
-Attention à ne pas confondre cette ligne avec le **Vallée'BUS**, qui dessert notamment La Léchère, Aigueblanche et Valmorel et reste **payant** (2 € le trajet, ou 1 € en ligne, selon les tarifs annoncés pour 2026-2027). Depuis les gares SNCF et routière de **Moûtiers**, les transferts vers Doucy ou Valmorel sont également payants; leurs horaires d'hiver doivent être vérifiés avant de réserver une correspondance.
-
-## Quand les enfants ne peuvent pas faire le snowtubing
-
-Pour un enfant de moins de 1,25 m, gardez l'espace luge du village ou une promenade comme activité principale; inutile de financer une montée jusqu'à une installation qu'il ne peut pas utiliser. L'[office de tourisme](https://www.valmorel.com/les-activites-hors-ski/) présente aussi des sorties en raquettes accompagnées et le **cinéma Le Studio**.
-
-Avant des raquettes avec des enfants, demandez au professionnel l'âge minimum, la distance et la difficulté. Avec un bébé ou une poussette, le froid, les pentes et la glace peuvent limiter les déplacements. Par vent fort, mauvais temps ou remontées fermées, le cinéma constitue une solution de repli, sous réserve des séances proposées.
-
-## Deux ou trois jours en famille: un programme souple
-
-**Premier jour:** installez-vous, repérez les commerces de location, les arrêts de navette et une petite piste de luge gratuite. Vous pourrez juger du froid et de la fatigue des enfants avant une grande descente.
-
-**Deuxième jour:** choisissez **Gulli à Doucy** pour une famille équipée et éligible aux conditions d'âge, ou **Planchamp et le snowtubing** lorsque tous les participants remplissent la condition de taille. Ne prévoyez pas les deux grandes activités le même jour sans vérifier les temps de déplacement, la météo et la disponibilité.
-
-**Troisième jour, si vous restez:** balade ou raquettes adaptées aux enfants, avec une activité intérieure en secours. Aucun forfait de ski sur plusieurs jours n'est nécessaire pour ce séjour sans ski.
-
-## Où dormir pour faciliter les sorties?
-
-Pour plusieurs nuits, comparez les [locations familiales à Valmorel sur Abritel](https://www.abritel.fr/d/famille/31679/valmorel) et les [hébergements de Valmorel sur Booking.com](https://www.booking.com/accommodation/city/fr/valmorel.fr.html). Dormir près du **départ de Planchamp** simplifie une journée snowtubing; un logement à **Doucy** est plus pratique pour la piste Gulli et les petits espaces luge. Si vous êtes sans voiture et souhaitez découvrir les deux secteurs, choisissez surtout selon les arrêts et horaires réels de la Ligne des Cimes.
-
-Comparez le coût du logement, le nombre de personnes acceptées, l'équipement pour préparer les repas et les accès à pied en hiver. Ajoutez au budget les billets nécessaires, les locations de matériel et les transports éventuels, plutôt que de réserver sur le seul critère du prix de la nuit.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/voyages/(2026)/(11)/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver/index.md
-
----
-title: "Valmorel et Doucy sans ski avec des enfants: luge, snowtubing et séjour d'hiver"
-subtitle: Deux ou trois jours en Savoie, avec des activités adaptées à l'âge des enfants et un budget sans surprise
-summary: "Piste de luge à Doucy, bouées sur neige à Valmorel, balades et cinéma: préparez un séjour familial sans skier, selon l'âge et la météo."
-slug: valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver
-status: published
-publishedAt: 2026-11-15T01:00:35+01:00
-updatedAt: null
-category: voyages
-readingTime: 4
-location:
-  city: Les Avanchers-Valmorel
-  department: Savoie
-  region: Auvergne-Rhône-Alpes
-topic:
-  key: voyages|les-avanchers-valmorel|valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver|2026
-  keywords:
-    - Valmorel sans ski avec enfants
-    - Doucy luge famille
-    - snowtubing Valmorel
-image:
-  src: "/images/articles/2026/11/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver.webp"
-  alt: "La place du Morel et le front de neige de Valmorel en hiver, en Savoie"
-sources:
-  - title: Valmorel - Piste de luge Gulli à Doucy
-    url: https://www.valmorel.com/piste-de-luge-doucy-aventures/
-  - title: Valmorel - Espace luge de Doucy
-    url: https://www.valmorel.com/espace-luge-de-doucy/
-  - title: Valmorel Le Grand Domaine - Snowtubing hiver
-    url: https://skipass.valmorel.com/fr/snowtubing-hiver
-  - title: Pays d'Albertville - Snowtubing
-    url: https://www.pays-albertville.com/fiches/snowtubing/
-  - title: Valmorel - Activités hors ski
-    url: https://www.valmorel.com/les-activites-hors-ski/
-affiliate:
-  enabled: true
-  type: travel
-  destination: Les Avanchers-Valmorel
----
-<!-- article-image-credit -->
-*Photo: [Florian Pépellin](https://commons.wikimedia.org/wiki/File:Place_du_Morel_et_front_de_neige_Valmorel_en_hiver_(f%C3%A9vrier_2026).JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Pas besoin de skier pour profiter de la neige en famille à Valmorel et à Doucy, en Savoie. Entre une longue piste de luge, des descentes en bouée, des promenades et des activités au chaud, deux ou trois jours peuvent suffire pour changer d'air. Mais les deux stations ne proposent pas les mêmes activités: avant de réserver, vérifiez surtout l'âge et la taille des enfants, le coût des remontées et les conditions d'enneigement.
-
-## Doucy: une piste de luge de 2,4 km dès 3 ans
-
-<!-- article-image-body:01 -->
-
-![Vue hivernale du sommet du Cheval Noir depuis le télésiège de Combelouvière, sans montrer la piste de luge](/images/articles/2026/11/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver-body-01.webp)
-
-*Photo: [Rémih](https://commons.wikimedia.org/wiki/File:Cheval_Noir_summit_@_T%C3%A9l%C3%A9si%C3%A8ge_de_Combelouvi%C3%A8re.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-La piste Gulli, aussi appelée Doucy Aventures, part du sommet de la télécabine de Combelouvière. Ses **2,4 km** alternent portions tranquilles et passages plus rapides. Les enfants peuvent descendre **dès 3 ans accompagnés d'un adulte**. Pour descendre seuls, la fiche officielle exige **plus de 10 ans et plus de 1,25 m**. Une luge accueille deux personnes au maximum.
-
-Le **casque est obligatoire**, ainsi que la **location d'une luge homologuée auprès des commerçants**. L'accès à la piste est gratuit, mais il faut payer le forfait piéton ou de ski nécessaire pour emprunter la télécabine, puis la location du matériel. La [fiche officielle de la piste Gulli](https://www.valmorel.com/piste-de-luge-doucy-aventures/) annonce une ouverture du **18 décembre 2026 au 10 avril 2027**, sous réserve d'enneigement.
-
-Pour les tout-petits, [l'espace luge de Doucy](https://www.valmorel.com/espace-luge-de-doucy/), au cœur de la station, est gratuit et annoncé éclairé jusqu'à 20 h. C'est une solution distincte de la grande descente, à pratiquer sous la surveillance d'un adulte.
-
-## Valmorel: le snowtubing à partir de 1,25 m
-
-Au sommet de la télécabine de Planchamp, vers 1 900 m d'altitude, deux pistes permettent de glisser dans de grandes bouées gonflables. Un tapis roulant facilite les remontées entre les descentes.
-
-Le snowtubing est accessible **à partir de 1,25 m**, sans exception d'âge annoncée. Chaque personne dispose de sa propre bouée, même si plusieurs bouées peuvent être reliées. Les **gants sont obligatoires**, le casque vivement recommandé et l'activité interdite aux femmes enceintes.
-
-Pour l'hiver 2026-2027, l'exploitant affiche **16,80 € les 30 minutes**, ou **14,80 € par personne pour l'achat groupé d'au moins trois forfaits**. Il annonce aussi une formule comprenant la montée piétonne en télécabine de Planchamp et 30 minutes de snowtubing à **27,50 € par personne**. Attention: sa page présente également des encarts promotionnels à d'autres prix, sans cohérence avec le tableau tarifaire. **Vérifiez le prix réellement proposé au moment de l'achat**, notamment si vous avez besoin de la télécabine.
-
-Les dates divergent également selon les sources: [l'exploitant](https://skipass.valmorel.com/fr/snowtubing-hiver) annonce **du 19 décembre 2026 au 31 mars 2027, du mercredi au dimanche de 11 h à 16 h**, tandis que le [Pays d'Albertville](https://www.pays-albertville.com/fiches/snowtubing/) indique **du 18 décembre 2026 au 10 avril 2027**. Pour réserver une journée, retenez les informations confirmées directement par l'exploitant et contrôlez l'ouverture du jour: la météo peut entraîner une fermeture sans préavis.
-
-## Des alternatives pour les plus jeunes et les jours de mauvais temps
-
-Si un enfant mesure moins de 1,25 m, ne prévoyez pas de snowtubing pour lui. Les espaces luge des villages sont plus adaptés à une première découverte de la neige. L'[office de tourisme de Valmorel](https://www.valmorel.com/les-activites-hors-ski/) présente aussi des promenades, des sorties en raquettes accompagnées et le cinéma Le Studio.
-
-Pour les raquettes, demandez à l'accompagnateur la durée, la difficulté et l'âge minimum du parcours. Avec un bébé ou une poussette, vérifiez l'état des chemins: neige, glace et pentes peuvent limiter les déplacements. En cas de vent fort ou de mauvaise visibilité, le cinéma peut remplacer une activité extérieure, selon les séances programmées.
-
-## Un séjour de deux ou trois jours sans forfait de ski
-
-**Jour 1: découverte du village.** Installez-vous, repérez les commerces de location et profitez d'un espace luge proche du logement. Cette première sortie permet d'adapter la suite à la fatigue et au froid.
-
-**Jour 2: une grande activité de glisse.** Choisissez la piste Gulli à Doucy si les enfants remplissent les conditions d'âge et disposent de l'équipement exigé. Optez plutôt pour le snowtubing à Valmorel si chaque participant mesure au moins 1,25 m. Les deux activités se trouvent dans des secteurs différents: mieux vaut en choisir une et prendre le temps d'en profiter.
-
-**Jour 3, en option: balade ou raquettes.** Gardez une activité au chaud en solution de repli si les installations ferment. Aucun forfait de ski de plusieurs jours n'est nécessaire pour suivre ce programme.
-
-## Où dormir et quel budget prévoir?
-
-Pour un séjour de plusieurs nuits, comparez les [locations familiales à Valmorel sur Abritel](https://www.abritel.fr/d/famille/31679/valmorel) ou les [hébergements à Valmorel sur Booking.com](https://www.booking.com/accommodation/city/fr/valmorel.fr.html). Un logement près de Planchamp facilite l'accès au snowtubing; à Doucy, vous serez mieux placés pour la piste Gulli. Vérifiez les trajets entre les secteurs avant de réserver, surtout sans voiture.
-
-Au prix du logement et des déplacements, ajoutez les **remontées mécaniques**, la **location de luge homologuée et du casque** à Doucy, ou le **billet de snowtubing avec l'accès à Planchamp** à Valmorel. Le choix d'un espace luge gratuit plutôt que d'une grande descente payante en remontées peut changer sensiblement le budget d'une famille.
-
-Avant de partir, consultez les ouvertures annoncées par les exploitants, les prévisions météo et les modalités de réservation. Prévoyez des vêtements chauds, des gants et des chaussures adaptées à la neige.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/voyages/les-rousses-en-hiver-avec-des-enfants-ski-luge-et-sorties-sans-neige/ | Les Rousses en hiver avec des enfants: ski, luge et sorties sans neige | voyages | Jura, Bourgogne-Franche-Comté
-- /articles/sorties/les-menuires-sans-ski-en-famille-luges-piscines-et-balades-en-hiver/ | Les Menuires sans ski en famille: luges, piscines et balades en hiver | sorties | Les Belleville, Savoie, Auvergne-Rhône-Alpes
-- /articles/parentalite/montchavin-les-coches-avec-un-bebe-garderie-horaires-et-sejour-d-hiver/ | Montchavin-Les Coches avec un bébé: garderie, horaires et séjour d'hiver | parentalite | Montchavin-Les Coches, Savoie, Auvergne-Rhône-Alpes
-- /articles/voyages/pont-d-espagne-en-hiver-avec-des-enfants-luge-raquettes-et-acces-depuis-cauterets/ | Pont d’Espagne en hiver avec des enfants: luge, raquettes et accès depuis Cauterets | voyages | Cauterets, Hautes-Pyrénées, Occitanie
-- /articles/voyages/super-besse-en-famille-premiers-skis-et-activites-sans-ski-en-hiver-2026-2027/ | Super-Besse en famille: premiers skis et activités sans ski en hiver 2026-2027 | voyages | Besse-et-Saint-Anastaise, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/voyages/samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski/ | Samoëns en famille cet hiver: un premier séjour à la neige avec ou sans ski | voyages | Samoëns, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/sorties/visiter-l-abbaye-de-fontenay-avec-des-enfants-meme-en-hiver/ | Visiter l'abbaye de Fontenay avec des enfants, même en hiver | sorties | Marmagne, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/ | SnowWorld Amnéville en famille: luge, bouées ou ski ? | activites | Amnéville, Moselle, Grand Est
-- /articles/voyages/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver/ | Valmorel et Doucy sans ski avec des enfants: luge, snowtubing et séjour d'hiver | voyages | Les Avanchers-Valmorel, Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/sculptures-sur-glace-et-neige-a-valloire-en-janvier-2027/ | Sculptures sur glace et neige à Valloire en janvier 2027 | evenements | Valloire, Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-2026-a-chambery-en-famille-marche-village-ou-fabrique-de-noel/ | Noël 2026 à Chambéry en famille: marchés, Père Noël et ateliers | evenements | Chambéry, Savoie, Auvergne-Rhône-Alpes
-- /articles/voyages/chambery-en-famille-un-week-end-entre-elephants-et-sciences/ | Chambéry en famille: un week-end entre éléphants et sciences | voyages | Chambéry, Savoie, Auvergne-Rhône-Alpes
-- /articles/bons-plans/ski-a-aussois-en-famille-en-2026-2027-forfaits-et-budget/ | Ski à Aussois en famille en 2026-2027: forfaits et budget | bons-plans | Aussois, Savoie, Auvergne-Rhône-Alpes
-- /articles/cuisine/visiter-une-cooperative-de-beaufort-avec-des-enfants-a-val-cenis/ | Visiter une coopérative de Beaufort avec des enfants à Val Cenis | cuisine | Val Cenis, Savoie, Auvergne-Rhône-Alpes
-- /articles/maison/emprunter-un-broyeur-a-grand-chambery-electrique-ou-thermique-que-choisir/ | Emprunter un broyeur à Grand Chambéry: électrique ou thermique, que choisir? | maison | Chambéry, Savoie, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/carte-okay-savoie-2026-2027-comment-obtenir-et-utiliser-les-80-du-collegien/ | Carte OKAY Savoie 2026-2027: comment obtenir et utiliser les 80 € du collégien | vie-pratique | Chambéry, Savoie, Auvergne-Rhône-Alpes
-- /articles/activites/croisiere-a-chanaz-en-famille-tarifs-2026-duree-et-conseils/ | Croisière à Chanaz en famille: tarifs 2026, durée et conseils | activites | Chanaz, Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/grand-bivouac-2026-a-albertville-en-famille-preparer-sa-journee-au-festival/ | Grand Bivouac 2026 à Albertville en famille: préparer sa journée au festival | evenements | Albertville, Savoie, Auvergne-Rhône-Alpes
-- /articles/voyages/deux-jours-a-cayenne-en-famille-maisons-creoles-musees-et-marche/ | Deux jours à Cayenne en famille: maisons créoles, musées et marché | voyages | Cayenne, Guyane, Guyane
-- /articles/voyages/a-bouillante-rejoindre-les-ilets-pigeon-en-kayak-avec-ses-enfants/ | À Bouillante, rejoindre les îlets Pigeon en kayak avec ses enfants | voyages | Bouillante, Guadeloupe, Guadeloupe
-- /articles/voyages/saint-malo-avec-des-ados-le-jeu-de-piste-dans-le-sillage-du-corsaire/ | Saint-Malo avec des ados: le jeu de piste Dans le sillage du Corsaire | voyages | Saint-Malo, Ille-et-Vilaine, Bretagne
-- /articles/voyages/le-hameau-duboeuf-en-famille-collections-cinemas-et-spectacle-de-la-gare/ | Le Hameau Dubœuf en famille: collections, cinémas et spectacle de la Gare | voyages | Romanèche-Thorins, Saône-et-Loire, Bourgogne-Franche-Comté
-
-### Historique Radar lié
-
-- refresh | /articles/vie-pratique/carte-okay-savoie-2026-2027-comment-obtenir-et-utiliser-les-80-du-collegien/ | 2026-10-06T08:50:37.159Z
-- opportunity | /articles/evenements/noel-2026-a-chambery-en-famille-marche-village-ou-fabrique-de-noel/ | 2026-11-01T09:37:48.790Z
-- refresh | /articles/evenements/noel-2026-a-chambery-en-famille-marche-village-ou-fabrique-de-noel/ | 2026-11-17T01:29:09.873Z
-- refresh | /articles/evenements/noel-2026-a-chambery-en-famille-marche-village-ou-fabrique-de-noel/ | 2026-12-01T18:35:36.741Z
-- refresh | /articles/bons-plans/ski-a-aussois-en-famille-en-2026-2027-forfaits-et-budget/ | 2026-11-08T10:32:11.067Z
-- refresh | /articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/ | 2026-11-09T17:37:32.610Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T09:42:36.910Z",
+  "dataThrough": "2026-12-04",
+  "from": "2026-11-07",
+  "refresh": [
+    {
+      "url": "/articles/cuisine/kig-ha-farz-en-famille-recette-et-organisation-d-un-repas-breton/",
+      "title": "Kig ha farz en famille: recette et organisation d'un repas breton",
+      "category": "cuisine",
+      "publishedAt": "2026-11-22T13:57:17+01:00",
+      "location": {
+        "city": "",
+        "department": "Finistère",
+        "region": "Bretagne"
+      },
+      "ageDays": 14,
+      "rapidDrop": true,
+      "peakStart": "2026-11-26",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 67,
+      "recentImpressions": 11,
+      "score": 168,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 67 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "recette kig ha farz finistère nord",
+        "kick a farce",
+        "recette kig a farz finistere",
+        "recette kig ha farz finistère"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/bibliotheques-de-rouen-emprunter-gratuitement-outils-instruments-et-jeux/",
+      "title": "Bibliothèques de Rouen: quels jeux, instruments et outils emprunter?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-11T10:06:28+01:00",
+      "location": {
+        "city": "Rouen",
+        "department": "Seine-Maritime",
+        "region": "Normandie"
+      },
+      "ageDays": 25,
+      "rapidDrop": true,
+      "peakStart": "2026-11-13",
+      "peakEnd": "2026-11-15",
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 27,
+      "recentImpressions": 7,
+      "score": 60,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 27 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "ludobulle rouen",
+        "bibliothèque espace du palais rouen"
+      ]
+    },
+    {
+      "url": "/articles/voyages/la-vallee-des-saints-a-carnoet-visiter-les-geants-de-granit-en-famille/",
+      "title": "La Vallée des Saints à Carnoët: visiter les géants de granit en famille",
+      "category": "voyages",
+      "publishedAt": "2026-11-07T14:01:00+01:00",
+      "location": {
+        "city": "Carnoët",
+        "department": "Côtes-d'Armor",
+        "region": "Bretagne"
+      },
+      "ageDays": 29,
+      "rapidDrop": true,
+      "peakStart": "2026-11-12",
+      "peakEnd": "2026-11-14",
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 21,
+      "recentImpressions": 1,
+      "score": 60,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "combien de temps faut il pour visiter la vallée des saints",
+        "la vallée des saints tarifs"
+      ]
+    },
+    {
+      "url": "/articles/voyages/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver/",
+      "title": "Valmorel et Doucy sans ski avec des enfants: luge, snowtubing et séjour d'hiver",
+      "category": "voyages",
+      "publishedAt": "2026-11-15T01:00:35+01:00",
+      "location": {
+        "city": "Les Avanchers-Valmorel",
+        "department": "Savoie",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 21,
+      "rapidDrop": true,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 24,
+      "recentImpressions": 5,
+      "score": 57,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 24 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.333,
+      "focusQueries": [
+        "location luge doucy",
+        "snowtubing valmorel",
+        "en hiver",
+        "parent ou chef de famille organisant un séjour à la montagne pour un groupe aux besoins variés. compare les destinations selon la facilité de réservation, les activités pour enfants, la qualité du ski ou du vtt, les services sur place, la sécurité et le rapport entre variété d’offres et simplicité logistique. où emmener mes enfants à la montagne en hiver sans skier avec des activités ludiques et des parcs pour enfants"
+      ]
+    },
+    {
+      "url": "/articles/sorties/petit-cocotier-au-morne-rouge-decouvrir-la-vanille-en-famille/",
+      "title": "Petit Cocotier au Morne-Rouge: découvrir la vanille en famille",
+      "category": "sorties",
+      "publishedAt": "2026-11-26T14:11:04+01:00",
+      "location": {
+        "city": "Le Morne-Rouge",
+        "department": "Martinique",
+        "region": "Martinique"
+      },
+      "ageDays": 10,
+      "rapidDrop": true,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-01",
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 23,
+      "recentImpressions": 6,
+      "score": 51,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "petit cocotier"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/",
+      "title": "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?",
+      "category": "evenements",
+      "publishedAt": "2026-11-21T05:58:01+01:00",
+      "location": {
+        "city": "",
+        "department": "Lozère",
+        "region": "Occitanie"
+      },
+      "ageDays": 15,
+      "rapidDrop": true,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-12-02",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival Contes et Rencontres 2027",
+        "spectacles famille Lozère",
+        "conte Lozère février 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/musee-maurice-denis-en-famille-decouvrir-les-nabis-a-saint-germain-en-laye/",
+      "title": "Musée Maurice Denis en famille: découvrir les Nabis à Saint-Germain-en-Laye",
+      "category": "evenements",
+      "publishedAt": "2026-11-17T20:57:01+01:00",
+      "location": {
+        "city": "Saint-Germain-en-Laye",
+        "department": "Yvelines",
+        "region": "Île-de-France"
+      },
+      "ageDays": 19,
+      "rapidDrop": false,
+      "peakStart": "2026-11-20",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-11-28",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 209,
+      "recentImpressions": 139,
+      "score": 70,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "musée Maurice Denis en famille",
+        "exposition Maurice Denis collectionneur",
+        "Saint-Germain-en-Laye enfants"
+      ]
+    },
+    {
+      "url": "/articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/",
+      "title": "Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël",
+      "category": "evenements",
+      "publishedAt": "2026-10-30T12:36:12.248Z",
+      "location": {
+        "city": "Angers",
+        "department": "Maine-et-Loire",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 37,
+      "rapidDrop": false,
+      "peakStart": "2026-11-10",
+      "peakEnd": "2026-11-16",
+      "recentStart": "2026-11-28",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 183,
+      "recentImpressions": 151,
+      "score": 67,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Soleils d'hiver Angers 2026",
+        "marché de Noël Angers en famille",
+        "village Santa Claus Angers",
+        "maison du Père Noël place Sainte-Croix"
+      ]
+    },
+    {
+      "url": "/articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/",
+      "title": "Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille",
+      "category": "sorties",
+      "publishedAt": "2026-09-27T14:41:35+02:00",
+      "location": {
+        "city": "Bordeaux",
+        "department": "Gironde",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 70,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-28",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 98,
+      "recentImpressions": 44,
+      "score": 54,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Planète Préhistorique Bordeaux enfants",
+        "Bassins des Lumières dinosaures"
+      ]
+    },
+    {
+      "url": "/articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/",
+      "title": "SnowWorld Amnéville en famille: luge, bouées ou ski ?",
+      "category": "activites",
+      "publishedAt": "2026-11-01T00:58:13+01:00",
+      "location": {
+        "city": "Amnéville",
+        "department": "Moselle",
+        "region": "Grand Est"
+      },
+      "ageDays": 35,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-28",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 72,
+      "recentImpressions": 85,
+      "score": 43.5,
+      "signal": "search_potential",
+      "basis": "Page visible avec 85 impressions, 0 clics et une position moyenne de 6.482 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "SnowWorld Amnéville en famille",
+        "luge Amnéville",
+        "tubing Amnéville",
+        "ski indoor Moselle"
+      ]
+    },
+    {
+      "url": "/articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/",
+      "title": "Visiter le Stade de France en famille: coulisses, musée et conseils pratiques",
+      "category": "activites",
+      "publishedAt": "2026-10-22T21:05:21+02:00",
+      "location": {
+        "city": "Saint-Denis",
+        "department": "Seine-Saint-Denis",
+        "region": "Île-de-France"
+      },
+      "ageDays": 45,
+      "rapidDrop": false,
+      "peakStart": "2026-11-21",
+      "peakEnd": "2026-11-27",
+      "recentStart": "2026-11-28",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 97,
+      "recentImpressions": 58,
+      "score": 39,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "visite Stade de France en famille",
+        "coulisses Stade de France enfants",
+        "visite guidée Stade de France Saint-Denis"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/",
+      "title": "Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T15:29:23.280Z",
+      "location": {
+        "city": "Avignon",
+        "department": "Vaucluse",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 39,
+      "rapidDrop": false,
+      "peakStart": "2026-11-08",
+      "peakEnd": "2026-11-14",
+      "recentStart": "2026-11-28",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 7,
+      "recentImpressions": 24,
+      "score": 37.4,
+      "signal": "search_potential",
+      "basis": "Page visible avec 24 impressions, 0 clics et une position moyenne de 7.625 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Avignon 2026",
+        "Noël Avignon place de l'Horloge",
+        "marché de Noël des commerçants Avignon horaires"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T11:32:05.183Z",
+      "location": {
+        "city": "Clermont-Ferrand",
+        "department": "Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 38,
+      "rapidDrop": false,
+      "peakStart": "2026-11-19",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-11-28",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 21,
+      "recentImpressions": 18,
+      "score": 36.8,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Clermont-Ferrand 2026",
+        "marché de Noël place de Jaude horaires",
+        "Noël Clermont-Ferrand enfants",
+        "animations marché de Noël Clermont-Ferrand 2026"
+      ]
+    },
+    {
+      "url": "/articles/evenements/odyssee-lumineuse-2026-2027-au-parc-floral-de-paris-billet-date-ou-open-en-famille/",
+      "title": "Odyssée Lumineuse 2026-2027 à Paris: billets, dates et visite en famille",
+      "category": "evenements",
+      "publishedAt": "2026-10-26T15:30:14.193Z",
+      "location": {
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-08",
+      "peakEnd": "2026-11-14",
+      "recentStart": "2026-11-28",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 20,
+      "recentImpressions": 17,
+      "score": 36.714,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Odyssée Lumineuse Paris 2026 2027",
+        "Parc Floral illuminations enfants",
+        "billets Odyssée Lumineuse daté Open",
+        "Odyssée Lumineuse jours fermeture"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/",
+      "title": "Marché de Noël d’Orléans 2026 en famille: horaires, lieux et manèges",
+      "category": "evenements",
+      "publishedAt": "2026-10-25T07:29:46.951Z",
+      "location": {
+        "city": "Orléans",
+        "department": "Loiret",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 42,
+      "rapidDrop": false,
+      "peakStart": "2026-11-21",
+      "peakEnd": "2026-11-27",
+      "recentStart": "2026-11-28",
+      "recentEnd": "2026-12-04",
+      "peakImpressions": 12,
+      "recentImpressions": 14,
+      "score": 36.4,
+      "signal": "search_potential",
+      "basis": "Page visible avec 14 impressions, 0 clics et une position moyenne de 8.071 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Orléans 2026",
+        "Noël Orléans enfants",
+        "manèges Orléans janvier 2027"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
+      "category": "evenements",
+      "recentImpressions": 868,
+      "recentClicks": 34,
+      "recentPosition": 6.645,
+      "retention": 2.087
+    },
+    {
+      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
+      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
+      "category": "evenements",
+      "recentImpressions": 1570,
+      "recentClicks": 23,
+      "recentPosition": 8.243,
+      "retention": 1.901
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 307,
+      "recentClicks": 14,
+      "recentPosition": 4.391,
+      "retention": 0.764
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 1715,
+      "recentClicks": 11,
+      "recentPosition": 8.261,
+      "retention": 1.031
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "recentImpressions": 424,
+      "recentClicks": 10,
+      "recentPosition": 7.802,
+      "retention": 0.988
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 457,
+      "recentClicks": 8,
+      "recentPosition": 7.037,
+      "retention": 0.87
+    },
+    {
+      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
+      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
+      "category": "evenements",
+      "recentImpressions": 264,
+      "recentClicks": 7,
+      "recentPosition": 6.072,
+      "retention": 0.923
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 144,
+      "recentClicks": 6,
+      "recentPosition": 6.549,
+      "retention": 1.333
+    },
+    {
+      "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
+      "category": "evenements",
+      "recentImpressions": 173,
+      "recentClicks": 5,
+      "recentPosition": 5.052,
+      "retention": 1.272
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 994,
+      "recentClicks": 4,
+      "recentPosition": 8.372,
+      "retention": 0.725
+    }
+  ],
+  "excluded": {
+    "expired": 216,
+    "cooling": 69
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const lastRefresh = history
+      .filter((item) => item.url === page && item.mode === "refresh")
+      .map((item) => item.publishedAt)
+      .sort()
+      .at(-1);
+    const cooling = Boolean(
+      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+    );
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || cooling
+        ? 0
+        : Math.max(rapidScore, weeklyDecline, clickPotentialScore) +
+          (reviewDue ? 35 : 0);
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
