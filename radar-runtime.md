@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,25 +59,18 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Valmorel et Doucy sans ski avec des enfants: luge, snowtubing et séjour d'hiver"
-subtitle: Deux ou trois jours en Savoie, avec des activités adaptées à l'âge des enfants et un budget sans surprise
-summary: "Piste de luge à Doucy, bouées sur neige à Valmorel, balades et cinéma: préparez un séjour familial sans skier, selon l'âge et la météo."
+subtitle: "Luge dès 3 ans, bouées dès 1,25 m: pass piétons, navette gratuite et budget familial pour l'hiver 2026-2027"
+summary: "À Valmorel et Doucy sans skier: comparez luge Gulli, snowtubing et espace gratuit selon l'âge, avec tarifs des remontées, navettes et budget familial."
 slug: valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver
 status: published
 publishedAt: 2026-11-15T01:00:35+01:00
 updatedAt: null
 category: voyages
-readingTime: 4
+readingTime: 6
 location:
   city: Les Avanchers-Valmorel
   department: Savoie
@@ -82,23 +85,29 @@ image:
   src: /images/articles/2026/11/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver.webp
   alt: La place du Morel et le front de neige de Valmorel en hiver, en Savoie
 sources:
-  - title: Valmorel - Piste de luge Gulli à Doucy
+  - title: "Valmorel: piste de luge Gulli à Doucy"
     url: https://www.valmorel.com/piste-de-luge-doucy-aventures/
-  - title: Valmorel - Espace luge de Doucy
+  - title: "Valmorel: espace luge de Doucy"
     url: https://www.valmorel.com/espace-luge-de-doucy/
-  - title: Valmorel Le Grand Domaine - Snowtubing hiver
+  - title: "Valmorel Le Grand Domaine: snowtubing hiver et tarifs"
     url: https://skipass.valmorel.com/fr/snowtubing-hiver
-  - title: Pays d'Albertville - Snowtubing
+  - title: "Pays d'Albertville: snowtubing"
     url: https://www.pays-albertville.com/fiches/snowtubing/
-  - title: Valmorel - Activités hors ski
+  - title: "Valmorel: activités hors ski"
     url: https://www.valmorel.com/les-activites-hors-ski/
+  - title: "Valmorel Le Grand Domaine: tarifs officiels des pass piétons 2026-2027"
+    url: https://skipass.valmorel.com/fr/tarifs-forfaits-valmorel
+  - title: "Office de tourisme de Valmorel: navettes et liaison Doucy-Valmorel"
+    url: https://www.valmorel.com/guide-et-infos-pratiques/navettes/
+  - title: "Office de tourisme de Valmorel: horaires du snowtubing"
+    url: https://www.valmorel.com/snowtubing/
 affiliate:
   enabled: true
   type: travel
   destination: Les Avanchers-Valmorel
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/voyages/(2026)/(11)/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver/index.md
   targetSha: 6b689dd52ad0769ed4cb648a88e07b888611f669
@@ -126,37 +135,81 @@ radar:
       - parent ou chef de famille organisant un séjour à la montagne pour un groupe aux besoins variés. compare les destinations selon la facilité de réservation, les activités pour enfants, la qualité du ski ou du vtt, les services sur place, la sécurité et le rapport entre variété d’offres et simplicité logistique. où emmener mes enfants à la montagne en hiver sans skier avec des activités ludiques et des parcs pour enfants
 ---
 
-## Mission retenue
-Actualiser utilement le guide Valmorel–Doucy sans ski pour l'hiver 2026-2027, en complétant les choix pratiques et le budget des familles. Il ne s'agit pas de rafraîchir la date pour elle-même.
+<!-- article-image-credit -->
+*Photo: [Florian Pépellin](https://commons.wikimedia.org/wiki/File:Place_du_Morel_et_front_de_neige_Valmorel_en_hiver_(f%C3%A9vrier_2026).JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Les premiers candidats à forte chute d'impressions (kig ha farz, bibliothèques de Rouen) viennent d'être améliorés, et le guide de la Vallée des Saints répond déjà aux recherches sur la durée, les tarifs et le stationnement depuis son refresh du 21 novembre. Le signal GSC de Valmorel (24 puis 5 impressions sur trois jours) reste `uncertain`: aucune perte de classement démontrée. Une lacune indépendante, vérifiée sur les sites de l'office de tourisme et du domaine skiable, subsiste: prix des pass piétons et liaison gratuite entre Doucy et Valmorel, décisifs pour choisir une sortie sans ski et sans voiture.
+Passer quelques jours à la neige sans skier, c'est possible à **Valmorel et Doucy**, en Savoie. Mais le choix entre une petite piste de luge, une descente de 2,4 km et le snowtubing change beaucoup selon la **taille des enfants** et le **prix des remontées mécaniques**. Pour l'hiver 2026-2027, voici comment choisir une activité, calculer le coût réel et rejoindre les deux stations sans voiture.
 
-## Décision du lecteur
-Savoir quelle activité est accessible à chaque enfant, si la famille a besoin d'une remontée mécanique payante, quel budget prévoir et comment organiser les déplacements entre Doucy et Valmorel sans véhicule.
+## Quelle glisse choisir avec les enfants?
 
-## Faits à traiter
-- Préserver les données utiles déjà publiées: piste Gulli de 2,4 km (dès 3 ans avec adulte; seul si plus de 10 ans et plus de 1,25 m), location obligatoire d'une luge homologuée, casque obligatoire, espace luge gratuit à Doucy; snowtubing dès 1,25 m, gants obligatoires, 16,80 € par personne ou 14,80 € dès trois forfaits, pack piéton + 30 minutes à 27,50 €; météo, hébergements, itinéraire familial, photographies et crédits.
-- Ajouter les **pass piétons 2026-2027**, qui donnent notamment accès à Combelouvière et Planchamp: journée adulte 18,90 €, enfant de 5 à 12 ans 15,30 €; forfait piéton Tribu-famille à partir de trois pass achetés ensemble: 16,80 € adulte et 13,80 € enfant. Distinguer ces tarifs d'un aller-retour éventuel et du pack snowtubing; vérifier les modalités pour les moins de 5 ans et l'accès effectif à la piste avant d'affirmer un budget total.
-- Expliquer **la Ligne des Cimes**, navette gratuite entre Doucy et Valmorel, annoncée du 19 décembre 2026 au 10 avril 2027 avec quatre allers-retours quotidiens. Avertir que les horaires détaillés sont à confirmer pour le jour de visite, notamment le retour du soir. Distinguer cette liaison du Vallée'BUS payant et des navettes depuis Moûtiers.
-- Corriger la fin de saison du snowtubing: le site de l'exploitant consulté actuellement annonce le **10 avril 2027**, et non le 31 mars figurant dans l'article; ouverture le 19 décembre, du mercredi au dimanche sous réserve de météo. Le site de l'office de tourisme affiche le 18 décembre: citer cette divergence et privilégier l'exploitant pour la réservation.
-- Comparer sur un exemple familial simple les choix réellement faisables: espace luge gratuit, Gulli (remontée + location et casque), snowtubing (forfait adapté avec montée). Ne pas inventer le prix de location d'une luge ni prétendre que le pass journée est toujours l'option la moins chère.
+**Pour les tout-petits:** l'[espace luge de Doucy](https://www.valmorel.com/espace-luge-de-doucy/), au cœur de la station, est **gratuit**. Il est annoncé éclairé jusqu'à 20 h, avec une ouverture du 18 décembre 2026 au 10 avril 2027, selon l'enneigement. Une bonne première expérience sous la surveillance d'un adulte, sans télécabine à payer pour cette piste.
 
-## Sources de départ
-- Exploitant des remontées, tarifs publics hiver 2026-2027: https://skipass.valmorel.com/fr/tarifs-forfaits-valmorel
-- Exploitant, snowtubing et pack piéton: https://skipass.valmorel.com/fr/snowtubing-hiver
-- Office de tourisme, liaison Doucy–Valmorel et autres navettes: https://www.valmorel.com/guide-et-infos-pratiques/navettes/
-- Office de tourisme, piste Gulli: https://www.valmorel.com/piste-de-luge-doucy-aventures/
-- Office de tourisme, espace luge gratuit: https://www.valmorel.com/espace-luge-de-doucy/
-- Office de tourisme, fiche snowtubing: https://www.valmorel.com/snowtubing/
+**À partir de 3 ans avec un adulte:** la piste **Gulli (Doucy Aventures)** descend sur **2,4 km** depuis le sommet de la télécabine de Combelouvière. Certaines parties sont douces, d'autres plus rapides. Un enfant peut descendre accompagné dès 3 ans; pour partir seul, il doit avoir **plus de 10 ans et mesurer plus de 1,25 m**. La luge accueille **deux personnes maximum**.
 
-## Affiliation
-Conserver les liens déjà présents vers les locations familiales sur Abritel (https://www.abritel.fr/d/famille/31679/valmorel) et les hébergements Booking.com (https://www.booking.com/accommodation/city/fr/valmorel.fr.html), sans prix inventés ni promesse de disponibilité. Aucune offre de billetterie affiliée correspondant à Gulli/snowtubing n'a été vérifiée; employer l'exploitant officiel pour réserver ces prestations.
+**À partir de 1,25 m:** le **snowtubing de Valmorel** permet de glisser en bouée sur deux pistes au sommet de la télécabine de Planchamp, vers 1 900 m d'altitude. Chacun utilise sa propre bouée, même si plusieurs peuvent être reliées; un tapis roulant permet de remonter entre les descentes. Un enfant plus petit ne peut pas participer, quel que soit son âge.
 
-## Continuations internes
-- Vérifier les prix au moment de la rédaction et ne pas additionner deux fois la montée de Planchamp lorsque le pack inclut déjà la télécabine.
-- Ne pas présenter la navette comme un service à fréquence élevée: quatre allers-retours par jour imposent de préparer les trajets et le retour.
-- Conserver les parties existantes sur la sécurité et le séjour; ajouter seulement les éléments qui améliorent la décision, sans refaire un guide général de la montagne.
+La différence essentielle: la petite piste de Doucy est gratuite, tandis que **Gulli nécessite une remontée et du matériel**; le snowtubing nécessite un billet d'activité et, si vous arrivez à pied depuis la station, une montée à Planchamp.
+
+## Piste Gulli à Doucy: équipement et coût réel
+
+<!-- article-image-body:01 -->
+
+![Vue hivernale du sommet du Cheval Noir depuis le télésiège de Combelouvière, sans montrer la piste de luge](/images/articles/2026/11/valmorel-et-doucy-sans-ski-avec-des-enfants-luge-snowtubing-et-sejour-d-hiver-body-01.webp)
+
+*Photo: [Rémih](https://commons.wikimedia.org/wiki/File:Cheval_Noir_summit_@_T%C3%A9l%C3%A9si%C3%A8ge_de_Combelouvi%C3%A8re.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+La [piste Gulli](https://www.valmorel.com/piste-de-luge-doucy-aventures/) est annoncée **du 18 décembre 2026 au 10 avril 2027**, sous réserve d'enneigement. Son accès est gratuit, mais **le casque est obligatoire** et il faut **louer une luge homologuée auprès des commerçants**. Prévoyez également un **pass piéton ou forfait de ski** pour emprunter Combelouvière. Vérifiez avec le loueur et les remontées les conditions d'accès, les équipements proposés et le nombre de montées permis, plutôt que de supposer que le tarif de la piste couvre tout.
+
+La règle générale du domaine interdit de circuler en luge sur les autres pistes et cheminements: utilisez uniquement les espaces autorisés, dont la piste Gulli avec son matériel homologué.
+
+## Combien coûte le pass piéton en 2026-2027?
+
+Le [tarif officiel des pass piétons-raquettes](https://skipass.valmorel.com/fr/tarifs-forfaits-valmorel) permet de prendre notamment **Combelouvière à Doucy** et **Planchamp à Valmorel**, sans acheter de forfait de ski complet.
+
+- **Journée individuelle:** **18,90 €** pour les 13-74 ans et **15,30 €** pour les enfants de 5 à 12 ans.
+- **Journée Tribu-famille:** **16,80 €** pour les 13-74 ans et **13,80 €** pour les 5-12 ans, à condition d'acheter **au moins trois pass piétons journée ensemble**, en une seule transaction.
+- **Pass illimité six jours:** **56,10 €** pour les 13-74 ans et **45,90 €** pour les 5-12 ans, une option à examiner si vous utilisez plusieurs fois les remontées.
+
+**Exemple pour deux adultes et deux enfants de 8 et 11 ans:** les quatre pass piétons à la journée reviennent à **61,20 € en tarif Tribu-famille**, contre **68,40 € en tarif individuel**. Pour une descente sur Gulli, il faut **ajouter la location de luge homologuée et les casques** si vous n'en disposez pas. Ces frais de matériel ne sont pas chiffrés par l'exploitant: demandez le prix au loueur avant de partir.
+
+Pour une montée ponctuelle, demandez s'il existe une formule plus adaptée qu'un pass illimité journée. Le site annonce également des forfaits gratuits pour les **moins de 5 ans**, délivrés en caisse sur justificatif: confirmez leur application aux remontées piétonnes avant de calculer le budget avec un tout-petit. Les tarifs publics sont indiqués hors éventuelle **caution de 3 € par carte rechargeable**.
+
+## Snowtubing à Valmorel: ne pas payer deux fois la télécabine
+
+La [billetterie officielle du snowtubing](https://skipass.valmorel.com/fr/snowtubing-hiver) affiche **16,80 € pour 30 minutes**, ou **14,80 € par personne** si au moins trois forfaits de snowtubing sont achetés ensemble. Ces billets seuls ne doivent pas être confondus avec l'accès à la télécabine.
+
+Pour une famille **sans autre forfait de remontées**, le **pack à 27,50 € par personne** comprend **une montée piétonne par Planchamp et 30 minutes de snowtubing**. Ne rajoutez pas un pass journée au prix de ce pack pour la même montée. Exemple: **trois personnes mesurant chacune au moins 1,25 m paient 82,50 €** avec ce pack, sous réserve de disponibilité et du prix confirmé en caisse. Les affichages promotionnels de la page ne correspondent pas toujours au tableau tarifaire: contrôlez l'offre effectivement vendue.
+
+**Sécurité:** gants obligatoires, casque vivement recommandé, activité interdite aux femmes enceintes. L'exploitant annonce une ouverture **du 19 décembre 2026 au 10 avril 2027**, **du mercredi au dimanche, de 11 h à 16 h**, avec possibilité de fermeture météo sans préavis. L'[office de tourisme](https://www.valmorel.com/snowtubing/) donne un début au **18 décembre**: pour réserver, fiez-vous à la confirmation de l'exploitant et à l'état d'ouverture du jour, pas à une date générale du domaine.
+
+## Doucy et Valmorel sans voiture: la navette gratuite
+
+La **Ligne des Cimes** relie **Doucy et Valmorel gratuitement** du **19 décembre 2026 au 10 avril 2027**, selon l'[office de tourisme](https://www.valmorel.com/guide-et-infos-pratiques/navettes/). Elle propose **quatre allers-retours par jour**: pratique pour changer de secteur, mais insuffisant pour improviser tous ses déplacements. Vérifiez l'arrêt, l'heure de départ et surtout le **dernier retour**, avant de prévoir un snowtubing à Valmorel depuis un hébergement à Doucy.
+
+Attention à ne pas confondre cette ligne avec le **Vallée'BUS**, qui dessert notamment La Léchère, Aigueblanche et Valmorel et reste **payant** (2 € le trajet, ou 1 € en ligne, selon les tarifs annoncés pour 2026-2027). Depuis les gares SNCF et routière de **Moûtiers**, les transferts vers Doucy ou Valmorel sont également payants; leurs horaires d'hiver doivent être vérifiés avant de réserver une correspondance.
+
+## Quand les enfants ne peuvent pas faire le snowtubing
+
+Pour un enfant de moins de 1,25 m, gardez l'espace luge du village ou une promenade comme activité principale; inutile de financer une montée jusqu'à une installation qu'il ne peut pas utiliser. L'[office de tourisme](https://www.valmorel.com/les-activites-hors-ski/) présente aussi des sorties en raquettes accompagnées et le **cinéma Le Studio**.
+
+Avant des raquettes avec des enfants, demandez au professionnel l'âge minimum, la distance et la difficulté. Avec un bébé ou une poussette, le froid, les pentes et la glace peuvent limiter les déplacements. Par vent fort, mauvais temps ou remontées fermées, le cinéma constitue une solution de repli, sous réserve des séances proposées.
+
+## Deux ou trois jours en famille: un programme souple
+
+**Premier jour:** installez-vous, repérez les commerces de location, les arrêts de navette et une petite piste de luge gratuite. Vous pourrez juger du froid et de la fatigue des enfants avant une grande descente.
+
+**Deuxième jour:** choisissez **Gulli à Doucy** pour une famille équipée et éligible aux conditions d'âge, ou **Planchamp et le snowtubing** lorsque tous les participants remplissent la condition de taille. Ne prévoyez pas les deux grandes activités le même jour sans vérifier les temps de déplacement, la météo et la disponibilité.
+
+**Troisième jour, si vous restez:** balade ou raquettes adaptées aux enfants, avec une activité intérieure en secours. Aucun forfait de ski sur plusieurs jours n'est nécessaire pour ce séjour sans ski.
+
+## Où dormir pour faciliter les sorties?
+
+Pour plusieurs nuits, comparez les [locations familiales à Valmorel sur Abritel](https://www.abritel.fr/d/famille/31679/valmorel) et les [hébergements de Valmorel sur Booking.com](https://www.booking.com/accommodation/city/fr/valmorel.fr.html). Dormir près du **départ de Planchamp** simplifie une journée snowtubing; un logement à **Doucy** est plus pratique pour la piste Gulli et les petits espaces luge. Si vous êtes sans voiture et souhaitez découvrir les deux secteurs, choisissez surtout selon les arrêts et horaires réels de la Ligne des Cimes.
+
+Comparez le coût du logement, le nombre de personnes acceptées, l'équipement pour préparer les repas et les accès à pied en hiver. Ajoutez au budget les billets nécessaires, les locations de matériel et les transports éventuels, plutôt que de réserver sur le seul critère du prix de la nuit.
 
 ## Article source exact à préserver et améliorer
 
