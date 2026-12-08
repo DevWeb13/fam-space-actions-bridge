@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261208-1858-titre-de-travail-dinosaures-de-provence-a-marseille-sur-les-traces-des",
+  "lastProcessedCommit": "7304286032bd2afeec7d7326794ef8a712ed610f"
 }
