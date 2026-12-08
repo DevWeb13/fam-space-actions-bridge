@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,101 +14,122 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Haute-Garonne
 - Région: Occitanie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail:** « Muséum de Toulouse en famille: explorer les minéraux et le monde vivant ».
-
-**Angle:** une vraie sortie de découverte scientifique à Toulouse, en Haute-Garonne, qui combine l'exposition temporaire « Minéraux, bien plus que des cailloux » et les collections permanentes du Muséum. Expliquer aux familles ce que les enfants vont observer, comment organiser une visite sans courir et quelles conditions d'accès changent réellement le budget.
-
-**Contexte:** situé au 35 allées Jules-Guesde, près du Jardin des Plantes, le Muséum de Toulouse est un musée d'histoire naturelle. Son exposition « Minéraux, bien plus que des cailloux » présente les cristaux, roches, usages des minerais et enjeux liés à leur exploitation; elle est annoncée **du 2 octobre 2026 au 4 juillet 2027** sur la page dédiée de l'organisateur et par l'office de tourisme. Ne pas reprendre « 5 juillet », date figurant sur une autre page générale du site.
-
-## Besoin du lecteur
-
-Comprendre la différence entre le parcours permanent et l'exposition temporaire, identifier ce qu'une famille peut apprendre et observer, adapter la durée de visite à l'âge des enfants, préparer le trajet et éviter les mauvaises surprises sur les horaires et les billets. Comparer utilement trois cas distincts: visite seule, sortie lors d'un premier dimanche du mois, ou séjour toulousain comprenant plusieurs musées où un pass peut être pertinent.
-
-## Valeur éditoriale
-
-- **Fil conducteur pour les enfants:** partir de minéraux reconnaissables (quartz, malachite, émeraude), découvrir leurs formes et couleurs, puis leurs usages dans les objets du quotidien, de la Préhistoire aux batteries et téléphones. Relier ensuite cette découverte aux collections permanentes consacrées aux sciences naturelles, sans annoncer comme garanties des manipulations ou ateliers non confirmés.
-- **Un programme réaliste:** exposition Minéraux estimée à **environ une heure** par l'organisateur; durée indicative **d'environ deux heures** pour la visite plus large du Muséum. Bien distinguer les deux. Exposition annoncée accessible PMR. Les visites guidées sont à dates particulières et ne sont pas incluses automatiquement dans une visite libre.
-- **Informations pratiques:** centre-ville, 35 allées Jules-Guesde, 31000 Toulouse, métro B Palais de Justice; ouvert du mardi au dimanche de 10h à 18h, fermé le lundi, le 25 décembre et le 1er janvier; fermeture anticipée à 16h les 24 et 31 décembre. Les fermetures particulières du 26 décembre 2026 au 2 janvier 2027 concernent **les espaces de bibliothèque/médiathèque indiqués sur la page officielle**, pas nécessairement les salles d'exposition: ne pas présenter le Muséum entier comme fermé pendant cette période.
-- **Budget de référence pendant l'exposition:** billet plein **12 €**, réduit **8 €** pour les publics éligibles, gratuit pour les moins de 6 ans (sur justificatifs si requis); les 6-17 ans sont au tarif réduit. Le premier dimanche du mois, **collections permanentes gratuites** avec retrait du billet sur place, mais **exposition temporaire seulement au tarif réduit**, non gratuite. Le Pass Tourisme et le Pass Explorateurs figurent parmi les dispositifs de gratuité. Ne pas laisser entendre qu'un pass est forcément moins cher qu'un billet simple.
-- **Plus-value Fam Space:** proposer un petit fil d'observation entre cristaux, objets quotidiens et collections du vivant, en gardant la visite agréable pour de jeunes enfants. Indiquer clairement les choix de billet selon le parcours, et une option familiale pour prolonger la sortie dans Toulouse sans créer artificiellement une seconde excursion.
-- **Sujets comparés:** Quai des Savoirs, programmation immersive XYZT de fin 2026 mais fermeture annoncée du 4 janvier au 1er février 2027; sujet moins pérenne. Musée Saint-Raymond, intéressant pour les familles, mais l'angle archéologique se prête moins au lien sciences naturelles/minéraux de cette exposition actuellement ouverte. Aeroscopia et Cité de l'espace écartés car déjà traités récemment dans les articles fournis; ne pas reprendre non plus les comparatifs de passes déjà publiés comme sujet central.
-
-## Affiliation
-
-**Action principale: visite du Muséum.** Recherches ciblées sur GetYourGuide, Tiqets et Klook: aucun **billet individuel** de l'exposition confirmé chez ces partenaires; il existe toutefois une **offre pertinente de pass multi-sites**:
-- **Tiqets, Toulouse City Pass:** https://www.tiqets.com/fr/activites-attractions-toulouse-c66619/billets-pour-toulouse-city-pass-p1006751/ . Offre commercialisée en français, **valable 72 h après activation**, indiquant l'accès au Muséum de Toulouse parmi les établissements compris, ainsi qu'un carnet de **10 trajets de transports publics** et d'autres visites. L'office de tourisme confirme que l'exposition Minéraux est gratuite avec le Pass Tourisme. **Ne pas présenter ce pass comme nécessaire pour visiter le seul Muséum ni promettre des transports illimités.** Il ne devient pertinent que si la famille prévoit plusieurs visites sur plusieurs jours. Vérifier la disponibilité et les conditions du pass à la rédaction.
-- **Pas de lien de billetterie officielle concurrente à promouvoir pour l'achat du même pass** lorsqu'une offre Tiqets adaptée est proposée; les sites institutionnels restent les sources factuelles. Pour la famille achetant seulement l'entrée du Muséum, le billet direct reste la solution appropriée; la phase suivante décidera de sa place éditoriale conformément aux règles partenaires.
-
-**Besoin secondaire naturel pour un séjour en famille à Toulouse:**
-- **Booking.com, T3 Centre ville avec Terrasse + Parking:** https://www.booking.com/hotel/fr/t3-centre-ville-avec-terrasse-parking.fr.html . Appartement réservable, annoncé jusqu'à **4 personnes**, avec **deux chambres**, cuisine équipée, terrasse et parking privé gratuit. Dans le centre de Toulouse, mais ne pas le décrire comme « au pied du Muséum ». Vérifier dates, conditions et tarifs avant toute promesse.
-- **Option de repli plus large, Booking.com, appartements à Toulouse:** https://www.booking.com/apartments/city/fr/toulouse.fr.html . À utiliser plutôt que le logement précis si celui-ci ne convient pas à la composition familiale.
-
-Ces URL sont des pages partenaires publiques propres, sans identifiant d'affiliation vérifié. L'attribution d'une commission nécessite le mécanisme de suivi de Fam Space; ne pas prétendre qu'un lien brut garantit une rémunération. Deux offres au maximum à intégrer naturellement: le City Pass si multi-visites, et l'hébergement si séjour.
-
-## Sources de départ
-
-- **Muséum de Toulouse, exposition Minéraux, descriptif, dates, durée, adresse et accessibilité:** https://museum.toulouse-metropole.fr/mineraux/
-- **Muséum de Toulouse, horaires, tarifs, réductions, gratuités et fermetures des différents espaces:** https://museum.toulouse-metropole.fr/horaires-tarifs-acces/
-- **Muséum de Toulouse, informations pratiques de la visite et estimation de durée globale:** https://museum.toulouse-metropole.fr/infos-pratiques/
-- **Office de tourisme de Toulouse, exposition Minéraux, accès et gratuité avec Pass Tourisme:** https://www.toulouse-tourisme.com/agenda/mineraux-bien-plus-que-des-cailloux/
-- **Quai des Savoirs, informations pratiques et fermeture programmée, pour l'arbitrage du sujet:** https://quaidessavoirs.toulouse-metropole.fr/infos-pratiques/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Muséum de Toulouse en famille: des cristaux aux squelettes"
+subtitle: "Une sortie scientifique pour découvrir les minéraux et la diversité du vivant"
+summary: "Explorez les cristaux, les fossiles et les animaux au Muséum de Toulouse. Préparez votre visite en famille avec les horaires, tarifs et bons plans."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Muséum de Toulouse"
+  - "exposition minéraux Toulouse"
+  - "sortie famille Haute-Garonne"
+  - "musée histoire naturelle Toulouse"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Toulouse"
+  department: "Haute-Garonne"
+  region: "Occitanie"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Muséum de Toulouse: exposition Minéraux"
+    url: "https://museum.toulouse-metropole.fr/mineraux/"
+  - title: "Muséum de Toulouse: parcours permanent"
+    url: "https://museum.toulouse-metropole.fr/nos-expositions/exposition-permanente/"
+  - title: "Muséum de Toulouse: horaires, tarifs et accès"
+    url: "https://museum.toulouse-metropole.fr/horaires-tarifs-acces/"
+  - title: "Muséum de Toulouse: informations pratiques"
+    url: "https://museum.toulouse-metropole.fr/infos-pratiques/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À côté du Jardin des Plantes, le Muséum d'histoire naturelle de Toulouse permet de passer des profondeurs de la Terre à l'histoire des animaux. Jusqu'au 4 juillet 2027, une exposition consacrée aux minéraux enrichit cette sortie familiale. Mais les collections permanentes, avec leurs fossiles et leurs impressionnants squelettes, méritent aussi le détour.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Des pierres précieuses aux objets du quotidien
+
+Dans l'[exposition Minéraux](https://museum.toulouse-metropole.fr/mineraux/), les enfants peuvent comparer les couleurs du quartz, de la malachite ou de l'azurite. Les formes géométriques des cristaux offrent un bon point de départ pour observer les spécimens avant de lire les explications.
+
+Le parcours montre ensuite comment les sociétés humaines ont utilisé les ressources minérales, depuis les outils préhistoriques jusqu'aux composants de nos appareils électroniques. Avec les plus grands, cherchez ce qui relie une pierre brute à un téléphone ou à une batterie: l'exposition aborde aussi les conséquences environnementales de l'extraction.
+
+Comptez environ une heure pour cette exposition temporaire. Elle est accessible aux personnes à mobilité réduite.
+
+## Observer les animaux autrement
+
+Dans le [parcours permanent](https://museum.toulouse-metropole.fr/nos-expositions/exposition-permanente/), le mur des squelettes permet de comparer les anatomies d'animaux qui nagent, volent ou courent. Invitez les enfants à reconnaître un animal à la forme de ses os plutôt qu'à son pelage ou à ses couleurs.
+
+Les fossiles permettent de remonter vers des époques où les espèces et les paysages étaient différents des nôtres. L'espace consacré à la biodiversité offre une autre perspective, notamment sur les organismes du sol et les relations entre les êtres vivants.
+
+Avec de jeunes enfants, choisissez quelques espaces plutôt que de vouloir parcourir toutes les salles. Les plus grands pourront suivre le lien entre l'évolution de la planète et celle des espèces.
+
+## Organiser la visite sans se presser
+
+Le Muséum estime la durée habituelle d'une visite à deux heures. Si vous souhaitez approfondir les deux expositions, gardez davantage de temps disponible. Les [conseils pratiques du musée](https://museum.toulouse-metropole.fr/infos-pratiques/) signalent une affluence importante vers 15h pendant les week-ends et les vacances scolaires. Privilégiez le matin si possible.
+
+Le billet journalier permet de ressortir puis de revenir dans les salles le même jour. Vous pouvez donc prévoir une pause déjeuner entre deux parcours sans imposer une longue visite continue aux enfants.
+
+## Quel billet choisir en famille ?
+
+Pendant la période d'exposition temporaire, les [tarifs officiels](https://museum.toulouse-metropole.fr/horaires-tarifs-acces/) consultés le 8 décembre 2026 sont de 12 € au plein tarif et de 8 € au tarif réduit, notamment pour les 6-17 ans. L'entrée est gratuite avant 6 ans. Le billet comprend les collections permanentes et l'exposition temporaire.
+
+Le premier dimanche du mois, les collections permanentes sont accessibles gratuitement avec un billet retiré sur place. L'exposition temporaire reste payante, au tarif réduit. C'est une bonne occasion de découvrir le musée à petit budget, surtout si les enfants s'intéressent davantage aux animaux qu'aux minéraux.
+
+Pour un séjour comprenant plusieurs visites à Toulouse, les détenteurs du Pass Tourisme ou du Pass Explorateurs bénéficient également de la gratuité au Muséum. Comparez le coût du pass avec celui des entrées que vous comptez réellement utiliser.
+
+## Horaires et accès
+
+Le Muséum se trouve au 35 allées Jules-Guesde, 31000 Toulouse. Les stations Carmes et Palais-de-Justice sur la ligne B du métro permettent de rejoindre le musée.
+
+Les salles sont ouvertes de 10h à 18h, du mardi au dimanche. Elles ferment le 25 décembre, le 1er janvier et le 1er mai, ainsi que les 24 et 31 décembre à partir de 16h. La réservation en ligne est recommandée, particulièrement pendant les vacances scolaires.
+
+Après la visite, le Jardin des Plantes voisin permet de prolonger la sortie à l'extérieur si la météo s'y prête.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -137,4 +158,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
