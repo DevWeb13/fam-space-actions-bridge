@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,91 +14,126 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Lot-et-Garonne
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Titre de travail : « Au musée du Pruneau de Lafitte-sur-Lot, les enfants deviennent apprentis pruniculteurs ». Angle : découvrir en famille le métier de producteur de pruneaux à travers un parcours ludique sur une exploitation agricole du Lot-et-Garonne. Le musée associe histoire agricole, jeu de rôle pédagogique, film sur le travail saisonnier et dégustation. Il ne s'agit pas d'un atelier réel de récolte ou de séchage.
-
-## Besoin du lecteur
-
-Comprendre ce que les enfants peuvent faire pendant la visite, distinguer les activités permanentes des animations estivales, prévoir le budget et la durée, choisir une date d'ouverture et préparer quelques questions sur la transformation de la prune en pruneau.
-
-## Valeur éditoriale
-
-- Le parcours enfant invite à incarner un producteur du XIXe siècle : expliquer cette dimension ludique sans inventer d'épreuves ou de matériel. Relier les techniques anciennes au travail actuel présenté dans le film sur les quatre saisons, puis à la dégustation.
-- Visite individuelle avec audioguide, environ 90 minutes ; visite guidée à partir de 15 personnes selon l'exploitant. Tarifs individuels affichés : gratuit avant 6 ans, 3 € de 6 à 11 ans, 5 € dès 12 ans. Exemple deux adultes et deux enfants de 6 à 11 ans : 16 €. Ne pas promettre un tarif 2027 inchangé.
-- En décembre 2026, ouverture du mardi au samedi de 9h30 à 12h30 et de 14h à 18h ; dernière admission 1h30 avant fermeture, donc 11h et 16h30. Fermé le 25 décembre et tout janvier ; réouverture habituelle en février selon le calendrier de l'exploitant. Cette fermeture doit apparaître clairement dès l'introduction et dans les informations pratiques. Activité durable, encore accessible en décembre, pas un événement ponctuel. Vérifier les dates exceptionnelles avant déplacement.
-- Adresse Le Gabach, 1231 route de Granges, 47320 Lafitte-sur-Lot ; accès routier côté Granges-sur-Lot selon l'exploitant. Téléphone 05 53 84 00 69. Accessibilité poussette annoncée par le tourisme départemental. La guinguette est estivale, ne pas promettre de restauration en décembre.
-- Apporter une aide concrète aux parents : expliquer les différences entre prune fraîche et pruneau, proposer des questions d'observation sur le travail agricole et aider à choisir une visite selon l'âge, sans prétendre que les enfants manipulent les machines.
-- Aucun recoupement direct avec les cinq articles récents fournis. Le musée de la ferme de Souleilles à Frespech a également été étudié (ouverture hivernale, visite-dégustation, mais informations touristiques divergentes sur certaines conditions et angle enfant moins explicite). Mézin a été envisagé comme piste patrimoniale, mais la simple promenade dans le village offre moins de matière pour cette catégorie. Écarter les reprises du château de Bonaguil, du musée de Gajac et du parcours d'Agen.
-
-## Affiliation
-
-Recherche ciblée du musée du Pruneau sur GetYourGuide, Tiqets, Klook, KKday et WeGoTrip : aucune offre de billetterie identifiée dans les résultats. Même constat pour Souleilles sur les trois partenaires principaux. Ne pas inventer de réservation partenaire. Le site de l'exploitant présente les tarifs et la commande directe.
-
-Besoin secondaire naturel pour un séjour dans la vallée du Lot : Booking.com, hôtel Côte Garonne à Tonneins, proposant notamment une suite familiale pour quatre personnes : https://www.booking.com/hotel/fr/cote-garonne.fr.html . Alternative plus large : https://www.booking.com/city/fr/tonneins.fr.html . Pour le candidat Souleilles, un gîte à Frespech a également été identifié sur Booking.com (https://www.booking.com/hotel/fr/gite-de-fompesquiere.fr.html), à ne pas intégrer au sujet retenu. Les pages sont des offres publiques vérifiées, sans disponibilité confirmée pour des dates précises ni attribution de commission vérifiée. Utiliser le mécanisme affilié prévu par Fam Space. Ne retenir qu'un lien d'hébergement contextualisé, facultatif pour une visite de 90 minutes.
-
-## Sources de départ
-
-- Exploitant, contenu du parcours et modalités : https://www.musee-du-pruneau.com/musee/
-- Exploitant, horaires, fermeture annuelle, dernière admission et accès : https://www.musee-du-pruneau.com/infos-pratiques/
-- Exploitant, tarifs et saisonnalité de la guinguette : https://www.musee-du-pruneau.com/tarifs/
-- Tourisme Lot-et-Garonne, équipements et durée : https://www.tourisme-lotetgaronne.com/loisirs/ferme-et-musee-du-pruneau/
-- Val de Garonne Tourisme, calendrier daté de novembre-décembre 2026 : https://www.valdegaronne-tourisme.com/equipements/ferme-et-musee-du-pruneau/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Musée du Pruneau à Lafitte-sur-Lot: une visite ludique en famille"
+subtitle: "Dans la peau d'un producteur de pruneaux du XIXe siècle"
+summary: "Découvrez le métier de pruniculteur en famille dans le Lot-et-Garonne, entre parcours enfant, histoire agricole, film et dégustation."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "musée du Pruneau"
+  - "Lafitte-sur-Lot"
+  - "activité famille Lot-et-Garonne"
+  - "pruneau d'Agen"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Lafitte-sur-Lot"
+  department: "Lot-et-Garonne"
+  region: "Nouvelle-Aquitaine"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Musée du Pruneau: présentation du parcours"
+    url: "https://www.musee-du-pruneau.com/musee/"
+  - title: "Musée du Pruneau: horaires et accès"
+    url: "https://www.musee-du-pruneau.com/infos-pratiques/"
+  - title: "Ferme et Musée du Pruneau: tarifs"
+    url: "https://www.musee-du-pruneau.com/tarifs/"
+  - title: "Tourisme Lot-et-Garonne: Ferme et Musée du Pruneau"
+    url: "https://www.tourisme-lotetgaronne.com/loisirs/ferme-et-musee-du-pruneau/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Comment une prune récoltée dans un verger devient-elle un pruneau ? À Lafitte-sur-Lot, entre Tonneins et Villeneuve-sur-Lot, une exploitation agricole du Lot-et-Garonne consacre un musée à ce fruit emblématique. Les enfants y découvrent le métier de producteur à travers un parcours ludique, tandis que les parents remontent le fil de son histoire.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+La visite est possible en décembre, sauf le 25. Attention toutefois à la fermeture annuelle durant tout le mois de janvier.
+
+## Devenir pruniculteur le temps d'une visite
+
+Le [parcours du musée](https://www.musee-du-pruneau.com/musee/) propose aux jeunes visiteurs d'incarner un producteur du XIXe siècle. C'est une manière de découvrir l'agriculture d'autrefois en donnant un rôle aux enfants plutôt qu'en leur demandant simplement de suivre les adultes.
+
+Le parcours historique est suivi d'un film consacré au travail de l'exploitation au fil des saisons. Une dégustation clôt la découverte. Il s'agit bien d'une visite pédagogique, et non d'un atelier où les enfants récoltent ou font sécher eux-mêmes les fruits.
+
+## De la prune fraîche au pruneau
+
+Le séchage retire une grande partie de l'eau contenue dans le fruit. La prune se rétracte, sa peau se ride et ses sucres deviennent plus concentrés par rapport à son poids. Cette transformation permet notamment de conserver le fruit plus longtemps.
+
+Pour accompagner la découverte, proposez aux enfants de chercher les réponses à quelques questions pendant la visite:
+
+- À quelle saison récolte-t-on les prunes ?
+- Comment les producteurs faisaient-ils sécher les fruits autrefois ?
+- Quelles différences observe-t-on entre les techniques anciennes et modernes ?
+
+Au moment de la dégustation, ils pourront aussi décrire la texture du pruneau et la comparer à celle d'une prune fraîche qu'ils connaissent.
+
+## Quel âge et quel budget prévoir ?
+
+Le parcours enfant est proposé aux 6-11 ans. À cet âge, le jeu de rôle peut donner un fil conducteur à la découverte. Avec des enfants plus jeunes, privilégiez les éléments visuels et adaptez le rythme à leur attention. Les plus grands pourront davantage s'intéresser aux techniques agricoles et à leur évolution.
+
+La visite individuelle se fait avec un audioguide. Comptez environ une heure et demie. Le [tourisme départemental](https://www.tourisme-lotetgaronne.com/loisirs/ferme-et-musee-du-pruneau/) indique que le lieu est accessible en poussette.
+
+Les [tarifs affichés par la ferme](https://www.musee-du-pruneau.com/tarifs/), consultés en décembre 2026, sont les suivants:
+
+- Moins de 6 ans: gratuit.
+- De 6 à 11 ans: 3 €.
+- À partir de 12 ans: 5 €.
+
+Une famille de deux adultes et deux enfants de 6 à 11 ans paie ainsi 16 € pour la visite. La guinguette de la ferme fonctionne en juillet et août: ne comptez pas sur cette restauration pour une sortie hivernale.
+
+## Préparer sa visite à Lafitte-sur-Lot
+
+En décembre et de février à mars, le musée accueille les visiteurs du mardi au samedi, de 9h30 à 12h30 puis de 14h à 18h. La dernière admission se fait à 11h le matin et à 16h30 l'après-midi. D'avril à juin puis en septembre et octobre, le musée ouvre également le lundi. En juillet et août, il ouvre tous les jours de 9h à 19h.
+
+**Adresse:** Le Gabach, 1231 route de Granges, 47320 Lafitte-sur-Lot. L'accès routier se fait du côté de Granges-sur-Lot. Les familles voyageant en camping-car doivent notamment tenir compte des restrictions de gabarit et de poids du pont de Roussanes.
+
+**Contact:** 05 53 84 00 69. Consultez les [informations pratiques du musée](https://www.musee-du-pruneau.com/infos-pratiques/) avant de partir, notamment pour les horaires exceptionnels, les conditions d'accès et les éventuels changements de tarifs à la réouverture.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -127,4 +162,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
