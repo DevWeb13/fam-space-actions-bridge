@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -48,13 +58,6 @@ Pour une sortie, une activité, une visite, un événement, un voyage ou une des
 Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -94,7 +97,7 @@ sources:
     url: https://www.education.gouv.fr/agir-pour-la-sante-mentale-des-enfants-et-des-jeunes-450198
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(11)/parents-d-ados-dans-l-yonne-contacter-la-maison-des-adolescents/index.md
   targetSha: 544747f6dce25aab1dadf97814e3a3dcdae685c9
@@ -123,32 +126,53 @@ radar:
       - modalités de prise de rendez-vous
 ---
 
-## Mission retenue
-Compléter les moyens de contact officiels des deux sites de la Maison des adolescents de l’Yonne. Refresh factuel limité, sans réécriture du guide.
+Les échanges avec votre adolescent deviennent difficiles, l’école vous alerte ou son mal-être vous inquiète? Dans l’Yonne, la **Maison des adolescents accueille les jeunes de 11 à 21 ans et leurs familles**. Rattachée au Centre hospitalier spécialisé de l’Yonne, elle propose écoute, conseils, orientation et accompagnement à Auxerre et Sens.
 
-## Pourquoi cette mission
-L’article publié contient déjà les bonnes adresses, les numéros principaux, les horaires, le rôle des parents et les précautions en cas de crise. Mais la page de l’établissement gestionnaire publie aussi un deuxième téléphone pour Auxerre (09 60 15 82 58), ainsi qu’un courriel pour chaque site (mda.auxerre@chs-yonne.fr et mda.sens@chs-yonne.fr), absents de l’article. Ces alternatives rendent la prise de contact plus concrète quand le téléphone ne répond pas. Lacune vérifiée indépendamment du signal GSC « uncertain »: la baisse de visibilité n'a pas de cause démontrée.
+Les préoccupations scolaires, relationnelles, sociales ou de santé font partie de son [champ d’intervention](https://chs-yonne.fr/patients-et-proches/dispositifs-specifiques/maison-des-adolescents/). Vous pouvez prendre contact sans avoir à poser vous-même un diagnostic.
 
-## Décision du lecteur
-Identifier la bonne antenne et joindre l’équipe par un moyen adapté, sans confondre les coordonnées des deux villes ni supposer qu’une visite est possible sans rendez-vous.
+## Les parents ont aussi leur place
 
-## Faits à traiter
-- Auxerre: conserver 31 rue du Colonel Arnaud Beltrame, 89000 Auxerre, le 03 86 40 65 05 et les permanences actuelles; ajouter le numéro alternatif 09 60 15 82 58 et mda.auxerre@chs-yonne.fr.
-- Sens: conserver 1 rue Sainte Béate, 89100 Sens, le 03 86 83 78 98 et les horaires; ajouter mda.sens@chs-yonne.fr.
-- Conserver les informations utiles existantes: jeunes de 11 à 21 ans, accueil des familles, gratuité, contacts des points d’écoute via l’antenne de rattachement, démarche possible des parents, confidentialité à vérifier avec l’équipe, préparation du premier échange, 3114 et 15 en cas de crise. Ne pas présenter les horaires de permanence comme une promesse de rendez-vous immédiat.
-- Ne pas reprendre des coordonnées anciennes ou contradictoires figurant dans des annuaires tiers. Éviter les répétitions et n’ajouter aucune nouvelle section si un ajout bref à « Qui contacter dans l’Yonne ? » suffit.
+**L’accueil des parents et des proches fait partie des missions de la structure.** Vous pouvez donc la solliciter même si votre adolescent n’a pas demandé d’aide.
 
-## Sources de départ
-- CHS de l’Yonne, Maison des adolescents, site gestionnaire et coordonnées des deux antennes: https://chs-yonne.fr/patients-et-proches/dispositifs-specifiques/maison-des-adolescents/
-- CHS de l’Yonne, accueil MDA Auxerre: https://chs-yonne.fr/ou-consulter/moins-de-18-ans/pole-psychiatrie-infento-juvenile-auxerre/
-- CHS de l’Yonne, accueil MDA Sens: https://chs-yonne.fr/ou-consulter/moins-de-18-ans/sens/
+Au premier appel, expliquez brièvement ce qui vous inquiète. Si vous souhaitez venir sans lui, demandez: «Puis-je être reçu seul pour parler de mes difficultés et réfléchir à la manière de lui proposer de venir?»
 
-## Affiliation
-Aucune offre commerciale pertinente; ne pas ajouter d’hébergement, de billetterie ni de lien marchand.
+L’accueil dans les Maisons des adolescents est gratuit, comme le rappelle le [livret gouvernemental «Parlons santé mentale», page 7](https://www.info.gouv.fr/upload/media/mixed/0001/15/c4a9c6a6bde68ba340ebe6ba52527b2a2d28d4b0.pdf). Faites préciser par l’équipe les modalités locales, notamment la nécessité d’un rendez-vous.
 
-## Continuations internes
-- Préserver les liens institutionnels existants sur les aides aux adolescents et le 3114.
-- Laisser les coordonnées détaillées des points d’écoute dans la ressource de l’établissement; indiquer qu'il faut contacter l'antenne de rattachement.
+## Qui contacter dans l’Yonne?
+
+Le CHS publie les [coordonnées et horaires de permanence](https://chs-yonne.fr/patients-et-proches/dispositifs-specifiques/maison-des-adolescents/) suivants:
+
+- **Auxerre**: 31 rue du Colonel Arnaud Beltrame, 89000 Auxerre. Téléphone: **[03 86 40 65 05](tel:+33386406505)** ou **[09 60 15 82 58](tel:+33960158258)**. Courriel: [mda.auxerre@chs-yonne.fr](mailto:mda.auxerre@chs-yonne.fr). Du lundi au jeudi, de 13 h 30 à 17 h 30, et le vendredi, de 13 h 30 à 19 h.
+- **Sens**: 1 rue Sainte Béate, 89100 Sens. Téléphone: **[03 86 83 78 98](tel:+33386837898)**. Courriel: [mda.sens@chs-yonne.fr](mailto:mda.sens@chs-yonne.fr). Du lundi au vendredi, de 13 h 30 à 17 h 30.
+
+Des points d’écoute complètent ces deux sites dans le département. Pour organiser une rencontre, il faut contacter le site permanent dont ils dépendent. Indiquez votre commune lors de l’appel pour connaître le lieu et le créneau disponibles avant de vous déplacer.
+
+## Proposer la démarche à votre adolescent
+
+Choisissez si possible un moment où le conflit est retombé. Vous pouvez partir de votre propre difficulté: «Nos échanges sont devenus compliqués et je ne sais plus bien comment m’y prendre. Je voudrais demander conseil. Est-ce que tu accepterais qu’on regarde ensemble ce que propose la Maison des adolescents?»
+
+Présenter ainsi la démarche permet de vous y associer, sans faire du rendez-vous une sanction.
+
+Avant de lui expliquer comment l’entretien se passera, demandez à l’équipe s’il peut être reçu seul, comment les parents sont associés et quelles sont les règles de confidentialité et leurs limites. Vous pourrez lui transmettre des informations précises plutôt que lui promettre un déroulement encore incertain.
+
+## Préparer le premier échange
+
+Quelques notes peuvent vous aider à expliquer la situation:
+
+- deux ou trois exemples concrets, depuis quand les difficultés existent et ce qu’elles changent au quotidien;
+- ce que vous avez déjà essayé et ce qui a aidé, même ponctuellement;
+- les professionnels déjà sollicités, si c’est le cas;
+- la question à laquelle vous aimeriez trouver une première réponse.
+
+L’[Assurance Maladie présente les Maisons des adolescents](https://www.ameli.fr/assure/sante/themes/puberte/lieux-ecoute-accompagnement) comme des lieux d’entretien pouvant ensuite proposer une orientation vers un professionnel de santé selon les besoins. Un premier contact ne préjuge donc pas de la suite.
+
+Avant de terminer l’échange, faites préciser la prochaine étape: un autre entretien, un accueil de votre adolescent ou une orientation. Si un autre interlocuteur est conseillé, demandez ses coordonnées et qui doit prendre rendez-vous.
+
+## Si votre inquiétude concerne des idées suicidaires
+
+Vous pouvez appeler le **[3114](tel:3114)** pour vous-même ou pour un proche. Ce [numéro national de prévention du suicide](https://3114.fr/) est gratuit et accessible 24 heures sur 24, tous les jours. N’attendez pas un rendez-vous à la Maison des adolescents pour solliciter cette aide.
+
+**En cas de danger immédiat ou de risque vital, appelez le [15](tel:15)**, conformément aux [consignes institutionnelles pour les situations de crise](https://www.education.gouv.fr/agir-pour-la-sante-mentale-des-enfants-et-des-jeunes-450198).
 
 ## Article source exact à préserver et améliorer
 
