@@ -557,3 +557,4 @@ automation/image-20261207-8c481c72-carrouges-fecamp-finistere-2150|ee12b8815ae1c
 automation/image-20261207-8c481c72-carrouges-fecamp-finistere-2150|787aa81dbddcb3f2f428fd25a98167d610222f6d
 automation/image-20261208-c46aeb14-pruneau-isere-royan-1014|5f71a04e8e444fe2cd3617bb78efbcee087452b2
 automation/image-20261208-c46aeb14-pruneau-isere-royan-1014|bf81e07b7b30fc94457e565456d3600fba904730
+automation/image-20261208-d6051453-toulouse-romanite-1547|7ce5a57fd9dfdb22770d595368cb4a9498c05960
