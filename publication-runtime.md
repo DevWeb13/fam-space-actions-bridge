@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,89 +14,137 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Bouches-du-Rhône
 - Région: Provence-Alpes-Côte d’Azur
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Titre de travail: « Dinosaures de Provence à Marseille: sur les traces des fossiles en famille ». Exposition temporaire du Muséum d'histoire naturelle au Palais Longchamp, du 10 octobre 2026 au 20 juin 2027, conçue avec le Muséum d'Aix-en-Provence. Faire découvrir la Provence du Crétacé et le travail des paléontologues à partir des découvertes locales.
-
-## Besoin du lecteur
-
-Comprendre ce que les enfants pourront observer, distinguer fossiles et reconstitutions, préparer une visite adaptée à leur curiosité et connaître les conditions d'accès, les tarifs et les activités complémentaires.
-
-## Valeur éditoriale
-
-- Expliquer la Provence d'il y a 73 millions d'années, les œufs, dents, os et empreintes découverts dans la région, le Rhabdodon herbivore et les travaux historiques de Philippe Matheron. Proposer des questions d'observation aux enfants sans promettre de manipulation.
-- Exposition tout public, 6 € plein tarif, 3 € réduit, gratuite pour les moins de 18 ans et le premier dimanche du mois. Vérifier les justificatifs et modalités de réservation.
-- Palais Longchamp, aile droite, boulevard Philippon, Marseille 4e. Mardi à dimanche 9h-12h30 et 13h30-18h, billetterie fermée 30 minutes avant. Fermetures notamment le 25 décembre, 1er janvier et 1er mai. Vérifier les exceptions et rappeler que le vent violent peut empêcher l'accès au parc et au musée. Accueil 04 91 14 59 50.
-- Compléter par les dessins de dinosaures exposés gratuitement jusqu'au 11 avril 2027 dans le cadre du Défi Dino Dessins, et le parcours permanent gratuit Terre d'évolution. Ne pas présenter le défi comme un concours encore ouvert.
-- Les dates de la fiche municipale et de l'annonce du 13 octobre concordent; préférer ces dates aux anciennes dates contradictoires dans le descriptif MyProvence.
-- Autres candidats: Horizon de Khéops (réalité virtuelle dès 8 ans jusqu'au 7 mars 2027, 29,50 € selon l'office de tourisme), moins accessible aux jeunes enfants; exposition Marseille, porte du monde ? jusqu'au 23 mai 2027, mais fermeture exceptionnelle du musée d'Histoire signalée sur son site. Mucem, Carrières des Lumières et Préau des Accoules déjà traités récemment. Le sujet des dinosaures est inédit dans la liste et reste utile plus de six mois.
-
-## Affiliation
-
-Aucun billet individuel de cette exposition ni pass couvrant explicitement son supplément temporaire confirmé dans les recherches partenaires Tiqets, GetYourGuide et Klook. Ne pas assimiler une entrée aux collections permanentes à un billet pour cette exposition. Conserver la billetterie municipale utile. La recherche d'une offre pour Horizon de Khéops n'a pas donné de billet partenaire confirmé non plus.
-Pour les familles venant passer un week-end à Marseille, Booking.com propose L'éclat des 5 Avenues, appartement avec deux chambres, cuisine et équipements pour jeunes enfants près de Longchamp: https://www.booking.com/hotel/fr/eclat-des-5-avenues-marseille.fr.html . Alternative pour un séjour plus central: appartement Confort et Espace au calme du Palais Longchamp, deux chambres et cuisine, 41 rue Jean de Bernardy: https://www.booking.com/hotel/fr/espace-et-confort-au-coeur-de-la-ville.fr.html . Retenir une seule offre, vérifier capacité et disponibilité aux dates choisies; aucun prix ni commission garantis.
-
-## Sources de départ
-
-- Organisateur, dates, tarifs, accès et contenu: https://musees.marseille.fr/dinosaures-de-provence
-- Présentation municipale du 13 octobre 2026: https://musees.marseille.fr/sur-les-traces-des-dinosaures-de-provence-au-museum-dhistoire-naturelle
-- Dessins et dates: https://musees.marseille.fr/defi-dino-dessins?museum=museum-dhistoire-naturelle-de-marseille-mhnm
-- Programmation et parcours permanent: https://musees.marseille.fr/liste-des-expositions?museum=museum-dhistoire-naturelle-de-marseille-mhnm
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "Dinosaures de Provence à Marseille: les fossiles à découvrir en famille"
+subtitle: "Au Muséum du Palais Longchamp, une plongée dans la Provence d'il y a 73 millions d'années"
+summary: "Au Muséum de Marseille, découvrez en famille les dinosaures de Provence, leurs fossiles et le travail des paléontologues. Tarifs et visite."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Dinosaures de Provence Marseille"
+  - "exposition dinosaures Palais Longchamp"
+  - "Muséum histoire naturelle Marseille famille"
+  - "sortie dinosaures Bouches-du-Rhône"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Marseille"
+  department: "Bouches-du-Rhône"
+  region: "Provence-Alpes-Côte d’Azur"
+eventEndsAt: "2027-06-20"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ville de Marseille: Dinosaures de Provence, exposition et informations pratiques"
+    url: "https://musees.marseille.fr/dinosaures-de-provence"
+  - title: "Ville de Marseille: sur les traces des dinosaures de Provence"
+    url: "https://musees.marseille.fr/sur-les-traces-des-dinosaures-de-provence-au-museum-dhistoire-naturelle"
+  - title: "Ville de Marseille: Défi Dino Dessins"
+    url: "https://musees.marseille.fr/defi-dino-dessins?museum=museum-dhistoire-naturelle-de-marseille-mhnm"
+  - title: "Ville de Marseille: liste des expositions du Muséum"
+    url: "https://musees.marseille.fr/liste-des-expositions?museum=museum-dhistoire-naturelle-de-marseille-mhnm"
+  - title: "Ville de Marseille: animations flash Dinosaures de Provence"
+    url: "https://musees.marseille.fr/animations-flash-dinosaures-de-provence-mhnm"
+  - title: "Ville de Marseille: tarifs du Muséum"
+    url: "https://musees.marseille.fr/tarifs?museum=museum-dhistoire-naturelle-de-marseille-mhnm"
+  - title: "Ville de Marseille: accès et horaires du Muséum"
+    url: "https://musees.marseille.fr/visite?museum=museum-dhistoire-naturelle-de-marseille-mhnm"
+  - title: "Ville de Marseille: accueil des familles dans les musées"
+    url: "https://musees.marseille.fr/familles?museum=museum-dhistoire-naturelle-de-marseille-mhnm"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Des dinosaures ont vécu en Provence, bien avant l'existence de Marseille et de ses paysages actuels. Leurs traces se découvrent aujourd'hui au **Muséum d'histoire naturelle**, dans l'aile droite du Palais Longchamp. Jusqu'au **20 juin 2027**, l'exposition « Dinosaures de Provence » emmène les familles 73 millions d'années en arrière, à la rencontre des fossiles découverts dans la région et des scientifiques qui les étudient.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Conçue avec le Muséum d'Aix-en-Provence, cette sortie ne se limite pas à regarder des images de dinosaures: elle raconte ce que les chercheurs savent réellement de ces animaux et comment ils l'ont appris.
+
+## Des œufs, des dents et des empreintes trouvés en Provence
+
+La région d'Aix-en-Provence est réputée pour ses gisements d'œufs de dinosaures. Les recherches ont également mis au jour des **ossements, des dents et des empreintes de pas**. Ces traces ne racontent pas toutes la même chose: un os aide à comprendre l'anatomie, une dent donne des indices sur l'alimentation, tandis qu'une empreinte renseigne sur les déplacements.
+
+Parmi les dinosaures provençaux présentés dans le [parcours de l'exposition](https://musees.marseille.fr/dinosaures-de-provence), le **Rhabdodon**, un herbivore du Crétacé, permet de sortir des espèces très connues des livres et du cinéma. La visite revient également sur Philippe Matheron, l'un des pionniers de la paléontologie en Provence au XIXe siècle.
+
+Avec les enfants, une question donne un bon fil conducteur: **« Comment sait-on qu'un dinosaure est passé ici si personne ne l'a jamais vu? »** Cherchez ensemble ce que chaque type de fossile peut révéler, sans attendre une démonstration de fouille ou la manipulation de pièces originales.
+
+## Fossile ou reconstitution: apprendre à faire la différence
+
+Un fossile est un reste ou une trace d'un être vivant ancien conservé dans la roche. Une reconstitution, au contraire, propose une image de l'animal à partir des indices disponibles. La forme du squelette peut être étayée par des os retrouvés, mais la couleur exacte de sa peau relève souvent d'une interprétation.
+
+Cette distinction est au cœur de la [présentation du Muséum sur l'histoire des découvertes](https://musees.marseille.fr/sur-les-traces-des-dinosaures-de-provence-au-museum-dhistoire-naturelle). Elle aide les enfants à comprendre que les représentations changent avec les nouvelles recherches. On ne découvre pas seulement des dinosaures: on découvre aussi le métier de paléontologue, entre terrain, observation et comparaison des preuves.
+
+## Deux autres découvertes à faire au Palais Longchamp
+
+Jusqu'au **11 avril 2027**, l'escalier d'honneur présente **16 dessins de dinosaures** réalisés par des visiteurs et des passionnés. Ce [« Défi Dino Dessins »](https://musees.marseille.fr/defi-dino-dessins?museum=museum-dhistoire-naturelle-de-marseille-mhnm) est gratuit à découvrir. Les œuvres ont déjà été sélectionnées: ce n'est pas un concours auquel les enfants peuvent encore s'inscrire, mais une occasion de comparer différentes visions de ces animaux.
+
+Le Muséum propose aussi son parcours permanent **« Terre d'évolution »**, consacré au vivant et à son évolution. Son accès est gratuit, indépendamment du billet de l'exposition temporaire. Cette [autre exposition du Muséum](https://musees.marseille.fr/liste-des-expositions?museum=museum-dhistoire-naturelle-de-marseille-mhnm) permet de prolonger la sortie sans multiplier les lieux à visiter.
+
+Certaines dates comportent également des **animations flash avec un médiateur scientifique**, proposées à partir de 7 ans pour une durée annoncée de 20 minutes. Elles ne sont pas incluses automatiquement dans une visite libre: consultez [la fiche des animations et ses dates](https://musees.marseille.fr/animations-flash-dinosaures-de-provence-mhnm), puis réservez au 04 91 14 59 55 si vous souhaitez y participer.
+
+## Quel budget pour une visite en famille?
+
+Les tarifs de l'exposition temporaire sont de **6 € pour un adulte au plein tarif** et **3 € au tarif réduit**, sous conditions. **L'entrée est gratuite pour les moins de 18 ans**. Le **premier dimanche de chaque mois**, l'exposition est gratuite pour tous. Les collections permanentes sont gratuites tout au long de l'année.
+
+Les [conditions tarifaires des musées municipaux](https://musees.marseille.fr/tarifs?museum=museum-dhistoire-naturelle-de-marseille-mhnm) précisent les justificatifs à présenter pour bénéficier d'une réduction ou d'une gratuité. Les animations ou ateliers peuvent avoir leurs propres conditions: ne les confondez pas avec le simple billet d'entrée.
+
+Pour la visite libre de l'exposition, vous pouvez acheter un billet à la billetterie du musée ou via la [billetterie municipale](https://billetterie-musees.marseille.fr). Aucune réservation d'atelier n'est nécessaire pour parcourir les salles librement aux horaires d'ouverture, sous réserve d'éventuelles restrictions exceptionnelles.
+
+## Horaires, accès et précautions avant de partir
+
+**Adresse:** Muséum d'histoire naturelle, **Palais Longchamp, aile droite, boulevard Philippon, 13004 Marseille**.
+
+Le musée est habituellement ouvert **du mardi au dimanche de 9h à 12h30 et de 13h30 à 18h**, avec fermeture hebdomadaire le lundi, sauf exceptions pour certains lundis fériés. La billetterie ferme **30 minutes avant la fermeture du musée**. Les fermetures annoncées comprennent les **1er janvier, 1er mai, 1er et 11 novembre et 25 décembre**.
+
+Les transports les plus directs sont le **métro M1, station Cinq-Avenues Longchamp**, et le **tramway T2, arrêt Longchamp**. Les [informations d'accès du Muséum](https://musees.marseille.fr/visite?museum=museum-dhistoire-naturelle-de-marseille-mhnm) précisent également un point important: **le bâtiment n'est pas accessible aux personnes à mobilité réduite**. En cas de besoin particulier, contactez l'équipe avant de prévoir la sortie.
+
+Avec un jeune enfant, prévoyez aussi de laisser la poussette à l'accueil: les deux niveaux du Muséum ne sont pas accessibles en poussette, selon les [consignes d'accueil des familles](https://musees.marseille.fr/familles?museum=museum-dhistoire-naturelle-de-marseille-mhnm).
+
+Enfin, **un fort épisode de vent peut entraîner la fermeture du parc Longchamp et empêcher l'accès au Muséum**. Avant de partir, notamment par jour de mistral, vérifiez l'ouverture auprès de l'accueil au **04 91 14 59 50**.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -125,4 +173,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
