@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261208-1404-compostage-dans-la-meuse-quelles-solutions-pour-une-maison-ou-un-appar",
+  "lastProcessedCommit": "158bd7de0f4b11f1ded47bd43048cffce937e51a"
 }
