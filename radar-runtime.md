@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -48,13 +58,6 @@ Pour une sortie, une activité, une visite, un événement, un voyage ou une des
 Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -86,13 +89,17 @@ sources:
     url: https://www.ardeche.fr/demarches/enfance-famille/je-suis-parent/je-souhaite-connaitre-les-lieux-de-rencontres-enfants-parents/
   - title: CAF - lieu d'accueil enfants-parents
     url: https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep
+  - title: Ardèche Rhône Coiron - Caracole
+    url: https://ardecherhonecoiron.fr/vivre-a-la-communaute-de-communes/petite-enfance-jeunesse/petite-enfance/
+  - title: Rhône-Crussol - Le Petit Cabanon
+    url: https://www.rhone-crussol.fr/famille/lieu-daccueil-enfants-parents/
   - title: Communauté de communes des Gorges de l'Ardèche - espace itinérant parents-enfants
     url: https://www.cc-gorgesardeche.fr/au-quotidien/centre-social-et-culturel-enfance-jeunesse/les-parents-familles/lespace-itinerant
   - title: Communauté de communes des Gorges de l'Ardèche - parents et familles
     url: https://www.cc-gorgesardeche.fr/les-parents
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(11)/ardeche-ou-trouver-un-lieu-d-accueil-enfants-parents-pres-de-chez-soi/index.md
   targetSha: 5cd05c1ea6688a3c27d83e26d7de4a3eae60f5bf
@@ -121,35 +128,68 @@ radar:
       - accueil parents enfants
 ---
 
-## Mission retenue
-Compléter les repères concrets des LAEP d'Ardèche avec les lieux, jours, horaires et contacts directement vérifiés, sans remplacer le guide par un annuaire exhaustif.
+Envie de sortir avec votre bébé ou votre jeune enfant, sans réserver une activité ni suivre un programme ? En Ardèche, les **lieux d'accueil enfants-parents (LAEP)** accueillent les enfants de moins de 6 ans accompagnés d'un parent, d'un grand-parent ou d'un autre adulte familier. Les petits peuvent jouer et rencontrer d'autres enfants, tandis que les adultes échangent ou profitent simplement du moment.
 
-## Pourquoi cette mission
-L'article actuel recense sept lieux ou réseaux, mais n'indique presque aucun créneau ni adresse pour choisir réellement une permanence. Les collectivités gestionnaires donnent plusieurs informations fiables et utiles pour Caracole et Le Petit Cabanon. Elles précisent aussi l'adresse des quatre étapes de l'espace itinérant des Gorges de l'Ardèche. C'est une lacune pratique indépendante des impressions GSC (signal incertain, sans perte de classement démontrée).
+Ce ne sont ni des garderies ni des consultations. On y vient ensemble, sans avoir à expliquer une difficulté particulière.
 
-## Décision du lecteur
-Choisir un accueil correspondant à sa commune et à son jour disponible, puis vérifier sa tenue avant le déplacement, en distinguant un LAEP d'un autre espace de soutien parental.
+## Comment fonctionne un LAEP ?
 
-## Faits à traiter
-- Conserver les sept lieux ou réseaux recensés par le Département, sans inventer des horaires pour ceux qui n'en publient pas; garder l'avertissement sur les changements et fermetures.
-- **Caracole** selon Ardèche Rhône Coiron: Le Teil, Maison de la Petite Enfance, 1 place Jean Moulin, lundi et mercredi de 9 h à 12 h, jeudi de 15 h à 18 h; Baix, salle multi-activités RD 86 derrière la mairie, lundi de 9 h à 12 h. Contact téléphonique 04 75 52 93 02. La page affiche deux formes d'adresse électronique dont une ancienne: éviter de recopier une adresse incertaine sans nouveau recoupement.
-- **Le Petit Cabanon** selon Rhône-Crussol: Guilherand-Granges, ludothèque le lundi de 16 h à 18 h 30; Saint-Péray, L'Île aux Enfants, 1 rue Antonin-Basset, le mercredi de 9 h à 11 h 30. Contact 04 75 41 99 19 et lepetitcabanon@rhone-crussol.fr.
-- **Espace itinérant des Gorges de l'Ardèche**, qui ne doit pas être présenté comme un LAEP au sens strict: lundi de 9 h 30 à 11 h 30, en rotation; Vallon-Pont-d'Arc, centre social, 62 boulevard Peschaire-Alizon; Grospierres, maison des associations à côté de l'agence postale; Ruoms, 2 rue des Tournelles; Lanas, ancienne école rue de la mairie. Bien rappeler que le jour précis dans chaque commune dépend de l'agenda.
-- Préserver les explications correctes déjà publiées sur accueil libre, adulte accompagnant, distinction avec une garderie, anonymat, accessibilité et prudence sur les horaires. Éviter les répétitions ou l'allongement artificiel.
+Un espace de jeux est aménagé pour les jeunes enfants. Des professionnels ou bénévoles formés à l'écoute accueillent les familles. Les échanges sont libres: personne n'est obligé de parler ni de participer à une activité dirigée.
 
-## Sources de départ
-- Département de l'Ardèche, liste officielle des LAEP: https://www.ardeche.fr/demarches/enfance-famille/je-suis-parent/je-souhaite-connaitre-les-lieux-de-rencontres-enfants-parents/
-- Communauté de communes Ardèche Rhône Coiron, Caracole: https://ardecherhonecoiron.fr/vivre-a-la-communaute-de-communes/petite-enfance-jeunesse/petite-enfance/
-- Communauté de communes Rhône-Crussol, Le Petit Cabanon: https://www.rhone-crussol.fr/famille/lieu-daccueil-enfants-parents/
-- Ville de Saint-Péray, adresse du pôle L'Île aux Enfants: https://www.st-peray.com/votre-quotidien/vos-enfants/petite-enfance/
-- Communauté de communes des Gorges de l'Ardèche, espace itinérant: https://www.cc-gorgesardeche.fr/au-quotidien/centre-social-et-culturel-enfance-jeunesse/les-parents-familles/lespace-itinerant
+Selon la [CAF](https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep), l'accès est **libre, sans inscription préalable et anonyme**. Il est généralement gratuit, même si une petite participation peut parfois être demandée pour une cotisation ou un goûter. L'enfant reste sous la responsabilité de l'adulte qui l'accompagne: il ne peut pas être déposé seul.
 
-## Affiliation
-Aucune offre commerciale pertinente; conserver les liens institutionnels utiles, sans hébergement ni réservation artificielle.
+## Où trouver un LAEP en Ardèche ?
 
-## Continuations internes
-- Ne pas dupliquer dans cet article les guides LAEP d'autres départements.
-- Conserver le renvoi vers l'agenda officiel pour confirmer la date exacte des permanences itinérantes.
+Le [Département de l'Ardèche recense sept lieux ou réseaux](https://www.ardeche.fr/demarches/enfance-famille/je-suis-parent/je-souhaite-connaitre-les-lieux-de-rencontres-enfants-parents/):
+
+- **Annonay:** La Farandole.
+- **Saint-Péray et Guilherand-Granges:** Le Petit Cabanon.
+- **Le Teil et Baix:** Caracole.
+- **Aubenas:** Mosaïque.
+- **Villeneuve-de-Berg:** L'Envol.
+- **Lablachère, Les Vans et Largentière:** L'Îlot petits pas.
+- **Bourg-Saint-Andéol et Saint-Martin-d'Ardèche:** Tournebulle.
+
+La liste départementale ne donne pas tous les horaires actualisés. Pour les lieux dont les créneaux ne sont pas détaillés ci-dessous, contactez le **centre médico-social de votre secteur**, comme le recommande le Département.
+
+### Caracole au Teil et à Baix
+
+La [communauté de communes Ardèche Rhône Coiron](https://ardecherhonecoiron.fr/vivre-a-la-communaute-de-communes/petite-enfance-jeunesse/petite-enfance/) annonce les permanences suivantes:
+
+- **Le Teil:** Maison de la Petite Enfance, 1 place Jean Moulin. Lundi et mercredi de 9 h à 12 h, jeudi de 15 h à 18 h.
+- **Baix:** salle multi-activités, RD 86, derrière la mairie. Lundi de 9 h à 12 h.
+
+Caracole accueille les enfants jusqu'à la fin de leur cinquième année. Pour confirmer une permanence, appelez le [04 75 52 93 02](tel:+33475529302).
+
+### Le Petit Cabanon à Guilherand-Granges et Saint-Péray
+
+[Rhône-Crussol](https://www.rhone-crussol.fr/famille/lieu-daccueil-enfants-parents/) propose deux créneaux gratuits pour les familles du territoire:
+
+- **Guilherand-Granges:** lundi de 16 h à 18 h 30.
+- **Saint-Péray:** mercredi de 9 h à 11 h 30.
+
+La structure demande que l'accompagnant soit un membre de la famille de l'enfant. Pour confirmer l'adresse de la séance et les conditions d'accueil, contactez le [04 75 41 99 19](tel:+33475419919) ou [lepetitcabanon@rhone-crussol.fr](mailto:lepetitcabanon@rhone-crussol.fr).
+
+## Comment préparer une première visite ?
+
+Il n'y a normalement ni dossier ni réservation. Vous pouvez rester peu de temps pour découvrir les lieux, puis repartir selon le rythme de votre enfant. Un bébé qui préfère observer depuis les bras de son parent y a toute sa place.
+
+Avant de partir, vérifiez l'âge accepté, le lieu exact et les éventuelles fermetures, notamment pendant les vacances. Si vous venez avec une poussette ou avez besoin d'un accès adapté, renseignez-vous auprès du lieu.
+
+## Une autre possibilité dans les Gorges de l'Ardèche
+
+Le centre social et culturel intercommunal propose un [espace itinérant parents-enfants](https://www.cc-gorgesardeche.fr/au-quotidien/centre-social-et-culturel-enfance-jeunesse/les-parents-familles/lespace-itinerant). Il ne s'agit pas d'un LAEP au sens strict: il s'adresse aussi aux futurs parents et aux parents d'enfants de tous âges, accompagnés ou non de leurs enfants, ainsi qu'aux personnes qui gardent des enfants. Des professionnels y proposent écoute, ressources et orientation.
+
+L'accueil est **gratuit, libre et sans rendez-vous**. Les permanences se déroulent le lundi de 9 h 30 à 11 h 30, à tour de rôle dans quatre communes:
+
+- **Vallon-Pont-d'Arc:** centre social et culturel, 62 boulevard Peschaire-Alizon.
+- **Grospierres:** maison des associations, près de l'agence postale.
+- **Ruoms:** 2 rue des Tournelles, près de l'école Jean Moulin.
+- **Lanas:** ancienne école, rue de la mairie.
+
+Ces quatre lieux ne sont pas ouverts simultanément. Consultez [l'agenda de l'organisateur](https://www.cc-gorgesardeche.fr/au-quotidien/centre-social-et-culturel-enfance-jeunesse/les-parents-familles/lespace-itinerant) pour connaître la commune et la date de la prochaine séance.
+
+La communauté de communes propose également [des rencontres et ateliers pour les familles](https://www.cc-gorgesardeche.fr/les-parents), notamment des temps réservés aux mères seules.
 
 ## Article source exact à préserver et améliorer
 
