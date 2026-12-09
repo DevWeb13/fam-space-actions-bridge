@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261209-0904-transport-scolaire-dans-le-puy-de-dome-profiter-de-scolaire-toute-l-an",
+  "lastProcessedCommit": "1dc67aa028a6ac066fb0fbae15f587971260953c"
 }
