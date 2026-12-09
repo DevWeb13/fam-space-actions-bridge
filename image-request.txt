@@ -561,3 +561,4 @@ automation/image-20261208-d6051453-toulouse-romanite-1547|7ce5a57fd9dfdb22770d59
 automation/image-20261208-d6051453-toulouse-romanite-1547|b6104f28345a69c303a6e54f028945cae3e75aae
 automation/image-20261209-ddfbba04-barben-dinos-nantes-meuse-0632|465dac2fd2aee73664adb3bfd1923b662b37dca8
 automation/image-20261209-ddfbba04-barben-dinos-nantes-meuse-0632|0aa042a17b5f4e9c67ecdc5cb132bec1e186865c
+automation/image-20261209-b8c57cea-bethune-essonne-chauvet-1143|45f8aea300b8616c1499b52eb9ea7c0bbf8bc577
