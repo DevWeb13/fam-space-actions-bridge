@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,102 +14,142 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Bas-Rhin
 - Région: Grand Est
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail:** « Musée zoologique de Strasbourg en famille: animaux étonnants, biodiversité et conseils pour la visite »
-
-**Angle principal:** faire découvrir ce que l'on peut réellement voir et faire dans le musée rénové, puis aider les familles à préparer une visite agréable sans transformer l'article en simple fiche de tarifs.
-
-Situé au 29 boulevard de la Victoire, dans le Bas-Rhin, le Musée zoologique de Strasbourg a rouvert le 19 septembre 2025 après six ans de rénovation. Son nouveau parcours présente des spécimens animaux, l'histoire des sciences naturelles et des dispositifs interactifs; l'exposition « BiodiverCité. Les animaux de la ville » est annoncée jusqu'au 23 mai 2027. Il s'agit d'une attraction permanente, actuellement ouverte, et non d'un événement ponctuel imminent.
-
-## Besoin du lecteur
-
-Permettre aux parents de décider si la visite convient à leurs enfants et à leurs centres d'intérêt, de repérer les espaces intéressants (grands animaux, oiseaux, espèces locales, animaux des villes), de comprendre la différence entre le parcours permanent, l'exposition temporaire et les ateliers, de prévoir les conditions d'accès et un budget réaliste, puis d'organiser éventuellement la sortie dans une journée ou un week-end à Strasbourg.
-
-## Valeur éditoriale
-
-- **Un musée d'animaux, pas un zoo:** expliquer le rôle des spécimens naturalisés et des collections scientifiques sans promettre d'animaux vivants. Prendre appui sur la galerie des oiseaux (600 spécimens exposés selon le descriptif actuel), les salles « totems » (gorille, loup, éléphant, cœlacanthe, etc.), les modèles marins en verre Blaschka et les espaces consacrés au Rhin supérieur, à la baie de Sagami et aux insectes. Proposer des pistes d'observation simples selon l'âge plutôt qu'une énumération de vitrines.
-- **Une exposition avec une accroche familiale:** « BiodiverCité » invite à reconnaître les animaux qui vivent en ville, avec les illustrations de Valentine Plessy; montrer comment relier la visite à ce qu'un enfant peut observer dans son quartier. Dates officielles: 19 septembre 2025 au 23 mai 2027.
-- **Infos vraiment utiles:** billet plein 9 €, réduit 5 €, gratuit pour les moins de 18 ans selon le règlement commun des musées de Strasbourg; donc 18 € pour deux adultes et deux enfants mineurs au tarif ordinaire, hors atelier. Ouvert du mardi au vendredi 10h-13h et 14h-18h, samedi et dimanche 10h-18h, fermé le lundi. Fermé le 25 décembre 2026 et le 1er janvier 2027; fermeture anticipée à 16h les 24 et 31 décembre (source Ville). Billets ordinaires vendus aux caisses, sans réservation en ligne actuellement selon la page des tarifs. Recontrôler ces modalités juste avant publication.
-- **Accès et confort:** tram C, E ou F, arrêt Université; entrée adaptée et ascenseur avec monte-personne, supports tactiles/sonores et vidéos sous-titrées selon les dispositifs indiqués. Ne pas inventer une durée de visite officielle; proposer des parcours plus ou moins courts en fonction de l'âge et de la fatigue. Vérifier les ateliers dans l'agenda plutôt que d'en annoncer un sans date.
-- **Différenciation face aux résultats web:** la mairie donne surtout les horaires, tarifs et collections; Fam Space peut expliquer à quels enfants les salles parlent le plus, comment structurer un parcours et ce qu'il faut anticiper avec des petits. Ne pas refaire l'article déjà publié sur Le Vaisseau ni celui sur le Pass Strasbourg et Nord Alsace. Le musée zoologique ne figure pas parmi les articles récents fournis.
-- **Candidats écartés:** Musée Alsacien de Strasbourg, fermé pour travaux (la page officielle affiche une fermeture jusqu'en 2028); « Les Secrets du Chocolat » de Geispolsheim, réellement ouvert, avec visites et ateliers dès 7 ans, mais angle plus restreint et davantage couvert par ses propres pages de billetterie; sorties de Noël, haut-Koenigsbourg, Le Vaisseau et Pass Nord Alsace, déjà abordés récemment.
-
-## Affiliation
-
-**Besoin principal, billet du musée:** aucune offre de billet individuel directement réservable pour le Musée zoologique n'a été vérifiée sur GetYourGuide, Tiqets ou Klook. Le site des musées indique d'ailleurs une vente des entrées ordinaires au guichet. Ne pas fabriquer de billet partenaire.
-
-**Pass touristique associé:** Klook affiche une fiche « Pass'Alsace Region Pass » à l'URL https://www.klook.com/activity/44086-pass-alsace-city-pass/ ; l'organisateur du Pass'Alsace confirme le Musée zoologique parmi les visites incluses (trois musées de Strasbourg au choix). Cependant, la fiche Klook consultée ne permet pas de confirmer une réservation actuellement disponible, et le pass serait généralement disproportionné pour cette seule visite à 9 € par adulte. Ne pas le présenter comme offre achetable vérifiée ni le pousser artificiellement. Ce point peut être simplement expliqué dans une comparaison de visites multiples si la disponibilité est établie plus tard. Le sujet d'un pass régional a déjà été traité sur Fam Space.
-
-**Hébergement secondaire naturel, vérifié:** Booking.com, **Aparthotel Adagio Strasbourg Place Kléber**, 4 rue de la Haute-Montée, Strasbourg, offre des appartements avec cuisine; la fiche affiche notamment une catégorie « appartement 1 chambre (4 adultes) », à revalider selon composition familiale et dates. Offre intéressante uniquement pour un séjour culturel de deux jours, non comme nécessité pour visiter le musée. URL exacte: https://www.booking.com/hotel/fr/adagio-city-aparthotel-strasbourg-place-kleber.fr.html . Les tarifs et disponibilités aux dates d'un éventuel séjour n'ont pas pu être confirmés en accès public; ne pas en annoncer. Comparaison recherchée auprès d'Expedia et Agoda sans autre offre suffisamment précise à privilégier. Aucun partenaire secondaire d'activité vérifié ne présente un meilleur lien naturel avec cette visite.
-
-## Sources de départ
-
-1. **Musées de Strasbourg, présentation et nouvelle muséographie (source principale):** https://www.strasbourg.eu/web/musees/musee-zoologique
-2. **Musées de Strasbourg, détail du parcours permanent, salles totems et expositions semi-permanentes:** https://www.musees.strasbourg.eu/parcours-du-mus%C3%A9e-zoologique
-3. **Musées de Strasbourg, exposition « BiodiverCité » et dates jusqu'au 23 mai 2027:** https://www.musees.strasbourg.eu/web/musees/biodivercite-les-animaux-de-la-ville
-4. **Musées de Strasbourg, horaires, accès, accessibilité et prix du musée:** https://www.strasbourg.eu/web/musees/informations-pratiques-musee-zoologique
-5. **Musées de Strasbourg, barème général (moins de 18 ans gratuits, pass, billetterie aux caisses):** https://www.musees.strasbourg.eu/web/musees/tarifs-musees-de-strasbourg
-6. **Ville de Strasbourg, horaires exceptionnels des 24 et 31 décembre 2026, fermetures des 25 décembre et 1er janvier:** https://www.strasbourg.eu/lieu/-/entity/id/685956/musee-zoologique
-7. **Organisateur du Pass'Alsace, Musée zoologique parmi les attractions, avec la limite des trois musées de la ville:** https://www.pass-alsace.com/fr/19-musee-zoologique
-8. **Organisateur du Pass'Alsace, FAQ des conditions et limites:** https://www.pass-alsace.com/index.php/faq
-9. **Musées de Strasbourg, fermeture du Musée Alsacien (candidat écarté):** https://www.musees.strasbourg.eu/-/le-mus%C3%A9e-alsacien-se-refait-une-beaut%C3%A9-
-10. **Les Secrets du Chocolat, site responsable du musée de Geispolsheim (candidat comparé):** https://lessecretsduchocolat.com/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Musée zoologique de Strasbourg en famille: à la découverte du monde animal"
+subtitle: "Des collections étonnantes, des animaux de nos quartiers et une entrée gratuite pour les mineurs"
+summary: "Explorez le Musée zoologique de Strasbourg avec vos enfants: oiseaux, grands mammifères, biodiversité urbaine, tarifs et conseils pour préparer la visite."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "musée zoologique Strasbourg"
+  - "sortie famille Strasbourg"
+  - "musée animaux enfants"
+  - "BiodiverCité Strasbourg"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Strasbourg"
+  department: "Bas-Rhin"
+  region: "Grand Est"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Musées de Strasbourg: parcours du Musée zoologique"
+    url: "https://www.musees.strasbourg.eu/parcours-du-mus%C3%A9e-zoologique"
+  - title: "Musées de Strasbourg: Biodivercité, les animaux de la ville"
+    url: "https://www.musees.strasbourg.eu/web/musees/biodivercite-les-animaux-de-la-ville"
+  - title: "Musées de Strasbourg: informations pratiques"
+    url: "https://www.strasbourg.eu/web/musees/informations-pratiques-musee-zoologique"
+  - title: "Musées de Strasbourg: tarifs et billetterie"
+    url: "https://www.musees.strasbourg.eu/web/musees/tarifs-musees-de-strasbourg"
+  - title: "Ville de Strasbourg: horaires exceptionnels"
+    url: "https://www.strasbourg.eu/lieu/-/entity/id/685956/musee-zoologique"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Comment reconnaître un oiseau à la forme de son bec? Quels animaux vivent dans le Rhin? Au Musée zoologique de Strasbourg, dans le Bas-Rhin, les enfants peuvent explorer ces questions en observant des spécimens scientifiques. Ce musée d'histoire naturelle, situé dans le quartier universitaire, présente des animaux naturalisés et des modèles, et non des animaux vivants comme dans un zoo. Son parcours rénové permet de découvrir aussi bien la faune lointaine que celle qui nous entoure.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Des oiseaux aux grands mammifères
+
+La galerie des oiseaux est un excellent point de départ pour les jeunes observateurs. Le [descriptif du parcours rénové](https://www.musees.strasbourg.eu/parcours-du-mus%C3%A9e-zoologique) annonce 600 spécimens. Plutôt que de chercher à tous les identifier, comparez avec les enfants la longueur des pattes, la forme des becs ou les couleurs du plumage. Les différences deviennent autant d'indices pour réfléchir à la manière dont chaque espèce se nourrit ou se déplace.
+
+Plusieurs salles mettent en valeur des pièces remarquables, dont un gorille, un éléphant et un cœlacanthe, poisson appartenant à une lignée très ancienne. Elles permettent de passer de l'observation d'un animal à la découverte de son milieu de vie.
+
+Les enfants qui aiment les objets minutieux pourront aussi s'intéresser aux 58 modèles en verre d'organismes marins réalisés par Léopold et Rudolf Blaschka. Ces créations du XIXe siècle montrent comment les scientifiques pouvaient étudier et représenter des animaux difficiles à conserver.
+
+## Du Rhin aux fonds marins japonais
+
+Le musée propose également des espaces thématiques qui évoluent au fil du temps. L'un explore les milieux naturels du Rhin supérieur, avec des dispositifs interactifs sur les transformations du fleuve. Un autre invite à découvrir la faune marine de la baie de Sagami, au Japon. Un troisième aborde la recherche scientifique à travers les abeilles et les moustiques.
+
+Avec des enfants d'âge scolaire, ces espaces permettent de comparer des habitats très différents et de comprendre pourquoi les collections zoologiques servent encore aujourd'hui aux chercheurs. Certaines salles sont plus techniques: inutile de chercher à tout parcourir avec un enfant qui préfère observer les animaux.
+
+## BiodiverCité: les animaux que nous croisons sans les remarquer
+
+Jusqu'au 23 mai 2027, l'[exposition BiodiverCité](https://www.musees.strasbourg.eu/web/musees/biodivercite-les-animaux-de-la-ville) s'intéresse aux espèces qui partagent nos villes. Les dessins de l'illustratrice naturaliste Valentine Plessy accompagnent une réflexion sur la place des animaux dans les espaces urbains.
+
+Cette exposition offre une manière de prolonger la sortie au-delà du musée. Sur le chemin du retour, proposez aux enfants de repérer les oiseaux, les insectes ou les endroits où la végétation laisse une place à la faune. Ils pourront comparer leurs observations avec ce qu'ils ont découvert pendant la visite.
+
+## Comment adapter la visite à l'âge des enfants?
+
+Avec des petits, privilégiez quelques animaux faciles à reconnaître et la galerie des oiseaux. L'objectif peut être de retrouver trois espèces familières, puis de choisir celle qui les intrigue le plus. Mieux vaut un parcours court qui leur laisse envie de revenir qu'une visite exhaustive.
+
+Avec des enfants plus grands, prenez le temps de comparer les espèces et leurs habitats. Les modèles marins et les espaces consacrés à la recherche peuvent susciter des questions sur les animaux disparus, la classification du vivant ou la conservation des collections.
+
+Le musée accueille aussi des ateliers et des rencontres selon sa programmation. Consultez les rendez-vous annoncés sur le site des musées avant de partir: les conditions d'âge, les horaires et les inscriptions peuvent différer de ceux de la visite libre.
+
+## Combien coûte la visite?
+
+Le [barème des musées municipaux de Strasbourg](https://www.musees.strasbourg.eu/web/musees/tarifs-musees-de-strasbourg) indique:
+
+- Plein tarif: 9 €.
+- Tarif réduit: 5 €, notamment pour les titulaires d'une carte famille nombreuse française, sur justificatif.
+- Gratuité pour les moins de 18 ans, ainsi que pour les personnes en situation de handicap et leur accompagnateur.
+
+Pour deux adultes au plein tarif et deux enfants mineurs, prévoyez donc 18 € pour les entrées. Le billet donne également accès aux expositions temporaires. Les ateliers peuvent avoir leurs propres conditions.
+
+Les musées municipaux indiquent actuellement que les billets ordinaires doivent être achetés sur place, sans possibilité de réservation en ligne.
+
+## Préparer son déplacement
+
+Le musée se trouve au **29 boulevard de la Victoire, à Strasbourg**. Les trams C, E et F desservent l'arrêt Université.
+
+Les [informations pratiques du musée](https://www.strasbourg.eu/web/musees/informations-pratiques-musee-zoologique) annoncent les horaires suivants:
+
+- Du mardi au vendredi: de 10h à 13h et de 14h à 18h.
+- Samedi et dimanche: de 10h à 18h sans interruption.
+- Lundi: fermé.
+
+Pour les vacances de fin d'année, la [Ville de Strasbourg](https://www.strasbourg.eu/lieu/-/entity/id/685956/musee-zoologique) annonce une fermeture à 16h les 24 et 31 décembre 2026, avec la coupure habituelle de midi. Le musée sera fermé les 25 décembre 2026 et 1er janvier 2027.
+
+Un dispositif élévateur à l'accueil permet de rejoindre l'ascenseur desservant les étages. Le parcours comprend également des éléments tactiles, des contenus sonores et des vidéos sous-titrées. Pour connaître les modalités d'accès avec une poussette ou un équipement particulier, contactez le musée au 03 68 98 50 00.
+
+*Informations pratiques consultées le 9 décembre 2026.*
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -138,4 +178,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
