@@ -1,4 +1,4 @@
-# Radar Fam Space - actualisation GSC
+# Radar Fam Space - Phase 1/3
 
 ## Mission
 
@@ -8,156 +8,220 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-## Snapshot GSC quotidien
+# Radar - Phase 1/3
 
-Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
 
-Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
 
-Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
 
-Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
+- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
+- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
+- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
+- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
 
-- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
-- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
-- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
-- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
-- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
 
-Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
 
-Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+Applique directement les règles partenaires ci-dessous.
 
-## Snapshot actuellement disponible
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+
+Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+
+## Mission retenue
+Le sujet et ce que c'est réellement.
+
+## Pourquoi cette mission
+Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+
+## Décision du lecteur
+Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+
+## Faits à traiter
+Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+
+## Sources de départ
+Les meilleures sources officielles ou directement responsables.
+
+## Affiliation
+Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+
+## Continuations internes
+Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+
+Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+
+## Catégories éditoriales autorisées
+
+- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
+- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
+- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
+- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
+- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
+- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
+- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
+- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
+- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+
+## Snapshot GSC préparé
 
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T06:37:40.255Z",
-  "dataThrough": "2026-12-06",
-  "from": "2026-11-09",
+  "generatedAt": "2026-12-09T08:49:49.706Z",
+  "dataThrough": "2026-12-07",
+  "from": "2026-11-10",
   "refresh": [
     {
-      "url": "/articles/parentalite/parents-d-ados-dans-l-yonne-contacter-la-maison-des-adolescents/",
-      "title": "Parents d’ados dans l’Yonne: contacter la Maison des adolescents",
-      "category": "parentalite",
-      "publishedAt": "2026-11-22T04:30:32+01:00",
+      "url": "/articles/bons-plans/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir/",
+      "title": "Sainte-Chapelle et Conciergerie en famille à Paris: quels billets choisir ?",
+      "category": "bons-plans",
+      "publishedAt": "2026-11-24T11:02:10+01:00",
       "location": {
-        "city": "",
-        "department": "Yonne",
-        "region": "Bourgogne-Franche-Comté"
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
       },
-      "ageDays": 16,
+      "ageDays": 15,
       "rapidDrop": true,
       "peakStart": "2026-11-30",
       "peakEnd": "2026-12-02",
-      "recentStart": "2026-12-04",
-      "recentEnd": "2026-12-06",
-      "peakImpressions": 39,
-      "recentImpressions": 9,
-      "score": 90,
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 88,
+      "recentImpressions": 15,
+      "score": 219,
       "signal": "uncertain",
-      "basis": "Visibilité récente : 39 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "basis": "Visibilité récente : 88 impressions sur trois jours, puis 15 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": 0.227,
+      "impressionRatio": 0.292,
       "focusQueries": [
-        "maison des ados auxerre",
-        "maison des adolescents auxerre",
-        "maison des adolescents sens",
-        "mda sens",
-        "modalités de prise de rendez-vous"
+        "sainte-chapelle billet gratuit",
+        "billet sainte chapelle",
+        "sainte chapelle billet gratuit",
+        "visite sainte chapelle et conciergerie",
+        "billet conciergerie et sainte chapelle"
       ]
     },
     {
-      "url": "/articles/parentalite/lieux-d-accueil-enfants-parents-en-vendee-ou-aller-avec-un-tout-petit/",
-      "title": "Lieux d'accueil enfants-parents en Vendée: où aller avec un tout-petit ?",
-      "category": "parentalite",
-      "publishedAt": "2026-11-22T18:03:12+01:00",
+      "url": "/articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/",
+      "title": "Parc animalier d'Auvergne en famille: billets, animaux et conseils de visite",
+      "category": "activites",
+      "publishedAt": "2026-11-22T02:05:06+01:00",
       "location": {
-        "city": "",
-        "department": "Vendée",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 16,
-      "rapidDrop": true,
-      "peakStart": "2026-11-24",
-      "peakEnd": "2026-11-26",
-      "recentStart": "2026-12-04",
-      "recentEnd": "2026-12-06",
-      "peakImpressions": 22,
-      "recentImpressions": 0,
-      "score": 66,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "day care center near me",
-        "lieu d'accueil enfant parent",
-        "lieu d'accueil enfants-parents"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/ardeche-ou-trouver-un-lieu-d-accueil-enfants-parents-pres-de-chez-soi/",
-      "title": "Ardèche: où trouver un lieu d'accueil enfants-parents près de chez soi ?",
-      "category": "parentalite",
-      "publishedAt": "2026-11-18T12:04:43+01:00",
-      "location": {
-        "city": "",
-        "department": "Ardèche",
+        "city": "Ardes",
+        "department": "Puy-de-Dôme",
         "region": "Auvergne-Rhône-Alpes"
       },
-      "ageDays": 20,
+      "ageDays": 17,
       "rapidDrop": true,
-      "peakStart": "2026-11-23",
-      "peakEnd": "2026-11-25",
-      "recentStart": "2026-12-04",
-      "recentEnd": "2026-12-06",
-      "peakImpressions": 26,
-      "recentImpressions": 7,
-      "score": 57,
+      "peakStart": "2026-11-25",
+      "peakEnd": "2026-11-27",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 34,
+      "recentImpressions": 3,
+      "score": 93,
       "signal": "uncertain",
-      "basis": "Visibilité récente : 26 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "basis": "Visibilité récente : 34 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": 1.25,
+      "impressionRatio": 0.143,
       "focusQueries": [
-        "lieux d'accueil parents enfants",
-        "lieu d'accueil enfants-parents",
-        "lieu d'accueil parents enfants autour de moi",
-        "accueil parent enfant",
-        "accueil parents enfants"
+        "parc animalier d'auvergne tarif",
+        "parc zoologique clermont-ferrand",
+        "billets pour parc animalier d'auvergne",
+        "parc animalier auvergne tarif",
+        "parc animalier puy de dôme"
       ]
     },
     {
-      "url": "/articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/",
-      "title": "Électroménager en panne à Dijon: réparer ou acheter reconditionné",
-      "category": "maison",
-      "publishedAt": "2026-11-09T13:09:07+01:00",
+      "url": "/articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/",
+      "title": "Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois",
+      "category": "activites",
+      "publishedAt": "2026-11-26T00:52:26+01:00",
       "location": {
-        "city": "Dijon",
-        "department": "Côte-d'Or",
-        "region": "Bourgogne-Franche-Comté"
+        "city": "Saint-Paul",
+        "department": "La Réunion",
+        "region": "La Réunion"
       },
-      "ageDays": 29,
+      "ageDays": 13,
       "rapidDrop": true,
-      "peakStart": "2026-11-11",
-      "peakEnd": "2026-11-13",
-      "recentStart": "2026-12-04",
-      "recentEnd": "2026-12-06",
-      "peakImpressions": 20,
-      "recentImpressions": 2,
-      "score": 54,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 39,
+      "recentImpressions": 12,
+      "score": 81,
       "signal": "uncertain",
-      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "basis": "Visibilité récente : 39 impressions sur trois jours, puis 12 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": 0,
+      "impressionRatio": 0.385,
       "focusQueries": [
-        "reparation four",
-        "réparation d'équipements électriques bourgogne-franche-comté",
-        "électroménager dijon"
+        "accrobranche reunion maido",
+        "accrobranche 974 maïdo",
+        "accrobranche maido",
+        "accro branche maido",
+        "accrobranche maïdo"
+      ]
+    },
+    {
+      "url": "/articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/",
+      "title": "Spectacles pour enfants à Nantes en février 2027: que choisir pendant les vacances ?",
+      "category": "evenements",
+      "publishedAt": "2026-11-28T01:57:17+01:00",
+      "location": {
+        "city": "Nantes",
+        "department": "Loire-Atlantique",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 11,
+      "rapidDrop": true,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-01",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 63,
+      "recentImpressions": 20,
+      "score": 129,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 63 impressions sur trois jours, puis 20 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.286,
+      "focusQueries": [
+        "spectacle enfant nantes 2027",
+        "autres spectacles",
+        "janvier ou février 2027",
+        "nantes",
+        "spectacle enfants nantes 2027"
       ]
     },
     {
@@ -170,12 +234,12 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
         "department": "Moselle",
         "region": "Grand Est"
       },
-      "ageDays": 15,
+      "ageDays": 16,
       "rapidDrop": true,
       "peakStart": "2026-11-26",
       "peakEnd": "2026-11-28",
-      "recentStart": "2026-12-04",
-      "recentEnd": "2026-12-06",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-07",
       "peakImpressions": 29,
       "recentImpressions": 0,
       "score": 87,
@@ -200,12 +264,12 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
         "department": "Lozère",
         "region": "Occitanie"
       },
-      "ageDays": 17,
+      "ageDays": 18,
       "rapidDrop": true,
       "peakStart": "2026-11-24",
       "peakEnd": "2026-11-26",
-      "recentStart": "2026-12-04",
-      "recentEnd": "2026-12-06",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-07",
       "peakImpressions": 23,
       "recentImpressions": 0,
       "score": 69,
@@ -230,42 +294,12 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
         "department": "Côtes-d'Armor",
         "region": "Bretagne"
       },
-      "ageDays": 18,
+      "ageDays": 19,
       "rapidDrop": true,
       "peakStart": "2026-11-30",
       "peakEnd": "2026-12-02",
-      "recentStart": "2026-12-04",
-      "recentEnd": "2026-12-06",
-      "peakImpressions": 29,
-      "recentImpressions": 6,
-      "score": 69,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Natur'Armor 2027 Paimpol",
-        "festival nature Bretagne famille",
-        "sortie enfants Côtes-d'Armor février 2027"
-      ]
-    },
-    {
-      "url": "/articles/evenements/fete-du-citron-2027-a-menton-en-famille-que-voir-et-combien-prevoir/",
-      "title": "Fête du Citron 2027 à Menton en famille: que voir et combien prévoir ?",
-      "category": "evenements",
-      "publishedAt": "2026-11-08T17:56:31+01:00",
-      "location": {
-        "city": "Menton",
-        "department": "Alpes-Maritimes",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-11-23",
-      "peakEnd": "2026-11-25",
-      "recentStart": "2026-12-04",
-      "recentEnd": "2026-12-06",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-07",
       "peakImpressions": 29,
       "recentImpressions": 8,
       "score": 63,
@@ -275,40 +309,9 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
       "positionDelta": null,
       "impressionRatio": null,
       "focusQueries": [
-        "Fête du Citron 2027 Menton famille",
-        "Fête du Citron enfants tarifs",
-        "corso Menton 2027"
-      ]
-    },
-    {
-      "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
-      "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
-      "category": "evenements",
-      "publishedAt": "2026-11-01T12:31:31.335Z",
-      "location": {
-        "city": "Eckbolsheim",
-        "department": "Bas-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 37,
-      "rapidDrop": false,
-      "peakStart": "2026-11-23",
-      "peakEnd": "2026-11-29",
-      "recentStart": "2026-11-30",
-      "recentEnd": "2026-12-06",
-      "peakImpressions": 219,
-      "recentImpressions": 107,
-      "score": 112,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Cirque de Noël d’Alsace 2026",
-        "cirque de Noël Strasbourg enfants horaires",
-        "Cirque de Noël Eckbolsheim billets",
-        "cirque parking Zénith Strasbourg tram"
+        "Natur'Armor 2027 Paimpol",
+        "festival nature Bretagne famille",
+        "sortie enfants Côtes-d'Armor février 2027"
       ]
     },
     {
@@ -321,15 +324,15 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
         "department": "Nièvre",
         "region": "Bourgogne-Franche-Comté"
       },
-      "ageDays": 49,
+      "ageDays": 50,
       "rapidDrop": false,
-      "peakStart": "2026-11-23",
-      "peakEnd": "2026-11-29",
-      "recentStart": "2026-11-30",
-      "recentEnd": "2026-12-06",
-      "peakImpressions": 1387,
-      "recentImpressions": 1279,
-      "score": 108,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 1457,
+      "recentImpressions": 1174,
+      "score": 283,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
@@ -351,15 +354,15 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
         "department": "Loire-Atlantique",
         "region": "Pays de la Loire"
       },
-      "ageDays": 35,
+      "ageDays": 36,
       "rapidDrop": false,
       "peakStart": "2026-11-23",
       "peakEnd": "2026-11-29",
-      "recentStart": "2026-11-30",
-      "recentEnd": "2026-12-06",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
       "peakImpressions": 451,
-      "recentImpressions": 346,
-      "score": 105,
+      "recentImpressions": 321,
+      "score": 130,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
@@ -372,6 +375,66 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
       ]
     },
     {
+      "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T12:31:31.335Z",
+      "location": {
+        "city": "Eckbolsheim",
+        "department": "Bas-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 38,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 219,
+      "recentImpressions": 99,
+      "score": 120,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Cirque de Noël d’Alsace 2026",
+        "cirque de Noël Strasbourg enfants horaires",
+        "Cirque de Noël Eckbolsheim billets",
+        "cirque parking Zénith Strasbourg tram"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine/",
+      "title": "Maison du Coco à Saint-Leu: faut-il réserver l'atelier ou visiter seulement le domaine?",
+      "category": "cuisine",
+      "publishedAt": "2026-09-11T02:02:10+02:00",
+      "location": {
+        "city": "Saint-Leu",
+        "department": "La Réunion",
+        "region": "La Réunion"
+      },
+      "ageDays": 89,
+      "rapidDrop": false,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 265,
+      "recentImpressions": 183,
+      "score": 82,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Maison du Coco Saint-Leu",
+        "atelier coco La Réunion"
+      ]
+    },
+    {
       "url": "/articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/",
       "title": "Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël",
       "category": "evenements",
@@ -381,15 +444,15 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
         "department": "Maine-et-Loire",
         "region": "Pays de la Loire"
       },
-      "ageDays": 39,
+      "ageDays": 40,
       "rapidDrop": false,
       "peakStart": "2026-11-10",
       "peakEnd": "2026-11-16",
-      "recentStart": "2026-11-30",
-      "recentEnd": "2026-12-06",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
       "peakImpressions": 183,
-      "recentImpressions": 153,
-      "score": 65,
+      "recentImpressions": 143,
+      "score": 75,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
@@ -403,6 +466,38 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
       ]
     },
     {
+      "url": "/articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/",
+      "title": "Marchés de Noël de Tours 2026 en famille: horaires, animations et budget",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T21:29:25.946Z",
+      "location": {
+        "city": "Tours",
+        "department": "Indre-et-Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 42,
+      "rapidDrop": false,
+      "peakStart": "2026-11-21",
+      "peakEnd": "2026-11-27",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 47,
+      "recentImpressions": 30,
+      "score": 52,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Tours 2026",
+        "Village Gourmand Tours 2026",
+        "grande roue Tours Noël 2026",
+        "patinoire roller Tours",
+        "Noël Tours en famille"
+      ]
+    },
+    {
       "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
       "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
       "category": "evenements",
@@ -412,15 +507,15 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
         "department": "Aude",
         "region": "Occitanie"
       },
-      "ageDays": 18,
+      "ageDays": 19,
       "rapidDrop": false,
       "peakStart": "2026-11-22",
       "peakEnd": "2026-11-28",
-      "recentStart": "2026-11-30",
-      "recentEnd": "2026-12-06",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
       "peakImpressions": 317,
-      "recentImpressions": 257,
-      "score": 60,
+      "recentImpressions": 267,
+      "score": 50,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
@@ -442,15 +537,15 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
         "department": "Gironde",
         "region": "Nouvelle-Aquitaine"
       },
-      "ageDays": 72,
+      "ageDays": 73,
       "rapidDrop": false,
       "peakStart": "2026-11-14",
       "peakEnd": "2026-11-20",
-      "recentStart": "2026-11-30",
-      "recentEnd": "2026-12-06",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
       "peakImpressions": 98,
-      "recentImpressions": 45,
-      "score": 53,
+      "recentImpressions": 49,
+      "score": 49,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
@@ -460,38 +555,6 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
         "Planète Préhistorique Bordeaux enfants",
         "Bassins des Lumières dinosaures"
       ]
-    },
-    {
-      "url": "/articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/",
-      "title": "Marchés de Noël de Tours 2026 en famille: horaires, animations et budget",
-      "category": "evenements",
-      "publishedAt": "2026-10-28T21:29:25.946Z",
-      "location": {
-        "city": "Tours",
-        "department": "Indre-et-Loire",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 41,
-      "rapidDrop": false,
-      "peakStart": "2026-11-21",
-      "peakEnd": "2026-11-27",
-      "recentStart": "2026-11-30",
-      "recentEnd": "2026-12-06",
-      "peakImpressions": 47,
-      "recentImpressions": 32,
-      "score": 50,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "marché de Noël Tours 2026",
-        "Village Gourmand Tours 2026",
-        "grande roue Tours Noël 2026",
-        "patinoire roller Tours",
-        "Noël Tours en famille"
-      ]
     }
   ],
   "strongPages": [
@@ -499,73 +562,73 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
       "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
       "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
       "category": "evenements",
-      "recentImpressions": 1360,
-      "recentClicks": 46,
-      "recentPosition": 6.763,
-      "retention": 2.715
-    },
-    {
-      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
-      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
-      "category": "voyages",
-      "recentImpressions": 1760,
-      "recentClicks": 11,
-      "recentPosition": 8.424,
-      "retention": 1.058
-    },
-    {
-      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
-      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
-      "category": "evenements",
-      "recentImpressions": 1279,
-      "recentClicks": 10,
-      "recentPosition": 8.957,
-      "retention": 0.922
+      "recentImpressions": 1287,
+      "recentClicks": 43,
+      "recentPosition": 6.82,
+      "retention": 2.294
     },
     {
       "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
       "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
       "category": "evenements",
-      "recentImpressions": 476,
-      "recentClicks": 10,
-      "recentPosition": 7.153,
-      "retention": 0.907
-    },
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 331,
-      "recentClicks": 9,
-      "recentPosition": 5.097,
-      "retention": 0.823
-    },
-    {
-      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
-      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
-      "category": "evenements",
-      "recentImpressions": 1018,
-      "recentClicks": 8,
-      "recentPosition": 8.196,
-      "retention": 0.743
+      "recentImpressions": 493,
+      "recentClicks": 11,
+      "recentPosition": 7.233,
+      "retention": 0.939
     },
     {
       "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
       "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
       "category": "maison",
-      "recentImpressions": 180,
+      "recentImpressions": 193,
+      "recentClicks": 11,
+      "recentPosition": 5.839,
+      "retention": 1.787
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 1733,
+      "recentClicks": 9,
+      "recentPosition": 8.246,
+      "retention": 1.042
+    },
+    {
+      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
+      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
+      "category": "evenements",
+      "recentImpressions": 1174,
+      "recentClicks": 9,
+      "recentPosition": 8.973,
+      "retention": 0.806
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 1095,
       "recentClicks": 8,
-      "recentPosition": 6.033,
-      "retention": 1.667
+      "recentPosition": 8.251,
+      "retention": 0.799
     },
     {
       "url": "/articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/",
       "title": "À pas contés 2027 à Dijon: quels spectacles choisir en famille?",
       "category": "evenements",
-      "recentImpressions": 64,
+      "recentImpressions": 75,
+      "recentClicks": 7,
+      "recentPosition": 5.213,
+      "retention": 0.938
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 321,
       "recentClicks": 6,
-      "recentPosition": 5.484,
-      "retention": 0.8
+      "recentPosition": 5.249,
+      "retention": 0.799
     },
     {
       "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
@@ -573,22 +636,22 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
       "category": "maison",
       "recentImpressions": 181,
       "recentClicks": 5,
-      "recentPosition": 9.945,
+      "recentPosition": 10.492,
       "retention": 0.973
     },
     {
-      "url": "/articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/",
-      "title": "Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants?",
-      "category": "cuisine",
-      "recentImpressions": 36,
+      "url": "/articles/vie-pratique/cars-lio-dans-l-herault-en-famille-billets-tram-et-poussettes/",
+      "title": "Cars liO dans l'Hérault en famille: billets, tram et poussettes",
+      "category": "vie-pratique",
+      "recentImpressions": 115,
       "recentClicks": 5,
-      "recentPosition": 5.361,
-      "retention": 1.059
+      "recentPosition": 8.113,
+      "retention": 1.198
     }
   ],
   "excluded": {
-    "expired": 221,
-    "cooling": 64
+    "expired": 222,
+    "cooling": 67
   },
   "warnings": [
     "Diagnostics par requêtes : 5/5.",
@@ -596,524 +659,344 @@ Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlis
   ]
 }
 
-## Module Radar embarqué
+## Catalogue ciblé (doublons et publications récentes)
 
-Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+### Articles comparables et publications récentes
 
-```javascript
-// Pure JavaScript: usable in Node or a connector orchestration runtime.
-const DAY = 86400000;
-const dayNumber = (date) => {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
-    throw new Error("Date GSC invalide.");
-  const value = Date.parse(`${date}T00:00:00Z`);
-  if (
-    !Number.isFinite(value) ||
-    new Date(value).toISOString().slice(0, 10) !== date
-  )
-    throw new Error("Date GSC invalide.");
-  return value / DAY;
-};
-const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
-const round = (value) => Math.round(value * 1000) / 1000;
-export function unwrapRows(response) {
-  const value = response?.structuredContent ?? response;
-  if (response?.isError || (value.status && value.status !== "done"))
-    throw new Error("GSC indisponible ou traitement incomplet.");
-  const rows = Array.isArray(value) ? value : value.data;
-  if (
-    !Array.isArray(rows) ||
-    value.truncated === true ||
-    value.has_more === true ||
-    (value.total_rows !== undefined && value.total_rows !== rows.length)
-  )
-    throw new Error("Réponse GSC absente ou tronquée.");
-  // Conservative per-response threshold, not a claimed Windsor plan limit.
-  // Concatenated arrays are allowed after each response has been checked.
-  if (!Array.isArray(value) && rows.length >= 5000)
-    throw new Error(
-      "Réponse GSC potentiellement plafonnée; découper la période.",
-    );
-  if (rows.some((row) => row.search_type && row.search_type !== "web"))
-    throw new Error(
-      "Le périmètre Radar doit contenir seulement la recherche web.",
-    );
-  return rows;
-}
-export function canonicalPage(value) {
-  // Some connector runtimes do not expose the URL global.
-  if (typeof value !== "string") return undefined;
-  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
-  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
-  if (path.split("/").some((part) => part === "." || part === ".."))
-    return undefined;
-  return path;
-}
-const metric = (row, name) => {
-  const value = Number(row[name]);
-  if (
-    row[name] === null ||
-    row[name] === undefined ||
-    !Number.isFinite(value) ||
-    value < 0
-  )
-    throw new Error(`Métrique GSC invalide: ${name}.`);
-  return value;
-};
-function addMetric(target, row) {
-  const impressions = metric(row, "impressions");
-  target.impressions += impressions;
-  target.clicks += metric(row, "clicks");
-  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
-}
-const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
-const view = (sum, days = 7) => ({
-  impressions: round(sum.impressions),
-  clicks: round(sum.clicks),
-  impressionsPerDay: round(sum.impressions / days),
-  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
-});
-function windowSum(days, start, end) {
-  const result = empty();
-  for (let date = start; date <= end; date++) {
-    const row = days.get(date);
-    if (row) for (const key of Object.keys(result)) result[key] += row[key];
-  }
-  return result;
-}
-export function buildRadarShortlist(
-  response,
-  catalog,
-  {
-    now = new Date().toISOString(),
-    siteRows,
-    from,
-    limit = 15,
-    history = [],
-  } = {},
-) {
-  const rows = unwrapRows(response);
-  const site = siteRows ? unwrapRows(siteRows) : rows;
-  if (!site.length)
-    throw new Error("GSC ne retourne aucune journée consolidée.");
-  const siteDays = site.map((row) => dayNumber(row.date));
-  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
-  const observedStart = siteDays.reduce(
-    (min, date) => Math.min(min, date),
-    Infinity,
-  );
-  const today = dayNumber(now.slice(0, 10));
-  if (end > today || today - end > 7)
-    throw new Error(
-      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
-    );
-  // Never create comparison weeks before the first observed site day.
-  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
-  if (!Number.isFinite(start) || end - start < 13)
-    throw new Error("Au moins 14 jours GSC sont nécessaires.");
-  const byPage = new Map();
-  for (const row of rows) {
-    const page = canonicalPage(row.page),
-      date = dayNumber(row.date);
-    if (!page || date < start || date > end) continue;
-    if (!byPage.has(page)) byPage.set(page, new Map());
-    const days = byPage.get(page);
-    if (!days.has(date)) days.set(date, empty());
-    addMetric(days.get(date), row);
-  }
-  const entries = [];
-  for (const article of catalog) {
-    const page = canonicalPage(article.url);
-    if (
-      !page ||
-      article.status === "draft" ||
-      Date.parse(article.publishedAt) > Date.parse(now)
-    )
-      continue;
-    const days = byPage.get(page) ?? new Map();
-    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
-    const firstDay = Math.max(start, publishedDay);
-    // Three days of growth followed by three consolidated days of decline
-    // can be detected before a new page has two full GSC weeks.
-    if (end - firstDay < 5) continue;
-    const recent = windowSum(days, end - 6, end);
-    const recent3 = windowSum(days, end - 2, end);
-    let peak3 = empty(), peak3Start = firstDay;
-    for (let first = firstDay; first + 2 < end - 2; first++) {
-      const sum = windowSum(days, first, first + 2);
-      if (sum.impressions > peak3.impressions) {
-        peak3 = sum;
-        peak3Start = first;
-      }
-    }
-    let peak7 = empty(), peak7Start = firstDay;
-    if (end - firstDay >= 13) {
-      for (let first = firstDay; first + 6 < end - 6; first++) {
-        const sum = windowSum(days, first, first + 6);
-        if (sum.impressions > peak7.impressions) {
-          peak7 = sum;
-          peak7Start = first;
-        }
-      }
-    }
-    const total = windowSum(days, firstDay, end);
-    const expired = Boolean(
-      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
-    );
-    const reviewDue = Boolean(
-      article.reviewAt && article.reviewAt <= now.slice(0, 10),
-    );
-    const lastRefresh = history
-      .filter((item) => item.url === page && item.mode === "refresh")
-      .map((item) => item.publishedAt)
-      .sort()
-      .at(-1);
-    const cooling = Boolean(
-      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
-    );
-    const ageDays = today - publishedDay;
-    const firstVisible = [...days]
-      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
-      .map(([date]) => date)
-      .sort((a, b) => a - b)[0];
-    const newlyVisible =
-      ageDays <= 30 ||
-      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
-    const rapidDrop =
-      newlyVisible &&
-      peak3.impressions >= 20 &&
-      peak3.impressions - recent3.impressions >= 15 &&
-      recent3.impressions <= peak3.impressions * 0.35;
-    const weeklyDecline = end - firstDay >= 13
-      ? Math.max(0, peak7.impressions - recent.impressions) *
-        Math.min(1, peak7.impressions / 35) *
-        Math.min(1, total.impressions / 50)
-      : 0;
-    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
-    const recentPosition = recent.impressions
-      ? recent.positionSum / recent.impressions
-      : null;
-    const clickPotentialScore =
-      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
-        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
-        : 0;
-    const searchPotential =
-      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
-    const score =
-      expired || cooling
-        ? 0
-        : Math.max(rapidScore, weeklyDecline, clickPotentialScore) +
-          (reviewDue ? 35 : 0);
-    // Recent pages must use available, non-overlapping three-day windows.
-    const shortWindow = rapidDrop || end - firstDay < 13;
-    const peak = shortWindow ? peak3 : peak7;
-    const peakStart = shortWindow ? peak3Start : peak7Start;
-    const peakDays = shortWindow ? 3 : 7;
-    const comparedRecent = shortWindow ? recent3 : recent;
-    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
-    const retention = peak.impressions
-      ? comparedRecent.impressions / peak.impressions
-      : 1;
-    entries.push({
-      url: page,
-      title: article.title,
-      category: article.category,
-      location: article.location,
-      keywords: article.keywords ?? article.topic?.keywords ?? [],
-      publishedAt: article.publishedAt,
-      eventEndsAt: article.eventEndsAt,
-      reviewAt: article.reviewAt,
-      expired,
-      cooling,
-      reviewDue,
-      ageDays,
-      rapidDrop,
-      peakStart: isoDay(peakStart),
-      peakEnd: isoDay(peakStart + peakDays - 1),
-      recentStart: isoDay(comparedRecentStart),
-      recentEnd: isoDay(end),
-      peak: view(peak, peakDays),
-      recent: view(comparedRecent, peakDays),
-      retention: round(retention),
-      score: round(score),
-      signal: searchPotential ? "search_potential" : "needs_query_check",
-      basis: rapidDrop
-        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
-        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      ...(searchPotential
-        ? {
-            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
-            commonQueries: null,
-            positionDelta: null,
-            impressionRatio: null,
-            focusQueries: (Array.isArray(article.keywords)
-              ? article.keywords
-              : Array.isArray(article.topic?.keywords)
-                ? article.topic.keywords
-                : []
-            ).slice(0, 5),
-          }
-        : {}),
-    });
-  }
-  return {
-    schemaVersion: 1,
-    retrievedAt: now,
-    dataThrough: isoDay(end),
-    from: isoDay(start),
-    caveat:
-      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
-    refresh: entries
-      .filter((item) => item.score > 0)
-      .sort((a, b) =>
-        Number(b.rapidDrop && b.category !== "evenements") -
-          Number(a.rapidDrop && a.category !== "evenements") ||
-        Number(b.rapidDrop) - Number(a.rapidDrop) ||
-        b.score - a.score ||
-        a.url.localeCompare(b.url))
-      .slice(0, limit),
-    strongPages: entries
-      .filter(
-        (item) =>
-          !item.expired &&
-          item.recent.impressions >= 35 &&
-          item.retention >= 0.5,
-      )
-      .sort(
-        (a, b) =>
-          b.recent.clicks - a.recent.clicks ||
-          b.recent.impressions - a.recent.impressions ||
-          a.url.localeCompare(b.url),
-      )
-      .slice(0, 10),
-    excluded: {
-      expired: entries.filter((item) => item.expired).length,
-      cooling: entries.filter((item) => item.cooling).length,
-    },
-  };
-}
-export function diagnoseQueries(peakResponse, recentResponse) {
-  const aggregate = (response) => {
-    const result = new Map();
-    for (const row of unwrapRows(response)) {
-      if (typeof row.query !== "string")
-        throw new Error("Requête GSC manquante.");
-      if (!result.has(row.query)) result.set(row.query, empty());
-      addMetric(result.get(row.query), row);
-    }
-    return result;
-  };
-  const peak = aggregate(peakResponse),
-    recent = aggregate(recentResponse);
-  const common = [...peak.keys()].filter(
-    (query) =>
-      peak.get(query).impressions >= 10 &&
-      (recent.get(query)?.impressions ?? 0) >= 3,
-  );
-  let weight = 0,
-    change = 0;
-  for (const query of common) {
-    const first = peak.get(query),
-      last = recent.get(query);
-    const w = Math.min(first.impressions, last.impressions);
-    weight += w;
-    change +=
-      w *
-      (last.positionSum / last.impressions -
-        first.positionSum / first.impressions);
-  }
-  const delta = weight ? change / weight : null;
-  const total = (values) =>
-    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
-  const ratio = total(peak) ? total(recent) / total(peak) : null;
-  return {
-    signal:
-      delta !== null && delta >= 3
-        ? "rank_loss"
-        : delta !== null &&
-            Math.abs(delta) <= 2 &&
-            ratio !== null &&
-            ratio <= 0.25
-          ? "coverage_loss"
-          : "uncertain",
-    commonQueries: common.length,
-    positionDelta: delta === null ? null : round(delta),
-    impressionRatio: ratio === null ? null : round(ratio),
-    queries: [...new Set([...peak.keys(), ...recent.keys()])]
-      .map((query) => ({
-        query,
-        peak: view(peak.get(query) ?? empty()),
-        recent: view(recent.get(query) ?? empty()),
-      }))
-      .sort((a, b) => b.peak.impressions - a.peak.impressions),
-    caveat:
-      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
-  };
-}
-// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
-export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
-  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
-  const signal =
-    item.signal === "search_potential" && diagnosis.signal === "uncertain"
-      ? "search_potential"
-      : diagnosis.signal;
-  const priority = (query) => {
-    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
-    const lostPositions =
-      query.peak.position !== null && query.recent.position !== null
-        ? Math.max(0, query.recent.position - query.peak.position)
-        : 0;
-    if (signal === "rank_loss")
-      return query.peak.impressions >= 10 && query.recent.impressions >= 3
-        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
-        : 0;
-    if (signal === "search_potential") return query.recent.impressions;
-    return lostImpressions;
-  };
-  const relevantQueries = diagnosis.queries
-    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
-    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
-    .slice(0, 5)
-    .map(({ query }) => query);
-  const basis =
-    item.basis + " " +
-    (signal === "rank_loss"
-      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
-      : signal === "coverage_loss"
-        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
-        : signal === "search_potential"
-          ? "Les requêtes visibles ne démontrent pas une perte de classement."
-          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
-  return {
-    ...item,
-    signal,
-    basis,
-    commonQueries: diagnosis.commonQueries,
-    positionDelta: diagnosis.positionDelta,
-    impressionRatio: diagnosis.impressionRatio,
-    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
-  };
-}
+- /articles/bons-plans/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir/ | Sainte-Chapelle et Conciergerie en famille à Paris: quels billets choisir ? | bons-plans | Paris, Paris, Île-de-France
+- /articles/sorties/musee-grevin-a-paris-en-famille-que-voir-et-quel-billet-choisir/ | Musée Grévin à Paris en famille: que voir et quel billet choisir? | sorties | Paris, Paris, Île-de-France
+- /articles/evenements/salon-du-chocolat-paris-2026-avec-des-enfants-quel-billet-choisir-et-quels-ateliers-reserver/ | Salon du Chocolat Paris 2026 avec des enfants: quel billet choisir et quels ateliers réserver | evenements | Paris, Paris, Île-de-France
+- /articles/activites/jeux-nature-gratuits-au-parc-floral-de-paris-le-18-novembre-2026-quel-jeu-selon-l-age/ | Jeux nature gratuits au Parc floral de Paris le 18 novembre 2026 | activites | Paris, Paris, Île-de-France
+- /articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/ | Parc animalier d'Auvergne en famille: billets, animaux et conseils de visite | activites | Ardes, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/activites/parc-animalier-d-ecouves-en-famille-tarifs-horaires-et-conseils-pour-la-visite/ | Parc animalier d'Ecouves en famille: tarifs, horaires et conseils pour la visite | activites | Le Bouillon, Orne, Normandie
+- /articles/activites/parc-animalier-de-gramat-en-famille-animaux-duree-et-conseils-de-visite/ | Parc animalier de Gramat en famille: billets, Noël et conseils de visite | activites | Gramat, Lot, Occitanie
+- /articles/activites/l-aventure-michelin-en-famille-a-clermont-ferrand/ | L’Aventure Michelin en famille à Clermont-Ferrand | activites | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/ | Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois | activites | Saint-Paul, La Réunion, La Réunion
+- /articles/activites/kayak-transparent-a-trou-d-eau-decouvrir-le-lagon-en-famille/ | Kayak transparent à Trou d’Eau: découvrir le lagon en famille | activites | Saint-Paul, La Réunion, La Réunion
+- /articles/bons-plans/musees-a-la-reunion-en-famille-quel-pass-choisir-pour-economiser/ | Musées à La Réunion en famille: quel pass choisir pour économiser ? | bons-plans | La Réunion, La Réunion
+- /articles/voyages/visiter-la-cite-du-volcan-en-famille-a-la-reunion/ | Visiter la Cité du Volcan en famille à La Réunion | voyages | Le Tampon, La Réunion, La Réunion
+- /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes en février 2027: que choisir pendant les vacances ? | evenements | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/ | Noël à Nantes 2026: marché de Noël et Voyage en hiver en famille | evenements | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/evenements/la-folle-journee-de-nantes-2027-en-famille-decouvrir-beethoven-avec-les-enfants/ | La Folle Journée de Nantes 2027 en famille: découvrir Beethoven avec les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/sorties/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/ | Illusion Nantes en famille: jouer avec les trompe-l’œil | sorties | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/evenements/seraphine-louis-a-metz-decouvrir-l-exposition-avec-les-enfants/ | Séraphine Louis à Metz: découvrir l’exposition avec les enfants | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/dinosaures-de-provence-a-marseille-les-fossiles-a-decouvrir-en-famille/ | Dinosaures de Provence à Marseille: les fossiles à découvrir en famille | evenements | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/sorties/lascaux-iv-en-famille-decouvrir-les-peintures-et-choisir-sa-visite/ | Lascaux IV en famille: découvrir les peintures et choisir sa visite | sorties | Montignac-Lascaux, Dordogne, Nouvelle-Aquitaine
+- /articles/voyages/chaumont-photo-sur-loire-2026-2027-decouvrir-la-photographie-en-famille/ | Chaumont-Photo-sur-Loire 2026-2027: découvrir la photographie en famille | voyages | Chaumont-sur-Loire, Loir-et-Cher, Centre-Val de Loire
+- /articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/ | Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ? | evenements | Lozère, Occitanie
+- /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/bons-plans/pass-lozere-comment-profiter-des-reductions-en-famille/ | Pass'Lozère: comment profiter des réductions en famille | bons-plans | Mende, Lozère, Occitanie
+- /articles/evenements/bedecine-2026-a-illzach-en-famille-ateliers-et-spectacles-selon-l-age/ | Bédéciné 2026 à Illzach en famille: ateliers, spectacles et billets | evenements | Illzach, Haut-Rhin, Grand Est
+- /articles/evenements/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille/ | Natur’Armor 2027 à Paimpol: préparer sa visite en famille | evenements | Paimpol, Côtes-d'Armor, Bretagne
+- /articles/activites/aquarium-marin-de-tregastel-en-famille-decouvrir-les-animaux-de-la-manche/ | Aquarium marin de Trégastel en famille: découvrir les animaux de la Manche | activites | Trégastel, Côtes-d'Armor, Bretagne
+- /articles/cuisine/biscuiterie-menou-a-plougonver-une-visite-gratuite-a-prevoir-avec-les-enfants/ | Biscuiterie Ménou à Plougonver: une visite gratuite à prévoir avec les enfants | cuisine | Plougonver, Côtes-d'Armor, Bretagne
+- /articles/parentalite/maison-des-parents-a-guingamp-quand-y-aller-et-quel-service-choisir/ | Maison des Parents à Guingamp: quand y aller et quel service choisir ? | parentalite | Guingamp, Côtes-d'Armor, Bretagne
+- /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille | evenements | Nevers, Nièvre, Bourgogne-Franche-Comté
+- /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | Noël à Caen 2026 en famille: marché de Noël et visite illuminée | evenements | Caen, Calvados, Normandie
+- /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | Noël à Pau 2026 en famille: marchés, village et illuminations | evenements | Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine
+- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
+- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
+- /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille | evenements | Champs-sur-Marne, Seine-et-Marne, Île-de-France
+- /articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/ | Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille | evenements | Eckbolsheim, Bas-Rhin, Grand Est
+- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
+- /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | Visite Disney à Strasbourg au 5e Lieu: dates et billets de Noël 2026 | activites | Strasbourg, Bas-Rhin, Grand Est
+- /articles/vie-pratique/parking-relais-a-strasbourg-en-famille-comment-choisir-son-p-r-et-son-forfait/ | Parking-relais à Strasbourg en famille: comment choisir son P+R et son forfait | vie-pratique | Strasbourg, Bas-Rhin, Grand Est
+- /articles/cuisine/maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine/ | Maison du Coco à Saint-Leu: faut-il réserver l'atelier ou visiter seulement le domaine? | cuisine | Saint-Leu, La Réunion, La Réunion
+- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
+- /articles/cuisine/atelier-de-cuisine-nicoise-a-nice-faut-il-reserver-avec-des-enfants/ | Atelier de cuisine niçoise à Nice: faut-il réserver avec des enfants? | cuisine | Nice, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/sorties/aquarium-reunion-fermeture-2026-visite-famille/ | Aquarium de La Réunion fermé depuis le 17 août 2026: quand pourra-t-on revenir en famille ? | sorties | Saint-Gilles-les-Bains, La Réunion, La Réunion
+- /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël | evenements | Angers, Maine-et-Loire, Pays de la Loire
+- /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
+- /articles/vie-pratique/garde-d-enfants-sur-horaires-atypiques-a-angers-qui-peut-demander-l-aide-du-ccas/ | Garde d'enfants sur horaires atypiques à Angers: qui peut demander l'aide du CCAS? | vie-pratique | Angers, Maine-et-Loire, Pays de la Loire
+- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
+- /articles/evenements/ville-de-noel-d-arras-2026-en-famille-grande-roue-patinoire-et-horaires/ | Ville de Noël d’Arras 2026 en famille: horaires, attractions et budget | evenements | Arras, Pas-de-Calais, Hauts-de-France
+- /articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations | evenements | Reims, Marne, Grand Est
+- /articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/ | Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille | evenements | Sigean, Aude, Occitanie
+- /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | Réserve Africaine de Sigean: combien de temps prévoir entre safari et visite à pied ? | sorties | Sigean, Aude, Occitanie
+- /articles/evenements/chambly-kids-festival-2027-quatre-spectacles-pour-les-enfants-dates-et-ages/ | Chambly Kids Festival 2027: quatre spectacles pour les enfants, dates et âges | evenements | Chambly, Oise, Hauts-de-France
+- /articles/evenements/festival-tete-de-mioche-2027-a-l-horme-quels-spectacles-choisir-avec-les-enfants/ | Festival Tête de mioche 2027 à L'Horme: quels spectacles choisir avec les enfants ? | evenements | L'Horme, Loire, Auvergne-Rhône-Alpes
+- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/sorties/cite-du-vin-a-bordeaux-en-famille-tarifs-duree-et-conseils-de-visite/ | Cité du Vin à Bordeaux en famille: tarifs, durée et conseils de visite | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/sorties/visites-famille-art-deco-bordeaux-2026/ | Art déco à Bordeaux: deux visites en famille au MusBA en 2026 | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/bons-plans/bordeaux-citypass-en-famille-quel-pass-choisir-pour-economiser/ | Bordeaux CityPass en famille: quel pass choisir pour économiser ? | bons-plans | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/ | Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants | evenements | Le Mans, Sarthe, Pays de la Loire
+- /articles/voyages/le-mans-sans-voiture-avec-des-enfants-ou-dormir-et-comment-organiser-un-week-end/ | Le Mans sans voiture avec des enfants: où dormir et comment organiser un week-end | voyages | Le Mans, Sarthe, Pays de la Loire
+- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
+- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
+- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
+- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
+- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
+- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
+- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
+- /articles/evenements/marche-de-noel-100-cote-d-or-2026-a-dijon-samedi-ou-dimanche-avec-les-enfants/ | Marché de Noël 100 % Côte-d’Or à Dijon 2026: horaires, spectacles et Père Noël | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/evenements/festival-des-petits-explorateurs-2026-a-dijon-quels-ateliers-choisir-en-famille/ | Festival des Petits Explorateurs 2026 à Dijon: ateliers, horaires et tarifs | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
+- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
+- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/activites/parc-animalier-des-angles-en-famille-quel-circuit-choisir-et-comment-preparer-la-visite/ | Parc animalier des Angles en famille: quel circuit choisir et comment préparer la visite ? | activites | Les Angles, Pyrénées-Orientales, Occitanie
+- /articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/ | Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026 | maison | Caen, Calvados, Normandie
+- /articles/maison/decheteries-mobiles-a-lyon-que-peut-on-deposer-et-quand-preferer-une-decheterie-fixe/ | Déchèteries mobiles à Lyon: que peut-on déposer et quand préférer une déchèterie fixe? | maison | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/activites/musee-soulages-a-rodez-les-activites-famille-a-reserver-pour-l-ete-2026/ | Musée Soulages à Rodez en famille: que faire en septembre 2026? | activites | Rodez, Aveyron, Occitanie
+- /articles/evenements/journees-europeennes-du-patrimoine-2026-en-famille-dates-programme-et-conseils/ | Journées européennes du patrimoine 2026 en famille: dates, programme et conseils | evenements
+- /articles/vie-pratique/cars-lio-dans-l-herault-en-famille-billets-tram-et-poussettes/ | Cars liO dans l'Hérault en famille: billets, tram et poussettes | vie-pratique | Montpellier, Hérault, Occitanie
+- /articles/voyages/montpellier-ou-sete-sans-voiture-avec-des-enfants-ou-poser-ses-valises/ | Montpellier ou Sète sans voiture avec des enfants: où poser ses valises ? | voyages | Montpellier, Hérault, Occitanie
+- /articles/bons-plans/cantine-au-college-dans-l-herault-jusqu-a-3-60-d-aide-par-repas/ | Cantine au collège dans l'Hérault: jusqu'à 3,60 € d'aide par repas | bons-plans | Montpellier, Hérault, Occitanie
+- /articles/parentalite/maisons-des-1000-jours-dans-l-herault-ou-trouver-un-accompagnement-gratuit/ | Maisons des 1000 jours dans l'Hérault: où trouver un accompagnement gratuit | parentalite | Montpellier, Hérault, Occitanie
+- /articles/activites/parc-animalier-de-la-barben-en-famille-preparer-sa-visite-en-hiver/ | Parc animalier de La Barben en famille: préparer sa visite en hiver | activites | La Barben, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/maison/compostage-dans-la-meuse-quelles-solutions-en-maison-ou-en-appartement/ | Compostage dans la Meuse: quelles solutions en maison ou en appartement? | maison | Meuse, Grand Est
+- /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/musee-de-la-romanite-en-famille-que-decouvrir-avec-les-enfants-a-nimes/ | Musée de la Romanité en famille: que découvrir avec les enfants à Nîmes? | voyages | Nîmes, Gard, Occitanie
+- /articles/activites/musee-du-pruneau-a-lafitte-sur-lot-une-visite-ludique-en-famille/ | Musée du Pruneau à Lafitte-sur-Lot: une visite ludique en famille | activites | Lafitte-sur-Lot, Lot-et-Garonne, Nouvelle-Aquitaine
+- /articles/maison/energie-et-humidite-en-isere-trois-kits-a-emprunter-pour-comprendre-son-logement/ | Énergie et humidité en Isère: trois kits à emprunter pour comprendre son logement | maison | Isère, Auvergne-Rhône-Alpes
+- /articles/sorties/planet-exotica-a-royan-en-famille-reptiles-dinosaures-et-jardins/ | Planet Exotica à Royan en famille: reptiles, dinosaures et jardins | sorties | Royan, Charente-Maritime, Nouvelle-Aquitaine
+- /articles/cuisine/musee-du-chocolat-a-fecamp-decouvrir-la-fabrication-du-chocolat-en-famille/ | Musée du chocolat à Fécamp: découvrir la fabrication du chocolat en famille | cuisine | Fécamp, Seine-Maritime, Normandie
+- /articles/activites/chateau-de-carrouges-en-famille-du-donjon-aux-appartements-meubles/ | Château de Carrouges en famille: du donjon aux appartements meublés | activites | Carrouges, Orne, Normandie
+- /articles/parentalite/trouver-un-mode-de-garde-dans-le-finistere-les-demarches-et-les-bons-contacts/ | Trouver un mode de garde dans le Finistère: les démarches et les bons contacts | parentalite | Finistère, Bretagne
+- /articles/vie-pratique/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison/ | Médiathèques de l'Oise: livres, films et activités numériques à la maison | vie-pratique | Oise, Hauts-de-France
+- /articles/cuisine/mont-d-or-du-haut-doubs-au-four-la-recette-sans-vin/ | Mont d’Or du Haut-Doubs au four: la recette sans vin | cuisine | Doubs, Bourgogne-Franche-Comté
+- /articles/evenements/carnaval-2027-a-fort-de-france-preparer-une-premiere-sortie-en-famille/ | Carnaval 2027 à Fort-de-France: préparer une première sortie en famille | evenements | Fort-de-France, Martinique, Martinique
+- /articles/maison/composter-en-famille-dans-le-grand-reims-avec-ou-sans-jardin/ | Composter en famille dans le Grand Reims, avec ou sans jardin | maison | Marne, Grand Est
+- /articles/sorties/musee-de-l-illusion-de-bordeaux-en-famille-experiences-et-conseils-de-visite/ | Musée de l'Illusion de Bordeaux en famille: expériences et conseils de visite | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/voyages/cilaos-en-famille-que-voir-en-une-journee-ou-avec-une-nuit-sur-place/ | Cilaos en famille: que voir en une journée ou avec une nuit sur place | voyages | Cilaos, La Réunion, La Réunion
+- /articles/activites/planetarium-de-saint-etienne-en-famille-quelles-seances-choisir-selon-l-age-des-enfants/ | Planétarium de Saint-Étienne en famille: quelles séances choisir selon l'âge des enfants? | activites | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-gard-jouer-rencontrer-d-autres-familles-et-trouver-du-soutien/ | Lieux d'accueil enfants-parents dans le Gard: jouer, rencontrer d'autres familles et trouver du soutien | parentalite | Gard, Occitanie
+- /articles/sorties/sea-life-val-d-europe-en-famille-que-voir-et-comment-preparer-la-visite/ | SEA LIFE Val d’Europe en famille: que voir et comment préparer la visite | sorties | Serris, Seine-et-Marne, Île-de-France
+- /articles/voyages/deux-jours-a-cayenne-en-famille-maisons-creoles-musees-et-marche/ | Deux jours à Cayenne en famille: maisons créoles, musées et marché | voyages | Cayenne, Guyane, Guyane
+- /articles/sorties/a-bastia-decouvrir-les-seismes-en-famille-a-la-casa-di-e-scenze/ | À Bastia, découvrir les séismes en famille à la Casa di e Scenze | sorties | Bastia, Haute-Corse, Corse
+- /articles/bons-plans/angers-city-pass-en-famille-quand-est-il-vraiment-rentable/ | Angers City Pass en famille: quand est-il vraiment rentable ? | bons-plans | Angers, Maine-et-Loire, Pays de la Loire
+- /articles/voyages/a-bouillante-rejoindre-les-ilets-pigeon-en-kayak-avec-ses-enfants/ | À Bouillante, rejoindre les îlets Pigeon en kayak avec ses enfants | voyages | Bouillante, Guadeloupe, Guadeloupe
+- /articles/sorties/pressoria-en-famille-a-ay-champagne-de-la-vigne-aux-bulles/ | Pressoria en famille à Aÿ-Champagne: de la vigne aux bulles | sorties | Aÿ-Champagne, Marne, Grand Est
+- /articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/ | Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit? | parentalite | Eure-et-Loir, Centre-Val de Loire
+- /articles/activites/depuis-sagone-decouvrir-le-maquis-corse-en-4x4-avec-des-enfants/ | Depuis Sagone, découvrir le maquis corse en 4x4 avec des enfants | activites | Corse-du-Sud, Corse
+- /articles/maison/garder-sa-maison-fraiche-en-martinique-ombre-ventilation-et-brasseurs-d-air/ | Garder sa maison fraîche en Martinique: ombre, ventilation et brasseurs d'air | maison | Martinique, Martinique
+
+### Historique Radar lié
+
+- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
+- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
+- opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
+- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
+- opportunity | /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | 2026-11-03T09:41:24.597Z
+- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
+- opportunity | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-10-30T21:26:32.584Z
+- refresh | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-11-23T07:35:53.457Z
+- opportunity | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-10-30T18:26:56.039Z
+- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-11-17T09:28:43.094Z
+- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-12-02T12:28:07.855Z
+- opportunity | /articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/ | 2026-10-24T15:27:41.430Z
+- refresh | /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | 2026-11-29T22:27:58.478Z
+- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
+- opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
+- refresh | /articles/activites/parc-animalier-de-gramat-en-famille-animaux-duree-et-conseils-de-visite/ | 2026-11-08T19:34:02.934Z
+- refresh | /articles/activites/parc-animalier-de-gramat-en-famille-animaux-duree-et-conseils-de-visite/ | 2026-11-23T22:33:54.938Z
+- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
+- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-10-02T18:25:59.965Z
+- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-11-21T13:54:20.292Z
+- opportunity | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-10-30T12:36:12.349Z
+- refresh | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-11-21T23:34:21.270Z
+- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-06T21:35:30.246Z
+- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
+- opportunity | /articles/evenements/ville-de-noel-d-arras-2026-en-famille-grande-roue-patinoire-et-horaires/ | 2026-10-29T20:30:33.011Z
+- refresh | /articles/evenements/ville-de-noel-d-arras-2026-en-famille-grande-roue-patinoire-et-horaires/ | 2026-11-23T13:28:43.287Z
+- refresh | /articles/voyages/visiter-la-cite-du-volcan-en-famille-a-la-reunion/ | 2026-11-12T22:37:09.211Z
+
+## Travaux éditoriaux en cours
+
+### Publication en cours
+
+- Branche: automation/publication-20261209-0904-transport-scolaire-dans-le-puy-de-dome-profiter-de-scolaire-toute-l-an
+- HEAD: publication: phase 1 transport-scolaire-dans-le-puy-de-dome-profiter-de-scolaire-toute-l-an
+
+## Sujet retenu
+Transport scolaire dans le Puy-de-Dôme: profiter de Scolaire+ toute l'année. L'abonnement régional permet aux élèves inscrits de voyager au-delà de leur trajet scolaire, sans supplément sur les lignes éligibles. Angle: utiliser ce droit pendant les vacances et les week-ends.
+
+## Besoin du lecteur
+Identifier les bénéficiaires, activer la carte Oùra, obtenir les billets à zéro euro, préparer un trajet et comprendre les exclusions et le coût des accompagnants. Expliquer les démarches si la carte manque ou ne fonctionne pas.
+
+## Valeur éditoriale
+Droit valable du 1er septembre 2026 au 31 août 2027. Distinguer validation dans les cars Région et billet à zéro euro obligatoire pour les trajets occasionnels en TER et cars Région Express, avec carte Oùra chargée. Expliquer les exclusions (réseaux urbains, certaines lignes saisonnières, transport à la demande), les périmètres scolaires locaux et les limites du titre provisoire. Illustrer par un trajet régional concret dont les horaires seront vérifiés en rédaction, sans promettre de gratuité aux parents. Mentionner la gratuité T2C le week-end, dispositif distinct, hors jours fériés en semaine. Vérifier les tarifs et conditions 2026-2027 dans les documents officiels. Sujet durable et utile avant Noël. Aucun doublon dans les 14 articles récents. Autre candidat vérifié: gratuité T2C seule, moins riche et de portée plus étroite.
+
+## Affiliation
+Aucune offre pertinente identifiée. Recherches ciblées GetYourGuide, Tiqets et Klook pour le transport régional scolaire: aucune offre correspondant au droit Scolaire+ ou à son billet à zéro euro identifiée. Location de voiture, vols, transferts, vélo et consigne ne répondent pas à la démarche. Pas de séjour ni de destination touristique principale justifiant un hébergement. Conserver les liens institutionnels nécessaires.
+
+## Sources de départ
+- Région, inscriptions et fonctionnement: https://www.laregionvoustransporte.fr/transport-scolaire/transport-scolaire-du-puy-de-dome/inscriptions-horaires-et-espace-transports-scolaires-du-puy-de-dome/
+- Région, FAQ et conditions: https://www.laregionvoustransporte.fr/transport-scolaire/transport-scolaire-du-puy-de-dome/contact-et-question-du-transport-scolaire-du-puy-de-dome/
+- Région, règlements et tarifs 2026-2027: https://www.laregionvoustransporte.fr/transport-scolaire/transport-scolaire-du-puy-de-dome/infos-et-documents-du-transport-scolaire-du-puy-de-dome/
+- Dépliant régional: https://storage.googleapis.com/is-wp-170-prod/uploads-prod/2026/06/cars_region_63_Depliant-puy-de-dome-famille-VF_2026-2027.pdf
+- Oùra, réseau départemental: https://www.oura.com/?reseaux_de_transport=cars-region-puy-de-dome
+- T2C, gratuité le week-end: https://www.t2c.fr/page/la-gratuite-les-samedis-et-dimanches
 
 
-/** Prepare one compact snapshot from one shortlist and per-page query responses. */
-export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
-  const shortlist = buildRadarShortlist(pageRows, catalog, options);
-  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
-  const refresh = shortlist.refresh.map((candidate, index) => {
-    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
-    const item = pair
-      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
-      : candidate;
-    return {
-      url: item.url,
-      title: item.title,
-      category: item.category,
-      publishedAt: item.publishedAt,
-      location: item.location,
-      ageDays: item.ageDays,
-      rapidDrop: item.rapidDrop,
-      peakStart: item.peakStart,
-      peakEnd: item.peakEnd,
-      recentStart: item.recentStart,
-      recentEnd: item.recentEnd,
-      peakImpressions: item.peak.impressions,
-      recentImpressions: item.recent.impressions,
-      score: item.score,
-      signal: item.signal,
-      basis: item.basis,
-      commonQueries: item.commonQueries ?? null,
-      positionDelta: item.positionDelta ?? null,
-      impressionRatio: item.impressionRatio ?? null,
-      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
-    };
-  });
-  return {
-    schemaVersion: 1,
-    generatedAt: options.now ?? new Date().toISOString(),
-    dataThrough: shortlist.dataThrough,
-    from: shortlist.from,
-    refresh,
-    strongPages: shortlist.strongPages.map((item) => ({
-      url: item.url,
-      title: item.title,
-      category: item.category,
-      recentImpressions: item.recent.impressions,
-      recentClicks: item.recent.clicks,
-      recentPosition: item.recent.position,
-      retention: item.retention,
-    })),
-    excluded: shortlist.excluded,
-    warnings: [
-      ...(options.warnings ?? []),
-      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
-      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
-    ],
-  };
-}
+### Destination en cours
 
-const STOP = new Set(
-  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
-    " ",
-  ),
-);
-const words = (value) =>
-  new Set(
-    String(value)
-      .replace(/œ/g, "oe")
-      .normalize("NFD")
-      .replace(/\p{Diacritic}/gu, "")
-      .toLowerCase()
-      .split(/[^a-z0-9]+/)
-      .filter((word) => word.length >= 3 && !STOP.has(word)),
-  );
-export function probableDuplicates(subject, catalog, limit = 5) {
-  const terms = words(
-    [
-      subject.title,
-      ...(subject.keywords ?? subject.topic?.keywords ?? []),
-    ].join(" "),
-  );
-  return catalog
-    .filter(
-      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
-    )
-    .map((article) => {
-      const candidate = words(
-        [
-          article.title,
-          ...(article.keywords ?? article.topic?.keywords ?? []),
-        ].join(" "),
-      );
-      const shared = [...terms].filter((word) => candidate.has(word));
-      const sameCity = Boolean(
-        subject.location?.city &&
-          subject.location.city === article.location?.city,
-      );
-      const sameDepartment = Boolean(
-        subject.location?.department &&
-          subject.location.department === article.location?.department,
-      );
-      return {
-        url: article.url,
-        title: article.title,
-        location: article.location,
-        sharedTerms: shared,
-        score:
-          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
-          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
-      };
-    })
-    .filter(
-      (item) =>
-        item.sharedTerms.length >= 2 ||
-        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
-    )
-    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
-    .slice(0, limit);
-}
+- Branche: automation/destination-20261010-0720-vincennes
+- HEAD: content: destination candidate Vincennes
+
+---
+result: enriched
+kind: city
+name: "Vincennes"
+url: "/destinations/ile-de-france/val-de-marne/vincennes/"
+intro:
+  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
+sections:
+  - title: "Une journée sur place : associer le château au Parc floral"
+    paragraphs:
+      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
+      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
+  - title: "Sur deux jours, garder le zoo pour une autre sortie"
+    paragraphs:
+      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
+      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
+  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
+    paragraphs:
+      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
+accommodation:
+  title: "Où dormir selon les sorties prévues ?"
+  paragraphs:
+    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
+sources:
+  - title: "Fam Space - Destination Vincennes et ses deux articles"
+    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Château de Vincennes en famille"
+    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
+    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
+    accessedAt: "2026-10-10"
+  - title: "Ville de Paris - Parc floral de Paris"
+    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Informations pratiques"
+    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
+    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
+    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Services et conseils de visite"
+    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
+    accessedAt: "2026-10-10"
+---
+
+### Destination en cours
+
+- Branche: automation/destination-20261013-0112-haut-rhin
+- HEAD: content: destination Haut-Rhin enrichment candidate
+
+---
+result: enriched
+kind: department
+name: "Haut-Rhin"
+url: "/destinations/grand-est/haut-rhin/"
+intro:
+  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
+sections:
+  - title: "Colmar pour les villages, Mulhouse pour les musées"
+    paragraphs:
+      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
+      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
+  - title: "Deux parcs à Ungersheim : prévoir deux journées"
+    paragraphs:
+      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
+      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
+  - title: "Ne pas confondre train et bus touristique"
+    paragraphs:
+      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
+accommodation:
+  title: "Où se baser dans le Haut-Rhin ?"
+  paragraphs:
+    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
+sources:
+  - title: "Fam Space - Haut-Rhin"
+    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
+    accessedAt: "2026-10-13"
+  - title: "Mulhouse Tourisme - Transports en commun"
+    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
+    accessedAt: "2026-10-13"
+  - title: "Parc du Petit Prince - Informations pratiques"
+    url: "https://parcdupetitprince.com/infos-pratiques"
+    accessedAt: "2026-10-13"
+  - title: "Écomusée d'Alsace - Accès"
+    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
+    accessedAt: "2026-10-13"
+  - title: "Ville de Turckheim - Accès"
+    url: "https://www.turckheim.fr/acces-et-plan/"
+    accessedAt: "2026-10-13"
+  - title: "Office de tourisme de Colmar - Kut'zig"
+    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
+    accessedAt: "2026-10-13"
+---
+
+### Phase 1 - refresh
+
+Écris `radar-request.md` avec seulement la décision éditoriale:
+
+```yaml
+---
+action: start
+mode: refresh
+targetUrl: "/articles/categorie/slug/"
+decision: "Décision précise du lecteur à mieux servir"
+affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
 ```
 
-## Résultat attendu
+Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
 
-Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
+### Phase 1 - opportunity
+
+Écris le minimum éditorial nécessaire au futur article:
+
+```yaml
+---
+action: start
+mode: opportunity
+title: "Titre de travail"
+subtitle: "Sous-titre utile"
+summary: "Résumé"
+category: sorties
+location:
+  city: "Ville"
+  department: "Département"
+  region: "Région"
+keywords:
+  - "mot-clé utile"
+sources:
+  - title: "Source officielle"
+    url: "https://..."
+gscSignal: strong_page
+gscSourceUrl: "/articles/categorie/page-forte/"
+decision: "Décision précise du lecteur"
+affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+
+## Écriture autorisée
+
+N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
+
+Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
