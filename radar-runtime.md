@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Natur’Armor 2027 à Paimpol: préparer sa visite en famille"
-subtitle: Ateliers, biodiversité et sorties nature du 19 au 21 février 2027
-summary: Natur’Armor revient à Paimpol du 19 au 21 février 2027. Découvrez ce que le festival propose aux familles et les informations à vérifier avant de partir.
+subtitle: Trois lieux, animations nature et conseils du 19 au 21 février 2027
+summary: Natur’Armor revient du 19 au 21 février 2027 sur trois sites à Paimpol. Repérez les lieux, les activités familiales et les informations encore à confirmer.
 slug: natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille
 status: published
 publishedAt: 2026-11-20T14:35:16+01:00
@@ -83,13 +86,11 @@ image:
   src: /images/articles/2026/11/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille.webp
   alt: Vue du port de Paimpol en décembre, illustration de la commune accueillant Natur’Armor 2027
 sources:
-  - title: VivArmor Nature - Festival Natur’Armor
-    url: https://www.vivarmor.fr/nos-actions/festival-naturarmor/
+  - title: VivArmor Nature - Festival Natur’Armor 2027
+    url: https://www.vivarmor.fr/festival-naturarmor/
   - title: Côtes d’Armor Destination - Festival Natur’Armor à Paimpol
     url: https://www.cotesdarmor.com/fr/fiche/fetes-et-manifestations/festival-natur-armor-paimpol_TFOFMABRE022V53LIRV/
-  - title: VivArmor Nature - Être bénévole à Natur’Armor
-    url: https://www.vivarmor.fr/nos-actions/festival-naturarmor/etre-benevole-a-naturarmor/
-  - title: VivArmor Nature - Infos pratiques de l’édition 2025
+  - title: VivArmor Nature - Informations pratiques de l’édition 2025 à Quévert
     url: https://www.vivarmor.fr/nos-actions/festival-naturarmor/infos-pratiques/
 affiliate:
   enabled: true
@@ -97,7 +98,7 @@ affiliate:
   destination: Paimpol
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille/index.md
   targetSha: 3228c15082b7889ca3962a5004da5b418d1aaf00
@@ -124,34 +125,49 @@ radar:
       - sortie enfants Côtes-d'Armor février 2027
 ---
 
-## Mission retenue
-Actualiser les informations pratiques du festival Natur’Armor 2027 à Paimpol à partir de la page actuelle de l'organisateur, sans refondre le guide familial.
+<!-- article-image-credit -->
+*Photo: [Kev22](https://commons.wikimedia.org/wiki/File:Paimpol_-_Port_11.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article publié dit que l'adresse exacte du festival n'est pas encore annoncée. Or VivArmor Nature a désormais identifié trois lieux d'accueil et publié un courriel de contact dédié. Cette lacune indépendante et vérifiée justifie un refresh utile pour organiser la sortie. Le signal GSC « needs_query_check » et la baisse d'impressions ne prouvent pas une perte de classement ni sa cause; ne pas prétendre qu'une mise à jour la résoudra.
+Du **vendredi 19 au dimanche 21 février 2027**, Natur’Armor revient à Paimpol, dans les Côtes-d’Armor. Organisé par **VivArmor Nature**, ce festival permet aux familles de rencontrer des passionnés de biodiversité, de découvrir les milieux naturels bretons et de profiter d’animations adaptées à différents âges. L’organisateur annonce **plus de 50 acteurs de la protection de la biodiversité** pour cette édition.
 
-## Décision du lecteur
-Repérer les sites concernés à Paimpol, anticiper les déplacements avec les enfants, contacter l'organisateur au besoin et distinguer les renseignements confirmés de ceux encore attendus.
+Trois lieux d’accueil sont désormais connus. En revanche, le programme détaillé et la répartition des activités ne sont pas encore publiés.
 
-## Faits à traiter
-- Maintenir les dates confirmées du vendredi 19 au dimanche 21 février 2027 à Paimpol.
-- Remplacer l'affirmation « adresse exacte du lieu d'accueil à revérifier » par les TROIS sites annoncés par VivArmor Nature: gymnase de Kerraoul, centre culturel La Sirène et cinéma associatif Breizh Paimpol. Ne pas attribuer arbitrairement un atelier, une conférence, un horaire ou une séance à l'un des sites: répartition et programme détaillé non encore publiés.
-- Ajouter le contact officiel festival@vivarmor.fr pour les questions d'accueil d'enfants, accessibilité, inscriptions et renseignements logistiques; ne pas reprendre comme numéro visiteurs la ligne de bénévolat.
-- L'organisateur annonce plus de 50 acteurs de la protection de la biodiversité, mais ne publie pas encore le programme complet. Conserver les activités générales (stands, ateliers enfants, sorties nature, conférences) en distinguant clairement habitudes et programmation 2027 confirmée.
-- Ne pas recycler les adresses, horaires 10h-18h, prix ou modalités de 2025 à Quévert comme s'ils valaient pour Paimpol. Les tarifs précis, horaires publics, ateliers et réservations 2027 restent à vérifier.
-- Préserver les conseils familiaux existants, les nuances par âge, les avertissements concernant l'hiver, les liens d'hébergements utiles et le maillage Bretagne, sans répétition ni rallonge artificielle.
+## Où se déroulera Natur’Armor 2027 à Paimpol?
 
-## Sources de départ
-- VivArmor Nature, page actuelle du festival, dates, trois lieux et contact: https://www.vivarmor.fr/festival-naturarmor/
-- Côtes d'Armor Destination, fiche événement: https://www.cotesdarmor.com/fr/fiche/fetes-et-manifestations/festival-natur-armor-paimpol_TFOFMABRE022V53LIRV/
-- VivArmor Nature, ancienne page pratique explicitement consacrée à Quévert 2025, à ne pas transposer: https://www.vivarmor.fr/nos-actions/festival-naturarmor/infos-pratiques/
+Selon la [page officielle de VivArmor Nature](https://www.vivarmor.fr/festival-naturarmor/), le festival investira **le gymnase de Kerraoul, le centre culturel La Sirène et le cinéma associatif Breizh Paimpol**.
 
-## Affiliation
-Conserver les deux pistes d'hébergements familiaux déjà liées à Paimpol si leurs liens restent utiles. Aucune billetterie partenaire Natur’Armor trouvée et aucune offre supplémentaire à insérer artificiellement.
+Ces trois sites sont confirmés, mais il n’est pas encore possible d’attribuer un atelier, une conférence, une projection ou un horaire à l’un d’eux. Avec des enfants, repérez les lieux avant le départ et attendez le plan ou le programme pour organiser vos déplacements entre les espaces. Vérifiez également les accès et les possibilités de stationnement ou de transport selon le site où vous devrez vous rendre.
 
-## Continuations internes
-- Préserver le lien vers les destinations Bretagne pour prolonger le séjour.
-- Laisser à l'organisateur l'annonce future du programme, des activités par site, des prix et des horaires; ne pas les anticiper.
+## Que découvrir avec les enfants?
+
+Natur’Armor fait la part belle aux stands consacrés à la nature, aux rencontres avec des naturalistes et aux expositions de photographies ou d’arts naturalistes. Lors des éditions habituelles, **des ateliers sont proposés aux enfants sur de nombreux stands**. Les familles peuvent ainsi s’arrêter sur les thèmes qui intéressent le plus leurs enfants, des oiseaux aux insectes en passant par les paysages bretons.
+
+La [fiche de Côtes d’Armor Destination](https://www.cotesdarmor.com/fr/fiche/fetes-et-manifestations/festival-natur-armor-paimpol_TFOFMABRE022V53LIRV/) évoque aussi, parmi les formats habituels du festival, un **coin pour les tout-petits**, des conférences, des siestes sonores et des sorties nature, notamment le week-end. Leur présence, leurs lieux et leurs créneaux précis pour **2027** restent toutefois à confirmer.
+
+## Préparer une visite selon l’âge
+
+**Avec des enfants de 1 à 6 ans**, mieux vaut prévoir une visite souple, limitée à quelques stands, avec des pauses. Le coin des tout-petits peut être une bonne option s’il est reconduit et si ses horaires conviennent.
+
+**Avec des enfants plus grands**, commencez par choisir un thème à explorer, puis regardez si une conférence ou une sortie nature correspond à leurs centres d’intérêt. Pour toute activité encadrée, vérifiez l’âge conseillé, la durée, le point de rendez-vous, les éventuelles inscriptions et les conditions météo.
+
+Si vous souhaitez venir **le vendredi 19 février**, vérifiez les horaires d’ouverture au public et les activités accessibles aux familles hors groupes scolaires avant de fixer votre journée.
+
+## Tarifs, horaires et accès: les points à vérifier
+
+**L’entrée est annoncée payante** par Côtes d’Armor Destination, mais les tarifs exacts pour adultes et enfants ne sont pas encore détaillés. Les horaires d’ouverture, les réservations éventuelles, la restauration sur place et les modalités d’accessibilité de chacun des trois sites restent également à préciser.
+
+Attention aux informations anciennes: la page [« Infos pratiques » de VivArmor Nature](https://www.vivarmor.fr/nos-actions/festival-naturarmor/infos-pratiques/) concerne **Quévert en 2025**. Ses prix, ses horaires et ses indications d’accès ne s’appliquent pas automatiquement à Paimpol en 2027.
+
+Pour toute question sur l’accueil d’un jeune enfant, la poussette, l’accès en fauteuil roulant, les inscriptions ou l’organisation entre les sites, contactez directement le festival à **[festival@vivarmor.fr](mailto:festival@vivarmor.fr)**. La [page de l’organisateur](https://www.vivarmor.fr/festival-naturarmor/) annoncera les informations complémentaires. Pour une sortie nature en février, prévoyez aussi des vêtements adaptés au froid et à la pluie.
+
+## Prolonger la sortie par une nuit à Paimpol
+
+Si vous venez de loin, dormir à Paimpol permet de visiter le festival à votre rythme et de profiter également du port et du centre-ville.
+
+Deux hébergements peuvent être examinés: [Le coco(n) Paimpolais](https://www.booking.com/hotel/fr/le-coco-n-paimpolais-classe-2-etoiles.fr.html), avec deux chambres et une cuisine, et [Échappée Paimpolaise](https://www.booking.com/hotel/fr/echappee-paimpolaise.fr.html), avec une chambre et un canapé-lit. Ce second logement se trouve **au premier étage, sans ascenseur**, avec un escalier non adapté aux personnes à mobilité réduite. Vérifiez pour chacun la **capacité d’accueil**, les disponibilités du 19 au 21 février 2027, les prix et les conditions d’annulation avant de réserver.
+
+Pour poursuivre votre séjour, retrouvez d’autres [idées de sorties en Bretagne sur Fam Space](https://www.fam-space.fr/destinations/bretagne/).
 
 ## Article source exact à préserver et améliorer
 
