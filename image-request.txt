@@ -563,3 +563,4 @@ automation/image-20261209-ddfbba04-barben-dinos-nantes-meuse-0632|465dac2fd2aee7
 automation/image-20261209-ddfbba04-barben-dinos-nantes-meuse-0632|0aa042a17b5f4e9c67ecdc5cb132bec1e186865c
 automation/image-20261209-b8c57cea-bethune-essonne-chauvet-1143|45f8aea300b8616c1499b52eb9ea7c0bbf8bc577
 automation/image-20261209-b8c57cea-bethune-essonne-chauvet-1143|b131ec305fd90a436a8197e9e1f35c249520ce5a
+automation/image-20261209-dd4844bf-landes-puydedome-hero-1557|d2a3b70a54862f29d186b0c6f911676b77c1e029
