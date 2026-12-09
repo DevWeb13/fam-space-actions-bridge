@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,294 +8,1112 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-## Candidat validé de la phase précédente
-
----
-title: "Natur’Armor 2027 à Paimpol: préparer sa visite en famille"
-subtitle: Trois lieux, animations nature et conseils du 19 au 21 février 2027
-summary: Natur’Armor revient du 19 au 21 février 2027 sur trois sites à Paimpol. Repérez les lieux, les activités familiales et les informations encore à confirmer.
-slug: natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille
-status: published
-publishedAt: 2026-11-20T14:35:16+01:00
-updatedAt: null
-eventEndsAt: 2027-02-21
-category: evenements
-readingTime: 4
-location:
-  city: Paimpol
-  department: Côtes-d'Armor
-  region: Bretagne
-topic:
-  key: evenements|paimpol|natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille|2026
-  keywords:
-    - Natur'Armor 2027 Paimpol
-    - festival nature Bretagne famille
-    - sortie enfants Côtes-d'Armor février 2027
-image:
-  src: /images/articles/2026/11/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille.webp
-  alt: Vue du port de Paimpol en décembre, illustration de la commune accueillant Natur’Armor 2027
-sources:
-  - title: VivArmor Nature - Festival Natur’Armor 2027
-    url: https://www.vivarmor.fr/festival-naturarmor/
-  - title: Côtes d’Armor Destination - Festival Natur’Armor à Paimpol
-    url: https://www.cotesdarmor.com/fr/fiche/fetes-et-manifestations/festival-natur-armor-paimpol_TFOFMABRE022V53LIRV/
-  - title: VivArmor Nature - Informations pratiques de l’édition 2025 à Quévert
-    url: https://www.vivarmor.fr/nos-actions/festival-naturarmor/infos-pratiques/
-affiliate:
-  enabled: true
-  type: travel
-  destination: Paimpol
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/evenements/(2026)/(11)/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille/index.md
-  targetSha: 3228c15082b7889ca3962a5004da5b418d1aaf00
-  targetUrl: /articles/evenements/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille/
-  decision: Savoir où se déroulera Natur’Armor 2027 à Paimpol, comment préparer une visite avec des enfants et quelles informations doivent encore être confirmées.
-  affiliationPotential: Conserver les hébergements familiaux à Paimpol déjà proposés pour les visiteurs venant de loin; aucune nouvelle offre ni billetterie partenaire non vérifiée.
-  gsc:
-    retrievedAt: 2026-12-08T06:37:40.255Z
-    dataThrough: 2026-12-06
-    signal: needs_query_check
-    basis: "Visibilité récente : 29 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie."
-    peakStart: 2026-11-30
-    peakEnd: 2026-12-02
-    recentStart: 2026-12-04
-    recentEnd: 2026-12-06
-    peakImpressions: 29
-    recentImpressions: 6
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - Natur'Armor 2027 Paimpol
-      - festival nature Bretagne famille
-      - sortie enfants Côtes-d'Armor février 2027
----
-
-<!-- article-image-credit -->
-*Photo: [Kev22](https://commons.wikimedia.org/wiki/File:Paimpol_-_Port_11.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Du **vendredi 19 au dimanche 21 février 2027**, Natur’Armor revient à Paimpol, dans les Côtes-d’Armor. Organisé par **VivArmor Nature**, ce festival permet aux familles de rencontrer des passionnés de biodiversité, de découvrir les milieux naturels bretons et de profiter d’animations adaptées à différents âges. L’organisateur annonce **plus de 50 acteurs de la protection de la biodiversité** pour cette édition.
-
-Trois lieux d’accueil sont désormais connus. En revanche, le programme détaillé et la répartition des activités ne sont pas encore publiés.
-
-## Où se déroulera Natur’Armor 2027 à Paimpol?
-
-Selon la [page officielle de VivArmor Nature](https://www.vivarmor.fr/festival-naturarmor/), le festival investira **le gymnase de Kerraoul, le centre culturel La Sirène et le cinéma associatif Breizh Paimpol**.
-
-Ces trois sites sont confirmés, mais il n’est pas encore possible d’attribuer un atelier, une conférence, une projection ou un horaire à l’un d’eux. Avec des enfants, repérez les lieux avant le départ et attendez le plan ou le programme pour organiser vos déplacements entre les espaces. Vérifiez également les accès et les possibilités de stationnement ou de transport selon le site où vous devrez vous rendre.
-
-## Que découvrir avec les enfants?
-
-Natur’Armor fait la part belle aux stands consacrés à la nature, aux rencontres avec des naturalistes et aux expositions de photographies ou d’arts naturalistes. Lors des éditions habituelles, **des ateliers sont proposés aux enfants sur de nombreux stands**. Les familles peuvent ainsi s’arrêter sur les thèmes qui intéressent le plus leurs enfants, des oiseaux aux insectes en passant par les paysages bretons.
-
-La [fiche de Côtes d’Armor Destination](https://www.cotesdarmor.com/fr/fiche/fetes-et-manifestations/festival-natur-armor-paimpol_TFOFMABRE022V53LIRV/) évoque aussi, parmi les formats habituels du festival, un **coin pour les tout-petits**, des conférences, des siestes sonores et des sorties nature, notamment le week-end. Leur présence, leurs lieux et leurs créneaux précis pour **2027** restent toutefois à confirmer.
-
-## Préparer une visite selon l’âge
-
-**Avec des enfants de 1 à 6 ans**, mieux vaut prévoir une visite souple, limitée à quelques stands, avec des pauses. Le coin des tout-petits peut être une bonne option s’il est reconduit et si ses horaires conviennent.
-
-**Avec des enfants plus grands**, commencez par choisir un thème à explorer, puis regardez si une conférence ou une sortie nature correspond à leurs centres d’intérêt. Pour toute activité encadrée, vérifiez l’âge conseillé, la durée, le point de rendez-vous, les éventuelles inscriptions et les conditions météo.
-
-Si vous souhaitez venir **le vendredi 19 février**, vérifiez les horaires d’ouverture au public et les activités accessibles aux familles hors groupes scolaires avant de fixer votre journée.
-
-## Tarifs, horaires et accès: les points à vérifier
-
-**L’entrée est annoncée payante** par Côtes d’Armor Destination, mais les tarifs exacts pour adultes et enfants ne sont pas encore détaillés. Les horaires d’ouverture, les réservations éventuelles, la restauration sur place et les modalités d’accessibilité de chacun des trois sites restent également à préciser.
-
-Attention aux informations anciennes: la page [« Infos pratiques » de VivArmor Nature](https://www.vivarmor.fr/nos-actions/festival-naturarmor/infos-pratiques/) concerne **Quévert en 2025**. Ses prix, ses horaires et ses indications d’accès ne s’appliquent pas automatiquement à Paimpol en 2027.
-
-Pour toute question sur l’accueil d’un jeune enfant, la poussette, l’accès en fauteuil roulant, les inscriptions ou l’organisation entre les sites, contactez directement le festival à **[festival@vivarmor.fr](mailto:festival@vivarmor.fr)**. La [page de l’organisateur](https://www.vivarmor.fr/festival-naturarmor/) annoncera les informations complémentaires. Pour une sortie nature en février, prévoyez aussi des vêtements adaptés au froid et à la pluie.
-
-## Prolonger la sortie par une nuit à Paimpol
-
-Si vous venez de loin, dormir à Paimpol permet de visiter le festival à votre rythme et de profiter également du port et du centre-ville.
-
-Deux hébergements peuvent être examinés: [Le coco(n) Paimpolais](https://www.booking.com/hotel/fr/le-coco-n-paimpolais-classe-2-etoiles.fr.html), avec deux chambres et une cuisine, et [Échappée Paimpolaise](https://www.booking.com/hotel/fr/echappee-paimpolaise.fr.html), avec une chambre et un canapé-lit. Ce second logement se trouve **au premier étage, sans ascenseur**, avec un escalier non adapté aux personnes à mobilité réduite. Vérifiez pour chacun la **capacité d’accueil**, les disponibilités du 19 au 21 février 2027, les prix et les conditions d’annulation avant de réserver.
-
-Pour poursuivre votre séjour, retrouvez d’autres [idées de sorties en Bretagne sur Fam Space](https://www.fam-space.fr/destinations/bretagne/).
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/evenements/(2026)/(11)/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille/index.md
-
----
-title: "Natur’Armor 2027 à Paimpol: préparer sa visite en famille"
-subtitle: Ateliers, biodiversité et sorties nature du 19 au 21 février 2027
-summary: Natur’Armor revient à Paimpol du 19 au 21 février 2027. Découvrez ce que le festival propose aux familles et les informations à vérifier avant de partir.
-slug: natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille
-status: published
-publishedAt: 2026-11-20T14:35:16+01:00
-updatedAt: null
-eventEndsAt: 2027-02-21
-category: evenements
-readingTime: 4
-location:
-  city: Paimpol
-  department: Côtes-d'Armor
-  region: Bretagne
-topic:
-  key: evenements|paimpol|natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille|2026
-  keywords:
-    - Natur'Armor 2027 Paimpol
-    - festival nature Bretagne famille
-    - sortie enfants Côtes-d'Armor février 2027
-image:
-  src: "/images/articles/2026/11/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille.webp"
-  alt: "Vue du port de Paimpol en décembre, illustration de la commune accueillant Natur’Armor 2027"
-sources:
-  - title: VivArmor Nature - Festival Natur’Armor
-    url: https://www.vivarmor.fr/nos-actions/festival-naturarmor/
-  - title: Côtes d’Armor Destination - Festival Natur’Armor à Paimpol
-    url: https://www.cotesdarmor.com/fr/fiche/fetes-et-manifestations/festival-natur-armor-paimpol_TFOFMABRE022V53LIRV/
-  - title: VivArmor Nature - Être bénévole à Natur’Armor
-    url: https://www.vivarmor.fr/nos-actions/festival-naturarmor/etre-benevole-a-naturarmor/
-  - title: VivArmor Nature - Infos pratiques de l’édition 2025
-    url: https://www.vivarmor.fr/nos-actions/festival-naturarmor/infos-pratiques/
-affiliate:
-  enabled: true
-  type: travel
-  destination: Paimpol
----
-<!-- article-image-credit -->
-*Photo: [Kev22](https://commons.wikimedia.org/wiki/File:Paimpol_-_Port_11.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Du **vendredi 19 au dimanche 21 février 2027**, Natur’Armor revient à Paimpol, dans les Côtes-d’Armor. Organisé par **VivArmor Nature**, ce festival invite petits et grands à découvrir la biodiversité bretonne à travers des stands, des rencontres et des animations. Pour une famille, c’est l’occasion de poser des questions à des naturalistes, d’observer des photographies animalières et d’explorer les milieux naturels de la région.
-
-L’[organisateur confirme les dates et la ville](https://www.vivarmor.fr/nos-actions/festival-naturarmor/). Le programme détaillé de cette édition reste toutefois à consulter avant de choisir sa journée.
-
-## Que découvrir avec les enfants?
-
-Natur’Armor réunit habituellement une soixantaine de stands consacrés à la protection de la nature, ainsi que des photographes, des artistes naturalistes et des éditeurs spécialisés. **Des ateliers pour enfants sont proposés sur la plupart des stands**, selon la présentation du festival par VivArmor Nature.
-
-Cette diversité permet de visiter à son rythme: une famille peut s’attarder sur les oiseaux, les insectes ou les paysages bretons selon les thèmes effectivement représentés cette année-là. Les animations précises de chaque exposant ne sont pas encore garanties pour 2027.
-
-Le samedi et/ou le dimanche, le festival propose aussi habituellement un **coin des tout-petits**, des conférences, des siestes sonores et des sorties nature. Ces formats figurent sur la [fiche de Côtes d’Armor Destination](https://www.cotesdarmor.com/fr/fiche/fetes-et-manifestations/festival-natur-armor-paimpol_TFOFMABRE022V53LIRV/), mais leurs créneaux et conditions d’accès pour Paimpol restent à confirmer.
-
-## Quel parcours selon l’âge des enfants?
-
-**Avec des enfants de 1 à 6 ans**, privilégiez quelques stands et, si son ouverture est confirmée, le coin des tout-petits. VivArmor Nature décrit cet espace dans sa [présentation des missions bénévoles](https://www.vivarmor.fr/nos-actions/festival-naturarmor/etre-benevole-a-naturarmor/). Il est généralement animé le week-end. Une visite courte laisse davantage de liberté pour faire des pauses.
-
-**Avec des enfants plus grands**, commencez par les stands pour repérer un thème qui les intéresse, puis choisissez éventuellement une conférence ou une sortie nature adaptée à leur âge. Vérifiez le public visé, la durée, le lieu de rendez-vous et les éventuelles inscriptions. Les sorties peuvent dépendre de la météo et du nombre de places disponibles.
-
-Le **vendredi 19 février** comporte notamment des animations scolaires prévues dans l’organisation du festival. Pour une visite familiale hors cadre scolaire, le samedi ou le dimanche peut être plus simple, sous réserve des horaires publics définitifs.
-
-## Dates, tarifs et accès: ce qui est confirmé
-
-Le festival est annoncé **du 19 au 21 février 2027 à Paimpol**. La fiche touristique indique une **entrée payante**, sans publier à ce stade de tarif détaillé pour les adultes et les enfants.
-
-L’adresse exacte du lieu d’accueil, les conditions de réservation, les horaires définitifs et les modalités d’accessibilité propres à Paimpol doivent être revérifiés avant le départ. Les informations de bénévolat évoquent des horaires d’accueil, mais elles ne remplacent pas une fiche pratique définitive destinée aux visiteurs.
-
-Attention: la page [« Infos pratiques » de VivArmor Nature](https://www.vivarmor.fr/nos-actions/festival-naturarmor/infos-pratiques/) décrit encore **l’édition 2025 à Quévert**. Ses prix, son adresse et ses indications d’accès ne doivent pas être appliqués automatiquement à l’édition 2027.
-
-Avant de partir, consultez les [annonces de VivArmor Nature](https://www.vivarmor.fr/nos-actions/festival-naturarmor/) pour confirmer le lieu, les tarifs, l’accès avec une poussette ou un fauteuil roulant et les activités nécessitant une inscription. Pour une sortie extérieure en février, prévoyez des vêtements adaptés à la pluie et au froid.
-
-## Prolonger la sortie par un séjour à Paimpol
-
-Une journée peut suffire pour parcourir les stands. Si vous venez de loin ou souhaitez découvrir le port et le centre-ville, rester une nuit permet de profiter de Paimpol sans concentrer toutes les visites sur la même journée.
-
-Pour quatre personnes, deux logements à examiner sont [Le coco(n) Paimpolais](https://www.booking.com/hotel/fr/le-coco-n-paimpolais-classe-2-etoiles.fr.html), avec deux chambres et une cuisine, et [Échappée Paimpolaise](https://www.booking.com/hotel/fr/echappee-paimpolaise.fr.html), avec une chambre et un canapé-lit. Ce dernier appartement se trouve au premier étage, avec un escalier non adapté aux personnes à mobilité réduite. **Les disponibilités, prix et conditions d’annulation pour février 2027 restent à vérifier** avant toute réservation.
-
-Pour préparer d’autres découvertes dans la région, parcourez également [les idées de sorties en Bretagne sur Fam Space](https://www.fam-space.fr/destinations/bretagne/).
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/activites/aquarium-marin-de-tregastel-en-famille-decouvrir-les-animaux-de-la-manche/ | Aquarium marin de Trégastel en famille: découvrir les animaux de la Manche | activites | Trégastel, Côtes-d'Armor, Bretagne
-- /articles/cuisine/biscuiterie-menou-a-plougonver-une-visite-gratuite-a-prevoir-avec-les-enfants/ | Biscuiterie Ménou à Plougonver: une visite gratuite à prévoir avec les enfants | cuisine | Plougonver, Côtes-d'Armor, Bretagne
-- /articles/parentalite/maison-des-parents-a-guingamp-quand-y-aller-et-quel-service-choisir/ | Maison des Parents à Guingamp: quand y aller et quel service choisir ? | parentalite | Guingamp, Côtes-d'Armor, Bretagne
-- /articles/voyages/la-vallee-des-saints-a-carnoet-visiter-les-geants-de-granit-en-famille/ | La Vallée des Saints à Carnoët: visiter les géants de granit en famille | voyages | Carnoët, Côtes-d'Armor, Bretagne
-- /articles/maison/secheresse-dans-les-cotes-d-armor-ce-qui-est-interdit-a-la-maison/ | Sécheresse dans les Côtes-d'Armor: ce qui est interdit à la maison | maison | Saint-Brieuc, Côtes-d'Armor, Bretagne
-- /articles/activites/famille-kreizy-centre-bretagne-2026/ | La Famille Kreizy 2026 en Centre-Bretagne: 12 aventures et 3 badges à collectionner | activites | Rostrenen, Côtes-d’Armor, Bretagne
-- /articles/evenements/utopiales-2026-a-nantes-en-famille-dates-billets-et-conseils-pour-preparer-la-visite/ | Utopiales 2026 à Nantes en famille: dates, billets et conseils pour préparer la visite | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille/ | Natur’Armor 2027 à Paimpol: préparer sa visite en famille | evenements | Paimpol, Côtes-d'Armor, Bretagne
-- /articles/vie-pratique/ludotheques-autour-de-dinan-emprunter-des-jeux-pour-la-maison/ | Ludothèques autour de Dinan: emprunter des jeux pour la maison | vie-pratique | Côtes-d'Armor, Bretagne
-- /articles/sorties/ile-de-brehat-en-famille-hors-saison-bateau-balades-et-marees/ | Île de Bréhat en famille hors saison: bateau, balades et marées | sorties | Île-de-Bréhat, Côtes-d'Armor, Bretagne
-- /articles/bons-plans/la-roche-jagu-en-famille-a-l-automne-hiver-2026-parc-gratuit-tarifs-et-jours-d-ouverture/ | La Roche-Jagu en famille à l'automne-hiver 2026: parc gratuit, tarifs et jours d'ouverture | bons-plans | Ploëzal, Côtes-d'Armor, Bretagne
-- /articles/activites/sept-iles-en-bateau-avec-des-enfants-tarifs-duree-et-conseils-depuis-perros-guirec/ | Sept-Îles en bateau avec des enfants: tarifs, durée et conseils depuis Perros-Guirec | activites | Perros-Guirec, Côtes-d'Armor, Bretagne
-- /articles/voyages/perros-guirec-en-famille-ou-dormir-selon-votre-programme/ | Perros-Guirec en famille: où dormir selon votre programme | voyages | Perros-Guirec, Côtes-d'Armor, Bretagne
-- /articles/evenements/dinosaures-de-provence-a-marseille-les-fossiles-a-decouvrir-en-famille/ | Dinosaures de Provence à Marseille: les fossiles à découvrir en famille | evenements | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/evenements/la-folle-journee-de-nantes-2027-en-famille-decouvrir-beethoven-avec-les-enfants/ | La Folle Journée de Nantes 2027 en famille: découvrir Beethoven avec les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/carnaval-2027-a-fort-de-france-preparer-une-premiere-sortie-en-famille/ | Carnaval 2027 à Fort-de-France: préparer une première sortie en famille | evenements | Fort-de-France, Martinique, Martinique
-- /articles/evenements/noel-2026-a-loches-en-famille-la-belle-et-la-bete-au-logis-royal/ | Noël 2026 à Loches en famille: La Belle et la Bête au Logis royal | evenements | Loches, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/manger-les-images-au-mucem-avec-les-enfants-des-8-ans/ | « Manger les images » au Mucem avec les enfants dès 8 ans | evenements | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
-- /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | Luminiscence à Lille en famille: préparer sa soirée à la Treille | evenements | Lille, Nord, Hauts-de-France
-- /articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/ | Médiévales de Provins 2027 en famille: dates, billets et conseils | evenements | Provins, Seine-et-Marne, Île-de-France
-
-### Historique Radar lié
-
-- refresh | /articles/voyages/la-vallee-des-saints-a-carnoet-visiter-les-geants-de-granit-en-famille/ | 2026-11-21T20:28:50.734Z
-- refresh | /articles/vie-pratique/ludotheques-autour-de-dinan-emprunter-des-jeux-pour-la-maison/ | 2026-11-11T22:30:20.462Z
-- refresh | /articles/vie-pratique/ludotheques-autour-de-dinan-emprunter-des-jeux-pour-la-maison/ | 2026-11-26T09:34:30.693Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-08T06:37:40.255Z",
+  "dataThrough": "2026-12-06",
+  "from": "2026-11-09",
+  "refresh": [
+    {
+      "url": "/articles/parentalite/parents-d-ados-dans-l-yonne-contacter-la-maison-des-adolescents/",
+      "title": "Parents d’ados dans l’Yonne: contacter la Maison des adolescents",
+      "category": "parentalite",
+      "publishedAt": "2026-11-22T04:30:32+01:00",
+      "location": {
+        "city": "",
+        "department": "Yonne",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-11-30",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-04",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 39,
+      "recentImpressions": 9,
+      "score": 90,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 39 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.227,
+      "focusQueries": [
+        "maison des ados auxerre",
+        "maison des adolescents auxerre",
+        "maison des adolescents sens",
+        "mda sens",
+        "modalités de prise de rendez-vous"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/lieux-d-accueil-enfants-parents-en-vendee-ou-aller-avec-un-tout-petit/",
+      "title": "Lieux d'accueil enfants-parents en Vendée: où aller avec un tout-petit ?",
+      "category": "parentalite",
+      "publishedAt": "2026-11-22T18:03:12+01:00",
+      "location": {
+        "city": "",
+        "department": "Vendée",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-12-04",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 22,
+      "recentImpressions": 0,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "day care center near me",
+        "lieu d'accueil enfant parent",
+        "lieu d'accueil enfants-parents"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/ardeche-ou-trouver-un-lieu-d-accueil-enfants-parents-pres-de-chez-soi/",
+      "title": "Ardèche: où trouver un lieu d'accueil enfants-parents près de chez soi ?",
+      "category": "parentalite",
+      "publishedAt": "2026-11-18T12:04:43+01:00",
+      "location": {
+        "city": "",
+        "department": "Ardèche",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 20,
+      "rapidDrop": true,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-12-04",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 26,
+      "recentImpressions": 7,
+      "score": 57,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 26 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 1.25,
+      "focusQueries": [
+        "lieux d'accueil parents enfants",
+        "lieu d'accueil enfants-parents",
+        "lieu d'accueil parents enfants autour de moi",
+        "accueil parent enfant",
+        "accueil parents enfants"
+      ]
+    },
+    {
+      "url": "/articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/",
+      "title": "Électroménager en panne à Dijon: réparer ou acheter reconditionné",
+      "category": "maison",
+      "publishedAt": "2026-11-09T13:09:07+01:00",
+      "location": {
+        "city": "Dijon",
+        "department": "Côte-d'Or",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 29,
+      "rapidDrop": true,
+      "peakStart": "2026-11-11",
+      "peakEnd": "2026-11-13",
+      "recentStart": "2026-12-04",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 20,
+      "recentImpressions": 2,
+      "score": 54,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "reparation four",
+        "réparation d'équipements électriques bourgogne-franche-comté",
+        "électroménager dijon"
+      ]
+    },
+    {
+      "url": "/articles/evenements/seraphine-louis-a-metz-decouvrir-l-exposition-avec-les-enfants/",
+      "title": "Séraphine Louis à Metz: découvrir l’exposition avec les enfants",
+      "category": "evenements",
+      "publishedAt": "2026-11-23T20:35:05+01:00",
+      "location": {
+        "city": "Metz",
+        "department": "Moselle",
+        "region": "Grand Est"
+      },
+      "ageDays": 15,
+      "rapidDrop": true,
+      "peakStart": "2026-11-26",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-12-04",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 29,
+      "recentImpressions": 0,
+      "score": 87,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "exposition seraphine metz",
+        "expo seraphine metz",
+        "séraphine de senlis"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/",
+      "title": "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?",
+      "category": "evenements",
+      "publishedAt": "2026-11-21T05:58:01+01:00",
+      "location": {
+        "city": "",
+        "department": "Lozère",
+        "region": "Occitanie"
+      },
+      "ageDays": 17,
+      "rapidDrop": true,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-12-04",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival Contes et Rencontres 2027",
+        "spectacles famille Lozère",
+        "conte Lozère février 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille/",
+      "title": "Natur’Armor 2027 à Paimpol: préparer sa visite en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-20T14:35:16+01:00",
+      "location": {
+        "city": "Paimpol",
+        "department": "Côtes-d'Armor",
+        "region": "Bretagne"
+      },
+      "ageDays": 18,
+      "rapidDrop": true,
+      "peakStart": "2026-11-30",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-04",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 29,
+      "recentImpressions": 6,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Natur'Armor 2027 Paimpol",
+        "festival nature Bretagne famille",
+        "sortie enfants Côtes-d'Armor février 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/fete-du-citron-2027-a-menton-en-famille-que-voir-et-combien-prevoir/",
+      "title": "Fête du Citron 2027 à Menton en famille: que voir et combien prévoir ?",
+      "category": "evenements",
+      "publishedAt": "2026-11-08T17:56:31+01:00",
+      "location": {
+        "city": "Menton",
+        "department": "Alpes-Maritimes",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 30,
+      "rapidDrop": true,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-12-04",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 29,
+      "recentImpressions": 8,
+      "score": 63,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Fête du Citron 2027 Menton famille",
+        "Fête du Citron enfants tarifs",
+        "corso Menton 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T12:31:31.335Z",
+      "location": {
+        "city": "Eckbolsheim",
+        "department": "Bas-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 37,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-11-30",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 219,
+      "recentImpressions": 107,
+      "score": 112,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Cirque de Noël d’Alsace 2026",
+        "cirque de Noël Strasbourg enfants horaires",
+        "Cirque de Noël Eckbolsheim billets",
+        "cirque parking Zénith Strasbourg tram"
+      ]
+    },
+    {
+      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
+      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
+      "category": "evenements",
+      "publishedAt": "2026-10-20T08:47:24+02:00",
+      "location": {
+        "city": "Nevers",
+        "department": "Nièvre",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 49,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-11-30",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 1387,
+      "recentImpressions": 1279,
+      "score": 108,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Nevers en fête 2026",
+        "marché de Noël Nevers 2026",
+        "illuminations Nevers"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-03T15:35:55.581Z",
+      "location": {
+        "city": "Haute-Goulaine",
+        "department": "Loire-Atlantique",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 35,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-11-30",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 451,
+      "recentImpressions": 346,
+      "score": 105,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Merveilleuse Histoire du Père Noël Goulaine 2026",
+        "spectacle Noël château de Goulaine enfants",
+        "billets horaires Noël Haute-Goulaine"
+      ]
+    },
+    {
+      "url": "/articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/",
+      "title": "Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël",
+      "category": "evenements",
+      "publishedAt": "2026-10-30T12:36:12.248Z",
+      "location": {
+        "city": "Angers",
+        "department": "Maine-et-Loire",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 39,
+      "rapidDrop": false,
+      "peakStart": "2026-11-10",
+      "peakEnd": "2026-11-16",
+      "recentStart": "2026-11-30",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 183,
+      "recentImpressions": 153,
+      "score": 65,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Soleils d'hiver Angers 2026",
+        "marché de Noël Angers en famille",
+        "village Santa Claus Angers",
+        "maison du Père Noël place Sainte-Croix"
+      ]
+    },
+    {
+      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
+      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-20T17:26:32+01:00",
+      "location": {
+        "city": "Sigean",
+        "department": "Aude",
+        "region": "Occitanie"
+      },
+      "ageDays": 18,
+      "rapidDrop": false,
+      "peakStart": "2026-11-22",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-11-30",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 317,
+      "recentImpressions": 257,
+      "score": 60,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Lumières d’Afrique 2026-2027",
+        "Sigean en famille",
+        "festival de lanternes Aude"
+      ]
+    },
+    {
+      "url": "/articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/",
+      "title": "Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille",
+      "category": "sorties",
+      "publishedAt": "2026-09-27T14:41:35+02:00",
+      "location": {
+        "city": "Bordeaux",
+        "department": "Gironde",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 72,
+      "rapidDrop": false,
+      "peakStart": "2026-11-14",
+      "peakEnd": "2026-11-20",
+      "recentStart": "2026-11-30",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 98,
+      "recentImpressions": 45,
+      "score": 53,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Planète Préhistorique Bordeaux enfants",
+        "Bassins des Lumières dinosaures"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/",
+      "title": "Marchés de Noël de Tours 2026 en famille: horaires, animations et budget",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T21:29:25.946Z",
+      "location": {
+        "city": "Tours",
+        "department": "Indre-et-Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-21",
+      "peakEnd": "2026-11-27",
+      "recentStart": "2026-11-30",
+      "recentEnd": "2026-12-06",
+      "peakImpressions": 47,
+      "recentImpressions": 32,
+      "score": 50,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Tours 2026",
+        "Village Gourmand Tours 2026",
+        "grande roue Tours Noël 2026",
+        "patinoire roller Tours",
+        "Noël Tours en famille"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
+      "category": "evenements",
+      "recentImpressions": 1360,
+      "recentClicks": 46,
+      "recentPosition": 6.763,
+      "retention": 2.715
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 1760,
+      "recentClicks": 11,
+      "recentPosition": 8.424,
+      "retention": 1.058
+    },
+    {
+      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
+      "title": "Nevers en fête 2026: quand voir les illuminations et le marché de Noël en famille",
+      "category": "evenements",
+      "recentImpressions": 1279,
+      "recentClicks": 10,
+      "recentPosition": 8.957,
+      "retention": 0.922
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 476,
+      "recentClicks": 10,
+      "recentPosition": 7.153,
+      "retention": 0.907
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 331,
+      "recentClicks": 9,
+      "recentPosition": 5.097,
+      "retention": 0.823
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 1018,
+      "recentClicks": 8,
+      "recentPosition": 8.196,
+      "retention": 0.743
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 180,
+      "recentClicks": 8,
+      "recentPosition": 6.033,
+      "retention": 1.667
+    },
+    {
+      "url": "/articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/",
+      "title": "À pas contés 2027 à Dijon: quels spectacles choisir en famille?",
+      "category": "evenements",
+      "recentImpressions": 64,
+      "recentClicks": 6,
+      "recentPosition": 5.484,
+      "retention": 0.8
+    },
+    {
+      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
+      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
+      "category": "maison",
+      "recentImpressions": 181,
+      "recentClicks": 5,
+      "recentPosition": 9.945,
+      "retention": 0.973
+    },
+    {
+      "url": "/articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/",
+      "title": "Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants?",
+      "category": "cuisine",
+      "recentImpressions": 36,
+      "recentClicks": 5,
+      "recentPosition": 5.361,
+      "retention": 1.059
+    }
+  ],
+  "excluded": {
+    "expired": 221,
+    "cooling": 64
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const lastRefresh = history
+      .filter((item) => item.url === page && item.mode === "refresh")
+      .map((item) => item.publishedAt)
+      .sort()
+      .at(-1);
+    const cooling = Boolean(
+      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+    );
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || cooling
+        ? 0
+        : Math.max(rapidScore, weeklyDecline, clickPotentialScore) +
+          (reviewDue ? 35 : 0);
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
