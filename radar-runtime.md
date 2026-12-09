@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Sainte-Chapelle et Conciergerie en famille à Paris: quels billets choisir ?"
-subtitle: Gratuités, réductions et idées pour découvrir deux monuments de l'île de la Cité
-summary: Comparez les billets de la Sainte-Chapelle et de la Conciergerie, profitez des gratuités et préparez une demi-journée culturelle avec vos enfants.
+subtitle: Billets gratuits, tarifs jumelés et créneaux à réserver selon l'âge des visiteurs
+summary: Calculez le prix des deux monuments, réservez les gratuités même pour les bébés et préparez une demi-journée avec vos enfants sur l'île de la Cité.
 slug: sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir
 status: published
 publishedAt: 2026-11-24T11:02:10+01:00
@@ -91,7 +94,11 @@ sources:
   - title: "Conciergerie: informations pratiques"
     url: https://www.paris-conciergerie.fr/visiter/informations-pratiques
   - title: "Conciergerie: HistoPad"
-    url: https://www.paris-conciergerie.fr/en/discover/histopad
+    url: https://www.paris-conciergerie.fr/decouvrir/histopad
+  - title: "Conciergerie: dossier de presse, offre de visite"
+    url: https://www.paris-conciergerie.fr/content/download/9935950/file_fr/CP%20La%20naissance%20des%20vagues.pdf?inLanguage=fre-FR&version=2
+  - title: "Conciergerie: en famille"
+    url: https://www.paris-conciergerie.fr/es/visite/in-family
   - title: "Royal Saint Michel: chambres"
     url: https://www.hotelroyalsaintmichel.com/chambres
 affiliate:
@@ -100,7 +107,7 @@ affiliate:
   destination: Paris
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/bons-plans/(2026)/(11)/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir/index.md
   targetSha: 900a665a0307ab3c498eabab78f1800150cc7580
@@ -129,35 +136,83 @@ radar:
       - billet conciergerie et sainte chapelle
 ---
 
-## Mission retenue
-Actualiser le guide des billets Sainte-Chapelle et Conciergerie à Paris, deux monuments voisins de l'île de la Cité.
+Sur l'île de la Cité, la Sainte-Chapelle et la Conciergerie racontent deux histoires complémentaires de l'ancien palais royal: les vitraux gothiques d'un côté, les salles médiévales et les prisons révolutionnaires de l'autre. Les enfants entrent gratuitement en visite libre, mais il faut prévoir leur billet, même pour un bébé.
 
-## Pourquoi cette mission
-Premier candidat rapidDrop du snapshot. Cause de la baisse non établie. Lacunes indépendantes vérifiées: la FAQ officielle exige un billet même pour les tout-petits et précise une tolérance de 30 minutes; le texte ne donne pas la procédure distincte pour les titulaires du Paris Museum Pass. Le HistoPad est inclus dans le droit d'entrée ordinaire, pas un avantage exclusif de Tiqets. Les tarifs et âges des ateliers ainsi que les modalités des poussettes et des toilettes sont insuffisamment détaillés.
+## Qui doit payer et quel billet choisir ?
 
-## Décision du lecteur
-Choisir entre gratuité, billet individuel ou jumelé selon l'âge et l'éligibilité de chacun, puis réserver les bons créneaux sans payer inutilement.
+Les tarifs officiels vérifiés le 9 décembre 2026 distinguent deux catégories de visiteurs payants:
 
-## Faits à traiter
-- Mettre en évidence les gratuités et les justificatifs, la réservation même pour les bébés, les dimanches sans réservation à la Sainte-Chapelle et la différence de calendrier avec la Conciergerie. Distinguer gratuité en visite libre et ateliers payants.
-- Conserver les tarifs EEE/hors EEE, le calcul familial et les réductions Navigo/SNCF après contrôle; ajouter le cas des adultes hors EEE (60 euros pour deux adultes au tarif jumelé officiel contre 70 séparément). Expliquer la réservation du créneau pour le Paris Museum Pass et la tolérance de 30 minutes, sans promettre un accès sans attente.
-- Préciser le HistoPad inclus dans l'entrée ordinaire, distribution officielle jusqu'à 16h15; ne pas reprendre les horaires contradictoires du revendeur. Conserver la fermeture de la salle des gardes tant qu'elle est confirmée, les horaires, le parcours et les conseils de sécurité.
-- Ajouter les ateliers 3-6 et 6-12 ans, visites contées 6-12 ans, visites thématiques dès 7 ans et tarifs affichés 14 euros adulte/8 euros enfant, à vérifier selon activité. Conserver le livret gratuit, préciser les modalités des poussettes pliables/non pliables et les toilettes avant le monument. Préserver les images, crédits et conseils PMR.
-- Conserver les informations utiles existantes, notamment les deux offres partenaires, sans faire croire que les disponibilités sont confirmées.
+- Sainte-Chapelle seule: 16 € pour les ressortissants de l'Espace économique européen (EEE) et ses résidents réguliers depuis plus de quatre mois; 22 € pour les autres.
+- Conciergerie seule: 13 €.
+- Billet jumelé: 23 € au tarif EEE, 30 € sinon.
 
-## Sources de départ
-- https://www.sainte-chapelle.fr/visiter/faq
-- https://www.sainte-chapelle.fr/visiter/informations-pratiques
-- https://www.sainte-chapelle.fr/visiter/en-famille
-- https://www.paris-conciergerie.fr/visiter/informations-pratiques
-- https://tickets.monuments-nationaux.fr/fr-FR/familles?famille=2208350598350401502&site=2035140822090400170
-- https://www.hotelroyalsaintmichel.com/chambres
+Pour deux adultes au tarif EEE et deux enfants mineurs, comptez **46 € au lieu de 58 €** avec des entrées séparées. Pour deux adultes hors EEE et deux mineurs, comptez **60 € au lieu de 70 €**.
 
-## Affiliation
-Tiqets vérifié: https://www.tiqets.com/fr/activites-attractions-paris-c66746/billets-pour-sainte-chapelle-conciergerie-billet-d-entree-p974486/ ; deux sites le même jour, créneau Sainte-Chapelle, tarifs EEE distincts, non remboursable/non modifiable, contrôles obligatoires. Ne pas annoncer de prix partenaire non vérifié. Conserver le lien officiel nécessaire aux gratuités et aux créneaux non vendus par le partenaire, sans CTA concurrent pour les billets payants. Royal Saint Michel: https://www.booking.com/hotel/fr/royal-saint-michel.fr.html ; fiche indexée et configurations 4/5 personnes confirmées par l'hôtel, chambres reliées; établissement non adapté PMR. Accès direct Booking protégé par contrôle robot, disponibilités non vérifiées.
+Pour les visiteurs payants, comparez le prix final du [billet combiné Sainte-Chapelle et Conciergerie sur Tiqets](https://www.tiqets.com/fr/activites-attractions-paris-c66746/billets-pour-sainte-chapelle-conciergerie-billet-d-entree-p974486/) à ces tarifs de référence. Sélectionnez la catégorie correspondant à votre situation: un mauvais choix peut entraîner un supplément. Le billet Tiqets n'est ni remboursable ni modifiable.
 
-## Continuations internes
-Renvoyer vers /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ pour les titres de transport, sans redévelopper les forfaits. Aucun conflit de sujet avec Publication ou Destination en cours.
+La gratuité en visite libre concerne notamment les moins de 18 ans hors groupes, les 18-25 ans ressortissants de l'Union européenne ou résidents réguliers non européens en France, les personnes handicapées et leur accompagnateur, ainsi que les demandeurs d'emploi munis des justificatifs requis. Pour ces derniers, prévoyez une attestation valide et une pièce d'identité.
+
+## Réserver les gratuités et les créneaux
+
+Pour les enfants, y compris les tout-petits, sélectionnez le billet gratuit correspondant via la [FAQ et la billetterie officielle de la Sainte-Chapelle](https://www.sainte-chapelle.fr/visiter/faq). Réservez le même créneau que les adultes et apportez les justificatifs d'âge ou d'éligibilité. Les titulaires du Paris Museum Pass doivent également réserver leur horaire et présenter leur pass au contrôle.
+
+Le créneau du billet jumelé concerne la Sainte-Chapelle uniquement. Avec Tiqets, la Conciergerie se visite le même jour, avant ou après. Présentez-vous à l'heure prévue, sans arriver en avance dans la file: la FAQ officielle prévoit une tolérance de 30 minutes après le créneau, mais les contrôles peuvent occasionner de l'attente.
+
+## Dimanches gratuits, Navigo et billets de train
+
+La Sainte-Chapelle est gratuite le premier dimanche de chaque mois de novembre à mars, sans réservation possible. La Conciergerie indique janvier, février, mars et novembre sur sa page pratique, sans mentionner décembre. Vérifiez son calendrier avant de compter sur la gratuité des deux monuments.
+
+Avec un Pass Navigo éligible à l'offre Culture, le billet jumelé coûte 20 € au tarif EEE ou 26 € sinon. Sur présentation d'un billet TGV INOUI ou Intercités datant de moins de cinq jours, les entrées individuelles reviennent à 13 € ou 18 € pour la Sainte-Chapelle et à 11,50 € pour la Conciergerie. Comparez les totaux sans présumer que les réductions se cumulent.
+
+Si votre réduction n'est pas proposée en ligne, la FAQ de la Sainte-Chapelle indique de réserver un créneau avec l'option « J'ai déjà un billet », puis de payer sur place.
+
+## Que découvrir avec les enfants ?
+
+<!-- article-image-body:02 -->
+
+![Voûtes et colonnes de la salle des Gens d’Armes de la Conciergerie à Paris](/images/articles/2026/11/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir-body-02.webp)
+
+*Photo: [Jean-Pierre Dalbéra from Paris, France](https://commons.wikimedia.org/wiki/File:La_salle_des_gens_d%27armes_de_la_Conciergerie,_Paris_2018.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+<!-- article-image-body:01 -->
+
+![Vitraux de la Sainte-Chapelle à Paris](/images/articles/2026/11/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir-body-01.webp)
+
+*Photo: [GruntXIII](https://commons.wikimedia.org/wiki/File:La-Sainte-Chapelle-interior.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+À la Sainte-Chapelle, montez dans la chapelle haute pour observer les vitraux. Demandez à l'entrée le livret gratuit de Rémi, apprenti verrier, destiné aux 6-12 ans, et emportez un stylo.
+
+À la Conciergerie, les salles médiévales et le parcours consacré à la Révolution et à Marie-Antoinette complètent la visite, notamment pour les enfants qui étudient cette période à l'école. Le [HistoPad](https://www.paris-conciergerie.fr/decouvrir/histopad), inclus dans le droit d'entrée ordinaire, permet de retrouver les décors disparus en 3D et de participer à une chasse au trésor virtuelle.
+
+Les deux monuments proposent aussi des activités à certaines dates, notamment pendant les vacances scolaires: ateliers pour les 3-6 ans et les 6-12 ans, visites contées pour les 6-12 ans et visites thématiques dès 7 ans. Les pages familiales annoncent 14 € par adulte et 8 € par enfant. Vérifiez le prix et l'âge de chaque séance avant de réserver: la gratuité de la visite libre ne s'étend pas automatiquement aux ateliers. Consultez les programmes [de la Sainte-Chapelle](https://www.sainte-chapelle.fr/visiter/en-famille) et [de la Conciergerie](https://www.paris-conciergerie.fr/es/visite/in-family).
+
+## Organiser les deux visites dans une demi-journée
+
+Prévoyez environ trois heures, dont une heure à une heure et demie pour la Conciergerie, avec une marge pour les contrôles et une pause.
+
+La Sainte-Chapelle ouvre de 9 h à 19 h d'avril à septembre et de 9 h à 17 h d'octobre à mars, avec dernière admission une demi-heure avant la fermeture. Elle ferme les 1er janvier, 1er mai et 25 décembre.
+
+La Conciergerie ouvre de 9 h 30 à 18 h, sauf les 1er mai et 25 décembre. Sa page pratique indique une dernière entrée à 17 h 30, contre 17 h 15 dans la FAQ de la Sainte-Chapelle. Mieux vaut arriver avant 17 h, et suffisamment avant **16 h 15** si vous souhaitez obtenir le HistoPad, conformément à l'horaire le plus prudent publié par le monument. La salle des gardes reste signalée inaccessible depuis le 4 novembre en raison de fouilles.
+
+## Poussettes, toilettes et accessibilité
+
+Les deux monuments se trouvent dans le périmètre du palais de justice. Les contrôles sont obligatoires, même avec un billet réservé. Laissez les grosses valises, les objets coupants, les contenants en verre et les trottinettes à votre hébergement ou dans une consigne extérieure: la Sainte-Chapelle ne dispose pas de vestiaire pour ces objets.
+
+À la Sainte-Chapelle, privilégiez le porte-bébé. Les poussettes pliables passent par l'entrée habituelle puis sont déposées auprès d'un agent. Pour une poussette non pliable, la page familiale indique de se présenter à la grille du 6 boulevard du Palais, sauf les dimanches et jours fériés où l'entrée habituelle s'applique. Les poussettes ne montent pas en chapelle haute. Des toilettes sont accessibles dans la cour du palais après le contrôle, avant d'entrer dans le monument.
+
+À la Conciergerie, choisissez une petite poussette pliable compatible avec les contrôles. Il faudra la porter dans les escaliers et la déposer pour parcourir l'étage révolutionnaire. Des sièges et une table à langer sont disponibles; prévoyez le goûter à l'extérieur.
+
+La Conciergerie n'est pas équipée d'un accès PMR. À la Sainte-Chapelle, les visiteurs ayant des difficultés à marcher peuvent demander aux agents l'accès à l'ascenseur pour éviter les 33 marches de la chapelle haute. En hiver, gardez vos manteaux: la chapelle n'est pas chauffée.
+
+## Rejoindre l'île de la Cité et dormir à proximité
+
+Descendez à Cité (métro 4) ou à Saint-Michel (RER B ou C). Pour choisir les titres de transport de chaque membre de la famille, consultez notre [guide du métro parisien avec des enfants](/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/).
+
+Pour un week-end, les [chambres familiales du Royal Saint Michel](https://www.booking.com/hotel/fr/royal-saint-michel.fr.html), à quelques minutes à pied, proposent des configurations pour quatre ou cinq personnes. Vérifiez les disponibilités, les tarifs et les conditions d'annulation pour vos dates.
 
 ## Article source exact à préserver et améliorer
 
