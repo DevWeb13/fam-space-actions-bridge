@@ -560,3 +560,4 @@ automation/image-20261208-c46aeb14-pruneau-isere-royan-1014|bf81e07b7b30fc94457e
 automation/image-20261208-d6051453-toulouse-romanite-1547|7ce5a57fd9dfdb22770d595368cb4a9498c05960
 automation/image-20261208-d6051453-toulouse-romanite-1547|b6104f28345a69c303a6e54f028945cae3e75aae
 automation/image-20261209-ddfbba04-barben-dinos-nantes-meuse-0632|465dac2fd2aee73664adb3bfd1923b662b37dca8
+automation/image-20261209-ddfbba04-barben-dinos-nantes-meuse-0632|0aa042a17b5f4e9c67ecdc5cb132bec1e186865c
