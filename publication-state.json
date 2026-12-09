@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261209-1700-musees-de-sete-en-famille-comment-profiter-des-gratuites-et-des-tarifs",
+  "lastProcessedCommit": "ab4381250027ec41ead3ac1c22bb2628b819c002"
 }
