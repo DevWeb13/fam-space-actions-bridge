@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,106 +14,102 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Département: Bas-Rhin
 - Région: Grand Est
 
-### Articles publiés récemment
-
-- 2026-11-29: Château du Haut-Koenigsbourg en famille: explorer la vie au Moyen Âge
-- 2026-11-28: Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille
-- 2026-11-13: Lieux d'accueil enfants-parents dans le Bas-Rhin: où aller avec un tout-petit?
-- 2026-11-03: Ateliers de cuisine parent-enfant près de Strasbourg: où s'inscrire selon l'âge ?
-- 2026-11-03: Visite Disney à Strasbourg au 5e Lieu: dates et billets de Noël 2026
-- 2026-11-01: Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille
-- 2026-11-01: Noël 2026 à Sélestat en famille: marchés, sapins et visites gratuites
-- 2026-10-26: Maison du Pain à Sélestat: découvrir la boulangerie en famille
-- 2026-10-19: Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants?
-- 2026-10-18: Rénover sa maison dans l’Eurométropole de Strasbourg: aides et démarches 2026
-- 2026-10-01: Parking-relais à Strasbourg en famille: comment choisir son P+R et son forfait
-- 2026-09-15: Le Vaisseau à Strasbourg: quel billet choisir pour une sortie avec des enfants
-- 2026-09-08: Course des Châteaux d'Ottrott 2026: quelles épreuves choisir pour les enfants?
-- 2026-09-01: Wissembourg sans voiture avec des enfants: que faire à pied sur une journée?
-- 2026-08-25: Château du Haut-Koenigsbourg en famille: tarifs 2026 et conseils de visite
-- 2026-08-14: Pass Strasbourg et Nord Alsace en famille: quand est-il vraiment rentable?
-- 2026-07-24: Arachnima 2026 à Strasbourg: dernier week-end gratuit au square Hasek
-
-Ne reproduis pas les mêmes sujets.
-
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour une affectation locale, choisis un sujet concernant tout le département ou une commune ou un lieu de ce département.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Cherche plusieurs sujets avant de choisir. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Penser aussi au potentiel d'affiliation
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-À qualité éditoriale comparable, privilégie clairement le sujet qui possède une piste d'affiliation naturelle et vérifiée. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Si un excellent sujet n'a réellement aucune offre partenaire pertinente après vérification, il peut rester publiable. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+
+**Titre de travail:** « Musée zoologique de Strasbourg en famille: animaux étonnants, biodiversité et conseils pour la visite »
+
+**Angle principal:** faire découvrir ce que l'on peut réellement voir et faire dans le musée rénové, puis aider les familles à préparer une visite agréable sans transformer l'article en simple fiche de tarifs.
+
+Situé au 29 boulevard de la Victoire, dans le Bas-Rhin, le Musée zoologique de Strasbourg a rouvert le 19 septembre 2025 après six ans de rénovation. Son nouveau parcours présente des spécimens animaux, l'histoire des sciences naturelles et des dispositifs interactifs; l'exposition « BiodiverCité. Les animaux de la ville » est annoncée jusqu'au 23 mai 2027. Il s'agit d'une attraction permanente, actuellement ouverte, et non d'un événement ponctuel imminent.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+
+Permettre aux parents de décider si la visite convient à leurs enfants et à leurs centres d'intérêt, de repérer les espaces intéressants (grands animaux, oiseaux, espèces locales, animaux des villes), de comprendre la différence entre le parcours permanent, l'exposition temporaire et les ateliers, de prévoir les conditions d'accès et un budget réaliste, puis d'organiser éventuellement la sortie dans une journée ou un week-end à Strasbourg.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+
+- **Un musée d'animaux, pas un zoo:** expliquer le rôle des spécimens naturalisés et des collections scientifiques sans promettre d'animaux vivants. Prendre appui sur la galerie des oiseaux (600 spécimens exposés selon le descriptif actuel), les salles « totems » (gorille, loup, éléphant, cœlacanthe, etc.), les modèles marins en verre Blaschka et les espaces consacrés au Rhin supérieur, à la baie de Sagami et aux insectes. Proposer des pistes d'observation simples selon l'âge plutôt qu'une énumération de vitrines.
+- **Une exposition avec une accroche familiale:** « BiodiverCité » invite à reconnaître les animaux qui vivent en ville, avec les illustrations de Valentine Plessy; montrer comment relier la visite à ce qu'un enfant peut observer dans son quartier. Dates officielles: 19 septembre 2025 au 23 mai 2027.
+- **Infos vraiment utiles:** billet plein 9 €, réduit 5 €, gratuit pour les moins de 18 ans selon le règlement commun des musées de Strasbourg; donc 18 € pour deux adultes et deux enfants mineurs au tarif ordinaire, hors atelier. Ouvert du mardi au vendredi 10h-13h et 14h-18h, samedi et dimanche 10h-18h, fermé le lundi. Fermé le 25 décembre 2026 et le 1er janvier 2027; fermeture anticipée à 16h les 24 et 31 décembre (source Ville). Billets ordinaires vendus aux caisses, sans réservation en ligne actuellement selon la page des tarifs. Recontrôler ces modalités juste avant publication.
+- **Accès et confort:** tram C, E ou F, arrêt Université; entrée adaptée et ascenseur avec monte-personne, supports tactiles/sonores et vidéos sous-titrées selon les dispositifs indiqués. Ne pas inventer une durée de visite officielle; proposer des parcours plus ou moins courts en fonction de l'âge et de la fatigue. Vérifier les ateliers dans l'agenda plutôt que d'en annoncer un sans date.
+- **Différenciation face aux résultats web:** la mairie donne surtout les horaires, tarifs et collections; Fam Space peut expliquer à quels enfants les salles parlent le plus, comment structurer un parcours et ce qu'il faut anticiper avec des petits. Ne pas refaire l'article déjà publié sur Le Vaisseau ni celui sur le Pass Strasbourg et Nord Alsace. Le musée zoologique ne figure pas parmi les articles récents fournis.
+- **Candidats écartés:** Musée Alsacien de Strasbourg, fermé pour travaux (la page officielle affiche une fermeture jusqu'en 2028); « Les Secrets du Chocolat » de Geispolsheim, réellement ouvert, avec visites et ateliers dès 7 ans, mais angle plus restreint et davantage couvert par ses propres pages de billetterie; sorties de Noël, haut-Koenigsbourg, Le Vaisseau et Pass Nord Alsace, déjà abordés récemment.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+
+**Besoin principal, billet du musée:** aucune offre de billet individuel directement réservable pour le Musée zoologique n'a été vérifiée sur GetYourGuide, Tiqets ou Klook. Le site des musées indique d'ailleurs une vente des entrées ordinaires au guichet. Ne pas fabriquer de billet partenaire.
+
+**Pass touristique associé:** Klook affiche une fiche « Pass'Alsace Region Pass » à l'URL https://www.klook.com/activity/44086-pass-alsace-city-pass/ ; l'organisateur du Pass'Alsace confirme le Musée zoologique parmi les visites incluses (trois musées de Strasbourg au choix). Cependant, la fiche Klook consultée ne permet pas de confirmer une réservation actuellement disponible, et le pass serait généralement disproportionné pour cette seule visite à 9 € par adulte. Ne pas le présenter comme offre achetable vérifiée ni le pousser artificiellement. Ce point peut être simplement expliqué dans une comparaison de visites multiples si la disponibilité est établie plus tard. Le sujet d'un pass régional a déjà été traité sur Fam Space.
+
+**Hébergement secondaire naturel, vérifié:** Booking.com, **Aparthotel Adagio Strasbourg Place Kléber**, 4 rue de la Haute-Montée, Strasbourg, offre des appartements avec cuisine; la fiche affiche notamment une catégorie « appartement 1 chambre (4 adultes) », à revalider selon composition familiale et dates. Offre intéressante uniquement pour un séjour culturel de deux jours, non comme nécessité pour visiter le musée. URL exacte: https://www.booking.com/hotel/fr/adagio-city-aparthotel-strasbourg-place-kleber.fr.html . Les tarifs et disponibilités aux dates d'un éventuel séjour n'ont pas pu être confirmés en accès public; ne pas en annoncer. Comparaison recherchée auprès d'Expedia et Agoda sans autre offre suffisamment précise à privilégier. Aucun partenaire secondaire d'activité vérifié ne présente un meilleur lien naturel avec cette visite.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+1. **Musées de Strasbourg, présentation et nouvelle muséographie (source principale):** https://www.strasbourg.eu/web/musees/musee-zoologique
+2. **Musées de Strasbourg, détail du parcours permanent, salles totems et expositions semi-permanentes:** https://www.musees.strasbourg.eu/parcours-du-mus%C3%A9e-zoologique
+3. **Musées de Strasbourg, exposition « BiodiverCité » et dates jusqu'au 23 mai 2027:** https://www.musees.strasbourg.eu/web/musees/biodivercite-les-animaux-de-la-ville
+4. **Musées de Strasbourg, horaires, accès, accessibilité et prix du musée:** https://www.strasbourg.eu/web/musees/informations-pratiques-musee-zoologique
+5. **Musées de Strasbourg, barème général (moins de 18 ans gratuits, pass, billetterie aux caisses):** https://www.musees.strasbourg.eu/web/musees/tarifs-musees-de-strasbourg
+6. **Ville de Strasbourg, horaires exceptionnels des 24 et 31 décembre 2026, fermetures des 25 décembre et 1er janvier:** https://www.strasbourg.eu/lieu/-/entity/id/685956/musee-zoologique
+7. **Organisateur du Pass'Alsace, Musée zoologique parmi les attractions, avec la limite des trois musées de la ville:** https://www.pass-alsace.com/fr/19-musee-zoologique
+8. **Organisateur du Pass'Alsace, FAQ des conditions et limites:** https://www.pass-alsace.com/index.php/faq
+9. **Musées de Strasbourg, fermeture du Musée Alsacien (candidat écarté):** https://www.musees.strasbourg.eu/-/le-mus%C3%A9e-alsacien-se-refait-une-beaut%C3%A9-
+10. **Les Secrets du Chocolat, site responsable du musée de Geispolsheim (candidat comparé):** https://lessecretsduchocolat.com/
+
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département assigné"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -126,30 +122,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.

@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261209-2233-titre-de-travail-musee-zoologique-de-strasbourg-en-famille-animaux-eto",
+  "lastProcessedCommit": "668f54c3d818679e7c9caefd092aba5469328239"
 }
