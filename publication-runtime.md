@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,95 +14,151 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Landes
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail :** « Parents de tout-petits dans les Landes : où jouer et rencontrer d’autres familles près de chez soi ? »
-
-**Angle :** aider les parents d'enfants de moins de 6 ans à distinguer les lieux d'accueil enfants-parents (LAEP), les ludothèques et les ateliers familiaux, puis à identifier une solution concrète selon leur lieu de vie et le besoin du moment.
-
-Il existe dans les Landes des espaces de jeu et de rencontre à fréquenter avec son enfant, parfois gratuitement et sans inscription. Ces lieux ne sont ni des garderies ni tous interchangeables : certains favorisent la parole entre parents, d'autres le jeu ou la participation à une activité organisée.
-
-## Besoin du lecteur
-
-Un parent parfois isolé, nouvellement installé ou simplement en recherche d'activités avec un bébé ou un jeune enfant doit comprendre à quoi sert chaque structure, si l'adulte reste sur place, les limites d'âge, les conditions d'accès, comment trouver une adresse proche et comment vérifier une séance avant de se déplacer. Le guide doit aussi orienter vers le bon interlocuteur lorsque le besoin est plutôt de trouver une garde d'enfant ou un accompagnement parental spécialisé.
-
-## Valeur éditoriale
-
-- **Comparer des usages, pas seulement aligner des adresses :** LAEP = jeu libre et échanges entre adultes, enfant accompagné ; ludothèque = jeu sur place et parfois prêt de jeux, selon règlement ; atelier parent-enfant = activité programmée, pouvant nécessiter une inscription ; RPE = information sur les modes de garde, et non simple équivalent d'un LAEP. Mentionner la PMI seulement comme autre interlocuteur, sans développer de conseils médicaux.
-- **Expliquer une première visite :** gratuité, anonymat et absence d'inscription dans les LAEP ; adulte présent et responsable de l'enfant ; accueil sur des créneaux précis ; vérifier fermeture pendant les vacances et règles propres à chaque structure. Ne pas généraliser les horaires ni les conditions d'un établissement à tous les autres.
-- **Donner des exemples géographiquement variés et vérifiables :** LAEP « Les Petits Pas » à Mont-de-Marsan (moins de 6 ans) ; Maison de l'Enfance à Dax (moins de 4 ans) et ludothèque de Dax ; LAEP itinérant de MACS à Magescq, Saubion et Saint-Martin-de-Hinx ; « Tribulle » à Pouillon/Peyrehorade. Privilégier la carte officielle de la Caf pour choisir une adresse proche au lieu de présenter ces exemples comme une liste exhaustive.
-- **Nuances utiles :** accès général aux LAEP pour les enfants de moins de 6 ans, mais limites locales possibles ; des ateliers demandent une inscription contrairement aux accueils libres ; les calendriers et tarifs des ludothèques peuvent changer. Revalider ces informations avant publication, notamment autour des vacances de Noël.
-- **Éviter un simple copier-coller institutionnel :** structurer le guide autour de situations réelles (« je veux voir d'autres parents », « mon enfant veut découvrir des jeux », « je cherche un mode de garde », « je veux un atelier précis »), avec une orientation pratique pour chacune.
-
-## Affiliation
-
-**Aucune offre partenaire pertinente identifiée.** Recherches ciblées sur GetYourGuide, Tiqets et Klook pour des activités parent-enfant locales, sans prestation correspondant à la mission des LAEP ou des accueils municipaux. Les offres d'hébergement familial consultables sur Booking.com et Abritel existent dans les Landes, mais n'ont pas de rapport naturel avec un guide destiné avant tout aux résidents recherchant un lieu de proximité ; ne pas les ajouter. Pas de lien commercial artificiel ni d'offre à inventer. Les liens institutionnels utiles peuvent être utilisés pour trouver et vérifier les lieux.
-
-## Sources de départ
-
-1. **Caf des Landes, présentation des LAEP et conditions d'accueil :** https://www.caf.fr/allocataires/caf-des-landes/offre-de-service/vie-personnelle/je-suis-parent/le-laep-lieu-d-accueil-enfants-parents
-2. **Caf des Landes, accès à la carte interactive des LAEP :** https://www.caf.fr/professionnels/offres-et-services/caf-des-landes/partenaires-locaux/carte-interactive-de-referencement-des-laep-landais
-3. **Département des Landes, LAEP et autres services d'accompagnement parental :** https://www.landes.fr/maccompagne/famille/enfance/les-landes-accompagnent-les-parents
-4. **Ville de Mont-de-Marsan, LAEP « Les Petits Pas » et distinction avec le relais petite enfance :** https://www.montdemarsan.fr/vivre-ici/grandir/petite-enfance/
-5. **Grand Dax, structures petite enfance et LAEP à Dax/Saint-Paul-lès-Dax :** https://www.grand-dax.fr/vivre-au-grand-dax/petite-enfance-et-jeunesse/les-structures-et-mode-daccueil-du-grand-dax/
-6. **Ville de Dax, ludothèque et ateliers parents-enfants :** https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/activites-et-sorties-en-famille/
-7. **MACS, LAEP itinérant et autres lieux d'accueil du sud des Landes :** https://www.cc-macs.org/au-quotidien/enfance/0-3-ans/je-cherche-un-lieu-dechange-parent-enfant/
-8. **Pays d'Orthe et Arrigans, LAEP « Tribulle » :** https://www.pays-orthe-arrigans.fr/grandir-bien-vieillir/famille-et-parentalite/lieu-accueil-enfants-parents-tribulle
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "parentalite"
+title: "Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles?"
+subtitle: "Des accueils gratuits aux ludothèques, les bonnes adresses selon vos besoins"
+summary: "Découvrez les lieux d'accueil enfants-parents et les ludothèques des Landes, leurs conditions d'accès et les rendez-vous adaptés aux tout-petits."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "LAEP Landes"
+  - "ludothèque Dax"
+  - "activités parents enfants Landes"
+  - "petite enfance Mont-de-Marsan"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Landes"
+  region: "Nouvelle-Aquitaine"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Caf des Landes: les LAEP"
+    url: "https://www.caf.fr/allocataires/caf-des-landes/offre-de-service/vie-personnelle/je-suis-parent/le-laep-lieu-d-accueil-enfants-parents"
+  - title: "Caf des Landes: carte des LAEP"
+    url: "https://www.caf.fr/professionnels/offres-et-services/caf-des-landes/partenaires-locaux/carte-interactive-de-referencement-des-laep-landais"
+  - title: "Mont-de-Marsan: Les Petits Pas"
+    url: "https://www.montdemarsan.fr/wp-content/uploads/2024/11/Laep.pdf"
+  - title: "Ville de Dax: petite enfance"
+    url: "https://www.dax.fr/vivre-a-dax/education/petite-enfance/"
+  - title: "MACS: lieux d'accueil enfants-parents"
+    url: "https://www.cc-macs.org/au-quotidien/enfance/0-3-ans/je-cherche-un-lieu-dechange-parent-enfant/"
+  - title: "Pays d'Orthe et Arrigans: Tribulle"
+    url: "https://www.pays-orthe-arrigans.fr/grandir-bien-vieillir/famille-et-parentalite/lieu-accueil-enfants-parents-tribulle"
+  - title: "Grand Dax: ludothèque pour les 0-3 ans"
+    url: "https://www.grand-dax.fr/point-d-interet/ludotheque/"
+  - title: "Ville de Dax: ludothèque"
+    url: "https://www.dax.fr/point-d-interet/ludotheque/"
+  - title: "Département des Landes: accompagnement des parents"
+    url: "https://www.landes.fr/maccompagne/famille/enfance/les-landes-accompagnent-les-parents"
+  - title: "Bretagne-de-Marsan: petite enfance et relais"
+    url: "https://www.bretagnedemarsan.fr/Enfance-Jeunesse/Petite-enfance"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Avec un bébé ou un jeune enfant, les occasions de rencontrer d'autres parents ne sont pas toujours faciles à trouver. Dans les Landes, les lieux d'accueil enfants-parents (LAEP) offrent une alternative aux sorties habituelles: les petits découvrent des jeux et d'autres enfants pendant que les adultes peuvent discuter. Les ludothèques et les ateliers familiaux complètent cette offre, avec des fonctionnements différents.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Un accueil enfants-parents, comment ça se passe?
+
+Imaginez une salle aménagée pour les tout-petits, avec des jouets à leur disposition et des personnes formées à l'écoute. Vous pouvez venir avec votre enfant sans avoir préparé d'activité particulière ni de question à poser. Il peut jouer près de vous avant de se rapprocher des autres enfants, à son rythme.
+
+La [Caf des Landes](https://www.caf.fr/allocataires/caf-des-landes/offre-de-service/vie-personnelle/je-suis-parent/le-laep-lieu-d-accueil-enfants-parents) recense 24 LAEP dans le département. Ils accueillent généralement les moins de six ans avec un adulte familier. La fréquentation est gratuite, sans inscription préalable, dans le respect de la confidentialité. L'enfant reste sous la responsabilité de son accompagnant: ce n'est pas un mode de garde.
+
+Vous n'avez pas à rester pendant toute la permanence. Une courte première visite peut suffire, notamment si votre enfant est fatigué ou peu habitué aux groupes.
+
+## Où trouver un LAEP dans les Landes?
+
+Voici plusieurs exemples répartis sur le territoire. Les créneaux habituels ci-dessous ont été consultés le 9 décembre 2026. Vérifiez les éventuelles modifications pendant les vacances scolaires avant de partir.
+
+### Mont-de-Marsan: Les Petits Pas
+
+Le CCAS accueille les jeunes enfants et leurs accompagnants dans les locaux de la crèche familiale du Manot, au 4 rue Caoussehourg. Les futurs parents sont également les bienvenus.
+
+La [plaquette municipale](https://www.montdemarsan.fr/wp-content/uploads/2024/11/Laep.pdf) annonce des permanences les lundis, mardis et jeudis de 14h30 à 17h30. Renseignements au 07 68 76 29 31.
+
+### Dax: la Maison de l'Enfance
+
+Au 149 avenue Georges-Clémenceau, la Maison de l'Enfance dispose d'un accueil parents-enfants distinct de sa halte-garderie. La [Ville de Dax](https://www.dax.fr/vivre-a-dax/education/petite-enfance/) annonce une permanence le lundi de 14h à 18h, sans réservation. Contactez le 05 58 74 68 10 pour confirmer l'âge accepté: la limite de quatre ans indiquée sur la page municipale concerne explicitement la halte-garderie.
+
+### Magescq, Saubion et Saint-Martin-de-Hinx: un accueil itinérant
+
+La communauté de communes Maremne Adour Côte-Sud (MACS) propose aux familles résidant sur son territoire des rencontres de 9h30 à 11h30:
+
+- Lundi à Magescq, groupe scolaire, 15 avenue du Marensin.
+- Mardi à Saubion, rue de l'École.
+- Mercredi à Saint-Martin-de-Hinx, salle Pierre Devert, rue de l'Europe.
+
+Ces séances ne se tiennent pas pendant les vacances scolaires. La [page de MACS](https://www.cc-macs.org/au-quotidien/enfance/0-3-ans/je-cherche-un-lieu-dechange-parent-enfant/) répertorie aussi des accueils communaux à Capbreton, Labenne, Soustons, Saint-Vincent-de-Tyrosse et Soorts-Hossegor. Contact du service itinérant: 07 86 72 52 74.
+
+### Pouillon et Peyrehorade: Tribulle
+
+Ce service du Pays d'Orthe et Arrigans reçoit également les futurs parents. Deux permanences sont proposées, à la Maison du Temps Libre de Pouillon le lundi de 15h30 à 18h et à la Maison de la petite enfance de Peyrehorade, 387 avenue du colonel Paul-Lartigue, le mercredi de 9h30 à 11h30.
+
+Le [calendrier officiel de Tribulle](https://www.pays-orthe-arrigans.fr/grandir-bien-vieillir/famille-et-parentalite/lieu-accueil-enfants-parents-tribulle) indique une reprise après Noël les 4 et 6 janvier 2027 respectivement. Renseignements au 06 69 23 48 21.
+
+Vous habitez ailleurs dans le département? La [carte interactive de la Caf](https://www.caf.fr/professionnels/offres-et-services/caf-des-landes/partenaires-locaux/carte-interactive-de-referencement-des-laep-landais) permet de repérer d'autres accueils proches de votre commune.
+
+## Pour découvrir de nouveaux jeux: les ludothèques
+
+Si votre objectif est surtout de varier les jeux sans multiplier les achats, une ludothèque peut être plus adaptée. Certaines permettent de jouer sur place et d'emprunter du matériel pour la maison.
+
+À Dax, un [accueil spécifique aux enfants de 0 à 3 ans](https://www.grand-dax.fr/point-d-interet/ludotheque/) accompagnés d'un parent est annoncé le jeudi de 9h30 à 11h30 au Pôle Enfance Famille Nelson Mandela, 6 rue de l'Hôpital. Le tarif affiché est de 2 € par personne et par an.
+
+La [ludothèque municipale](https://www.dax.fr/point-d-interet/ludotheque/), au 3 rue du Palais, propose aussi des jeux sur place, des prêts et des moments parents-enfants. Pour confirmer les modalités d'inscription, les lieux des séances et les tarifs applicables à votre famille, le numéro indiqué pour ces deux offres est le 05 24 62 70 39.
+
+## Pour partager une activité ou trouver un accompagnement
+
+Un atelier parent-enfant convient davantage si vous souhaitez découvrir une activité précise avec votre tout-petit. Les places peuvent être limitées et une inscription nécessaire. Renseignez-vous auprès des centres sociaux et des services petite enfance de votre commune.
+
+Le [Département des Landes](https://www.landes.fr/maccompagne/famille/enfance/les-landes-accompagnent-les-parents) propose notamment des ateliers collectifs autour du portage et de l'éveil sensoriel par l'intermédiaire de la Protection maternelle et infantile (PMI). Ce service gratuit peut aussi orienter les futurs parents et les familles qui souhaitent un accompagnement plus individualisé. Contact départemental: 05 58 05 40 40.
+
+Si votre recherche concerne plutôt une assistante maternelle ou les démarches pour faire garder votre enfant, adressez-vous au relais petite enfance (RPE) de votre secteur. Contrairement au LAEP, ses ateliers peuvent être destinés aux professionnels accompagnant les enfants dont ils ont la garde. Le [service petite enfance de Bretagne-de-Marsan](https://www.bretagnedemarsan.fr/Enfance-Jeunesse/Petite-enfance) illustre cette distinction et indique les coordonnées du relais de l'agglomération montoise.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -131,4 +187,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
