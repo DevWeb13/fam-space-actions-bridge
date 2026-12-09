@@ -752,6 +752,11 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/voyages/montpellier-ou-sete-sans-voiture-avec-des-enfants-ou-poser-ses-valises/ | Montpellier ou Sète sans voiture avec des enfants: où poser ses valises ? | voyages | Montpellier, Hérault, Occitanie
 - /articles/bons-plans/cantine-au-college-dans-l-herault-jusqu-a-3-60-d-aide-par-repas/ | Cantine au collège dans l'Hérault: jusqu'à 3,60 € d'aide par repas | bons-plans | Montpellier, Hérault, Occitanie
 - /articles/parentalite/maisons-des-1000-jours-dans-l-herault-ou-trouver-un-accompagnement-gratuit/ | Maisons des 1000 jours dans l'Hérault: où trouver un accompagnement gratuit | parentalite | Montpellier, Hérault, Occitanie
+- /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/ | Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles? | parentalite | Landes, Nouvelle-Aquitaine
+- /articles/vie-pratique/transport-scolaire-dans-le-puy-de-dome-voyager-aussi-pendant-les-vacances-avec-scolaire/ | Transport scolaire dans le Puy-de-Dôme: voyager aussi pendant les vacances avec Scolaire+ | vie-pratique | Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/voyages/grotte-chauvet-2-en-famille-preparer-sa-visite-en-ardeche/ | Grotte Chauvet 2 en famille: préparer sa visite en Ardèche | voyages | Vallon-Pont-d’Arc, Ardèche, Auvergne-Rhône-Alpes
+- /articles/maison/composter-a-bethune-bruay-quel-composteur-choisir-pour-sa-famille/ | Composter à Béthune-Bruay: quel composteur choisir pour sa famille? | maison | Pas-de-Calais, Hauts-de-France
+- /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | Lieux d'accueil enfants-parents en Essonne: où rencontrer d'autres familles? | parentalite | Essonne, Île-de-France
 - /articles/activites/parc-animalier-de-la-barben-en-famille-preparer-sa-visite-en-hiver/ | Parc animalier de La Barben en famille: préparer sa visite en hiver | activites | La Barben, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
 - /articles/maison/compostage-dans-la-meuse-quelles-solutions-en-maison-ou-en-appartement/ | Compostage dans la Meuse: quelles solutions en maison ou en appartement? | maison | Meuse, Grand Est
 - /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
@@ -775,16 +780,10 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/sorties/a-bastia-decouvrir-les-seismes-en-famille-a-la-casa-di-e-scenze/ | À Bastia, découvrir les séismes en famille à la Casa di e Scenze | sorties | Bastia, Haute-Corse, Corse
 - /articles/bons-plans/angers-city-pass-en-famille-quand-est-il-vraiment-rentable/ | Angers City Pass en famille: quand est-il vraiment rentable ? | bons-plans | Angers, Maine-et-Loire, Pays de la Loire
 - /articles/voyages/a-bouillante-rejoindre-les-ilets-pigeon-en-kayak-avec-ses-enfants/ | À Bouillante, rejoindre les îlets Pigeon en kayak avec ses enfants | voyages | Bouillante, Guadeloupe, Guadeloupe
-- /articles/sorties/pressoria-en-famille-a-ay-champagne-de-la-vigne-aux-bulles/ | Pressoria en famille à Aÿ-Champagne: de la vigne aux bulles | sorties | Aÿ-Champagne, Marne, Grand Est
-- /articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/ | Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit? | parentalite | Eure-et-Loir, Centre-Val de Loire
-- /articles/activites/depuis-sagone-decouvrir-le-maquis-corse-en-4x4-avec-des-enfants/ | Depuis Sagone, découvrir le maquis corse en 4x4 avec des enfants | activites | Corse-du-Sud, Corse
-- /articles/maison/garder-sa-maison-fraiche-en-martinique-ombre-ventilation-et-brasseurs-d-air/ | Garder sa maison fraîche en Martinique: ombre, ventilation et brasseurs d'air | maison | Martinique, Martinique
 
 ### Historique Radar lié
 
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
-- opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
+- refresh | /articles/evenements/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille/ | 2026-12-09T08:06:37.012Z
 - opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
 - opportunity | /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | 2026-11-03T09:41:24.597Z
 - opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
@@ -798,11 +797,13 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - refresh | /articles/evenements/noel-a-pau-2026-en-famille-marches-village-et-illuminations/ | 2026-11-29T22:27:58.478Z
 - refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
 - opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
+- refresh | /articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/ | 2026-12-09T14:27:04.596Z
 - refresh | /articles/activites/parc-animalier-de-gramat-en-famille-animaux-duree-et-conseils-de-visite/ | 2026-11-08T19:34:02.934Z
 - refresh | /articles/activites/parc-animalier-de-gramat-en-famille-animaux-duree-et-conseils-de-visite/ | 2026-11-23T22:33:54.938Z
 - refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
 - refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-10-02T18:25:59.965Z
 - refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-11-21T13:54:20.292Z
+- refresh | /articles/bons-plans/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir/ | 2026-12-09T11:29:15.715Z
 - opportunity | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-10-30T12:36:12.349Z
 - refresh | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-11-21T23:34:21.270Z
 - opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
@@ -818,7 +819,7 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 ### Publication en cours
 
 - Branche: automation/publication-20261209-1700-musees-de-sete-en-famille-comment-profiter-des-gratuites-et-des-tarifs
-- HEAD: publication: phase 2 20261209-1700-musees-de-sete-en-famille-comment-profiter-des-gratuites-et-des-tarifs
+- HEAD: publication: phase 3 20261209-1700-musees-de-sete-en-famille-comment-profiter-des-gratuites-et-des-tarifs
 
 ---
 category: "bons-plans"
@@ -921,15 +922,19 @@ La [billetterie officielle](https://billetterie.archipel-thau.com/loisirs/visite
 
 ### Gardez votre billet de train liO
 
-Si vous arrivez à Sète en train régional liO, le [partenariat entre SNCF et la ville](https://www.ter.sncf.com/occitanie/decouvrir/visiter-un-musee/sete) permet de bénéficier de tarifs réduits sur présentation du billet. Les tarifs annoncés sont de 2,60 € au MIAM, 3,70 € au musée Paul Valéry et 4 € à l'Espace Brassens. Présentez votre billet du jour de la visite et vérifiez les conditions auprès de chaque établissement.
+Si vous arrivez à Sète en train régional liO, le [partenariat entre SNCF et la ville](https://www.ter.sncf.com/occitanie/decouvrir/visiter-un-musee/sete) permet de bénéficier de tarifs réduits sur présentation du billet. Les tarifs annoncés sont de 3,60 € au MIAM, 3,70 € au musée Paul Valéry et 4 € à l'Espace Brassens. Présentez votre billet du jour de la visite et vérifiez les conditions auprès de chaque établissement.
 
-Pour un adulte bénéficiant des trois réductions, les entrées totalisent 10,30 €, hors transport: acheter le pass à 15 € serait alors moins intéressant.
+Pour un adulte bénéficiant des trois réductions, les entrées totalisent 11,30 €, hors transport: acheter le pass à 15 € serait alors moins intéressant.
 
 ## Deux idées de parcours sans courir
 
 **Art et objets insolites:** commencez au MIAM le matin, faites une pause déjeuner en centre-ville, puis rejoignez la chapelle du Quartier Haut si une exposition est ouverte. Ce parcours associe une visite payante et une halte gratuite, avec la possibilité de raccourcir la seconde selon la fatigue des enfants.
 
 **Mer et dessin:** consacrez une demi-journée au musée Paul Valéry et au musée de la Mer. Le secteur est en hauteur; depuis la gare, la ligne de bus 5 dessert notamment l'arrêt Cimetière marin, selon les indications de SNCF liO. Avec une poussette ou de jeunes marcheurs, le bus peut éviter une montée fatigante. Gardez l'Espace Brassens pour une autre demi-journée: il se situe dans un autre secteur de la ville.
+
+## Prolonger la visite sur deux jours
+
+Si vous venez de loin, un logement avec cuisine permet de répartir les visites sur deux journées et de préparer quelques repas. L’[appartement familial en rez-de-chaussée près des halles](https://www.booking.com/hotel/fr/appartement-centre-ville-sete.fr.html) dispose d’une chambre, d’un canapé-lit et d’une cuisine équipée. Comparez le coût total du séjour aux dates choisies avant de réserver.
 
 Tarifs et conditions consultés le 9 décembre 2026. Pour les vacances de fin d'année, vérifiez les ouvertures particulières directement auprès des établissements.
 
