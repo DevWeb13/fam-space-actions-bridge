@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -48,13 +58,6 @@ Pour une sortie, une activité, une visite, un événement, un voyage ou une des
 Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -106,7 +109,7 @@ affiliate:
   destination: Metz
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/seraphine-louis-a-metz-decouvrir-l-exposition-avec-les-enfants/index.md
   targetSha: 8d1efeedc6f55b1237136aadacdde95ddcdb8eef
@@ -133,43 +136,75 @@ radar:
       - séraphine de senlis
 ---
 
-## Mission retenue
+À Metz, en Moselle, les feuilles deviennent plumes et les fleurs semblent ouvrir des yeux. **Du 31 octobre 2026 au 12 avril 2027**, le Centre Pompidou-Metz présente « Séraphine Louis. De Senlis et sans rivale »: plus de 90 œuvres réunies en Galerie 2, dans un univers végétal qui se prête aux jeux d’observation avec les enfants.
 
-Améliorer le guide de l'exposition « Séraphine Louis. De Senlis et sans rivale » au Centre Pompidou-Metz, en lui donnant des critères concrets de choix selon l'âge, la formule de visite et les billets.
+Pas besoin de connaître l’histoire de l’art pour commencer la visite. Une forme familière, une couleur éclatante ou un détail étrange suffisent à entrer dans ces peintures, puis à comparer ce que chacun y voit.
 
-## Pourquoi cette mission
+## Trois façons d’explorer les tableaux en famille
 
-L'article est solide sur les œuvres, le livret, les accès et les prix, mais ne précise pas que quatre visites guidées quotidiennes sont comprises dans le billet d'entrée ni qu'il existe des « visites Doudou » pour les 18 mois à 3 ans. Il laisse également le tarif adulte à 14 € en tête de présentation, alors que le musée affiche 7, 10 ou 14 € selon les espaces ouverts. Ce sont des informations décisionnelles vérifiées indépendamment du signal GSC: 29 puis 0 impression sur trois jours, diagnostic « uncertain », sans preuve d'une perte de classement.
+<!-- article-image-body:01 -->
 
-## Décision du lecteur
+![L’Arbre de vie de Séraphine Louis, peint en 1928, avec ses nombreux motifs de feuilles](/images/articles/2026/11/seraphine-louis-a-metz-decouvrir-l-exposition-avec-les-enfants-body-01.webp)
 
-Savoir quel accompagnement convient à un tout-petit ou à un enfant plus grand, ce qu'il faut réserver séparément, et combien coûte réellement la visite du musée avec les enfants.
+*Photo: [Jean-Pierre Dalbéra from Paris, France](https://commons.wikimedia.org/wiki/File:S%C3%A9raphine_de_Senlis_au_Mus%C3%A9e_Maillol_(2954856361).jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Faits à traiter
+<!-- /article-image-body:01 -->
 
-- Préserver les dates du 31 octobre 2026 au 12 avril 2027, la Galerie 2, les plus de 90 œuvres, les trois jeux d'observation proposés, le livret de l'exposition et ses liens, les crédits de l'image, les accès, les horaires saisonniers, les services bébé, ainsi que l'hébergement et le maillage utiles.
-- Expliquer que le billet horodaté d'exposition ouvre l'accès aux espaces ouverts et aux quatre visites guidées du jour annoncées à 11 h, 14 h, 15 h et 16 h. Ces visites générales ne sont pas garanties comme spécialement consacrées à Séraphine ou adaptées aux tout-petits: vérifier le sujet et l'accueil à la date retenue.
-- Distinguer les « visites Doudou » pour enfants de 18 mois à 3 ans: 45 minutes, 5 € par participant, **en plus du billet d'entrée**, avec billet pour le parent et l'enfant, jauge limitée; vérifier les séances et disponibilités, sans supposer qu'elles portent précisément sur Séraphine. Les visites en famille à 5 € et ateliers 5-10 ans à 7 € restent également des activités distinctes, à réserver suivant programmation.
-- Préciser le tarif adulte 7/10/14 € selon les espaces ouverts et conserver la gratuité moins de 26 ans, le tarif Tribu et l'offre TER Grand Est du week-end. Le lundi, le musée indique aussi une entrée à 7 € avec titre LE MET' validé du jour; ne pas mélanger ces réductions avec le tarif Tiqets ni les présenter comme cumulables.
-- Une activité directement associée à Séraphine, « Rémanences et peau de jardin », est annoncée jusqu'au 31 décembre 2026, 90 minutes, 7 € pour les 5-10 ans, sans adultes ni enfants de moins de 5 ans. N'évoquer cette option temporaire qu'avec une date et un contrôle de disponibilité, en utilisant reviewAt si nécessaire. Éviter de transformer le guide en catalogue événementiel.
+Séraphine Louis (1864-1942), aussi appelée Séraphine de Senlis, a travaillé comme domestique et commencé à peindre vers 47 ans. Sans formation académique, elle a inventé une peinture où les plantes se transforment, occupent toute la toile et semblent animées d’une vie propre.
 
-## Sources de départ
+Voici trois propositions Fam Space à essayer devant les œuvres qui vous attirent:
 
-- Exposition, dates, galerie et ressources: https://www.centrepompidou-metz.fr/fr/programmation/expositions/seraphine-louis
-- Tarifs, gratuités, visites incluses et offres transports: https://www.centrepompidou-metz.fr/fr/preparer-ma-visite/tarifs-offres
-- Programmation familles, visites Doudou et ateliers: https://www.centrepompidou-metz.fr/fr/preparer-ma-visite/vous-etes/en-famille
-- Billetterie « Visite Doudou » et conditions: https://billetterie.centrepompidou-metz.fr/selection/timeslotpass?productId=10229596831679
-- Atelier associé: https://www.centrepompidou-metz.fr/fr/programmation/atelier/remanences-et-peau-de-jardin-creation-collective-textile-et-graphique
-- Horaires, accès, vestiaire et tables à langer: https://www.centrepompidou-metz.fr/fr/preparer-ma-visite/horaires-acces
+- **Changer de distance.** Devant une grande toile, regardez d’abord l’ensemble, puis rapprochez-vous en respectant la distance de sécurité. Chacun choisit un détail qu’il n’avait pas remarqué de loin et aide les autres à le retrouver.
+- **Chercher une forme à double identité.** Une feuille évoque-t-elle une plume, une fleur ressemble-t-elle à un œil? Demandez à l’enfant ce qui lui donne cette impression. Deux réponses différentes peuvent nourrir la discussion.
+- **Suivre un motif et une couleur.** Repérez une forme répétée, puis cherchez ce qui varie. La couleur qui attire votre regard apparaît-elle toujours sur le même fond? Un adolescent pourra comparer cet effet dans deux tableaux.
 
-## Affiliation
+Pour organiser une première découverte, nous suggérons de prévoir **40 minutes à une heure pour cette exposition**. Avec un jeune enfant, quelques œuvres peuvent suffire; si la curiosité s’installe, prolongez.
 
-Le billet Tiqets existant couvre les expositions en cours, dont Séraphine, mais pas les événements ou ateliers: https://www.tiqets.com/fr/activites-attractions-metz-c66814/billets-pour-centre-pompidou-metz-p975368/. Conserver ce lien commercial pour l'entrée standard; les liens responsables restent utiles pour les conditions particulières et réservations d'animations. Conserver l'appartement familial quatre places du Residhome Metz Lorraine sur Expedia, en distinguant appartement et studio pour deux.
+## Visite libre, visite guidée ou animation selon l’âge
 
-## Continuations internes
+Le Centre propose un [livret jeune public consacré à Séraphine Louis, à télécharger en PDF](https://api.centrepompidou-metz.fr/files/f40aa2ed/guide_jp_seraphinelouis_web_1.pdf). Les livrets jeune public sont également annoncés comme disponibles en galerie. Ils accompagnent la visite libre avec un adulte, sans inscription à un atelier.
 
-- Préserver le lien vers le guide de Noël à Metz pendant sa période utile, sans développer une seconde fois les marchés.
-- Aucune nouvelle page sur Séraphine: améliorer seulement l'article existant, sans inventer des disponibilités d'atelier ou de visite.
+Le billet d’entrée comprend aussi quatre visites guidées par jour, à **11 h, 14 h, 15 h et 16 h**. Demandez quel sujet est proposé avant de choisir votre créneau: ces visites peuvent porter sur une autre exposition ou sur l’architecture du musée.
+
+Pour une médiation spécialement adaptée aux enfants, le [programme familial du Centre](https://www.centrepompidou-metz.fr/fr/preparer-ma-visite/vous-etes/en-famille) propose plusieurs formules:
+
+- **De 18 mois à 3 ans:** les visites Doudou durent 45 minutes et coûtent 5 € par participant, en complément de l’entrée. Parent et enfant doivent chacun avoir un billet pour l’animation; les places sont limitées. Vérifiez le thème et les séances proposées: cette formule n’est pas nécessairement consacrée à Séraphine.
+- **De 5 à 9 ans:** les visites en famille à 5 € par participant permettent de découvrir les œuvres avec un médiateur.
+- **De 5 à 10 ans:** les ateliers à 7 € par participant privilégient la création.
+
+Ces animations se réservent séparément. Si votre priorité est de découvrir les peintures de Séraphine ensemble, la visite libre avec le livret reste le choix le plus souple.
+
+## Quel billet prendre en famille?
+
+Le plein tarif est de **7 €, 10 € ou 14 € selon les espaces ouverts**, avec accès à toutes les expositions présentées le jour choisi. **Les moins de 26 ans entrent gratuitement**, sur présentation d’un justificatif.
+
+Avant de payer les entrées adultes, deux offres du musée méritent d’être regardées:
+
+- Le **tarif Tribu** prévoit une réduction sur deux billets adultes pour les visiteurs accompagnés de leurs enfants, neveux ou filleuls.
+- Le **week-end**, l’entrée revient à **7 € sur présentation d’un titre TER du jour**, pour un trajet au départ d’une gare du Grand Est.
+
+Pour deux adultes et deux enfants de moins de 26 ans, comptez donc entre 14 et 28 € pour les entrées seules, avant réductions et animations supplémentaires.
+
+Pour les adultes qui ne bénéficient pas d’une gratuité ou d’une réduction, vous pouvez [réserver l’entrée au Centre Pompidou-Metz sur Tiqets](https://www.tiqets.com/fr/activites-attractions-metz-c66814/billets-pour-centre-pompidou-metz-p975368/). L’offre donne accès à toutes les expositions en cours, dont Séraphine Louis pendant ses dates de présentation. Les ateliers et événements restent séparés. Vérifiez le prix final et la date avant de payer: le billet présenté n’est ni remboursable ni reprogrammable.
+
+## Venir et choisir son horaire
+
+Le Centre se trouve **1, parvis des Droits de l’Homme**. En train, choisissez la gare **Metz-Ville**: Lorraine TGV est située à 29 kilomètres de Metz. Les lignes **METTIS A et B** desservent la station Centre Pompidou-Metz. En voiture, un parking souterrain est accessible par l’avenue François-Mitterrand.
+
+Le musée est **fermé le mardi**. Ses horaires habituels sont les suivants:
+
+- **Du 1er novembre au 31 mars**, de 10 h à 18 h les jours d’ouverture.
+- **Du 1er avril au 31 octobre**, de 10 h à 18 h le lundi, mercredi et jeudi, et de 10 h à 19 h du vendredi au dimanche.
+
+La dernière entrée dans les expositions se fait **30 minutes avant la fermeture**.
+
+Avec un tout-petit, retenez deux informations pratiques: des **tables à langer** sont disponibles dans les toilettes du Forum, et les **porte-bébés dorsaux doivent être déposés au vestiaire**.
+
+## Dormir près de la gare pour prolonger la sortie
+
+Si vous venez passer le week-end à Metz, le [Residhome Metz Lorraine sur Expedia](https://www.expedia.fr/Metz-Hotel-Residhome-Metz-Lorraine.h1690610.Description-Hotel) propose notamment un appartement pour quatre personnes avec cuisine équipée, près de la gare. C’est une option pour préparer un repas et faire une pause entre deux sorties. Choisissez bien l’appartement, plutôt que le studio prévu pour deux, et vérifiez les disponibilités ainsi que les conditions d’annulation à vos dates.
+
+Pendant les fêtes, vous pouvez associer la visite à une promenade dans les marchés et au Sentier des Lanternes grâce à notre [guide de Noël à Metz en famille](/articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/).
 
 ## Article source exact à préserver et améliorer
 
