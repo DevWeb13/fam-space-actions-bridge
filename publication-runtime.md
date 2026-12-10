@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,97 +14,147 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Hautes-Alpes
 - Région: Provence-Alpes-Côte d’Azur
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail:** « Tourtons du Champsaur maison: réussir les petits chaussons salés et découvrir leurs versions sucrées ».
-
-**Angle:** une vraie recette familiale des Hautes-Alpes, avec les gestes décisifs pour obtenir des tourtons fins, bien fermés et croustillants, puis des idées pour les cuisiner à plusieurs. Éviter de présenter la préparation comme une simple recette de Noël: elle se cuisine toute l'année.
-
-Le tourton du Champsaur est un petit chausson de pâte fine, farci et frit, historiquement servi lors des fêtes dans la vallée du Champsaur (Hautes-Alpes). La version salée traditionnelle contient notamment pommes de terre, tomme fraîche, poireaux et échalotes; il existe aussi des variantes sucrées aux pommes, aux pruneaux et aux fruits.
-
-## Besoin du lecteur
-
-Permettre à une famille de comprendre ce qu'est un tourton et ce qui le distingue des ravioles du Champsaur; savoir choisir les ingrédients, réaliser une pâte et une farce cohérentes, étaler et souder les petits chaussons, puis les cuire et les servir. Expliquer quels gestes confier aux enfants (écraser la farce refroidie, découper et fermer les carrés sous surveillance) et lesquels réserver à l'adulte (poêle et friture). Donner une alternative de garniture sucrée clairement identifiée, sans la confondre avec la recette salée.
-
-## Valeur éditoriale
-
-- **Recette reproductible:** partir d'une seule base précise et attestée, par exemple celle de l'office de tourisme Champsaur Valgaudemar (300 g de farine, 3 œufs et 50 g de beurre pour la pâte; 750 g de pommes de terre cuites, 50 g de tomme fraîche, 150 g de blanc de poireau et 25 g d'échalote pour la farce, plus ingrédients et assaisonnements indiqués dans la source). Vérifier que les quantités sont reprises sans omission; ne pas mélanger arbitrairement avec la recette « de Mymy » à Orcières qui emploie d'autres proportions. Ne pas inventer nombre de pièces, temps ou températures non établis: fournir un rendement seulement s'il est calculé ou testé.
-- **Gestes vraiment utiles:** cuisson puis égouttage de la pomme de terre, poireau/échalote revenus doucement, farce suffisamment refroidie, pâte étalée finement, carrés de 6 à 7 cm, bords soigneusement soudés et cuisson des deux côtés par un adulte dans une huile maîtrisée. Expliquer l'utilité de chaque geste plutôt que paraphraser les recettes institutionnelles.
-- **Différences et variantes:** les tourtons sont des coussinets fourrés, contrairement aux ravioles locales façonnées en petites quenelles de pomme de terre et fromage. Présenter les tourtons sucrés (pommes, pruneaux) comme des variantes traditionnelles dont la préparation exacte peut être différente, sans inventer des doses et une cuisson supposément identiques.
-- **Service et contexte:** dégustation avec salade verte à l'ail pour les tourtons salés; rappel du service ancien lors des fêtes, mais intérêt pendant toute l'année; une courte piste pour goûter le produit artisanal sur place chez les producteurs du Champsaur, sans faire dériver la recette vers un guide touristique.
-- **Différenciation face au web:** les deux offices de tourisme publient déjà des recettes. La plus-value Fam Space doit être un déroulé clair pour une cuisine avec enfants, les erreurs fréquentes à anticiper et la compréhension des variantes, pas une simple reprise du contenu des offices. Aucune spécialité du Champsaur en cuisine ne figure dans les derniers articles du département indiqués au runtime.
-- **Candidats étudiés non retenus:** ravioles du Champsaur (pomme de terre et tomme fraîche, à poêler ou gratiner selon les usages), bon sujet mais moins riche en gestes de façonnage familiaux; oreilles d'âne du Valgaudemar (gratin aux épinards ou blettes), plat intéressant mais moins distinctif comme atelier en famille. Les deux sont documentés par l'office de tourisme.
-
-## Affiliation
-
-**Aucune offre partenaire naturelle et réservable pour cette recette à domicile n'a été vérifiée.** Recherches ciblées chez GetYourGuide, Tiqets, Klook, puis WeGoTrip/KKday: pas d'atelier de préparation des tourtons du Champsaur réellement réservable trouvé. Le restaurant O'Tourtons annonce ponctuellement une offre découverte de fabrication, mais pas de réservation vérifiée sur l'un de ces partenaires; ne pas transformer cette activité en lien affilié.
-
-**Piste secondaire constatée mais non retenue pour l'article de recette:** Booking.com référence l'« Hôtel et Camping O2 Orcières Outdoor Area », dont la description du restaurant cite les tourtons et qui présente des hébergements familiaux: https://www.booking.com/hotel/fr/auberge-de-la-graviere.html . Cela peut être pertinent pour un véritable séjour gourmand dans la vallée, mais aucun besoin d'hébergement ne découle de la préparation de tourtons chez soi. La disponibilité, le prix et la version française de la fiche n'ont pas pu être confirmés complètement (page Booking protégée); **ne pas intégrer ce lien par défaut**. Même conclusion pour les hébergements de Booking, Expedia, Agoda, Abritel et Vrbo: pas de réservation à pousser sans motif de déplacement. Les liens vers les recettes et artisans directement responsables peuvent rester officiels.
-
-## Sources de départ
-
-1. **Office de tourisme Champsaur Valgaudemar, histoire, variantes, recette détaillée, proportions et gestes:** https://www.champsaur-valgaudemar.com/vivre/saveurs-et-terroir/le-tourton/
-2. **Office de tourisme d'Orcières, recette « Les tourtons de Mymy », autre version complète utile pour vérifier les différences:** https://www.orcieres.com/decouvrir/experiences/top-10-des-specialites-a-ne-pas-louper/la-recette-des-tourtons-de-mymy/
-3. **Comité régional de tourisme Provence-Alpes-Côte d'Azur, histoire et garnitures du tourton:** https://provence-alpes-cotedazur.com/alpes/que-faire/gastronomie-terroir/tourtons-du-champsaur/
-4. **Office de tourisme Champsaur Valgaudemar, ravioles et technique distincte:** https://www.champsaur-valgaudemar.com/vivre/saveurs-et-terroir/la-raviole/
-5. **Office de tourisme Champsaur Valgaudemar, oreilles d'âne (candidat comparé):** https://www.champsaur-valgaudemar.com/vivre/saveurs-et-terroir/oreilles-dane/
-6. **Office de tourisme Champsaur Valgaudemar, artisan Les Tourtons de Pierrot à Saint-Bonnet-en-Champsaur:** https://www.champsaur-valgaudemar.com/offres/les-tourtons-de-pierrot-saint-bonnet-en-champsaur-fr-2153402/
-7. **Tourisme régional, établissement O'Tourtons et annonce d'une découverte de la fabrication, sans réservation partenaire vérifiée:** https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/otourtons-saint-jean-saint-nicolas-fr-2879378/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "cuisine"
+title: "Tourtons du Champsaur maison: la recette des petits chaussons croustillants"
+subtitle: "Une spécialité des Hautes-Alpes à façonner en famille, de la farce aux pommes de terre aux variantes sucrées"
+summary: "Préparez des tourtons du Champsaur en famille: pâte fine, farce aux pommes de terre et à la tomme, astuces de façonnage et idées sucrées."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "recette tourtons du Champsaur"
+  - "tourtons maison"
+  - "cuisine des Hautes-Alpes"
+  - "recette en famille"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Hautes-Alpes"
+  region: "Provence-Alpes-Côte d’Azur"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Office de tourisme Champsaur Valgaudemar: le tourton"
+    url: "https://www.champsaur-valgaudemar.com/vivre/saveurs-et-terroir/le-tourton/"
+  - title: "Office de tourisme d’Orcières: la recette des tourtons de Mymy"
+    url: "https://www.orcieres.com/decouvrir/experiences/top-10-des-specialites-a-ne-pas-louper/la-recette-des-tourtons-de-mymy/"
+  - title: "Office de tourisme Champsaur Valgaudemar: la raviole"
+    url: "https://www.champsaur-valgaudemar.com/vivre/saveurs-et-terroir/la-raviole/"
+  - title: "Office de tourisme Champsaur Valgaudemar: les Tourtons de Pierrot"
+    url: "https://www.champsaur-valgaudemar.com/offres/les-tourtons-de-pierrot-saint-bonnet-en-champsaur-fr-2153402/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Sous leur enveloppe dorée, les tourtons cachent une garniture fondante de pommes de terre et de fromage. Ces petits chaussons frits sont originaires du Champsaur, une vallée des Hautes-Alpes située au nord de Gap. Autrefois préparés pour les fêtes, ils se prêtent aujourd'hui aussi bien à un déjeuner familial qu'à un atelier de cuisine pendant les vacances.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Le plaisir commence avant la dégustation: chacun peut participer au façonnage des petits carrés de pâte, tandis qu'un adulte se charge de la cuisson.
+
+## Les ingrédients des tourtons salés
+
+Les proportions ci-dessous sont celles de la [recette de l'office de tourisme du Champsaur Valgaudemar](https://www.champsaur-valgaudemar.com/vivre/saveurs-et-terroir/le-tourton/).
+
+**Pour la pâte:**
+
+- Farine: 300 g.
+- Œufs: 3.
+- Beurre fondu: 50 g.
+- Huile: 3 cuillères à soupe.
+- Sel.
+
+**Pour la garniture:**
+
+- Pommes de terre déjà cuites à l'eau: 750 g.
+- Tomme fraîche: 50 g (à défaut, fromage frais de type carré frais).
+- Blanc de poireau: 150 g.
+- Échalote: 25 g (ou oignon).
+- Sel et poivre.
+
+Prévoyez également un peu de beurre pour faire revenir les légumes et une huile adaptée à la friture. La quantité de tourtons obtenue dépendra de l'épaisseur de la pâte et de la quantité de garniture déposée dans chaque chausson.
+
+## Préparer la pâte et la farce
+
+Mélangez la farine, les œufs, le beurre fondu, l'huile et le sel. Travaillez la pâte jusqu'à pouvoir former une boule souple. Si elle colle beaucoup, incorporez un peu de farine; si elle s'effrite et reste trop ferme, ajoutez progressivement quelques gouttes d'eau. Couvrez-la pendant que vous préparez la garniture.
+
+Émincez finement le poireau et l'échalote, puis faites-les revenir doucement dans le beurre. Égouttez bien les pommes de terre avant de les écraser. Incorporez les légumes, la tomme émiettée et l'assaisonnement. Une petite quantité d'huile peut être ajoutée si nécessaire.
+
+Laissez refroidir la garniture avant le montage. Elle doit pouvoir tenir en petit tas sans couler: une purée trop humide complique la fermeture des chaussons.
+
+## Façonner les tourtons avec les enfants
+
+Farinez légèrement le plan de travail et étalez la pâte au rouleau. Divisez-la en carrés d'environ 6 à 7 cm de côté. Déposez une petite portion de garniture au milieu de la moitié des carrés, puis recouvrez chacun d'un second morceau de pâte.
+
+Gardez une bordure libre autour de la farce. Pressez les contours avec les doigts en chassant délicatement l'air emprisonné. Si les bords adhèrent mal, humidifiez-les très légèrement.
+
+Les enfants peuvent répartir la farce refroidie et fermer les chaussons, sous la surveillance d'un adulte. Les plus grands peuvent également manier le rouleau et découper la pâte avec un ustensile adapté. Évitez de goûter la pâte crue, qui contient des œufs et de la farine non cuite.
+
+## Obtenir une enveloppe croustillante sans faire éclater les chaussons
+
+La cuisson à l'huile chaude est réservée à l'adulte. Éloignez les enfants de la zone de friture et utilisez des ustensiles secs.
+
+Faites dorer les tourtons sur les deux faces, par petites fournées. Commencez par un seul chausson pour vérifier que la pâte colore progressivement sans brûler et que la fermeture tient. L'huile ne doit pas fumer. Retirez les tourtons avec une écumoire et égouttez-les sur du papier absorbant.
+
+Si un chausson s'ouvre, vérifiez que les suivants ne sont pas trop garnis et que leurs bords sont propres avant de les souder. Une pâte épaisse donne davantage de mâche et risque de rester insuffisamment cuite au niveau des jointures.
+
+En cas de feu d'huile, n'utilisez jamais d'eau.
+
+## Comment les servir et varier les garnitures?
+
+Pour un repas, accompagnez les tourtons d'une salade verte assaisonnée à l'ail, selon l'usage local. Laissez-les tiédir suffisamment avant de les donner aux enfants: l'intérieur peut rester très chaud alors que la pâte paraît prête à manger.
+
+Il existe plusieurs recettes familiales. Celle des [tourtons de Mymy, publiée par l'office de tourisme d'Orcières](https://www.orcieres.com/decouvrir/experiences/top-10-des-specialites-a-ne-pas-louper/la-recette-des-tourtons-de-mymy/), utilise notamment du fromage frais et du gruyère, avec des proportions différentes. Si vous souhaitez l'essayer, suivez cette recette dans son ensemble plutôt que de mélanger les deux listes d'ingrédients.
+
+Pour une version sucrée maison inspirée des spécialités locales, essayez une compote de pommes épaisse et refroidie ou des pruneaux dénoyautés écrasés. Préparez une pâte sans poivre et gardez la garniture peu humide. Commencez par quelques pièces pour ajuster le montage. Il s'agit d'une suggestion de variante, et non d'une recette traditionnelle sucrée aux proportions vérifiées.
+
+## Tourtons ou ravioles: deux spécialités à ne pas confondre
+
+Les [ravioles du Champsaur](https://www.champsaur-valgaudemar.com/vivre/saveurs-et-terroir/la-raviole/) ressemblent davantage à de petites quenelles. Les pommes de terre et le fromage entrent directement dans leur pâte, contrairement au tourton dont la garniture est enfermée entre deux abaisses. Les ravioles peuvent être frites ou préparées en gratin.
+
+Si vous passez dans la vallée, vous pourrez comparer vos tourtons maison à ceux des artisans. À Saint-Bonnet-en-Champsaur, [Les Tourtons de Pierrot](https://www.champsaur-valgaudemar.com/offres/les-tourtons-de-pierrot-saint-bonnet-en-champsaur-fr-2153402/) proposent des chaussons façonnés à la main, notamment aux pommes de terre et à la tomme, aux pommes et aux pruneaux. La fiche de l'office de tourisme indique les périodes d'ouverture de la fabrique et les jours de présence sur le marché.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -133,4 +183,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
