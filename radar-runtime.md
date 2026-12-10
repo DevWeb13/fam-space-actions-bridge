@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "LAEP à Toulouse: où jouer gratuitement avec son enfant de moins de 6 ans?"
-subtitle: Trois lieux d'accueil enfants-parents, leurs horaires et les conseils pour une première visite
-summary: À Toulouse, les LAEP offrent aux tout-petits un espace de jeu et aux parents un lieu d'échange. Découvrez trois adresses gratuites et leurs horaires.
+subtitle: Cinq lieux d'accueil gratuits, leurs horaires en semaine et le samedi, et les conseils pour une première visite
+summary: Retrouvez cinq LAEP à Toulouse pour jouer avec votre tout-petit et rencontrer d'autres parents, avec les horaires, les accès et l'annuaire des 19 lieux recensés par la mairie.
 slug: laep-a-toulouse-ou-jouer-gratuitement-avec-son-enfant-de-moins-de-6-ans
 status: published
 publishedAt: 2026-11-11T22:03:01+01:00
@@ -90,9 +93,19 @@ sources:
     url: https://metropole.toulouse.fr/annuaire/laep-fourtanier
   - title: Parents31 - LAEP Reynerie
     url: https://www.parents31.fr/detail-structure/lieu-daccueil-enfants-parents-laep-reynerie/
+  - title: Toulouse Métropole - LAEP Reynerie
+    url: https://metropole.toulouse.fr/annuaire/laep-reynerie
+  - title: Toulouse Métropole - LAEP Adrienne Bolland
+    url: https://metropole.toulouse.fr/annuaire/laep-adrienne-bolland
+  - title: Toulouse Métropole - LAEP à la Bellefontaine
+    url: https://metropole.toulouse.fr/annuaire/laep-la-bellefontaine
+  - title: Toulouse Métropole - Accompagnement des familles
+    url: https://metropole.toulouse.fr/mon-quotidien/sante-et-social/solidarite/accompagnement-des-familles
+  - title: Toulouse Métropole - Un mode d'accueil adapté à vos besoins
+    url: https://metropole.toulouse.fr/mon-quotidien/enfance-jeunesse/accueil-du-jeune-enfant/modes-de-garde
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(11)/laep-a-toulouse-ou-jouer-gratuitement-avec-son-enfant-de-moins-de-6-ans/index.md
   targetSha: 8abb7e9ed83191bb04d987f769e38c04c8de4181
@@ -121,44 +134,77 @@ radar:
       - espace enfant
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [Zairon](https://commons.wikimedia.org/wiki/File:Toulouse_Capitole_Ext%C3%A9rieure_Facade_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Élargir utilement le guide des LAEP toulousains, actuellement limité à trois adresses, en ajoutant des solutions géographiques et horaires vérifiées.
+À Toulouse, les lieux d'accueil enfants-parents (LAEP) permettent aux enfants de moins de six ans de jouer et de rencontrer d'autres petits en présence de leur parent ou d'un adulte familier. Que vous habitiez au nord de la ville, dans le centre, près de Montaudran ou du Mirail, plusieurs accueils gratuits sont possibles, y compris le samedi.
 
-## Pourquoi cette mission
+## Que fait-on dans un LAEP?
 
-Premier candidat rapidDrop du snapshot. Le signal est uncertain: aucune perte de classement démontrée. La lacune indépendante est concrète: la mairie répertorie 19 lieux et confirme deux alternatives au samedi de Reynerie, dont une dans le sud-est. Le guide ne permet pas non plus de trouver facilement le réseau complet.
+L'enfant joue librement à son rythme. Son accompagnant reste sur place et en garde la responsabilité: **ce n'est pas un mode de garde**. Des professionnels formés sont disponibles pour écouter les familles et faciliter les échanges, sans imposer de discussion ni d'activité.
 
-## Décision du lecteur
+On peut venir pour rencontrer d'autres parents, rompre l'isolement ou simplement partager un moment avec son bébé. À Toulouse, la mairie indique que l'accueil est gratuit, anonyme et [sans inscription](https://metropole.toulouse.fr/mon-quotidien/enfance-jeunesse/accueil-du-jeune-enfant/modes-de-garde). Ailleurs, une petite participation peut parfois être demandée, comme le précise la [CAF](https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep). Retrouvez les détails du fonctionnement dans notre [guide pratique des lieux d'accueil enfants-parents](https://www.fam-space.fr/articles/parentalite/laep-enfants-parents-gratuit-sans-inscription/).
 
-Choisir un accueil gratuit selon son quartier et ses disponibilités, sans confondre un samedi mensuel avec une ouverture chaque semaine.
+## Cinq LAEP à Toulouse selon votre quartier et vos disponibilités
 
-## Faits à traiter
+Parmi les cinq adresses suivantes, Borderouge et Fourtanier accueillent les familles le mercredi. Le vendredi, Bellefontaine propose un créneau le matin et Fourtanier l'après-midi. Pour le samedi, Reynerie affiche un accueil hebdomadaire, tandis qu'Adrienne Bolland et Bellefontaine ouvrent le troisième samedi du mois.
 
-- Préserver les trois fiches existantes, horaires, téléphones, accès, locaux poussettes, fermetures de Reynerie et conseils de première visite. Borderouge et Fourtanier concordent avec les fiches municipales.
-- Ajouter Adrienne Bolland, 1 place de l'Aéropostale, mardi 14h30-18h, jeudi 8h30-12h et troisième samedi du mois 8h30-12h, 05 67 73 81 80, bus 23/27/80 Aérodrome.
-- Ajouter Bellefontaine, 3 impasse François Foulquier, jeudi et vendredi 9h-12h, troisième samedi du mois 9h-12h30, 07 43 27 39 96 ou 07 43 27 40 80, métro A ou bus 14 Bellefontaine. Vérifier les fermetures exceptionnelles avant déplacement.
-- Orienter vers l'annuaire municipal complet (19 lieux recensés), sans recopier toutes les fiches. Adapter titre secondaire, résumé et comparaison des jours à la sélection élargie. Ne pas présenter les cinq lieux comme exhaustifs.
-- Conserver le fonctionnement gratuit, anonyme, accompagné et sans inscription selon les sources, le crédit image et le lien vers le guide général. Vérifier à nouveau la fiche Reynerie de Parents31 avant rédaction.
+Les horaires habituels ci-dessous ont été vérifiés le 10 décembre 2026.
 
-## Sources de départ
+### Borderouge / Trois Cocus: au nord de Toulouse
 
-- https://metropole.toulouse.fr/mon-quotidien/sante-et-social/solidarite/accompagnement-des-familles
-- https://metropole.toulouse.fr/annuaire/laep-adrienne-bolland
-- https://metropole.toulouse.fr/annuaire/laep-la-bellefontaine
-- https://metropole.toulouse.fr/annuaire/laep-borderouge-trois-cocus
-- https://metropole.toulouse.fr/annuaire/laep-fourtanier
-- https://metropole.toulouse.fr/annuaire/laep-reynerie
-- https://www.parents31.fr/detail-structure/lieu-daccueil-enfants-parents-laep-reynerie/
-- https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep
+**Adresse:** 5 rue du Colonel Paul Paillole, 31200 Toulouse. Un local poussette est disponible.
 
-## Affiliation
+**Horaires:** lundi et mercredi de 8h45 à 12h15, mardi de 14h30 à 18h, jeudi de 8h45 à 12h15 puis de 14h à 17h30. Fermé le vendredi et le week-end.
 
-Aucune: accueil parental gratuit de proximité, sans besoin naturel de réservation commerciale ni d'hébergement.
+Accès: métro B ou bus 41, arrêt Trois Cocus. Téléphone: **05 34 24 57 44**. [Fiche municipale de Borderouge / Trois Cocus](https://metropole.toulouse.fr/annuaire/laep-borderouge-trois-cocus).
 
-## Continuations internes
+### Fourtanier: en centre-ville
 
-Conserver le guide général /articles/parentalite/laep-enfants-parents-gratuit-sans-inscription/ après vérification de la route; lui laisser les explications générales détaillées.
+**Adresse:** 5 rue Fourtanier, 31000 Toulouse. Un local poussette est disponible.
+
+**Horaires:** mardi et vendredi de 13h45 à 17h15, mercredi de 9h à 12h30 puis de 14h à 17h30, jeudi de 14h30 à 18h. Fermé du samedi au lundi.
+
+Accès: métro B, station François Verdier, ou bus 29, L1, L8 et L9, arrêt Saint-Georges. Téléphone: **07 61 01 66 02**. [Fiche municipale de Fourtanier](https://metropole.toulouse.fr/annuaire/laep-fourtanier).
+
+### Adrienne Bolland: dans le sud-est
+
+**Adresse:** 1 place de l'Aéropostale, 31400 Toulouse.
+
+**Horaires:** mardi de 14h30 à 18h, jeudi de 8h30 à 12h et troisième samedi du mois de 8h30 à 12h.
+
+Accès: bus 23, 27 ou 80, arrêt Aérodrome. Téléphone: **05 67 73 81 80**. [Fiche municipale d'Adrienne Bolland](https://metropole.toulouse.fr/annuaire/laep-adrienne-bolland).
+
+### Bellefontaine: le vendredi matin et un samedi par mois
+
+**Adresse:** 3 impasse François Foulquier, 31100 Toulouse.
+
+**Horaires:** jeudi et vendredi de 9h à 12h, troisième samedi du mois de 9h à 12h30.
+
+Accès: métro A ou bus 14, arrêt Bellefontaine. Téléphones: **07 43 27 39 96** ou **07 43 27 40 80**. [Fiche municipale de Bellefontaine](https://metropole.toulouse.fr/annuaire/laep-la-bellefontaine).
+
+### Reynerie: un accueil régulier le samedi matin
+
+**Adresse:** 23 rue Jean Gilles, 31100 Toulouse.
+
+**Horaires affichés par Parents31:** lundi et jeudi de 14h à 18h30, mardi de 8h45 à 12h puis de 14h à 18h30, samedi de 9h à 12h.
+
+Des fermetures sont annoncées entre Noël et le jour de l'An, durant quatre semaines en été et pendant la deuxième semaine des vacances de Toussaint, d'hiver et de printemps. Téléphone: **07 71 21 93 74**. Consultez la [fiche Reynerie de Parents31](https://www.parents31.fr/detail-structure/lieu-daccueil-enfants-parents-laep-reynerie/).
+
+Accès indiqué par la [fiche municipale de Reynerie](https://metropole.toulouse.fr/annuaire/laep-reynerie): bus 14 ou métro A, arrêt Mirail-Université.
+
+## Trouver un LAEP plus proche de chez vous
+
+Ces cinq adresses ne constituent pas une liste exhaustive. La [rubrique LAEP de l'annuaire municipal](https://metropole.toulouse.fr/mon-quotidien/sante-et-social/solidarite/accompagnement-des-familles) recense 19 lieux, notamment à Lalande, aux Pradettes, à Rangueil, à Empalot et à la Cartoucherie. Chaque fiche permet de retrouver les coordonnées et, selon les structures, les horaires.
+
+## Préparer une première visite
+
+Vous pouvez arriver pendant une plage d'accueil sans devoir justifier votre venue. Votre enfant peut commencer par observer avant de rejoindre les jeux.
+
+Avec un bébé, emportez ses affaires habituelles et renseignez-vous sur les possibilités de change et de repas, qui varient selon les lieux. Un local poussette ne garantit pas l'accessibilité de tous les espaces.
+
+**Avant de partir**, vérifiez les horaires auprès du lieu choisi, surtout le samedi, pendant les vacances scolaires ou les jours fériés.
 
 ## Article source exact à préserver et améliorer
 
