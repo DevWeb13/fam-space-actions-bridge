@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël"
-subtitle: Marchés, village de Santa Claus, rencontres et horaires particuliers pour organiser sa sortie.
-summary: "À Angers, Soleils d'hiver se déroule du 25 novembre 2026 au 3 janvier 2027. Marché de Noël jusqu'au 30 décembre, manèges payants, Père Noël place Sainte-Croix et illuminations: les dates et horaires pour les familles."
+subtitle: Marchés, manèges, ateliers des lutins, cirque et pauses au calme avec les enfants.
+summary: "Soleils d'hiver à Angers du 25 novembre 2026 au 3 janvier 2027: horaires des marchés et manèges, Père Noël, ateliers des lutins, cirque et espace de repos La Bulle."
 category: evenements
 location:
   city: Angers
@@ -83,6 +86,14 @@ sources:
     url: https://presse.angers.fr/dossier/angers-fete-noel-soleils-dhiver-2026
   - title: Irigo - Ligne C du tramway
     url: https://www.irigo.fr/se-deplacer/lignes-et-horaires/ligne-tram-c
+  - title: Ville d'Angers - Ateliers des lutins et activités créatives
+    url: https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/ateliers-ludiques-et-creatifs/index.html
+  - title: Ville d'Angers - Cirque de Noël 2026
+    url: https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/le-programme-de-soleils-d-hiver/evenement/88909-cirque-de-noel/index.html
+  - title: Ville d'Angers - Accessibilité et stationnement
+    url: https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/infos-pratiques/index.html
+  - title: Accor - Novotel Angers Centre Gare, chambres familiales
+    url: https://all.accor.com/hotel/B5Q6/index.fr.shtml
 reviewAt: 2026-11-22
 topic:
   key: evenements|angers|soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus|2026
@@ -103,7 +114,7 @@ affiliate:
 eventEndsAt: 2027-01-03
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/index.md
   targetSha: 8a89f5c9b9fe9523e011612c64d31653bcfff4db
@@ -131,45 +142,82 @@ radar:
       - maison du Père Noël place Sainte-Croix
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [Géraldine Pasquier](https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl_d%27Angers_2015.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Actualiser « Soleils d'hiver 2026 à Angers en famille » avec les possibilités de sortie pour les tout-petits, les animations participatives, le cirque de Noël et les conditions réelles de l'espace de repos La Bulle, sans réécrire les marchés et manèges déjà bien traités.
+**Soleils d'hiver revient à Angers du 25 novembre 2026 au 3 janvier 2027**, mais toutes les installations ne ferment pas le même jour. Pour une promenade entre les chalets, une sortie avec manèges ou une rencontre avec le Père Noël, voici les bons lieux et créneaux, d'après le [programme municipal 2026](https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/le-programme-de-soleils-d-hiver/index.html).
 
-## Pourquoi cette mission
+## Les chalets du marché: jusqu'au 30 décembre
 
-L'article indique encore que les conditions d'accès à La Bulle sont inconnues, alors que la Ville publie ses horaires et sa gratuité: une lacune importante pour les enfants ayant besoin d'une pause sensorielle. Il ne présente pas les ateliers des lutins (créneaux enfants, présence de professionnels petite enfance) ni le cirque de Noël des vacances (prix et gratuité moins de 3 ans). Ces choix concrets sont vérifiés indépendamment de la baisse GSC « needs_query_check », qui ne prouve aucune perte de classement. Les chutes rapides Toulouse/Nantes/Metz et la forte baisse Nevers ont déjà fait l'objet de passages Radar; le programme familial complet 2027 du festival lozérien demeure non confirmé. Goulaine, cirque d'Alsace et lanternes à Sigean comportent déjà les contraintes de sortie essentielles, sans lacune aussi nette vérifiée ici.
+<!-- article-image-body:01 -->
 
-## Décision du lecteur
+![Maison d'Adam au bord de la place Sainte-Croix à Angers, photographiée hors période de Noël](/images/articles/2026/10/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus-body-01.webp)
 
-Selon l'âge et le besoin de calme des enfants, choisir une formule réalisable aux dates prévues, savoir si une réservation est nécessaire et distinguer activité gratuite, manège payant et billet de spectacle.
+*Photo: [Nataloche](https://commons.wikimedia.org/wiki/File:Angers_place_Sainte-Croix-2015d.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Faits à traiter
+<!-- /article-image-body:01 -->
 
-- **Préserver** l'ensemble des éléments utiles déjà publiés: période générale 25 novembre 2026–3 janvier 2027, marchés jusqu'au 30 décembre, village et manèges jusqu'au 3 janvier, maison du Père Noël jusqu'au 24 décembre, horaires exceptionnels des 24 et 25 décembre, illuminations, accès tram, contraintes poussette, photos/crédits, hébergement Booking et lien utile vers Fontevraud.
-- **Corriger La Bulle**: Hôtel de la Godeline, 73 rue Plantagenêt; accès libre **14 h–18 h** les samedis **12, 19, 26 décembre** et dimanches **20, 27 décembre** restant après le 10 décembre. La Ville décrit un espace de repos cognitif pour se ressourcer; ne pas promettre un service médical ni garantir des aménagements spécifiques non annoncés. Les autres dates antérieures peuvent être omises.
-- **Ateliers des lutins**, salons Curnonsky, place Maurice-Sailland: activités familiales adaptées à tous les âges, environ 1 h 15, places limitées **sans réservation** selon le programme. Horaires de période scolaire mercredi/samedi 14 h, 15 h 45 et 17 h 30; dimanche 10 h 30, 14 h, 15 h 45 et 17 h 30. Du 19 au 26 décembre, chaque jour à 14 h, 15 h 45 et 17 h 30, sauf 24 décembre dernier créneau à 14 h, 25 fermé; samedi 26 créneau supplémentaire 10 h 30. Présence de professionnels Relais Petite Enfance pour les 0–3 ans les **16 et 22 décembre, de 14 h à 17 h 15** (le 9 décembre est passé). Sélectionner plutôt que recopier toute la programmation.
-- **Heure du conte de Noël** du 12 décembre, dès 1 an: des notices municipales distinctes annoncent 10 h 30 et 11 h 30, tandis que la page récapitulative annonce 10 h 30 et 11 h 15. Ne pas choisir arbitrairement l'horaire divergent: renvoyer à la bibliothèque Saint-Éloi au **02 41 41 04 75** pour confirmation et inscription, ou omettre l'horaire disputé.
-- **Cirque de Noël franco-italien** place François-Mitterrand du 19 décembre 2026 au 3 janvier 2027: séances annoncées **15 h–17 h** les 19–24, 26–31 décembre et 2–3 janvier; pas de séance listée les 25 décembre et 1er janvier. Billets **14 à 21 €**, gratuité **moins de 3 ans**, réservation conseillée. Distinguer ce cirque du festival Soleils d'hiver gratuit et des manèges payants.
-- La Ville confirme aussi **une première heure de stationnement gratuite** dans plusieurs parkings centraux et des parkings relais; à intégrer seulement si cela aide réellement le choix d'accès avec enfants, sans doublonner les conseils de tram.
-- L'article contient un ancien `reviewAt` au 22 novembre: le réévaluer en phase rédaction selon le caractère temporaire du contenu, sans modifier de date pour un simple effet SEO.
+Le grand marché de Noël occupe **la place du Ralliement, la rue Lenepveu et la place du Pilori** du mercredi 25 novembre au mercredi 30 décembre. Près d'une centaine d'exposants proposent artisanat, produits régionaux, cadeaux et gourmandises. C'est le choix le plus simple pour une promenade libre avec des enfants.
 
-## Sources de départ
+Les chalets ouvrent **tous les jours de 11 h à 20 h**, jusqu'à **22 h le vendredi** et **23 h le samedi**. Attention aux exceptions: **24 décembre de 11 h à 17 h 30**, **25 décembre de 15 h à 20 h**. Ces horaires concernent les marchés, pas nécessairement toutes les animations de rue. Consultez les [horaires officiels des marchés](https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/les-marches-de-noel/index.html).
 
-- Ville d'Angers, La Bulle, déplacements et parkings: https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/infos-pratiques/index.html
-- Ville d'Angers, ateliers des lutins et spectacles: https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/ateliers-ludiques-et-creatifs/index.html
-- Ville d'Angers, cirque de Noël et séances: https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/le-programme-de-soleils-d-hiver/evenement/88909-cirque-de-noel/index.html
-- Ville d'Angers, marché et horaires: https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/les-marches-de-noel/index.html
-- Ville d'Angers, manèges: https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/les-maneges/index.html
-- Ville d'Angers, rencontre avec le Père Noël: https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/le-programme-de-soleils-d-hiver/evenement/88850-voir-le-pere-noel-place-sainte-croix/index.html
+## Le village de Santa Claus et les manèges: jusqu'au 3 janvier
 
-## Affiliation
+Au **jardin du Mail**, le village de Santa Claus réunit chalets gourmands, **Grande Roue** et **Sapin magique**. Deux autres attractions sont réparties dans le centre: **la Pomme place Lorraine** et **le Carrousel 1900 place du Ralliement**.
 
-Pas de billetterie partenaire exacte identifiée pour le cirque parmi les partenaires disponibles. Ne pas inventer d'offre. Conserver le lien Booking actuel vers Novotel Angers Centre Gare en le présentant comme option familiale sous réserve de capacité, disponibilité et tarif, sans liaison artificielle entre spectacle et hébergement.
+Les manèges sont **payants**. La Ville n'indique pas de prix par tour sur sa [page dédiée](https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/les-maneges/index.html): prévoyez un budget distinct pour les attractions, les boissons et les achats. Vérifiez sur place les éventuelles restrictions d'âge ou de taille avant de promettre un tour aux plus petits.
 
-## Continuations internes
+Les attractions sont annoncées **du 25 novembre au 3 janvier 2027**, de **11 h à 20 h**, avec nocturnes jusqu'à **22 h le vendredi** et **23 h le samedi** les week-ends précédant Noël. Les **24 et 25 décembre**, horaires particuliers: respectivement **11 h-17 h 30** et **15 h-20 h**. Le village du Mail suit également ces horaires annoncés par la Ville.
 
-- Préserver le lien vers l'article de Noël à Fontevraud, autre sortie aux dates distinctes, sans en redévelopper les activités.
-- Ne pas créer de nouvel article sur les lutins ou le cirque: compléter brièvement le guide Angers existant, sans inventaire exhaustif du programme municipal.
+## Quand rencontrer le Père Noël?
+
+La **maison du Père Noël, place Sainte-Croix**, accueille les familles **du 29 novembre au 24 décembre**, les **mercredis, samedis et dimanches de 15 h à 19 h**, et **le 24 décembre de 13 h à 17 h**. La rencontre est en accès libre, sans tarif indiqué par la Ville. Pour éviter une attente difficile avec un jeune enfant, privilégiez si possible un créneau moins fréquenté et prévoyez une marge avant la fermeture.
+
+Le programme prévoit aussi Madame Noël, des ateliers et des animations de rue: leurs horaires varient selon les activités, à consulter dans l'[agenda municipal](https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/le-programme-de-soleils-d-hiver/index.html). Ne confondez pas l'horaire d'une animation avec l'ouverture quotidienne des chalets.
+
+## Ateliers des lutins: une pause pour jouer et créer
+
+Aux salons Curnonsky, place Maurice-Sailland, les enfants peuvent participer à des activités créatives ou profiter des jeux et des livres avec leurs parents. Les séances durent 1 h 15, sont accessibles aux personnes à mobilité réduite et accueillent les familles sans réservation, dans la limite des places.
+
+- Jusqu'au 16 décembre: mercredi et samedi à 14 h, 15 h 45 et 17 h 30; dimanche également à 10 h 30.
+- Du 19 au 26 décembre: mêmes trois créneaux chaque jour, sauf le 24 (14 h uniquement) et le 25 (fermé). Le 26, une séance supplémentaire commence à 10 h 30.
+
+Avec un enfant de 0 à 3 ans, les 16 et 22 décembre sont particulièrement intéressants: des professionnels du Relais Petite Enfance sont présents de 14 h à 17 h 15. Le 12 décembre, une séance de contes est proposée dès 1 an, sur inscription auprès de la bibliothèque Saint-Éloi au 02 41 41 04 75. Confirmez l'horaire lors de l'inscription.
+
+Pour les enfants accompagnés, deux ateliers en accès libre sont également annoncés de 10 h 30 à midi: fabrication de truffes au chocolat le 13 décembre (dès 5 ans), puis cartes de vœux le 20 décembre (dès 3 ans). Consultez le [programme des ateliers](https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/ateliers-ludiques-et-creatifs/index.html) avant de partir.
+
+## Cirque de Noël: une sortie payante pendant les vacances
+
+Place François-Mitterrand, le cirque franco-italien propose des numéros d'acrobatie, de magie et de clown. Les représentations sont annoncées de 15 h à 17 h du 19 décembre au 3 janvier, sauf les 25 décembre et 1er janvier.
+
+Les billets coûtent **14 à 21 € par personne**, avec entrée gratuite pour les moins de 3 ans. Pour quatre personnes payantes, prévoyez donc 56 à 84 €. La réservation est conseillée: consultez la [fiche municipale du cirque](https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/le-programme-de-soleils-d-hiver/evenement/88909-cirque-de-noel/index.html) pour réserver et vérifier les conditions de placement des tout-petits.
+
+## Illuminations et promenade du soir
+
+Les **illuminations sont annoncées du 25 novembre au 3 janvier, de 17 h 30 à 23 h**. Elles permettent de prolonger la promenade après la tombée de la nuit, même lorsque certains chalets ont fermé. Avec des enfants fatigués, un passage au marché en fin d'après-midi suivi des lumières peut être plus facile qu'une longue soirée.
+
+## Venir en tramway et circuler avec bébé
+
+<!-- article-image-body:02 -->
+
+![Tramway de la ligne C rue de la Roë à Angers, à proximité de la place du Ralliement](/images/articles/2026/10/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus-body-02.webp)
+
+*Photo: [Dacia 1410 Sport](https://commons.wikimedia.org/wiki/File:Perdu_le_fil.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+La [ligne C du tramway Irigo](https://www.irigo.fr/se-deplacer/lignes-et-horaires/ligne-tram-c) dessert **Ralliement** et **Foch-Maison Bleue**, pratiques pour rejoindre les installations du centre. Vérifiez les horaires et perturbations du jour, surtout pour le retour après les illuminations.
+
+Avec une poussette, la foule peut compliquer les déplacements entre les places et le jardin du Mail. **Tables à langer, micro-ondes et espaces abrités sur les sites de Noël ne sont pas confirmés**: emportez le nécessaire pour les repas et le change. Pour une pause au calme, **La Bulle** accueille librement les visiteurs à l'Hôtel de la Godeline, 73 rue Plantagenêt, de 14 h à 18 h les 12, 19, 20, 26 et 27 décembre. Cet espace permet de s'éloigner temporairement de l'agitation des festivités. Attention: aucune ouverture n'est annoncée le dimanche 13 décembre.
+
+En voiture, les parkings du Mail, du Ralliement et du Château figurent parmi ceux offrant une première heure gratuite. Retrouvez les autres parkings et les conditions d'accès à La Bulle dans les [informations pratiques de la Ville](https://www.angers.fr/vivre-a-angers/culture/arts-de-la-rue-arts-du-cirque/soleils-d-hiver/infos-pratiques/index.html).
+
+## Rester une nuit à Angers
+
+Pour une famille qui vient de plus loin, le [Novotel Angers Centre Gare](https://www.booking.com/hotel/fr/novotel-angers-centre-gare.fr.html) propose notamment une chambre avec lit double et canapé-lit double pouvant accueillir quatre personnes, ainsi que des lits bébé sur demande, selon les disponibilités. Vérifiez la capacité exacte, le tarif et les conditions pour vos dates avant de réserver.
+
+Pour une autre sortie dans le Maine-et-Loire, découvrez également [Noël à Fontevraud 2026 en famille](/articles/evenements/noel-a-fontevraud-2026-quel-jour-choisir-avec-les-enfants/), dont les animations suivent un calendrier différent.
 
 ## Article source exact à préserver et améliorer
 
