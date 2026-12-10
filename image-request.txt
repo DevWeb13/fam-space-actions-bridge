@@ -571,3 +571,4 @@ automation/image-20261210-1303-hero-85f4cc|6635862d544f73c468a67cecc64ea21d0f04d
 automation/image-20261210-1303-hero-85f4cc|39c9eb94dd6ab7c3f465311e55335ad9b16cc935
 automation/image-20261210-1935-melun-lyon-amneville-6fd3b2|f6b0ddf162d2df5b440e1f99a88b046dab3cec6b
 automation/image-20261210-1935-melun-lyon-amneville-6fd3b2|a83c16676b51412ff55e0079bc511501a73cde4c
+automation/image-20261211-0048-garbure-24db25|77472c5de347027ac379a15adaeea4c5e7bf2b5f
