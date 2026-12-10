@@ -566,3 +566,4 @@ automation/image-20261209-b8c57cea-bethune-essonne-chauvet-1143|b131ec305fd90a43
 automation/image-20261209-dd4844bf-landes-puydedome-hero-1557|d2a3b70a54862f29d186b0c6f911676b77c1e029
 automation/image-20261209-dd4844bf-landes-puydedome-hero-1557|89fea6fb964c835266b1cf9bf11b3a4ecc05dfc7
 automation/image-20261210-7e94bd6c-beauval-sete-montbeliard-mouflet-1038|c9507c3b4014c24e8dc3e849e0998cd75318ebcc
+automation/image-20261210-7e94bd6c-beauval-sete-montbeliard-mouflet-1038|156bf023e97f8144b5de06b57c531aa4bf80e3f3
