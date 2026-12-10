@@ -568,3 +568,4 @@ automation/image-20261209-dd4844bf-landes-puydedome-hero-1557|89fea6fb964c835266
 automation/image-20261210-7e94bd6c-beauval-sete-montbeliard-mouflet-1038|c9507c3b4014c24e8dc3e849e0998cd75318ebcc
 automation/image-20261210-7e94bd6c-beauval-sete-montbeliard-mouflet-1038|156bf023e97f8144b5de06b57c531aa4bf80e3f3
 automation/image-20261210-1303-hero-85f4cc|6635862d544f73c468a67cecc64ea21d0f04d82a
+automation/image-20261210-1303-hero-85f4cc|39c9eb94dd6ab7c3f465311e55335ad9b16cc935
