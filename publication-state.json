@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261210-1939-sujet-la-garbure-bearnaise-soupe-repas-traditionnelle-du-bearn-a-prepa",
+  "lastProcessedCommit": "a8e5e7e0ccc15ba748687d847f64902ce781edc6"
 }
