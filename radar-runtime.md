@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Maison du Coco à Saint-Leu: faut-il réserver l'atelier ou visiter seulement le domaine?"
 subtitle: Durée, prix, repas et accès pour choisir la formule la plus simple avec des enfants
-summary: À Saint-Leu, la Maison du Coco propose un atelier de 2 h sur réservation et un domaine agricole à parcourir librement. Voici quoi choisir en famille.
+summary: À Saint-Leu, choisissez entre l'atelier coco de deux heures dès 5 ans et la visite libre du domaine à 5 € dès 3 ans. Tarifs, réservation et accès en famille.
 slug: maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine
 status: published
 publishedAt: 2026-09-11T02:02:10+02:00
@@ -86,7 +89,7 @@ affiliate:
   destination: Saint-Leu
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/cuisine/(2026)/(09)/maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine/index.md
   targetSha: 3e843194e5974533b459cdb2c5e8da34a8528901
@@ -110,45 +113,58 @@ radar:
     focusQueries:
       - Maison du Coco Saint-Leu
       - atelier coco La Réunion
+sources:
+  - title: Maison du Coco - tarifs et informations pratiques
+    url: https://www.maisonducocoreunion.com/
+  - title: Domaine de la Pointe des Châteaux - visite libre
+    url: https://www.domainepointedeschateaux.fr/
+  - title: ILOHA - hébergements
+    url: https://www.iloha.fr/hebergement/
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [mwanasimba from La Réunion](https://commons.wikimedia.org/wiki/File:Noix_de_coco_sur_le_cocotier_(3476055384).jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Fiabiliser le guide « Maison du Coco à Saint-Leu: atelier ou visite libre du domaine » à partir des prix, âges et conditions aujourd'hui affichés par l'exploitant. C'est un refresh de l'article existant, pas une nouvelle page.
+À Saint-Leu, choisissez l'atelier de la Maison du Coco pour apprendre à transformer la noix de coco avec les enfants, ou la promenade dans le domaine agricole pour une halte plus souple. Les deux formules sont payantes, mais seuls les participants à l'atelier doivent réserver.
 
-## Pourquoi cette mission
+## Atelier coco: à partir de 5 ans
 
-Sur master, le guide explique la réservation de l'atelier mais ne précise pas le prix de la visite libre; il laisse croire qu'il s'agit seulement d'une promenade sans réservation. Or la visite du domaine agricole coûte **5 € dès 3 ans**. Il résume l'atelier à **19 €** en mentionnant de vieux tarifs contradictoires, alors que la grille officielle précise **19 € pour l'adulte, 14 € pour les 5–17 ans, 16 € pour les étudiants et seniors d'au moins 60 ans** (autres bénéficiaires à reprendre exactement depuis la source). L'atelier est annoncé **à partir de 5 ans**. Le guide qualifie également le lieu d'accessible aux PMR sans préciser que certains chemins du domaine sont pentus. Ces lacunes modifient réellement le choix et le budget familial. Le signal GSC « needs_query_check » n'établit aucune cause SEO; la correction est justifiée indépendamment des impressions.
+<!-- article-image-body:01 -->
 
-Les candidats à chute rapide déjà traités par Radar (Toulouse, Nantes, Metz) ne sont pas à reprendre ici; le programme 2027 complet du festival lozérien n'est pas encore confirmé. Nevers et Angers viennent d'être traités. Les autres candidats saisonniers examinés ne présentent pas de lacune indépendante aussi précise et durable.
+![Contenants artisanaux fabriqués à partir de noix de coco à La Réunion](/images/articles/2026/09/maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine-body-01.webp)
 
-## Décision du lecteur
+*Photo: [Marie-angele.joly](https://commons.wikimedia.org/wiki/File:Artisanat_de_la_R%C3%A9union.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-Savoir ce qu'une famille peut faire selon l'âge des enfants et le budget: participer à l'atelier, parcourir le domaine sans guide ou passer uniquement en boutique, et préparer le déplacement sans mauvaise surprise.
+<!-- /article-image-body:01 -->
 
-## Faits à traiter
+Pendant environ deux heures, découvrez les usages du cocotier, manipulez la noix, participez aux préparations, au tressage des palmes et aux dégustations. Les séances commencent à 10 h ou 14 h.
 
-- **Atelier coco:** durée environ 2 h, départs à 10 h et 14 h, **réservation indispensable**, **à partir de 5 ans**. Tarifs officiels: **19 € dès 18 ans**; **14 € pour les 5–17 ans, associations et personnes porteuses de handicap**; **16 € pour étudiants et seniors dès 60 ans**. L'organisateur peut faire évoluer prix et disponibilités: contrôler au moment d'acheter. Ne pas reprendre comme actuelle une ancienne grille de CGV ou de sites tiers. Exemple facultatif de budget, bien cadré: 2 adultes et 2 enfants de 5–17 ans = **66 €** à ces tarifs.
-- **Visite libre du Domaine de la Pointe des Châteaux:** **5 € à partir de 3 ans, sans réservation**, sans présentation guidée de la noix de coco. Les **boutiques seules sont accessibles sans droit d'entrée**. Bien distinguer ce domaine agricole de l'atelier payant et des boutiques gratuites; ne pas laisser supposer que le parcours libre est gratuit. Exemple: 4 visiteurs d'au moins 3 ans = **20 €**.
-- **PMR et poussettes:** l'atelier, la boutique et le snack sont accessibles aux PMR, selon l'organisateur, **mais des chemins pentus du domaine peuvent être difficiles d'accès**. Formuler une possibilité de difficulté, pas une interdiction ou une garantie d'accessibilité totale. Vérifier les conditions pour les poussettes plutôt que les supposer.
-- **Accès pratique:** même adresse **134 rue Georges-Pompidou à Saint-Leu**; le site officiel précise les bus **Car Jaune O1, arrêt RDT Colimaçons (~600 m en descente)**, ou **Kar'Ouest 30/37, arrêt Maison Mourouguin (~200 m)**. Les horaires du domaine, snack et boutique restent 9 h 30–16 h 30 tous les jours, sous réserve de modifications ponctuelles. Conserver les horaires de repas chaud 11 h 30–14 h et l'interdiction du pique-nique.
-- Préserver les contenus vraiment utiles: description des manipulations autour du coco, sentier/verger/ferme, conseils selon temps disponible, photos avec crédits Wikimedia, numéro de téléphone et contact, animaux d'assistance admis, comparaison de location de voiture. Supprimer la conclusion répétitive si les nouveaux repères de prix et d'âge rendent le choix évident.
-- Ne pas déduire que les ateliers grand public sont complets de la mention officielle « complet pour l'année scolaire 2026/2027 », qui concerne les visites scolaires.
+Les tarifs annoncés par l'exploitant sont de **19 € par adulte**, **14 € pour les 5–17 ans**, les associations et les personnes en situation de handicap, et 16 € pour les étudiants et les seniors dès 60 ans. Deux adultes et deux enfants de 5 à 17 ans paient ainsi 66 € au tarif ordinaire.
 
-## Sources de départ
+[Réservez auprès de la Maison du Coco](https://www.maisonducocoreunion.com/) et vérifiez les disponibilités avant de partir.
 
-- Maison du Coco, horaires, âges, tarifs, réservations, accessibilité et bus: https://www.maisonducocoreunion.com/
-- Domaine de la Pointe des Châteaux, visite libre à 5 €, boutiques gratuites et horaires: https://www.domainepointedeschateaux.fr/
-- Office de tourisme de l'Ouest, découverte de l'activité: https://www.ouest-lareunion.com/10-activites-insolites-a-tester-a-la-reunion
+## Visite libre du domaine: 5 € dès 3 ans
 
-## Affiliation
+Le [Domaine de la Pointe des Châteaux](https://www.domainepointedeschateaux.fr/) propose une promenade sans réservation dans le verger créole, le sentier botanique et la ferme pédagogique. Cette formule ne comprend pas les explications de l'atelier coco. L'entrée coûte 5 € par visiteur à partir de 3 ans, sans tarif réduit. Les boutiques seules restent accessibles gratuitement.
 
-La prestation principale est l'atelier Maison du Coco. Aucune fiche de cette prestation précisément vérifiée sur les plateformes de billetterie partenaires usuelles: conserver l'accès à la réservation chez l'exploitant en l'absence de billet partenaire concurrent. Le lien KAYAK existant sert pour une famille qui loue une voiture sur l'île; ne pas l'ajouter artificiellement au prix de l'atelier. Pour une nuit à Saint-Leu seulement si cela sert naturellement un séjour plus large: [Iloha Seaview Hotel sur Booking](https://www.booking.com/hotel/re/iloha-seaview-hotel.fr.html), avec bungalow familial recensé, sans garantir capacité finale selon les enfants, prix ou disponibilité.
+Avec des enfants trop jeunes pour l'atelier, cette promenade permet d'adapter la durée à leur rythme. Le domaine, les boutiques et le snack ouvrent habituellement tous les jours de 9 h 30 à 16 h 30.
 
-## Continuations internes
+## Déjeuner sur place
 
-- Aucun doublon Maison du Coco repéré dans le catalogue ciblé; garder la catégorie cuisine et l'article actuel.
-- Un autre article sur la Maison du Cacao à Pointe-Noire concerne la Guadeloupe et n'est pas un prolongement pratique de cette visite: ne pas le mailler artificiellement.
+Le Coco Gourmand propose des plats chauds de 11 h 30 à 14 h, sans réservation, ainsi que des collations en dehors de ce créneau. Le pique-nique est interdit dans le domaine. Pour l'atelier du matin, déjeunez après la séance; pour celui de 14 h, mangez avant.
+
+## Accès et accessibilité
+
+Adresse: **134 rue Georges Pompidou, 97436 Saint-Leu**. Un parking privé est signalé. En bus, l'exploitant indique la ligne Car Jaune O1 jusqu'à RDT Colimaçons, puis environ 600 m en descente, ou les lignes Kar'Ouest 30 et 37 jusqu'à Maison Mourouguin, à environ 200 m. Vérifiez les horaires aller et retour.
+
+L'atelier, la boutique et le snack accueillent les personnes à mobilité réduite, mais certaines pentes du domaine peuvent compliquer la promenade. Avec une poussette, renseignez-vous auprès de l'accueil sur les chemins adaptés. Seuls les chiens guides ou d'assistance sont admis parmi les animaux de compagnie.
+
+[Itinéraire Google Maps](https://www.google.com/maps/search/?api=1&query=134+rue+Georges+Pompidou+97436+Saint-Leu+La+Reunion). Contact: [06 92 76 95 39](tel:+262692769539) ou [contact@domainepointedeschateaux.fr](mailto:contact@domainepointedeschateaux.fr).
+
+## Prolonger le séjour à Saint-Leu
+
+À proximité, l'[Iloha Seaview Hotel sur Booking.com](https://www.booking.com/hotel/re/iloha-seaview-hotel.fr.html) propose notamment un bungalow familial avec trois chambres et kitchenette. Vérifiez le prix et la capacité selon vos dates et l'âge des enfants. Pour explorer plusieurs secteurs de l'île, vous pouvez également [comparer les locations de voiture sur KAYAK](https://www.kayak.fr/Reunion-Locations-de-voiture.200.crc.html).
 
 ## Article source exact à préserver et améliorer
 
