@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,114 +14,99 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Département: Seine-et-Marne
 - Région: Île-de-France
 
-### Articles publiés récemment
-
-- 2026-12-06: SEA LIFE Val d’Europe en famille: que voir et comment préparer la visite
-- 2026-11-30: Château de Fontainebleau en famille: découvrir la vie des souverains
-- 2026-11-28: Médiévales de Provins 2027 en famille: dates, billets et conseils
-- 2026-11-13: Moret-sur-Loing en famille sans voiture: une journée entre remparts et rivière
-- 2026-11-04: Musée de la Grande Guerre à Meaux avec des enfants: que voir selon leur âge ?
-- 2026-10-31: Château de Fontainebleau depuis Paris en famille: train R, bus 3401 et budget
-- 2026-10-31: Disneyland Paris en RER A avec des enfants: trajet et tarifs 2026
-- 2026-10-27: Marie-Antoinette à Fontainebleau 2026-2027: exposition, visites et tarifs en famille
-- 2026-10-26: Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille
-- 2026-10-24: Noël à Provins 2026: marché médiéval, animations et visites en famille
-- 2026-10-20: Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?
-- 2026-10-18: Château de Champs-sur-Marne en famille: gratuités, tarifs et dates à éviter
-- 2026-10-16: Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille
-- 2026-10-11: Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants
-- 2026-10-02: Noël 2026 à Disneyland Paris: faut-il un billet 2 parcs pour voir Arendelle?
-- 2026-10-01: LAEP en Seine-et-Marne: où aller et comment se passe une première visite?
-- 2026-09-15: Visiter une cave d'affinage de brie à Jouarre: ce qu'il faut savoir avec des enfants
-- 2026-09-08: Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion?
-- 2026-09-01: Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026?
-- 2026-08-25: Parrot World en famille: tarifs 2026, durée et conseils pour la visite
-- 2026-08-14: La Légende des Chevaliers à Provins en famille: tarifs, horaires et conseils 2026
-- 2026-08-06: Halloween 2026 à Disneyland Paris en famille: billets, hôtel et durée du séjour
-- 2026-07-31: Disneyland Paris en famille en 2026: combien de jours, quel hôtel et quel budget prévoir
-- 2026-07-23: Fête de la Moisson 2026 à Provins: chars de blé et traditions en famille
-- 2026-07-23: Fête de la Saint-Louis 2026 à Fontainebleau: une journée gratuite en famille au Grand Canal
-
-Ne reproduis pas les mêmes sujets.
-
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour une affectation locale, choisis un sujet concernant tout le département ou une commune ou un lieu de ce département.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Cherche plusieurs sujets avant de choisir. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Penser aussi au potentiel d'affiliation
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-À qualité éditoriale comparable, privilégie clairement le sujet qui possède une piste d'affiliation naturelle et vérifiée. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Si un excellent sujet n'a réellement aucune offre partenaire pertinente après vérification, il peut rester publiable. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+
+**Titre de travail:** « Musée de la Gendarmerie nationale à Melun en famille: objets insolites, enquêtes et activités pour les enfants ».
+
+**Angle:** montrer ce que les enfants peuvent découvrir dans les collections, comment aborder les missions des gendarmes et l'histoire sans faire une visite trop longue, puis préparer concrètement une sortie au musée selon l'âge et les activités proposées.
+
+Installé dans une ancienne caserne à Melun (Seine-et-Marne), le Musée de la Gendarmerie nationale présente l'histoire de l'institution du Moyen Âge à nos jours, à travers uniformes, véhicules, pièces d'enquête et objets inattendus. Il est ouvert de manière permanente; sa médiation inclut ponctuellement ateliers, visites adaptées et formules anniversaires, à distinguer du billet de visite libre.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+
+Permettre à des parents de savoir si le musée plaira à leur enfant, à quel âge il peut être intéressant, ce qu'il faut choisir entre découverte libre et activité encadrée, combien la visite coûte réellement, où trouver le programme à jour et comment arriver sans mauvaise surprise. Les adultes doivent comprendre la nature historique du musée: les objets liés aux enquêtes ou aux armes ne sont pas présentés comme une attraction d'action ou un jeu de police.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+
+- **Matière solide et spécifique:** le parcours de deux niveaux d'exposition permanente rassemble notamment uniformes, coiffures, objets de la vie quotidienne, véhicules et scellés. L'office de tourisme décrit environ 2 000 objets exposés sur près de 1 200 m², avec une grande vitrine suspendue. Organiser l'article autour de thèmes accessibles aux enfants (évolution des uniformes et des déplacements, objets étonnants, métiers, rôle des enquêtes), pas d'une liste exhaustive de vitrines.
+- **Ce qui est proposé aux familles:** le musée a présenté en avril 2026 une formule anniversaire comprenant 45 minutes de découverte, 30 minutes d'atelier au choix (police technique et scientifique, pantin articulé, rondache personnalisée) et 45 minutes de goûter apporté par les familles, jusqu'à 10 enfants, les mercredis et samedis après-midi. **Il s'agit d'une formule dédiée, et non d'ateliers inclus à chaque entrée.** Rechercher le programme en vigueur et contacter l'établissement pour les âges, prix, places et dates: ne pas annoncer un atelier de vacances sans créneau confirmé. La page des groupes scolaires confirme aussi visites contées, jeux et ateliers destinés aux groupes, à ne pas confondre avec l'offre individuelle.
+- **Budget familial concret (tarifs officiels en ligne datés du 13 octobre 2025, page actualisée en août 2026):** 12 € plein tarif, 9 € avec justification (notamment Navigo, carte Familles nombreuses, habitants de la communauté d'agglomération Melun Val de Seine), gratuité pour les moins de 26 ans ressortissants de l'UE ou de l'EEE et le premier dimanche de chaque mois. Deux adultes plein tarif et deux enfants mineurs éligibles: **24 €**, sans animation supplémentaire. Avec deux adultes bénéficiant du tarif réduit: **18 €**. Ne pas généraliser la gratuité à tous les mineurs sans condition de nationalité/résidence et vérifier les justificatifs.
+- **Horaires et accès décisifs:** en hiver (1er octobre au 31 mars), ouverture 10 h-17 h 30, tous les jours sauf mardi; fermeture des caisses 30 minutes avant. Fermé les 25 décembre et 1er janvier. Adresse à utiliser pour l'accès: **1-3 rue Émile-Leclerc, 77000 Melun**, parking gratuit. Trains ligne R ou RER D vers Melun, puis correspondances de bus (3602, 3605, 3611 selon l'arrêt); ne pas promettre un trajet intégral à pied ou un temps bus fixe. Accessibilité confirmée: niveaux reliés par ascenseur, parcours en fauteuil et équipements adaptés.
+- **Différenciation face aux contenus existants:** l'office de tourisme et le musée détaillent déjà objets, tarifs et horaires. Fam Space doit aider à construire une **sélection courte de choses à repérer** plutôt qu'à tout lire, distinguer la visite libre des activités à réservation, calculer le coût selon les profils et donner un itinéraire de préparation utile aux familles. Éviter les conseils passe-partout et ne pas inventer une durée officielle: le tourisme départemental suggère environ 1 h 30 à 2 h, à moduler selon les enfants.
+- **Écarter les faux candidats et les doublons:** Musée départemental de Préhistoire de Nemours: ouvert encore en décembre mais fermeture annoncée du **1er janvier au 26 février 2027 pour travaux**, peu judicieux pour une parution durable à cette date. Musée aéronautique et spatial Safran à Réau: visite libre gratuite, mais fermeture saisonnière du **24 décembre au 26 janvier** signalée par le tourisme régional; à reprendre pour une autre période. Écarter également Disneyland, SEA LIFE, les châteaux de Fontainebleau et Champs-sur-Marne, Vaux-le-Vicomte, le Musée de la Grande Guerre à Meaux et les activités de Provins déjà traités récemment. Aucun article récent fourni ne traite du musée de la Gendarmerie à Melun.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+
+**Billet principal:** recherches ciblées dans les offres de **GetYourGuide, Tiqets et Klook**, ainsi que sur les catalogues des secours **WeGoTrip et KKday**: aucun billet individuel réservable spécifique au Musée de la Gendarmerie nationale à Melun n'a été identifié. Il serait trompeur de diriger les familles vers un billet d'un autre musée. La page officielle du musée reste la référence pour les tarifs et les visites; pas de lien de billetterie partenaire à inventer.
+
+**Hébergement secondaire vérifié:** **Booking.com, ibis Styles Melun**, situé **6 rue du Perré, 77950 Rubelles**, offre des chambres familiales (confirmées par l'hôtelier Accor, qui indique cinq chambres famille). URL de l'offre: https://www.booking.com/hotel/fr/ibis-styles-melun.fr.html . Cette option est cohérente uniquement pour les familles qui prolongent la sortie à Melun, par exemple pour visiter d'autres sites de Seine-et-Marne. Il ne faut pas la présenter comme située au centre de Melun ou directement à pied du musée. Capacité de la chambre retenue, disponibilité, prix aux dates du séjour et conditions d'annulation restent à vérifier à la réservation; Booking limite l'accès automatisé à ses détails. Une offre du même hôtel est également référencée sur **Expedia.fr** (https://www.expedia.fr/Rubelles-Hotel-Ibis-Styles-Melun-Hotel.h4045350.Description-Hotel), mais privilégier une seule fiche Booking plutôt que dupliquer les liens. Recherche Agoda effectuée, sans offre de ce musée ni hébergement plus pertinent à retenir. Ne pas ajouter de city pass, location de voiture ou autre prestation sans utilité réelle.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+1. **Musée de la Gendarmerie nationale, horaires, tarifs, accès et accessibilité (mis à jour le 6 août 2026):** https://www.gendarmerie.interieur.gouv.fr/musee/preparer-sa-visite
+2. **Musée de la Gendarmerie nationale, collections et organisation de la visite:** https://www.gendarmerie.interieur.gouv.fr/musee/le-musee
+3. **Musée de la Gendarmerie nationale, présentation du dispositif anniversaire et des ateliers (13 avril 2026):** https://www.gendarmerie.interieur.gouv.fr/musee/actualites/faire-vivre-le-patrimoine-de-la-gendarmerie-nationale-autrement
+4. **Musée de la Gendarmerie nationale, offre scolaire et périscolaire (à ne pas confondre avec la visite familiale libre):** https://www.gendarmerie.interieur.gouv.fr/musee/espace-enseignants/groupes-scolaires-et-periscolaires
+5. **Office de tourisme Melun Val de Seine, pièces visibles, parcours, horaires et tarifs:** https://www.melunvaldeseine-tourisme.com/patrimoine-culturel/musee-de-la-gendarmerie-nationale
+6. **Tourisme Seine-et-Marne, idées de visites de musées et durée indicative:** https://www.tourisme-seine-et-marne.fr/blog/et-si-lautomne-etait-la-meilleure-saison-pour-visiter-les-musees-de-seine-et-marne/
+7. **Office de tourisme du Pays de Nemours, fermeture du Musée de Préhistoire du 1er janvier au 26 février 2027:** https://www.tourisme-paysdenemours.fr/les-incontournables/musee-de-prehistoire-dile-de-france/
+8. **Tourisme régional Île-de-France, Musée Safran et fermeture hivernale:** https://www.visitparisregion.com/fr/musee-aeronautique-et-spatial-safran
+9. **Accor, fiche de l'hôtel ibis Styles Melun à Rubelles confirmant les chambres famille (vérification factuelle de l'offre Booking, non lien à placer dans le corps):** https://all.accor.com/hotel/7972/index.fr.shtml
+
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département assigné"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -134,30 +119,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
