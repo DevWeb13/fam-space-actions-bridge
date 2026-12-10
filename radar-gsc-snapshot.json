@@ -1,103 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T08:49:49.706Z",
+  "generatedAt": "2026-12-10T06:11:22.881Z",
   "dataThrough": "2026-12-07",
   "from": "2026-11-10",
   "refresh": [
     {
-      "url": "/articles/bons-plans/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir/",
-      "title": "Sainte-Chapelle et Conciergerie en famille à Paris: quels billets choisir ?",
-      "category": "bons-plans",
-      "publishedAt": "2026-11-24T11:02:10+01:00",
+      "url": "/articles/parentalite/laep-a-toulouse-ou-jouer-gratuitement-avec-son-enfant-de-moins-de-6-ans/",
+      "title": "LAEP à Toulouse: où jouer gratuitement avec son enfant de moins de 6 ans?",
+      "category": "parentalite",
+      "publishedAt": "2026-11-11T22:03:01+01:00",
       "location": {
-        "city": "Paris",
-        "department": "Paris",
-        "region": "Île-de-France"
+        "city": "Toulouse",
+        "department": "Haute-Garonne",
+        "region": "Occitanie"
       },
-      "ageDays": 15,
+      "ageDays": 29,
       "rapidDrop": true,
-      "peakStart": "2026-11-30",
-      "peakEnd": "2026-12-02",
+      "peakStart": "2026-11-17",
+      "peakEnd": "2026-11-19",
       "recentStart": "2026-12-05",
       "recentEnd": "2026-12-07",
-      "peakImpressions": 88,
-      "recentImpressions": 15,
-      "score": 219,
+      "peakImpressions": 86,
+      "recentImpressions": 0,
+      "score": 258,
       "signal": "uncertain",
-      "basis": "Visibilité récente : 88 impressions sur trois jours, puis 15 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "basis": "Visibilité récente : 86 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": 0.292,
+      "impressionRatio": 0,
       "focusQueries": [
-        "sainte-chapelle billet gratuit",
-        "billet sainte chapelle",
-        "sainte chapelle billet gratuit",
-        "visite sainte chapelle et conciergerie",
-        "billet conciergerie et sainte chapelle"
-      ]
-    },
-    {
-      "url": "/articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/",
-      "title": "Parc animalier d'Auvergne en famille: billets, animaux et conseils de visite",
-      "category": "activites",
-      "publishedAt": "2026-11-22T02:05:06+01:00",
-      "location": {
-        "city": "Ardes",
-        "department": "Puy-de-Dôme",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 17,
-      "rapidDrop": true,
-      "peakStart": "2026-11-25",
-      "peakEnd": "2026-11-27",
-      "recentStart": "2026-12-05",
-      "recentEnd": "2026-12-07",
-      "peakImpressions": 34,
-      "recentImpressions": 3,
-      "score": 93,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 34 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.143,
-      "focusQueries": [
-        "parc animalier d'auvergne tarif",
-        "parc zoologique clermont-ferrand",
-        "billets pour parc animalier d'auvergne",
-        "parc animalier auvergne tarif",
-        "parc animalier puy de dôme"
-      ]
-    },
-    {
-      "url": "/articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/",
-      "title": "Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois",
-      "category": "activites",
-      "publishedAt": "2026-11-26T00:52:26+01:00",
-      "location": {
-        "city": "Saint-Paul",
-        "department": "La Réunion",
-        "region": "La Réunion"
-      },
-      "ageDays": 13,
-      "rapidDrop": true,
-      "peakStart": "2026-11-28",
-      "peakEnd": "2026-11-30",
-      "recentStart": "2026-12-05",
-      "recentEnd": "2026-12-07",
-      "peakImpressions": 39,
-      "recentImpressions": 12,
-      "score": 81,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 39 impressions sur trois jours, puis 12 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.385,
-      "focusQueries": [
-        "accrobranche reunion maido",
-        "accrobranche 974 maïdo",
-        "accrobranche maido",
-        "accro branche maido",
-        "accrobranche maïdo"
+        "laep toulouse",
+        "laep",
+        "laep borderouge",
+        "laep fourtanier",
+        "espace enfant"
       ]
     },
     {
@@ -110,7 +46,7 @@
         "department": "Loire-Atlantique",
         "region": "Pays de la Loire"
       },
-      "ageDays": 11,
+      "ageDays": 12,
       "rapidDrop": true,
       "peakStart": "2026-11-29",
       "peakEnd": "2026-12-01",
@@ -142,7 +78,7 @@
         "department": "Moselle",
         "region": "Grand Est"
       },
-      "ageDays": 16,
+      "ageDays": 17,
       "rapidDrop": true,
       "peakStart": "2026-11-26",
       "peakEnd": "2026-11-28",
@@ -172,7 +108,7 @@
         "department": "Lozère",
         "region": "Occitanie"
       },
-      "ageDays": 18,
+      "ageDays": 19,
       "rapidDrop": true,
       "peakStart": "2026-11-24",
       "peakEnd": "2026-11-26",
@@ -181,46 +117,12 @@
       "peakImpressions": 23,
       "recentImpressions": 0,
       "score": 69,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
       "positionDelta": null,
       "impressionRatio": null,
-      "focusQueries": [
-        "festival Contes et Rencontres 2027",
-        "spectacles famille Lozère",
-        "conte Lozère février 2027"
-      ]
-    },
-    {
-      "url": "/articles/evenements/natur-armor-2027-a-paimpol-preparer-sa-visite-en-famille/",
-      "title": "Natur’Armor 2027 à Paimpol: préparer sa visite en famille",
-      "category": "evenements",
-      "publishedAt": "2026-11-20T14:35:16+01:00",
-      "location": {
-        "city": "Paimpol",
-        "department": "Côtes-d'Armor",
-        "region": "Bretagne"
-      },
-      "ageDays": 19,
-      "rapidDrop": true,
-      "peakStart": "2026-11-30",
-      "peakEnd": "2026-12-02",
-      "recentStart": "2026-12-05",
-      "recentEnd": "2026-12-07",
-      "peakImpressions": 29,
-      "recentImpressions": 8,
-      "score": 63,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Natur'Armor 2027 Paimpol",
-        "festival nature Bretagne famille",
-        "sortie enfants Côtes-d'Armor février 2027"
-      ]
+      "focusQueries": []
     },
     {
       "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
@@ -232,7 +134,7 @@
         "department": "Nièvre",
         "region": "Bourgogne-Franche-Comté"
       },
-      "ageDays": 50,
+      "ageDays": 51,
       "rapidDrop": false,
       "peakStart": "2026-11-24",
       "peakEnd": "2026-11-30",
@@ -241,15 +143,17 @@
       "peakImpressions": 1457,
       "recentImpressions": 1174,
       "score": 283,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 5 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 5,
+      "positionDelta": 0.635,
+      "impressionRatio": 0.914,
       "focusQueries": [
-        "Nevers en fête 2026",
-        "marché de Noël Nevers 2026",
-        "illuminations Nevers"
+        "illumination nevers 2026",
+        "marche de noel nevers",
+        "marché de noël nevers 2026",
+        "marché de noel nevers",
+        "marché noel nevers 2026"
       ]
     },
     {
@@ -262,7 +166,7 @@
         "department": "Loire-Atlantique",
         "region": "Pays de la Loire"
       },
-      "ageDays": 36,
+      "ageDays": 37,
       "rapidDrop": false,
       "peakStart": "2026-11-23",
       "peakEnd": "2026-11-29",
@@ -292,7 +196,7 @@
         "department": "Bas-Rhin",
         "region": "Grand Est"
       },
-      "ageDays": 38,
+      "ageDays": 39,
       "rapidDrop": false,
       "peakStart": "2026-11-23",
       "peakEnd": "2026-11-29",
@@ -323,7 +227,7 @@
         "department": "La Réunion",
         "region": "La Réunion"
       },
-      "ageDays": 89,
+      "ageDays": 90,
       "rapidDrop": false,
       "peakStart": "2026-11-24",
       "peakEnd": "2026-11-30",
@@ -352,7 +256,7 @@
         "department": "Maine-et-Loire",
         "region": "Pays de la Loire"
       },
-      "ageDays": 40,
+      "ageDays": 41,
       "rapidDrop": false,
       "peakStart": "2026-11-10",
       "peakEnd": "2026-11-16",
@@ -383,7 +287,7 @@
         "department": "Indre-et-Loire",
         "region": "Centre-Val de Loire"
       },
-      "ageDays": 42,
+      "ageDays": 43,
       "rapidDrop": false,
       "peakStart": "2026-11-21",
       "peakEnd": "2026-11-27",
@@ -415,7 +319,7 @@
         "department": "Aude",
         "region": "Occitanie"
       },
-      "ageDays": 19,
+      "ageDays": 20,
       "rapidDrop": false,
       "peakStart": "2026-11-22",
       "peakEnd": "2026-11-28",
@@ -445,7 +349,7 @@
         "department": "Gironde",
         "region": "Nouvelle-Aquitaine"
       },
-      "ageDays": 73,
+      "ageDays": 74,
       "rapidDrop": false,
       "peakStart": "2026-11-14",
       "peakEnd": "2026-11-20",
@@ -462,6 +366,96 @@
       "focusQueries": [
         "Planète Préhistorique Bordeaux enfants",
         "Bassins des Lumières dinosaures"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T11:32:05.183Z",
+      "location": {
+        "city": "Clermont-Ferrand",
+        "department": "Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 42,
+      "rapidDrop": false,
+      "peakStart": "2026-11-22",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 26,
+      "recentImpressions": 9,
+      "score": 47.629,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Clermont-Ferrand 2026",
+        "marché de Noël place de Jaude horaires",
+        "Noël Clermont-Ferrand enfants",
+        "animations marché de Noël Clermont-Ferrand 2026"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/cantine-au-college-en-essonne-obtenir-son-tarif-2026-2027-sans-refaire-la-mauvaise-demarche/",
+      "title": "Cantine au collège en Essonne: obtenir son tarif 2026-2027 sans refaire la mauvaise démarche",
+      "category": "vie-pratique",
+      "publishedAt": "2026-09-13T16:03:15+02:00",
+      "location": {
+        "city": "Évry-Courcouronnes",
+        "department": "Essonne",
+        "region": "Île-de-France"
+      },
+      "ageDays": 88,
+      "rapidDrop": false,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 160,
+      "recentImpressions": 114,
+      "score": 46,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "tarif cantine collège Essonne 2026-2027",
+        "restauration scolaire Essonne"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/maison-du-cacao-a-pointe-noire-decouvrir-le-chocolat-en-famille/",
+      "title": "Maison du Cacao à Pointe-Noire: découvrir le chocolat en famille",
+      "category": "cuisine",
+      "publishedAt": "2026-11-08T06:04:50+01:00",
+      "location": {
+        "city": "Pointe-Noire",
+        "department": "Guadeloupe",
+        "region": "Guadeloupe"
+      },
+      "ageDays": 32,
+      "rapidDrop": false,
+      "peakStart": "2026-11-13",
+      "peakEnd": "2026-11-19",
+      "recentStart": "2026-12-01",
+      "recentEnd": "2026-12-07",
+      "peakImpressions": 89,
+      "recentImpressions": 44,
+      "score": 45,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Maison du Cacao Pointe-Noire en famille",
+        "atelier chocolat Guadeloupe",
+        "visite cacaoyère Guadeloupe"
       ]
     }
   ],
@@ -558,7 +552,7 @@
     }
   ],
   "excluded": {
-    "expired": 222,
+    "expired": 223,
     "cooling": 67
   },
   "warnings": [
