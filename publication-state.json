@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261210-0711-titre-de-travail-tourtons-du-champsaur-maison-reussir-les-petits-chaus",
+  "lastProcessedCommit": "5ed28b2e5402a79be6350b11d8bd658ad36b583b"
 }
