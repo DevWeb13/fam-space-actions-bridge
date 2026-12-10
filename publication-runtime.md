@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,99 +14,135 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Seine-et-Marne
 - Région: Île-de-France
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail:** « Musée de la Gendarmerie nationale à Melun en famille: objets insolites, enquêtes et activités pour les enfants ».
-
-**Angle:** montrer ce que les enfants peuvent découvrir dans les collections, comment aborder les missions des gendarmes et l'histoire sans faire une visite trop longue, puis préparer concrètement une sortie au musée selon l'âge et les activités proposées.
-
-Installé dans une ancienne caserne à Melun (Seine-et-Marne), le Musée de la Gendarmerie nationale présente l'histoire de l'institution du Moyen Âge à nos jours, à travers uniformes, véhicules, pièces d'enquête et objets inattendus. Il est ouvert de manière permanente; sa médiation inclut ponctuellement ateliers, visites adaptées et formules anniversaires, à distinguer du billet de visite libre.
-
-## Besoin du lecteur
-
-Permettre à des parents de savoir si le musée plaira à leur enfant, à quel âge il peut être intéressant, ce qu'il faut choisir entre découverte libre et activité encadrée, combien la visite coûte réellement, où trouver le programme à jour et comment arriver sans mauvaise surprise. Les adultes doivent comprendre la nature historique du musée: les objets liés aux enquêtes ou aux armes ne sont pas présentés comme une attraction d'action ou un jeu de police.
-
-## Valeur éditoriale
-
-- **Matière solide et spécifique:** le parcours de deux niveaux d'exposition permanente rassemble notamment uniformes, coiffures, objets de la vie quotidienne, véhicules et scellés. L'office de tourisme décrit environ 2 000 objets exposés sur près de 1 200 m², avec une grande vitrine suspendue. Organiser l'article autour de thèmes accessibles aux enfants (évolution des uniformes et des déplacements, objets étonnants, métiers, rôle des enquêtes), pas d'une liste exhaustive de vitrines.
-- **Ce qui est proposé aux familles:** le musée a présenté en avril 2026 une formule anniversaire comprenant 45 minutes de découverte, 30 minutes d'atelier au choix (police technique et scientifique, pantin articulé, rondache personnalisée) et 45 minutes de goûter apporté par les familles, jusqu'à 10 enfants, les mercredis et samedis après-midi. **Il s'agit d'une formule dédiée, et non d'ateliers inclus à chaque entrée.** Rechercher le programme en vigueur et contacter l'établissement pour les âges, prix, places et dates: ne pas annoncer un atelier de vacances sans créneau confirmé. La page des groupes scolaires confirme aussi visites contées, jeux et ateliers destinés aux groupes, à ne pas confondre avec l'offre individuelle.
-- **Budget familial concret (tarifs officiels en ligne datés du 13 octobre 2025, page actualisée en août 2026):** 12 € plein tarif, 9 € avec justification (notamment Navigo, carte Familles nombreuses, habitants de la communauté d'agglomération Melun Val de Seine), gratuité pour les moins de 26 ans ressortissants de l'UE ou de l'EEE et le premier dimanche de chaque mois. Deux adultes plein tarif et deux enfants mineurs éligibles: **24 €**, sans animation supplémentaire. Avec deux adultes bénéficiant du tarif réduit: **18 €**. Ne pas généraliser la gratuité à tous les mineurs sans condition de nationalité/résidence et vérifier les justificatifs.
-- **Horaires et accès décisifs:** en hiver (1er octobre au 31 mars), ouverture 10 h-17 h 30, tous les jours sauf mardi; fermeture des caisses 30 minutes avant. Fermé les 25 décembre et 1er janvier. Adresse à utiliser pour l'accès: **1-3 rue Émile-Leclerc, 77000 Melun**, parking gratuit. Trains ligne R ou RER D vers Melun, puis correspondances de bus (3602, 3605, 3611 selon l'arrêt); ne pas promettre un trajet intégral à pied ou un temps bus fixe. Accessibilité confirmée: niveaux reliés par ascenseur, parcours en fauteuil et équipements adaptés.
-- **Différenciation face aux contenus existants:** l'office de tourisme et le musée détaillent déjà objets, tarifs et horaires. Fam Space doit aider à construire une **sélection courte de choses à repérer** plutôt qu'à tout lire, distinguer la visite libre des activités à réservation, calculer le coût selon les profils et donner un itinéraire de préparation utile aux familles. Éviter les conseils passe-partout et ne pas inventer une durée officielle: le tourisme départemental suggère environ 1 h 30 à 2 h, à moduler selon les enfants.
-- **Écarter les faux candidats et les doublons:** Musée départemental de Préhistoire de Nemours: ouvert encore en décembre mais fermeture annoncée du **1er janvier au 26 février 2027 pour travaux**, peu judicieux pour une parution durable à cette date. Musée aéronautique et spatial Safran à Réau: visite libre gratuite, mais fermeture saisonnière du **24 décembre au 26 janvier** signalée par le tourisme régional; à reprendre pour une autre période. Écarter également Disneyland, SEA LIFE, les châteaux de Fontainebleau et Champs-sur-Marne, Vaux-le-Vicomte, le Musée de la Grande Guerre à Meaux et les activités de Provins déjà traités récemment. Aucun article récent fourni ne traite du musée de la Gendarmerie à Melun.
-
-## Affiliation
-
-**Billet principal:** recherches ciblées dans les offres de **GetYourGuide, Tiqets et Klook**, ainsi que sur les catalogues des secours **WeGoTrip et KKday**: aucun billet individuel réservable spécifique au Musée de la Gendarmerie nationale à Melun n'a été identifié. Il serait trompeur de diriger les familles vers un billet d'un autre musée. La page officielle du musée reste la référence pour les tarifs et les visites; pas de lien de billetterie partenaire à inventer.
-
-**Hébergement secondaire vérifié:** **Booking.com, ibis Styles Melun**, situé **6 rue du Perré, 77950 Rubelles**, offre des chambres familiales (confirmées par l'hôtelier Accor, qui indique cinq chambres famille). URL de l'offre: https://www.booking.com/hotel/fr/ibis-styles-melun.fr.html . Cette option est cohérente uniquement pour les familles qui prolongent la sortie à Melun, par exemple pour visiter d'autres sites de Seine-et-Marne. Il ne faut pas la présenter comme située au centre de Melun ou directement à pied du musée. Capacité de la chambre retenue, disponibilité, prix aux dates du séjour et conditions d'annulation restent à vérifier à la réservation; Booking limite l'accès automatisé à ses détails. Une offre du même hôtel est également référencée sur **Expedia.fr** (https://www.expedia.fr/Rubelles-Hotel-Ibis-Styles-Melun-Hotel.h4045350.Description-Hotel), mais privilégier une seule fiche Booking plutôt que dupliquer les liens. Recherche Agoda effectuée, sans offre de ce musée ni hébergement plus pertinent à retenir. Ne pas ajouter de city pass, location de voiture ou autre prestation sans utilité réelle.
-
-## Sources de départ
-
-1. **Musée de la Gendarmerie nationale, horaires, tarifs, accès et accessibilité (mis à jour le 6 août 2026):** https://www.gendarmerie.interieur.gouv.fr/musee/preparer-sa-visite
-2. **Musée de la Gendarmerie nationale, collections et organisation de la visite:** https://www.gendarmerie.interieur.gouv.fr/musee/le-musee
-3. **Musée de la Gendarmerie nationale, présentation du dispositif anniversaire et des ateliers (13 avril 2026):** https://www.gendarmerie.interieur.gouv.fr/musee/actualites/faire-vivre-le-patrimoine-de-la-gendarmerie-nationale-autrement
-4. **Musée de la Gendarmerie nationale, offre scolaire et périscolaire (à ne pas confondre avec la visite familiale libre):** https://www.gendarmerie.interieur.gouv.fr/musee/espace-enseignants/groupes-scolaires-et-periscolaires
-5. **Office de tourisme Melun Val de Seine, pièces visibles, parcours, horaires et tarifs:** https://www.melunvaldeseine-tourisme.com/patrimoine-culturel/musee-de-la-gendarmerie-nationale
-6. **Tourisme Seine-et-Marne, idées de visites de musées et durée indicative:** https://www.tourisme-seine-et-marne.fr/blog/et-si-lautomne-etait-la-meilleure-saison-pour-visiter-les-musees-de-seine-et-marne/
-7. **Office de tourisme du Pays de Nemours, fermeture du Musée de Préhistoire du 1er janvier au 26 février 2027:** https://www.tourisme-paysdenemours.fr/les-incontournables/musee-de-prehistoire-dile-de-france/
-8. **Tourisme régional Île-de-France, Musée Safran et fermeture hivernale:** https://www.visitparisregion.com/fr/musee-aeronautique-et-spatial-safran
-9. **Accor, fiche de l'hôtel ibis Styles Melun à Rubelles confirmant les chambres famille (vérification factuelle de l'offre Booking, non lien à placer dans le corps):** https://all.accor.com/hotel/7972/index.fr.shtml
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Musée de la Gendarmerie nationale à Melun: que découvrir en famille?"
+subtitle: "Uniformes, objets insolites et activités pédagogiques dans une ancienne caserne de Seine-et-Marne"
+summary: "Explorez le musée de la Gendarmerie à Melun avec vos enfants: collections, idées de visite, ateliers, tarifs et accès en famille."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "musée gendarmerie Melun en famille"
+  - "musée enfants Seine-et-Marne"
+  - "activité famille Melun"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Melun"
+  department: "Seine-et-Marne"
+  region: "Île-de-France"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ville de Melun: Musée de la Gendarmerie nationale"
+    url: "https://www.melun.fr/temps-libre/musee-de-la-gendarmerie-nationale"
+  - title: "Fonds de dotation du musée: parcours et médiation"
+    url: "https://fdmgn.fr/le-musee-de-la-gendarmerie/"
+  - title: "Musée de la Gendarmerie nationale: préparer sa visite"
+    url: "https://www.gendarmerie.interieur.gouv.fr/musee/preparer-sa-visite"
+  - title: "Musée de la Gendarmerie nationale: formule anniversaire"
+    url: "https://www.gendarmerie.interieur.gouv.fr/musee/actualites/faire-vivre-le-patrimoine-de-la-gendarmerie-nationale-autrement"
+  - title: "Musée de la Gendarmerie nationale: actualités"
+    url: "https://www.gendarmerie.interieur.gouv.fr/musee/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Comment les gendarmes se déplaçaient-ils avant les voitures modernes? Pourquoi leurs uniformes ont-ils changé? À Melun, en Seine-et-Marne, le Musée de la Gendarmerie nationale permet d'explorer ces questions dans une ancienne caserne transformée en musée d'histoire.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Le parcours retrace l'évolution de cette institution depuis ses origines médiévales. Avec ses costumes, ses objets du quotidien et ses dispositifs interactifs, il offre une sortie culturelle couverte, intéressante même lorsque les enfants connaissent peu l'histoire de France.
+
+## Trois façons de découvrir les collections avec les enfants
+
+La [présentation du musée par la Ville de Melun](https://www.melun.fr/temps-libre/musee-de-la-gendarmerie-nationale) annonce quelque 2 000 pièces exposées. Plutôt que de chercher à toutes les observer, choisissez quelques fils conducteurs.
+
+- **Les uniformes:** la grande vitrine suspendue, longue de 18 mètres, permet de comparer les silhouettes et les coiffures de différentes époques. Invitez les enfants à repérer les changements de tenue et à imaginer les contraintes du métier autrefois.
+- **Les déplacements et la vie quotidienne:** une bicyclette, des équipements anciens ou des objets de cantinière permettent d'aborder l'histoire par des éléments concrets, plus faciles à comprendre qu'une succession de dates.
+- **Les enquêtes et les missions:** les pièces conservées par le musée donnent l'occasion d'expliquer aux plus grands pourquoi les gendarmes recueillent des indices et comment leurs missions ont évolué. Certaines vitrines évoquent des affaires criminelles ou présentent des armes: sélectionnez les passages en fonction de la sensibilité de vos enfants.
+
+Le [fonds de dotation du musée](https://fdmgn.fr/le-musee-de-la-gendarmerie/) décrit également des supports tactiles numériques, des ambiances sonores et des tiroirs à ouvrir. Ces dispositifs peuvent aider à alterner observation et lecture.
+
+## À quel âge prévoir la visite?
+
+Pour un enfant de maternelle, privilégiez les objets faciles à reconnaître et une découverte courte. Vous pouvez lui proposer de retrouver différentes coiffures ou de comparer les moyens de déplacement.
+
+À l'âge de l'école primaire, les changements de métiers et d'équipements offrent davantage de possibilités de discussion. Les adolescents pourront aussi replacer les collections dans les périodes historiques étudiées en classe et s'interroger sur le rôle de la gendarmerie dans la société.
+
+Ces repères sont des suggestions de visite, pas des conditions d'admission fixées par le musée. Pour une première découverte, prévoir environ une heure à une heure et demie constitue un point de départ raisonnable, à adapter à l'intérêt des enfants.
+
+## Ateliers et anniversaires: que peut-on réserver?
+
+La visite libre des collections ne comprend pas automatiquement un atelier animé. Consultez les [actualités du musée](https://www.gendarmerie.interieur.gouv.fr/musee/) avant de partir pour connaître les animations ouvertes aux familles et leurs modalités d'inscription.
+
+Une [formule anniversaire annoncée en avril 2026](https://www.gendarmerie.interieur.gouv.fr/musee/actualites/faire-vivre-le-patrimoine-de-la-gendarmerie-nationale-autrement) propose deux heures sur place pour un groupe de dix enfants maximum:
+
+- Une découverte guidée de 45 minutes.
+- Un atelier de 30 minutes au choix: découverte de la police technique et scientifique, fabrication d'un personnage articulé ou création d'un insigne personnalisé.
+- Un goûter de 45 minutes, fourni par les familles.
+
+Les créneaux annoncés sont le mercredi et le samedi après-midi. L'âge accepté, le prix et la disponibilité doivent être confirmés auprès du musée avant de réserver. Cette formule est distincte du billet individuel.
+
+## Combien coûte la visite en famille?
+
+Selon la [page officielle des informations pratiques](https://www.gendarmerie.interieur.gouv.fr/musee/preparer-sa-visite), actualisée le 6 août 2026, le billet journalier coûte 12 € au tarif normal. Le tarif réduit de 9 € concerne notamment les détenteurs d'un pass Navigo ou d'une carte Familles nombreuses et les habitants de l'agglomération Melun Val de Seine.
+
+L'entrée est gratuite pour les moins de 26 ans de l'Union européenne ou de l'Espace économique européen, ainsi que pour les visiteurs en situation de handicap et leur accompagnant, sur justificatif. Le premier dimanche du mois, l'accès est gratuit pour tous.
+
+Pour deux adultes et deux enfants bénéficiant de la gratuité, comptez 24 € au tarif normal ou 18 € si les deux adultes remplissent les conditions du tarif réduit. Ces montants concernent l'entrée, hors activités supplémentaires.
+
+## Horaires, accès et confort de visite
+
+Le musée accueille les visiteurs de 10 h à 17 h 30 entre octobre et mars, puis jusqu'à 18 h entre avril et septembre. Il ferme chaque mardi ainsi que les 1er janvier, 1er mai, 1er novembre et 25 décembre. La billetterie ferme une demi-heure avant le musée.
+
+L'entrée se trouve au **1-3 rue Émile Leclerc, 77000 Melun**. Un parking gratuit est disponible. Depuis Paris, la ligne R ou le RER D permettent de rejoindre la gare de Melun. Pour la suite du trajet, le musée indique notamment le bus 3605, arrêt Gendarmerie Briand; vérifiez les correspondances selon votre jour de visite.
+
+Les trois niveaux du bâtiment sont desservis par un ascenseur. Des fauteuils roulants et des sièges-cannes peuvent être prêtés gratuitement, et les sanitaires sont adaptés. Un guide de découverte en braille est également proposé.
+
+Pour confirmer une animation, les conditions d'accueil ou une éventuelle fermeture exceptionnelle, contactez le musée au **01 64 52 53 62** avant votre déplacement.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -135,4 +171,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
