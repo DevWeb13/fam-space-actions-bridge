@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,81 +14,133 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Nièvre
 - Région: Bourgogne-Franche-Comté
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Ludothèques de la Nièvre : où emprunter des jeux et jouer en famille sans tout acheter. Angle vie pratique : utiliser les services de proximité pour renouveler les jeux à la maison pendant l'hiver et toute l'année. Les ludothèques proposent des jeux sur place, des conseils et, selon les structures, des prêts ou locations.
-
-## Besoin du lecteur
-Comprendre la différence entre animation, accès sur place et emprunt ; trouver une structure proche de chez soi à Nevers, Decize ou Château-Chinon ; connaître les adhésions, durées, modalités de retour et conditions d'accompagnement des enfants ; savoir quoi vérifier avant de venir pendant les vacances.
-
-## Valeur éditoriale
-Comparer des services concrets plutôt que recopier un annuaire : Decize annonce des animations gratuites et un forfait familial Ludo-drive de 15 €/an ; Vertpré annonce une adhésion familiale de 12 € et des petits jeux à 1 € pour deux semaines (vérifier les éventuels frais supplémentaires, la mairie mentionne aussi un tarif ludothèque annuel de 15 €) ; Château-Chinon propose des animations itinérantes et demande une adhésion au centre social de 10 € par foyer ainsi qu'une adhésion ludothèque, dont le tarif doit être vérifié. Distinguer ces montants et ne pas les présenter comme des coûts complets sans confirmation. Le diagnostic CAF 2026 recense 17 ludothèques financées par la branche Famille, sans prétendre à une liste exhaustive. Proposer des conseils concrets pour choisir un jeu selon l'âge, vérifier les pièces et anticiper le retour. Sujet distinct des cinq publications récentes, notamment du guide de sorties à petit budget de Nevers : ici le service de prêt au quotidien est central et le périmètre départemental.
-
-## Affiliation
-Aucune offre pertinente vérifiée : recherche de réservation de ludothèques locales et de jeux auprès de GetYourGuide, Tiqets et Klook sans offre correspondante identifiée. Les prêts et adhésions relèvent des centres sociaux, pas d'une billetterie touristique. Pas de besoin naturel d'hébergement, de location de voiture ou de transfert pour ce service de proximité. Ne pas substituer une attraction touristique ou un achat de jeu au service recherché.
-
-## Sources de départ
-- Centre socio-culturel de Decize : https://www.csc-decize.fr/soirees-jeux-en-famille/
-- Centre social Vertpré : https://vertpre.fr/ludotheque/
-- Adhésion Vertpré : https://vertpre.fr/
-- Ville de Nevers (tarifs à rapprocher du gestionnaire) : https://www.nevers.fr/vivre-a-nevers/cohesion-sociale/les-centres-sociaux/le-centre-social-vertpre-medio
-- Centre social du Haut Morvan : https://cshmchateauchinon.fr/service-animation/ludotheque/
-- CAF Nièvre, annuaire : https://www.caf.fr/allocataires/caf-de-la-nievre/actualites-departementales/annuaire-des-dispositifs-et-services-en-nievre
-- Diagnostic départemental 2026 : https://www.caf.fr/sites/default/files/medias/581/ACTION%20SOCALE/SDSF/SDSF%20Ni%C3%A8vre%20-%20Diagnostic.pdf#page=23
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "vie-pratique"
+title: "Ludothèques de la Nièvre: où emprunter des jeux en famille"
+subtitle: "Trois centres sociaux pour découvrir de nouveaux jeux sans multiplier les achats"
+summary: "À Decize, Nevers et Château-Chinon, découvrez les possibilités de prêt de jeux, les tarifs annoncés et les conditions pour jouer en famille."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "ludothèque Nièvre"
+  - "prêt jeux de société"
+  - "ludothèque Nevers"
+  - "jeux en famille Decize"
+  - "ludothèque Château-Chinon"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Nièvre"
+  region: "Bourgogne-Franche-Comté"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Centre socio-culturel de Decize: jeux en famille"
+    url: "https://www.csc-decize.fr/soirees-jeux-en-famille/"
+  - title: "Decize: règlement du Ludo-Drive"
+    url: "https://www.csc-decize.fr/wp-content/uploads/2020/12/Reglement-interieur-ludo-drive.pdf"
+  - title: "Centre social Vertpré: ludothèque"
+    url: "https://vertpre.fr/ludotheque/"
+  - title: "Centre social Vertpré: adhésions et coordonnées"
+    url: "https://vertpre.fr/"
+  - title: "Ville de Nevers: centre social Vertpré"
+    url: "https://www.nevers.fr/vivre-a-nevers/cohesion-sociale/les-centres-sociaux/le-centre-social-vertpre-medio"
+  - title: "Centre social du Haut Morvan: ludothèque"
+    url: "https://cshmchateauchinon.fr/service-animation/ludotheque/"
+  - title: "CAF de la Nièvre: annuaire des services"
+    url: "https://www.caf.fr/allocataires/caf-de-la-nievre/actualites-departementales/annuaire-des-dispositifs-et-services-en-nievre"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Un jeu de société qui plaît beaucoup lors de la première partie ne devient pas forcément un favori à la maison. Dans la Nièvre, plusieurs centres sociaux proposent des ludothèques où les familles peuvent découvrir des jeux, bénéficier de conseils et en rapporter chez elles. Les formules diffèrent selon les communes: certaines privilégient le forfait annuel, d'autres la location à l'unité.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Decize: des animations gratuites et un forfait de prêt
+
+Au centre socio-culturel Les Platanes, les séances de jeux permettent de découvrir de nouvelles règles avec une animatrice. Les rendez-vous du mercredi après-midi, les animations pendant les vacances et les soirées jeux sont annoncés comme gratuits et accessibles à tous. Les lieux et dates varient selon le programme.
+
+Pour jouer chez soi, le [service Ludo-Drive](https://www.csc-decize.fr/soirees-jeux-en-famille/) affiche un forfait familial de 15 € par an, avec des emprunts possibles du lundi au jeudi.
+
+Attention toutefois: le [règlement de prêt accessible en ligne](https://www.csc-decize.fr/wp-content/uploads/2020/12/Reglement-interieur-ludo-drive.pdf) remonte à la période Covid et mentionne une adhésion au centre, une caution de 40 € et un jeu par foyer pour deux semaines au maximum. Ces modalités anciennes doivent être confirmées auprès de l'accueil, notamment pour savoir si l'adhésion s'ajoute au forfait et si la caution est toujours demandée.
+
+**Adresse et renseignements:** 9 levée de Loire, Decize. 03 86 77 19 20.
+
+## Nevers: louer des jeux à l'unité chez Vertpré
+
+La [ludothèque du centre social Vertpré](https://vertpre.fr/ludotheque/) annonce un fonds de plus de mille jeux de société. On peut notamment y jouer avant de choisir une boîte à rapporter chez soi.
+
+Pour les petits jeux, le gestionnaire affiche les conditions suivantes:
+
+- 1 € par jeu pour une durée de deux semaines.
+- Deux jeux simultanément au maximum pour un particulier ou une famille adhérente.
+
+L'[adhésion familiale au centre social](https://vertpre.fr/) est affichée à 12 €, valable de septembre à août. La [Ville de Nevers](https://www.nevers.fr/vivre-a-nevers/cohesion-sociale/les-centres-sociaux/le-centre-social-vertpre-medio) mentionne également un tarif annuel de ludothèque de 15 €. Les deux présentations ne permettent pas de déterminer si cette somme s'ajoute à la location: demandez le coût total avant de vous inscrire.
+
+Le site du gestionnaire indique une ouverture au public le mercredi de 9 h à midi et de 14 h à 19 h, ainsi que le vendredi de 14 h à 20 h. Les horaires municipaux diffèrent et ceux des vacances peuvent changer: mieux vaut confirmer le créneau directement auprès de Vertpré. Les grands jeux destinés aux fêtes relèvent d'une autre formule, avec des tarifs et une caution spécifiques.
+
+**Adresse et renseignements:** 1 ter rue de Vertpré, Nevers. 03 86 60 30 10.
+
+## Château-Chinon: jouer ensemble dans le Haut Morvan
+
+La [ludothèque du centre social du Haut Morvan](https://cshmchateauchinon.fr/service-animation/ludotheque/) propose des séances à la Maison de l'Enfance de Château-Chinon et des animations dans d'autres lieux, notamment au Centre Culturel Condorcet. Elle permet aussi d'emprunter des jeux et de demander conseil pour choisir une activité adaptée.
+
+Les enfants doivent venir avec un parent, un grand-parent ou une personne assurant leur accueil en tant qu'assistant maternel. Pour participer aux activités et emprunter, le centre demande une double adhésion: celle au centre social, affichée à 10 € par foyer, et celle à la ludothèque. Le prix de cette dernière, les durées de prêt et les prochains créneaux ne sont pas précisés dans les informations consultées.
+
+**Renseignements:** 03 86 85 10 95. Contactez l'équipe avant votre déplacement pour connaître le lieu du prochain rendez-vous et les conditions d'emprunt.
+
+## Choisir des jeux que toute la famille aura envie de ressortir
+
+Profitez d'une séance sur place pour essayer un jeu avant de l'emprunter. Avec des enfants d'âges différents, les jeux coopératifs ou les parties courtes peuvent être de bons points de départ. Pour les plus petits, vérifiez l'âge conseillé et la présence de petites pièces.
+
+Au moment du prêt, regardez avec l'équipe si le matériel est complet et notez la date de restitution. Si vous empruntez juste avant les vacances, vérifiez que le centre sera ouvert au moment du retour. Un jeu comportant beaucoup de cartes ou de jetons peut être moins pratique à emporter en voyage qu'une petite boîte.
+
+## Trouver une structure plus proche de chez soi
+
+Ces trois adresses ne constituent pas un inventaire de toutes les ludothèques de la Nièvre. Si vous habitez loin de ces communes, consultez l'[annuaire départemental des services aux familles de la CAF](https://www.caf.fr/allocataires/caf-de-la-nievre/actualites-departementales/annuaire-des-dispositifs-et-services-en-nievre) ou renseignez-vous auprès de votre centre social. Une animation itinérante ou un service de prêt à proximité peut être plus pratique qu'un abonnement impliquant de longs trajets.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -117,4 +169,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
