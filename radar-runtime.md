@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -48,13 +58,6 @@ Pour une sortie, une activité, une visite, un événement, un voyage ou une des
 Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -93,9 +96,11 @@ sources:
     url: https://www.caf.fr/allocataires/vies-de-famille/articles/la-roulotte-qui-papote-ou-l-art-de-souffler-ensemble
   - title: CAF - Portail monenfant.fr
     url: https://monenfant.fr/
+  - title: CoVe - La Roulotte qui papote
+    url: https://www.lacove.fr/laep.html
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(12)/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/index.md
   targetSha: 193c3fc33cfa20ee2e649fc027c4dfb54de8dab3
@@ -121,35 +126,63 @@ radar:
       - laep vaucluse
       - laep autour de moi
       - lieu accueil parent enfant
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
-Fiabiliser le guide « Lieux d'accueil enfants-parents dans le Vaucluse » : conserver les structures et conseils exacts, rendre directement utilisables les lieux itinérants de La Roulotte qui papote et préciser les créneaux familiaux décisifs.
+Envie de sortir de la maison avec votre bébé, de lui faire découvrir de nouveaux jeux ou simplement de discuter avec d'autres parents ? Dans le Vaucluse, les lieux d'accueil enfants-parents (LAEP) proposent des espaces où les tout-petits explorent et rencontrent d'autres enfants en présence de leur accompagnant. Plusieurs structures gratuites existent notamment à Avignon, dans le Luberon et autour de Carpentras.
 
-## Pourquoi cette mission
-L'article ne donne ni les adresses ni les jours d'accueil de La Roulotte, et renvoie le lecteur à une vérification générale alors que l'agglomération CoVe publie désormais les sept lieux, leurs horaires et une fermeture de fin d'année. L'article d'Avignon laisse aussi les samedis de La Courtéchelle trop vagues. Lacunes utiles indépendamment du signal GSC incertain (25 puis 4 impressions sur deux fenêtres de trois jours) : aucune perte de classement démontrée, aucune réécriture opportuniste.
+## Comment se déroule une visite dans un LAEP ?
 
-## Décision du lecteur
-Savoir si l'enfant est admis, quel lieu rejoindre à la bonne demi-journée, et quand appeler plutôt que de partir pendant une fermeture.
+Contrairement à une crèche, un LAEP ne prend pas votre enfant en charge pendant votre absence. Vous restez avec lui, tandis que des accueillants sont disponibles pour les familles. Il ne s'agit pas non plus d'un relais petite enfance, qui peut notamment vous renseigner sur les modes de garde.
 
-## Faits à traiter
-- La Roulotte qui papote : le site officiel CoVe indique l'accès libre, gratuit, anonyme, sans inscription, pour les enfants de moins de 6 ans accompagnés et les futurs parents. Distinguer les sept points et leurs créneaux : Aubignan (rue Théodore-Aubanel, jeudi 9 h-11 h 30 hors vacances) ; Caromb (chemin du Plagnol, lundi 9 h-11 h 30) ; Carpentras-Sadolet (135 rue Duplessis, lundi 14 h-16 h 30 et mercredi 9 h-11 h 30) ; Carpentras-Le Phare (116 rue Édouard-Daladier, vendredi 9 h-11 h 30) ; Carpentras-La Treille (39 allée du Dattier, mardi 9 h-11 h 30 et jeudi 14 h-16 h 30) ; Carpentras-école Misé-Pouzol (176 impasse Misé-Pouzol, mercredi 9 h-11 h 30) ; Mazan (pôle Francine-Foussa, 84 chemin des Collégiens, mardi 9 h-11 h 30). Présenter ces informations avec concision plutôt qu'un inventaire lourd ; fournir les contacts CoVe 06 69 25 47 15 / 06 64 05 53 89 et la fermeture du 21 décembre 2026 au 3 janvier 2027, avec réexamen du contenu temporaire.
-- Avignon : conserver les trois adresses, âges, téléphones et jours déjà exacts. La page CCAS précise La Courtéchelle les 1er et 3e samedis de 10 h à 12 h 30, MAIS elle propose également un calendrier 2026-2027 spécifique : confronter les dates à ce calendrier avant toute promesse de séance de samedi. La Parenthèse accepte jusqu'à 6 ans, contrairement à l'accueil général 0-4 ans.
-- La Mosaïque : conserver précisément les deux adresses, âges, gratuité, anonymat et horaires Cavaillon/Coustellet, déjà confirmés ; fermeture exceptionnelle le 18 décembre, puis du 21 décembre 2026 au 1er janvier 2027 inclus. Éviter de présenter ces dates temporaires comme permanentes.
-- Conserver les explications du fonctionnement d'un LAEP, l'absence de garde sans parent, les contacts de proximité et le portail monenfant.fr ; pas de doublon inutile entre introduction et fin, pas de changement artificiel d'updatedAt.
+Votre enfant peut choisir un jeu, observer les autres ou rester près de vous le temps de se familiariser avec les lieux. Vous pouvez participer à ses découvertes, discuter avec les adultes présents ou poser une question aux accueillants. Il n'est pas nécessaire de rencontrer une difficulté particulière pour venir.
 
-## Sources de départ
-- CoVe, horaires, sept sites, contacts et fermetures : https://www.lacove.fr/laep.html
-- CCAS d'Avignon, trois LAEP et calendrier des samedis : https://www.ccas-avignon.fr/nos-missions/grandir-ensemble/les-lieux-d-accueil-enfants-parents-laep/
-- LMV Agglomération, La Mosaïque et fermetures : https://www.luberonmontsdevaucluse.fr/acces/mes-demarches/petite-enfance/la-mosaique-et-le-soutien-a-la-parentalite/
-- CAF, cadre général des LAEP : https://caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep
+La [CAF présente les LAEP](https://www.caf.fr/professionnels/offres-et-services/dispositifs-partenaires/lieu-d-accueil-enfants-parents) comme des accueils libres, sans inscription, destinés aux enfants de moins de six ans accompagnés d'un adulte référent. L'accès peut être gratuit ou demander une petite participation selon le lieu. Les structures présentées ci-dessous sont gratuites, mais leurs limites d'âge diffèrent.
 
-## Affiliation
-Aucune offre commerciale pertinente pour un service d'accompagnement parental gratuit.
+## Trois adresses à Avignon
 
-## Continuations internes
-- Préserver le lien monenfant.fr pour les communes non citées, sans dresser un annuaire intégral du département.
-- Ne pas dupliquer les informations propres aux LAEP déjà traitées dans les guides d'autres départements.
+Le [CCAS d'Avignon](https://www.ccas-avignon.fr/nos-missions/grandir-ensemble/les-lieux-d-accueil-enfants-parents-laep/) propose trois lieux avec deux professionnels présents pendant les séances. Son accueil habituel concerne les enfants de 0 à 4 ans, avec une particularité à La Parenthèse.
+
+- **La Courtéchelle**, 5 rue Collège de la Croix: mardi, jeudi et vendredi de 9 h à 12 h, lundi et mercredi de 15 h à 18 h. Le CCAS indique aussi les premier et troisième samedis du mois de 10 h à 12 h 30, sous réserve du calendrier spécifique. Téléphone: 04 90 85 92 24.
+- **La Parenthèse**, centre social Espace Pluriel, 1 rue Paul Poncet: accueille les enfants jusqu'à 6 ans. Lundi et vendredi de 9 h à 12 h, mardi à jeudi de 14 h 30 à 17 h 30. Téléphone: 06 40 27 17 85.
+- **Les Rêveuses**, 6 rue des Rêveuses à Montfavet: lundi et mardi de 9 h à 12 h, jeudi de 14 h 30 à 17 h 30. Téléphone: 06 77 48 07 22.
+
+Le CCAS publie également des informations sur des ateliers ponctuels et les samedis de La Courtéchelle. Consultez le calendrier correspondant avant de prévoir une visite le week-end.
+
+## La Mosaïque à Cavaillon et Coustellet
+
+Ce dispositif de Luberon Monts de Vaucluse Agglomération reçoit les enfants de moins de cinq ans avec leur accompagnant, ainsi que les futurs parents. L'accueil est anonyme, sans réservation, et vous pouvez choisir la durée de votre visite.
+
+Deux implantations permettent de choisir le secteur le plus pratique:
+
+- **Cavaillon**, Maison de la Petite Enfance, 191 allée Roch Pape: lundi matin et après-midi, mercredi et vendredi matin, jeudi après-midi.
+- **Coustellet**, multi-accueil Les Petits Pas, 39 chemin du Sarret à Cabrières-d'Avignon: mardi et jeudi matin.
+
+Les créneaux habituels sont de 9 h à 11 h 45 le matin et de 14 h à 16 h 45 l'après-midi. Pour joindre l'équipe: 04 90 76 06 63.
+
+**Attention aux vacances de fin d'année 2026:** la [page officielle de La Mosaïque](https://www.luberonmontsdevaucluse.fr/acces/mes-demarches/petite-enfance/la-mosaique-et-le-soutien-a-la-parentalite/) annonce une fermeture le 18 décembre, puis du 21 décembre au 1er janvier 2027 inclus.
+
+## Autour de Carpentras: un accueil itinérant
+
+Si vous habitez dans le Comtat Venaissin, La Roulotte qui papote offre une autre possibilité. Le dispositif se déplace entre plusieurs communes, ce qui évite de devoir systématiquement rejoindre Carpentras.
+
+La [CoVe](https://www.lacove.fr/laep.html) accueille les enfants de moins de 6 ans accompagnés et les futurs parents, gratuitement, anonymement et sans inscription. Les horaires habituels sont les suivants :
+
+- **Aubignan**, rue Théodore Aubanel, près de la crèche : jeudi de 9 h à 11 h 30, hors vacances scolaires.
+- **Caromb**, salle des associations, chemin du Plagnol : lundi de 9 h à 11 h 30.
+- **Carpentras, Sadolet**, 135 rue Duplessis : lundi de 14 h à 16 h 30 et mercredi de 9 h à 11 h 30.
+- **Carpentras, Le Phare**, 116 rue Édouard Daladier : vendredi de 9 h à 11 h 30.
+- **Carpentras, La Treille**, 39 allée du Dattier : mardi de 9 h à 11 h 30 et jeudi de 14 h à 16 h 30.
+- **Carpentras, école maternelle Misé Pouzol**, 176 impasse Misé Pouzol : mercredi de 9 h à 11 h 30.
+- **Mazan**, pôle Francine Foussa, 84 chemin des Collégiens : mardi de 9 h à 11 h 30.
+
+L'équipe est joignable au 06 69 25 47 15 ou au 06 64 05 53 89. Tous ces accueils seront fermés du 21 décembre 2026 au 3 janvier 2027 inclus.
+
+## Préparer une première visite près de chez vous
+
+Si votre commune ne figure pas parmi ces exemples, demandez à votre mairie ou à son service petite enfance quel LAEP dessert votre secteur. Le portail [monenfant.fr](https://monenfant.fr/), indiqué par la CAF, permet également de rechercher les structures référencées.
+
+Avant de partir, vérifiez les fermetures pendant les vacances scolaires auprès de l'équipe.
 
 ## Article source exact à préserver et améliorer
 
