@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -48,13 +58,6 @@ Pour une sortie, une activité, une visite, un événement, un voyage ou une des
 Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -87,9 +90,18 @@ sources:
   - title: "Dangers météorologiques: canicule"
     url: https://vigilance.meteofrance.fr/fr/dangers-meteorologiques-canicule
     accessedAt: 2026-08-20
+  - title: "Assurance maladie: gestes de prévention des fortes chaleurs"
+    url: https://www.ameli.fr/assure/sante/themes/canicule-chaleur/que-faire
+    accessedAt: 2026-12-11
+  - title: "Assurance maladie: canicule et soins urgents"
+    url: https://www.ameli.fr/assure/sante/themes/canicule-chaleur/canicule-et-soins-urgents-epuisement-deshydratation-et-coup-de-chaleur
+    accessedAt: 2026-12-11
+  - title: "Assurance maladie: protection des personnes fragiles et des enfants"
+    url: https://www.ameli.fr/assure/actualites/fortes-chaleurs-comment-se-proteger-lorsque-l-est-fragile
+    accessedAt: 2026-12-11
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/maison/(2026)/(07)/garder-logement-frais-forte-chaleur/index.md
   targetSha: 84eb7628442b942600f4e697275ab071bc556e39
@@ -118,31 +130,85 @@ radar:
       - amenagez-votre-maison.fr chaud chiffon
 ---
 
-## Mission retenue
-Améliorer de façon ciblée le guide pratique « Forte chaleur à la maison: garder le logement frais en famille ». Le sujet reste la protection du logement et des enfants, pas un dossier médical autonome.
+Lorsque la chaleur dure plusieurs jours, le bon réflexe n'est pas d'attendre que le logement soit déjà surchauffé. Avec des enfants à la maison, l'objectif est double: empêcher autant que possible la chaleur d'entrer et organiser une solution de repli si les pièces deviennent malgré tout difficiles à supporter.
 
-## Pourquoi cette mission
-L'article est utile mais manque de deux informations de sécurité vérifiées. Son signal GSC est incertain (42 puis 5 impressions sur deux périodes de trois jours, en décembre) : ne pas attribuer cette baisse à un défaut SEO ni réécrire pour cette seule raison. Les corrections sont justifiées indépendamment de la visibilité.
+La stratégie la plus efficace reste simple: protéger les fenêtres avant qu'elles soient au soleil, fermer quand l'air extérieur devient plus chaud, aérer dès qu'il redevient plus frais, limiter les appareils qui chauffent et concentrer les activités dans la pièce la moins exposée.
 
-## Décision du lecteur
-Déterminer les bons gestes quand le logement devient trop chaud, reconnaître les limites du ventilateur et savoir quand la situation d'un enfant exige une aide médicale urgente.
+## Commencer par bloquer le soleil
 
-## Faits à traiter
-- Compléter la section ventilateur : selon l'Assurance maladie, il peut être utilisé lorsqu'il fait moins de 32 °C ; au-delà, l'air brassé est chaud et peut accroître l'inconfort. Ne pas en faire une interdiction universelle ni le présenter comme un refroidissement de la pièce. Rappeler que les protections solaires, les ouvertures au bon moment, le rafraîchissement corporel et un lieu plus frais restent essentiels.
-- Compléter brièvement la section enfants : après une exposition prolongée à la chaleur, signes d'alerte (notamment maux de tête ou vertiges, vomissements, confusion ou somnolence, température supérieure à 39 °C, peau inhabituelle, soif intense, respiration ou pouls rapides). Indiquer clairement d'appeler le 15 ou le 112 en cas de suspicion de coup de chaleur, et de mettre l'enfant au frais et de le rafraîchir en attendant les secours. Ne pas banaliser les signes ni transformer chaque symptôme isolé en diagnostic.
-- Conserver les recommandations déjà utiles : volets avant ensoleillement, ouverture lorsque l'extérieur est plus frais, sécurité des fenêtres, réduction des appareils chauffants, pièce refuge et lieu frais extérieur, hydratation et allaitement, vigilance Météo-France, solutions durables et limites de la climatisation. Éviter la répétition de la conclusion et toute modification de `updatedAt` sans correction éditoriale réellement significative.
+L'[ADEME](https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/periode-canicule/canicule-comment-garder-logement-frais) recommande de fermer les volets avant que le soleil ne commence à frapper les fenêtres. Une protection extérieure est plus efficace qu'un simple rideau intérieur, car elle limite l'apport solaire avant que le rayonnement ne traverse le vitrage.
 
-## Sources de départ
-- Assurance maladie, gestes de prévention et limite du ventilateur : https://www.ameli.fr/assure/sante/themes/canicule-chaleur/que-faire
-- Assurance maladie, signes d'alerte et conduite d'urgence : https://www.ameli.fr/assure/sante/themes/canicule-chaleur/canicule-et-soins-urgents-epuisement-deshydratation-et-coup-de-chaleur
-- Assurance maladie, protection spécifique des enfants : https://www.ameli.fr/assure/sante/themes/canicule-chaleur/canicule-chaleur/protection-specifique-personnes-risque
-- ADEME, garder son logement au frais : https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/periode-canicule/canicule-comment-garder-logement-frais
+Il n'est pas nécessaire de fermer tout le logement au même moment. Suivez l'exposition: protégez les fenêtres dès qu'elles vont recevoir le soleil, en particulier les grandes baies et les façades sud et ouest. Des stores ou rideaux clairs peuvent aider lorsqu'aucune protection extérieure n'est disponible, même s'ils sont moins efficaces.
 
-## Affiliation
-Aucune offre partenaire pertinente : la réponse est une prévention familiale, non l'achat d'un équipement.
+Dans une location ou une copropriété, vérifiez les règles avant d'installer durablement un store extérieur, une pergola ou un équipement fixé en façade.
 
-## Continuations internes
-Ne pas dupliquer les variantes locales déjà publiées sur la chaleur dans le Gard et à Mayotte ; conserver dans ce guide les recommandations générales, et les liens publics utiles à l'ADEME, à l'Assurance maladie et à Météo-France.
+## Ouvrir seulement quand il fait réellement plus frais dehors
+
+La bonne règle n'est pas "ouvrir le soir" à heure fixe. Il faut comparer la température extérieure à celle du logement. Lorsque l'air extérieur est plus frais, ouvrez largement pour évacuer la chaleur accumulée. Lorsqu'il redevient plus chaud, refermez les fenêtres et les protections.
+
+Deux thermomètres simples, l'un à l'intérieur et l'autre permettant de suivre l'extérieur, facilitent cette décision. Dans une maison à plusieurs niveaux, ouvrir en bas et en haut peut accélérer l'évacuation de l'air chaud. Dans un logement traversant, ouvrir sur deux façades améliore également la circulation de l'air.
+
+Avec de jeunes enfants, gardez les ouvertures sécurisées. Un meuble déplacé ne doit jamais permettre d'atteindre une fenêtre ouverte, et les portes ou fenêtres susceptibles de claquer avec un courant d'air doivent être bloquées correctement.
+
+## Réduire les sources de chaleur dans le logement
+
+Le four, les plaques de cuisson, le sèche-linge, les ordinateurs puissants, les consoles et certains appareils électriques ajoutent de la chaleur dans les pièces. Pendant un épisode chaud, décalez si possible les usages les plus chauffants vers les heures fraîches.
+
+Privilégiez les repas froids ou les cuissons courtes, évitez le sèche-linge lorsqu'une autre solution existe et éteignez réellement les appareils inutilisés. Dans une petite pièce, faire fonctionner simultanément plusieurs équipements peut aggraver une surchauffe déjà installée.
+
+## Utiliser le ventilateur pour les personnes, pas pour la pièce vide
+
+Un ventilateur ne fait pas baisser la température de l'air. Il améliore la sensation de fraîcheur en mettant l'air en mouvement. Il est donc inutile de le laisser fonctionner dans une pièce vide en espérant la retrouver plus froide plus tard.
+
+Pour rafraîchir les personnes, l'[Assurance maladie](https://www.ameli.fr/assure/sante/themes/canicule-chaleur/que-faire) conseille le ventilateur lorsque la température ambiante est inférieure à 32 °C. Au-delà, le brassage d'air chaud peut accentuer l'inconfort. Ne comptez donc pas sur cet appareil seul si la pièce surchauffe : humidifiez la peau et rejoignez un endroit plus frais. Le jour, placez-le là où la famille passe réellement du temps. Le soir ou la nuit, lorsque l'air extérieur devient plus frais, il peut aider à faire circuler cet air dans le logement.
+
+Avec des enfants, choisissez un appareil stable, gardez le câble hors des passages et rendez les pales inaccessibles. Pour un ventilateur de plafond, vérifiez que la hauteur disponible permet une installation conforme.
+
+## Prévoir une pièce refuge et un lieu frais hors du logement
+
+Toutes les pièces ne chauffent pas de la même façon. Une chambre orientée au nord, un rez-de-chaussée ou une pièce éloignée des grandes surfaces vitrées peut devenir la pièce principale pendant les heures les plus chaudes. Déplacez-y quelques jeux, de l'eau et ce qui est nécessaire pour une sieste ou un temps calme.
+
+Mais les gestes sur le logement ont leurs limites. Le [ministère de la Santé](https://sante.gouv.fr/sante-et-environnement/risques-climatiques/article/recommandations-en-cas-de-canicule) recommande aussi de passer du temps dans un endroit frais lorsque la chaleur devient difficile à supporter: bibliothèque, cinéma, commerce climatisé ou autre lieu accessible à proximité.
+
+Avec un bébé ou un jeune enfant, ne restez pas coûte que coûte dans une pièce surchauffée au seul motif que les volets sont fermés. Si le logement ne permet plus un repos correct, prévoyez ce plan B avant le milieu de journée.
+
+## Protéger les enfants pendant les heures les plus chaudes
+
+Les enfants, et particulièrement les bébés, demandent une vigilance renforcée. Le ministère de la Santé recommande de leur proposer régulièrement à boire, d'éviter les sorties aux heures les plus chaudes et de les habiller avec des vêtements légers et clairs lors des déplacements.
+
+Ne laissez jamais un enfant seul dans une voiture, une pièce très chaude ou mal ventilée, même pour une courte durée.
+
+Si vous allaitez, continuez à proposer le sein à la demande et pensez également à vous hydrater régulièrement vous-même.
+
+### Quand appeler les secours ?
+
+Après une exposition prolongée à une forte chaleur, appelez le **15 ou le 112** si votre enfant présente un signe d'alerte : mal de tête, vertiges, nausées ou vomissements, confusion, somnolence inhabituelle, température supérieure à 39 °C, modification de l'aspect de la peau, soif intense, respiration ou pouls accélérés. N'attendez pas une perte de connaissance.
+
+En attendant les secours, installez l'enfant au frais, retirez les vêtements superflus et rafraîchissez sa peau avec de l'eau fraîche ou des linges humides. Suivez les instructions du médecin régulateur. Ne donnez rien à boire si l'enfant n'est pas pleinement conscient ou ne peut pas avaler. En cas de coup de chaleur suspecté, ne donnez pas de paracétamol, d'aspirine ou d'ibuprofène pour faire baisser sa température. Consultez les [consignes d'urgence de l'Assurance maladie](https://www.ameli.fr/assure/sante/themes/canicule-chaleur/canicule-et-soins-urgents-epuisement-deshydratation-et-coup-de-chaleur).
+
+## Vérifier la vigilance avant d'organiser la journée
+
+La [Vigilance Météo-France](https://vigilance.meteofrance.fr/fr/dangers-meteorologiques-canicule) permet de suivre le niveau de risque canicule et les consignes associées. Une canicule correspond à une chaleur intense et durable, de jour comme de nuit, pendant plusieurs jours.
+
+La veille au soir ou tôt le matin, vérifiez:
+
+- la vigilance canicule et les prévisions locales;
+- l'heure à laquelle l'air extérieur devrait devenir plus chaud que l'intérieur;
+- les fenêtres à protéger en premier;
+- les appareils ou cuissons à décaler;
+- la pièce la plus fraîche du logement;
+- le lieu frais où aller si le logement reste trop chaud;
+- les réserves d'eau nécessaires à la maison et pendant les déplacements.
+
+Cette préparation prend quelques minutes et évite de décider dans l'urgence au moment où le logement est déjà inconfortable.
+
+## Anticiper les améliorations durables
+
+Si le logement surchauffe régulièrement, identifiez après l'été les causes les plus importantes: fenêtres sans protection, toiture très exposée, grandes surfaces vitrées, terrasse minérale ou absence de circulation d'air.
+
+Des protections solaires extérieures, une isolation adaptée, de l'ombrage végétal ou un ventilateur de plafond peuvent améliorer durablement le confort. L'ADEME recommande aussi de ne pas acheter une climatisation dans l'urgence. Les climatiseurs mobiles imposent souvent une gaine dans une fenêtre entrouverte, ce qui laisse entrer de l'air chaud et limite leur efficacité.
+
+Si une climatisation devient nécessaire, l'ADEME recommande de ne pas la mettre en marche avant que le logement atteigne 26 °C et de ne pas régler la consigne en dessous de 26 °C. Ce réglage limite les écarts importants de température et réduit fortement la consommation d'électricité.
 
 ## Article source exact à préserver et améliorer
 
