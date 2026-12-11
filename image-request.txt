@@ -573,3 +573,4 @@ automation/image-20261210-1935-melun-lyon-amneville-6fd3b2|f6b0ddf162d2df5b440e1
 automation/image-20261210-1935-melun-lyon-amneville-6fd3b2|a83c16676b51412ff55e0079bc511501a73cde4c
 automation/image-20261211-0048-garbure-24db25|77472c5de347027ac379a15adaeea4c5e7bf2b5f
 automation/image-20261211-0048-garbure-24db25|642d1dac613eacd219208bcc513eb2c8f31520e9
+automation/image-20261211-0351-tarbes-b52774ba|b52774ba526b1594a2b03b58cc1f3f84e5099cd0
