@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Ludothèques en Sarthe: où jouer et emprunter des jeux avec les enfants ?"
 subtitle: Des adresses dans le département et les règles à connaître avant de se déplacer
-summary: De La Bazoge à La Ferté-Bernard, découvrez des ludothèques sarthoises, leurs possibilités de jeu sur place et les conditions de prêt pour les familles.
+summary: "Ludothèques en Sarthe: adresses et horaires à Mamers, La Bazoge et La Ferté-Bernard, gratuités et conditions pour jouer ou emprunter en famille."
 slug: ludotheques-en-sarthe-ou-jouer-et-emprunter-des-jeux-avec-les-enfants
 status: published
 publishedAt: 2026-11-24T02:02:48+01:00
@@ -83,19 +86,21 @@ image:
   src: /images/articles/2026/11/ludotheques-en-sarthe-ou-jouer-et-emprunter-des-jeux-avec-les-enfants.webp
   alt: La voie verte du Saosnois à Mamers, dans la Sarthe
 sources:
-  - title: CAF de la Sarthe - Les ludothèques
+  - title: CAF de la Sarthe - Annuaire des ludothèques
     url: https://www.caf.fr/allocataires/caf-de-la-sarthe/offre-de-service/vie-personnelle/les-ludotheques
-  - title: Ludibulle - La Bazoge, informations pratiques
+  - title: La Bazoge - Ludibulle
+    url: https://www.labazoge.fr/sortir-bouger/ludibulle-mediatheque/
+  - title: IntraMuros - Ludibulle conditions de prêt et accessibilité
     url: https://www.intramuros.org/fiche/acteur/35728
-  - title: Ville de La Ferté-Bernard - Médiathèque-Ludothèque Jean d'Ormesson
+  - title: La Ferté-Bernard - Médiathèque Ludothèque
     url: https://www.la-ferte-bernard.fr/culture-animations/mediatheque-jean-dormesson/
-  - title: Sarthe Tourisme - Médiathèque intercommunale de Mamers
-    url: https://www.sarthetourisme.com/loisirs/mediatheque-intercommunale/
-  - title: Médiathèque Le Lien - Mamers
+  - title: Réseau Le Lien - Mamers
     url: https://mediatheque-lelien.mainesaosnois.fr/la-mediatheque/nos-sites/mamers
+  - title: Réseau Le Lien - Fonds de jeux
+    url: https://mediatheque-lelien.mainesaosnois.fr/conseils-lectures/les-fonds-specifiques
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(11)/ludotheques-en-sarthe-ou-jouer-et-emprunter-des-jeux-avec-les-enfants/index.md
   targetSha: 5ef0f3d4763b8ca3ace62738a24abc940c49b4a4
@@ -123,34 +128,58 @@ radar:
       - ludothèque La Ferté-Bernard
 ---
 
-## Mission retenue
-Fiabiliser le guide « Ludothèques en Sarthe » sans en changer le sujet ni le transformer en inventaire exhaustif. Priorité aux conditions qui déterminent réellement le déplacement en famille.
+Envie de découvrir un jeu de société avant de l'acheter, de varier les activités avec un tout-petit ou simplement de passer un moment à jouer en famille ? En Sarthe, plusieurs ludothèques accueillent les enfants et leurs proches. Certaines prêtent aussi des jeux à emporter chez soi, un moyen de renouveler les découvertes sans remplir les placards.
 
-## Pourquoi cette mission
-Les articles prioritaires du Val-de-Marne, de Strasbourg et sur la chaleur ont déjà fait l'objet de passages Radar. Celui-ci présente une lacune indépendante : il laisse planer un doute sur l'adresse de Mamers alors que le déménagement a été documenté officiellement en 2022. Le signal GSC (22 puis 7 impressions sur trois jours) reste non diagnostiqué : aucune causalité SEO à avancer.
+Comme dans une bibliothèque, on peut y découvrir une collection et demander conseil à l'équipe. Le jeu sur place est parfois gratuit, même lorsqu'une inscription est nécessaire pour emprunter.
 
-## Décision du lecteur
-Identifier un lieu ouvert, vérifier où se présenter pour jouer, connaître les conditions de prêt et éviter un déplacement vers une ancienne adresse.
+## Trois adresses pour découvrir les ludothèques
 
-## Faits à traiter
-- Mamers : la médiathèque du réseau Le Lien se trouve au **24 rue Ledru Rollin**. Une délibération communautaire de novembre 2022 confirme le transfert depuis le boulevard Victor-Hugo, effectif depuis le 20 juillet 2022. Les fiches CAF/tourisme mentionnant le boulevard Victor-Hugo sont anciennes : supprimer l'ambiguïté d'adresse plutôt que laisser penser à deux lieux actuels. Horaires courants du portail Le Lien : mardi 15 h 30-18 h ; mercredi 10 h-12 h 30 et 14 h-18 h 30 ; jeudi 15 h 30-18 h ; vendredi 13 h 30-18 h ; samedi 14 h-16 h. Inscription au réseau gratuite et unique. L'existence de jeux à l'échelle du réseau est documentée, mais vérifier spécifiquement disponibilité et prêt des jeux sur le site de Mamers avant de les présenter comme garantis ; ne pas recycler les anciens tarifs touristiques.
-- La Bazoge (Ludibulle) : jeu sur place et adhésion gratuits ; prêt individuel de **6 documents et 2 jeux pour un mois**, avec pièce d'identité et justificatif de domicile ; salle 0-6 ans et accessibilité PMR. Ajouter les créneaux précis utiles (lundi 9 h 30-12 h ; mardi 16 h-18 h, 14 h pendant les vacances ; mercredi 9 h 30-12 h et 14 h-18 h ; vendredi 9 h 30-12 h et 14 h-18 h ; samedi 10 h-12 h 30 ; jeudi fermé). Si la location de jeux XXL est mentionnée, préciser **10 € par jeu et 150 € de caution par jeu** pour les particuliers et associations ordinaires ; ne pas confondre avec l'emprunt gratuit.
-- La Ferté-Bernard : conserver la gratuité du jeu sur place et de l'abonnement annuel pour les Fertois de moins de 18 ans, les 5 jeux par mois, l'adresse, les horaires et les conditions documentées par la ville. Pour les autres profils, ne pas inventer de prix.
-- Conserver les autres adresses et liens utiles, avec une réserve explicite sur la fraîcheur de l'annuaire CAF. La fiche du tourisme décrivant encore Mamers boulevard Victor-Hugo ne doit plus servir de source de coordonnées actuelles.
+### À La Bazoge, Ludibulle: jouer et emprunter gratuitement
 
-## Sources de départ
-- Médiathèque Le Lien, site de Mamers : https://mediatheque-lelien.mainesaosnois.fr/la-mediatheque/nos-sites/mamers
-- Conseil communautaire Maine Saosnois, procès-verbal du 17 novembre 2022 (déplacement de Mamers, page 4) : https://www.mainesaosnois.fr/wp-content/uploads/2023/03/MaineSaosnois_PV-Conseil-17-11-2022.pdf
-- Commune de La Bazoge, Ludibulle : https://www.intramuros.org/la-bazoge/etablissements_culturels/35728
-- Ville de La Ferté-Bernard, médiathèque-ludothèque : https://www.la-ferte-bernard.fr/culture-animations/mediatheque-jean-dormesson/
-- CAF Sarthe, annuaire à traiter comme piste à vérifier : https://www.caf.fr/allocataires/caf-de-la-sarthe/offre-de-service/vie-personnelle/les-ludotheques
+Au nord du Mans, la ludo-médiathèque Ludibulle accueille les familles au **1 rue des Hortensias, Espace George Sand**. L'accès et le jeu sur place sont gratuits: espaces de jeux de société, de construction et d'imitation, ainsi qu'une salle réservée aux enfants de 0 à 6 ans. La [fiche de Ludibulle](https://www.intramuros.org/fiche/acteur/35728) confirme l'accès pour les personnes à mobilité réduite.
 
-## Affiliation
-Aucune offre partenaire pertinente pour ces services gratuits de proximité.
+Pour emprunter, l'adhésion individuelle est gratuite et à renouveler chaque année. Apportez une pièce d'identité et un justificatif de domicile. La carte permet d'emprunter **six documents et deux jeux pendant un mois maximum**. Le [catalogue](https://labazoge-pom.c3rb.org/) permet de préparer votre choix.
 
-## Continuations internes
-- Préserver les liens et recommandations utiles de l'article actuel sans ajouter une comparaison commerciale de jeux.
-- Le guide Jeux & Cadeaux déjà lié couvre les produits à choisir : ne pas le recopier.
+**Horaires habituels:** lundi de 9 h 30 à 12 h; mardi de 16 h à 18 h (dès 14 h pendant les petites vacances); mercredi et vendredi de 9 h 30 à 12 h et de 14 h à 18 h; samedi de 10 h à 12 h 30. Fermeture le jeudi. Vérifiez les adaptations durant les vacances, notamment l'été, sur la [page de la commune](https://www.labazoge.fr/sortir-bouger/ludibulle-mediatheque/).
+
+Pour un anniversaire ou une fête, Ludibulle loue aussi des jeux géants: **10 € par jeu et 150 € de caution par jeu** pour les particuliers et les associations ordinaires. Cette location est distincte du prêt gratuit de jeux de la médiathèque; les associations de La Bazoge disposent de conditions spécifiques.
+
+### À La Ferté-Bernard, un abonnement gratuit pour les jeunes habitants
+
+La médiathèque-ludothèque Jean d'Ormesson, au **5 rue Alfred Marchand**, accueille gratuitement les visiteurs qui souhaitent lire ou jouer sur place.
+
+La [municipalité](https://www.la-ferte-bernard.fr/culture-animations/mediatheque-jean-dormesson/) précise que les **habitants de La Ferté-Bernard de moins de 18 ans** disposent d'un abonnement annuel gratuit. Ils peuvent notamment emprunter jusqu'à **cinq jeux par mois**, ainsi que des livres et autres documents. Une pièce justifiant l'âge et le domicile est demandée. Pour les autres publics, renseignez-vous sur les tarifs et les quotas applicables au **02 43 93 24 44**.
+
+**Horaires habituels:** mardi, jeudi et vendredi de 14 h à 18 h; mercredi de 10 h à 18 h; samedi de 10 h à 13 h et de 14 h à 17 h. Fermeture le lundi et le dimanche. Vérifiez les changements éventuels sur la page municipale avant votre visite.
+
+### À Mamers, des jeux de société à la médiathèque Le Lien
+
+La médiathèque de Mamers reçoit le public au **24 rue Ledru Rollin**, et non à l'ancienne adresse du boulevard Victor-Hugo encore reprise sur certaines fiches touristiques. Le [site du réseau Le Lien](https://mediatheque-lelien.mainesaosnois.fr/la-mediatheque/nos-sites/mamers) confirme l'adresse et le téléphone **02 43 97 91 29**. L'inscription est gratuite et commune aux sept sites du réseau.
+
+Le [réseau indique que chacun de ses sites possède un fonds de jeux de société](https://mediatheque-lelien.mainesaosnois.fr/conseils-lectures/les-fonds-specifiques). Vous pouvez donc demander à découvrir les jeux présents à Mamers. Pour savoir lesquels peuvent être empruntés à domicile et selon quelles conditions, contactez l'équipe; ne confondez pas cette offre avec la partothèque de Mamers, consacrée aux partitions musicales.
+
+**Horaires habituels:** mardi et jeudi de 15 h 30 à 18 h; mercredi de 10 h à 12 h 30 et de 14 h à 18 h 30; vendredi de 13 h 30 à 18 h; samedi de 14 h à 16 h. Fermeture lundi et dimanche. Le lieu dispose de deux entrées à des niveaux différents: en cas de difficulté de mobilité, demandez quel accès utiliser.
+
+## D'autres ludothèques à repérer dans le département
+
+La [CAF de la Sarthe tient un annuaire départemental](https://www.caf.fr/allocataires/caf-de-la-sarthe/offre-de-service/vie-personnelle/les-ludotheques). Parmi les coordonnées répertoriées:
+
+- **Allonnes**, rue Françoise-Dolto: 02 43 80 56 86.
+- **La Flèche**, Terre de jeux, 27 rue Grollier: 02 43 94 08 99.
+- **Le Mans**, Planet jeux, 10 rue de Funay: 02 43 23 94 81.
+- **Montval-sur-Loir**, ludothèque municipale, 2 place Clemenceau: 02 43 38 03 35.
+- **La Suze-sur-Sarthe**, Récréajeux, rue Maurice-Lautreil: 02 43 88 71 93.
+- **Connerré**, ludothèque municipale, 2 rue Faidherbe: 02 43 89 46 90.
+
+L'annuaire mentionne aussi des structures au Lude, à Marigné-Laillé, à Mézières-sous-Lavardin et à Auvers-le-Hamon. Ces coordonnées constituent des pistes: contactez les établissements pour confirmer leur activité actuelle, leurs horaires et leurs modalités d'accueil.
+
+## Comment préparer sa première visite ?
+
+Commencez par une séance de jeu sur place pour découvrir les collections et demander conseil à l'équipe. Avec un tout-petit, renseignez-vous sur les espaces d'éveil et les règles d'accompagnement. Pour les enfants plus grands, notre [comparatif de quatre jeux de cartes en famille](https://www.fam-space.fr/cadeaux/guides/jeux-de-cartes-en-famille-pearls-tucano-coloretto-ou-onix/) donne des idées adaptées à différents âges et nombres de joueurs, sans garantir leur présence en ludothèque.
+
+Si vous souhaitez emprunter, vérifiez le prix de l'inscription, le nombre de jeux autorisés, la durée du prêt et les règles en cas de pièce manquante. Pensez aussi aux justificatifs nécessaires pour obtenir une carte dès la première visite.
+
+Pendant les vacances scolaires, consultez les horaires et le programme des animations: certains établissements modifient leurs jours d'ouverture ou proposent des ateliers sur inscription.
 
 ## Article source exact à préserver et améliorer
 
