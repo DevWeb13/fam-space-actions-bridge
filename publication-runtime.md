@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,78 +14,136 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Savoie
 - Région: Auvergne-Rhône-Alpes
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Chiens de traîneau en Savoie en famille: quelles balades choisir cet hiver 2026-2027 ? Comparer les baptêmes assis avec un musher et les initiations à la conduite aux Saisies/Covetan, à Plagne Villages et à La Toussuire. Activité saisonnière longue, distincte des guides généralistes sans ski récemment publiés.
-
-## Besoin du lecteur
-Choisir selon les âges, la composition familiale, le budget par attelage, le temps réel de balade, les conditions physiques, l'accès et les modalités de réservation.
-
-## Valeur éditoriale
-Plagne Villages: saison annoncée du 12 décembre 2026 au 25 avril 2027, dès 2 ans, 25 à 30 minutes de balade pour une heure d'activité, 175 € pour une ou deux personnes, 225 € pour deux adultes et un enfant de moins de 10 ans, 260 € pour deux adultes et deux enfants de moins de 5 ans, maximum 180 kg; accès piéton de 800 m sans accès motorisé. Covetan à Notre-Dame-de-Bellecombe: randonnée assise dès 3 ans, forfait famille dès 180 €, saison du 1er décembre au 10 avril, initiation conduite dès 10 ans et baby traîneau de 3 à 7 ans selon conditions. La Toussuire: offre référencée au Corbier mais départ à La Toussuire, 140 € pour deux personnes pour 25-30 minutes, saison annoncée du 12 décembre au 9 avril; vérifier âge minimal et accès. Revérifier les compositions, prix, restrictions, conditions de neige, annulations, réservation et respect des chiens. Ne pas promettre un départ effectif. Distinguer traîneau à cheval et chiens de traîneau.
-
-## Affiliation
-Recherche GetYourGuide, Tiqets, Klook, KKday et Wegotrip: aucune prestation spécifique correspondante identifiée dans les résultats consultés. Conserver les réservations officielles utiles. Booking.com: hébergements familiaux aux Saisies, notamment Le Calgary et Résidence Club MMV Les Chalets des Cimes, https://www.booking.com/family/city/fr/les-saisies.fr.html ; à La Plagne, Araucaria Hotel & Spa figure sur https://www.booking.com/family/city/fr/la-plagne-fr.fr.html . Sélectionner une fiche précise et vérifier sa capacité familiale en phase 3, sans garantir prix ni disponibilité.
-
-## Sources de départ
-- Office de tourisme de La Plagne: https://www.la-plagne.com/savourez-une-multitude-d-activites/immergez-vous-au-coeur-de-l-hiver/chiens-de-traineaux/chiens-de-traineaux/hors-trace-aventure-bapteme-en-chiens-de-traineau
-- Office de tourisme des Saisies: https://www.lessaisies.com/une-fois-sur-place/les-saisies-sous-la-neige/chiens-de-traineau/
-- Fiche saison et tarifs Covetan: https://www.lessaisies.com/offres/chiens-de-traineau-randonnee-aventure-notre-dame-de-bellecombe-fr-6008786/
-- Explore Savoie, départ La Toussuire: https://www.explore-savoie.com/sit/balade-en-chien-de-traineau-392189/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Chiens de traîneau en Savoie en famille: trois balades pour l’hiver 2026-2027"
+subtitle: "De La Plagne aux Saisies et à La Toussuire, choisissez selon l’âge des enfants et le budget de l’attelage"
+summary: "Comparez trois sites de chiens de traîneau en Savoie cet hiver: âges minimums, tarifs par attelage, durée des balades et conseils de réservation."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "chiens de traîneau Savoie famille"
+  - "balade chiens de traîneau hiver 2026-2027"
+  - "chiens de traîneau Les Saisies"
+  - "chiens de traîneau La Plagne"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Savoie"
+  region: "Auvergne-Rhône-Alpes"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Office de tourisme de La Plagne: baptême Hors Trace Aventure"
+    url: "https://www.la-plagne.com/savourez-une-multitude-d-activites/immergez-vous-au-coeur-de-l-hiver/chiens-de-traineaux/chiens-de-traineaux/hors-trace-aventure-bapteme-en-chiens-de-traineau"
+  - title: "Office de tourisme des Saisies: randonnée aventure à Covetan"
+    url: "https://www.lessaisies.com/offres/chiens-de-traineau-randonnee-aventure-notre-dame-de-bellecombe-fr-6008786/"
+  - title: "Office de tourisme des Saisies: activités et accès aux chiens de traîneau"
+    url: "https://www.lessaisies.com/une-fois-sur-place/les-saisies-sous-la-neige/chiens-de-traineau/"
+  - title: "Explore Savoie: balade White Forest à La Toussuire"
+    url: "https://www.explore-savoie.com/sit/balade-en-chien-de-traineau-392189/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Traverser un paysage enneigé derrière un attelage de chiens permet de découvrir la montagne autrement qu'à skis. En Savoie, plusieurs professionnels proposent des baptêmes pendant l'hiver 2026-2027: les passagers restent assis dans le traîneau tandis que le musher, spécialiste de la conduite des chiens, dirige l'attelage.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Avec des enfants, le choix dépend surtout de leur âge, du nombre de places disponibles et de l'accès au départ. Voici trois possibilités dans des secteurs différents du département, avec les conditions annoncées au 11 décembre 2026.
+
+## La Plagne: un baptême accessible dès 2 ans
+
+Sur le plateau du Dou du Praz, à 2 100 mètres d'altitude, Hors Trace Aventure propose une sortie panoramique au-dessus des villages de La Plagne. Comptez une heure sur place, dont 25 à 30 minutes de déplacement en traîneau.
+
+Les [tarifs publiés par La Plagne](https://www.la-plagne.com/savourez-une-multitude-d-activites/immergez-vous-au-coeur-de-l-hiver/chiens-de-traineaux/chiens-de-traineaux/hors-trace-aventure-bapteme-en-chiens-de-traineau) distinguent trois compositions:
+
+- 175 € pour une ou deux personnes.
+- 225 € pour deux adultes et un enfant de moins de 10 ans.
+- 260 € pour deux adultes et deux enfants de moins de 5 ans.
+
+Le poids cumulé des passagers ne doit pas dépasser 180 kg. L'activité est ouverte à partir de 2 ans. Pour une famille de quatre dont les enfants sont plus âgés, demandez une répartition sur plusieurs attelages et un devis.
+
+La saison est annoncée du 12 décembre 2026 au 25 avril 2027, les lundi, mardi, jeudi, samedi et dimanche. Depuis Plagne Villages, prévoyez environ 800 mètres à pied, soit une vingtaine de minutes selon l'office de tourisme. Aucun véhicule motorisé ne peut rejoindre le plateau. Avec un tout-petit, anticipez cette marche sur la neige.
+
+## Covetan, près des Saisies: balade ou initiation à la conduite
+
+À Notre-Dame-de-Bellecombe, à environ 3 km des Saisies, le site de Covetan propose une [randonnée en traîneau](https://www.lessaisies.com/offres/chiens-de-traineau-randonnee-aventure-notre-dame-de-bellecombe-fr-6008786/) d'environ 30 minutes, précédée d'une présentation de l'attelage. Le tarif commence à 180 € pour deux passagers; les enfants supplémentaires entraînent un supplément variable selon leur âge.
+
+La saison annoncée s'étend du 1er décembre 2026 au 10 avril 2027, hors samedi, si l'enneigement le permet. Le plafond de 180 kg doit être respecté: une réservation non conforme aux conditions de capacité ou de poids peut être annulée sans remboursement.
+
+L'intérêt de ce site est de proposer plusieurs manières de découvrir l'activité. L'[office de tourisme des Saisies](https://www.lessaisies.com/une-fois-sur-place/les-saisies-sous-la-neige/chiens-de-traineau/) distingue:
+
+- La randonnée assise à partir de 3 ans.
+- L'initiation à la conduite dès 10 ans, à 95 € par participant, avec environ une demi-heure de conduite sur une heure d'activité. Il faut notamment pouvoir courir pour assister les chiens dans les montées.
+- Le baby traîneau pour les enfants de 3 à 7 ans déjà scolarisés et autonomes, sous la responsabilité de leurs parents.
+
+Le prix du baby traîneau est à vérifier lors de la réservation. Il ne s'agit pas d'une promenade familiale classique. Pour rejoindre le rendez-vous, une voiture personnelle est nécessaire: ni navette ni accès piéton ne sont annoncés depuis Les Saisies.
+
+## La Toussuire: une sortie à deux en Maurienne
+
+L'offre White Forest figure dans les informations touristiques du Corbier, mais le départ se trouve bien à La Toussuire, station voisine du domaine des Sybelles. Vérifiez le plan d'accès avant de partir.
+
+La [fiche Explore Savoie](https://www.explore-savoie.com/sit/balade-en-chien-de-traineau-392189/) annonce deux formules:
+
+- 140 € pour une balade de 25 à 30 minutes.
+- 190 € pour une balade de 50 minutes.
+
+Ces montants correspondent à un traîneau de deux places au maximum, avec une limite de 160 kg pour les passagers. Pour quatre personnes, deux traîneaux représentent donc au moins 280 € pour la formule courte, sous réserve de disponibilité simultanée et de compositions acceptées.
+
+L'ouverture est prévue du 12 décembre 2026 au 9 avril 2027, selon la météo et la neige. L'âge minimal n'est pas précisé sur la fiche consultée: contactez White Forest avant de réserver avec un enfant, notamment au 06 82 75 99 26 ou à info@whiteforest.fr. Une réservation avant le séjour est indispensable.
+
+## Bien préparer la balade avec les enfants
+
+Le prix affiché pour deux passagers n'est pas nécessairement celui de toute la famille. Avant de payer, communiquez les âges et les poids des participants, demandez combien de traîneaux seront nécessaires et vérifiez si les départs peuvent avoir lieu ensemble.
+
+Même assis, on subit les secousses du terrain et on se refroidit plus vite qu'en marchant. Les trois offres comportent des restrictions ou déconseillent la pratique en cas de grossesse ou de problèmes de dos. Signalez toute difficulté physique au prestataire avant la réservation. Prévoyez des chaussures adaptées à la neige, des vêtements isolants, des gants et une protection contre le vent.
+
+Demandez également les conditions de report et de remboursement si le musher annule la sortie faute de neige ou pour des raisons météorologiques. Les périodes annoncées ne garantissent pas que chaque départ pourra être assuré.
+
+Enfin, laissez le professionnel décider du moment où les enfants peuvent approcher les chiens. Ne les nourrissez pas sans autorisation et respectez leurs temps de repos. Une rencontre réussie avec l'attelage ne se mesure pas seulement au nombre de kilomètres parcourus.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,4 +172,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
