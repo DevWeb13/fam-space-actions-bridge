@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,25 +59,18 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Ludothèques du Val-de-Marne: où jouer en famille et emprunter des jeux ?"
-subtitle: "Rungis, Bonneuil-sur-Marne et Fresnes: accès, horaires et conditions de prêt"
-summary: "Trois ludothèques du Val-de-Marne pour jouer en famille: séances sans réservation à Bonneuil, prêt de jeux à Rungis et ateliers à Fresnes."
+subtitle: "Six ludothèques à Rungis, Bonneuil-sur-Marne, Fresnes et Vitry-sur-Seine : horaires, tarifs et prêt"
+summary: Six adresses dans quatre communes du Val-de-Marne pour jouer avec les enfants ou emprunter des jeux, avec les conditions de résidence, les horaires et les coûts.
 slug: ludotheques-du-val-de-marne-ou-jouer-en-famille-et-emprunter-des-jeux
 status: published
 publishedAt: 2026-11-22T21:57:15+01:00
 updatedAt: null
 category: vie-pratique
-readingTime: 4
+readingTime: 6
 location:
   city: ""
   department: Val-de-Marne
@@ -86,13 +89,23 @@ sources:
     url: https://multitheque.ville-rungis.fr/index.php
   - title: Multithèque de Rungis, venir à la ludothèque
     url: https://multitheque.ville-rungis.fr/ludotheque/venir
+  - title: Rungis, règlement intérieur de la ludothèque
+    url: https://multitheque.ville-rungis.fr/images/Ludotheque/Reglement_interieur_2024.pdf
   - title: Ville de Bonneuil-sur-Marne, médiathèque-ludothèque Bernard-Ywanne
     url: https://www.ville-bonneuil.fr/90/loisirs-citoyennete/culture/mediatheque-ludotheque-bernard-ywanne.htm
   - title: Ville de Fresnes, ludothèque La Ludochouette
     url: https://www.fresnes94.fr/vos-activites/culture/ludotheque/
+  - title: Ville de Vitry-sur-Seine, les ludothèques municipales
+    url: https://www.vitry94.fr/les-ludotheques-de-vitry-sur-seine/
+  - title: Ville de Vitry-sur-Seine, Les P'tits Loups
+    url: https://www.vitry94.fr/equipements/ludotheque-les-ptits-loups/
+  - title: Ville de Vitry-sur-Seine, Les Oursons
+    url: https://www.vitry94.fr/equipements/ludotheque-les-oursons/
+  - title: Ville de Vitry-sur-Seine, guide municipal du handicap 2019
+    url: https://www.vitry94.fr/fileadmin/www.vitry94.fr/MEDIA/portail_services/solidarite-sante/Action_handicap/Vitry94_GuideHandicap2019.pdf#page=64
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(11)/ludotheques-du-val-de-marne-ou-jouer-en-famille-et-emprunter-des-jeux/index.md
   targetSha: 1e5c134f63c96d4ec2b15090934b4d2b0012bcf3
@@ -121,31 +134,80 @@ radar:
       - ludothèque rungis
 ---
 
-## Mission retenue
-Enrichir le guide des ludothèques du Val-de-Marne, actuellement limité à Rungis, Bonneuil et Fresnes.
+Pour découvrir des jeux sans forcément les acheter, les ludothèques permettent de jouer sur place et parfois d'emprunter pour la maison. Voici six adresses dans quatre communes du Val-de-Marne. Avant de choisir, vérifiez surtout les conditions liées à votre domicile : elles diffèrent selon les établissements.
 
-## Pourquoi cette mission
-Premier candidat rapidDrop du snapshot. La baisse de visibilité ne démontre pas une perte de classement. Lacune indépendante confirmée : absence du réseau municipal de trois ludothèques de Vitry-sur-Seine, dont les conditions d'accès, de prêt et les tarifs sont documentés officiellement.
+## Rungis : près de 2 000 jeux et un prêt gratuit
 
-## Décision du lecteur
-Choisir une structure adaptée à son domicile, à l'âge de ses enfants et à son besoin de jouer sur place ou d'emprunter, sans déplacement inutile.
+Située **8 bis rue Sainte-Geneviève**, dans le parc de la mairie, la ludothèque propose près de **2 000 jeux et 250 jouets**, notamment des jeux d'imitation, de construction et de règles.
 
-## Faits à traiter
-Ajouter Vitry : accueil des familles vitriotes avec enfants jusqu'à 12 ans révolus, séance découverte d'une heure, accès sans réservation, adhésion familiale de 19,10 € et prêts à 1 €, 2 € ou 2,50 € selon le jeu, justificatifs et limites de fréquentation. Vérifier les trois adresses et horaires propres à chaque site, notamment pendant les vacances. À Rungis, préciser l'autonomie dès le CM1 avec autorisation parentale et distinguer accès et prêt réservé aux Rungissois. À Fresnes, préciser l'autorisation écrite nominative pour les accompagnateurs majeurs autres que les parents et le coût total adhésion plus carte de dix prêts, après contrôle des tarifs. Préserver les trois adresses existantes, horaires, téléphones, conditions de prêt et réserves sur les modalités non établies à Bonneuil. Présenter les choix par commune et besoin, sans prétendre couvrir tout le département.
+L'accès est gratuit pour les Rungissois. La salle de jeux accueille également les enfants scolarisés à Rungis et ceux qui y fréquentent une crèche, selon les conditions de la [Multithèque](https://multitheque.ville-rungis.fr/ludotheque/venir). Le règlement prévoit aussi l'accueil des petits-enfants de résidents et le prêt pour les agents municipaux. Dès le CM1, un enfant muni d'une autorisation parentale peut venir seul, mais ne peut pas surveiller un enfant plus jeune.
 
-## Sources de départ
-- https://www.vitry94.fr/les-ludotheques-de-vitry-sur-seine/
-- https://www.vitry94.fr/equipements/ludotheque-les-ptits-loups/
-- https://www.vitry94.fr/equipements/ludotheque-les-oursons/
-- https://multitheque.ville-rungis.fr/ludotheque/venir
-- https://www.ville-bonneuil.fr/90/loisirs-citoyennete/culture/mediatheque-ludotheque-bernard-ywanne.htm
-- https://www.fresnes94.fr/vos-activites/culture/ludotheque/
+Les habitants peuvent emprunter **deux jeux pour 28 jours au maximum**. Une carte de membre est nécessaire. La préinscription est possible en ligne, puis l'inscription doit être validée sur place avec les justificatifs. Si vous résidez ailleurs, demandez confirmation de votre éligibilité.
 
-## Affiliation
-Aucune offre naturelle : service municipal de proximité, conserver les liens institutionnels utiles.
+**Horaires habituels :** mardi et vendredi, 16 h 15-18 h 30 ; mercredi et samedi, 14 h-18 h 30. Fermé lundi, jeudi et dimanche hors vacances. Consultez le [règlement intérieur](https://multitheque.ville-rungis.fr/images/Ludotheque/Reglement_interieur_2024.pdf) et les annonces de la Multithèque pour les horaires de vacances.
 
-## Continuations internes
-Aucun lien supplémentaire indispensable identifié dans le catalogue ciblé. Ne pas développer les visites touristiques de Vincennes en cours.
+**Téléphone :** 01 79 61 61 26.
+
+## Bonneuil-sur-Marne : des séances sans réservation
+
+Depuis mars 2025, la ludothèque se trouve dans la **médiathèque-ludothèque Bernard-Ywanne**, 1 rue de la Commune. Chaque séance dure 90 minutes, dont 75 minutes de jeu et 15 minutes pour ranger.
+
+Créneaux habituels annoncés par la [mairie](https://www.ville-bonneuil.fr/90/loisirs-citoyennete/culture/mediatheque-ludotheque-bernard-ywanne.htm) :
+
+- Mardi, jeudi et vendredi : 14 h-15 h 30 ou 16 h-17 h 30.
+- Mercredi et samedi : 10 h-11 h 30, 14 h-15 h 30, 15 h 30-17 h ou 17 h-18 h 30.
+
+L'inscription à l'établissement est gratuite pour les habitants, étudiants et travailleurs de Grand Paris Sud Est Avenir (GPSEA), et coûte 20 € pour les autres. La mairie ne précise pas si cette inscription est indispensable pour participer au jeu libre, ni les conditions d'un éventuel prêt de jeux. Renseignez-vous avant de venir si ces points déterminent votre choix.
+
+**Téléphone :** 01 41 94 89 31.
+
+## Fresnes : jeu libre, petite enfance et prêt payant
+
+La Ludochouette, **23 bis rue Émile-Zola**, accueille le jeu libre du lundi au vendredi de 16 h 30 à 18 h 30, également pendant les vacances selon le programme. Les moins de six ans doivent venir accompagnés.
+
+En période scolaire, les familles adhérentes disposent de créneaux pour les 0-3 ans accompagnés, mardi et jeudi de 9 h 30 à 11 h 30. Des ateliers pour les enfants plus grands sont proposés, notamment le mercredi. Toutes les activités hors jeu libre nécessitent une préinscription.
+
+Pour emprunter, comptez :
+
+- Adhésion annuelle : 37 € pour Fresnes et les communes éligibles de Grand-Orly Seine Bièvre, 67 € ailleurs.
+- Carte de dix prêts : 28 € supplémentaires (2,80 € par prêt).
+- Budget total adhésion et carte : **65 € ou 95 €**, selon le domicile.
+
+L'inscription doit être effectuée par un titulaire de l'autorité parentale, sur place aux horaires du jeu libre, avec un justificatif de domicile récent. Le paiement se fait par chèque, pas par carte bancaire. Un autre accompagnateur doit être majeur et disposer d'une autorisation parentale écrite à son nom.
+
+Consultez les ateliers et la liste des communes éligibles sur le [site de Fresnes](https://www.fresnes94.fr/vos-activites/culture/ludotheque/).
+
+**Téléphone :** 01 49 84 57 32.
+
+## Vitry-sur-Seine : trois ludothèques avec une seule adhésion
+
+Les [ludothèques municipales](https://www.vitry94.fr/les-ludotheques-de-vitry-sur-seine/) accueillent les familles vitriotes avec des enfants de la naissance à 12 ans inclus, accompagnés d'un adulte autorisé. Elles sont accessibles aux familles en situation de handicap. Une première découverte d'une heure est possible avant de s'inscrire.
+
+L'accès ne nécessite pas de réservation. Une famille peut fréquenter chaque établissement deux fois par semaine, pendant deux heures au maximum. En cas d'affluence, la durée peut être réduite à une heure ou l'entrée refusée. Arrivez au moins une heure avant la fermeture.
+
+L'adhésion annuelle de **19,10 € par famille** ouvre les trois sites. Les jeux se prêtent pour deux semaines, à 1 €, 2 € ou 2,50 € selon le jeu. Pour vous inscrire, munissez-vous du livret de famille ou d'un acte de naissance, d'un justificatif de domicile de moins de trois mois, d'une attestation de responsabilité civile et d'une pièce d'identité pour le règlement. Paiement en espèces ou par chèque uniquement.
+
+### Les Oursons
+
+**41 avenue du Colonel-Fabien**, 01 46 82 81 45. Cette structure dispose d'une salle de motricité et d'un espace extérieur pour les jeux de plein air et d'eau.
+
+- Période scolaire : mardi 9 h 30-12 h et 16 h 30-18 h ; mercredi et samedi 10 h-12 h et 14 h-18 h ; vendredi 9 h 30-12 h et 16 h 30-19 h.
+- Vacances : lundi, mardi, jeudi et vendredi 10 h-12 h et 15 h 30-18 h ; mercredi 14 h-18 h.
+
+[Horaires des Oursons](https://www.vitry94.fr/equipements/ludotheque-les-oursons/).
+
+### Les P'tits Loups
+
+**50-74 rue Victor-Ruiz**, 01 46 82 03 39.
+
+- Période scolaire : mardi 9 h 30-12 h et 16 h 30-18 h ; mercredi et samedi 10 h-12 h et 14 h-18 h ; jeudi 9 h 30-12 h et 16 h 30-19 h.
+- Vacances : mercredi et vendredi 14 h-18 h ; jeudi 10 h-12 h et 15 h 30-18 h.
+
+[Horaires des P'tits Loups](https://www.vitry94.fr/equipements/ludotheque-les-ptits-loups/).
+
+### Les Souriceaux
+
+**25 bis rue Clément-Perrot** (adresse indiquée dans le guide municipal). Les horaires actuels, notamment pendant les vacances, restent à confirmer auprès de la ville : consultez la fiche des Souriceaux depuis la page municipale des ludothèques avant de vous déplacer.
 
 ## Article source exact à préserver et améliorer
 
