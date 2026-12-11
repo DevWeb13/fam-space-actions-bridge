@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -49,19 +59,12 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille"
-subtitle: Des mangas aux livres numériques, des loisirs à renouveler toute l'année
-summary: Découvrez comment inscrire vos enfants gratuitement dans le réseau Pass’relle, emprunter des documents et profiter des ressources numériques à Strasbourg.
+subtitle: Inscription, emprunts, retours et horaires pour organiser vos visites avec les enfants
+summary: Carte Pass’relle gratuite, justificatifs, réservations et retours dans les médiathèques de Strasbourg et de son agglomération, avec les horaires de Lingolsheim.
 slug: mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille
 status: published
 publishedAt: 2026-11-28T15:00:26+01:00
@@ -88,9 +91,19 @@ sources:
     url: https://www.mediatheques.strasbourg.eu/Default/infos-pratiques-s-inscrire-en-mediatheque.aspx
   - title: "Médiathèques EMS: FAQ gratuité"
     url: https://www.mediatheques.strasbourg.eu/default/aide-faq-sur-la-gratuite.aspx?_lg=fr-FR
+  - title: "Médiathèques EMS: règles de prêt et de réservation"
+    url: https://www.mediatheques.strasbourg.eu/Default/infos-pratiques-emprunter-reserver-prolonger-rendre.aspx
+  - title: "Médiathèques EMS: annuaire"
+    url: https://www.mediatheques.strasbourg.eu/default/infos-pratiques-voir-les-mediatheques.aspx?_lg=fr-FR
+  - title: "Médiathèques EMS: compte lecteur"
+    url: https://www.mediatheques.strasbourg.eu/default/aide-le-compte-lecteur.aspx?_lg=fr-FR
+  - title: Médiathèque Gisèle Halimi
+    url: https://www.mediatheques.strasbourg.eu/Default/mediatheque-gisele-halimi.aspx
+  - title: "Médiathèques EMS: horaires"
+    url: https://www.mediatheques.strasbourg.eu/tous-les-horaires.aspx
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/bons-plans/(2026)/(11)/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/index.md
   targetSha: 39dd82f3ed02810f8da6fb73f6907e71a008ce95
@@ -119,34 +132,60 @@ radar:
       - mediatheque strasbourg
 ---
 
-## Mission retenue
-Compléter le guide de la carte Pass’relle et des médiathèques gratuites de Strasbourg et de son agglomération.
+<!-- article-image-credit -->
+*Photo: [© Ralph Hammann - Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strasbourg_M%C3%A9diath%C3%A8que_01.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Chute rapide de visibilité, sans cause établie. Lacunes indépendantes vérifiées : le guide ne précise pas les possibilités de restitution dans un autre établissement, les réservations ni les horaires et services concrets de Lingolsheim, alors que les recherches portent notamment sur l'inscription et cette médiathèque. Le candidat Val-de-Marne précédent est déjà actualisé sur master aujourd'hui.
+Un enfant qui dévore les mangas, un autre qui préfère les histoires audio : depuis le 1er janvier 2026, l'inscription et les emprunts ordinaires sont gratuits dans le réseau Pass’relle. Il rassemble 34 établissements et services : huit médiathèques strasbourgeoises, un bibliobus, quatre médiathèques de l'Eurométropole et 21 bibliothèques communales, dont celle de Kehl en Allemagne. La carte est commune, mais les modalités de prêt et de retour ne sont pas identiques partout.
 
-## Décision du lecteur
-Choisir où inscrire ses enfants, organiser les emprunts et retours sans déplacement inutile et trouver un créneau familial adapté.
+## Inscrire toute la famille
 
-## Faits à traiter
-- Conserver la gratuité depuis janvier 2026, les 34 établissements, l'inscription hors territoire, les justificatifs des mineurs, le renouvellement annuel, les quotas, ressources numériques et règles de retard/perte déjà expliqués. Clarifier la distinction entre les 13 sites/services Ville-EMS (bibliobus inclus) et les 21 communaux, dont Kehl.
-- Ajouter les règles de restitution entre médiathèques Ville-EMS et les exceptions communales, les boîtes de retour selon les sites, les modalités de réservation (retrait sous deux semaines après notification, exceptions) et le partage des comptes familiaux pour suivre les prêts sans confondre partage et réservation.
-- Ajouter un exemple utile à Lingolsheim : Gisèle Halimi, 8 rue de la Bibliothèque, espace bébé lecteur, jeux de société et vidéo, boîte de retour H24. Horaires habituels : mardi 13-19 h, mercredi et samedi 9 h 30-13 h puis 14-18 h, jeudi et vendredi 13-18 h. Renvoyer aux horaires officiels pour fermetures et vacances, ne pas reprendre d'avis temporaires périmés. Ajouter le lien vers l'annuaire des 34 médiathèques.
-- Préserver les images, crédits et informations existantes utiles. Ne pas attribuer la chute GSC à une cause non démontrée.
+Même si vous habitez en dehors de l'Eurométropole, vous pouvez obtenir une carte personnelle. Présentez-vous à l'accueil d'une médiathèque du réseau, sauf à Kehl. Pour un adulte, une pièce d'identité suffit pour les emprunts ordinaires.
 
-## Sources de départ
-- https://www.mediatheques.strasbourg.eu/Default/infos-pratiques-emprunter-reserver-prolonger-rendre.aspx
-- https://www.mediatheques.strasbourg.eu/Default/mediatheque-gisele-halimi.aspx
-- https://www.mediatheques.strasbourg.eu/default/infos-pratiques-les-mediatheques.aspx?_lg=fr-FR
-- https://www.mediatheques.strasbourg.eu/Default/tous-les-horaires.aspx
-- https://www.mediatheques.strasbourg.eu/Default/infos-pratiques-s-inscrire-en-mediatheque.aspx
-- https://www.mediatheques.strasbourg.eu/default/aide-faq-sur-la-gratuite.aspx?_lg=fr-FR
+Pour un enfant, apportez une pièce d'identité du représentant légal, celle du mineur (ou un document officiel attestant sa date de naissance) et l'autorisation parentale signée. Le formulaire est accessible depuis la [page des inscriptions](https://www.mediatheques.strasbourg.eu/Default/infos-pratiques-s-inscrire-en-mediatheque.aspx). La carte est valable un an ; pour la renouveler, présentez-la avec une pièce d'identité à l'accueil.
 
-## Affiliation
-Aucune offre naturelle : inscription et emprunt gratuits, service local du quotidien.
+Dans les bibliothèques communales, l'inscription se fait établissement par établissement. Si votre carte vient de l'une d'elles, faites activer votre inscription dans une médiathèque de la Ville ou de l'Eurométropole avec votre carte et une pièce d'identité pour accéder à leurs services. La [FAQ sur la gratuité](https://www.mediatheques.strasbourg.eu/default/aide-faq-sur-la-gratuite.aspx?_lg=fr-FR) détaille les différences.
 
-## Continuations internes
-Aucun ajout indispensable ; conserver le périmètre des médiathèques.
+## Emprunter, réserver et rendre les documents
+
+Dans les médiathèques de la Ville et de l'Eurométropole, chaque lecteur dispose d'un quota de 30 documents par établissement, dont un jeu vidéo et deux œuvres d'art, pour quatre semaines. Une prolongation de quatre semaines est possible si le document est éligible, non réservé et si votre compte est à jour. Pour emprunter une œuvre d'art, une attestation de responsabilité civile est nécessaire.
+
+Vous pouvez rendre un document dans une autre médiathèque de ce même réseau, par exemple un livre emprunté à la Meinau à André Malraux. Les boîtes de retour permettent généralement de déposer les documents hors ouverture ; Cronenbourg, Elsau, Neuhof et le bibliobus font exception selon les règles publiées. Pour les 21 bibliothèques communales, vérifiez séparément les quotas et les lieux de restitution autorisés.
+
+Si le livre souhaité est déjà emprunté, vous pouvez le réserver en ligne, par téléphone ou à l'accueil, dans la limite de cinq réservations et sous réserve qu'il n'y ait pas déjà quatre autres réservataires. Votre abonnement doit être valide et sans retard. Après notification par courrier ou courriel, vous avez deux semaines pour le retirer dans son établissement d'origine. Les revues, livres numériques et « Succès du moment » ne sont pas réservables.
+
+Un retard bloque les nouveaux prêts, prolongations et réservations jusqu'à restitution. Un document perdu ou abîmé doit être remplacé ou remboursé. Retrouvez les [conditions de prêt complètes](https://www.mediatheques.strasbourg.eu/Default/infos-pratiques-emprunter-reserver-prolonger-rendre.aspx). Le remplacement d'une carte perdue coûte 2 €, sauf exceptions prévues par le réseau.
+
+## Gérer les emprunts des enfants et lire à distance
+
+Depuis votre espace lecteur, vous pouvez demander à lier les comptes des membres de la famille. Une fois la demande acceptée sur l'autre compte, vous pouvez consulter les prêts, prolonger les documents et suivre les réservations depuis un seul espace. Pour effectuer une nouvelle réservation au nom d'un enfant, connectez-vous toutefois à son propre compte. Le [mode d'emploi du compte lecteur](https://www.mediatheques.strasbourg.eu/default/aide-le-compte-lecteur.aspx?_lg=fr-FR) explique la démarche.
+
+Pour les vacances ou les trajets, le réseau Ville-EMS permet également d'emprunter quatre livres numériques pendant huit semaines, sans prolongation. Livres audio, presse numérique et ressources d'apprentissage en ligne complètent l'offre.
+
+## Choisir une médiathèque adaptée aux enfants
+
+<!-- article-image-body:01 -->
+
+![Intérieur de la médiathèque André Malraux à Strasbourg](/images/articles/2026/11/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille-body-01.webp)
+
+*Photo: [hesdes](https://commons.wikimedia.org/wiki/File:M%C3%A9diath%C3%A8que_Andr%C3%A9_Malraux,_Strasbourg.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Même sans carte, vous pouvez venir lire sur place avec vos enfants. Selon l'établissement, des espaces jeunesse, des jeux et des animations culturelles sont proposés. L'[annuaire des 34 médiathèques](https://www.mediatheques.strasbourg.eu/default/infos-pratiques-voir-les-mediatheques.aspx?_lg=fr-FR) permet de choisir celle qui convient à votre famille. Consultez aussi les animations depuis la [présentation de la carte Pass’relle](https://www.strasbourg.eu/fr/carte_passrelle) et vérifiez si une réservation est nécessaire.
+
+### À Lingolsheim : la médiathèque Gisèle Halimi
+
+Située au 8 rue de la Bibliothèque, elle propose un espace pour les bébés lecteurs, des jeux de société et des jeux vidéo. Sa boîte de retour est normalement accessible à toute heure.
+
+Horaires habituels :
+
+- Mardi : 13 h à 19 h.
+- Mercredi et samedi : 9 h 30 à 13 h, puis 14 h à 18 h.
+- Jeudi et vendredi : 13 h à 18 h.
+- Lundi et dimanche : fermeture.
+
+Avant de partir, vérifiez les [horaires et services de Gisèle Halimi](https://www.mediatheques.strasbourg.eu/Default/mediatheque-gisele-halimi.aspx) ainsi que les [annonces de fermeture et horaires de vacances](https://www.mediatheques.strasbourg.eu/tous-les-horaires.aspx).
 
 ## Article source exact à préserver et améliorer
 
