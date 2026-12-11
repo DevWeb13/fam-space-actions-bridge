@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,79 +14,138 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Eure
 - Région: Normandie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Meubler sa maison à petit prix dans l’Eure : ressourceries, dons et seconde main. Guide départemental des lieux de réemploi où les familles peuvent acheter du mobilier, de la vaisselle et des équipements domestiques, mais aussi donner les objets devenus inutiles. Une ressourcerie collecte, trie, valorise et revend des objets ; elle n'est pas réservée aux ménages précaires.
-
-## Besoin du lecteur
-Savoir où chercher des équipements pour aménager une chambre d’enfant ou renouveler le mobilier, comment préparer un achat d’occasion (dimensions, état, transport), où donner les objets encore utilisables et comment organiser un enlèvement ou une livraison sans déplacement inutile.
-
-## Valeur éditoriale
-Comparer les possibilités à Évreux, Vernon, Les Andelys et Pont-Audemer, avec les horaires de vente et de dépôt distingués, les catégories de biens et les modalités de collecte. L’Abri annonce une possibilité de livraison payante et des enlèvements à domicile organisés selon les tournées ; Emmaüs Pont-Audemer annonce des ramassages sur rendez-vous. Ne pas promettre un stock ou un prix précis. Donner une méthode concrète de préparation des achats et des dons, notamment pour les meubles volumineux et l’électroménager. Vérifier les conditions et adresses actuelles avant rédaction : l’Agglo Seine-Eure signale en 2026 des incertitudes immobilières concernant Le Manoir, Pont-de-l’Arche et Val-de-Reuil ; ne pas reprendre aveuglément les anciennes adresses. Sujet durable et utile après les fêtes comme lors d’un déménagement. Aucun doublon avec les six publications récentes du runtime. Autres candidats examinés : rénovation énergétique (règles nationales changeantes à l’approche de 2027), compostage domestique (intéressant mais moins directement centré sur l’aménagement de la maison).
-
-## Affiliation
-Aucune offre pertinente vérifiée. Les achats et dons se font auprès des associations, hors catalogue des partenaires de voyage. Recherche ciblée GetYourGuide, Tiqets et Klook sans offre correspondante pour les ressourceries, la réparation domestique ou les autres candidats. Recherche de location d’utilitaire à Évreux chez Kayak, Auto Europe et EconomyBookings sans offre adaptée confirmée ; la livraison proposée par L’Abri répond plus directement au besoin. Aucun hébergement, transfert touristique, billet, pass, vol, vélo ou consigne à ajouter à ce sujet de proximité. Conserver les liens directs utiles.
-
-## Sources de départ
-- L’Abri, adresses et horaires actuels : https://ressourcerie.abriasso.org/
-- L’Abri, fonctionnement, collecte, livraison et public : https://abri-association-eure.org/actions/ressourcerie/
-- Agglo Seine-Eure, évolution des implantations en 2026 : https://www.agglo-seine-eure.fr/actualites/la-ressourcerie-prend-nouveau-virage/
-- Ville de Pont-Audemer, Emmaüs, horaires et collecte : https://www.ville-pont-audemer.fr/vivre-ici/annuaire-associatif/action-sociale-alimentation-et-insertion/les-amis-demmaus/
-- Emmaüs Pont-Audemer, présentation de la boutique et catégories de biens : https://www.label-emmaus.co/fr/nos-boutiques/comite-damis-emmaus-pont-audemer/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "maison"
+title: "Meubles d’occasion dans l’Eure: où s’équiper à petit prix"
+subtitle: "Les ressourceries et Emmaüs pour acheter, donner et organiser le transport de son mobilier"
+summary: "À Évreux, Vernon, Les Andelys ou Pont-Audemer, découvrez où acheter des meubles d’occasion et comment organiser vos dons et vos livraisons."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "ressourceries Eure"
+  - "meubles occasion Eure"
+  - "Emmaüs Pont-Audemer"
+  - "don de meubles"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Eure"
+  region: "Normandie"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "L’Abri: boutiques et horaires"
+    url: "https://ressourcerie.abriasso.org/"
+  - title: "L’Abri: fonctionnement des ressourceries"
+    url: "https://abri-association-eure.org/actions/ressourcerie/"
+  - title: "Agglo Seine-Eure: La Ressourcerie prend un nouveau virage"
+    url: "https://www.agglo-seine-eure.fr/actualites/la-ressourcerie-prend-nouveau-virage/"
+  - title: "Ville de Pont-Audemer: Les Amis d’Emmaüs"
+    url: "https://www.ville-pont-audemer.fr/vivre-ici/annuaire-associatif/action-sociale-alimentation-et-insertion/les-amis-demmaus/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Un bureau pour la chambre des enfants, une table de salle à manger ou de la vaisselle pour un premier logement: dans l’Eure, les ressourceries permettent de chercher ces équipements sans passer systématiquement par le neuf. Elles récupèrent des objets donnés, les trient et les remettent en circulation. Les boutiques de l’association L’Abri sont accessibles à tous, sans condition de ressources.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Le choix dépend des arrivages. Pour un déménagement ou un achat volumineux, mieux vaut repérer les magasins proches de chez soi et régler la question du transport avant de se décider.
+
+## Où chercher du mobilier d’occasion dans l’Eure ?
+
+### Évreux, Vernon et Les Andelys: les boutiques de L’Abri
+
+L’association propose notamment du mobilier, de la décoration, de l’électroménager et des articles pour enfants. Voici les créneaux affichés sur son [site de vente et de présentation des boutiques](https://ressourcerie.abriasso.org/), consulté le 11 décembre 2026:
+
+- **Évreux**: 392 rue de Cocherel. Mardi de 13 h à 18 h, puis du mercredi au samedi de 10 h à 18 h. Tél.: 02 77 85 42 77.
+- **Vernon**: 10 bis avenue de Paris. Du mercredi au samedi, de 10 h à 18 h.
+- **Les Andelys**: côte de Mantelle. Mardi de 13 h à 17 h, puis du mercredi au samedi de 10 h à 18 h. Tél.: 02 32 51 68 12.
+
+Ces horaires concernent les boutiques: vérifiez séparément les possibilités de dépôt avant de charger votre voiture. Le site propose également un principe de réservation en ligne avec retrait sur place, lorsqu’un objet est disponible.
+
+### Louviers: plutôt pour les petits équipements
+
+Pour compléter une chambre ou renouveler sa vaisselle, la boutique de Louviers constitue une autre piste. L’[Agglo Seine-Eure](https://www.agglo-seine-eure.fr/actualites/la-ressourcerie-prend-nouveau-virage/) présentait en mars 2026 ce magasin de 200 m², proposant entre autres de petits meubles et des objets pour la maison. Il ne dispose pas de zone de dépôt: inutile d’y apporter directement une armoire à donner.
+
+La même publication signale des incertitudes sur les locaux du Manoir, de Pont-de-l’Arche et de Val-de-Reuil. Cela ne signifie pas que ces boutiques ont fermé, mais justifie de vérifier leur adresse et leur ouverture auprès de L’Abri avant de s’y déplacer.
+
+### Pont-Audemer: acheter ou donner chez Emmaüs
+
+Dans l’ouest du département, le comité des Amis d’Emmaüs accueille les acheteurs au 5A rue des Tanneurs. La [fiche de la mairie de Pont-Audemer](https://www.ville-pont-audemer.fr/vivre-ici/annuaire-associatif/action-sociale-alimentation-et-insertion/les-amis-demmaus/) distingue les créneaux suivants:
+
+- Vente: mercredi et samedi, de 14 h à 17 h 30.
+- Dons: en semaine de 8 h 30 à 11 h 45; également les lundi, mardi et jeudi de 14 h à 17 h et le vendredi de 14 h à 16 h.
+- Collecte à domicile: sur rendez-vous, avec un délai indicatif d’un mois.
+
+Pour vérifier les horaires pendant les fêtes ou préparer un don encombrant, contactez le comité au 02 32 42 53 07.
+
+## Comment acheter un meuble sans mauvaise surprise ?
+
+Pour une commode ou une bibliothèque, notez les dimensions disponibles dans la pièce, mais aussi celles des portes, de l’escalier et du coffre de la voiture. Un meuble bon marché qui ne passe pas dans la cage d’escalier devient vite un achat coûteux.
+
+Sur place, privilégiez quelques vérifications adaptées à l’objet:
+
+- Pour une commode: stabilité, coulissement des tiroirs, état des fixations et possibilité de l’ancrer au mur, notamment dans une chambre d’enfant.
+- Pour une table ou des chaises: solidité des assemblages et absence de jeu important.
+- Pour un appareil électrique: demandez s’il a été testé, quelles sont les conditions de garantie ou de retour et vérifiez la présence de ses accessoires indispensables.
+- Pour un meuble rembourré: inspectez les coutures et les recoins à la recherche de traces d’humidité ou de parasites.
+
+Pour les équipements de sécurité des jeunes enfants, notamment les sièges auto, évitez les produits dont l’historique, la conformité ou l’intégrité ne peuvent pas être établis.
+
+Comparez le coût total avec celui d’un équipement neuf équivalent, en tenant compte du transport et des éventuelles réparations. Aucun tarif fixe ni stock permanent ne peut être garanti pour ces boutiques.
+
+## Faire livrer un achat ou donner un meuble encombrant
+
+Vous n’avez pas forcément besoin de louer un utilitaire. L’Abri indique dans sa [présentation du service](https://abri-association-eure.org/actions/ressourcerie/) qu’une livraison payante peut être organisée pour les achats lourds ou volumineux, selon les moyens disponibles. Demandez le montant, le délai et les conditions d’accès à votre logement avant de payer le meuble.
+
+L’association organise aussi des enlèvements à domicile du mardi au vendredi, en fonction de ses tournées. Pour préparer une demande, indiquez la nature des objets, leur état, leurs dimensions, l’étage et la présence éventuelle d’un ascenseur. Des photos peuvent faciliter l’évaluation si l’association vous les demande.
+
+Un don n’est pas automatiquement accepté: renseignez-vous avant de démonter un meuble ou de déposer un appareil en panne. Si un objet n’est plus réutilisable, orientez-vous vers la filière de collecte adaptée plutôt que de le laisser devant une boutique.
+
+En cas de déménagement, prenez contact avec les associations plusieurs semaines avant la remise des clés. Le délai annoncé à Pont-Audemer, notamment, rend risquée une demande de ramassage de dernière minute.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,4 +174,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
