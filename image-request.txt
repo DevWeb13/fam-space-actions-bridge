@@ -575,3 +575,4 @@ automation/image-20261211-0048-garbure-24db25|77472c5de347027ac379a15adaeea4c5e7
 automation/image-20261211-0048-garbure-24db25|642d1dac613eacd219208bcc513eb2c8f31520e9
 automation/image-20261211-0351-tarbes-b52774ba|b52774ba526b1594a2b03b58cc1f3f84e5099cd0
 automation/image-20261211-0351-tarbes-b52774ba|a24e02a43de9d746dbbd58e317c8c0bef57b970b
+automation/image-20261211-1504-yiyi-alsace-tibwa-nievre-6c8f21|0ff4fc8d08b7f802d5f1341cdac02eb575d6138e
