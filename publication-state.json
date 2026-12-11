@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261211-1705-festival-travelling-2027-a-rennes-decouvrir-le-cinema-en-famille-du-16",
+  "lastProcessedCommit": "93da27c8744e91c64c97fc40a21dd4c2772ce545"
 }
