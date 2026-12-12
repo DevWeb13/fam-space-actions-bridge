@@ -579,3 +579,4 @@ automation/image-20261211-1504-yiyi-alsace-tibwa-nievre-6c8f21|0ff4fc8d08b7f802d
 automation/image-20261211-1504-yiyi-alsace-tibwa-nievre-6c8f21|ba93a3ebb49caed166819a2508fc682a15655aed
 automation/image-20261211-1945-meubles-eure-meridienne-68d6e67|48a67ba4783d50577c70796667a406bfffcf7aec
 automation/image-20261211-1945-meubles-eure-meridienne-68d6e67|e85fb7b1786527f01b7f8aac4f76b6fa4e0f2b6d
+automation/image-20261212-0819-savoie-deuxsevres-travelling-dragon-ea3ab3|376c767b4730538710180171cdf3dc6f8fe246bf
