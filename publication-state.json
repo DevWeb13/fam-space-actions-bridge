@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261212-1000-festival-plein-sens-a-charleville-mezieres-quels-spectacles-decouvrir-",
+  "lastProcessedCommit": "57ce162aeb20c919d986eea2ab5a1eab9c1332df"
 }
