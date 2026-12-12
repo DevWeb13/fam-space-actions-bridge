@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,78 +14,120 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Ardennes
 - Région: Grand Est
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Festival Plein sens à Charleville-Mézières : quels spectacles découvrir en famille en février 2027 ? Septième édition du 9 au 14 février 2027, consacrée à la métamorphose, avec spectacles et activités participatives au théâtre municipal et chez ses partenaires. Angle : préparer une sortie culturelle adaptée à l'âge des enfants et au budget familial. Aucun doublon avec les cinq articles récents fournis.
-
-## Besoin du lecteur
-Comprendre le festival, choisir des spectacles selon l'âge et la durée, distinguer séances scolaires et familiales, calculer le budget et préparer réservation et déplacement. Identifier les activités gratuites sans présumer leurs horaires ni leurs modalités.
-
-## Valeur éditoriale
-La ville annonce des spectacles à 6 euros et un pass tribu à 5 euros par place dès trois billets pour le même spectacle, ainsi que des activités gratuites. Comparer les propositions PYYKKI et Mooooooooonstres, dont les âges, horaires et durées doivent être confirmés auprès des organisateurs. Le programme détaillé reste à venir : distinguer strictement les informations confirmées des annonces provisoires. Préférer ce rendez-vous explicitement familial et proche dans le calendrier au Cabaret Vert d'août et au festival mondial des marionnettes de septembre, dont les programmes restent incomplets.
-
-## Affiliation
-Aucun billet pour ces trois festivals identifié dans les résultats publics des recherches ciblant GetYourGuide, Tiqets, Klook, KKday et WeGoTrip. Recherche non exhaustive des catalogues privés. Pour les familles venant de loin, Booking.com référence l'Hôtel De Paris à Charleville-Mézières, près de la gare, avec chambres familiales : https://www.booking.com/hotel/fr/h-otel-de-paris.fr.html . Offre d'hébergement pertinente pour les trois candidats, sans disponibilité ni prix confirmés aux dates des festivals. Ne pas ajouter de transport ou de prestation sans besoin établi. Conserver la billetterie officielle utile faute d'équivalent partenaire identifié.
-
-## Sources de départ
-- Ville de Charleville-Mézières, annonce officielle, dates, thème et tarifs : https://www.charleville-mezieres.fr/calendrier/evenement/festival-plein-sens
-- Agenda secondaire pour repérer les séances à confirmer auprès du théâtre et de la MCL : https://aurefrain.fr/ardennes/agenda?cat=famille%2Catelier
-- Piste secondaire Mooooooooonstres : https://aurefrain.fr/evenement/festival-plein-sens-mooooooooonstres-charleville-mezieres
-- Candidats comparés, sources des organisateurs : https://cabaretvert.com/ et https://marionnette.com/festivals-et-rdv/fmtm/fmtm-2027/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "Festival Plein sens à Charleville-Mézières: quels spectacles voir en famille en février 2027 ?"
+subtitle: "Marionnettes, cirque et théâtre d’objets dès 3 ans"
+summary: "Du 9 au 14 février 2027, le festival Plein sens propose des sorties culturelles en famille à Charleville-Mézières, avec des spectacles à 6 €."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "festival Plein sens 2027"
+  - "spectacles enfants Charleville-Mézières"
+  - "sortie famille Ardennes"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Charleville-Mézières"
+  department: "Ardennes"
+  region: "Grand Est"
+eventEndsAt: "2027-02-14"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ville de Charleville-Mézières: festival Plein sens"
+    url: "https://www.charleville-mezieres.fr/calendrier/evenement/festival-plein-sens"
+  - title: "Théâtre de Charleville-Mézières: programmation Plein sens"
+    url: "https://tcm.charleville-mezieres.fr/spectacles/plein-sens/"
+  - title: "Théâtre de Charleville-Mézières: Mooooooooonstres"
+    url: "https://tcm.charleville-mezieres.fr/spectacle/mooooooooonstres/"
+  - title: "Théâtre de Charleville-Mézières: PYYKKI Lost in Laundryland"
+    url: "https://tcm.charleville-mezieres.fr/spectacle/pyykki-lost-in-laundryland/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Du mardi 9 au dimanche 14 février 2027, Charleville-Mézières accueille la septième édition de Plein sens, un festival culturel pensé pour les enfants et leurs parents. Cette année, la métamorphose sert de fil conducteur aux spectacles et aux activités organisés au théâtre municipal et dans les lieux partenaires. Une occasion de découvrir la scène autrement, notamment avec des enfants encore trop jeunes pour suivre une longue pièce de théâtre.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Deux spectacles à découvrir le samedi 13 février
+
+### Mooooooooonstres: dès 3 ans
+
+Que deviennent les objets d'une chambre lorsque la lumière s'éteint ? Laurent Fraunié explore les peurs du coucher en donnant vie à des créatures inattendues. Ce spectacle sans dialogue du Collectif Label Brut aborde l'imaginaire nocturne avec humour. Sa durée relativement courte en fait une proposition intéressante pour une première sortie au théâtre, à condition que l'enfant soit à l'aise avec le thème des monstres.
+
+- Séances familiales à 11 h et 14 h.
+- Durée: 35 minutes.
+- Lieu: MCL Ma Bohème, 21 rue d'Aubilly.
+
+La [fiche officielle de Mooooooooonstres](https://tcm.charleville-mezieres.fr/spectacle/mooooooooonstres/) donne accès à la réservation.
+
+### PYYKKI Lost in Laundryland: dès 4 ans
+
+Deux personnages cherchent à comprendre pourquoi les chaussettes disparaissent au lavage. La compagnie finlandaise Portmanteau transforme cette énigme domestique en spectacle visuel où se rencontrent acrobaties, danse, marionnettes et illusions. Une proposition particulièrement adaptée aux enfants qui aiment les surprises visuelles.
+
+- Séance familiale à 15 h 30.
+- Durée: 55 minutes.
+- Lieu: théâtre municipal, place du Théâtre.
+
+Un goûter est prévu après la représentation, selon la [fiche officielle de PYYKKI](https://tcm.charleville-mezieres.fr/spectacle/pyykki-lost-in-laundryland/), qui permet également de réserver.
+
+Les deux spectacles proposent aussi des séances scolaires le vendredi 12 février. Pour une sortie avec des enfants de 4 ans ou plus, il est possible d'envisager les deux représentations du samedi en choisissant Mooooooooonstres à 11 h, ce qui laisse une vraie pause entre les spectacles.
+
+## Des activités pour prolonger la sortie
+
+Le [programme du théâtre consacré au festival](https://tcm.charleville-mezieres.fr/spectacles/plein-sens/) annonce notamment un atelier autour du vélo et l'exposition Animorama le samedi 13 février à partir de 10 h. Le dimanche 14 février, l'atelier Kinêtikos est annoncé à 10 h 30 et la projection Dimanche Bizarroïde à 15 h.
+
+La séance de Chut... la forêt du mercredi 10 février est déjà indiquée complète au 12 décembre 2026. Le programme détaillé du festival reste annoncé à venir: consultez les fiches des activités avant de vous déplacer, notamment pour connaître les âges conseillés et les éventuelles inscriptions.
+
+## Quel budget prévoir et comment réserver ?
+
+La [ville de Charleville-Mézières](https://www.charleville-mezieres.fr/calendrier/evenement/festival-plein-sens) annonce un tarif de 6 € par spectacle et la gratuité des autres activités. Le pass tribu ramène le prix à 5 € par billet à partir de trois places achetées pour une même représentation. Une famille de quatre personnes peut ainsi prévoir 20 € pour un spectacle ou 40 € pour les deux propositions du samedi avec ce tarif.
+
+Les réservations des spectacles se font depuis leurs fiches sur le site du théâtre. Pour vérifier les disponibilités, les modalités du pass tribu ou les conditions d'accueil propres à votre enfant, contactez la billetterie au 03 24 32 44 50 ou à billetterie.theatre@mairie-charlevillemezieres.fr. Les places disponibles et les modalités d'inscription aux activités gratuites restent à vérifier avant la sortie.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,4 +156,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
