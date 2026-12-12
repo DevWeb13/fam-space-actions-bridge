@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,383 +8,1116 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-## Candidat validé de la phase précédente
-
----
-title: "Château de Sully-sur-Loire en famille: visites et activités pour les enfants"
-subtitle: Jeux de piste, tarifs et conseils pour découvrir la forteresse du Loiret
-summary: Découvrez les salles du château de Sully-sur-Loire avec les enfants, ses livrets-jeux et les informations pratiques pour organiser une visite en famille.
-slug: chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants
-status: published
-publishedAt: 2026-11-19T11:58:16+01:00
-updatedAt: null
-category: sorties
-readingTime: 4
-location:
-  city: Sully-sur-Loire
-  department: Loiret
-  region: Centre-Val de Loire
-topic:
-  key: sorties|sully-sur-loire|chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants|2026
-  keywords:
-    - château de Sully-sur-Loire en famille
-    - visite château Sully enfants
-    - sortie famille Loiret
-image:
-  src: /images/articles/2026/11/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants.webp
-  alt: Vue extérieure du château de Sully-sur-Loire, avec ses tours et ses douves
-sources:
-  - title: "Château de Sully-sur-Loire: visites et tarifs"
-    url: https://www.chateausully.fr/preparer-sa-visite/visites-et-tarifs
-  - title: "Château de Sully-sur-Loire: visites ludiques"
-    url: https://www.chateausully.fr/preparer-sa-visite/visites-ludiques
-  - title: "Château de Sully-sur-Loire: horaires d'ouverture"
-    url: https://www.chateausully.fr/preparer-sa-visite/horaires-douverture-du-chateau
-  - title: "Château de Sully-sur-Loire: accès et stationnement"
-    url: https://www.chateausully.fr/preparer-sa-visite/acces
-  - title: "Château de Sully-sur-Loire: Noël au Pays du Château"
-    url: https://www.chateausully.fr/fiche-evenement/noel-au-pays-du-chateau-de-sully-sur-loire-0
-  - title: "Château de Sully-sur-Loire: Noël à travers les âges"
-    url: https://www.chateausully.fr/fiche-evenement/parcours-enigmes-livret-jeux-enfant-noel-travers-les-ages
-  - title: "Hôtel Henri IV: chambre familiale"
-    url: https://www.hotelhenriiv.com/chambre-familiale.html
-affiliate:
-  enabled: true
-  type: travel
-  destination: Sully-sur-Loire
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/sorties/(2026)/(11)/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants/index.md
-  targetSha: b2c181f908cd9f9ec5d1c15641ca508186452c65
-  targetUrl: /articles/sorties/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants/
-  decision: Choisir une visite du château adaptée à l'âge des enfants pendant les vacances de Noël 2026, connaître les activités incluses dans le billet et éviter un déplacement pendant une fermeture.
-  affiliationPotential: Conserver si utile l'option d'hébergement Booking.com déjà présente pour un séjour; aucune billetterie partenaire précise vérifiée pour le château, ne pas inventer d'offre.
-  gsc:
-    retrievedAt: 2026-12-12T07:29:17.554Z
-    dataThrough: 2026-12-09
-    signal: needs_query_check
-    basis: "Visibilité récente : 25 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie."
-    peakStart: 2026-12-04
-    peakEnd: 2026-12-06
-    recentStart: 2026-12-07
-    recentEnd: 2026-12-09
-    peakImpressions: 25
-    recentImpressions: 6
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - château de Sully-sur-Loire en famille
-      - visite château Sully enfants
-      - sortie famille Loiret
-reviewAt: 2027-01-01
----
-
-<!-- article-image-credit -->
-*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Sully-sur-Loire_114.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Avec ses tours, ses douves et son grand donjon, le château de Sully-sur-Loire, dans le Loiret, ressemble à une forteresse sortie d'un livre d'aventures. À l'intérieur, les familles découvrent des salles historiques, une chambre royale et une charpente spectaculaire. Des livrets et des jeux d'observation aident les enfants à participer à la visite.
-
-## Explorer le château à son rythme
-
-<!-- article-image-body:01 -->
-
-![Chambre du roi à l’intérieur du château de Sully-sur-Loire](/images/articles/2026/11/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants-body-01.webp)
-
-*Photo: [Wouter Hagens](https://commons.wikimedia.org/wiki/File:Chateau_de_Sully_sur_Loire_F.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Le parcours traverse **19 salles**, du donjon aux pièces du petit château. On y croise l'histoire de Jeanne d'Arc, des rois de France et des anciens habitants.
-
-La **visite libre dure environ 1 h 15**. Un plan, un film d'introduction de 12 minutes et des panneaux explicatifs permettent de découvrir les lieux à son rythme. C'est une formule pratique avec de jeunes enfants.
-
-La **visite guidée dure 1 h 30**. Elle s'adresse plutôt aux enfants qui aiment écouter des histoires et suivre un groupe. Les guides adaptent leur discours aux familles; les places sont limitées à 20 personnes, et la réservation est conseillée.
-
-Les durées et modalités sont précisées dans les [informations officielles sur les visites](https://www.chateausully.fr/preparer-sa-visite/visites-et-tarifs).
-
-## Des jeux pour chaque âge
-
-<!-- article-image-body:02 -->
-
-![Salle d’honneur et tapisserie de la Danse des satyres au château de Sully-sur-Loire](/images/articles/2026/11/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants-body-02.webp)
-
-*Photo: [Fab5669](https://commons.wikimedia.org/wiki/File:Sully-sur-Loire_-_ch%C3%A2teau,_int%C3%A9rieur_13.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Plusieurs activités accompagnent la découverte:
-
-- **De 2 à 5 ans:** le sac sensoriel « Chatôcartes », prêté à l'accueil, propose de petits défis.
-- **De 4 à 6 ans:** des livrets de coloriage sont disponibles.
-- **De 7 à 12 ans:** des livrets-jeux en français invitent à résoudre des énigmes.
-- **En famille:** le parcours GéoMotifs sur l'application Baludik fait rechercher 15 détails décoratifs. Un smartphone peut être prêté contre une pièce d'identité.
-
-Un parcours en bande dessinée présente aussi des anecdotes historiques. Pendant certaines vacances scolaires, des ateliers créatifs sont proposés sur réservation, selon la programmation.
-
-Le château organise également un [escape game](https://www.chateausully.fr/preparer-sa-visite/visites-ludiques), distinct de la visite classique: il coûte 25 € par personne, accueille de 4 à 8 joueurs et nécessite une réservation. Les 10-16 ans doivent être accompagnés d'un adulte.
-
-## Noël 2026: deux activités incluses dans l'entrée
-
-Du **5 au 31 décembre 2026**, les salles historiques accueillent des sapins et des jouets anciens dans le cadre de [Noël au Pays du Château](https://www.chateausully.fr/fiche-evenement/noel-au-pays-du-chateau-de-sully-sur-loire-0). Les décors sont accessibles à tous les âges avec le billet habituel.
-
-Du **19 au 31 décembre**, les enfants de 7 à 12 ans peuvent aussi résoudre les énigmes du parcours [Noël à travers les âges](https://www.chateausully.fr/fiche-evenement/parcours-enigmes-livret-jeux-enfant-noel-travers-les-ages). Demandez le livret gratuit à la billetterie en arrivant: aucun supplément n'est nécessaire. Ces deux animations suivent les horaires d'ouverture du château.
-
-## Escaliers, poussettes et accessibilité
-
-**Le circuit complet compte 235 marches**, montées et descentes comprises. Pour éviter une grande partie des escaliers, demandez à l'accueil le « parcours bas »: il permet de voir les autres salles sans monter jusqu'à la charpente et économise environ 120 marches. Des assises sont présentes dans les pièces.
-
-Les poussettes doivent être laissées dans l'espace prévu après la billetterie. Un porte-bébé peut être prêté sur demande. Pour toute difficulté de mobilité, contactez le château avant la visite afin de vérifier le parcours possible. Les mineurs doivent être accompagnés d'un adulte.
-
-## Horaires et tarifs en 2026
-
-En **novembre et décembre**, le château ouvre du mardi au vendredi de 13 h 30 à 17 h 30, et le week-end de 10 h à 12 h puis de 13 h 30 à 17 h 30. Il ferme généralement le lundi, sauf les lundis fériés. La visite guidée est programmée à 15 h; la billetterie ferme 30 minutes avant le site.
-
-Le château est fermé le **25 décembre 2026** et **tout janvier 2027**. Vérifiez les [horaires officiels](https://www.chateausully.fr/preparer-sa-visite/horaires-douverture-du-chateau) avant de partir.
-
-Pour 2026, la visite libre coûte **10 € par adulte** et **6 € au tarif réduit**. La visite guidée coûte respectivement **12 € et 8 €**. L'entrée est gratuite pour les moins de 6 ans. Le tarif réduit concerne notamment les 6-17 ans, les étudiants jusqu'à 25 ans, les demandeurs d'emploi et les bénéficiaires de certains minima sociaux, sur justificatif.
-
-Le **forfait famille**, pour deux adultes et deux enfants payants, coûte **28 € en visite libre** au lieu de 32 € séparément, ou **34 € en visite guidée** au lieu de 40 €. Avec des enfants de moins de 6 ans, les billets adultes seuls peuvent être plus avantageux.
-
-Les tarifs futurs ne sont pas encore confirmés. Pour réserver une visite ou un atelier, consultez la [billetterie du château](https://www.chateausully.fr/preparer-sa-visite/billetterie-en-ligne) ou contactez l'accueil au **02 38 36 36 86**.
-
-## Accès et balade au bord de la Loire
-
-Le château se situe **chemin de la Salle verte, 45600 Sully-sur-Loire**, à environ 45 minutes en voiture d'Orléans. Le parking P1, près du parc, est gratuit. Un autre stationnement gratuit existe à Saint-Père-sur-Loire, avec accès à pied par la passerelle.
-
-La Loire à Vélo passe à proximité et des arceaux sont disponibles. Des liaisons en car existent depuis Orléans et Gien; vérifiez les horaires auprès du réseau de transport ou de l'office de tourisme. Retrouvez les indications sur la page [accès au château](https://www.chateausully.fr/preparer-sa-visite/acces).
-
-Après la visite, une promenade autour du château et sur les bords de Loire peut prolonger la sortie, si la météo le permet.
-
-## Rester une nuit à Sully-sur-Loire
-
-Pour profiter du château puis explorer les bords de Loire le lendemain, l'[hôtel Henri IV sur Booking.com](https://www.booking.com/hotel/fr/henri-iv-sully-sur-loire.fr.html), au 1 rue Porte de Sologne, propose une chambre familiale pour quatre personnes avec un lit double et un lit superposé. Elle est accessible uniquement par escalier. Un lit bébé peut être demandé et un parking public gratuit se trouve à proximité. Vérifiez la disponibilité, les couchages adaptés à l'âge des enfants, les horaires d'arrivée et les conditions du tarif choisi avant de réserver.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/sorties/(2026)/(11)/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants/index.md
-
----
-title: "Château de Sully-sur-Loire en famille: visites et activités pour les enfants"
-subtitle: Jeux de piste, tarifs et conseils pour découvrir la forteresse du Loiret
-summary: Découvrez les salles du château de Sully-sur-Loire avec les enfants, ses livrets-jeux et les informations pratiques pour organiser une visite en famille.
-slug: chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants
-status: published
-publishedAt: 2026-11-19T11:58:16+01:00
-updatedAt: null
-category: sorties
-readingTime: 4
-location:
-  city: Sully-sur-Loire
-  department: Loiret
-  region: Centre-Val de Loire
-topic:
-  key: sorties|sully-sur-loire|chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants|2026
-  keywords:
-    - château de Sully-sur-Loire en famille
-    - visite château Sully enfants
-    - sortie famille Loiret
-image:
-  src: "/images/articles/2026/11/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants.webp"
-  alt: "Vue extérieure du château de Sully-sur-Loire, avec ses tours et ses douves"
-sources:
-  - title: "Château de Sully-sur-Loire: visites et tarifs"
-    url: https://www.chateausully.fr/preparer-sa-visite/visites-et-tarifs
-  - title: "Château de Sully-sur-Loire: visites ludiques"
-    url: https://www.chateausully.fr/preparer-sa-visite/visites-ludiques
-  - title: "Château de Sully-sur-Loire: horaires d'ouverture"
-    url: https://www.chateausully.fr/preparer-sa-visite/horaires-douverture-du-chateau
-  - title: "Château de Sully-sur-Loire: accès et stationnement"
-    url: https://www.chateausully.fr/preparer-sa-visite/acces
-affiliate:
-  enabled: true
-  type: travel
-  destination: Sully-sur-Loire
----
-<!-- article-image-credit -->
-*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Sully-sur-Loire_114.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Avec ses tours, ses douves et son grand donjon, le château de Sully-sur-Loire, dans le Loiret, ressemble à une forteresse sortie d'un livre d'aventures. À l'intérieur, les familles découvrent des salles historiques, une chambre royale et une charpente spectaculaire. Des livrets et des jeux d'observation aident les enfants à participer à la visite.
-
-## Explorer le château à son rythme
-
-<!-- article-image-body:01 -->
-
-![Chambre du roi à l’intérieur du château de Sully-sur-Loire](/images/articles/2026/11/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants-body-01.webp)
-
-*Photo: [Wouter Hagens](https://commons.wikimedia.org/wiki/File:Chateau_de_Sully_sur_Loire_F.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Le parcours traverse **19 salles**, du donjon aux pièces du petit château. On y croise l'histoire de Jeanne d'Arc, des rois de France et des anciens habitants.
-
-La **visite libre dure environ 1 h 15**. Un plan, un film d'introduction de 12 minutes et des panneaux explicatifs permettent de découvrir les lieux à son rythme. C'est une formule pratique avec de jeunes enfants.
-
-La **visite guidée dure 1 h 30**. Elle s'adresse plutôt aux enfants qui aiment écouter des histoires et suivre un groupe. Les guides adaptent leur discours aux familles; les places sont limitées à 20 personnes, et la réservation est conseillée.
-
-Les durées et modalités sont précisées dans les [informations officielles sur les visites](https://www.chateausully.fr/preparer-sa-visite/visites-et-tarifs).
-
-## Des jeux pour chaque âge
-
-<!-- article-image-body:02 -->
-
-![Salle d’honneur et tapisserie de la Danse des satyres au château de Sully-sur-Loire](/images/articles/2026/11/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants-body-02.webp)
-
-*Photo: [Fab5669](https://commons.wikimedia.org/wiki/File:Sully-sur-Loire_-_ch%C3%A2teau,_int%C3%A9rieur_13.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Plusieurs activités accompagnent la découverte:
-
-- **De 2 à 5 ans:** le sac sensoriel « Chatôcartes », prêté à l'accueil, propose de petits défis.
-- **De 4 à 6 ans:** des livrets de coloriage sont disponibles.
-- **De 7 à 12 ans:** des livrets-jeux en français invitent à résoudre des énigmes.
-- **En famille:** le parcours GéoMotifs sur l'application Baludik fait rechercher 15 détails décoratifs. Un smartphone peut être prêté contre une pièce d'identité.
-
-Un parcours en bande dessinée présente aussi des anecdotes historiques. Pendant certaines vacances scolaires, des ateliers créatifs sont proposés sur réservation, selon la programmation.
-
-Le château organise également un [escape game](https://www.chateausully.fr/preparer-sa-visite/visites-ludiques), distinct de la visite classique: il coûte 25 € par personne, accueille de 4 à 8 joueurs et nécessite une réservation. Les 10-16 ans doivent être accompagnés d'un adulte.
-
-## Escaliers, poussettes et accessibilité
-
-**Le circuit complet compte 235 marches**, montées et descentes comprises. Pour éviter une grande partie des escaliers, demandez à l'accueil le « parcours bas »: il permet de voir les autres salles sans monter jusqu'à la charpente et économise environ 120 marches. Des assises sont présentes dans les pièces.
-
-Les poussettes doivent être laissées dans l'espace prévu après la billetterie. Un porte-bébé peut être prêté sur demande. Pour toute difficulté de mobilité, contactez le château avant la visite afin de vérifier le parcours possible. Les mineurs doivent être accompagnés d'un adulte.
-
-## Horaires et tarifs en 2026
-
-En **novembre et décembre**, le château ouvre du mardi au vendredi de 13 h 30 à 17 h 30, et le week-end de 10 h à 12 h puis de 13 h 30 à 17 h 30. Il ferme généralement le lundi, sauf les lundis fériés. La visite guidée est programmée à 15 h; la billetterie ferme 30 minutes avant le site.
-
-Le château est fermé le **25 décembre 2026** et **tout janvier 2027**. Vérifiez les [horaires officiels](https://www.chateausully.fr/preparer-sa-visite/horaires-douverture-du-chateau) avant de partir.
-
-Pour 2026, la visite libre coûte **10 € par adulte** et **6 € au tarif réduit**. La visite guidée coûte respectivement **12 € et 8 €**. L'entrée est gratuite pour les moins de 6 ans. Le tarif réduit concerne notamment les 6-17 ans, les étudiants jusqu'à 25 ans, les demandeurs d'emploi et les bénéficiaires de certains minima sociaux, sur justificatif.
-
-Le **forfait famille**, pour deux adultes et deux enfants payants, coûte **28 € en visite libre** au lieu de 32 € séparément, ou **34 € en visite guidée** au lieu de 40 €. Avec des enfants de moins de 6 ans, les billets adultes seuls peuvent être plus avantageux.
-
-Les tarifs futurs ne sont pas encore confirmés. Pour réserver une visite ou un atelier, consultez la [billetterie du château](https://www.chateausully.fr/preparer-sa-visite/billetterie-en-ligne) ou contactez l'accueil au **02 38 36 36 86**.
-
-## Accès et balade au bord de la Loire
-
-Le château se situe **chemin de la Salle verte, 45600 Sully-sur-Loire**, à environ 45 minutes en voiture d'Orléans. Le parking P1, près du parc, est gratuit. Un autre stationnement gratuit existe à Saint-Père-sur-Loire, avec accès à pied par la passerelle.
-
-La Loire à Vélo passe à proximité et des arceaux sont disponibles. Des liaisons en car existent depuis Orléans et Gien; vérifiez les horaires auprès du réseau de transport ou de l'office de tourisme. Retrouvez les indications sur la page [accès au château](https://www.chateausully.fr/preparer-sa-visite/acces).
-
-Après la visite, une promenade autour du château et sur les bords de Loire peut prolonger la sortie, si la météo le permet.
-
-## Rester une nuit à Sully-sur-Loire
-
-Pour profiter du château puis explorer les bords de Loire le lendemain, vous pouvez consulter les [hébergements à Sully-sur-Loire sur Booking.com](https://www.booking.com/accommodation/city/fr/sully-sur-loire.fr.html). Hôtels et appartements permettent d'envisager une étape en famille; vérifiez la capacité d'accueil et les disponibilités pour vos dates.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/ | Parc floral d’Orléans gratuit en hiver: horaires et sortie avec les enfants | bons-plans | Orléans, Loiret, Centre-Val de Loire
-- /articles/maison/maison-de-vacances-dans-le-loiret-en-famille-les-criteres-a-verifier-avant-de-reserver/ | Maison de vacances dans le Loiret en famille: les critères à vérifier avant de réserver | maison | Orléans, Loiret, Centre-Val de Loire
-- /articles/activites/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/ | Aquarium de Touraine en famille: que voir avec les enfants ? | activites | Lussault-sur-Loire, Indre-et-Loire, Centre-Val de Loire
-- /articles/sorties/chasse-motifs-loire-orleans-famille-2026/ | Chasse aux motifs de Loire à Orléans: une balade gratuite pour les 6 à 12 ans | sorties | Orléans, Loiret, Centre-Val de Loire
-- /articles/parentalite/chateau-de-chamerolles-en-famille-visite-libre-ou-guidee-en-2026/ | Château de Chamerolles en famille: visite libre ou guidée en 2026 ? | parentalite | Chilleurs-aux-Bois, Loiret, Centre-Val de Loire
-- /articles/voyages/refuge-de-l-arche-en-famille-decouvrir-les-animaux-recueillis-et-preparer-sa-visite/ | Refuge de l’Arche en famille: découvrir les animaux recueillis et préparer sa visite | voyages | Château-Gontier-sur-Mayenne, Mayenne, Pays de la Loire
-- /articles/sorties/chateau-de-boutheon-avec-des-enfants-chateau-parc-ou-billet-couple/ | Château de Bouthéon avec des enfants: château, parc ou billet couplé? | sorties | Andrézieux-Bouthéon, Loire, Auvergne-Rhône-Alpes
-- /articles/activites/mobe-d-orleans-en-famille-fossiles-jeux-et-biodiversite/ | MOBE d’Orléans en famille: fossiles, jeux et biodiversité | activites | Orléans, Loiret, Centre-Val de Loire
-- /articles/sorties/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants/ | Château de Sully-sur-Loire en famille: visites et activités pour les enfants | sorties | Sully-sur-Loire, Loiret, Centre-Val de Loire
-- /articles/maison/dechets-alimentaires-a-orleans-metropole-s-organiser-avec-ou-sans-jardin/ | Déchets alimentaires à Orléans Métropole: s’organiser avec ou sans jardin | maison | Loiret, Centre-Val de Loire
-- /articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/ | Marché de Noël d’Orléans 2026 en famille: horaires, lieux et manèges | evenements | Orléans, Loiret, Centre-Val de Loire
-- /articles/cuisine/cueillir-pommes-et-poires-a-mezieres-lez-clery-ce-qu-il-faut-verifier-avant-de-partir/ | Cueillir pommes et poires à Mézières-lez-Cléry: ce qu'il faut vérifier avant de partir | cuisine | Mézières-lez-Cléry, Loiret, Centre-Val de Loire
-- /articles/maison/composteur-gratuit-a-orleans-metropole-comment-en-profiter-en-2026/ | Composteur gratuit à Orléans Métropole: comment en profiter en 2026 | maison | Orléans, Loiret, Centre-Val de Loire
-- /articles/sorties/dragon-de-calais-en-famille-embarquer-ou-l-observer-depuis-la-plage/ | Dragon de Calais en famille: embarquer ou l’observer depuis la plage | sorties | Calais, Pas-de-Calais, Hauts-de-France
-- /articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/ | À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents | sorties | San-Nicolao, Haute-Corse, Corse
-- /articles/sorties/musee-zoologique-de-strasbourg-en-famille-a-la-decouverte-du-monde-animal/ | Musée zoologique de Strasbourg en famille: à la découverte du monde animal | sorties | Strasbourg, Bas-Rhin, Grand Est
-- /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
-- /articles/sorties/planet-exotica-a-royan-en-famille-reptiles-dinosaures-et-jardins/ | Planet Exotica à Royan en famille: reptiles, dinosaures et jardins | sorties | Royan, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/sorties/musee-de-l-illusion-de-bordeaux-en-famille-experiences-et-conseils-de-visite/ | Musée de l'Illusion de Bordeaux en famille: expériences et conseils de visite | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/sorties/sea-life-val-d-europe-en-famille-que-voir-et-comment-preparer-la-visite/ | SEA LIFE Val d’Europe en famille: que voir et comment préparer la visite | sorties | Serris, Seine-et-Marne, Île-de-France
-- /articles/sorties/a-bastia-decouvrir-les-seismes-en-famille-a-la-casa-di-e-scenze/ | À Bastia, découvrir les séismes en famille à la Casa di e Scenze | sorties | Bastia, Haute-Corse, Corse
-- /articles/sorties/pressoria-en-famille-a-ay-champagne-de-la-vigne-aux-bulles/ | Pressoria en famille à Aÿ-Champagne: de la vigne aux bulles | sorties | Aÿ-Champagne, Marne, Grand Est
-
-### Historique Radar lié
-
-- refresh | /articles/activites/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/ | 2026-11-23T10:30:48.998Z
-- opportunity | /articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/ | 2026-10-25T07:29:47.050Z
-- refresh | /articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/ | 2026-11-08T07:28:43.032Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T07:29:17.554Z",
+  "dataThrough": "2026-12-09",
+  "from": "2026-11-12",
+  "refresh": [
+    {
+      "url": "/articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/",
+      "title": "Ficelle picarde: la recette familiale des crêpes gratinées d'Amiens",
+      "category": "cuisine",
+      "publishedAt": "2026-11-23T02:02:17+01:00",
+      "location": {
+        "city": "Amiens",
+        "department": "Somme",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 19,
+      "rapidDrop": true,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 91,
+      "recentImpressions": 11,
+      "score": 240,
+      "signal": "coverage_loss",
+      "basis": "Visibilité récente : 91 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.123), sans recul de classement comparable établi.",
+      "commonQueries": 1,
+      "positionDelta": 0.702,
+      "impressionRatio": 0.123,
+      "focusQueries": [
+        "ficelle picarde amiens",
+        "ficelle picarde",
+        "crepe ficelle picarde",
+        "ficelle picarde en plat principal",
+        "meilleure ficelle picarde amiens"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/",
+      "title": "Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille",
+      "category": "cuisine",
+      "publishedAt": "2026-11-23T13:58:41+01:00",
+      "location": {
+        "city": "Aigues-Mortes",
+        "department": "Gard",
+        "region": "Occitanie"
+      },
+      "ageDays": 19,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 84,
+      "recentImpressions": 19,
+      "score": 195,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 84 impressions sur trois jours, puis 19 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.1,
+      "focusQueries": [
+        "recette fougasse d'aigues mortes",
+        "fougasse d'aigues mortes recette",
+        "recette fougasse d'aigues-mortes",
+        "fougasse aigues mortes",
+        "recettes fougasse d'aigues mortes"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/",
+      "title": "Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ?",
+      "category": "parentalite",
+      "publishedAt": "2026-12-01T17:04:16+01:00",
+      "location": {
+        "city": "",
+        "department": "Vaucluse",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 11,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 25,
+      "recentImpressions": 1,
+      "score": 72,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "laep cavaillon",
+        "laep vaucluse",
+        "laep autour de moi",
+        "lieu accueil parent enfant"
+      ]
+    },
+    {
+      "url": "/articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/",
+      "title": "Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux",
+      "category": "activites",
+      "publishedAt": "2026-11-15T00:25:33+01:00",
+      "location": {
+        "city": "Nice",
+        "department": "Alpes-Maritimes",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 27,
+      "rapidDrop": true,
+      "peakStart": "2026-11-16",
+      "peakEnd": "2026-11-18",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 22,
+      "recentImpressions": 0,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "avis sur parc phœnix",
+        "nice phoenix",
+        "oui",
+        "parc phenix nice",
+        "parc pheonix"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/",
+      "title": "Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger",
+      "category": "parentalite",
+      "publishedAt": "2026-11-23T10:04:54+01:00",
+      "location": {
+        "city": "Bergerac",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 19,
+      "rapidDrop": true,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 25,
+      "recentImpressions": 3,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.333,
+      "focusQueries": [
+        "en famille à bergerac",
+        "centre social jean moulin bergerac",
+        "creche bergerac",
+        "bergerac accueille",
+        "petit castor bergerac"
+      ]
+    },
+    {
+      "url": "/articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/",
+      "title": "À Lyon, découvrir l’impression sur soie en famille chez Brochier",
+      "category": "activites",
+      "publishedAt": "2026-11-27T21:33:58+01:00",
+      "location": {
+        "city": "Lyon",
+        "department": "Rhône",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 15,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 22,
+      "recentImpressions": 1,
+      "score": 63,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "atelier Brochier Lyon en famille",
+        "impression sur soie",
+        "visite artisanat Lyon"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/",
+      "title": "Langres en famille: deux musées gratuits le premier dimanche du mois",
+      "category": "bons-plans",
+      "publishedAt": "2026-11-18T01:02:48+01:00",
+      "location": {
+        "city": "Langres",
+        "department": "Haute-Marne",
+        "region": "Grand Est"
+      },
+      "ageDays": 24,
+      "rapidDrop": true,
+      "peakStart": "2026-12-04",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 22,
+      "recentImpressions": 3,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "musées gratuits Langres",
+        "sortie famille Haute-Marne",
+        "premier dimanche du mois Langres"
+      ]
+    },
+    {
+      "url": "/articles/sorties/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants/",
+      "title": "Château de Sully-sur-Loire en famille: visites et activités pour les enfants",
+      "category": "sorties",
+      "publishedAt": "2026-11-19T11:58:16+01:00",
+      "location": {
+        "city": "Sully-sur-Loire",
+        "department": "Loiret",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 23,
+      "rapidDrop": true,
+      "peakStart": "2026-12-04",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 25,
+      "recentImpressions": 6,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "château de Sully-sur-Loire en famille",
+        "visite château Sully enfants",
+        "sortie famille Loiret"
+      ]
+    },
+    {
+      "url": "/articles/voyages/samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski/",
+      "title": "Samoëns en famille cet hiver: un premier séjour à la neige avec ou sans ski",
+      "category": "voyages",
+      "publishedAt": "2026-11-26T14:00:03+01:00",
+      "location": {
+        "city": "Samoëns",
+        "department": "Haute-Savoie",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-11-30",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 23,
+      "recentImpressions": 4,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Samoëns en famille",
+        "ski débutant Samoëns",
+        "vacances neige Haute-Savoie"
+      ]
+    },
+    {
+      "url": "/articles/evenements/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille/",
+      "title": "Cité immersive des Fables à Paris: découvrir La Fontaine en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-25T14:31:56+01:00",
+      "location": {
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
+      },
+      "ageDays": 17,
+      "rapidDrop": true,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 84,
+      "recentImpressions": 8,
+      "score": 228,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 84 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Cité immersive des Fables",
+        "La Fontaine en famille",
+        "exposition enfants Paris"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/",
+      "title": "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?",
+      "category": "evenements",
+      "publishedAt": "2026-11-21T05:58:01+01:00",
+      "location": {
+        "city": "",
+        "department": "Lozère",
+        "region": "Occitanie"
+      },
+      "ageDays": 21,
+      "rapidDrop": true,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival Contes et Rencontres 2027",
+        "spectacles famille Lozère",
+        "conte Lozère février 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-03T15:35:55.581Z",
+      "location": {
+        "city": "Haute-Goulaine",
+        "department": "Loire-Atlantique",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 39,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-03",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 451,
+      "recentImpressions": 280,
+      "score": 171,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Merveilleuse Histoire du Père Noël Goulaine 2026",
+        "spectacle Noël château de Goulaine enfants",
+        "billets horaires Noël Haute-Goulaine"
+      ]
+    },
+    {
+      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
+      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-03T06:32:33.518Z",
+      "location": {
+        "city": "Metz",
+        "department": "Moselle",
+        "region": "Grand Est"
+      },
+      "ageDays": 39,
+      "rapidDrop": false,
+      "peakStart": "2026-11-26",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-03",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 538,
+      "recentImpressions": 413,
+      "score": 125,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "fontaines dansantes hiver Metz 2026",
+        "Lac aux Cygnes Metz Noël spectacle enfants"
+      ]
+    },
+    {
+      "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T12:31:31.335Z",
+      "location": {
+        "city": "Eckbolsheim",
+        "department": "Bas-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-03",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 219,
+      "recentImpressions": 110,
+      "score": 109,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Cirque de Noël d’Alsace 2026",
+        "cirque de Noël Strasbourg enfants horaires",
+        "Cirque de Noël Eckbolsheim billets",
+        "cirque parking Zénith Strasbourg tram"
+      ]
+    },
+    {
+      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
+      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-20T17:26:32+01:00",
+      "location": {
+        "city": "Sigean",
+        "department": "Aude",
+        "region": "Occitanie"
+      },
+      "ageDays": 22,
+      "rapidDrop": false,
+      "peakStart": "2026-11-22",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-12-03",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 317,
+      "recentImpressions": 225,
+      "score": 92,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Lumières d’Afrique 2026-2027",
+        "Sigean en famille",
+        "festival de lanternes Aude"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
+      "category": "evenements",
+      "recentImpressions": 1145,
+      "recentClicks": 40,
+      "recentPosition": 6.816,
+      "retention": 1.568
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 372,
+      "recentClicks": 16,
+      "recentPosition": 4.938,
+      "retention": 1.005
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 213,
+      "recentClicks": 12,
+      "recentPosition": 5.667,
+      "retention": 1.954
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 1173,
+      "recentClicks": 10,
+      "recentPosition": 8.356,
+      "retention": 0.856
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 1886,
+      "recentClicks": 9,
+      "recentPosition": 7.96,
+      "retention": 1.134
+    },
+    {
+      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
+      "title": "Nevers en fête 2026: illuminations, marché de Noël et animations en famille",
+      "category": "evenements",
+      "recentImpressions": 871,
+      "recentClicks": 8,
+      "recentPosition": 9.162,
+      "retention": 0.529
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 468,
+      "recentClicks": 8,
+      "recentPosition": 7.382,
+      "retention": 0.914
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 267,
+      "recentClicks": 7,
+      "recentPosition": 8.637,
+      "retention": 1.064
+    },
+    {
+      "url": "/articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/",
+      "title": "Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants?",
+      "category": "cuisine",
+      "recentImpressions": 86,
+      "recentClicks": 6,
+      "recentPosition": 6.384,
+      "retention": 2.529
+    },
+    {
+      "url": "/articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/",
+      "title": "Noël à Brive 2026 en famille: animations, dates et parcours",
+      "category": "evenements",
+      "recentImpressions": 279,
+      "recentClicks": 5,
+      "recentPosition": 8.283,
+      "retention": 0.949
+    }
+  ],
+  "excluded": {
+    "expired": 223,
+    "cooling": 65
+  },
+  "warnings": [
+    "Certaines fenêtres de requêtes ne retournent aucune ligne GSC: 2.",
+    "Données Windsor.ai en cache lors du relevé (âge maximal: 238 min).",
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const lastRefresh = history
+      .filter((item) => item.url === page && item.mode === "refresh")
+      .map((item) => item.publishedAt)
+      .sort()
+      .at(-1);
+    const cooling = Boolean(
+      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+    );
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || cooling
+        ? 0
+        : Math.max(rapidScore, weeklyDecline, clickPotentialScore) +
+          (reviewDue ? 35 : 0);
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
