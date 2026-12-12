@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -48,13 +58,6 @@ Pour une sortie, une activité, une visite, un événement, un voyage ou une des
 Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -101,7 +104,7 @@ affiliate:
   destination: Paris
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille/index.md
   targetSha: 1b50085621d61355ad89ce127f5869afc8f2f661
@@ -126,35 +129,91 @@ radar:
       - Cité immersive des Fables
       - La Fontaine en famille
       - exposition enfants Paris
+reviewAt: 2027-01-02
 ---
 
-## Mission retenue
-Actualiser le guide familial de la Cité immersive des Fables à Paris, sans le transformer en nouveau guide général de Paris.
+<!-- article-image-credit -->
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Rue_Berri_-_Paris_VIII_(FR75)_-_2021-08-22_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article figure parmi les baisses de visibilité récentes, sans diagnostic causal établi. Surtout, sa partie billetterie reste vague sur des conditions décisives, alors que des informations précises et différentes selon le vendeur sont publiées par l'organisateur et Tiqets. Les recettes et guides précédemment examinés couvrent déjà leurs décisions principales ; ce refresh corrige une lacune de réservation indépendante du signal GSC.
+À Paris, près des Champs-Élysées, la Cité immersive des Fables fait entrer les familles dans les histoires de La Fontaine grâce à des décors, des projections et des jeux interactifs. Conseillée à partir de 4 ans par l’organisateur, cette exposition du 8e arrondissement permet de rencontrer le Renard, le Loup ou la Grenouille, puis de reparler ensemble de leurs ruses et de leurs choix.
 
-## Décision du lecteur
-Déterminer s'il vaut mieux réserver le créneau choisi par le circuit Tiqets ou directement auprès de l'organisateur, et éviter un déplacement inutile ou une mauvaise surprise sur place avec des enfants.
+## Quelles fables découvre-t-on?
 
-## Faits à traiter
-- Vérifier les fermetures exceptionnelles annoncées par l'organisateur les 12 et 25 décembre 2026 et le 1er janvier 2027 ; conserver ces dates seulement tant qu'elles sont utiles.
-- Comparer prudemment les conditions propres à chaque offre : Tiqets annonce une annulation sans frais et un report jusqu'à 48 h avant la visite pour son billet ; la FAQ officielle annonce, pour les billets gérés via Fever, un changement de date/heure jusqu'à 48 h, mais pas de remboursement. Inviter à vérifier les conditions finales de l'offre sélectionnée.
-- Préciser l'arrivée cinq minutes avant le créneau et le refus d'accès annoncé au dernier créneau en cas de retard de plus de dix minutes ; vérifier la cohérence avec les horaires choisis.
-- Contrôler tarifs enfants (dont 0 à 3 ans), formule famille et réduction de groupe dès cinq personnes avant de présenter un budget ; ne pas recycler comme tarifs actuels ceux relevés le 25 novembre.
-- Préserver les explications du parcours, la recommandation dès 4 ans, la prudence sur les lumières intenses, la durée, la poussette, les accès, la visite à la carte, le lien billetterie partenaire et le conseil de séjour existants. Éviter les répétitions ou la réécriture sans apport.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Organisateur, informations pratiques et FAQ : https://fables.cites-immersives.fr/paris/
-- Offre Tiqets pour vérifier les conditions de CETTE réservation : https://www.tiqets.com/fr/activites-attractions-paris-c66746/billets-pour-paris-la-cite-immersive-des-fables-p1120696/
-- Office de tourisme de Paris : https://parisjetaime.com/evenement/exposition-la-cite-immersive-des-fables-e1800
+![Sculpture du Corbeau et du Renard au pied du monument à La Fontaine, jardin du Ranelagh à Paris](/images/articles/2026/11/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille-body-01.webp)
 
-## Affiliation
-L'offre précise Tiqets est présente et correspond à l'action principale. Conserver son lien pertinent, sans substituer un lien concurrent direct. L'hébergement Booking.com existant reste une possibilité seulement pour un séjour ; ne pas ajouter d'autres offres gratuites ou hors sujet.
+*Photo: [Guilhem Vellut from Paris, France](https://commons.wikimedia.org/wiki/File:Crow_%26_fox_@_Statue_of_Jean_de_La_Fontaine_@Jardin_du_Ranelagh_@_Paris_(33264813800).jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-- Laisser le guide Fam Space sur les trajets parisiens avec poussette traiter l'accessibilité des correspondances en détail.
-- Conserver le volet séjour actuel sans recopier une page Destination Paris.
+<!-- /article-image-body:01 -->
+
+Le parcours décrit dans le [dossier de presse de l’organisateur](https://cites-immersives.fr/wp-content/uploads/2025/11/CITES-IMMERSIVES-FABLES-PRESS-KIT.pdf) commence dans le bureau de La Fontaine, avant de traverser plusieurs univers animaliers. Les dialogues sont en partie modernisés.
+
+Dans le jardin du Renard, *Le Corbeau et le Renard* met la flatterie en scène. La forêt du Loup accueille *Le Loup et le Chien*, autour du choix entre liberté et confort.
+
+Le marais de la Grenouille évoque notamment *La Grenouille qui se veut faire aussi grosse que le Bœuf*. La cour du Lion reprend *Les Animaux malades de la peste*: les animaux s’y réunissent en visioconférence pour chercher un coupable.
+
+Le parcours s’achève par une projection à 360° d’environ vingt minutes dans la Salle des Rêves, sous la direction musicale de Bon Entendeur.
+
+## Dès 4 ans, avec des attentes différentes selon l’enfant
+
+L’âge conseillé ne signifie pas qu’un enfant saisira toute l’ironie des fables. Pour les plus jeunes, reconnaître un personnage, suivre son envie ou comprendre une ruse peut déjà nourrir la découverte. Les plus grands pourront s’interroger sur la liberté ou l’injustice.
+
+Inutile de préparer une leçon avant de venir. Si votre enfant connaît une fable, proposez-lui de comparer ce qu’il imaginait avec la mise en scène. Une seule question peut suffire pour prolonger la sortie: le Renard pense-t-il vraiment les compliments qu’il fait au Corbeau?
+
+## Casque audio, projections et pauses
+
+Un casque audio est fourni en français ou en anglais. Selon la FAQ officielle, les contenus se déclenchent automatiquement en fonction de votre position dans le parcours.
+
+Prévoyez **1h30 à 2h sur place**. La visite se fait à votre rythme, avec des assises et la possibilité de revenir dans une salle. La poussette peut vous accompagner ou être déposée dans un espace dédié à l’entrée.
+
+L’expérience comprend des projections à 360° et des effets lumineux intenses. Si votre enfant supporte mal ces ambiances, renseignez-vous avant de réserver sur les séquences et les possibilités de les éviter. La présence de sièges ne garantit pas une pause à l’écart des stimulations.
+
+En cas d’épilepsie déclenchée par la lumière, l’[Assurance Maladie recommande de limiter les stimulations lumineuses excessives ou clignotantes](https://www.ameli.fr/assure/sante/themes/epilepsie/epilepsie-vie-quotidienne). Ce point mérite donc d’être examiné avant de choisir cette sortie.
+
+## Réserver et prévoir le budget
+
+Les billets correspondent à un créneau horaire. Pour préparer une visite pendant les vacances ou le week-end, vous pouvez [consulter les disponibilités et réserver votre entrée à la Cité immersive des Fables sur Tiqets](https://www.tiqets.com/fr/activites-attractions-paris-c66746/billets-pour-paris-la-cite-immersive-des-fables-p1120696/).
+
+Au 12 décembre 2026, l’organisateur annonce des tarifs à partir de 19,90 € par adulte et 13,90 € pour les 4-17 ans, soit un budget indicatif de 67,60 € pour deux adultes et deux jeunes au tarif de départ. Le montant réel dépend du créneau et du vendeur. La billetterie Fever propose également une formule pour deux adultes et deux jeunes et une offre de groupe à partir de cinq billets. Comparez le total des quatre places avec celui de la formule famille avant de payer.
+
+Pour les tout-petits, l’organisateur annonce 1,50 € de 0 à 3 ans inclus, tandis que Fever indique un tarif pour les moins de 3 ans. **Pour un enfant de 3 ans, faites confirmer le billet à sélectionner avant l’achat.**
+
+Si vos projets risquent de changer, examinez les conditions du billet: l’offre Tiqets consultée permet un remboursement intégral ou un changement de créneau jusqu’à 48 heures avant la visite. La FAQ de Fever prévoit également un changement jusqu’à 48 heures avant le créneau, mais exclut le remboursement. Vérifiez les conditions de votre billet avant paiement.
+
+## Horaires et accès
+
+<!-- article-image-body:02 -->
+
+![Entrée de la station de métro George V sur les Champs-Élysées à Paris](/images/articles/2026/11/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille-body-02.webp)
+
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_Station_M%C3%A9tro_George_V_Avenue_Champs_%C3%89lys%C3%A9es_-_Paris_VIII_(FR75)_-_2021-08-31_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Les horaires publiés par l’organisateur distinguent deux périodes:
+
+- Pendant les vacances scolaires: tous les jours de 10h à 19h, avec une dernière entrée à 17h30.
+- Hors vacances scolaires: fermeture le lundi, ouverture le mardi de 13h à 18h et du mercredi au dimanche de 10h à 18h.
+
+L’organisateur annonce des fermetures exceptionnelles les 12 et 25 décembre 2026 et le 1er janvier 2027. Confirmez le créneau de votre journée avant de partir.
+
+Prévoyez d’arriver cinq minutes avant l’heure réservée. Pour le dernier créneau, Fever indique qu’un retard supérieur à dix minutes entraîne un refus d’entrée, avec possibilité de reporter le billet. Avec des enfants, privilégiez un créneau laissant une marge pour le trajet.
+
+L’adresse est le **5 rue de Berri, Paris 8e**. L’entrée se trouve dans la galerie marchande Berri-Washington, accessible par un passage couvert. Paris je t’aime indique notamment le métro George V, sur la ligne 1, et le RER A à Charles de Gaulle-Étoile. L’organisateur annonce le lieu accessible aux personnes à mobilité réduite.
+
+Avec une poussette, notre guide pour [choisir entre métro, RER et bus à Paris](/articles/voyages/paris-avec-une-poussette-metro-rer-ou-bus-quel-trajet-choisir/) aide à préparer les accès et les correspondances.
+
+## Prolonger la sortie en week-end à Paris
+
+Pour un séjour, l’Adagio Paris Haussmann Champs-Élysées propose des appartements avec une chambre pour quatre personnes et une cuisine, au 129-131 boulevard Haussmann, dans le même arrondissement. Vous pouvez [consulter les appartements de l’Adagio Paris Haussmann Champs-Élysées sur Booking.com](https://www.booking.com/hotel/fr/residence-pierre-vacances-city-haussmann.fr.html) en renseignant l’âge des enfants pour vérifier les disponibilités, les couchages et le tarif total.
+
+## Une fable à emporter à la maison
+
+Après la visite, laissez chacun choisir le personnage qui l’a amusé, agacé ou intrigué, puis relisez la fable correspondante dans un recueil illustré.
+
+Pour prolonger l’échange, proposez d’inventer une autre fin. Le Corbeau aurait-il pu garder son fromage tout en répondant au Renard? Voilà une façon de revenir au texte avec une question à résoudre, plutôt qu’une morale à réciter.
 
 ## Article source exact à préserver et améliorer
 
