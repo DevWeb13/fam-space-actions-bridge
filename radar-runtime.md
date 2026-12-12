@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - Phase 1/3
 
 ## Mission
 
@@ -8,34 +8,25 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
+# Radar - Phase 1/3
 
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
+Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
 
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
+Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
 
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
+Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
 
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
+Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
+- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
+- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
+- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
+- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
 
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
+**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
 
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
 
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
+Applique directement les règles partenaires ci-dessous.
 
 ### Partenaires disponibles
 
@@ -59,336 +50,1001 @@ Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapt
 
 Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
 
-## Candidat validé de la phase précédente
-
----
-title: "Cité immersive des Fables à Paris: découvrir La Fontaine en famille"
-subtitle: Les histoires du parcours, l’âge conseillé et les repères pour préparer la sortie
-summary: Décors, projections et jeux font découvrir La Fontaine aux enfants. Âge conseillé, ambiance, tarifs et accès pour préparer cette sortie à Paris.
-slug: cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille
-status: published
-publishedAt: 2026-11-25T14:31:56+01:00
-updatedAt: null
-category: evenements
-readingTime: 4
-publicationOrigin: region
-location:
-  city: Paris
-  department: Paris
-  region: Île-de-France
-topic:
-  key: evenements|paris|cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille|2026
-  keywords:
-    - Cité immersive des Fables
-    - La Fontaine en famille
-    - exposition enfants Paris
-image:
-  src: /images/articles/2026/11/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille.webp
-  alt: Vue de la rue de Berri dans le 8e arrondissement de Paris en 2021
-sources:
-  - title: "Paris je t’aime: Cité immersive des Fables"
-    url: https://parisjetaime.com/evenement/exposition-la-cite-immersive-des-fables-e1800
-  - title: "Cités Immersives: dossier de presse des Fables"
-    url: https://cites-immersives.fr/wp-content/uploads/2025/11/CITES-IMMERSIVES-FABLES-PRESS-KIT.pdf
-  - title: "Cité immersive des Fables: présentation et FAQ officielles"
-    url: https://fables.cites-immersives.fr/paris/
-  - title: "Fever: billetterie et informations de visite"
-    url: https://feverup.com/m/391266
-  - title: "Accor: Aparthotel Adagio Paris Haussmann Champs-Élysées"
-    url: https://all.accor.com/hotel/6793/index.fr.shtml
-  - title: "Assurance Maladie: vivre au quotidien avec une épilepsie"
-    url: https://www.ameli.fr/assure/sante/themes/epilepsie/epilepsie-vie-quotidienne
-affiliate:
-  enabled: true
-  type: travel
-  destination: Paris
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/evenements/(2026)/(11)/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille/index.md
-  targetSha: 1b50085621d61355ad89ce127f5869afc8f2f661
-  targetUrl: /articles/evenements/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille/
-  decision: Choisir un billet et un créneau réellement adaptés à la famille, en connaissant avant paiement les fermetures, les conditions d'annulation et les contraintes d'arrivée.
-  affiliationPotential: Conserver le lien Tiqets existant vers cette visite, toujours référencée ; vérifier ses conditions propres (annulation gratuite annoncée jusqu'à 48 h) et maintenir l'hébergement Booking.com existant uniquement pour les familles en séjour.
-  gsc:
-    retrievedAt: 2026-12-12T07:29:17.554Z
-    dataThrough: 2026-12-09
-    signal: needs_query_check
-    basis: "Visibilité récente : 84 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie."
-    peakStart: 2026-11-27
-    peakEnd: 2026-11-29
-    recentStart: 2026-12-07
-    recentEnd: 2026-12-09
-    peakImpressions: 84
-    recentImpressions: 8
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - Cité immersive des Fables
-      - La Fontaine en famille
-      - exposition enfants Paris
-reviewAt: 2027-01-02
----
 
-<!-- article-image-credit -->
-*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Rue_Berri_-_Paris_VIII_(FR75)_-_2021-08-22_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-À Paris, près des Champs-Élysées, la Cité immersive des Fables fait entrer les familles dans les histoires de La Fontaine grâce à des décors, des projections et des jeux interactifs. Conseillée à partir de 4 ans par l’organisateur, cette exposition du 8e arrondissement permet de rencontrer le Renard, le Loup ou la Grenouille, puis de reparler ensemble de leurs ruses et de leurs choix.
-
-## Quelles fables découvre-t-on?
-
-<!-- article-image-body:01 -->
-
-![Sculpture du Corbeau et du Renard au pied du monument à La Fontaine, jardin du Ranelagh à Paris](/images/articles/2026/11/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille-body-01.webp)
-
-*Photo: [Guilhem Vellut from Paris, France](https://commons.wikimedia.org/wiki/File:Crow_%26_fox_@_Statue_of_Jean_de_La_Fontaine_@Jardin_du_Ranelagh_@_Paris_(33264813800).jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Le parcours décrit dans le [dossier de presse de l’organisateur](https://cites-immersives.fr/wp-content/uploads/2025/11/CITES-IMMERSIVES-FABLES-PRESS-KIT.pdf) commence dans le bureau de La Fontaine, avant de traverser plusieurs univers animaliers. Les dialogues sont en partie modernisés.
-
-Dans le jardin du Renard, *Le Corbeau et le Renard* met la flatterie en scène. La forêt du Loup accueille *Le Loup et le Chien*, autour du choix entre liberté et confort.
-
-Le marais de la Grenouille évoque notamment *La Grenouille qui se veut faire aussi grosse que le Bœuf*. La cour du Lion reprend *Les Animaux malades de la peste*: les animaux s’y réunissent en visioconférence pour chercher un coupable.
-
-Le parcours s’achève par une projection à 360° d’environ vingt minutes dans la Salle des Rêves, sous la direction musicale de Bon Entendeur.
-
-## Dès 4 ans, avec des attentes différentes selon l’enfant
-
-L’âge conseillé ne signifie pas qu’un enfant saisira toute l’ironie des fables. Pour les plus jeunes, reconnaître un personnage, suivre son envie ou comprendre une ruse peut déjà nourrir la découverte. Les plus grands pourront s’interroger sur la liberté ou l’injustice.
-
-Inutile de préparer une leçon avant de venir. Si votre enfant connaît une fable, proposez-lui de comparer ce qu’il imaginait avec la mise en scène. Une seule question peut suffire pour prolonger la sortie: le Renard pense-t-il vraiment les compliments qu’il fait au Corbeau?
-
-## Casque audio, projections et pauses
-
-Un casque audio est fourni en français ou en anglais. Selon la FAQ officielle, les contenus se déclenchent automatiquement en fonction de votre position dans le parcours.
-
-Prévoyez **1h30 à 2h sur place**. La visite se fait à votre rythme, avec des assises et la possibilité de revenir dans une salle. La poussette peut vous accompagner ou être déposée dans un espace dédié à l’entrée.
-
-L’expérience comprend des projections à 360° et des effets lumineux intenses. Si votre enfant supporte mal ces ambiances, renseignez-vous avant de réserver sur les séquences et les possibilités de les éviter. La présence de sièges ne garantit pas une pause à l’écart des stimulations.
-
-En cas d’épilepsie déclenchée par la lumière, l’[Assurance Maladie recommande de limiter les stimulations lumineuses excessives ou clignotantes](https://www.ameli.fr/assure/sante/themes/epilepsie/epilepsie-vie-quotidienne). Ce point mérite donc d’être examiné avant de choisir cette sortie.
-
-## Réserver et prévoir le budget
-
-Les billets correspondent à un créneau horaire. Pour préparer une visite pendant les vacances ou le week-end, vous pouvez [consulter les disponibilités et réserver votre entrée à la Cité immersive des Fables sur Tiqets](https://www.tiqets.com/fr/activites-attractions-paris-c66746/billets-pour-paris-la-cite-immersive-des-fables-p1120696/).
-
-Au 12 décembre 2026, l’organisateur annonce des tarifs à partir de 19,90 € par adulte et 13,90 € pour les 4-17 ans, soit un budget indicatif de 67,60 € pour deux adultes et deux jeunes au tarif de départ. Le montant réel dépend du créneau et du vendeur. La billetterie Fever propose également une formule pour deux adultes et deux jeunes et une offre de groupe à partir de cinq billets. Comparez le total des quatre places avec celui de la formule famille avant de payer.
-
-Pour les tout-petits, l’organisateur annonce 1,50 € de 0 à 3 ans inclus, tandis que Fever indique un tarif pour les moins de 3 ans. **Pour un enfant de 3 ans, faites confirmer le billet à sélectionner avant l’achat.**
-
-Si vos projets risquent de changer, examinez les conditions du billet: l’offre Tiqets consultée permet un remboursement intégral ou un changement de créneau jusqu’à 48 heures avant la visite. La FAQ de Fever prévoit également un changement jusqu’à 48 heures avant le créneau, mais exclut le remboursement. Vérifiez les conditions de votre billet avant paiement.
-
-## Horaires et accès
-
-<!-- article-image-body:02 -->
-
-![Entrée de la station de métro George V sur les Champs-Élysées à Paris](/images/articles/2026/11/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille-body-02.webp)
-
-*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_Station_M%C3%A9tro_George_V_Avenue_Champs_%C3%89lys%C3%A9es_-_Paris_VIII_(FR75)_-_2021-08-31_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Les horaires publiés par l’organisateur distinguent deux périodes:
-
-- Pendant les vacances scolaires: tous les jours de 10h à 19h, avec une dernière entrée à 17h30.
-- Hors vacances scolaires: fermeture le lundi, ouverture le mardi de 13h à 18h et du mercredi au dimanche de 10h à 18h.
-
-L’organisateur annonce des fermetures exceptionnelles les 12 et 25 décembre 2026 et le 1er janvier 2027. Confirmez le créneau de votre journée avant de partir.
-
-Prévoyez d’arriver cinq minutes avant l’heure réservée. Pour le dernier créneau, Fever indique qu’un retard supérieur à dix minutes entraîne un refus d’entrée, avec possibilité de reporter le billet. Avec des enfants, privilégiez un créneau laissant une marge pour le trajet.
-
-L’adresse est le **5 rue de Berri, Paris 8e**. L’entrée se trouve dans la galerie marchande Berri-Washington, accessible par un passage couvert. Paris je t’aime indique notamment le métro George V, sur la ligne 1, et le RER A à Charles de Gaulle-Étoile. L’organisateur annonce le lieu accessible aux personnes à mobilité réduite.
-
-Avec une poussette, notre guide pour [choisir entre métro, RER et bus à Paris](/articles/voyages/paris-avec-une-poussette-metro-rer-ou-bus-quel-trajet-choisir/) aide à préparer les accès et les correspondances.
-
-## Prolonger la sortie en week-end à Paris
-
-Pour un séjour, l’Adagio Paris Haussmann Champs-Élysées propose des appartements avec une chambre pour quatre personnes et une cuisine, au 129-131 boulevard Haussmann, dans le même arrondissement. Vous pouvez [consulter les appartements de l’Adagio Paris Haussmann Champs-Élysées sur Booking.com](https://www.booking.com/hotel/fr/residence-pierre-vacances-city-haussmann.fr.html) en renseignant l’âge des enfants pour vérifier les disponibilités, les couchages et le tarif total.
-
-## Une fable à emporter à la maison
-
-Après la visite, laissez chacun choisir le personnage qui l’a amusé, agacé ou intrigué, puis relisez la fable correspondante dans un recueil illustré.
-
-Pour prolonger l’échange, proposez d’inventer une autre fin. Le Corbeau aurait-il pu garder son fromage tout en répondant au Renard? Voilà une façon de revenir au texte avec une question à résoudre, plutôt qu’une morale à réciter.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/evenements/(2026)/(11)/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille/index.md
-
----
-title: "Cité immersive des Fables à Paris: découvrir La Fontaine en famille"
-subtitle: Les histoires du parcours, l’âge conseillé et les repères pour préparer la sortie
-summary: Décors, projections et jeux font découvrir La Fontaine aux enfants. Âge conseillé, ambiance, tarifs et accès pour préparer cette sortie à Paris.
-slug: cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille
-status: published
-publishedAt: 2026-11-25T14:31:56+01:00
-updatedAt: null
-category: evenements
-readingTime: 4
-publicationOrigin: region
-location:
-  city: Paris
-  department: Paris
-  region: Île-de-France
-topic:
-  key: evenements|paris|cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille|2026
-  keywords:
-    - Cité immersive des Fables
-    - La Fontaine en famille
-    - exposition enfants Paris
-image:
-  src: "/images/articles/2026/11/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille.webp"
-  alt: "Vue de la rue de Berri dans le 8e arrondissement de Paris en 2021"
-sources:
-  - title: "Paris je t’aime: Cité immersive des Fables"
-    url: https://parisjetaime.com/evenement/exposition-la-cite-immersive-des-fables-e1800
-  - title: "Cités Immersives: dossier de presse des Fables"
-    url: https://cites-immersives.fr/wp-content/uploads/2025/11/CITES-IMMERSIVES-FABLES-PRESS-KIT.pdf
-  - title: "Cité immersive des Fables: présentation et FAQ officielles"
-    url: https://fables.cites-immersives.fr/paris/
-  - title: "Fever: billetterie et informations de visite"
-    url: https://feverup.com/m/391266
-  - title: "Accor: Aparthotel Adagio Paris Haussmann Champs-Élysées"
-    url: https://all.accor.com/hotel/6793/index.fr.shtml
-  - title: "Assurance Maladie: vivre au quotidien avec une épilepsie"
-    url: https://www.ameli.fr/assure/sante/themes/epilepsie/epilepsie-vie-quotidienne
-affiliate:
-  enabled: true
-  type: travel
-  destination: Paris
----
-<!-- article-image-credit -->
-*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Rue_Berri_-_Paris_VIII_(FR75)_-_2021-08-22_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-À Paris, près des Champs-Élysées, la Cité immersive des Fables fait entrer les familles dans les histoires de La Fontaine grâce à des décors, des projections et des jeux interactifs. Conseillée à partir de 4 ans par l’organisateur, cette exposition du 8e arrondissement permet de rencontrer le Renard, le Loup ou la Grenouille, puis de reparler ensemble de leurs ruses et de leurs choix.
-
-## Quelles fables découvre-t-on?
-
-<!-- article-image-body:01 -->
-
-![Sculpture du Corbeau et du Renard au pied du monument à La Fontaine, jardin du Ranelagh à Paris](/images/articles/2026/11/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille-body-01.webp)
-
-*Photo: [Guilhem Vellut from Paris, France](https://commons.wikimedia.org/wiki/File:Crow_%26_fox_@_Statue_of_Jean_de_La_Fontaine_@Jardin_du_Ranelagh_@_Paris_(33264813800).jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Le parcours décrit dans le [dossier de presse de l’organisateur](https://cites-immersives.fr/wp-content/uploads/2025/11/CITES-IMMERSIVES-FABLES-PRESS-KIT.pdf) commence dans le bureau de La Fontaine, avant de traverser plusieurs univers animaliers. Les dialogues sont en partie modernisés.
-
-Dans le jardin du Renard, *Le Corbeau et le Renard* met la flatterie en scène. La forêt du Loup accueille *Le Loup et le Chien*, autour du choix entre liberté et confort.
-
-Le marais de la Grenouille évoque notamment *La Grenouille qui se veut faire aussi grosse que le Bœuf*. La cour du Lion reprend *Les Animaux malades de la peste*: les animaux s’y réunissent en visioconférence pour chercher un coupable.
-
-Le parcours s’achève par une projection à 360° d’environ vingt minutes dans la Salle des Rêves, sous la direction musicale de Bon Entendeur.
-
-## Dès 4 ans, avec des attentes différentes selon l’enfant
-
-L’âge conseillé ne signifie pas qu’un enfant saisira toute l’ironie des fables. Pour les plus jeunes, reconnaître un personnage, suivre son envie ou comprendre une ruse peut déjà nourrir la découverte. Les plus grands pourront s’interroger sur la liberté ou l’injustice.
-
-Inutile de préparer une leçon avant de venir. Si votre enfant connaît une fable, proposez-lui de comparer ce qu’il imaginait avec la mise en scène. Une seule question peut suffire pour prolonger la sortie: le Renard pense-t-il vraiment les compliments qu’il fait au Corbeau?
-
-## Casque audio, projections et pauses
-
-Un casque audio est fourni en français ou en anglais. Selon la FAQ officielle, les contenus se déclenchent automatiquement en fonction de votre position dans le parcours.
-
-Prévoyez **1h30 à 2h sur place**. La visite se fait à votre rythme, avec des assises et la possibilité de revenir dans une salle. La poussette peut vous accompagner ou être déposée dans un espace dédié à l’entrée.
-
-L’expérience comprend des projections à 360° et des effets lumineux intenses. Si votre enfant supporte mal ces ambiances, renseignez-vous avant de réserver sur les séquences et les possibilités de les éviter. La présence de sièges ne garantit pas une pause à l’écart des stimulations.
-
-En cas d’épilepsie déclenchée par la lumière, l’[Assurance Maladie recommande de limiter les stimulations lumineuses excessives ou clignotantes](https://www.ameli.fr/assure/sante/themes/epilepsie/epilepsie-vie-quotidienne). Ce point mérite donc d’être examiné avant de choisir cette sortie.
-
-## Réserver et prévoir le budget
-
-Les billets correspondent à un créneau horaire. Pour préparer une visite pendant les vacances ou le week-end, vous pouvez [consulter les disponibilités et réserver votre entrée à la Cité immersive des Fables sur Tiqets](https://www.tiqets.com/fr/activites-attractions-paris-c66746/billets-pour-paris-la-cite-immersive-des-fables-p1120696/).
-
-Au **25 novembre 2026**, Fever, la billetterie reliée au site officiel, affiche 20,90 € par adulte et 14,90 € pour les 4-17 ans sur le créneau consulté. Cela représente **71,60 € pour deux adultes et deux enfants de 4 à 17 ans**, hors formule famille, également proposée. Les prix varient selon le créneau et la billetterie: comparez le montant total pour votre famille.
-
-Pour les tout-petits, l’organisateur annonce 1,50 € de 0 à 3 ans inclus, tandis que Fever affiche « moins de 3 ans ». **Pour un enfant de 3 ans, faites confirmer le billet à sélectionner avant l’achat.**
-
-Vérifiez aussi les conditions de report et d’annulation de l’offre choisie.
-
-## Horaires et accès
-
-<!-- article-image-body:02 -->
-
-![Entrée de la station de métro George V sur les Champs-Élysées à Paris](/images/articles/2026/11/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille-body-02.webp)
-
-*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_Station_M%C3%A9tro_George_V_Avenue_Champs_%C3%89lys%C3%A9es_-_Paris_VIII_(FR75)_-_2021-08-31_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Les horaires publiés par l’organisateur distinguent deux périodes:
-
-- Pendant les vacances scolaires: tous les jours de 10h à 19h, avec une dernière entrée à 17h30.
-- Hors vacances scolaires: fermeture le lundi, ouverture le mardi de 13h à 18h et du mercredi au dimanche de 10h à 18h.
-
-Confirmez le créneau proposé pour votre journée, notamment autour des jours fériés.
-
-L’adresse est le **5 rue de Berri, Paris 8e**. L’entrée se trouve dans la galerie marchande Berri-Washington, accessible par un passage couvert. Paris je t’aime indique notamment le métro George V, sur la ligne 1, et le RER A à Charles de Gaulle-Étoile. L’organisateur annonce le lieu accessible aux personnes à mobilité réduite.
-
-Avec une poussette, notre guide pour [choisir entre métro, RER et bus à Paris](/articles/voyages/paris-avec-une-poussette-metro-rer-ou-bus-quel-trajet-choisir/) aide à préparer les accès et les correspondances.
-
-## Prolonger la sortie en week-end à Paris
-
-Pour un séjour, l’Adagio Paris Haussmann Champs-Élysées propose des appartements avec une chambre pour quatre personnes et une cuisine, au 129-131 boulevard Haussmann, dans le même arrondissement. Vous pouvez [consulter les appartements de l’Adagio Paris Haussmann Champs-Élysées sur Booking.com](https://www.booking.com/hotel/fr/residence-pierre-vacances-city-haussmann.fr.html) en renseignant l’âge des enfants pour vérifier les disponibilités, les couchages et le tarif total.
-
-## Une fable à emporter à la maison
-
-Après la visite, laissez chacun choisir le personnage qui l’a amusé, agacé ou intrigué, puis relisez la fable correspondante dans un recueil illustré.
-
-Pour prolonger l’échange, proposez d’inventer une autre fin. Le Corbeau aurait-il pu garder son fromage tout en répondant au Renard? Voilà une façon de revenir au texte avec une question à résoudre, plutôt qu’une morale à réciter.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
+Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+
+## Mission retenue
+Le sujet et ce que c'est réellement.
+
+## Pourquoi cette mission
+Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+
+## Décision du lecteur
+Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+
+## Faits à traiter
+Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+
+## Sources de départ
+Les meilleures sources officielles ou directement responsables.
+
+## Affiliation
+Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+
+## Continuations internes
+Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+
+Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+
+## Catégories éditoriales autorisées
+
+- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
+- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
+- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
+- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
+- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
+- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
+- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
+- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
+- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+
+## Snapshot GSC préparé
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T07:29:17.554Z",
+  "dataThrough": "2026-12-09",
+  "from": "2026-11-12",
+  "refresh": [
+    {
+      "url": "/articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/",
+      "title": "Ficelle picarde: la recette familiale des crêpes gratinées d'Amiens",
+      "category": "cuisine",
+      "publishedAt": "2026-11-23T02:02:17+01:00",
+      "location": {
+        "city": "Amiens",
+        "department": "Somme",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 19,
+      "rapidDrop": true,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 91,
+      "recentImpressions": 11,
+      "score": 240,
+      "signal": "coverage_loss",
+      "basis": "Visibilité récente : 91 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.123), sans recul de classement comparable établi.",
+      "commonQueries": 1,
+      "positionDelta": 0.702,
+      "impressionRatio": 0.123,
+      "focusQueries": [
+        "ficelle picarde amiens",
+        "ficelle picarde",
+        "crepe ficelle picarde",
+        "ficelle picarde en plat principal",
+        "meilleure ficelle picarde amiens"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/",
+      "title": "Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille",
+      "category": "cuisine",
+      "publishedAt": "2026-11-23T13:58:41+01:00",
+      "location": {
+        "city": "Aigues-Mortes",
+        "department": "Gard",
+        "region": "Occitanie"
+      },
+      "ageDays": 19,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 84,
+      "recentImpressions": 19,
+      "score": 195,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 84 impressions sur trois jours, puis 19 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.1,
+      "focusQueries": [
+        "recette fougasse d'aigues mortes",
+        "fougasse d'aigues mortes recette",
+        "recette fougasse d'aigues-mortes",
+        "fougasse aigues mortes",
+        "recettes fougasse d'aigues mortes"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/",
+      "title": "Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ?",
+      "category": "parentalite",
+      "publishedAt": "2026-12-01T17:04:16+01:00",
+      "location": {
+        "city": "",
+        "department": "Vaucluse",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 11,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 25,
+      "recentImpressions": 1,
+      "score": 72,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "laep cavaillon",
+        "laep vaucluse",
+        "laep autour de moi",
+        "lieu accueil parent enfant"
+      ]
+    },
+    {
+      "url": "/articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/",
+      "title": "Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux",
+      "category": "activites",
+      "publishedAt": "2026-11-15T00:25:33+01:00",
+      "location": {
+        "city": "Nice",
+        "department": "Alpes-Maritimes",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 27,
+      "rapidDrop": true,
+      "peakStart": "2026-11-16",
+      "peakEnd": "2026-11-18",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 22,
+      "recentImpressions": 0,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "avis sur parc phœnix",
+        "nice phoenix",
+        "oui",
+        "parc phenix nice",
+        "parc pheonix"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/",
+      "title": "Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger",
+      "category": "parentalite",
+      "publishedAt": "2026-11-23T10:04:54+01:00",
+      "location": {
+        "city": "Bergerac",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 19,
+      "rapidDrop": true,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 25,
+      "recentImpressions": 3,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.333,
+      "focusQueries": [
+        "en famille à bergerac",
+        "centre social jean moulin bergerac",
+        "creche bergerac",
+        "bergerac accueille",
+        "petit castor bergerac"
+      ]
+    },
+    {
+      "url": "/articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/",
+      "title": "À Lyon, découvrir l’impression sur soie en famille chez Brochier",
+      "category": "activites",
+      "publishedAt": "2026-11-27T21:33:58+01:00",
+      "location": {
+        "city": "Lyon",
+        "department": "Rhône",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 15,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 22,
+      "recentImpressions": 1,
+      "score": 63,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "atelier Brochier Lyon en famille",
+        "impression sur soie",
+        "visite artisanat Lyon"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/",
+      "title": "Langres en famille: deux musées gratuits le premier dimanche du mois",
+      "category": "bons-plans",
+      "publishedAt": "2026-11-18T01:02:48+01:00",
+      "location": {
+        "city": "Langres",
+        "department": "Haute-Marne",
+        "region": "Grand Est"
+      },
+      "ageDays": 24,
+      "rapidDrop": true,
+      "peakStart": "2026-12-04",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 22,
+      "recentImpressions": 3,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "musées gratuits Langres",
+        "sortie famille Haute-Marne",
+        "premier dimanche du mois Langres"
+      ]
+    },
+    {
+      "url": "/articles/sorties/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants/",
+      "title": "Château de Sully-sur-Loire en famille: visites et activités pour les enfants",
+      "category": "sorties",
+      "publishedAt": "2026-11-19T11:58:16+01:00",
+      "location": {
+        "city": "Sully-sur-Loire",
+        "department": "Loiret",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 23,
+      "rapidDrop": true,
+      "peakStart": "2026-12-04",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 25,
+      "recentImpressions": 6,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "château de Sully-sur-Loire en famille",
+        "visite château Sully enfants",
+        "sortie famille Loiret"
+      ]
+    },
+    {
+      "url": "/articles/voyages/samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski/",
+      "title": "Samoëns en famille cet hiver: un premier séjour à la neige avec ou sans ski",
+      "category": "voyages",
+      "publishedAt": "2026-11-26T14:00:03+01:00",
+      "location": {
+        "city": "Samoëns",
+        "department": "Haute-Savoie",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-11-30",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 23,
+      "recentImpressions": 4,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Samoëns en famille",
+        "ski débutant Samoëns",
+        "vacances neige Haute-Savoie"
+      ]
+    },
+    {
+      "url": "/articles/evenements/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille/",
+      "title": "Cité immersive des Fables à Paris: découvrir La Fontaine en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-25T14:31:56+01:00",
+      "location": {
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
+      },
+      "ageDays": 17,
+      "rapidDrop": true,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 84,
+      "recentImpressions": 8,
+      "score": 228,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 84 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Cité immersive des Fables",
+        "La Fontaine en famille",
+        "exposition enfants Paris"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/",
+      "title": "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?",
+      "category": "evenements",
+      "publishedAt": "2026-11-21T05:58:01+01:00",
+      "location": {
+        "city": "",
+        "department": "Lozère",
+        "region": "Occitanie"
+      },
+      "ageDays": 21,
+      "rapidDrop": true,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-12-07",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival Contes et Rencontres 2027",
+        "spectacles famille Lozère",
+        "conte Lozère février 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-03T15:35:55.581Z",
+      "location": {
+        "city": "Haute-Goulaine",
+        "department": "Loire-Atlantique",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 39,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-03",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 451,
+      "recentImpressions": 280,
+      "score": 171,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Merveilleuse Histoire du Père Noël Goulaine 2026",
+        "spectacle Noël château de Goulaine enfants",
+        "billets horaires Noël Haute-Goulaine"
+      ]
+    },
+    {
+      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
+      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-03T06:32:33.518Z",
+      "location": {
+        "city": "Metz",
+        "department": "Moselle",
+        "region": "Grand Est"
+      },
+      "ageDays": 39,
+      "rapidDrop": false,
+      "peakStart": "2026-11-26",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-03",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 538,
+      "recentImpressions": 413,
+      "score": 125,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "fontaines dansantes hiver Metz 2026",
+        "Lac aux Cygnes Metz Noël spectacle enfants"
+      ]
+    },
+    {
+      "url": "/articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T12:31:31.335Z",
+      "location": {
+        "city": "Eckbolsheim",
+        "department": "Bas-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-03",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 219,
+      "recentImpressions": 110,
+      "score": 109,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Cirque de Noël d’Alsace 2026",
+        "cirque de Noël Strasbourg enfants horaires",
+        "Cirque de Noël Eckbolsheim billets",
+        "cirque parking Zénith Strasbourg tram"
+      ]
+    },
+    {
+      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
+      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-20T17:26:32+01:00",
+      "location": {
+        "city": "Sigean",
+        "department": "Aude",
+        "region": "Occitanie"
+      },
+      "ageDays": 22,
+      "rapidDrop": false,
+      "peakStart": "2026-11-22",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-12-03",
+      "recentEnd": "2026-12-09",
+      "peakImpressions": 317,
+      "recentImpressions": 225,
+      "score": 92,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Lumières d’Afrique 2026-2027",
+        "Sigean en famille",
+        "festival de lanternes Aude"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
+      "category": "evenements",
+      "recentImpressions": 1145,
+      "recentClicks": 40,
+      "recentPosition": 6.816,
+      "retention": 1.568
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 372,
+      "recentClicks": 16,
+      "recentPosition": 4.938,
+      "retention": 1.005
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 213,
+      "recentClicks": 12,
+      "recentPosition": 5.667,
+      "retention": 1.954
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 1173,
+      "recentClicks": 10,
+      "recentPosition": 8.356,
+      "retention": 0.856
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 1886,
+      "recentClicks": 9,
+      "recentPosition": 7.96,
+      "retention": 1.134
+    },
+    {
+      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
+      "title": "Nevers en fête 2026: illuminations, marché de Noël et animations en famille",
+      "category": "evenements",
+      "recentImpressions": 871,
+      "recentClicks": 8,
+      "recentPosition": 9.162,
+      "retention": 0.529
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 468,
+      "recentClicks": 8,
+      "recentPosition": 7.382,
+      "retention": 0.914
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 267,
+      "recentClicks": 7,
+      "recentPosition": 8.637,
+      "retention": 1.064
+    },
+    {
+      "url": "/articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/",
+      "title": "Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants?",
+      "category": "cuisine",
+      "recentImpressions": 86,
+      "recentClicks": 6,
+      "recentPosition": 6.384,
+      "retention": 2.529
+    },
+    {
+      "url": "/articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/",
+      "title": "Noël à Brive 2026 en famille: animations, dates et parcours",
+      "category": "evenements",
+      "recentImpressions": 279,
+      "recentClicks": 5,
+      "recentPosition": 8.283,
+      "retention": 0.949
+    }
+  ],
+  "excluded": {
+    "expired": 223,
+    "cooling": 65
+  },
+  "warnings": [
+    "Certaines fenêtres de requêtes ne retournent aucune ligne GSC: 2.",
+    "Données Windsor.ai en cache lors du relevé (âge maximal: 238 min).",
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Catalogue ciblé (doublons et publications récentes)
+
+### Articles comparables et publications récentes
+
+- /articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/ | Ficelle picarde: la recette familiale des crêpes gratinées d'Amiens | cuisine | Amiens, Somme, Hauts-de-France
+- /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
+- /articles/sorties/ete-amiens-parc-saint-pierre-2026-famille/ | Un été à Amiens 2026 au parc Saint-Pierre: activités gratuites en famille | sorties | Amiens, Somme, Hauts-de-France
+- /articles/cuisine/garbure-landaise-la-recette-familiale-traditionnelle/ | Garbure landaise: la recette familiale traditionnelle | cuisine | Mont-de-Marsan, Landes, Nouvelle-Aquitaine
+- /articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/ | Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille | cuisine | Aigues-Mortes, Gard, Occitanie
+- /articles/voyages/ou-dormir-a-aigues-mortes-pour-visiter-a-pied-avec-des-enfants/ | Où dormir à Aigues-Mortes pour visiter à pied avec des enfants? | voyages | Aigues-Mortes, Gard, Occitanie
+- /articles/evenements/monument-jeu-d-enfant-2026-a-aigues-mortes-mini-sacre-ou-escape-game-avec-les-enfants/ | Monument jeu d’enfant à Aigues-Mortes: mini-sacre et escape game les 17 et 18 octobre 2026 | evenements | Aigues-Mortes, Gard, Occitanie
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ? | parentalite | Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/ | Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit? | parentalite | Eure-et-Loir, Centre-Val de Loire
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-bas-rhin-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Bas-Rhin: où aller avec un tout-petit? | parentalite | Bas-Rhin, Grand Est
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-cher-ou-aller-avec-son-tout-petit/ | Lieux d’accueil enfants-parents dans le Cher: où aller avec son tout-petit ? | parentalite | Cher, Centre-Val de Loire
+- /articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/ | Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux | activites | Nice, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/activites/le-pal-ou-touroparc-en-famille-quel-parc-choisir-en-2026/ | Le PAL ou Touroparc en famille: quel parc choisir en 2026? | activites
+- /articles/activites/parc-de-l-auxois-avec-des-enfants-comment-combiner-animaux-maneges-et-piscine/ | Parc de l'Auxois avec des enfants: comment combiner animaux, manèges et piscine | activites | Arnay-sous-Vitteaux, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/ | Parc animalier d'Auvergne en famille: billets, animaux et conseils de visite | activites | Ardes, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/ | Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger | parentalite | Bergerac, Dordogne, Nouvelle-Aquitaine
+- /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | LAEP à Rennes: où jouer gratuitement avec son enfant? | parentalite | Rennes, Ille-et-Vilaine, Bretagne
+- /articles/parentalite/laep-a-bastia-et-en-balagne-deux-lieux-gratuits-pour-les-tout-petits/ | LAEP à Bastia et en Balagne: deux lieux gratuits pour les tout-petits | parentalite | Bastia, Haute-Corse, Corse
+- /articles/parentalite/laep-autour-d-annecy-trois-lieux-pour-jouer-avec-son-tout-petit/ | LAEP autour d'Annecy: trois lieux pour jouer avec son tout-petit | parentalite | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/ | À Lyon, découvrir l’impression sur soie en famille chez Brochier | activites | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/evenements/exposition-papillons-a-lyon-visiter-le-musee-des-confluences-en-famille/ | Exposition Papillons à Lyon: visiter le musée des Confluences en famille | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/cuisine/a-chiconi-decouvrir-la-cuisine-mahoraise-en-famille/ | À Chiconi, découvrir la cuisine mahoraise en famille | cuisine | Chiconi, Mayotte, Mayotte
+- /articles/cuisine/a-claveisolles-decouvrir-comment-le-lait-de-chevre-devient-fromage-avec-les-enfants/ | À Claveisolles, découvrir comment le lait de chèvre devient fromage avec les enfants | cuisine | Claveisolles, Rhône, Auvergne-Rhône-Alpes
+- /articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/ | Langres en famille: deux musées gratuits le premier dimanche du mois | bons-plans | Langres, Haute-Marne, Grand Est
+- /articles/cuisine/visiter-la-divine-fromagerie-a-illoud-en-famille-prix-horaires-et-conseils/ | Visiter la Divine Fromagerie à Illoud en famille: prix, horaires et conseils | cuisine | Illoud, Haute-Marne, Grand Est
+- /articles/bons-plans/deux-musees-a-perigueux-en-famille-gratuites-et-billet-jumele/ | Deux musées à Périgueux en famille: gratuités et billet jumelé | bons-plans | Périgueux, Dordogne, Nouvelle-Aquitaine
+- /articles/parentalite/cote-parents-52-une-ecoute-gratuite-pour-les-parents-en-haute-marne/ | Côté Parents 52: une écoute gratuite pour les parents en Haute-Marne | parentalite | Saint-Dizier, Haute-Marne, Grand Est
+- /articles/sorties/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants/ | Château de Sully-sur-Loire en famille: visites et activités pour les enfants | sorties | Sully-sur-Loire, Loiret, Centre-Val de Loire
+- /articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/ | Parc floral d’Orléans gratuit en hiver: horaires et sortie avec les enfants | bons-plans | Orléans, Loiret, Centre-Val de Loire
+- /articles/maison/maison-de-vacances-dans-le-loiret-en-famille-les-criteres-a-verifier-avant-de-reserver/ | Maison de vacances dans le Loiret en famille: les critères à vérifier avant de réserver | maison | Orléans, Loiret, Centre-Val de Loire
+- /articles/activites/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/ | Aquarium de Touraine en famille: que voir avec les enfants ? | activites | Lussault-sur-Loire, Indre-et-Loire, Centre-Val de Loire
+- /articles/voyages/samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski/ | Samoëns en famille cet hiver: un premier séjour à la neige avec ou sans ski | voyages | Samoëns, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/sorties/musee-de-la-musique-mecanique-aux-gets-une-sortie-en-famille-qui-s-ecoute/ | Musée de la Musique Mécanique aux Gets: une sortie en famille qui s'écoute | sorties | Les Gets, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/maison/renovation-energetique-en-haute-savoie-jusqu-a-3-000-d-aide-departementale/ | Rénovation énergétique en Haute-Savoie: jusqu'à 3 000 € d'aide départementale | maison | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/evenements/flottins-d-evian-2026-un-village-de-noel-en-bois-flotte-a-decouvrir-en-famille/ | Flottins d’Évian 2026: un village de Noël en bois flotté à découvrir en famille | evenements | Évian-les-Bains, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/evenements/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille/ | Cité immersive des Fables à Paris: découvrir La Fontaine en famille | evenements | Paris, Paris, Île-de-France
 - /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
 - /articles/activites/stages-de-science-a-la-cite-des-sciences-pendant-la-toussaint-2026-lequel-choisir-selon-l-age/ | Stages de science à la Cité des sciences à la Toussaint 2026: durées, âges et tarifs | activites | Paris, Paris, Île-de-France
 - /articles/evenements/rencontres-du-ciel-et-de-l-espace-2026-a-paris-que-choisir-avec-des-enfants/ | Rencontres du ciel et de l’espace 2026 à Paris: ateliers, âges et billets en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
-- /articles/sorties/vacances-de-la-toussaint-2026-a-la-cite-des-sciences-quels-ateliers-choisir-selon-l-age/ | Vacances de la Toussaint 2026 à la Cité des sciences: les ateliers numériques gratuits avec des enfants | sorties | Paris, Paris, Île-de-France
-- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/salon-du-chocolat-paris-2026-avec-des-enfants-quel-billet-choisir-et-quels-ateliers-reserver/ | Salon du Chocolat Paris 2026 avec des enfants: quel billet choisir et quels ateliers réserver | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/ | Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ? | evenements | Lozère, Occitanie
+- /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/bons-plans/pass-lozere-comment-profiter-des-reductions-en-famille/ | Pass'Lozère: comment profiter des réductions en famille | bons-plans | Mende, Lozère, Occitanie
+- /articles/evenements/bedecine-2026-a-illzach-en-famille-ateliers-et-spectacles-selon-l-age/ | Bédéciné 2026 à Illzach en famille: ateliers, spectacles et billets | evenements | Illzach, Haut-Rhin, Grand Est
+- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
+- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
+- /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille | evenements | Champs-sur-Marne, Seine-et-Marne, Île-de-France
+- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/cirque-de-noel-d-alsace-2026-a-eckbolsheim-quelle-seance-choisir-avec-des-enfants/ | Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille | evenements | Eckbolsheim, Bas-Rhin, Grand Est
+- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
+- /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | Visite Disney à Strasbourg au 5e Lieu: dates et billets de Noël 2026 | activites | Strasbourg, Bas-Rhin, Grand Est
+- /articles/vie-pratique/parking-relais-a-strasbourg-en-famille-comment-choisir-son-p-r-et-son-forfait/ | Parking-relais à Strasbourg en famille: comment choisir son P+R et son forfait | vie-pratique | Strasbourg, Bas-Rhin, Grand Est
+- /articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/ | Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille | evenements | Sigean, Aude, Occitanie
+- /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | Réserve Africaine de Sigean: combien de temps prévoir entre safari et visite à pied ? | sorties | Sigean, Aude, Occitanie
+- /articles/evenements/chambly-kids-festival-2027-quatre-spectacles-pour-les-enfants-dates-et-ages/ | Chambly Kids Festival 2027: quatre spectacles pour les enfants, dates et âges | evenements | Chambly, Oise, Hauts-de-France
+- /articles/evenements/festival-tete-de-mioche-2027-a-l-horme-quels-spectacles-choisir-avec-les-enfants/ | Festival Tête de mioche 2027 à L'Horme: quels spectacles choisir avec les enfants ? | evenements | L'Horme, Loire, Auvergne-Rhône-Alpes
+- /articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/ | Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants | evenements | Le Mans, Sarthe, Pays de la Loire
+- /articles/voyages/le-mans-sans-voiture-avec-des-enfants-ou-dormir-et-comment-organiser-un-week-end/ | Le Mans sans voiture avec des enfants: où dormir et comment organiser un week-end | voyages | Le Mans, Sarthe, Pays de la Loire
+- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
+- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
+- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/activites/parc-animalier-des-angles-en-famille-quel-circuit-choisir-et-comment-preparer-la-visite/ | Parc animalier des Angles en famille: quel circuit choisir et comment préparer la visite ? | activites | Les Angles, Pyrénées-Orientales, Occitanie
+- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
+- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
+- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
+- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
 - /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
-- /articles/sorties/musee-grevin-a-paris-en-famille-que-voir-et-quel-billet-choisir/ | Musée Grévin à Paris en famille: que voir et quel billet choisir? | sorties | Paris, Paris, Île-de-France
-- /articles/evenements/cite-immersive-des-fables-a-paris-decouvrir-la-fontaine-en-famille/ | Cité immersive des Fables à Paris: découvrir La Fontaine en famille | evenements | Paris, Paris, Île-de-France
-- /articles/bons-plans/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir/ | Sainte-Chapelle et Conciergerie en famille à Paris: quels billets choisir ? | bons-plans | Paris, Paris, Île-de-France
-- /articles/vie-pratique/changer-de-gare-a-paris-avec-des-enfants-preparer-sa-correspondance/ | Changer de gare à Paris avec des enfants: préparer sa correspondance | vie-pratique | Paris, Paris, Île-de-France
-- /articles/parentalite/maisons-des-1000-premiers-jours-a-paris-deux-adresses-pour-les-parents-et-les-bebes/ | Maisons des 1000 premiers jours à Paris: deux adresses pour les parents et les bébés | parentalite | Paris, Paris, Île-de-France
-- /articles/activites/atelier-musical-gratuit-a-paris-le-18-novembre-2026-fabriquer-un-baton-de-pluie-des-6-ans/ | Atelier bâton de pluie gratuit à Paris le 18 novembre 2026: dès 6 ans | activites | Paris, Paris, Île-de-France
-- /articles/activites/lecture-d-hiver-gratuite-a-paris-le-12-decembre-2026-deux-seances-pour-les-1-3-ans/ | Lecture d'hiver gratuite à Paris le 12 décembre 2026: deux séances pour les 1-3 ans | activites | Paris, Paris, Île-de-France
-- /articles/evenements/spectacle-de-noel-gratuit-a-paris-le-5-decembre-2026-p-tit-loup-et-la-magie-en-famille/ | Spectacle de Noël gratuit à Paris le 5 décembre 2026: Mon p'tit loup magique | evenements | Paris, Paris, Île-de-France
-- /articles/activites/bricolages-de-noel-gratuits-a-paris-le-19-decembre-2026-creer-en-famille-des-4-ans/ | Bricolages de Noël gratuits à Paris le 19 décembre 2026: un atelier dès 4 ans | activites | Paris, Paris, Île-de-France
-- /articles/activites/atelier-deco-de-noel-gratuit-a-paris-le-28-novembre-2026-creer-en-recup-art-des-8-ans/ | Atelier déco de Noël gratuit à Paris le 28 novembre 2026: bricolage dès 8 ans | activites | Paris, Paris, Île-de-France
+- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | Nevers en fête 2026: illuminations, marché de Noël et animations en famille | evenements | Nevers, Nièvre, Bourgogne-Franche-Comté
+- /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | Noël 2026 à Paris La Défense en famille: marché, animations et patinoire | evenements | Puteaux, Hauts-de-Seine, Île-de-France
+- /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | Noël à Caen 2026 en famille: marché de Noël et visite illuminée | evenements | Caen, Calvados, Normandie
+- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
+- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
+- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
+- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
+- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
+- /articles/bons-plans/musverre-en-famille-gratuites-et-contes-a-sars-poteries/ | MusVerre en famille: gratuités et contes à Sars-Poteries | bons-plans | Sars-Poteries, Nord, Hauts-de-France
+- /articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/ | Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants? | cuisine | Essonne, Île-de-France
+- /articles/cuisine/atelier-cuisine-parent-enfant-a-nantes-gratuit-au-breil-ou-cours-prive/ | Ateliers cuisine parent-enfant à Nantes: où cuisiner ensemble? | cuisine | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/cuisine/ateliers-de-cuisine-parent-enfant-a-toulouse-chocolat-patisserie-ou-menu-complet/ | Ateliers de cuisine parent-enfant à Toulouse: chocolat, pâtisserie ou menu complet ? | cuisine | Toulouse, Haute-Garonne, Occitanie
+- /articles/cuisine/ateliers-de-cuisine-pour-enfants-a-montpellier-ou-aller-selon-leur-age/ | Ateliers de cuisine pour enfants à Montpellier: où aller selon leur âge? | cuisine | Montpellier, Hérault, Occitanie
+- /articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/ | Noël à Brive 2026 en famille: animations, dates et parcours | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
+- /articles/evenements/foire-du-livre-de-brive-2026-en-famille-quel-jour-venir-avec-les-enfants/ | Foire du livre de Brive 2026 en famille: dates, auteurs jeunesse et conseils de visite | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
+- /articles/maison/meubles-d-occasion-dans-l-eure-ou-s-equiper-a-petit-prix/ | Meubles d’occasion dans l’Eure: où s’équiper à petit prix | maison | Eure, Normandie
+- /articles/vie-pratique/ludotheques-de-la-nievre-ou-emprunter-des-jeux-en-famille/ | Ludothèques de la Nièvre: où emprunter des jeux en famille | vie-pratique | Nièvre, Bourgogne-Franche-Comté
+- /articles/activites/pripris-de-yiyi-en-famille-decouvrir-les-marais-de-sinnamary/ | Pripris de Yiyi en famille: découvrir les marais de Sinnamary | activites | Sinnamary, Guyane, Guyane
 - /articles/evenements/ti-bwa-au-coeur-a-basse-terre-un-conte-musical-a-decouvrir-en-famille/ | Ti Bwa au cœur à Basse-Terre: un conte musical à découvrir en famille | evenements | Basse-Terre, Guadeloupe, Guadeloupe
+- /articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/ | Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ? | bons-plans | Haut-Rhin, Grand Est
 - /articles/evenements/les-petits-as-2027-a-tarbes-en-famille-onze-jours-de-tennis-en-acces-gratuit/ | Les Petits As 2027 à Tarbes en famille: onze jours de tennis en accès gratuit | evenements | Tarbes, Hautes-Pyrénées, Occitanie
+- /articles/cuisine/garbure-bearnaise-en-famille-recette-et-astuces-pour-reussir-cette-soupe-repas/ | Garbure béarnaise en famille: recette et astuces pour réussir cette soupe-repas | cuisine | Pyrénées-Atlantiques, Nouvelle-Aquitaine
+- /articles/vie-pratique/arriver-a-lyon-en-train-avec-des-enfants-part-dieu-perrache-et-transports/ | Arriver à Lyon en train avec des enfants: Part-Dieu, Perrache et transports | vie-pratique | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/voyages/zoo-d-amneville-en-famille-en-hiver-preparer-sa-visite/ | Zoo d’Amnéville en famille en hiver: préparer sa visite | voyages | Amnéville, Moselle, Grand Est
+- /articles/activites/musee-de-la-gendarmerie-nationale-a-melun-que-decouvrir-en-famille/ | Musée de la Gendarmerie nationale à Melun: que découvrir en famille? | activites | Melun, Seine-et-Marne, Île-de-France
+- /articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/ | À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents | sorties | San-Nicolao, Haute-Corse, Corse
+- /articles/cuisine/tourtons-du-champsaur-maison-la-recette-des-petits-chaussons-croustillants/ | Tourtons du Champsaur maison: la recette des petits chaussons croustillants | cuisine | Hautes-Alpes, Provence-Alpes-Côte d’Azur
+- /articles/maison/renover-sa-maison-dans-l-indre-ou-trouver-des-conseils-gratuits-avant-les-travaux/ | Rénover sa maison dans l'Indre: où trouver des conseils gratuits avant les travaux? | maison | Indre, Centre-Val de Loire
+- /articles/sorties/musee-zoologique-de-strasbourg-en-famille-a-la-decouverte-du-monde-animal/ | Musée zoologique de Strasbourg en famille: à la découverte du monde animal | sorties | Strasbourg, Bas-Rhin, Grand Est
+- /articles/activites/beauval-en-hiver-en-famille-animaux-serres-et-parcours-adaptes-aux-enfants/ | Beauval en hiver en famille: animaux, serres et parcours adaptés aux enfants | activites | Saint-Aignan, Loir-et-Cher, Centre-Val de Loire
 - /articles/evenements/moufl-et-compagnie-2027-une-sortie-en-famille-pres-de-saint-brieuc/ | Moufl’et Compagnie 2027: une sortie en famille près de Saint-Brieuc | evenements | Côtes-d'Armor, Bretagne
+- /articles/bons-plans/musees-de-sete-en-famille-gratuites-tarifs-reduits-et-pass/ | Musées de Sète en famille: gratuités, tarifs réduits et pass | bons-plans | Sète, Hérault, Occitanie
 - /articles/evenements/a-montbeliard-une-exposition-sur-le-corps-pour-les-3-6-ans/ | À Montbéliard, une exposition sur le corps pour les 3-6 ans | evenements | Montbéliard, Doubs, Bourgogne-Franche-Comté
+- /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/ | Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles? | parentalite | Landes, Nouvelle-Aquitaine
+- /articles/vie-pratique/transport-scolaire-dans-le-puy-de-dome-voyager-aussi-pendant-les-vacances-avec-scolaire/ | Transport scolaire dans le Puy-de-Dôme: voyager aussi pendant les vacances avec Scolaire+ | vie-pratique | Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/voyages/grotte-chauvet-2-en-famille-preparer-sa-visite-en-ardeche/ | Grotte Chauvet 2 en famille: préparer sa visite en Ardèche | voyages | Vallon-Pont-d’Arc, Ardèche, Auvergne-Rhône-Alpes
+- /articles/maison/composter-a-bethune-bruay-quel-composteur-choisir-pour-sa-famille/ | Composter à Béthune-Bruay: quel composteur choisir pour sa famille? | maison | Pas-de-Calais, Hauts-de-France
+- /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | Lieux d'accueil enfants-parents en Essonne: où rencontrer d'autres familles? | parentalite | Essonne, Île-de-France
+- /articles/activites/parc-animalier-de-la-barben-en-famille-preparer-sa-visite-en-hiver/ | Parc animalier de La Barben en famille: préparer sa visite en hiver | activites | La Barben, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/evenements/dinosaures-de-provence-a-marseille-les-fossiles-a-decouvrir-en-famille/ | Dinosaures de Provence à Marseille: les fossiles à découvrir en famille | evenements | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/evenements/la-folle-journee-de-nantes-2027-en-famille-decouvrir-beethoven-avec-les-enfants/ | La Folle Journée de Nantes 2027 en famille: découvrir Beethoven avec les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/maison/compostage-dans-la-meuse-quelles-solutions-en-maison-ou-en-appartement/ | Compostage dans la Meuse: quelles solutions en maison ou en appartement? | maison | Meuse, Grand Est
+- /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/musee-de-la-romanite-en-famille-que-decouvrir-avec-les-enfants-a-nimes/ | Musée de la Romanité en famille: que découvrir avec les enfants à Nîmes? | voyages | Nîmes, Gard, Occitanie
+- /articles/activites/musee-du-pruneau-a-lafitte-sur-lot-une-visite-ludique-en-famille/ | Musée du Pruneau à Lafitte-sur-Lot: une visite ludique en famille | activites | Lafitte-sur-Lot, Lot-et-Garonne, Nouvelle-Aquitaine
 
 ### Historique Radar lié
 
-- opportunity | /articles/activites/atelier-deco-de-noel-gratuit-a-paris-le-28-novembre-2026-creer-en-recup-art-des-8-ans/ | 2026-11-05T23:35:44.031Z
-- opportunity | /articles/activites/atelier-musical-gratuit-a-paris-le-18-novembre-2026-fabriquer-un-baton-de-pluie-des-6-ans/ | 2026-11-06T12:30:50.449Z
-- opportunity | /articles/activites/bricolages-de-noel-gratuits-a-paris-le-19-decembre-2026-creer-en-famille-des-4-ans/ | 2026-11-06T03:27:40.597Z
-- refresh | /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | 2026-11-29T17:03:40.115Z
-- opportunity | /articles/activites/lecture-d-hiver-gratuite-a-paris-le-12-decembre-2026-deux-seances-pour-les-1-3-ans/ | 2026-11-06T09:33:42.136Z
-- refresh | /articles/parentalite/maisons-des-1000-premiers-jours-a-paris-deux-adresses-pour-les-parents-et-les-bebes/ | 2026-11-18T05:37:16.469Z
-- refresh | /articles/parentalite/maisons-des-1000-premiers-jours-a-paris-deux-adresses-pour-les-parents-et-les-bebes/ | 2026-12-02T09:29:48.072Z
 - opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
+- opportunity | /articles/evenements/monument-jeu-d-enfant-2026-a-aigues-mortes-mini-sacre-ou-escape-game-avec-les-enfants/ | 2026-10-10T17:38:43.806Z
+- refresh | /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | 2026-12-10T15:31:02.072Z
+- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
+- opportunity | /articles/evenements/noel-2026-a-paris-la-defense-en-famille-marche-animations-ou-patinoire/ | 2026-11-01T01:35:08.448Z
+- opportunity | /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | 2026-11-03T09:41:24.597Z
+- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
+- opportunity | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-10-30T21:26:32.584Z
+- refresh | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-11-23T07:35:53.457Z
+- opportunity | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-10-30T18:26:56.039Z
+- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-11-17T09:28:43.094Z
+- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-12-02T12:28:07.855Z
+- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
+- opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
+- refresh | /articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/ | 2026-12-09T14:27:04.596Z
+- refresh | /articles/bons-plans/parc-floral-d-orleans-gratuit-en-hiver-horaires-et-sortie-avec-les-enfants/ | 2026-11-08T07:28:43.032Z
+- refresh | /articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/ | 2026-11-27T09:00:22.858Z
+- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
 - opportunity | /articles/evenements/rencontres-du-ciel-et-de-l-espace-2026-a-paris-que-choisir-avec-des-enfants/ | 2026-11-04T05:34:42.508Z
-- refresh | /articles/bons-plans/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir/ | 2026-12-09T11:29:15.715Z
+- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-10-02T18:25:59.965Z
+- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-11-21T13:54:20.292Z
+- opportunity | /articles/activites/stages-de-science-a-la-cite-des-sciences-pendant-la-toussaint-2026-lequel-choisir-selon-l-age/ | 2026-10-04T05:39:23.036Z
+- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- opportunity | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-03T03:34:06.534Z
+- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
+- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
+- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-06T21:35:30.246Z
+- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
 
-### Phases 2 et 3
+## Travaux éditoriaux en cours
 
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
+### Publication en cours
 
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
+- Branche: automation/publication-20261212-1000-festival-plein-sens-a-charleville-mezieres-quels-spectacles-decouvrir-
+- HEAD: publication: phase 2 20261212-1000-festival-plein-sens-a-charleville-mezieres-quels-spectacles-decouvrir-
 
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
+---
+category: "evenements"
+title: "Festival Plein sens à Charleville-Mézières: quels spectacles voir en famille en février 2027 ?"
+subtitle: "Marionnettes, cirque et théâtre d’objets dès 3 ans"
+summary: "Du 9 au 14 février 2027, le festival Plein sens propose des sorties culturelles en famille à Charleville-Mézières, avec des spectacles à 6 €."
+keywords:
+  - "festival Plein sens 2027"
+  - "spectacles enfants Charleville-Mézières"
+  - "sortie famille Ardennes"
+location:
+  city: "Charleville-Mézières"
+  department: "Ardennes"
+  region: "Grand Est"
+eventEndsAt: "2027-02-14"
+sources:
+  - title: "Ville de Charleville-Mézières: festival Plein sens"
+    url: "https://www.charleville-mezieres.fr/calendrier/evenement/festival-plein-sens"
+  - title: "Théâtre de Charleville-Mézières: programmation Plein sens"
+    url: "https://tcm.charleville-mezieres.fr/spectacles/plein-sens/"
+  - title: "Théâtre de Charleville-Mézières: Mooooooooonstres"
+    url: "https://tcm.charleville-mezieres.fr/spectacle/mooooooooonstres/"
+  - title: "Théâtre de Charleville-Mézières: PYYKKI Lost in Laundryland"
+    url: "https://tcm.charleville-mezieres.fr/spectacle/pyykki-lost-in-laundryland/"
+---
+
+Du mardi 9 au dimanche 14 février 2027, Charleville-Mézières accueille la septième édition de Plein sens, un festival culturel pensé pour les enfants et leurs parents. Cette année, la métamorphose sert de fil conducteur aux spectacles et aux activités organisés au théâtre municipal et dans les lieux partenaires. Une occasion de découvrir la scène autrement, notamment avec des enfants encore trop jeunes pour suivre une longue pièce de théâtre.
+
+## Deux spectacles à découvrir le samedi 13 février
+
+### Mooooooooonstres: dès 3 ans
+
+Que deviennent les objets d'une chambre lorsque la lumière s'éteint ? Laurent Fraunié explore les peurs du coucher en donnant vie à des créatures inattendues. Ce spectacle sans dialogue du Collectif Label Brut aborde l'imaginaire nocturne avec humour. Sa durée relativement courte en fait une proposition intéressante pour une première sortie au théâtre, à condition que l'enfant soit à l'aise avec le thème des monstres.
+
+- Séances familiales à 11 h et 14 h.
+- Durée: 35 minutes.
+- Lieu: MCL Ma Bohème, 21 rue d'Aubilly.
+
+La [fiche officielle de Mooooooooonstres](https://tcm.charleville-mezieres.fr/spectacle/mooooooooonstres/) donne accès à la réservation.
+
+### PYYKKI Lost in Laundryland: dès 4 ans
+
+Deux personnages cherchent à comprendre pourquoi les chaussettes disparaissent au lavage. La compagnie finlandaise Portmanteau transforme cette énigme domestique en spectacle visuel où se rencontrent acrobaties, danse, marionnettes et illusions. Une proposition particulièrement adaptée aux enfants qui aiment les surprises visuelles.
+
+- Séance familiale à 15 h 30.
+- Durée: 55 minutes.
+- Lieu: théâtre municipal, place du Théâtre.
+
+Un goûter est prévu après la représentation, selon la [fiche officielle de PYYKKI](https://tcm.charleville-mezieres.fr/spectacle/pyykki-lost-in-laundryland/), qui permet également de réserver.
+
+Les deux spectacles proposent aussi des séances scolaires le vendredi 12 février. Pour une sortie avec des enfants de 4 ans ou plus, il est possible d'envisager les deux représentations du samedi en choisissant Mooooooooonstres à 11 h, ce qui laisse une vraie pause entre les spectacles.
+
+## Des activités pour prolonger la sortie
+
+Le [programme du théâtre consacré au festival](https://tcm.charleville-mezieres.fr/spectacles/plein-sens/) annonce notamment un atelier autour du vélo et l'exposition Animorama le samedi 13 février à partir de 10 h. Le dimanche 14 février, l'atelier Kinêtikos est annoncé à 10 h 30 et la projection Dimanche Bizarroïde à 15 h.
+
+La séance de Chut... la forêt du mercredi 10 février est déjà indiquée complète au 12 décembre 2026. Le programme détaillé du festival reste annoncé à venir: consultez les fiches des activités avant de vous déplacer, notamment pour connaître les âges conseillés et les éventuelles inscriptions.
+
+## Quel budget prévoir et comment réserver ?
+
+La [ville de Charleville-Mézières](https://www.charleville-mezieres.fr/calendrier/evenement/festival-plein-sens) annonce un tarif de 6 € par spectacle et la gratuité des autres activités. Le pass tribu ramène le prix à 5 € par billet à partir de trois places achetées pour une même représentation. Une famille de quatre personnes peut ainsi prévoir 20 € pour un spectacle ou 40 € pour les deux propositions du samedi avec ce tarif.
+
+Les réservations des spectacles se font depuis leurs fiches sur le site du théâtre. Pour vérifier les disponibilités, les modalités du pass tribu ou les conditions d'accueil propres à votre enfant, contactez la billetterie au 03 24 32 44 50 ou à billetterie.theatre@mairie-charlevillemezieres.fr. Les places disponibles et les modalités d'inscription aux activités gratuites restent à vérifier avant la sortie.
+
+
+### Destination en cours
+
+- Branche: automation/destination-20261010-0720-vincennes
+- HEAD: content: destination candidate Vincennes
+
+---
+result: enriched
+kind: city
+name: "Vincennes"
+url: "/destinations/ile-de-france/val-de-marne/vincennes/"
+intro:
+  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
+sections:
+  - title: "Une journée sur place : associer le château au Parc floral"
+    paragraphs:
+      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
+      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
+  - title: "Sur deux jours, garder le zoo pour une autre sortie"
+    paragraphs:
+      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
+      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
+  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
+    paragraphs:
+      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
+accommodation:
+  title: "Où dormir selon les sorties prévues ?"
+  paragraphs:
+    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
+sources:
+  - title: "Fam Space - Destination Vincennes et ses deux articles"
+    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Château de Vincennes en famille"
+    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
+    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
+    accessedAt: "2026-10-10"
+  - title: "Ville de Paris - Parc floral de Paris"
+    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Informations pratiques"
+    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
+    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
+    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Services et conseils de visite"
+    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
+    accessedAt: "2026-10-10"
+---
+
+### Destination en cours
+
+- Branche: automation/destination-20261013-0112-haut-rhin
+- HEAD: content: destination Haut-Rhin enrichment candidate
+
+---
+result: enriched
+kind: department
+name: "Haut-Rhin"
+url: "/destinations/grand-est/haut-rhin/"
+intro:
+  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
+sections:
+  - title: "Colmar pour les villages, Mulhouse pour les musées"
+    paragraphs:
+      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
+      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
+  - title: "Deux parcs à Ungersheim : prévoir deux journées"
+    paragraphs:
+      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
+      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
+  - title: "Ne pas confondre train et bus touristique"
+    paragraphs:
+      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
+accommodation:
+  title: "Où se baser dans le Haut-Rhin ?"
+  paragraphs:
+    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
+sources:
+  - title: "Fam Space - Haut-Rhin"
+    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
+    accessedAt: "2026-10-13"
+  - title: "Mulhouse Tourisme - Transports en commun"
+    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
+    accessedAt: "2026-10-13"
+  - title: "Parc du Petit Prince - Informations pratiques"
+    url: "https://parcdupetitprince.com/infos-pratiques"
+    accessedAt: "2026-10-13"
+  - title: "Écomusée d'Alsace - Accès"
+    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
+    accessedAt: "2026-10-13"
+  - title: "Ville de Turckheim - Accès"
+    url: "https://www.turckheim.fr/acces-et-plan/"
+    accessedAt: "2026-10-13"
+  - title: "Office de tourisme de Colmar - Kut'zig"
+    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
+    accessedAt: "2026-10-13"
+---
+
+### Phase 1 - refresh
+
+Écris `radar-request.md` avec seulement la décision éditoriale:
+
+```yaml
+---
+action: start
+mode: refresh
+targetUrl: "/articles/categorie/slug/"
+decision: "Décision précise du lecteur à mieux servir"
+affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
+
+### Phase 1 - opportunity
+
+Écris le minimum éditorial nécessaire au futur article:
+
+```yaml
+---
+action: start
+mode: opportunity
+title: "Titre de travail"
+subtitle: "Sous-titre utile"
+summary: "Résumé"
+category: sorties
+location:
+  city: "Ville"
+  department: "Département"
+  region: "Région"
+keywords:
+  - "mot-clé utile"
+sources:
+  - title: "Source officielle"
+    url: "https://..."
+gscSignal: strong_page
+gscSourceUrl: "/articles/categorie/page-forte/"
+decision: "Décision précise du lecteur"
+affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
 
 ## Écriture autorisée
 
