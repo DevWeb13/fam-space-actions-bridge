@@ -581,3 +581,4 @@ automation/image-20261211-1945-meubles-eure-meridienne-68d6e67|48a67ba4783d50577
 automation/image-20261211-1945-meubles-eure-meridienne-68d6e67|e85fb7b1786527f01b7f8aac4f76b6fa4e0f2b6d
 automation/image-20261212-0819-savoie-deuxsevres-travelling-dragon-ea3ab3|376c767b4730538710180171cdf3dc6f8fe246bf
 automation/image-20261212-0819-savoie-deuxsevres-travelling-dragon-ea3ab3|48236b09134791700cbdae3e3f56c8910e64b913
+automation/image-20261212-1333-plein-sens-compost-thoiry-74cfd5|b1a19f0edeea6dab1af8d52d45195d3c677682de
