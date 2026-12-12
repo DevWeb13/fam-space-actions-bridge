@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,83 +14,149 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Deux-Sèvres
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Ludothèques en Deux-Sèvres : jouer et emprunter des jeux en famille sans se ruiner. Comparer les services de proximité de Niort, Parthenay, Bressuire et du Cerizéen, particulièrement utiles pendant l'hiver et toute l'année. Une ludothèque permet de découvrir des jeux sur place ou de les emprunter plutôt que de les acheter.
-
-## Besoin du lecteur
-Identifier le service le plus proche, distinguer jeu sur place et prêt, comprendre les abonnements, cautions, conditions de retour et possibilités pour les anniversaires ou les jeunes enfants.
-
-## Valeur éditoriale
-Niort Agglo : inscription et prêt gratuits même pour les non-résidents, jeux à rendre au lieu d'emprunt (Niort ou Magné), accueil petite enfance sur inscription et prêt de jeux de fête (jusqu'à trois, trois à cinq jours). Parthenay : plus de 4 000 jeux et jouets, deux jeux pour trois semaines, carte à 17 € pour les habitants de la communauté de communes et 27,50 € hors territoire. Bressuire : adhésion familiale Dé en Bulles à 15 € pour 2026-2027, chèque de caution de 60 € distinct du prix. Cerizéen : séances itinérantes gratuites, calendrier jusqu'en juin 2027, prochaine date annoncée le 13 janvier à Montravers. Vérifier les conditions exactes du prêt itinérant, les horaires de vacances et les modalités d'accès sur place avant rédaction ; ne pas assimiler gratuité des animations et gratuité du prêt partout. Sujet durable, distinct des six publications récentes. Autres pistes examinées : bus gratuits Tanlib (angle moins riche et déjà bien documenté), bibliothèques gratuites (moins spécifique au jeu), animations de Noël (durée insuffisante).
-
-## Affiliation
-Recherche combinée des ludothèques locales et des plateformes GetYourGuide, Tiqets, Klook, KKday et Wegotrip sans offre correspondante identifiée. Le service principal relève de réseaux publics ou associatifs, avec inscription directe ou HelloAsso pour Dé en Bulles. Pas de besoin naturel d'hébergement, de location ou de transfert pour ce guide de services de proximité ; ne pas ajouter de séjour artificiel. Conserver les liens directs utiles. Recherche partenaire non exhaustive au niveau des catalogues internes.
-
-## Sources de départ
-- https://mediatheques.niortagglo.fr/page/foire-aux-questions
-- https://mediatheques.niortagglo.fr/page/sinscrire
-- https://mediatheques.niortagglo.fr/page/emprunter-prolonger
-- https://mediatheques.niortagglo.fr/page/emprunter-des-jeux-de-fete
-- https://mediatheques.niortagglo.fr/mediatheque/niort-medialudotheque
-- https://www.parthenay.fr/animee/mediatheque-et-ludotheque
-- https://www.ville-bressuire.fr/contacts/ludotheque/
-- https://www.helloasso.com/associations/de-en-bulles/adhesions/adhesion-annuelle-de-en-bulles
-- https://cerizeen.csc79.org/Jeux-et-Compagnie-la-ludotheque.html
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "bons-plans"
+title: "Ludothèques en Deux-Sèvres: où jouer et emprunter des jeux en famille ?"
+subtitle: "De Niort au Cerizéen, quatre services pour renouveler ses jeux à petit prix"
+summary: "Découvrez les ludothèques des Deux-Sèvres, leurs abonnements, les prêts gratuits à Niort et les rendez-vous itinérants près de Cerizay."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "ludothèque Deux-Sèvres"
+  - "prêt de jeux Niort"
+  - "ludothèque Parthenay"
+  - "ludothèque Bressuire"
+  - "ludothèque Cerizay"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Deux-Sèvres"
+  region: "Nouvelle-Aquitaine"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Niort Agglo: inscriptions et retours"
+    url: "https://mediatheques.niortagglo.fr/page/foire-aux-questions"
+  - title: "Médialudothèque de Niort"
+    url: "https://mediatheques.niortagglo.fr/mediatheque/niort-medialudotheque"
+  - title: "Niort Agglo: jeux de fête"
+    url: "https://mediatheques.niortagglo.fr/page/emprunter-des-jeux-de-fete"
+  - title: "Ville de Parthenay: ludothèque"
+    url: "https://www.parthenay.fr/animee/mediatheque-et-ludotheque"
+  - title: "Ville de Bressuire: ludothèque"
+    url: "https://www.ville-bressuire.fr/contacts/ludotheque/"
+  - title: "Dé en Bulles: adhésion"
+    url: "https://www.helloasso.com/associations/de-en-bulles/adhesions/adhesion-annuelle-de-en-bulles"
+  - title: "Centre socioculturel du Cerizéen: Jeux et Compagnie"
+    url: "https://cerizeen.csc79.org/Jeux-et-Compagnie-la-ludotheque.html"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Un jeu de société qui plaît pendant trois semaines, un puzzle devenu trop facile ou des jouets dont les enfants se lassent: avant de remplir un nouveau placard, pensez aux ludothèques. Dans les Deux-Sèvres, plusieurs établissements permettent de découvrir des jeux, de demander conseil et d'emprunter de quoi renouveler les activités à la maison. Les conditions varient selon le territoire, de la gratuité à l'abonnement annuel.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Niort et Magné: emprunter gratuitement, même sans habiter l'agglomération
+
+Le réseau de Niort Agglo propose une inscription gratuite pour les adultes comme pour les enfants, y compris ceux qui résident en dehors de l'agglomération. Pour obtenir une carte valable un an, munissez-vous d'une pièce d'identité et d'un justificatif de domicile datant de moins de trois mois. Une autorisation du responsable légal est nécessaire pour les mineurs.
+
+Attention à une particularité du réseau: les jeux empruntés à Niort ou à Magné doivent être rapportés dans leur établissement d'origine, et non dans une boîte de retour ou une autre médiathèque. Les [conditions d'inscription et de restitution](https://mediatheques.niortagglo.fr/page/foire-aux-questions) sont détaillées sur le site du réseau.
+
+À Niort, la médialudothèque occupe le premier étage du bâtiment C du centre Du Guesclin, place Chanzy. On peut aussi y jouer sur place. Les mercredis et samedis, elle accueille le public de 10h à 12h30 et de 14h à 18h. Les mardis et vendredis, elle ouvre de 16h à 18h en période scolaire et dès 14h pendant les vacances.
+
+Pour les tout-petits, un accueil des 0-3 ans est proposé le jeudi matin en période scolaire, sur inscription. Consultez la [fiche de la médialudothèque](https://mediatheques.niortagglo.fr/mediatheque/niort-medialudotheque) pour les horaires et fermetures exceptionnelles.
+
+### Des jeux pour un anniversaire
+
+La médialudothèque prête également des jeux de fête, notamment des jeux d'adresse et des versions grand format de jeux classiques. Vous pouvez en réserver jusqu'à trois pour une même occasion, pour une durée de trois à cinq jours. Les réservations peuvent être anticipées de plusieurs mois.
+
+Pour choisir les jeux et convenir des horaires de retrait et de restitution, contactez l'équipe au 05 49 78 91 62. Certains modèles sont encombrants: prévoyez un véhicule adapté et consultez les [modalités du prêt de jeux de fête](https://mediatheques.niortagglo.fr/page/emprunter-des-jeux-de-fete) avant de vous déplacer.
+
+## Parthenay: plus de 4 000 jeux et jouets
+
+La ludothèque communautaire se trouve dans le hall du Palais des congrès, au 22 boulevard de la Meilleraye. Son catalogue est particulièrement intéressant pour les familles qui souhaitent varier les jeux au fil de l'année. Un service de retrait après réservation est également proposé.
+
+La carte annuelle permet d'emprunter deux jeux pendant trois semaines maximum. Elle coûte:
+
+- **17 €** pour les habitants de la communauté de communes Parthenay-Gâtine;
+- **27,50 €** pour les personnes résidant en dehors de ce territoire.
+
+Ne confondez pas cet abonnement avec celui de la médiathèque, qui est gratuit. Les conditions sont différentes pour les jeux.
+
+La [page municipale de la ludothèque](https://www.parthenay.fr/animee/mediatheque-et-ludotheque) donne accès au catalogue et aux tarifs. Elle indique les horaires de permanence téléphonique, mais ceux-ci ne constituent pas des horaires garantis d'accueil du public. Pour préparer une visite, notamment pendant les vacances, vérifiez les créneaux auprès de l'équipe au 05 49 94 24 43.
+
+## Bressuire: une adhésion pour toute la famille
+
+L'association Dé en Bulles gère la ludothèque située au 3 rue de la Vergne, passage de la Poste. L'adhésion annuelle familiale est affichée à **15 €** sur son [formulaire d'inscription HelloAsso](https://www.helloasso.com/associations/de-en-bulles/adhesions/adhesion-annuelle-de-en-bulles). Pour la valider, l'association demande également un chèque de caution de 60 €. Cette garantie est distincte du prix de l'adhésion: il ne s'agit pas d'un abonnement à 75 €.
+
+La ludothèque accueille notamment les familles le mercredi de 10h à 12h et de 14h à 18h, ainsi que le samedi de 10h à 12h30 et de 14h à 17h. Pendant les vacances scolaires, les créneaux du mardi et du vendredi passent à 14h-18h.
+
+Les [horaires et coordonnées publiés par la ville](https://www.ville-bressuire.fr/contacts/ludotheque/) permettent de préparer un premier passage. Avant de souscrire, demandez à l'association combien de jeux vous pourrez emprunter simultanément, pour quelle durée et à quelles conditions la caution sera restituée. Ces modalités ne sont pas précisées dans le formulaire d'adhésion consulté.
+
+## Autour de Cerizay: une ludothèque qui vient dans les villages
+
+Si vous habitez dans le nord-ouest du département, le service itinérant Jeux et Compagnie du centre socioculturel du Cerizéen évite de devoir systématiquement rejoindre une grande ville pour jouer. Il propose des matinées gratuites ouvertes à tous, avec des jeux à découvrir sur place et des possibilités d'emprunt.
+
+Les prochains rendez-vous annoncés pour 2027 se déroulent de 9h30 à midi:
+
+- 13 janvier: Montravers, salle Gabilly;
+- 17 février et 14 avril: Cerizay, centre socioculturel;
+- 17 mars: Courlay, Espace du Midi;
+- 12 mai: Combrand, salle du Millénaire;
+- 16 juin: Montigny, salle Samuel Papineau.
+
+Retrouvez le [calendrier du centre socioculturel](https://cerizeen.csc79.org/Jeux-et-Compagnie-la-ludotheque.html) avant chaque déplacement. La gratuité des matinées est confirmée, mais le coût éventuel du prêt à domicile, sa durée et les lieux de restitution ne sont pas détaillés. Renseignez-vous sur place avant d'emporter un jeu, surtout si la prochaine étape se déroule dans une autre commune.
+
+## Profiter du prêt sans acheter inutilement
+
+Pour un enfant qui découvre les jeux de règles, une première visite est l'occasion de demander un jeu court adapté à son âge plutôt que de choisir uniquement d'après la boîte. Pour une fratrie, les jeux coopératifs peuvent être intéressants lorsque les niveaux diffèrent.
+
+Avant de prendre un abonnement, regardez surtout la distance à parcourir pour rendre les jeux et les horaires compatibles avec votre semaine. Une ludothèque proche, même payante, peut être plus pratique qu'un service gratuit éloigné. Et si vous envisagez d'acheter un jeu coûteux, l'emprunter d'abord permet de savoir s'il ressort réellement du placard après les premières parties.
+
+Tarifs et conditions consultés le 12 décembre 2026.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -119,4 +185,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
