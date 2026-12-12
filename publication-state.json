@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261212-1802-musee-national-de-la-marine-a-toulon-en-famille-des-maquettes-de-navir",
+  "lastProcessedCommit": "e630fd0338d18b8e04b689702583615a76825c39"
 }
