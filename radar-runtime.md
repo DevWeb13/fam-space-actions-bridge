@@ -757,6 +757,7 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/cuisine/ateliers-de-cuisine-pour-enfants-a-montpellier-ou-aller-selon-leur-age/ | Ateliers de cuisine pour enfants à Montpellier: où aller selon leur âge? | cuisine | Montpellier, Hérault, Occitanie
 - /articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/ | Noël à Brive 2026 en famille: animations, dates et parcours | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
 - /articles/evenements/foire-du-livre-de-brive-2026-en-famille-quel-jour-venir-avec-les-enfants/ | Foire du livre de Brive 2026 en famille: dates, auteurs jeunesse et conseils de visite | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
+- /articles/maison/meubles-d-occasion-dans-l-eure-ou-s-equiper-a-petit-prix/ | Meubles d’occasion dans l’Eure: où s’équiper à petit prix | maison | Eure, Normandie
 - /articles/vie-pratique/ludotheques-de-la-nievre-ou-emprunter-des-jeux-en-famille/ | Ludothèques de la Nièvre: où emprunter des jeux en famille | vie-pratique | Nièvre, Bourgogne-Franche-Comté
 - /articles/activites/pripris-de-yiyi-en-famille-decouvrir-les-marais-de-sinnamary/ | Pripris de Yiyi en famille: découvrir les marais de Sinnamary | activites | Sinnamary, Guyane, Guyane
 - /articles/evenements/ti-bwa-au-coeur-a-basse-terre-un-conte-musical-a-decouvrir-en-famille/ | Ti Bwa au cœur à Basse-Terre: un conte musical à découvrir en famille | evenements | Basse-Terre, Guadeloupe, Guadeloupe
@@ -786,7 +787,6 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
 - /articles/voyages/musee-de-la-romanite-en-famille-que-decouvrir-avec-les-enfants-a-nimes/ | Musée de la Romanité en famille: que découvrir avec les enfants à Nîmes? | voyages | Nîmes, Gard, Occitanie
 - /articles/activites/musee-du-pruneau-a-lafitte-sur-lot-une-visite-ludique-en-famille/ | Musée du Pruneau à Lafitte-sur-Lot: une visite ludique en famille | activites | Lafitte-sur-Lot, Lot-et-Garonne, Nouvelle-Aquitaine
-- /articles/maison/energie-et-humidite-en-isere-trois-kits-a-emprunter-pour-comprendre-son-logement/ | Énergie et humidité en Isère: trois kits à emprunter pour comprendre son logement | maison | Isère, Auvergne-Rhône-Alpes
 
 ### Historique Radar lié
 
@@ -822,84 +822,6 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
 
 ## Travaux éditoriaux en cours
-
-### Publication en cours
-
-- Branche: automation/publication-20261212-0556-composter-dans-les-pyrenees-orientales-quelles-solutions-pour-une-mais
-- HEAD: publication: phase 3 20261212-0556-composter-dans-les-pyrenees-orientales-quelles-solutions-pour-une-mais
-
----
-category: "maison"
-title: "Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ?"
-subtitle: "Bacs gratuits ou à 10 €, compostage de quartier et solutions sans jardin"
-summary: "Découvrez comment obtenir un composteur dans les Pyrénées-Orientales, trouver une solution collective et trier vos déchets de cuisine."
-keywords:
-  - "compostage Pyrénées-Orientales"
-  - "composteur gratuit Perpignan"
-  - "compostage Vallespir"
-  - "compostage Conflent Canigó"
-location:
-  department: "Pyrénées-Orientales"
-  region: "Occitanie"
-sources:
-  - title: "Perpignan Méditerranée Métropole - Composter"
-    url: "https://perpignanmediterraneemetropole.fr/les-dechets/composter/"
-  - title: "Perpignan Méditerranée Métropole - Guide du tri"
-    url: "https://perpignanmediterraneemetropole.fr/guide-du-tri-selectif/"
-  - title: "Communauté de communes du Vallespir - Obtenir un composteur"
-    url: "https://cc.vallespir.com/vivre-et-habiter/valorisation-et-gestion-des-dechets/obtenir-un-composteur/"
-  - title: "Communauté de communes du Vallespir - Réduire ses déchets"
-    url: "https://cc.vallespir.com/vivre-et-habiter/valorisation-et-gestion-des-dechets/reduction-des-dechets/"
-  - title: "Communauté de communes Conflent Canigó - Compostage"
-    url: "https://www.conflentcanigo.fr/compostage"
----
-
-Épluchures, marc de café, fruits abîmés: une partie des déchets de cuisine peut devenir du compost pour le potager ou les jardinières. Depuis janvier 2024, les collectivités doivent proposer une solution de tri à la source des biodéchets. Cela ne signifie pas que chaque famille doit acheter un composteur.
-
-Dans les Pyrénées-Orientales, les démarches dépendent de votre commune. Voici trois dispositifs locaux et les possibilités à envisager si vous vivez en appartement. Les tarifs et modalités publiés ont été consultés le 12 décembre 2026.
-
-## Où obtenir un composteur individuel ?
-
-### Perpignan et sa métropole: un bac gratuit
-
-Les habitants des 37 communes de Perpignan Méditerranée Métropole, dont Canet-en-Roussillon, Rivesaltes et Saint-Estève, peuvent demander un composteur sans frais.
-
-Téléchargez la charte disponible sur la [page de demande de composteur de la métropole](https://perpignanmediterraneemetropole.fr/les-dechets/composter/), complétez-la puis remettez-la à votre mairie. Le service déchets répond au 04 68 08 63 40.
-
-### Vallespir: un composteur à 10 €
-
-Si vous habitez dans la communauté de communes du Vallespir, autour de Céret, le bac individuel coûte 10 €. Vous pouvez télécharger le [formulaire de commande](https://cc.vallespir.com/vivre-et-habiter/valorisation-et-gestion-des-dechets/obtenir-un-composteur/) ou vous adresser au siège intercommunal, 2 avenue du Vallespir à Céret. L'accueil est annoncé du lundi au jeudi, de 8 h à midi et de 14 h à 17 h, ainsi que le vendredi matin de 8 h à midi.
-
-### Conflent Canigó: retrait à Prades ou livraison
-
-La communauté de communes prend intégralement en charge le prix du bac individuel. Sa [page consacrée au compostage](https://www.conflentcanigo.fr/compostage) permet de faire une demande et de choisir entre la livraison et la récupération en déchèterie de Prades. Il est également possible de joindre le service au 04 68 05 62 64.
-
-Le bac mesure 60 × 60 × 80 cm: vérifiez que vous disposez d'un emplacement adapté avant de le commander.
-
-Dans les trois territoires, renseignez-vous sur le délai de remise du matériel avant de vous déplacer. Les pages consultées ne donnent pas de stock en temps réel.
-
-## En appartement: quelles alternatives ?
-
-Un composteur de quartier permet de déposer ses déchets alimentaires dans une installation commune sans avoir à entretenir un bac chez soi. Un petit récipient lavable dans la cuisine facilite les dépôts réguliers.
-
-- Dans le Conflent, la page intercommunale citée plus haut propose une carte des sites partagés. Elle présente aussi le lombricompostage, qui utilise des vers pour transformer certains déchets de cuisine. Une formation avec remise du matériel est programmée lorsque neuf personnes sont inscrites.
-- Dans la métropole perpignanaise, le [guide du tri](https://perpignanmediterraneemetropole.fr/guide-du-tri-selectif/) indique comment contacter le service déchets pour lancer un projet collectif. Il présente également la collecte des biodéchets en bioseau, distincte du compostage domestique.
-- Dans le Vallespir, la [communauté de communes](https://cc.vallespir.com/vivre-et-habiter/valorisation-et-gestion-des-dechets/reduction-des-dechets/) développe aussi des équipements collectifs. Demandez au service déchets si votre quartier dispose déjà d'un point accessible.
-
-Si vous vivez ailleurs dans le département, commencez par contacter votre mairie ou l'intercommunalité chargée de la collecte. Les tarifs ci-dessus ne s'appliquent pas automatiquement aux autres communes.
-
-## Bien démarrer sans odeurs
-
-Avant de jeter des aliments encore consommables, consultez nos conseils pour [conserver les restes de repas maison au réfrigérateur](https://www.fam-space.fr/articles/cuisine/restes-de-repas-maison-combien-de-temps-les-garder-au-refrigerateur/).
-
-Dans un composteur de jardin, associez les matières fraîches, comme les pelures de légumes, à des matières sèches, par exemple des feuilles mortes ou du carton brun découpé. Gardez une réserve de matière sèche près du bac pour recouvrir les nouveaux apports. Mélangez régulièrement et surveillez l'humidité: le contenu doit rester humide sans être détrempé.
-
-Les consignes ne sont pas identiques partout. Le guide de Perpignan exclut notamment les plats cuisinés, les produits laitiers, la viande et le poisson du composteur domestique, alors que la collecte en bioseau accepte des restes alimentaires organiques. Dans le Vallespir, les aliments gras, la viande, le poisson et les laitages sont également déconseillés pour le bac individuel. Dans le Conflent, les apports autorisés varient selon le dispositif choisi.
-
-Suivez donc les indications affichées sur votre équipement, notamment pour les restes de repas et les sachets dits compostables. Ne déposez pas de plastique ordinaire, de verre ou de couches dans le compost.
-
-Le compost ne se récolte pas immédiatement: le Vallespir indique un délai de maturation de six à douze mois. Lorsqu'il est sombre, friable et que les déchets d'origine ne sont plus reconnaissables, il peut être mélangé à la terre du jardin ou incorporé en petite quantité aux jardinières.
-
 
 ### Destination en cours
 
