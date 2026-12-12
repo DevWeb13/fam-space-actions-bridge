@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,13 +71,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
@@ -102,13 +105,19 @@ sources:
     url: https://www.chateausully.fr/preparer-sa-visite/horaires-douverture-du-chateau
   - title: "Château de Sully-sur-Loire: accès et stationnement"
     url: https://www.chateausully.fr/preparer-sa-visite/acces
+  - title: "Château de Sully-sur-Loire: Noël au Pays du Château"
+    url: https://www.chateausully.fr/fiche-evenement/noel-au-pays-du-chateau-de-sully-sur-loire-0
+  - title: "Château de Sully-sur-Loire: Noël à travers les âges"
+    url: https://www.chateausully.fr/fiche-evenement/parcours-enigmes-livret-jeux-enfant-noel-travers-les-ages
+  - title: "Hôtel Henri IV: chambre familiale"
+    url: https://www.hotelhenriiv.com/chambre-familiale.html
 affiliate:
   enabled: true
   type: travel
   destination: Sully-sur-Loire
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(11)/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants/index.md
   targetSha: b2c181f908cd9f9ec5d1c15641ca508186452c65
@@ -133,34 +142,89 @@ radar:
       - château de Sully-sur-Loire en famille
       - visite château Sully enfants
       - sortie famille Loiret
+reviewAt: 2027-01-01
 ---
 
-## Mission retenue
-Actualiser le guide familial du château de Sully-sur-Loire pour intégrer les animations de Noël 2026 sans transformer cette page pérenne en nouvel article saisonnier.
+<!-- article-image-credit -->
+*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Sully-sur-Loire_114.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le snapshot signale une baisse d'exposition, sans preuve de recul de classement. Lacune éditoriale indépendante: l'article ne signale pas deux activités officielles de décembre qui modifient concrètement le choix d'une visite en famille. Les premiers candidats à plus fort score, dont la ficelle picarde, les LAEP du Vaucluse et la Cité immersive des Fables, ont déjà fait l'objet de corrections très récentes sur master; les recettes et autres visites examinées n'offrent pas de manque aussi clair et utile à corriger.
+Avec ses tours, ses douves et son grand donjon, le château de Sully-sur-Loire, dans le Loiret, ressemble à une forteresse sortie d'un livre d'aventures. À l'intérieur, les familles découvrent des salles historiques, une chambre royale et une charpente spectaculaire. Des livrets et des jeux d'observation aident les enfants à participer à la visite.
 
-## Décision du lecteur
-Savoir si venir en décembre avec les enfants, quel jeu leur proposer selon leur âge et ce qui est compris dans le prix, en choisissant une date où le château est ouvert.
+## Explorer le château à son rythme
 
-## Faits à traiter
-- Du 5 au 31 décembre 2026: salles décorées sur le thème des jouets, accessibles avec le billet ordinaire, sans supplément; uniquement aux heures d'ouverture.
-- Du 19 au 31 décembre 2026: livret-enquête « Noël à travers les âges » recommandé pour les 7-12 ans, remis gratuitement à la billetterie et inclus dans l'entrée. Ne pas le confondre avec l'escape game payant ni avec les livrets-jeux habituels.
-- Signaler clairement le 25 décembre fermé et la fermeture du 1er au 31 janvier 2027; maintenir les horaires d'hiver, la dernière entrée, les tarifs 2026 et leur caractère daté.
-- Préserver intégralement le choix visite libre/guidée, les 19 salles, les activités par âge, les 235 marches et le parcours bas, les conseils poussette/accessibilité, l'accès, le stationnement, les tarifs familles et les liens utiles. Insertion saisonnière courte, sans effacer les conseils pérennes; ne modifier updatedAt que si l'enrichissement est réellement significatif.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Château de Sully-sur-Loire, Noël au Pays du Château: https://www.chateausully.fr/fiche-evenement/noel-au-pays-du-chateau-de-sully-sur-loire-0
-- Château de Sully-sur-Loire, parcours « Noël à travers les âges »: https://www.chateausully.fr/fiche-evenement/parcours-enigmes-livret-jeux-enfant-noel-travers-les-ages
-- Château de Sully-sur-Loire, horaires et fermetures: https://www.chateausully.fr/preparer-sa-visite/horaires-douverture-du-chateau
-- Château de Sully-sur-Loire, tarifs/visites: https://www.chateausully.fr/preparer-sa-visite/visites-et-tarifs
+![Chambre du roi à l’intérieur du château de Sully-sur-Loire](/images/articles/2026/11/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants-body-01.webp)
 
-## Affiliation
-Le château vend sa propre entrée; aucune offre de billetterie affiliée vérifiée pour cette visite. Préserver le lien d'hébergement existant seulement dans la perspective naturelle d'un week-end et vérifier sa pertinence avant toute modification.
+*Photo: [Wouter Hagens](https://commons.wikimedia.org/wiki/File:Chateau_de_Sully_sur_Loire_F.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-Rester dans l'URL existante: ne pas créer un second article pour ces mêmes animations temporaires; aucune autre continuation nécessaire.
+<!-- /article-image-body:01 -->
+
+Le parcours traverse **19 salles**, du donjon aux pièces du petit château. On y croise l'histoire de Jeanne d'Arc, des rois de France et des anciens habitants.
+
+La **visite libre dure environ 1 h 15**. Un plan, un film d'introduction de 12 minutes et des panneaux explicatifs permettent de découvrir les lieux à son rythme. C'est une formule pratique avec de jeunes enfants.
+
+La **visite guidée dure 1 h 30**. Elle s'adresse plutôt aux enfants qui aiment écouter des histoires et suivre un groupe. Les guides adaptent leur discours aux familles; les places sont limitées à 20 personnes, et la réservation est conseillée.
+
+Les durées et modalités sont précisées dans les [informations officielles sur les visites](https://www.chateausully.fr/preparer-sa-visite/visites-et-tarifs).
+
+## Des jeux pour chaque âge
+
+<!-- article-image-body:02 -->
+
+![Salle d’honneur et tapisserie de la Danse des satyres au château de Sully-sur-Loire](/images/articles/2026/11/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants-body-02.webp)
+
+*Photo: [Fab5669](https://commons.wikimedia.org/wiki/File:Sully-sur-Loire_-_ch%C3%A2teau,_int%C3%A9rieur_13.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Plusieurs activités accompagnent la découverte:
+
+- **De 2 à 5 ans:** le sac sensoriel « Chatôcartes », prêté à l'accueil, propose de petits défis.
+- **De 4 à 6 ans:** des livrets de coloriage sont disponibles.
+- **De 7 à 12 ans:** des livrets-jeux en français invitent à résoudre des énigmes.
+- **En famille:** le parcours GéoMotifs sur l'application Baludik fait rechercher 15 détails décoratifs. Un smartphone peut être prêté contre une pièce d'identité.
+
+Un parcours en bande dessinée présente aussi des anecdotes historiques. Pendant certaines vacances scolaires, des ateliers créatifs sont proposés sur réservation, selon la programmation.
+
+Le château organise également un [escape game](https://www.chateausully.fr/preparer-sa-visite/visites-ludiques), distinct de la visite classique: il coûte 25 € par personne, accueille de 4 à 8 joueurs et nécessite une réservation. Les 10-16 ans doivent être accompagnés d'un adulte.
+
+## Noël 2026: deux activités incluses dans l'entrée
+
+Du **5 au 31 décembre 2026**, les salles historiques accueillent des sapins et des jouets anciens dans le cadre de [Noël au Pays du Château](https://www.chateausully.fr/fiche-evenement/noel-au-pays-du-chateau-de-sully-sur-loire-0). Les décors sont accessibles à tous les âges avec le billet habituel.
+
+Du **19 au 31 décembre**, les enfants de 7 à 12 ans peuvent aussi résoudre les énigmes du parcours [Noël à travers les âges](https://www.chateausully.fr/fiche-evenement/parcours-enigmes-livret-jeux-enfant-noel-travers-les-ages). Demandez le livret gratuit à la billetterie en arrivant: aucun supplément n'est nécessaire. Ces deux animations suivent les horaires d'ouverture du château.
+
+## Escaliers, poussettes et accessibilité
+
+**Le circuit complet compte 235 marches**, montées et descentes comprises. Pour éviter une grande partie des escaliers, demandez à l'accueil le « parcours bas »: il permet de voir les autres salles sans monter jusqu'à la charpente et économise environ 120 marches. Des assises sont présentes dans les pièces.
+
+Les poussettes doivent être laissées dans l'espace prévu après la billetterie. Un porte-bébé peut être prêté sur demande. Pour toute difficulté de mobilité, contactez le château avant la visite afin de vérifier le parcours possible. Les mineurs doivent être accompagnés d'un adulte.
+
+## Horaires et tarifs en 2026
+
+En **novembre et décembre**, le château ouvre du mardi au vendredi de 13 h 30 à 17 h 30, et le week-end de 10 h à 12 h puis de 13 h 30 à 17 h 30. Il ferme généralement le lundi, sauf les lundis fériés. La visite guidée est programmée à 15 h; la billetterie ferme 30 minutes avant le site.
+
+Le château est fermé le **25 décembre 2026** et **tout janvier 2027**. Vérifiez les [horaires officiels](https://www.chateausully.fr/preparer-sa-visite/horaires-douverture-du-chateau) avant de partir.
+
+Pour 2026, la visite libre coûte **10 € par adulte** et **6 € au tarif réduit**. La visite guidée coûte respectivement **12 € et 8 €**. L'entrée est gratuite pour les moins de 6 ans. Le tarif réduit concerne notamment les 6-17 ans, les étudiants jusqu'à 25 ans, les demandeurs d'emploi et les bénéficiaires de certains minima sociaux, sur justificatif.
+
+Le **forfait famille**, pour deux adultes et deux enfants payants, coûte **28 € en visite libre** au lieu de 32 € séparément, ou **34 € en visite guidée** au lieu de 40 €. Avec des enfants de moins de 6 ans, les billets adultes seuls peuvent être plus avantageux.
+
+Les tarifs futurs ne sont pas encore confirmés. Pour réserver une visite ou un atelier, consultez la [billetterie du château](https://www.chateausully.fr/preparer-sa-visite/billetterie-en-ligne) ou contactez l'accueil au **02 38 36 36 86**.
+
+## Accès et balade au bord de la Loire
+
+Le château se situe **chemin de la Salle verte, 45600 Sully-sur-Loire**, à environ 45 minutes en voiture d'Orléans. Le parking P1, près du parc, est gratuit. Un autre stationnement gratuit existe à Saint-Père-sur-Loire, avec accès à pied par la passerelle.
+
+La Loire à Vélo passe à proximité et des arceaux sont disponibles. Des liaisons en car existent depuis Orléans et Gien; vérifiez les horaires auprès du réseau de transport ou de l'office de tourisme. Retrouvez les indications sur la page [accès au château](https://www.chateausully.fr/preparer-sa-visite/acces).
+
+Après la visite, une promenade autour du château et sur les bords de Loire peut prolonger la sortie, si la météo le permet.
+
+## Rester une nuit à Sully-sur-Loire
+
+Pour profiter du château puis explorer les bords de Loire le lendemain, l'[hôtel Henri IV sur Booking.com](https://www.booking.com/hotel/fr/henri-iv-sully-sur-loire.fr.html), au 1 rue Porte de Sologne, propose une chambre familiale pour quatre personnes avec un lit double et un lit superposé. Elle est accessible uniquement par escalier. Un lit bébé peut être demandé et un parking public gratuit se trouve à proximité. Vérifiez la disponibilité, les couchages adaptés à l'âge des enfants, les horaires d'arrivée et les conditions du tarif choisi avant de réserver.
 
 ## Article source exact à préserver et améliorer
 
