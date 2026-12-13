@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -14,7 +14,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Département: Aube
 - Région: Grand Est
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "voyages"
@@ -41,6 +41,8 @@ sources:
     url: "https://www.barsuraube.org/bouger-et-sortir-sports-et-loisirs/notre-complexe-aquatique-aquabar"
   - title: "Aube Champagne: centre aquatique Aqua'Bar et coordonnées"
     url: "https://www.aube-champagne.com/fr/poi/centre-aquatique-aqua-bar/"
+  - title: "Office de tourisme de la Côte des Bar: Le Saint-Nicolas"
+    url: "https://www.tourisme-cotedesbar.com/fiche/le-saintnicolas/"
 ---
 
 Dans l'Aube, au sud-est de Troyes, **Bar-sur-Aube** est une petite ville de la Côte des Bar, région de vignobles et de villages champenois. Son centre conserve la trace des grandes foires médiévales de Champagne, tandis que la rivière Aube offre des promenades à quelques pas des rues anciennes.
@@ -71,7 +73,7 @@ Le [centre aquatique Aqua'Bar](https://www.barsuraube.fr/sports-loisirs-culture/
 
 La [communauté de communes](https://www.barsuraube.org/bouger-et-sortir-sports-et-loisirs/notre-complexe-aquatique-aquabar) présente aussi des jeux et aménagements extérieurs **utilisés en saison estivale**: ne les comptez pas dans un programme d'hiver. Les cours pour enfants et les activités encadrées sont distincts d'une entrée ordinaire à la piscine; vérifiez leurs conditions si c'est ce qui vous intéresse.
 
-**À confirmer avant de réserver une nuit:** les horaires d'ouverture au public, le prix des entrées pour chaque âge et les éventuelles fermetures techniques ou horaires spéciaux pendant les vacances. Les créneaux publiés peuvent évoluer et la consultation des pages du gestionnaire n'a pas permis de confirmer des tarifs actuels. Vous pouvez joindre Aqua'Bar au **03 52 59 00 88**, numéro indiqué sur la [fiche de l'office de tourisme](https://www.aube-champagne.com/fr/poi/centre-aquatique-aqua-bar/).
+**À confirmer avant de réserver une nuit:** les horaires d'ouverture au public, le prix des entrées pour chaque âge et les éventuelles fermetures techniques ou horaires spéciaux pendant les vacances. Les créneaux et tarifs peuvent évoluer. Vous pouvez joindre Aqua'Bar au **03 52 59 00 88**, numéro indiqué sur la [fiche de l'office de tourisme](https://www.aube-champagne.com/fr/poi/centre-aquatique-aqua-bar/).
 
 Si la piscine n'ouvre pas au moment choisi, reprenez tranquillement les stations restantes du circuit ou promenez-vous sur les rives de l'Aube lorsque la météo le permet. Le séjour ne repose ainsi pas sur une seule activité.
 
@@ -81,13 +83,33 @@ Si la piscine n'ouvre pas au moment choisi, reprenez tranquillement les stations
 
 **Avec un tout-petit**, choisissez d'abord deux ou trois étapes proches du centre plutôt que le parcours complet. Les rues anciennes et les abords de l'eau ne permettent pas de garantir un cheminement confortable partout en poussette: l'accessibilité de l'ensemble du circuit n'est pas confirmée.
 
-Pour une nuit, loger **dans le centre de Bar-sur-Aube** évite de reprendre systématiquement la voiture entre les monuments et le dîner. Vérifiez la configuration réelle de la chambre, les couchages et les conditions d'accueil des enfants; les établissements avec piscine extérieure n'offrent pas nécessairement cet équipement hors saison.
+Pour une nuit, le [Logis Le Saint Nicolas à Bar-sur-Aube](https://www.booking.com/hotel/fr/logis-de-france-le-saint-nicolas.fr.html), au 2 rue du Général de Gaulle, permet de loger au centre. L'hôtel propose des chambres pour quatre personnes, avec deux lits doubles ou un grand lit double et deux lits simples, ainsi qu'un parking privé gratuit. Un lit bébé est annoncé gratuit sur demande, sous réserve de disponibilité. Sa piscine extérieure ne doit pas être comptée dans le programme hivernal. Renseignez l'âge des enfants pour vérifier les couchages, le tarif et les conditions d'annulation aux dates choisies.
+
+Pour prolonger le séjour dans le département, retrouvez nos [idées de sorties dans l'Aube en famille](https://www.fam-space.fr/destinations/grand-est/aube/).
 
 Enfin, ne faites pas dépendre ce programme des attractions estivales de la région. La visite du centre se prépare à toute saison, sous réserve de la météo, et Aqua'Bar constitue une solution couverte **à condition de vérifier son ouverture pour les dates retenues**.
 
-## Affiliation et parcours du lecteur
+## Lecture éditoriale
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -123,29 +145,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -174,4 +186,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
