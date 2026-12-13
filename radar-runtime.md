@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -60,13 +70,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -109,7 +112,7 @@ affiliate:
   destination: Nantes
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(11)/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/index.md
   targetSha: cee2aa370d6f94835b87b4c63ab3b1bd94884999
@@ -138,42 +141,75 @@ radar:
       - illusion nantes musée de l illusion
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Place_Royale_-_Nantes_(FR44)_-_2022-09-19_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Refresh de l'article existant « Illusion Nantes en famille: jouer avec les trompe-l’œil »: visite interactive de plus de 50 illusions au 3 rue Contrescarpe, et décision pratique de réservation en famille.
+Au 3 rue Contrescarpe, dans le centre de Nantes, Illusion Nantes propose plus de 50 illusions et installations interactives. On y observe des trompe-l’œil, on prend la pose et on photographie des effets visuels surprenants. Une sortie à l’abri pour les jours pluvieux, avec un plaisir à partager: découvrir que, devant la même illusion, parents et enfants ne voient pas forcément la même chose.
 
-## Pourquoi cette mission
+## Trois façons de jouer ensemble
 
-Le snapshot GSC consolidé au 10 décembre montre 63 impressions du 5 au 7 décembre, puis 12 du 8 au 10 décembre. Signal « coverage_loss »: exposition en baisse sur les requêtes liées à « illusion nantes », aux photos et aux tarifs, sans preuve d'un recul de classement ni d'une cause SEO précise. L'article manque cependant de détails indépendamment vérifiés sur les coûts annexes, les horaires économiques et la durée: amélioration utile, pas un rafraîchissement artificiel de date. La fougasse d'Aigues-Mortes, première du snapshot, a déjà été traitée dans les passages précédents; Optymo apparaît également dans l'historique récent.
+<!-- article-image-body:01 -->
 
-## Décision du lecteur
+![Exemple de salle à double perspective à la Cité des sciences de Paris, illustrant une illusion optique](/images/articles/2026/11/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil-body-01.webp)
 
-Permettre à des parents d'évaluer si les enfants profiteront de la sortie et de budgéter billets et éventuel vestiaire, de réserver un horaire réaliste et de comprendre les conditions propres à chaque vendeur avant de payer.
+*Photo: [mosso](https://commons.wikimedia.org/wiki/File:Ames_room_forced_perspective.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Faits à traiter
+<!-- /article-image-body:01 -->
 
-- Conserver les trois jeux familiaux proposés comme suggestions et non comme animations officielles, la salle renversée, l'accès en tram, les horaires avec exceptions, l'accessibilité en fauteuil, l'incertitude sur les poussettes, les photos et leurs crédits, le lien interne vers le musée Dobrée.
-- Sur le site officiel: 15 € adulte, 12 € de 7 à 17 ans, 14 € réduit sur justificatif, gratuit pour les 6 ans et moins à raison d'un enfant par adulte payant ou réduit. Le budget-type 2 adultes + 2 enfants de 7 à 17 ans reste 54 € avant éventuels frais; des créneaux creux peuvent coûter moins, sans garantie pour une date donnée.
-- FAQ officielle: vestiaire facultatif à 1 € par article (sacs aussi autorisés en visite); visite normalement de 45 minutes à 1 h 45 selon photos et rythme. Compléter le repère actuel « environ une heure » sans inventer de durée fixe.
-- Distinguer les conditions: FAQ officielle évoque un report jusqu'à 3 heures avant la séance, mais l'accueil mentionne des billets non modifiables en cas d'annulation. Le billet Tiqets vérifié est non remboursable et non reprogrammable. Ne pas étendre le report évoqué par la FAQ à Tiqets; faire confirmer les conditions du vendeur choisi.
-- Billetterie et hébergement: maintenir les liens partenaires actuels. Pour Oceania Hôtel de France au 24 rue Crébillon, la fiche Booking exacte retrouvée par la recherche web confirme « Hébergement Familial - 2 Chambres Communicantes », deux lits simples et un grand lit double. L'hôtel confirme son adresse et des équipements bébé, ainsi qu'un parking public Graslin à environ 300 m, mais aucune disponibilité, politique d'annulation précise, caution ou prix pour des dates particulières n'est confirmée: demander leur vérification au moment de réserver. Aucun lien concurrent de réservation officielle à ajouter.
+Le parcours présente notamment une salle renversée. Les photos et vidéos sont autorisées. Voici trois jeux à improviser selon les installations et l’envie des enfants.
 
-## Sources de départ
+**Comparer ses impressions.** Devant un trompe-l’œil, chacun décrit ce qu’il voit avant d’écouter les autres. Quelle partie semble étrange? Voyez-vous la même chose? Laissez à chacun le temps de défendre son impression: découvrir que le parent hésite aussi fait partie du plaisir.
 
-- Illusion Nantes, tarifs, horaires, adresse, durée et accessibilité: https://illusionnantes.fr/fr/
-- Illusion Nantes, FAQ (vestiaire, tarifs réduits, créneaux, report): https://illusionnantes.fr/fr/faq
-- Tiqets, fiche exacte du billet et conditions: https://www.tiqets.com/fr/activites-attractions-nantes-c66776/billets-pour-musee-de-l-illusion-de-nantes-billet-d-entree-p1135329/
-- Booking.com, fiche de l'hébergement familial: https://www.booking.com/hotel/fr/de-france-nantes.fr.html
-- Oceania Hôtel de France, adresse, accès, équipements bébé et parking: https://www.oceaniahotels.com/oceania-hotel-de-france-nantes/acces-contact
+**Tester une hypothèse.** Lorsqu’une installation invite à manipuler ou à changer de position, choisissez une seule chose à modifier. L’effet tient-il encore si l’on se décale? Que remarque-t-on de près? Les enfants proposent un essai, les adultes le réalisent, puis on inverse les rôles.
 
-## Affiliation
+**Construire une image impossible.** Dans la salle renversée, imaginez ensemble une pose avant de prendre la photo. Confiez ensuite le cadrage à l’enfant et comparez le résultat à ce que vous voyez dans la pièce. Quel détail permet de comprendre l’illusion?
 
-Conserver le billet Tiqets et la proposition Booking.com existants, car ils correspondent à la visite et à un éventuel week-end. Ni tarifs de séjour, ni disponibilité, ni suivi de commission ne sont réputés vérifiés. Éviter d'ajouter un lien de réservation officielle concurrent dans le corps.
+Ces jeux sont des suggestions pour votre visite, pas des animations annoncées par le lieu. Quelques installations explorées à fond peuvent suffire, sans transformer tout le parcours en exercice.
 
-## Continuations internes
+## Est-ce une sortie pour votre famille?
 
-- Orienter vers le guide existant du musée Dobrée à Nantes pour une autre visite familiale, sans répéter ses parcours par âge.
-- Ne pas dupliquer dans cet article les idées générales du séjour à Nantes ni les autres sorties locales: rester centré sur Illusion Nantes et la décision de visite.
+L’expérience conviendra surtout aux enfants qui aiment chercher une astuce, prendre la pose ou faire essayer quelque chose à leurs parents. Avec les plus jeunes, privilégiez la surprise et l’imitation, sans attendre qu’ils expliquent les phénomènes.
+
+Prévoyez environ une heure: le musée indique une durée habituelle de 45 minutes à 1 h 45 selon le rythme et le temps consacré aux photos. La réservation est recommandée, surtout les week-ends et pendant les vacances scolaires.
+
+## Le budget et la réservation
+
+Les tarifs annoncés par le lieu, vérifiés le 14 décembre 2026, sont:
+
+- 15 € par adulte à partir de 18 ans;
+- 12 € pour les 7 à 17 ans;
+- 14 € pour les étudiants, enseignants et personnes à mobilité réduite, sur justificatif.
+
+Comptez donc **54 € pour deux adultes et deux enfants de 7 à 17 ans**, sur cette base tarifaire. Certains créneaux moins fréquentés peuvent être moins chers, selon le calendrier.
+
+Les moins de 7 ans entrent gratuitement, avec une limite à connaître pour les fratries: **un seul enfant gratuit par adulte payant, y compris au tarif réduit**. Les petits supplémentaires sont facturés au tarif enfant. Le vestiaire facultatif coûte 1 € par objet déposé; vous pouvez garder vos sacs avec vous.
+
+Vous pouvez [consulter les disponibilités du billet d’entrée à Illusion Nantes sur Tiqets](https://www.tiqets.com/fr/activites-attractions-nantes-c66776/billets-pour-musee-de-l-illusion-de-nantes-billet-d-entree-p1135329/). Vérifiez les catégories et le total pour votre famille: les montants ci-dessus sont ceux du lieu, pas un devis Tiqets. **L’offre Tiqets consultée ne permet ni remboursement ni report.**
+
+Pour les achats directs, les informations du musée restent contradictoires: l’accueil annonce des billets non modifiables en cas d’annulation, tandis que la [FAQ du musée](https://illusionnantes.fr/fr/faq) annonce un déplacement sans frais jusqu’à trois heures avant la visite. Si cette souplesse compte pour vous, faites confirmer les conditions du billet choisi avant l’achat. La possibilité évoquée dans la FAQ ne doit pas être présumée applicable au billet Tiqets.
+
+## Choisir son horaire et venir
+
+<!-- article-image-body:02 -->
+
+![Croisement des tramways au pôle Commerce dans le centre de Nantes](/images/articles/2026/11/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil-body-02.webp)
+
+*Photo: [BN&Cie](https://commons.wikimedia.org/wiki/File:Crois%C3%A9e_trams_Nantes.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Le site officiel annonce une ouverture de **10 h à 18 h du lundi au jeudi**, et de **9 h à 20 h du vendredi au dimanche**. Il affiche également 9 h à 20 h pendant les vacances scolaires, en juillet et août et les jours fériés. Pour votre date, vérifiez le créneau proposé: la FAQ précise que le calendrier de réservation fait référence pour les ouvertures effectives. La dernière entrée est annoncée 45 minutes avant la fermeture.
+
+Le musée se trouve près de la place Royale. L’arrêt de tramway Commerce permet de poursuivre à pied jusqu’au 3 rue Contrescarpe.
+
+L’établissement annonce que tout le parcours est accessible en fauteuil roulant, avec un ascenseur desservant les niveaux. Les informations consultées ne précisent pas les conditions d’accueil des poussettes: contactez le lieu si vous avez besoin d’en garder une pendant la visite.
+
+## Rester une nuit dans le centre de Nantes
+
+Si cette sortie s’inscrit dans un week-end, le secteur Royale-Graslin permet de poursuivre les découvertes à pied. L’Oceania Hôtel de France se trouve au 24 rue Crébillon, près de la place Graslin. Pour quatre personnes, vous pouvez [examiner son offre familiale avec deux chambres communicantes sur Booking](https://www.booking.com/hotel/fr/de-france-nantes.fr.html). Cette catégorie comprend un grand lit double et deux lits simples. L’hôtel propose aussi des équipements pour bébés, notamment une baignoire et une chaise haute. Il ne dispose pas de parking privé et recommande le parking public Graslin à 300 m. Renseignez l’âge des enfants et sélectionnez cette catégorie pour vérifier la disponibilité, le prix total et les conditions d’annulation à vos dates.
+
+Pour compléter le séjour, notre [guide du musée Dobrée en famille](/articles/activites/musee-dobree-en-famille-a-nantes-jeux-et-parcours-selon-l-age/) présente les jeux et parcours selon l’âge, ainsi que le jardin pour une pause dehors.
 
 ## Article source exact à préserver et améliorer
 
