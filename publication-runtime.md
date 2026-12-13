@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,94 +14,151 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Haute-Vienne
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail : « Où rencontrer d’autres parents avec son tout-petit à Limoges ? Trois accueils gratuits à connaître »**
-
-**Sujet :** comparer trois lieux d’accueil et de rencontres pour parents, futurs parents et jeunes enfants à Limoges (Haute-Vienne), dans des espaces où l’on peut jouer, échanger et rompre l’isolement sans chercher un mode de garde. Les offres retenues sont le LAEP municipal « Graine de Familles » à La Bastide, la Maison de la Petite Enfance gérée par les PEP 87-24 et l’Espace PMI départemental.
-
-**Angle :** aider une famille à choisir un accueil libre ou un atelier selon l’âge de l’enfant, le quartier, les horaires et le besoin du moment. Ne pas traiter ces trois structures comme des crèches, ni assimiler la PMI à un accueil médical sur rendez-vous uniquement.
-
-## Besoin du lecteur
-
-Comprendre ce qu’est un lieu d’accueil enfants-parents (LAEP) : un espace de jeux et de rencontres où l’enfant vient avec son parent ou un adulte référent, et non une garderie. Identifier où aller sans inscription, quelles activités nécessitent au contraire une réservation, jusqu’à quel âge venir, comment se rendre sur place et à qui s’adresser pour confirmer les horaires, particulièrement pendant les vacances.
-
-## Valeur éditoriale
-
-- **Graine de Familles, LAEP municipal de La Bastide :** 5 rue Georges-Braque, Limoges. Accès libre, anonyme, gratuit, sans inscription ; enfants de la naissance à 6 ans accompagnés d’un adulte. Horaires annoncés : mardi 14 h–17 h et jeudi 8 h 30–12 h. Fonctionnement spécifique pendant les petites vacances et en juillet. Le centre social municipal fournit le contact : 05 55 38 92 13.
-- **Maison de la Petite Enfance, PEP 87-24 :** 11 rue des Filles-de-Notre-Dame, Limoges, tél. 05 55 87 89 29. LAEP libre, anonyme, gratuit, sans inscription, pour futurs parents et enfants de la naissance à la fin de l’école maternelle, accompagnés d’un adulte référent. Horaires indiqués : lundi et mercredi 8 h 30–12 h ; mardi 14 h–18 h ; jeudi 8 h 30–12 h et 15 h 30–18 h, avec un créneau réservé aux enfants avant la marche le jeudi 14 h–15 h 30. Antenne à l’Interval, 1 bis rue du Maréchal-Juin : mercredi 14 h–17 h 30.
-- **À ne pas confondre chez les PEP :** l’**Espace Ressource** propose des ateliers parents-enfants et des cafés de parents **gratuits mais sur inscription**, contrairement à l’accueil libre du LAEP. Les thèmes et dates dépendent du programme mensuel.
-- **Espace PMI du Département :** Résidence de la Manufacture Royale, 15 rue Encombe-Vineuse, Limoges, tél. 05 55 79 72 34. Accueil libre parents-enfants de 0 à 3 ans en semaine de 9 h à 11 h 30 et le lundi de 14 h à 16 h 30. Accompagnement parental individuel le mardi après-midi sur rendez-vous ; ateliers d’éveil sensoriel et psychomoteur sur inscription. Expliquer que ce lieu de rencontres animé par des éducatrices ne doit pas être confondu avec une consultation médicale PMI.
-- **Plus-value Fam Space :** comparaison par âge et type de venue (venir spontanément, rencontrer d’autres parents, atelier accompagné, question éducative), repères de quartier et conseils pour une première visite. Réserver les horaires détaillés aux informations utiles ; demander une confirmation avant de se déplacer, notamment pendant les vacances et jours fériés.
-- **Différence avec un article existant :** le guide déjà publié sur la recherche de mode de garde à Limoges concerne la garde des enfants ; ici le parent reste avec l’enfant. La ludothèque municipale de Beaubreuil et les espaces d’écoute pour parents d’adolescents ont été envisagés mais répondent à d’autres besoins. Ne pas répéter l’article sur la garde.
-
-## Affiliation
-
-**Aucune offre partenaire pertinente vérifiée pour l’action principale :** les trois accueils sont des dispositifs publics ou associatifs de parentalité, non des activités payantes à réserver sur GetYourGuide, Tiqets, Klook ou les autres partenaires de visites recherchés dans les résultats publics. Les recherches effectuées n’ont pas identifié de prestation commerciale équivalente à Limoges. Les ateliers gratuits des PEP ne doivent pas être présentés comme une offre payante.
-
-**Aucun hébergement :** il s’agit d’un service de proximité pour les parents vivant à Limoges, sans logique naturelle de séjour touristique. Ne pas ajouter de lien Booking.com, de transport ou de produit sans nécessité réelle. Les catalogues privés des partenaires ne sont pas exhaustivement accessibles.
-
-## Sources de départ
-
-1. **Ville de Limoges, centre social de La Bastide, LAEP Graine de Familles :** https://www.limoges.fr/citoyenne/centre-social-bastide-beaubreuil-et-animations-de-quartier
-2. **PEP 87-24, Maison de la Petite Enfance et Espace Ressource (horaires, adresses, inscription) :** https://lespep87-24.fr/accompagnements/lespace-familles/
-3. **Conseil départemental de la Haute-Vienne, Espace PMI de Limoges :** https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants/lespace-pmi-a-limoges
-4. **Conseil départemental, panorama des lieux d’accueil parents-enfants :** https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "parentalite"
+title: "Où rencontrer d’autres parents avec un tout-petit à Limoges ?"
+subtitle: "Trois accueils gratuits où venir avec son enfant, sans chercher de mode de garde"
+summary: "À Limoges, deux lieux d’accueil enfants-parents et l’Espace PMI permettent de jouer et d’échanger. Adresses, âges, horaires et conditions pour choisir."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "lieu accueil enfants parents Limoges"
+  - "LAEP Limoges"
+  - "rencontrer autres parents Limoges"
+  - "Espace PMI Limoges"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Limoges"
+  department: "Haute-Vienne"
+  region: "Nouvelle-Aquitaine"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ville de Limoges - Graine de Familles et centre social de La Bastide"
+    url: "https://www.limoges.fr/citoyenne/centre-social-bastide-beaubreuil-et-animations-de-quartier"
+  - title: "PEP 87-24 - L’Espace Familles, Maison de la Petite Enfance et Espace Ressource"
+    url: "https://lespep87-24.fr/accompagnements/lespace-familles/"
+  - title: "Département de la Haute-Vienne - L’Espace PMI à Limoges"
+    url: "https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants/lespace-pmi-a-limoges"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Limoges, plusieurs lieux accueillent les parents avec leur bébé ou leur jeune enfant pour jouer, rencontrer d’autres familles et parler du quotidien. Il n’est pas nécessaire d’avoir une difficulté particulière à résoudre pour pousser la porte.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Un **lieu d’accueil enfants-parents (LAEP)** n’est ni une crèche ni une garderie: l’enfant y vient avec un parent ou un adulte référent, qui reste sur place. Deux LAEP et un espace de rencontres animé par des professionnelles de la petite enfance permettent de choisir selon son quartier, l’âge de son enfant et ses disponibilités.
+
+## Graine de Familles: un accueil de quartier à La Bastide
+
+Au **5 rue Georges-Braque**, dans le quartier de La Bastide, le LAEP municipal **Graine de Familles** reçoit les enfants de la naissance à **6 ans** avec leur parent ou un adulte référent. C’est un lieu de jeux et de rencontres où les enfants peuvent découvrir les autres à leur rythme et les adultes échanger entre eux.
+
+L’entrée est **libre, anonyme, gratuite et sans inscription**. Les créneaux annoncés par la [Ville de Limoges](https://www.limoges.fr/citoyenne/centre-social-bastide-beaubreuil-et-animations-de-quartier) sont:
+
+- **Mardi: 14 h à 17 h.**
+- **Jeudi: 8 h 30 à 12 h.**
+
+Attention aux vacances: pendant les petites vacances scolaires, l’accueil fonctionne une semaine sur deux, et des temps sont également prévus en juillet. Il faut donc vérifier les dates avant de venir.
+
+**Contact: 05 55 38 92 13** (centre social municipal de La Bastide). L’accueil du LAEP se trouve rue Georges-Braque; le secrétariat du centre social est installé à une autre adresse, au 34 rue Degas.
+
+## Maison de la Petite Enfance: plusieurs créneaux et un temps pour les bébés
+
+La **Maison de la Petite Enfance**, gérée par les **PEP 87-24**, est également un LAEP gratuit, anonyme et sans inscription. Elle accueille les futurs parents ainsi que les enfants **de la naissance à la fin de l’école maternelle**, toujours accompagnés d’un adulte référent.
+
+Son intérêt est la variété des horaires, y compris un temps spécialement réservé aux enfants qui ne marchent pas encore. D’après les [PEP 87-24](https://lespep87-24.fr/accompagnements/lespace-familles/), l’accueil principal, situé **11 rue des Filles-de-Notre-Dame**, fonctionne:
+
+- **Lundi et mercredi: 8 h 30 à 12 h.**
+- **Mardi: 14 h à 18 h.**
+- **Jeudi: 8 h 30 à 12 h, puis 15 h 30 à 18 h.**
+- **Jeudi de 14 h à 15 h 30:** temps réservé aux enfants avant la marche.
+
+Une **antenne à l’Interval**, **1 bis rue du Maréchal-Juin**, propose un accueil le **mercredi de 14 h à 17 h 30**. C’est une autre possibilité pour les familles à qui l’adresse principale convient moins.
+
+**Contact: 05 55 87 89 29.**
+
+### Accueil libre ou atelier: ne pas confondre
+
+Les PEP gèrent aussi l’**Espace Ressource**, qui organise des ateliers parents-enfants et des cafés de parents. Ces activités sont **gratuites mais sur inscription**, contrairement à l’accueil spontané du LAEP. Les thèmes et les dates figurent dans le programme mensuel publié par l’association: il faut regarder le programme avant de choisir un atelier.
+
+## Espace PMI: rencontres jusqu’à 3 ans et ateliers d’éveil
+
+La **Protection maternelle et infantile (PMI)** ne se limite pas aux consultations de santé. À Limoges, son espace d’accueil de la **Résidence de la Manufacture Royale, 15 rue Encombe-Vineuse**, propose aussi aux futurs parents, aux parents et aux enfants jusqu’à **3 ans** des temps de jeux et d’échanges avec des éducatrices de jeunes enfants.
+
+Pour l’**accueil libre des 0-3 ans**, le [Département de la Haute-Vienne](https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants/lespace-pmi-a-limoges) indique:
+
+- **Du lundi au vendredi: 9 h à 11 h 30.**
+- **Lundi également: 14 h à 16 h 30.**
+
+Ce temps de rencontres est différent de l’**accompagnement parental individuel**, proposé **le mardi de 14 h à 16 h 30 sur rendez-vous**. On peut ainsi venir pour partager un moment avec son enfant sans demander une consultation médicale.
+
+L’espace propose par ailleurs des ateliers adaptés aux tout-petits: **éveil sensoriel par le toucher de 1 à 6 mois le jeudi après-midi**, et **éveil psychomoteur de 3 mois jusqu’à la marche le vendredi après-midi**. La page du Département indique une inscription pour ces ateliers; mieux vaut appeler pour confirmer les modalités et les places disponibles avant de se déplacer.
+
+**Contact: 05 55 79 72 34.**
+
+## Avant une première visite
+
+Pour un accueil libre, il n’est pas nécessaire de réserver une activité ni de confier son enfant à une équipe: **vous restez avec lui**. Vous pouvez venir simplement pour découvrir le lieu, même si vous ne connaissez personne.
+
+Choisissez d’abord un créneau compatible avec l’âge de votre enfant et votre trajet. Si vous avez besoin d’un atelier précis, ne le confondez pas avec les horaires d’accueil libre: l’inscription peut être obligatoire.
+
+Enfin, **un appel avant le déplacement** est particulièrement utile pendant les vacances scolaires et les jours fériés, ou si vous avez besoin d’une confirmation sur l’accès avec une poussette ou les aménagements sur place. Ces derniers points ne sont pas détaillés dans les informations officielles consultées.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -130,4 +187,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
