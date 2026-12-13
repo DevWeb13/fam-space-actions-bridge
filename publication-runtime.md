@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,101 +14,131 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Tarn
 - Région: Occitanie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail : « Mazamet en famille à petit budget : passerelle, Hautpoul et chasse au trésor gratuite »**
-
-**Sujet :** proposer une sortie familiale dans la Montagne Noire, au départ de Mazamet (Tarn), qui associe la passerelle suspendue au-dessus des gorges de l’Arnette, le village médiéval d’Hautpoul et un jeu de piste gratuit à QR codes. Ces visites en accès libre se prolongent, selon l’âge et l’envie de marcher, par les jardins Cormouls-Houlès ou une halte facultative à la Maison du Bois et du Jouet.
-
-**Angle :** bâtir une demi-journée réellement économique, en choisissant le bon chemin d’approche pour les enfants et en distinguant les lieux gratuits des visites éventuellement payantes. Ne pas réduire l’article aux dimensions de la passerelle ou à son seul prix.
-
-## Besoin du lecteur
-
-Comprendre ce qu’on découvre, savoir où commencer (parking de la passerelle, 95 rue de la Resse), choisir entre un itinéraire plus court mais très pentu et un parcours plus progressif, anticiper le vertige et les difficultés de marche avec de jeunes enfants, puis organiser une sortie qui ne se limite pas à traverser un pont. Expliquer comment accéder au quiz gratuit, où poursuivre la balade et quand vérifier l’état des chemins. Ne pas présumer que les sentiers sont praticables en poussette.
-
-## Valeur éditoriale
-
-- **Une sortie gratuite toute l’année :** passerelle de 140 m suspendue à environ 70 m, parking d’accès gratuit, village d’Hautpoul et points de vue en accès libre. Les enfants doivent être accompagnés d’un adulte. Les boutiques, visites guidées et autres prestations ne sont pas incluses dans cette gratuité.
-- **Un vrai choix d’itinéraire :** selon la Ville de Mazamet, départ au 95 rue de la Resse ; chemin de la Jamarié d’environ 670 m et 120 m de dénivelé (forte pente, annoncé à 15 min) ou parcours des jardins Cormouls-Houlès d’environ 1,5 km et 118 m de dénivelé (annoncé à 30 min). Ces durées sont indicatives et peuvent augmenter avec des enfants.
-- **Point de vigilance actuel à traiter explicitement :** l’office de tourisme signale un éboulement sur le chemin traversant les jardins Cormouls-Houlès et un **itinéraire de contournement**. Vérifier les consignes avant la visite et ne pas présenter sans réserve l’ancien tracé comme praticable. Terrain pentu, chaussures adaptées et prudence avec les jeunes enfants ; ne pas proposer la traversée comme adaptée aux personnes sujettes au vertige.
-- **Une animation gratuite à ne pas manquer :** « À l’assaut de la Passerelle », chasse au trésor/quiz par QR codes sur les sentiers, annoncée ouverte toute l’année. Le parcours référencé dure environ 2 h 30 : le différencier de la simple marche vers la passerelle. Prévoir un téléphone pour les QR codes.
-- **Prolongements sans remplissage :** Hautpoul pour les ruelles, le patrimoine et les panoramas ; jardins Cormouls-Houlès pour leur intérêt historique, sous réserve du détour actuel ; Maison du Bois et du Jouet à proximité comme **option distincte**, sans prétendre que l’entrée du musée est gratuite. La balade reste intéressante même sans achat.
-- **Différenciation :** aucun des articles récents fournis ne porte sur la passerelle ou Hautpoul. Ne pas refaire le guide d’Albi à petit budget ni celui de Cap’Découverte.
-
-## Affiliation
-
-**Action principale : aucune billetterie à vendre.** L’accès à la passerelle, à Hautpoul et au quiz est gratuit. Recherches publiques ciblées sur GetYourGuide, Tiqets et Klook : aucune offre de billet ou visite réservable correspondant précisément à cette sortie n’a été identifiée ; ne pas inventer de réservation payante. Les catalogues privés ne sont pas intégralement vérifiables.
-
-**Besoin secondaire naturel pour un week-end : hébergement à Mazamet.**
-
-- **Booking.com — La Grande Maison Mazamet**, 15 boulevard Soult, 81200 Mazamet : https://www.booking.com/hotel/fr/la-grande-maison-mazamet.fr.html
-- La recherche web de la fiche Booking, utilisée en repli de la lecture directe peu exploitable, confirme l’identité, l’adresse et l’existence d’une **chambre familiale annoncée pour quatre personnes** (deux lits simples et un grand lit double). La fiche de Tarn Tourisme recoupe l’identité, l’adresse et la capacité globale (12 personnes), avec jardin et piscine. L’offre convient à une famille qui prolonge la sortie par une nuit à Mazamet, pas aux visiteurs venus seulement à la journée.
-- Ne pas affirmer de disponibilité, de tarif daté, de politique d’annulation ni d’attribution de commission : ces points ne sont pas vérifiés. Confirmer les configurations et conditions correspondant aux enfants et aux dates lors de la réservation. Intégrer au stade suivant un lien partenaire correctement suivi, sans lien officiel concurrent vers la réservation si le partenariat convient.
-
-## Sources de départ
-
-1. **Ville de Mazamet — La passerelle de Mazamet** (chemins, distances, pentes, sécurité, accès gratuit) : https://www.ville-mazamet.com/vie-quotidienne/culture-et-loisirs/sorties-et-activites/la-passerelle-de-mazamet/
-2. **Office de tourisme Castres-Mazamet — La Passerelle** (ouverture, gratuité, **alerte éboulement et contournement**) : https://www.tourisme-castresmazamet.com/activites/7062724
-3. **Office de tourisme Castres-Mazamet — À l’assaut de la Passerelle** (jeu gratuit, QR codes, durée) : https://www.tourisme-castresmazamet.com/activites/6571448
-4. **Office de tourisme Castres-Mazamet — Village médiéval d’Hautpoul** : https://www.tourisme-castresmazamet.com/activites/802552
-5. **Office de tourisme Castres-Mazamet — Jardin Cormouls-Houlès** : https://www.tourisme-castresmazamet.com/activites/5958731
-6. **Tarn Tourisme — Maison du Bois et du Jouet** (prolongement facultatif) : https://www.tourisme-tarn.com/patrimoine-culturel/maison-du-bois-et-du-jouet/
-7. **Tarn Tourisme — La Grande Maison Mazamet** (vérification indépendante de l’hébergement partenaire) : https://www.tourisme-tarn.com/hebergement-locatif/la-grande-maison-mazamet/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "bons-plans"
+title: "Mazamet en famille: passerelle, Hautpoul et chasse au trésor gratuite"
+subtitle: "Deux chemins pour rejoindre un village médiéval au-dessus des gorges de l’Arnette"
+summary: "Organisez une sortie gratuite à Mazamet avec les enfants: passerelle suspendue, village d’Hautpoul, quiz sur les sentiers et conseils de randonnée."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "passerelle Mazamet en famille"
+  - "sortie gratuite Tarn"
+  - "Hautpoul"
+  - "chasse au trésor Mazamet"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Mazamet"
+  department: "Tarn"
+  region: "Occitanie"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ville de Mazamet: la passerelle"
+    url: "https://www.ville-mazamet.com/vie-quotidienne/culture-et-loisirs/sorties-et-activites/la-passerelle-de-mazamet/"
+  - title: "Office de tourisme Castres-Mazamet: la passerelle"
+    url: "https://www.tourisme-castresmazamet.com/activites/7062724"
+  - title: "Office de tourisme Castres-Mazamet: chasse au trésor"
+    url: "https://www.tourisme-castresmazamet.com/activites/6571448"
+  - title: "Office de tourisme Castres-Mazamet: village médiéval d’Hautpoul"
+    url: "https://www.tourisme-castresmazamet.com/activites/802552"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Au pied de la Montagne Noire, dans le Tarn, Mazamet offre une sortie qui mêle randonnée, sensations fortes et découverte du patrimoine. Une passerelle suspendue de 140 mètres franchit les gorges de l’Arnette à 70 mètres de hauteur et permet de rejoindre le village médiéval d’Hautpoul. Avec des enfants qui aiment marcher, on peut aussi transformer le trajet en chasse au trésor.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+La traversée, le stationnement au départ des sentiers et le jeu de piste sont gratuits. La balade se prête donc aussi bien à une sortie de proximité qu’à une étape pendant des vacances dans le Tarn.
+
+## Quel chemin choisir avec les enfants ?
+
+Le départ des deux itinéraires balisés se situe au **95 rue de la Resse, à Mazamet**. La [Ville de Mazamet](https://www.ville-mazamet.com/vie-quotidienne/culture-et-loisirs/sorties-et-activites/la-passerelle-de-mazamet/) indique deux possibilités:
+
+- **Chemin de la Jamarié:** 670 mètres, 120 mètres de dénivelé et une pente moyenne de 19 %. Comptez environ 15 minutes selon la durée indicative municipale, davantage avec de jeunes marcheurs. C’est le trajet le plus court, mais aussi le plus raide.
+- **Jardins Cormouls-Houlès:** 1,5 km, 118 mètres de dénivelé et une pente moyenne de 8 % sur le tracé habituel. La durée annoncée est de 30 minutes. Ce chemin traverse des jardins historiques du XIXe siècle.
+
+**Attention:** au 13 décembre 2026, [l’office de tourisme](https://www.tourisme-castresmazamet.com/activites/7062724) signale toujours un éboulement sur le chemin des jardins et la mise en place d’une déviation. Les distances et durées habituelles ne tiennent pas nécessairement compte de ce détour. Consultez les consignes actualisées et respectez le balisage sur place.
+
+Prévoyez des chaussures adaptées, de l’eau et du temps pour les pauses. Les pentes rendent la poussette peu pratique; son accessibilité n’est pas confirmée. Pour un enfant qui se fatigue rapidement, mieux vaut raccourcir la sortie plutôt que prévoir d’emblée le parcours complet.
+
+## Traverser la passerelle et découvrir Hautpoul
+
+La passerelle est annoncée accessible tous les jours, toute l’année, sans billet. Les enfants doivent rester accompagnés d’un adulte. Si l’un d’eux appréhende le vide, laissez-lui le temps de regarder depuis l’approche et renoncez à la traversée si nécessaire.
+
+De l’autre côté, poursuivez vers [Hautpoul](https://www.tourisme-castresmazamet.com/activites/802552), un village perché dont les anciennes maisons et les vestiges du château témoignent du passé médiéval. Les terrasses du vieux château offrent des vues sur la vallée et Mazamet. Certains artisans occupent les maisons du village; leurs horaires peuvent varier, notamment hors saison.
+
+La promenade dans le village est libre. Les achats, animations particulières et éventuelles visites guidées restent distincts de cette gratuité. Avec un pique-nique préparé à la maison, il est possible de profiter de la sortie sans prévoir de dépense sur place.
+
+## Une chasse au trésor pour motiver les jeunes marcheurs
+
+Le jeu [À l’assaut de la Passerelle](https://www.tourisme-castresmazamet.com/activites/6571448) s’adresse aux enfants et adolescents. Des QR codes répartis le long des sentiers donnent accès à des informations et à des questions sur les lieux traversés.
+
+Avant de partir, récupérez le plan proposé sur la fiche du jeu et chargez votre téléphone. Les emplacements des codes y sont indiqués. L’office de tourisme annonce une durée de **2 h 30** pour cet itinéraire, à ne pas confondre avec le simple trajet jusqu’à la passerelle. Prévoyez une marge pour les réponses, les pauses et la découverte du village.
+
+Le jeu est annoncé gratuit et disponible toute l’année. Le fonctionnement de chaque QR code et la couverture mobile sur les sentiers ne sont toutefois pas garantis. Demandez à l’office de tourisme si le détour actuel affecte le parcours du quiz.
+
+## Une sortie à adapter à la saison
+
+En hiver, privilégiez le milieu de journée pour profiter de la lumière et éviter les chemins glissants lorsque les conditions sont mauvaises. La passerelle est illuminée après la tombée de la nuit jusqu’à 2 h du matin selon la municipalité, mais les sentiers d’accès ne sont pas éclairés. Avec de jeunes enfants, une visite de jour reste préférable.
+
+Pour connaître l’état des chemins avant de partir, contactez l’office de tourisme de Mazamet au **05 63 61 27 07**. En cas de météo défavorable ou de fermeture temporaire, reportez la randonnée.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -137,4 +167,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
