@@ -584,3 +584,4 @@ automation/image-20261212-0819-savoie-deuxsevres-travelling-dragon-ea3ab3|48236b
 automation/image-20261212-1333-plein-sens-compost-thoiry-74cfd5|b1a19f0edeea6dab1af8d52d45195d3c677682de
 automation/image-20261212-1333-plein-sens-compost-thoiry-74cfd5|8b15cd51c7ca6af081cc5d854f5d199a178a7dbd
 automation/image-20261212-1800-ursulines-madoi-5b21e4|2cf4a7ebe8df80919701969ab52e7b3c66171aab
+automation/image-20261212-1800-ursulines-madoi-5b21e4|69241f03ee9e4a78141b5a16f3bcf54436234d4e
