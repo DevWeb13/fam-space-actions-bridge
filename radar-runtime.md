@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,13 +71,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
@@ -100,9 +103,11 @@ sources:
     url: https://www.lepetitcamarguais.fr/fougasse-aigues-mortes/
   - title: Un déjeuner de soleil, fougasse d’Aigues-Mortes
     url: https://www.undejeunerdesoleil.com/2019/09/fougasse-aigues-mortes-vraie-recette.html
+  - title: Office de tourisme d’Aigues-Mortes, histoire de la fougasse
+    url: https://ot-aiguesmortes.com/la-fougasse-d-aigues-mortes
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/cuisine/(2026)/(11)/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/index.md
   targetSha: 78b916632eef59afe518a80c028733033a3b4613
@@ -131,34 +136,71 @@ radar:
       - recettes fougasse d'aigues mortes
 ---
 
-## Mission retenue
-Fiabiliser la recette briochée de fougasse sucrée d'Aigues-Mortes, sans changer son sujet.
+À Aigues-Mortes, dans le Gard, la fougasse ne ressemble pas à celle que l’on sert à l’apéritif. Cette spécialité sucrée de Camargue se présente comme une brioche plate, parfumée à la fleur d’oranger, avec une surface dorée de beurre et de sucre. Elle se partage en carrés au goûter ou lors des fêtes. Selon l’[office de tourisme d’Aigues-Mortes](https://ot-aiguesmortes.com/la-fougasse-d-aigues-mortes), elle faisait autrefois partie des treize desserts provençaux de Noël.
 
-## Pourquoi cette mission
-La recette est prioritaire dans le snapshot GSC, mais la cause de la baisse de visibilité n'est pas établie. Lacune indépendante : le repos nocturne est évoqué sans mode opératoire, et le temps de pétrissage ne distingue pas le travail avant et après incorporation du beurre, contrairement à la recette de référence. À l'approche de Noël, une préparation anticipée réellement utilisable est pertinente.
+Les enfants peuvent participer à la pesée, au mélange et à la finition. Prévoyez surtout du temps pour les deux levées. Voici une version maison parmi plusieurs variantes de cette spécialité.
 
-## Décision du lecteur
-Organiser la préparation selon l'heure du goûter ou du repas, et reconnaître une pâte prête à passer à l'étape suivante.
+## Les ingrédients pour 8 à 10 parts
 
-## Faits à traiter
-- Conserver les quantités de la variante maison, les portions, la plaque, les deux levées, la finition, les tâches des enfants et les conseils de conservation.
-- Clarifier le pétrissage avant puis après ajout progressif du beurre : Hervé Cuisine indique environ 10 puis 5 minutes au robot, avec absorption du beurre et pâte élastique comme repères. À la main, prévoir davantage de temps sans garantir une durée exacte.
-- Donner une alternative concrète : remplacer la première levée ambiante par une nuit au réfrigérateur (jusqu'à 12 heures selon Hervé Cuisine), puis étaler et laisser gonfler à température ambiante avant cuisson; prévoir un délai variable pour la pâte froide. Ne pas cumuler mécaniquement toutes les levées des différentes recettes.
-- Afficher le temps total indicatif le jour même, calculé à partir des durées réellement retenues, sans prétendre avoir testé la recette.
-- Ajouter brièvement le lien avec les treize desserts de Noël, confirmé par l'office de tourisme, sans transformer la recette en guide touristique.
-- Vérifier la distinction entre eau de fleur d'oranger alimentaire et arôme concentré, dont le dosage dépend du fabricant.
+Pour une grande plaque d’environ 30 × 35 cm:
 
-## Sources de départ
-- https://ot-aiguesmortes.com/la-fougasse-d-aigues-mortes
-- https://www.hervecuisine.com/recette/recette-la-fougasse-aigues-mortes-brioche-moelleuse/
-- https://www.lepetitcamarguais.fr/fougasse-aigues-mortes/
-- https://www.undejeunerdesoleil.com/2019/09/fougasse-aigues-mortes-vraie-recette.html
+**Pour la pâte**
+- 500 g de farine de blé T45 ou T55
+- 7 g de levure sèche de boulanger (ou 20 g de levure fraîche)
+- 100 ml de lait légèrement tiède
+- 3 œufs
+- 80 g de sucre
+- 100 g de beurre doux mou
+- 50 ml de crème liquide entière
+- 2 cuillères à soupe d’eau de fleur d’oranger
+- 1/2 cuillère à café de sel
 
-## Affiliation
-Aucune offre naturelle pour cette recette domestique; ne pas ajouter de séjour ou de visite artificielle.
+**Pour la finition**
+- 40 g de beurre froid, coupé en petits morceaux
+- 40 g de sucre
+- 2 à 3 cuillères à soupe d’eau de fleur d’oranger, à doser selon son parfum
 
-## Continuations internes
-Conserver le lien vers la destination Aigues-Mortes pour les lecteurs souhaitant découvrir la ville; ne pas développer l'hébergement dans la recette.
+Le jour même, prévoyez environ 3 h à 3 h 50 avant la sortie du four: 30 minutes de préparation active, 2 h 15 à 3 h de levée et 15 à 20 minutes de cuisson. Ajoutez le temps de tiédissement et une marge si la cuisine est fraîche ou si vous pétrissez à la main. Utilisez de l’eau de fleur d’oranger alimentaire; si vous employez un arôme concentré, respectez le dosage indiqué sur son emballage plutôt que les quantités en cuillères de cette recette. Un saladier, une spatule, une plaque et du papier cuisson suffisent; un robot pétrisseur facilite le travail, sans être indispensable.
+
+Les recettes varient: certaines utilisent davantage de crème ou remplacent une partie du lait. Cette version reprend des proportions proches de celles proposées par Hervé Cuisine. Pour comparer, les recettes de [Hervé Cuisine](https://www.hervecuisine.com/recette/recette-la-fougasse-aigues-mortes-brioche-moelleuse/) et du [Petit Camarguais](https://www.lepetitcamarguais.fr/fougasse-aigues-mortes/) montrent cette diversité.
+
+## Préparer la pâte et réussir la première levée
+
+1. Mélangez la levure avec le lait juste tiède, jamais brûlant. Laissez reposer 5 à 10 minutes. Si votre levure sèche porte une instruction différente, suivez celle du sachet.
+2. Dans un saladier, réunissez la farine, le sucre et le sel. Ajoutez les œufs, la crème, la fleur d’oranger et le lait avec la levure. Mélangez jusqu’à obtenir une pâte.
+3. Au robot, pétrissez environ 10 minutes avant d’ajouter le beurre mou par petites portions, puis comptez environ 5 minutes supplémentaires, jusqu’à son absorption complète. À la main, prévoyez davantage de temps pour obtenir une pâte souple et élastique. Elle peut rester légèrement collante: évitez de la durcir avec beaucoup de farine.
+4. Couvrez et laissez lever dans une pièce tempérée pendant environ 1 h 30 à 2 h, jusqu’à ce que le volume ait nettement augmenté, idéalement doublé.
+
+Les plus jeunes peuvent verser les ingrédients pesés et mélanger au début. Un enfant plus grand peut participer au pétrissage. L’adulte supervise l’utilisation du robot et la manipulation des œufs crus; chacun se lave les mains après les avoir touchés.
+
+## Préparer la pâte la veille
+
+Après le pétrissage, placez directement la pâte dans un récipient couvert au réfrigérateur pour la nuit (jusqu’à 12 heures selon Hervé Cuisine), à la place de la première levée à température ambiante. Le lendemain, laissez-la s’assouplir si elle est trop ferme pour être étalée, puis reprenez à l’étape 5. La seconde levée se fait à température ambiante et peut dépasser une heure avec une pâte froide: attendez qu’elle soit bien gonflée avant la finition. D’autres variantes, comme celle d’[Un déjeuner de soleil](https://www.undejeunerdesoleil.com/2019/09/fougasse-aigues-mortes-vraie-recette.html), utilisent également un repos prolongé au froid.
+
+## Étaler, laisser lever et cuire
+
+5. Déposez la pâte sur une plaque recouverte de papier cuisson. Avec les mains légèrement huilées, étalez-la doucement en un rectangle épais d’environ 1,5 à 2 cm. Ne cherchez pas à écraser toutes les bulles.
+6. Couvrez sans serrer et laissez lever encore 45 à 60 minutes. La pâte doit être visiblement gonflée.
+7. Préchauffez le four à 180 °C, chaleur traditionnelle. Faites de petits creux du bout des doigts, répartissez les morceaux de beurre et saupoudrez de sucre.
+8. Enfournez 15 à 20 minutes, en surveillant dès 15 minutes. La surface doit être légèrement dorée, pas brun foncé. Dès la sortie du four, appliquez délicatement la fleur d’oranger au pinceau et laissez tiédir avant de découper en carrés.
+
+Les enfants peuvent former les petits creux et répartir le sucre avant cuisson. L’enfournement, la sortie du four et la manipulation de la plaque chaude restent réservés à l’adulte.
+
+## Trois détails qui changent le résultat
+
+**Utilisez de la levure de boulanger pour cette version briochée.** La levure chimique ne permet pas les deux levées prévues dans cette recette. Il existe aussi des variantes plus proches du gâteau, mais leur méthode est différente.
+
+**Le volume compte plus que la montre.** Dans une cuisine fraîche, les temps de levée s’allongent. Si la pâte a peu gonflé, attendez avant de l’étaler ou de l’enfourner. Un lait trop chaud peut également compromettre l’action de la levure.
+
+**Une cuisson trop longue dessèche la mie.** La fougasse est assez plate: surveillez sa coloration et ne prolongez pas inutilement la cuisson. La finition au beurre et au sucre apporte la croûte caractéristique.
+
+## Comment la servir et la conserver ?
+
+La fougasse est particulièrement agréable tiède, quand la mie reste tendre et que la fleur d’oranger se sent bien. Pour le goûter, découpez de petits carrés à partager, avec un fruit ou une boisson.
+
+Gardez les restes dans une boîte hermétique à température ambiante pendant 1 à 2 jours. Pour une conservation plus longue, congelez des parts une fois refroidies et réchauffez-les doucement après décongélation. Évitez de laisser la fougasse découverte: comme les autres pâtes levées, elle sèche rapidement.
+
+Pour découvrir la ville d'où vient cette spécialité, consultez notre [guide d’Aigues-Mortes en famille](https://www.fam-space.fr/destinations/occitanie/gard/aigues-mortes/).
 
 ## Article source exact à préserver et améliorer
 
