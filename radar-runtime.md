@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -63,991 +62,218 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ?"
+subtitle: Les trajets gratuits du collège et du lycée et les déplacements en dehors des cours
+summary: "Carte restreinte ou Pass Ado: découvrez les tarifs Optymo, les conditions de gratuité et les démarches pour organiser les trajets scolaires de votre enfant."
+slug: transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir
+status: published
+publishedAt: 2026-11-27T14:01:23+01:00
+updatedAt: null
+category: vie-pratique
+readingTime: 3
+location:
+  city: ""
+  department: Territoire de Belfort
+  region: Bourgogne-Franche-Comté
+topic:
+  key: vie-pratique|territoire-de-belfort|transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir|2026
+  keywords:
+    - transports scolaires Optymo
+    - Pass Ado Belfort
+    - carte scolaire Optymo
+    - bus scolaires Territoire de Belfort
+image:
+  src: /images/articles/2026/11/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir.webp
+  alt: Bus hybride de la ligne 1 du réseau Optymo près de la gare de Belfort
+sources:
+  - title: Optymo - Transports scolaires
+    url: https://www.optymo.fr/bus/transports-scolaires/
+  - title: Optymo - Tarifs
+    url: https://www.optymo.fr/pass-tickets/pass-optymo/tarifs/
+  - title: Optymo - Demande de pass
+    url: https://www.optymo.fr/pass-tickets/pass-optymo/demande-de-pass/
+  - title: Optymo - Règlement du transport scolaire
+    url: https://www.optymo.fr/wp-content/uploads/2023/07/2023_SMTC-reglement_scolaire.pdf
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/vie-pratique/(2026)/(11)/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/index.md
+  targetSha: 2f71b714a6f6e9be93b2d7695d0b1321c397da7c
+  targetUrl: /articles/vie-pratique/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/
+  decision: Choisir entre carte restreinte et Pass Ado pour un collégien ou lycéen du Territoire de Belfort, calculer le coût des trajets hors temps scolaire avant et après le 1er janvier 2027, puis demander le bon titre.
+  affiliationPotential: "Aucune affiliation naturelle: service public de transports scolaires, sans réservation commerciale pertinente."
+  gsc:
+    retrievedAt: 2026-12-13T07:27:52.740Z
+    dataThrough: 2026-12-10
+    signal: uncertain
+    basis: "Visibilité récente : 44 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
+    peakStart: 2026-12-01
+    peakEnd: 2026-12-03
+    recentStart: 2026-12-08
+    recentEnd: 2026-12-10
+    peakImpressions: 44
+    recentImpressions: 14
+    commonQueries: 0
+    positionDelta: null
+    impressionRatio: 0
+    focusQueries:
+      - optymo
+      - pass optymo
+      - transport en commun belfort
+      - carte optymo
+      - faire une carte optymo
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+Actualiser le guide sur la carte restreinte Optymo et le Pass Ado dans le Territoire de Belfort pour intégrer les nouveaux tarifs applicables au 1er janvier 2027, sans effacer les règles scolaires et démarches toujours valables.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+Le snapshot signale une perte rapide d'impressions (diagnostic « uncertain »): aucune causalité SEO ni baisse de position n'est établie. La lacune éditoriale est néanmoins indépendante et vérifiée: l'article présente comme permanents les tarifs 2026 de 1 € par trajet supplémentaire et de 13 € de plafond mensuel, alors qu'Optymo annonce officiellement une hausse imminente. Les deux candidats mieux classés ont été lus et contrôlés: la recette de fougasse d'Aigues-Mortes correspond à sa recette source principale, et la grille tarifaire d'Illusion Nantes est cohérente avec l'annonce officielle. Aucun manque aussi décisif n'a été démontré pour ces deux pages.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+Identifier la carte utilisable selon la scolarité, les jours et le nombre de voyages; connaître le coût réel des trajets supplémentaires et savoir où faire la demande, sans confondre gratuité scolaire et mobilité pendant les vacances.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+- Distinguer clairement les deux périodes: **jusqu'au 31 décembre 2026**, Pass Ado à 1 € par trajet supplémentaire, plafonné à 13 €/mois; **à partir du 1er janvier 2027**, 1,40 € par trajet supplémentaire, plafonné à 15 €/mois.
+- Même changement de plafond de 13 € à 15 € pour le Pass Optymo à tarif réduit des moins de 18 ans domiciliés dans le département; distinguer ce pass du Pass Ado, réservé aux collégiens et lycéens éligibles.
+- Préserver les **deux trajets gratuits par jour scolaire**, du lundi au samedi 13 h, sans gratuité le dimanche ni pendant les vacances, et les limitations de la carte restreinte. Vérifier si Optymo publie des adaptations ou conditions plus récentes au moment de la rédaction.
+- Conserver les démarches d'obtention du pass, les adresses des deux agences, la validation obligatoire, les indications de perte/duplicata, les dessertes de l'année scolaire 2026-2027, l'orientation vers les lignes régulières et le contact SMTC pour SNCF/évolitY.
+- Éviter de refaire tout l'article ou de présenter les chiffres 2027 comme déjà en vigueur en décembre 2026; mettre à jour seulement les passages touchés et les métadonnées si la modification éditoriale est réellement significative.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+- Optymo, annonce des nouveaux tarifs au 01/01/2027: https://www.optymo.fr/nouveaux-tarifs-a-partir-01-01-2027/
+- Optymo, transports scolaires (règles et évolution du Pass Ado): https://www.optymo.fr/bus/transports-scolaires/
+- Optymo, barème Pass Optymo et Pass Ado: https://www.optymo.fr/pass-tickets/pass-optymo/tarifs/
+- Optymo, demande de pass: https://www.optymo.fr/pass-tickets/pass-optymo/demande-de-pass/
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+Aucune offre partenaire pertinente ni logique d'hébergement: l'article répond à une démarche de transport scolaire et à un budget local, pas à une sortie ou à un séjour.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+Conserver le lien déjà présent vers la page Destination Belfort pour les idées de sorties, sans développer ces activités dans ce guide; ne créer aucun doublon de cet article.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+## Article source exact à préserver et améliorer
 
-## Catégories éditoriales autorisées
+Chemin: src/routes/articles/vie-pratique/(2026)/(11)/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/index.md
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+---
+title: "Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ?"
+subtitle: Les trajets gratuits du collège et du lycée et les déplacements en dehors des cours
+summary: "Carte restreinte ou Pass Ado: découvrez les tarifs Optymo, les conditions de gratuité et les démarches pour organiser les trajets scolaires de votre enfant."
+slug: transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir
+status: published
+publishedAt: 2026-11-27T14:01:23+01:00
+updatedAt: null
+category: vie-pratique
+readingTime: 3
+location:
+  city: ""
+  department: Territoire de Belfort
+  region: Bourgogne-Franche-Comté
+topic:
+  key: vie-pratique|territoire-de-belfort|transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir|2026
+  keywords:
+    - transports scolaires Optymo
+    - Pass Ado Belfort
+    - carte scolaire Optymo
+    - bus scolaires Territoire de Belfort
+image:
+  src: "/images/articles/2026/11/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir.webp"
+  alt: "Bus hybride de la ligne 1 du réseau Optymo près de la gare de Belfort"
+sources:
+  - title: Optymo - Transports scolaires
+    url: https://www.optymo.fr/bus/transports-scolaires/
+  - title: Optymo - Tarifs
+    url: https://www.optymo.fr/pass-tickets/pass-optymo/tarifs/
+  - title: Optymo - Demande de pass
+    url: https://www.optymo.fr/pass-tickets/pass-optymo/demande-de-pass/
+  - title: Optymo - Règlement du transport scolaire
+    url: https://www.optymo.fr/wp-content/uploads/2023/07/2023_SMTC-reglement_scolaire.pdf
+---
 
-## Snapshot GSC préparé
+Dans le Territoire de Belfort, le réseau de bus Optymo permet aux collégiens et lycéens de rejoindre leur établissement avec une carte de transport scolaire. Deux formules permettent de bénéficier de trajets gratuits les jours de cours. Le choix dépend surtout des déplacements que votre enfant effectue en dehors de l'école.
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-13T07:27:52.740Z",
-  "dataThrough": "2026-12-10",
-  "from": "2026-11-13",
-  "refresh": [
-    {
-      "url": "/articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/",
-      "title": "Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille",
-      "category": "cuisine",
-      "publishedAt": "2026-11-23T13:58:41+01:00",
-      "location": {
-        "city": "Aigues-Mortes",
-        "department": "Gard",
-        "region": "Occitanie"
-      },
-      "ageDays": 20,
-      "rapidDrop": true,
-      "peakStart": "2026-12-03",
-      "peakEnd": "2026-12-05",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 84,
-      "recentImpressions": 1,
-      "score": 249,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 84 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "recette fougasse d'aigues mortes",
-        "recette fougasse d'aigues-mortes",
-        "fougasse d'aigues mortes recette",
-        "fougasse aigues mortes",
-        "recettes fougasse d'aigues mortes"
-      ]
-    },
-    {
-      "url": "/articles/sorties/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/",
-      "title": "Illusion Nantes en famille: jouer avec les trompe-l’œil",
-      "category": "sorties",
-      "publishedAt": "2026-11-27T14:07:42+01:00",
-      "location": {
-        "city": "Nantes",
-        "department": "Loire-Atlantique",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 16,
-      "rapidDrop": true,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-07",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 63,
-      "recentImpressions": 12,
-      "score": 153,
-      "signal": "coverage_loss",
-      "basis": "Visibilité récente : 63 impressions sur trois jours, puis 12 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.211), sans recul de classement comparable établi.",
-      "commonQueries": 1,
-      "positionDelta": -2,
-      "impressionRatio": 0.211,
-      "focusQueries": [
-        "musee de l'illusion nantes tarif",
-        "illusion nantes",
-        "illusion nantes - musée de l'illusion photos",
-        "photos de illusion nantes - musée de l'illusion",
-        "illusion nantes musée de l illusion"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/",
-      "title": "Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ?",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-27T14:01:23+01:00",
-      "location": {
-        "city": "",
-        "department": "Territoire de Belfort",
-        "region": "Bourgogne-Franche-Comté"
-      },
-      "ageDays": 16,
-      "rapidDrop": true,
-      "peakStart": "2026-12-01",
-      "peakEnd": "2026-12-03",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 44,
-      "recentImpressions": 14,
-      "score": 90,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 44 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "optymo",
-        "pass optymo",
-        "transport en commun belfort",
-        "carte optymo",
-        "faire une carte optymo"
-      ]
-    },
-    {
-      "url": "/articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/",
-      "title": "Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature",
-      "category": "activites",
-      "publishedAt": "2026-12-02T05:03:48+01:00",
-      "location": {
-        "city": "Dijon",
-        "department": "Côte-d'Or",
-        "region": "Bourgogne-Franche-Comté"
-      },
-      "ageDays": 11,
-      "rapidDrop": true,
-      "peakStart": "2026-12-04",
-      "peakEnd": "2026-12-06",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 40,
-      "recentImpressions": 14,
-      "score": 78,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 40 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 1 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 1,
-      "positionDelta": 1,
-      "impressionRatio": 0.4,
-      "focusQueries": [
-        "chouette jeu dijon",
-        "chasse au trésor dijon"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/pass-chateaux-du-loir-et-cher-quelles-economies-en-famille/",
-      "title": "Pass châteaux du Loir-et-Cher: quelles économies en famille ?",
-      "category": "bons-plans",
-      "publishedAt": "2026-11-25T19:59:08+01:00",
-      "location": {
-        "city": "",
-        "department": "Loir-et-Cher",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 18,
-      "rapidDrop": true,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-07",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 30,
-      "recentImpressions": 4,
-      "score": 78,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 30 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "pass chateaux",
-        "pass chateau"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/",
-      "title": "Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger",
-      "category": "parentalite",
-      "publishedAt": "2026-11-23T10:04:54+01:00",
-      "location": {
-        "city": "Bergerac",
-        "department": "Dordogne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 20,
-      "rapidDrop": true,
-      "peakStart": "2026-11-28",
-      "peakEnd": "2026-11-30",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 25,
-      "recentImpressions": 0,
-      "score": 75,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "lieu accueil parents enfants Bergerac",
-        "Pitchouns et Grands Bergerac",
-        "Les Petits Cailloux Bergerac",
-        "Escargot des Pitchouns"
-      ]
-    },
-    {
-      "url": "/articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/",
-      "title": "Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux",
-      "category": "activites",
-      "publishedAt": "2026-11-15T00:25:33+01:00",
-      "location": {
-        "city": "Nice",
-        "department": "Alpes-Maritimes",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 28,
-      "rapidDrop": true,
-      "peakStart": "2026-11-16",
-      "peakEnd": "2026-11-18",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 22,
-      "recentImpressions": 0,
-      "score": 66,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Parc Phoenix en famille",
-        "activité avec enfants à Nice",
-        "serre tropicale Nice"
-      ]
-    },
-    {
-      "url": "/articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/",
-      "title": "À Lyon, découvrir l’impression sur soie en famille chez Brochier",
-      "category": "activites",
-      "publishedAt": "2026-11-27T21:33:58+01:00",
-      "location": {
-        "city": "Lyon",
-        "department": "Rhône",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 16,
-      "rapidDrop": true,
-      "peakStart": "2026-12-03",
-      "peakEnd": "2026-12-05",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 22,
-      "recentImpressions": 2,
-      "score": 60,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "atelier Brochier Lyon en famille",
-        "impression sur soie",
-        "visite artisanat Lyon"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/",
-      "title": "Langres en famille: deux musées gratuits le premier dimanche du mois",
-      "category": "bons-plans",
-      "publishedAt": "2026-11-18T01:02:48+01:00",
-      "location": {
-        "city": "Langres",
-        "department": "Haute-Marne",
-        "region": "Grand Est"
-      },
-      "ageDays": 25,
-      "rapidDrop": true,
-      "peakStart": "2026-12-04",
-      "peakEnd": "2026-12-06",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 22,
-      "recentImpressions": 2,
-      "score": 60,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "musées gratuits Langres",
-        "sortie famille Haute-Marne",
-        "premier dimanche du mois Langres"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/manger-local-dans-le-val-d-oise-paniers-fermes-et-repas-de-saison/",
-      "title": "Manger local dans le Val-d'Oise: paniers, fermes et repas de saison",
-      "category": "cuisine",
-      "publishedAt": "2026-11-19T00:06:54+01:00",
-      "location": {
-        "city": "",
-        "department": "Val-d'Oise",
-        "region": "Île-de-France"
-      },
-      "ageDays": 24,
-      "rapidDrop": true,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-01",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 22,
-      "recentImpressions": 3,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "producteurs locaux Val-d'Oise",
-        "panier légumes Cergy",
-        "vente directe ferme Val-d'Oise",
-        "cuisine de saison en famille"
-      ]
-    },
-    {
-      "url": "/articles/voyages/ilet-chancel-en-famille-kayak-iguanes-et-vestiges/",
-      "title": "Îlet Chancel en famille: kayak, iguanes et vestiges",
-      "category": "voyages",
-      "publishedAt": "2026-11-30T18:24:40+01:00",
-      "location": {
-        "city": "Le Robert",
-        "department": "Martinique",
-        "region": "Martinique"
-      },
-      "ageDays": 13,
-      "rapidDrop": true,
-      "peakStart": "2026-12-02",
-      "peakEnd": "2026-12-04",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 21,
-      "recentImpressions": 5,
-      "score": 48,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "îlet Chancel en famille",
-        "kayak Le Robert",
-        "iguanes Martinique"
-      ]
-    },
-    {
-      "url": "/articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/",
-      "title": "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?",
-      "category": "evenements",
-      "publishedAt": "2026-11-21T05:58:01+01:00",
-      "location": {
-        "city": "",
-        "department": "Lozère",
-        "region": "Occitanie"
-      },
-      "ageDays": 22,
-      "rapidDrop": true,
-      "peakStart": "2026-11-24",
-      "peakEnd": "2026-11-26",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 23,
-      "recentImpressions": 0,
-      "score": 69,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "festival Contes et Rencontres 2027",
-        "spectacles famille Lozère",
-        "conte Lozère février 2027"
-      ]
-    },
-    {
-      "url": "/articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/",
-      "title": "Festival de l'illusion à Deauville 2027: le spectacle de magie en famille",
-      "category": "evenements",
-      "publishedAt": "2026-12-02T01:35:15+01:00",
-      "location": {
-        "city": "Deauville",
-        "department": "Calvados",
-        "region": "Normandie"
-      },
-      "ageDays": 11,
-      "rapidDrop": true,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-07",
-      "recentStart": "2026-12-08",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 23,
-      "recentImpressions": 6,
-      "score": 51,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "festival international de l'illusion Deauville 2027",
-        "Mandrake Tour",
-        "spectacle magie famille Calvados"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
-      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
-      "category": "evenements",
-      "publishedAt": "2026-11-03T15:35:55.581Z",
-      "location": {
-        "city": "Haute-Goulaine",
-        "department": "Loire-Atlantique",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 40,
-      "rapidDrop": false,
-      "peakStart": "2026-11-23",
-      "peakEnd": "2026-11-29",
-      "recentStart": "2026-12-04",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 451,
-      "recentImpressions": 266,
-      "score": 185,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Merveilleuse Histoire du Père Noël Goulaine 2026",
-        "spectacle Noël château de Goulaine enfants",
-        "billets horaires Noël Haute-Goulaine"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
-      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
-      "category": "evenements",
-      "publishedAt": "2026-09-24T05:57:30+02:00",
-      "location": {
-        "city": "Saint-Goazec",
-        "department": "Finistère",
-        "region": "Bretagne"
-      },
-      "ageDays": 80,
-      "rapidDrop": false,
-      "peakStart": "2026-11-19",
-      "peakEnd": "2026-11-25",
-      "recentStart": "2026-12-04",
-      "recentEnd": "2026-12-10",
-      "peakImpressions": 1371,
-      "recentImpressions": 1194,
-      "score": 177,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Noël à Trévarez 2026",
-        "Trévarez en famille"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
-      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
-      "category": "evenements",
-      "recentImpressions": 1146,
-      "recentClicks": 38,
-      "recentPosition": 6.763,
-      "retention": 1.53
-    },
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 346,
-      "recentClicks": 17,
-      "recentPosition": 4.488,
-      "retention": 1.018
-    },
-    {
-      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
-      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
-      "category": "maison",
-      "recentImpressions": 223,
-      "recentClicks": 12,
-      "recentPosition": 5.413,
-      "retention": 1.689
-    },
-    {
-      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
-      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
-      "category": "evenements",
-      "recentImpressions": 1194,
-      "recentClicks": 8,
-      "recentPosition": 8.535,
-      "retention": 0.871
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "recentImpressions": 292,
-      "recentClicks": 8,
-      "recentPosition": 8.726,
-      "retention": 0.93
-    },
-    {
-      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
-      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
-      "category": "voyages",
-      "recentImpressions": 1973,
-      "recentClicks": 7,
-      "recentPosition": 8.001,
-      "retention": 1.186
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 442,
-      "recentClicks": 6,
-      "recentPosition": 7.532,
-      "retention": 0.863
-    },
-    {
-      "url": "/articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/",
-      "title": "Noël à Brive 2026 en famille: animations, dates et parcours",
-      "category": "evenements",
-      "recentImpressions": 289,
-      "recentClicks": 6,
-      "recentPosition": 8.031,
-      "retention": 0.983
-    },
-    {
-      "url": "/articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/",
-      "title": "Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants?",
-      "category": "cuisine",
-      "recentImpressions": 95,
-      "recentClicks": 6,
-      "recentPosition": 6.663,
-      "retention": 2.794
-    },
-    {
-      "url": "/articles/evenements/noel-2026-au-chateau-de-grignan-dates-tarifs-et-visite-en-famille/",
-      "title": "Noël 2026 au château de Grignan: dates, tarifs et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 82,
-      "recentClicks": 6,
-      "recentPosition": 7.622,
-      "retention": 0.911
-    }
-  ],
-  "excluded": {
-    "expired": 225,
-    "cooling": 64
-  },
-  "warnings": [
-    "Certaines fenêtres de requêtes ne retournent aucune ligne GSC: 3.",
-    "Données Windsor.ai en cache lors du relevé (âge maximal: 359 min).",
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+## Carte restreinte ou Pass Ado ?
 
-## Catalogue ciblé (doublons et publications récentes)
+Le dispositif scolaire prévoit deux déplacements gratuits par jour de cours, du lundi au vendredi ainsi que le samedi matin jusqu'à 13 h. Cette gratuité ne s'applique pas le dimanche ni pendant les vacances scolaires.
 
-### Articles comparables et publications récentes
+- La carte restreinte convient aux élèves qui utilisent uniquement les deux déplacements quotidiens autorisés. Elle ne permet pas de voyager au-delà de ces conditions.
+- Le Pass Ado conserve cette gratuité et permet aussi de prendre les bus urbains et suburbains pour 1 € par déplacement supplémentaire. Les déplacements payants en bus sont plafonnés à 13 € par mois; au-delà, ils sont gratuits.
 
-- /articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/ | Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille | cuisine | Aigues-Mortes, Gard, Occitanie
-- /articles/voyages/ou-dormir-a-aigues-mortes-pour-visiter-a-pied-avec-des-enfants/ | Où dormir à Aigues-Mortes pour visiter à pied avec des enfants? | voyages | Aigues-Mortes, Gard, Occitanie
-- /articles/evenements/monument-jeu-d-enfant-2026-a-aigues-mortes-mini-sacre-ou-escape-game-avec-les-enfants/ | Monument jeu d’enfant à Aigues-Mortes: mini-sacre et escape game les 17 et 18 octobre 2026 | evenements | Aigues-Mortes, Gard, Occitanie
-- /articles/cuisine/garbure-landaise-la-recette-familiale-traditionnelle/ | Garbure landaise: la recette familiale traditionnelle | cuisine | Mont-de-Marsan, Landes, Nouvelle-Aquitaine
-- /articles/sorties/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/ | Illusion Nantes en famille: jouer avec les trompe-l’œil | sorties | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/la-folle-journee-de-nantes-2027-en-famille-decouvrir-beethoven-avec-les-enfants/ | La Folle Journée de Nantes 2027 en famille: découvrir Beethoven avec les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/ | Noël à Nantes 2026: marché de Noël et Voyage en hiver en famille | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/sorties/musee-de-l-illusion-de-bordeaux-en-famille-experiences-et-conseils-de-visite/ | Musée de l'Illusion de Bordeaux en famille: expériences et conseils de visite | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/vie-pratique/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/ | Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ? | vie-pratique | Territoire de Belfort, Bourgogne-Franche-Comté
+Le Pass Ado est destiné aux jeunes qui habitent et étudient dans le département. Retrouvez les conditions sur la [page des tarifs Optymo](https://www.optymo.fr/pass-tickets/pass-optymo/tarifs/).
+
+Pour les allers-retours entre le domicile et le collège ou le lycée, la carte restreinte peut suffire. Le Pass Ado est plus adapté aux activités sportives, aux sorties du samedi après-midi et aux vacances. Pour trouver des idées de loisirs en dehors des cours, consultez aussi nos [sorties en famille à Belfort](https://www.fam-space.fr/destinations/bourgogne-franche-comte/territoire-de-belfort/belfort/).
+
+## Comment demander sa carte ?
+
+Optymo propose une [demande de pass en ligne](https://www.optymo.fr/pass-tickets/pass-optymo/demande-de-pass/), ainsi qu'un formulaire à télécharger et à remettre en agence. Si vous souhaitez uniquement la carte scolaire restreinte, précisez votre besoin auprès du réseau afin de choisir le titre adapté.
+
+À Belfort, les familles peuvent se rendre à l'Espace Optymo, au 13 rue de Madrid, ou à l'agence du 1 boulevard Carnot. Les horaires des deux accueils figurent sur la page de demande.
+
+Même lorsque le déplacement est gratuit, l'élève doit valider sa carte en montant dans le véhicule. En cas d'oubli ou de perte, il doit disposer d'un autre titre valable. Le [règlement scolaire](https://www.optymo.fr/wp-content/uploads/2023/07/2023_SMTC-reglement_scolaire.pdf) prévoit également la délivrance d'un duplicata payant en cas de perte. Pour connaître le prix actuel du duplicata, contactez Optymo au 0 800 304 863 (appel gratuit).
+
+## Trouver le bon bus pour son collège ou son lycée
+
+Les dessertes scolaires sont organisées en fonction de la commune de départ et de l'établissement desservi. La [rubrique des transports scolaires Optymo](https://www.optymo.fr/bus/transports-scolaires/) rassemble les fiches applicables depuis le 1er septembre 2026.
+
+Cherchez d'abord l'établissement de votre enfant, puis repérez les arrêts et les horaires correspondant à son emploi du temps. Certains déplacements sont assurés par les lignes ordinaires plutôt que par un service scolaire dédié. Consultez donc aussi les horaires réguliers et le calculateur d'itinéraires accessibles depuis cette rubrique, notamment pour un retour anticipé le mercredi.
+
+Si le trajet nécessite un abonnement SNCF ou évolitY, les demandes de prise en charge doivent être adressées directement au Syndicat mixte des transports en commun (SMTC), au 03 84 90 99 25.
+
+## Et pour les enfants qui ne sont pas encore au collège ?
+
+Les bus scolaires sont également accessibles aux autres voyageurs munis d'un titre valable. Pour les moins de 18 ans domiciliés dans le département, le Pass Optymo à tarif réduit offre un plafond mensuel de 13 € pour les bus.
+
+Ce tarif réduit ne doit pas être confondu avec le Pass Ado et ses déplacements scolaires gratuits. Pour un enfant en primaire, renseignez-vous auprès du réseau sur le titre correspondant à son âge et à son trajet avant de demander une carte.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/sorties/citadelle-de-belfort-en-famille-tarifs-lion-et-conseils-de-visite/ | Citadelle de Belfort en famille: tarifs, Lion et conseils de visite | sorties | Belfort, Territoire de Belfort, Bourgogne-Franche-Comté
 - /articles/vie-pratique/transports-scolaires-dans-le-val-d-oise-imagine-r-csb-ou-scol-r-en-2026-2027/ | Transports scolaires dans le Val-d’Oise: Imagine R, CSB ou Scol’R en 2026-2027 ? | vie-pratique | Cergy, Val-d'Oise, Île-de-France
 - /articles/activites/planetarium-de-belfort-en-famille-etoiles-meteorites-et-infos-pratiques/ | Planétarium de Belfort en famille: étoiles, météorites et infos pratiques | activites | Belfort, Territoire de Belfort, Bourgogne-Franche-Comté
-- /articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/ | Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature | activites | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/fete-foraine-de-dijon-2026-en-famille-horaires-maneges-et-budget/ | Fête foraine de Dijon 2026: dates, horaires et budget avec les enfants | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/halloween-2026-au-zoo-de-la-fleche-entree-offerte-aux-enfants-deguises/ | Halloween 2026 au Zoo de La Flèche: tarifs, jeux et entrée offerte aux enfants déguisés | evenements | La Flèche, Sarthe, Pays de la Loire
-- /articles/activites/randonnee-famille-ete-parcours-enfants/ | Randonnée en famille cet été: choisir un parcours adapté aux enfants | activites
-- /articles/bons-plans/pass-chateaux-du-loir-et-cher-quelles-economies-en-famille/ | Pass châteaux du Loir-et-Cher: quelles économies en famille ? | bons-plans | Loir-et-Cher, Centre-Val de Loire
-- /articles/voyages/blois-sans-voiture-en-2026-3-jours-pour-chambord-cheverny-et-le-centre-ville/ | Blois sans voiture en 2026: 3 jours pour Chambord, Cheverny et le centre-ville | voyages | Blois, Loir-et-Cher, Centre-Val de Loire
-- /articles/cuisine/ateliers-de-cuisine-en-famille-dans-le-loir-et-cher-chocolat-patisserie-ou-legumes/ | Ateliers de cuisine en famille dans le Loir-et-Cher: chocolat, pâtisserie ou légumes ? | cuisine | Loir-et-Cher, Centre-Val de Loire
-- /articles/evenements/noel-a-chambord-2026-avec-des-enfants-quand-venir-et-que-prevoir/ | Noël à Chambord 2026 avec des enfants: quand venir et que prévoir | evenements | Chambord, Loir-et-Cher, Centre-Val de Loire
-- /articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/ | Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger | parentalite | Bergerac, Dordogne, Nouvelle-Aquitaine
-- /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | LAEP à Rennes: où jouer gratuitement avec son enfant? | parentalite | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/parentalite/laep-a-bastia-et-en-balagne-deux-lieux-gratuits-pour-les-tout-petits/ | LAEP à Bastia et en Balagne: deux lieux gratuits pour les tout-petits | parentalite | Bastia, Haute-Corse, Corse
-- /articles/parentalite/laep-autour-d-annecy-trois-lieux-pour-jouer-avec-son-tout-petit/ | LAEP autour d'Annecy: trois lieux pour jouer avec son tout-petit | parentalite | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/ | Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux | activites | Nice, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/activites/le-pal-ou-touroparc-en-famille-quel-parc-choisir-en-2026/ | Le PAL ou Touroparc en famille: quel parc choisir en 2026? | activites
-- /articles/activites/parc-de-l-auxois-avec-des-enfants-comment-combiner-animaux-maneges-et-piscine/ | Parc de l'Auxois avec des enfants: comment combiner animaux, manèges et piscine | activites | Arnay-sous-Vitteaux, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/ | Parc animalier d'Auvergne en famille: billets, animaux et conseils de visite | activites | Ardes, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/ | À Lyon, découvrir l’impression sur soie en famille chez Brochier | activites | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/evenements/exposition-papillons-a-lyon-visiter-le-musee-des-confluences-en-famille/ | Exposition Papillons à Lyon: visiter le musée des Confluences en famille | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/cuisine/a-chiconi-decouvrir-la-cuisine-mahoraise-en-famille/ | À Chiconi, découvrir la cuisine mahoraise en famille | cuisine | Chiconi, Mayotte, Mayotte
-- /articles/cuisine/a-claveisolles-decouvrir-comment-le-lait-de-chevre-devient-fromage-avec-les-enfants/ | À Claveisolles, découvrir comment le lait de chèvre devient fromage avec les enfants | cuisine | Claveisolles, Rhône, Auvergne-Rhône-Alpes
-- /articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/ | Langres en famille: deux musées gratuits le premier dimanche du mois | bons-plans | Langres, Haute-Marne, Grand Est
-- /articles/cuisine/visiter-la-divine-fromagerie-a-illoud-en-famille-prix-horaires-et-conseils/ | Visiter la Divine Fromagerie à Illoud en famille: prix, horaires et conseils | cuisine | Illoud, Haute-Marne, Grand Est
-- /articles/bons-plans/deux-musees-a-perigueux-en-famille-gratuites-et-billet-jumele/ | Deux musées à Périgueux en famille: gratuités et billet jumelé | bons-plans | Périgueux, Dordogne, Nouvelle-Aquitaine
-- /articles/parentalite/cote-parents-52-une-ecoute-gratuite-pour-les-parents-en-haute-marne/ | Côté Parents 52: une écoute gratuite pour les parents en Haute-Marne | parentalite | Saint-Dizier, Haute-Marne, Grand Est
-- /articles/cuisine/manger-local-dans-le-val-d-oise-paniers-fermes-et-repas-de-saison/ | Manger local dans le Val-d'Oise: paniers, fermes et repas de saison | cuisine | Val-d'Oise, Île-de-France
-- /articles/cuisine/cuisiner-local-en-meurthe-et-moselle-producteurs-paniers-et-idees-de-repas/ | Cuisiner local en Meurthe-et-Moselle: producteurs, paniers et idées de repas | cuisine | Meurthe-et-Moselle, Grand Est
-- /articles/evenements/festival-du-cirque-du-val-d-oise-2026-en-famille-tarifs-horaires-et-conseils/ | Festival du Cirque du Val d'Oise 2026 en famille: tarifs, horaires et conseils | evenements | Domont, Val-d'Oise, Île-de-France
-- /articles/voyages/ilet-chancel-en-famille-kayak-iguanes-et-vestiges/ | Îlet Chancel en famille: kayak, iguanes et vestiges | voyages | Le Robert, Martinique, Martinique
-- /articles/activites/zoo-de-martinique-en-famille-tarifs-poussette-et-visite-de-l-habitation-latouche/ | Zoo de Martinique en famille: tarifs, poussette et visite de l'Habitation Latouche | activites | Le Carbet, Martinique, Martinique
-- /articles/evenements/carnaval-2027-a-fort-de-france-preparer-une-premiere-sortie-en-famille/ | Carnaval 2027 à Fort-de-France: préparer une première sortie en famille | evenements | Fort-de-France, Martinique, Martinique
-- /articles/sorties/petit-cocotier-au-morne-rouge-decouvrir-la-vanille-en-famille/ | Petit Cocotier au Morne-Rouge: découvrir la vanille en famille | sorties | Le Morne-Rouge, Martinique, Martinique
-- /articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/ | Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ? | evenements | Lozère, Occitanie
-- /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/festival-plein-sens-a-charleville-mezieres-quels-spectacles-voir-en-famille-en-fevrier-2027/ | Festival Plein sens à Charleville-Mézières: quels spectacles voir en famille en février 2027 ? | evenements | Charleville-Mézières, Ardennes, Grand Est
-- /articles/bons-plans/pass-lozere-comment-profiter-des-reductions-en-famille/ | Pass'Lozère: comment profiter des réductions en famille | bons-plans | Mende, Lozère, Occitanie
-- /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
-- /articles/evenements/equidays-2026-en-famille-dans-le-calvados-villages-gratuits-parade-et-animations/ | Équidays 2026 en famille dans le Calvados: villages gratuits, parade et animations | evenements | Caen, Calvados, Normandie
-- /articles/voyages/bayeux-en-famille-1-ou-2-jours-et-quel-budget-prevoir/ | Bayeux en famille: 1 ou 2 jours et quel budget prévoir | voyages | Bayeux, Calvados, Normandie
-- /articles/sorties/conde-cote-plage-2026-famille/ | Condé Côté Plage 2026 en Normandie: activités gratuites en famille jusqu’au 23 août | sorties | Condé-en-Normandie, Calvados, Normandie
-- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
-- /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille | evenements | Champs-sur-Marne, Seine-et-Marne, Île-de-France
-- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
-- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
-- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
-- /articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/ | Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants | evenements | Le Mans, Sarthe, Pays de la Loire
-- /articles/voyages/le-mans-sans-voiture-avec-des-enfants-ou-dormir-et-comment-organiser-un-week-end/ | Le Mans sans voiture avec des enfants: où dormir et comment organiser un week-end | voyages | Le Mans, Sarthe, Pays de la Loire
-- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
-- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
-- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
-- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
-- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
-- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
-- /articles/bons-plans/musverre-en-famille-gratuites-et-contes-a-sars-poteries/ | MusVerre en famille: gratuités et contes à Sars-Poteries | bons-plans | Sars-Poteries, Nord, Hauts-de-France
-- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
-- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
-- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/voyages/zoo-de-thoiry-en-famille-safari-parc-a-pied-et-conseils-de-visite/ | Zoo de Thoiry en famille: safari, parc à pied et conseils de visite | voyages | Thoiry, Yvelines, Île-de-France
-- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/ | Noël à Brive 2026 en famille: animations, dates et parcours | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
-- /articles/evenements/foire-du-livre-de-brive-2026-en-famille-quel-jour-venir-avec-les-enfants/ | Foire du livre de Brive 2026 en famille: dates, auteurs jeunesse et conseils de visite | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
-- /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | Nevers en fête 2026: illuminations, marché de Noël et animations en famille | evenements | Nevers, Nièvre, Bourgogne-Franche-Comté
-- /articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/ | Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants? | cuisine | Essonne, Île-de-France
-- /articles/cuisine/atelier-cuisine-parent-enfant-a-nantes-gratuit-au-breil-ou-cours-prive/ | Ateliers cuisine parent-enfant à Nantes: où cuisiner ensemble? | cuisine | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/cuisine/ateliers-de-cuisine-parent-enfant-a-toulouse-chocolat-patisserie-ou-menu-complet/ | Ateliers de cuisine parent-enfant à Toulouse: chocolat, pâtisserie ou menu complet ? | cuisine | Toulouse, Haute-Garonne, Occitanie
-- /articles/cuisine/ateliers-de-cuisine-pour-enfants-a-montpellier-ou-aller-selon-leur-age/ | Ateliers de cuisine pour enfants à Montpellier: où aller selon leur âge? | cuisine | Montpellier, Hérault, Occitanie
-- /articles/evenements/noel-2026-au-chateau-de-grignan-dates-tarifs-et-visite-en-famille/ | Noël 2026 au château de Grignan: dates, tarifs et visite en famille | evenements | Grignan, Drôme, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | Noël de Casse-Noisette 2026 à Pierrefonds: visites, dates et tarifs en famille | evenements | Pierrefonds, Oise, Hauts-de-France
-- /articles/bons-plans/ludotheques-en-deux-sevres-ou-jouer-et-emprunter-des-jeux-en-famille/ | Ludothèques en Deux-Sèvres: où jouer et emprunter des jeux en famille ? | bons-plans | Deux-Sèvres, Nouvelle-Aquitaine
-- /articles/activites/chiens-de-traineau-en-savoie-en-famille-trois-balades-pour-l-hiver-2026-2027/ | Chiens de traîneau en Savoie en famille: trois balades pour l’hiver 2026-2027 | activites | Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/festival-travelling-2027-a-rennes-quelles-seances-choisir-avec-des-enfants/ | Festival Travelling 2027 à Rennes: quelles séances choisir avec des enfants? | evenements | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/sorties/dragon-de-calais-en-famille-embarquer-ou-l-observer-depuis-la-plage/ | Dragon de Calais en famille: embarquer ou l’observer depuis la plage | sorties | Calais, Pas-de-Calais, Hauts-de-France
-- /articles/maison/meubles-d-occasion-dans-l-eure-ou-s-equiper-a-petit-prix/ | Meubles d’occasion dans l’Eure: où s’équiper à petit prix | maison | Eure, Normandie
+- /articles/vie-pratique/chateauroux-sans-voiture-avec-des-enfants-bus-gratuits-et-transports-scolaires/ | Châteauroux sans voiture avec des enfants: bus gratuits et transports scolaires | vie-pratique | Châteauroux, Indre, Centre-Val de Loire
+- /articles/vie-pratique/transports-gratuits-a-lille-comment-obtenir-le-titre-moins-de-18-ans/ | Transports gratuits à Lille: comment obtenir le titre moins de 18 ans ? | vie-pratique | Nord, Hauts-de-France
+- /articles/evenements/mois-givre-2026-a-belfort-en-famille-ce-qui-est-deja-annonce/ | Mois Givré 2026 à Belfort en famille: ce qui est déjà annoncé | evenements | Belfort, Territoire de Belfort, Bourgogne-Franche-Comté
+- /articles/voyages/week-end-a-belfort-sans-voiture-avec-des-enfants-ou-dormir-et-comment-s-organiser/ | Week-end à Belfort sans voiture avec des enfants: où dormir et comment s'organiser | voyages | Belfort, Territoire de Belfort, Bourgogne-Franche-Comté
+- /articles/activites/peche-en-famille-a-l-automne-2026-quelle-carte-choisir-pour-debuter/ | Pêche en famille à l'automne 2026: quelle carte choisir pour débuter? | activites
+- /articles/vie-pratique/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/ | Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ? | vie-pratique | Territoire de Belfort, Bourgogne-Franche-Comté
 - /articles/vie-pratique/ludotheques-de-la-nievre-ou-emprunter-des-jeux-en-famille/ | Ludothèques de la Nièvre: où emprunter des jeux en famille | vie-pratique | Nièvre, Bourgogne-Franche-Comté
-- /articles/activites/pripris-de-yiyi-en-famille-decouvrir-les-marais-de-sinnamary/ | Pripris de Yiyi en famille: découvrir les marais de Sinnamary | activites | Sinnamary, Guyane, Guyane
-- /articles/evenements/ti-bwa-au-coeur-a-basse-terre-un-conte-musical-a-decouvrir-en-famille/ | Ti Bwa au cœur à Basse-Terre: un conte musical à découvrir en famille | evenements | Basse-Terre, Guadeloupe, Guadeloupe
-- /articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/ | Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ? | bons-plans | Haut-Rhin, Grand Est
-- /articles/evenements/les-petits-as-2027-a-tarbes-en-famille-onze-jours-de-tennis-en-acces-gratuit/ | Les Petits As 2027 à Tarbes en famille: onze jours de tennis en accès gratuit | evenements | Tarbes, Hautes-Pyrénées, Occitanie
-- /articles/cuisine/garbure-bearnaise-en-famille-recette-et-astuces-pour-reussir-cette-soupe-repas/ | Garbure béarnaise en famille: recette et astuces pour réussir cette soupe-repas | cuisine | Pyrénées-Atlantiques, Nouvelle-Aquitaine
 - /articles/vie-pratique/arriver-a-lyon-en-train-avec-des-enfants-part-dieu-perrache-et-transports/ | Arriver à Lyon en train avec des enfants: Part-Dieu, Perrache et transports | vie-pratique | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/voyages/zoo-d-amneville-en-famille-en-hiver-preparer-sa-visite/ | Zoo d’Amnéville en famille en hiver: préparer sa visite | voyages | Amnéville, Moselle, Grand Est
-- /articles/activites/musee-de-la-gendarmerie-nationale-a-melun-que-decouvrir-en-famille/ | Musée de la Gendarmerie nationale à Melun: que découvrir en famille? | activites | Melun, Seine-et-Marne, Île-de-France
-- /articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/ | À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents | sorties | San-Nicolao, Haute-Corse, Corse
-- /articles/cuisine/tourtons-du-champsaur-maison-la-recette-des-petits-chaussons-croustillants/ | Tourtons du Champsaur maison: la recette des petits chaussons croustillants | cuisine | Hautes-Alpes, Provence-Alpes-Côte d’Azur
-- /articles/maison/renover-sa-maison-dans-l-indre-ou-trouver-des-conseils-gratuits-avant-les-travaux/ | Rénover sa maison dans l'Indre: où trouver des conseils gratuits avant les travaux? | maison | Indre, Centre-Val de Loire
-- /articles/sorties/musee-zoologique-de-strasbourg-en-famille-a-la-decouverte-du-monde-animal/ | Musée zoologique de Strasbourg en famille: à la découverte du monde animal | sorties | Strasbourg, Bas-Rhin, Grand Est
-- /articles/activites/beauval-en-hiver-en-famille-animaux-serres-et-parcours-adaptes-aux-enfants/ | Beauval en hiver en famille: animaux, serres et parcours adaptés aux enfants | activites | Saint-Aignan, Loir-et-Cher, Centre-Val de Loire
-- /articles/evenements/moufl-et-compagnie-2027-une-sortie-en-famille-pres-de-saint-brieuc/ | Moufl’et Compagnie 2027: une sortie en famille près de Saint-Brieuc | evenements | Côtes-d'Armor, Bretagne
-- /articles/bons-plans/musees-de-sete-en-famille-gratuites-tarifs-reduits-et-pass/ | Musées de Sète en famille: gratuités, tarifs réduits et pass | bons-plans | Sète, Hérault, Occitanie
-- /articles/evenements/a-montbeliard-une-exposition-sur-le-corps-pour-les-3-6-ans/ | À Montbéliard, une exposition sur le corps pour les 3-6 ans | evenements | Montbéliard, Doubs, Bourgogne-Franche-Comté
-- /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/ | Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles? | parentalite | Landes, Nouvelle-Aquitaine
 - /articles/vie-pratique/transport-scolaire-dans-le-puy-de-dome-voyager-aussi-pendant-les-vacances-avec-scolaire/ | Transport scolaire dans le Puy-de-Dôme: voyager aussi pendant les vacances avec Scolaire+ | vie-pratique | Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/voyages/grotte-chauvet-2-en-famille-preparer-sa-visite-en-ardeche/ | Grotte Chauvet 2 en famille: préparer sa visite en Ardèche | voyages | Vallon-Pont-d’Arc, Ardèche, Auvergne-Rhône-Alpes
-- /articles/maison/composter-a-bethune-bruay-quel-composteur-choisir-pour-sa-famille/ | Composter à Béthune-Bruay: quel composteur choisir pour sa famille? | maison | Pas-de-Calais, Hauts-de-France
-- /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | Lieux d'accueil enfants-parents en Essonne: où rencontrer d'autres familles? | parentalite | Essonne, Île-de-France
+- /articles/vie-pratique/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison/ | Médiathèques de l'Oise: livres, films et activités numériques à la maison | vie-pratique | Oise, Hauts-de-France
+- /articles/vie-pratique/aller-a-la-neige-sans-voiture-depuis-nice-en-famille-les-bus-de-l-hiver-2026-2027/ | Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027 | vie-pratique | Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/vie-pratique/arriver-a-ajaccio-en-famille-sans-voiture-navette-taxi-et-bagages/ | Arriver à Ajaccio en famille sans voiture: navette, taxi et bagages | vie-pratique | Ajaccio, Corse-du-Sud, Corse
+- /articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/ | Montluçon sans voiture: bus Maelis et transport à la demande en famille | vie-pratique | Montluçon, Allier, Auvergne-Rhône-Alpes
+- /articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/ | Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances | vie-pratique | Vannes, Morbihan, Bretagne
+- /articles/vie-pratique/gare-de-perpignan-en-famille-correspondances-bagages-et-trajets-tardifs/ | Gare de Perpignan en famille: correspondances, bagages et trajets tardifs | vie-pratique | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/ | Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille? | vie-pratique | Pas-de-Calais, Hauts-de-France
+- /articles/vie-pratique/location-de-velos-familiaux-a-bourg-en-bresse-tester-le-cargo-au-quotidien/ | Location de vélos familiaux à Bourg-en-Bresse: tester le cargo au quotidien | vie-pratique | Bourg-en-Bresse, Ain, Auvergne-Rhône-Alpes
+- /articles/vie-pratique/mediatheques-escales-dans-les-vosges-emprunter-des-livres-et-des-jeux-en-famille/ | Médiathèques Escales dans les Vosges: emprunter des livres et des jeux en famille | vie-pratique | Vosges, Grand Est
+- /articles/vie-pratique/se-deplacer-en-famille-en-haute-saone-sans-voiture-au-quotidien/ | Se déplacer en famille en Haute-Saône sans voiture au quotidien | vie-pratique | Haute-Saône, Bourgogne-Franche-Comté
 
 ### Historique Radar lié
 
-- opportunity | /articles/evenements/foire-du-livre-de-brive-2026-en-famille-quel-jour-venir-avec-les-enfants/ | 2026-10-18T16:46:58.413Z
-- opportunity | /articles/evenements/halloween-2026-au-zoo-de-la-fleche-entree-offerte-aux-enfants-deguises/ | 2026-10-25T20:27:07.814Z
-- refresh | /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | 2026-11-09T04:33:48.646Z
-- refresh | /articles/parentalite/laep-autour-d-annecy-trois-lieux-pour-jouer-avec-son-tout-petit/ | 2026-11-08T16:33:51.043Z
-- opportunity | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-10-16T17:46:42.470Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-07T00:30:17.397Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
-- opportunity | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-10-28T15:29:23.387Z
-- refresh | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-11-17T22:37:09.520Z
-- opportunity | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-10-29T00:28:19.695Z
-- refresh | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-11-17T19:34:24.194Z
-- opportunity | /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | 2026-10-19T06:36:34.978Z
-- opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
-- opportunity | /articles/evenements/monument-jeu-d-enfant-2026-a-aigues-mortes-mini-sacre-ou-escape-game-avec-les-enfants/ | 2026-10-10T17:38:43.806Z
-- refresh | /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | 2026-12-10T15:31:02.072Z
-- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
-- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
-- opportunity | /articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/ | 2026-10-24T15:27:41.430Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
-- opportunity | /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | 2026-10-27T07:35:50.437Z
-- refresh | /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | 2026-11-16T12:48:08.556Z
-- opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
-- refresh | /articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/ | 2026-12-09T14:27:04.596Z
-- refresh | /articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/ | 2026-11-27T09:00:22.858Z
-- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
-- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-06T21:35:30.246Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
+- Aucun historique lié.
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-20261213-0359-carnaval-venitien-d-annecy-2027-en-famille-quel-jour-choisir-pour-deco
-- HEAD: publication: phase 3 20261213-0359-carnaval-venitien-d-annecy-2027-en-famille-quel-jour-choisir-pour-deco
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
----
-category: "evenements"
-title: "Carnaval vénitien d’Annecy 2027 en famille: quel jour choisir ?"
-subtitle: "Trois journées pour admirer les costumes entre les canaux et le lac"
-summary: "Du 19 au 21 février 2027, découvrez gratuitement les masques vénitiens à Annecy et choisissez le meilleur moment pour une sortie avec les enfants."
-keywords:
-  - "carnaval vénitien Annecy 2027"
-  - "carnaval Annecy en famille"
-  - "défilé vénitien Annecy"
-location:
-  city: "Annecy"
-  department: "Haute-Savoie"
-  region: "Auvergne-Rhône-Alpes"
-eventEndsAt: "2027-02-21"
-sources:
-  - title: "ARIA - Programme et inscriptions 2027"
-    url: "https://www.aria74.com/inscription-carnaval"
-  - title: "ARIA - Informations pour le public et les participants"
-    url: "https://www.aria74.com/copie-de-inscription-carnaval-1"
-  - title: "Office de tourisme du lac d’Annecy - Carnaval vénitien"
-    url: "https://www.lac-annecy.com/fete-et-manifestation/carnaval-venitien-annecy/"
----
-
-Des personnages aux visages masqués, vêtus de longues robes, de capes et de costumes inspirés de Venise, investissent les rues d’Annecy du 19 au 21 février 2027. Pour sa 30e édition, le carnaval vénitien offre aux familles une promenade insolite dans le centre historique de cette ville de Haute-Savoie. Ici, le spectacle se découvre aussi bien au détour d’un canal que pendant le défilé.
-
-L’accès est gratuit pour les spectateurs, sans inscription. Les trois journées n’offrent cependant pas la même expérience.
-
-## Vendredi, samedi ou dimanche: quelle ambiance choisir ?
-
-Le [programme annoncé par l’association ARIA](https://www.aria74.com/inscription-carnaval), organisatrice de la manifestation, permet de choisir selon le rythme des enfants.
-
-- **Vendredi 19 février:** promenade nocturne à partir de 17 h 30, idéale pour découvrir les costumes dans une ambiance différente. Avec de jeunes enfants, prévoyez une visite courte avant le dîner.
-- **Samedi 20 février:** rencontres avec les personnages costumés de 10 h à 18 h et défilé à 14 h dans la vieille ville. C’est le meilleur choix si vos enfants souhaitent voir un cortège organisé.
-- **Dimanche 21 février:** promenades libres de 10 h à 17 h, sans défilé. Une bonne option pour avancer à son rythme, notamment avec des enfants qui supportent mal les longues attentes.
-
-Le podium autrefois installé dans les Jardins de l’Europe a été supprimé depuis 2026. Inutile donc de prévoir votre journée autour de cette ancienne animation.
-
-## Où voir les costumes avec les enfants ?
-
-La [fiche de l’office de tourisme](https://www.lac-annecy.com/fete-et-manifestation/carnaval-venitien-annecy/) situe les rencontres dans le Vieil Annecy, autour des canaux et sur les espaces proches du lac, notamment le Pâquier et les Jardins de l’Europe.
-
-Commencez par les espaces ouverts au bord du lac si vous venez avec une poussette. Rejoignez ensuite les ruelles selon l’affluence. Les passages étroits et les ponts peuvent être moins confortables lorsque des groupes s’arrêtent pour photographier les costumes.
-
-Avec les plus petits, transformez la promenade en jeu d’observation: repérer les plumes, les motifs dorés ou les masques les plus colorés. Certains enfants peuvent être impressionnés par les visages entièrement dissimulés; laissez-les observer à distance avant de proposer une photo.
-
-## Faut-il réserver ou venir déguisé ?
-
-Non pour assister au carnaval. Les enfants peuvent profiter du spectacle sans costume particulier. En revanche, les personnes souhaitant participer au cortège officiel doivent respecter les [modalités prévues par ARIA](https://www.aria74.com/copie-de-inscription-carnaval-1), notamment le retrait d’un bracelet. Les inscriptions ordinaires des participants se terminent le 15 janvier 2027; des modalités particulières existent pour les personnes costumées non inscrites souhaitant rejoindre le défilé du samedi.
-
-## Préparer une sortie confortable en février
-
-Le carnaval se déroule essentiellement dehors. Prévoyez des vêtements chauds, des chaussures adaptées aux pavés et une protection contre la pluie. Une pause au chaud entre deux promenades peut faire toute la différence avec un enfant en bas âge.
-
-Si vous arrivez en train, privilégiez la marche depuis la gare vers le centre historique. En voiture, évitez de compter sur une place immédiatement à proximité des animations. Les restrictions de circulation propres à l’édition 2027 ne sont pas encore confirmées dans les informations consultées: vérifiez les annonces locales avant votre départ.
-
-Pour une première visite avec de jeunes enfants, une promenade le matin suivie d’un déjeuner suffit à profiter du carnaval. Si le défilé du samedi est votre priorité, gardez plutôt de l’énergie pour le début d’après-midi.
-
-## Profiter du carnaval sur deux jours
-
-Si vous venez de plus loin pour voir les masques de nuit le vendredi et le défilé du samedi, dormir près de la gare et de la vieille ville permet de rejoindre les animations à pied. L’[Aparthotel Adagio Annecy Centre sur Booking.com](https://www.booking.com/hotel/fr/adagio-city-aparthotel-annecy-centre.fr.html), au 2 place Marie Curie, propose notamment des studios pour **quatre personnes** et des appartements de **deux chambres pour six personnes**, avec cuisine équipée. Il dispose d’un parking souterrain **payant, non réservable à l’avance**. Vérifiez la configuration des couchages, le tarif total, les conditions d’annulation et les disponibilités réelles **du 19 au 21 février 2027** avant de réserver.
-
-Pour ajouter une balade au bord du lac ou une visite adaptée à l’âge des enfants, le guide [Annecy en famille](https://www.fam-space.fr/destinations/auvergne-rhone-alpes/haute-savoie/annecy/) aide à organiser un séjour sans multiplier les déplacements.
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
