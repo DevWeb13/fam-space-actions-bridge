@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,13 +71,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
@@ -97,8 +100,8 @@ image:
 sources:
   - title: La Récolte du Val-d'Oise, fonctionnement et distributions
     url: https://larecolte.sauvegarde-95.fr/
-  - title: Département du Val-d'Oise, producteurs locaux
-    url: https://www.valdoise.fr/116-producteurs-locaux.htm
+  - title: Val-d'Oise Tourisme, annuaire des producteurs locaux
+    url: https://www.valdoise-tourisme.com/les-producteurs-locaux/
   - title: Cergy-Pontoise Tourisme, La Rivoise
     url: https://tourisme.cergypontoise.fr/offres/la-rivoise-cergy-fr-6316744/
   - title: Val-d'Oise Tourisme, Les Plaisirs du Jardin
@@ -107,9 +110,11 @@ sources:
     url: https://www.lafermedessablons.com/presentation/
   - title: Val-d'Oise Tourisme, Cueillette de Cergy
     url: https://www.valdoise-tourisme.com/fiches/la-cueillette-de-cergy/
+  - title: La Récolte du Val-d'Oise, modalités d'inscription et de commande
+    url: https://larecolte.sauvegarde-95.fr/page/a-propos
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/cuisine/(2026)/(11)/manger-local-dans-le-val-d-oise-paniers-fermes-et-repas-de-saison/index.md
   targetSha: 3d7c4b9d6d85718856bc26d6a57946df699631fe
@@ -137,35 +142,67 @@ radar:
       - cuisine de saison en famille
 ---
 
-## Mission retenue
-Compléter le guide « Manger local dans le Val-d'Oise » avec les conditions réelles d'accès à La Récolte, particulièrement importantes pour les familles qui cherchent à maîtriser leur budget alimentaire.
+Dans le Val-d'Oise, plusieurs solutions permettent d'acheter des fruits, légumes et autres produits directement auprès des producteurs. À Cergy, on peut choisir un panier maraîcher ou acheter à la ferme. Dans plusieurs quartiers de Cergy-Pontoise, un dispositif solidaire organise aussi des commandes groupées. Voici des adresses concrètes et des idées pour cuisiner les produits de saison en famille.
 
-## Pourquoi cette mission
-Le snapshot GSC signale une baisse rapide d'impressions (22 puis 3), sans diagnostic par requêtes: aucune cause SEO n'est établie. La lacune éditoriale est indépendante et vérifiée: la page présente la création du compte et les commandes, mais omet une **cotisation annuelle de 35 € pour les habitants hors quartiers prioritaires**, un justificatif de domicile obligatoire, les dates limites de commande et des conditions de paiement différentes. Une famille peut donc croire la commande ponctuelle accessible sans coût préalable et découvrir ces conditions trop tard. Les autres candidats prioritaires examinés ne présentent pas à ce stade de manque aussi clair sur une décision quotidienne; les guides Optymo et Pass'Châteaux ont déjà été confiés à Radar.
+## La Récolte du Val-d'Oise: commander dans son quartier
 
-## Décision du lecteur
-Savoir si la formule La Récolte est accessible et intéressante pour son foyer avant de s'inscrire, connaître le coût complet et les étapes pour commander et retirer ses courses, ou choisir plutôt l'achat direct dans les fermes déjà présentées.
+[La Récolte du Val-d'Oise](https://larecolte.sauvegarde-95.fr/) travaille avec une quinzaine de producteurs locaux. Elle propose des produits alimentaires, mais aussi quelques produits d'entretien et cosmétiques, revendus sans marge sur leur prix d'achat.
 
-## Faits à traiter
-- Selon la page « Comment ça marche » de La Récolte, **justificatif de domicile de moins de trois mois envoyé par courriel** et choix du groupe correspondant à sa situation, puis validation du compte.
-- Pour les **habitants hors quartiers prioritaires**, **cotisation annuelle annoncée à 35 €**, à distinguer du prix des produits. Ne pas généraliser cette cotisation à tous les habitants ni affirmer qu'une première commande est sans engagement ou sans coût d'accès pour chacun.
-- Les commandes ouvrent **15 jours avant** l'événement et ferment **le samedi soir précédant la distribution**. Retrait sur place annoncé entre **16 h et 19 h**, avec indication à donner si un tiers récupère la commande.
-- Les habitants de quartiers prioritaires peuvent payer en ligne par carte ou sur place en espèces ou carte; les autres règlent en ligne par carte. Les chèques ne sont pas acceptés. Vérifier les conditions au moment de la rédaction avant de les présenter comme permanentes.
-- Expliquer simplement comment comparer le budget total et les contraintes de La Récolte avec un achat ponctuel dans une ferme, en conservant toutes les informations utiles existantes sur **La Rivoise, Les Plaisirs du Jardin, la Ferme des Sablons, la Cueillette de Cergy**, les producteurs du département et les idées de repas de saison. Préserver les images, crédits et maillage utile sans allonger inutilement l'article.
+Pour s'inscrire, choisissez le groupe correspondant à votre situation lors de la création du compte et envoyez par courriel un justificatif de domicile de moins de trois mois. **Si vous habitez hors d'un quartier prioritaire, une cotisation annuelle de 35 € est demandée**, en plus du prix des courses. Le service indique comment vérifier votre quartier sur le site gouvernemental. Cette cotisation contribue notamment au financement de bons de réduction pour les habitants les plus démunis.
 
-## Sources de départ
-- La Récolte du Val-d'Oise, « Comment ça marche »: https://larecolte.sauvegarde-95.fr/page/a-propos
-- La Récolte du Val-d'Oise, accueil et distributions: https://larecolte.sauvegarde-95.fr/
-- Département du Val-d'Oise, producteurs locaux: https://www.valdoise.fr/116-producteurs-locaux.htm
-- Cergy-Pontoise Tourisme, La Rivoise: https://tourisme.cergypontoise.fr/offres/la-rivoise-cergy-fr-6316744/
-- Ferme des Sablons, vente directe: https://www.lafermedessablons.com/presentation/
+Une fois le compte validé, vous choisissez librement vos produits: aucun panier hebdomadaire imposé. Selon les [modalités d'inscription et de commande](https://larecolte.sauvegarde-95.fr/page/a-propos), consultées le 13 décembre 2026:
 
-## Affiliation
-Aucune offre partenaire pertinente. Les achats alimentaires de proximité et les dispositifs solidaires ne justifient pas de liens d'hébergement, de billetterie ou d'autres offres éloignées du besoin du lecteur.
+- La boutique ouvre les commandes 15 jours avant chaque distribution et les clôture le samedi soir qui la précède.
+- Dans les quartiers prioritaires, le règlement peut se faire par carte en ligne, ou sur place par carte ou en espèces. Hors de ces quartiers, le paiement se fait en ligne par carte. Les chèques ne sont pas acceptés.
+- Le retrait se fait entre 16 h et 19 h lors de l'événement. Si une autre personne récupère vos achats, signalez-le lors de la commande.
 
-## Continuations internes
-- Laisser à la carte départementale des producteurs le recensement des autres fermes, sans dédoubler leur présentation dans ce guide.
-- Conserver les recettes simples pour utiliser les achats de saison, sans développer de nouveaux contenus qui sortiraient de la comparaison des solutions d'approvisionnement.
+Les distributions sont organisées généralement une à deux fois par mois à Cergy (Genottes et Hauts de Gency), Pontoise (Hauts de Marcouville), Vauréal (place des Marchands) et Éragny (Dix-Arpents). Le calendrier annoncé couvre mars à juillet et septembre à décembre. Consultez les dates avant de commander. Le dispositif ne propose ni viande fraîche ni produits laitiers.
+
+Pour comparer avec une ferme, tenez compte du prix au kilo, du déplacement et de l'éventuelle cotisation: répartie sur dix commandes, celle de 35 € représente 3,50 € par commande. Ce calcul est un exemple, pas une estimation des économies réalisées.
+
+## Trois fermes où acheter directement
+
+**La Rivoise, à Cergy.** Au [42 chemin des Voies](https://tourisme.cergypontoise.fr/offres/la-rivoise-cergy-fr-6316744/), cette exploitation maraîchère vend fruits et légumes à la ferme. Elle propose des paniers ponctuels ou sur abonnement, à retirer lors des ventes du vendredi et du samedi. Selon la fiche de Cergy-Pontoise Tourisme, la vente est aussi ouverte le mercredi de 9 h à 12 h, le vendredi de 9 h à 12 h et de 14 h à 19 h, et le samedi de 9 h à 12 h. Certains produits complémentaires viennent d'autres exploitations, parfois hors du département: renseignez-vous sur leur origine si c'est votre critère principal.
+
+**Les Plaisirs du Jardin, à Cergy.** Au [8 chemin des Pâtis](https://www.valdoise-tourisme.com/fiches/les-plaisirs-du-jardin/), cette exploitation cultive des fruits et légumes certifiés en agriculture biologique. Vente à la propriété et paniers sont proposés. La fiche touristique indique une ouverture le mercredi et le vendredi de 9 h 30 à 19 h, le jeudi de 16 h à 19 h et le samedi de 9 h 30 à 12 h 30.
+
+**La Ferme des Sablons, à Génicourt.** Au [6 rue des Fossettes](https://www.lafermedessablons.com/presentation/), la boutique vend notamment pommes de terre, œufs, oignons, échalotes et produits céréaliers. Elle ouvre le mercredi de 9 h à 12 h, le vendredi de 16 h à 19 h et le samedi de 9 h à 13 h, hors jours fériés. Un distributeur automatique permet d'acheter certains produits en dehors de ces horaires, selon les stocks. Les colis de bœuf ou de veau se commandent à l'avance pour des ventes spécifiques.
+
+**Avant de partir**, revérifiez les horaires et les produits disponibles. La vente directe ne garantit pas toujours un prix inférieur: comparez le prix au kilo, les quantités et le trajet nécessaire.
+
+## Trouver un producteur près de chez soi
+
+L'[annuaire de Val-d'Oise Tourisme](https://www.valdoise-tourisme.com/les-producteurs-locaux/) recense des fermes, potagers et vergers, avec des filtres et des fiches pratiques. C'est utile pour trouver une ferme plus proche de chez soi, notamment si l'on habite loin de Cergy.
+
+Autre possibilité, la [Cueillette de Cergy](https://www.valdoise-tourisme.com/fiches/la-cueillette-de-cergy/), à Puiseux-Pontoise, permet de récolter soi-même des fruits et légumes en saison. La cueillette est annoncée de mi-mai à mi-novembre, distinctement du marché de produits locaux ouvert toute l'année: vérifiez les dates d'ouverture et les cultures disponibles avant de prévoir une visite avec les enfants.
+
+## Trois repas faciles avec les produits d'automne et d'hiver
+
+<!-- article-image-body:02 -->
+
+![Bol de soupe de poireaux et pommes de terre préparée pour un repas](/images/articles/2026/11/manger-local-dans-le-val-d-oise-paniers-fermes-et-repas-de-saison-body-02.webp)
+
+*Photo: [Vegan Feast Catering](https://commons.wikimedia.org/wiki/File:Potato_Leek_Soup_(4258747258).jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+<!-- article-image-body:01 -->
+
+![Plat de légumes rôtis au four avec pommes de terre, patates douces, chou-fleur et oignons](/images/articles/2026/11/manger-local-dans-le-val-d-oise-paniers-fermes-et-repas-de-saison-body-01.webp)
+
+*Photo: [HaJunkiyada](https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Roasted_Orange_Cauliflower_and_Root_Vegetables.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Selon les récoltes et les stocks, un panier de novembre peut contenir courges, carottes, poireaux, choux, pommes de terre ou pommes. Voici trois façons de les utiliser sans recette compliquée:
+
+- **Légumes rôtis au four:** coupez courge, carottes et pommes de terre en morceaux de taille proche, ajoutez huile et herbes, puis faites cuire jusqu'à ce qu'ils soient tendres. Les enfants peuvent choisir les épices et mélanger les légumes avant cuisson.
+- **Soupe poireaux-pommes de terre:** faites revenir les poireaux, ajoutez les pommes de terre et de l'eau, puis laissez cuire avant de mixer. Ajustez la texture selon les goûts de la famille.
+- **Poêlée de chou et pommes de terre:** faites revenir du chou émincé avec des pommes de terre déjà cuites. Un œuf acheté à la ferme peut compléter le repas.
+
+Pour limiter le gaspillage, cuisinez d'abord les légumes les plus fragiles. Un reste de légumes rôtis peut garnir une omelette ou une quiche le lendemain. Les fanes comestibles peuvent servir en soupe lorsqu'elles sont fraîches et bien lavées; écartez les parties moisies.
+
+Pour tester les quantités sans souscrire un abonnement de paniers ni payer une adhésion annuelle, commencez par un achat ponctuel à la ferme. Vous saurez ensuite si un panier régulier correspond vraiment aux quantités consommées à la maison.
 
 ## Article source exact à préserver et améliorer
 
