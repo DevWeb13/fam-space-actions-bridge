@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ?"
 subtitle: Les trajets gratuits du collège et du lycée et les déplacements en dehors des cours
-summary: "Carte restreinte ou Pass Ado: découvrez les tarifs Optymo, les conditions de gratuité et les démarches pour organiser les trajets scolaires de votre enfant."
+summary: "Carte restreinte ou Pass Ado: comparez la gratuité scolaire, les tarifs avant et après le 1er janvier 2027 et les démarches pour obtenir votre carte Optymo."
 slug: transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir
 status: published
 publishedAt: 2026-11-27T14:01:23+01:00
@@ -103,9 +106,11 @@ sources:
     url: https://www.optymo.fr/pass-tickets/pass-optymo/demande-de-pass/
   - title: Optymo - Règlement du transport scolaire
     url: https://www.optymo.fr/wp-content/uploads/2023/07/2023_SMTC-reglement_scolaire.pdf
+  - title: Optymo - Nouveaux tarifs au 1er janvier 2027
+    url: https://www.optymo.fr/nouveaux-tarifs-a-partir-01-01-2027/
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(11)/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/index.md
   targetSha: 2f71b714a6f6e9be93b2d7695d0b1321c397da7c
@@ -132,35 +137,52 @@ radar:
       - transport en commun belfort
       - carte optymo
       - faire une carte optymo
+reviewAt: 2027-01-02
 ---
 
-## Mission retenue
-Actualiser le guide sur la carte restreinte Optymo et le Pass Ado dans le Territoire de Belfort pour intégrer les nouveaux tarifs applicables au 1er janvier 2027, sans effacer les règles scolaires et démarches toujours valables.
+Dans le Territoire de Belfort, le réseau de bus Optymo permet aux collégiens et lycéens de rejoindre leur établissement avec une carte de transport scolaire. Deux formules permettent de bénéficier de trajets gratuits les jours de cours. Le choix dépend surtout des déplacements que votre enfant effectue en dehors de l'école.
 
-## Pourquoi cette mission
-Le snapshot signale une perte rapide d'impressions (diagnostic « uncertain »): aucune causalité SEO ni baisse de position n'est établie. La lacune éditoriale est néanmoins indépendante et vérifiée: l'article présente comme permanents les tarifs 2026 de 1 € par trajet supplémentaire et de 13 € de plafond mensuel, alors qu'Optymo annonce officiellement une hausse imminente. Les deux candidats mieux classés ont été lus et contrôlés: la recette de fougasse d'Aigues-Mortes correspond à sa recette source principale, et la grille tarifaire d'Illusion Nantes est cohérente avec l'annonce officielle. Aucun manque aussi décisif n'a été démontré pour ces deux pages.
+## Carte restreinte ou Pass Ado ?
 
-## Décision du lecteur
-Identifier la carte utilisable selon la scolarité, les jours et le nombre de voyages; connaître le coût réel des trajets supplémentaires et savoir où faire la demande, sans confondre gratuité scolaire et mobilité pendant les vacances.
+Le dispositif scolaire prévoit deux déplacements gratuits par jour de cours, du lundi au vendredi ainsi que le samedi matin jusqu'à 13 h. Cette gratuité ne s'applique pas le dimanche ni pendant les vacances scolaires.
 
-## Faits à traiter
-- Distinguer clairement les deux périodes: **jusqu'au 31 décembre 2026**, Pass Ado à 1 € par trajet supplémentaire, plafonné à 13 €/mois; **à partir du 1er janvier 2027**, 1,40 € par trajet supplémentaire, plafonné à 15 €/mois.
-- Même changement de plafond de 13 € à 15 € pour le Pass Optymo à tarif réduit des moins de 18 ans domiciliés dans le département; distinguer ce pass du Pass Ado, réservé aux collégiens et lycéens éligibles.
-- Préserver les **deux trajets gratuits par jour scolaire**, du lundi au samedi 13 h, sans gratuité le dimanche ni pendant les vacances, et les limitations de la carte restreinte. Vérifier si Optymo publie des adaptations ou conditions plus récentes au moment de la rédaction.
-- Conserver les démarches d'obtention du pass, les adresses des deux agences, la validation obligatoire, les indications de perte/duplicata, les dessertes de l'année scolaire 2026-2027, l'orientation vers les lignes régulières et le contact SMTC pour SNCF/évolitY.
-- Éviter de refaire tout l'article ou de présenter les chiffres 2027 comme déjà en vigueur en décembre 2026; mettre à jour seulement les passages touchés et les métadonnées si la modification éditoriale est réellement significative.
+- La carte restreinte convient aux élèves qui utilisent uniquement les deux déplacements quotidiens autorisés. Elle ne permet pas de voyager au-delà de ces conditions.
+- Le Pass Ado conserve cette gratuité et permet aussi de prendre les bus urbains et suburbains en dehors de ces conditions, avec une facturation plafonnée chaque mois.
 
-## Sources de départ
-- Optymo, annonce des nouveaux tarifs au 01/01/2027: https://www.optymo.fr/nouveaux-tarifs-a-partir-01-01-2027/
-- Optymo, transports scolaires (règles et évolution du Pass Ado): https://www.optymo.fr/bus/transports-scolaires/
-- Optymo, barème Pass Optymo et Pass Ado: https://www.optymo.fr/pass-tickets/pass-optymo/tarifs/
-- Optymo, demande de pass: https://www.optymo.fr/pass-tickets/pass-optymo/demande-de-pass/
+Le Pass Ado est destiné aux collégiens et lycéens qui habitent et étudient dans le département. Retrouvez les conditions sur la [page des tarifs Optymo](https://www.optymo.fr/pass-tickets/pass-optymo/tarifs/).
 
-## Affiliation
-Aucune offre partenaire pertinente ni logique d'hébergement: l'article répond à une démarche de transport scolaire et à un budget local, pas à une sortie ou à un séjour.
+Pour les allers-retours entre le domicile et le collège ou le lycée, la carte restreinte peut suffire. Le Pass Ado est plus adapté aux activités sportives, aux sorties du samedi après-midi et aux vacances. Pour trouver des idées de loisirs en dehors des cours, consultez aussi nos [sorties en famille à Belfort](https://www.fam-space.fr/destinations/bourgogne-franche-comte/territoire-de-belfort/belfort/).
 
-## Continuations internes
-Conserver le lien déjà présent vers la page Destination Belfort pour les idées de sorties, sans développer ces activités dans ce guide; ne créer aucun doublon de cet article.
+## Combien coûte le Pass Ado en 2026 et en 2027 ?
+
+Les [nouveaux tarifs annoncés par Optymo](https://www.optymo.fr/nouveaux-tarifs-a-partir-01-01-2027/) entrent en vigueur le 1er janvier 2027. La gratuité des deux trajets scolaires quotidiens est maintenue.
+
+- Jusqu'au 31 décembre 2026: 1 € par déplacement supplémentaire, avec un plafond de 13 € par mois.
+- À partir du 1er janvier 2027: 1,40 € par déplacement supplémentaire, avec un plafond de 15 € par mois.
+
+Par exemple, huit déplacements payants dans un même mois (quatre allers-retours) reviennent à 8 € en décembre 2026, puis à 11,20 € en janvier 2027. Pour vingt déplacements payants dans un mois, le plafond limite la facture à 13 €, puis à 15 €. Les trajets supplémentaires au-delà du plafond ne sont pas facturés.
+
+## Comment demander sa carte ?
+
+Optymo propose une [demande de pass en ligne](https://www.optymo.fr/pass-tickets/pass-optymo/demande-de-pass/), ainsi qu'un formulaire à télécharger et à remettre en agence. Si vous souhaitez uniquement la carte scolaire restreinte, précisez votre besoin auprès du réseau afin de choisir le titre adapté.
+
+À Belfort, les familles peuvent se rendre à l'Espace Optymo, au 13 rue de Madrid, ou à l'agence du 1 boulevard Carnot. Les horaires des deux accueils figurent sur la page de demande.
+
+Même lorsque le déplacement est gratuit, l'élève doit valider sa carte en montant dans le véhicule. En cas d'oubli ou de perte, il doit disposer d'un autre titre valable. Le [règlement scolaire](https://www.optymo.fr/wp-content/uploads/2023/07/2023_SMTC-reglement_scolaire.pdf) prévoit également la délivrance d'un duplicata payant en cas de perte. Pour connaître le prix actuel du duplicata, contactez Optymo au 0 800 304 863 (appel gratuit).
+
+## Trouver le bon bus pour son collège ou son lycée
+
+Les dessertes scolaires sont organisées en fonction de la commune de départ et de l'établissement desservi. La [rubrique des transports scolaires Optymo](https://www.optymo.fr/bus/transports-scolaires/) rassemble les fiches applicables depuis le 1er septembre 2026.
+
+Cherchez d'abord l'établissement de votre enfant, puis repérez les arrêts et les horaires correspondant à son emploi du temps. Certains déplacements sont assurés par les lignes ordinaires plutôt que par un service scolaire dédié. Consultez donc aussi les horaires réguliers et le calculateur d'itinéraires accessibles depuis cette rubrique, notamment pour un retour anticipé le mercredi.
+
+Si le trajet nécessite un abonnement SNCF ou évolitY, les demandes de prise en charge doivent être adressées directement au Syndicat mixte des transports en commun (SMTC), au 03 84 90 99 25.
+
+## Et pour les enfants qui ne sont pas encore au collège ?
+
+Les bus scolaires sont également accessibles aux autres voyageurs munis d'un titre valable. Pour les moins de 18 ans domiciliés dans le département, le Pass Optymo à tarif réduit offre un plafond mensuel pour les bus de 13 € jusqu'à fin décembre 2026, puis de 15 € dès le 1er janvier 2027.
+
+Ce tarif réduit ne doit pas être confondu avec le Pass Ado et ses déplacements scolaires gratuits. Pour un enfant en primaire, renseignez-vous auprès du réseau sur le titre correspondant à son âge et à son trajet avant de demander une carte.
 
 ## Article source exact à préserver et améliorer
 
