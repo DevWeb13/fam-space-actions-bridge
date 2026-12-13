@@ -587,3 +587,4 @@ automation/image-20261212-1800-ursulines-madoi-5b21e4|2cf4a7ebe8df80919701969ab5
 automation/image-20261212-1800-ursulines-madoi-5b21e4|69241f03ee9e4a78141b5a16f3bcf54436234d4e
 automation/image-20261213-hero-balata-mayotte-46202f1b|308316e5012b30e98d9ce1de9a9011a8a73aaa61
 automation/image-20261213-hero-balata-mayotte-46202f1b|647d1fac224e645529ddfabf90ae1d1b6274dee2
+automation/image-20261213-hero-balata-mayotte-46202f1b|15def43c746ca75d1f20fd388bb7526e9c640e48
