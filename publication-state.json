@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261213-1425-titre-de-travail-mazamet-en-famille-a-petit-budget-passerelle-hautpoul",
+  "lastProcessedCommit": "cf1df0a9053b24ca12e175c8292a589492df850a"
 }
