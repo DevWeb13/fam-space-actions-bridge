@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -60,13 +70,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -109,13 +112,21 @@ sources:
     url: https://www.val-de-loire-41.com/agenda/noel-aux-chateaux-et-au-zoo/pass-billets-noel/
   - title: "Domaine de Chaumont-sur-Loire: informations pratiques"
     url: https://www.domaine-chaumont.fr/article-16/informations-pratiques-1114
+  - title: "Office de tourisme Blois Chambord: pass T1 2027"
+    url: https://www.bloischambord.com/organiser-son-sejour/pass-chateaux/tous-les-pass-chateaux-de-la-loire/t01-blois-chambord-cheverny-2027/
+  - title: "Boutique officielle: précommande T1 2027"
+    url: https://boutique.bloischambord.com/fr/produit/t1-blois-chambord-cheverny
+  - title: "Office de tourisme: validité du pass Noël Blois Chambord Cheverny"
+    url: https://www.bloischambord.com/organiser-son-sejour/pass-chateaux/tous-les-pass-chateaux-de-la-loire/blois-chambord-cheverny-noel/
+  - title: "Office de tourisme: pass Noël quatre châteaux"
+    url: https://www.bloischambord.com/organiser-son-sejour/pass-chateaux/tous-les-pass-chateaux-de-la-loire/blois-chambord-cheverny-chaumont-noel/
 affiliate:
   enabled: true
   type: travel
   destination: Loir-et-Cher
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/bons-plans/(2026)/(11)/pass-chateaux-du-loir-et-cher-quelles-economies-en-famille/index.md
   targetSha: bbe4f3c454faf741d6c8c24c7ae9581aabb8e757
@@ -139,40 +150,95 @@ radar:
     focusQueries:
       - pass chateaux
       - pass chateau
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
-Rafraîchir le comparatif des Pass'Châteaux du Loir-et-Cher pour distinguer l'achat fin 2026, les pass festifs et les précommandes 2027, avec une comparaison adaptée aux familles.
+Autour de Blois, dans le Loir-et-Cher, plusieurs châteaux de la Loire se découvrent au cours d'un même séjour. Les appartements royaux de Blois, l'architecture monumentale de Chambord et les intérieurs meublés de Cheverny offrent trois expériences différentes. L'office de tourisme vend des billets groupés pour ces monuments, mais le meilleur prix pour une famille dépend surtout de l'âge des enfants.
 
-## Pourquoi cette mission
-L'article figure parmi les pertes rapides d'impressions du snapshot, mais son diagnostic GSC reste « uncertain »: la baisse ne prouve aucune perte de classement. La lacune éditoriale est établie indépendamment: le guide ne présente que le T01 classique 2026 à 48,50 € et indique que les tarifs 2027 restent à vérifier, alors que l'office de tourisme commercialise désormais en précommande le **T1 Blois–Chambord–Cheverny 2027 à 51 € par adulte**, avec billets définitifs envoyés courant janvier. La recette de fougasse et l'article Illusion Nantes, mieux classés dans la shortlist, ont été lus sans lacune comparable prouvée; le guide Optymo a déjà fait l'objet du précédent cycle Radar. Le comparatif 2027 rend une décision d'achat actuellement plus sûre.
+Les calculs ci-dessous utilisent les tarifs 2026. Pour 2027, un nouveau pass est déjà proposé en précommande, mais les économies doivent être recalculées avec les tarifs individuels de cette année-là.
 
-## Décision du lecteur
-Déterminer s'il vaut mieux acheter un pass T01/T1, un pass de Noël ou des billets individuels selon ses dates, les âges, les réductions et les châteaux effectivement visités. Ne pas extrapoler les économies calculées sur les tarifs 2026 aux visites 2027.
+## Trois châteaux: combien économise-t-on avec le pass classique en 2026 ?
 
-## Faits à traiter
-- **Préserver** les calculs adultes/enfants pour 2026, les gratuités et réductions, les conseils sur Cheverny/Tintin, les options exclues, les trajets et la possibilité de visites réparties sur plusieurs jours.
-- Distinguer visiblement T01 **2026 à 48,50 €** (valable uniquement en 2026) et T1 **2027 à 51 €** en précommande; e-billets définitifs envoyés en janvier, valables en 2027. Vérifier les prix unitaires 2027 avant de calculer une éventuelle économie nouvelle. Ne pas reprendre les tarifs 2026 comme des tarifs 2027.
-- Préciser qu'un pass adulte n'est pas automatiquement intéressant pour des enfants, étudiants, familles nombreuses ou titulaires d'autres réductions. Les visites guidées, HistoPad, exposition Tintin et spectacles ne sont pas inclus dans le pass T1 selon l'office de tourisme; ne pas confondre avec les inclusions des billets individuels.
-- Contrôler précisément la **date de fin du pass Noël 2026** avant de l'affirmer: la page française du T1 de Noël et l'organisateur « Noël aux châteaux et au zoo » indiquent le **10 janvier 2027**, mais d'autres fiches françaises de pass de Noël indiquent le **3 janvier 2027**. Vérifier la période propre à la formule effectivement achetée; ne pas traiter ces dates contradictoires comme interchangeables.
-- Préserver le lien Tiqets, qui porte sur une offre **différente** de T1 (Chambord et Chenonceau + troisième château au choix). Contrôler la composition et la disponibilité à la rédaction, sans assimiler son prix au pass de l'office de tourisme.
-- Préserver l'appartement Côté Château sur Booking: recherche de repli effectuée sur **la fiche exacte** « Côté Château - Grand appartement au cœur de Blois », **10 rue Porte Côte, Blois**, deux chambres, salon et cuisine équipée. La consultation directe Booking n'a pas rendu son contenu; sa présence, identité, adresse et équipements ont été recoupés par des résultats indexés de la même fiche. Ne pas prétendre avoir vérifié capacité maximale officielle, lit bébé, stationnement, prix par date, disponibilité ou conditions d'annulation; inviter à contrôler ces points selon la composition familiale.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Office de tourisme Blois Chambord, T1 2027: https://www.bloischambord.com/organiser-son-sejour/pass-chateaux/tous-les-pass-chateaux-de-la-loire/t01-blois-chambord-cheverny-2027/
-- Boutique officielle, précommandes 2027: https://boutique.bloischambord.com/fr/categorie/precommande-2027-pass-chateaux
-- Boutique officielle, détail T1 2027: https://boutique.bloischambord.com/fr/produit/t1-blois-chambord-cheverny
-- Office de tourisme, pass Noël Blois-Chambord-Cheverny: https://www.bloischambord.com/organiser-son-sejour/pass-chateaux/tous-les-pass-chateaux-de-la-loire/blois-chambord-cheverny-noel/
-- Organisateur Noël aux Châteaux et au Zoo, pass Noël: https://www.val-de-loire-41.com/agenda/noel-aux-chateaux-et-au-zoo/pass-billets-noel/
-- Tiqets, catalogue des pass de la Loire: https://www.tiqets.com/fr/billets-pass-touristiques-de-la-vallee-de-la-loire-l204304/
-- Booking, appartement Côté Château Blois: https://www.booking.com/hotel/fr/cote-chateau-blois.fr.html
+![Salle à manger meublée du château de Cheverny en mai 2019](/images/articles/2026/11/pass-chateaux-du-loir-et-cher-quelles-economies-en-famille-body-01.webp)
 
-## Affiliation
-Conserver les deux liens existants et pertinents: Tiqets pour sa combinaison propre de trois châteaux, Booking pour l'appartement familial à Blois. Ne pas insérer le T1 de l'office de tourisme comme un produit partenaire: c'est une offre distincte non vérifiée sur le réseau d'affiliation. Les sources officielles établissent les faits et les conditions, pas les commissions.
+*Photo: [Fab5669](https://commons.wikimedia.org/wiki/File:Cheverny_-_ch%C3%A2teau,_int%C3%A9rieur_(01).jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-- Conserver le renvoi vers l'itinéraire Fam Space « Blois sans voiture en trois jours » pour organiser les trajets; éviter de redévelopper les transports.
-- Préserver la distinction entre la visite ordinaire et les événements de Noël dans les articles Fam Space dédiés aux châteaux; ne pas diluer ce comparatif de prix.
+<!-- /article-image-body:01 -->
+
+Le [pass T01 de Blois Chambord](https://www.bloischambord.com/organiser-son-sejour/pass-chateaux/tous-les-pass-chateaux-de-la-loire/pass-a-blois-chambord-cheverny/) est affiché à **48,50 € par adulte** dans la boutique officielle (la version anglaise de la présentation indique 47,50 €: vérifiez le prix au panier) et comprend les visites libres des trois monuments et leurs jardins accessibles avec le billet.
+
+Voici les prix individuels pour un adulte sans autre réduction, ressortissant ou résident de l'Espace économique européen (EEE):
+
+- Blois: 16 €.
+- Chambord: 21 €.
+- [Cheverny](https://www.chateau-cheverny.fr/informations-pratiques/tarifs/): 15,50 €.
+
+Les trois entrées séparées reviennent à 52,50 €, soit **4 € d'économie par adulte** avec le pass. Chambord applique un tarif de 31 € aux visiteurs qui ne sont ni ressortissants ni résidents de l'EEE. Ceux-ci doivent vérifier les conditions du pass avant de comparer.
+
+Si vous ne comptez visiter que deux des trois monuments, les billets individuels sont moins chers que le pass T01.
+
+## Préparer un séjour en 2027
+
+Le [pass T1 2027](https://www.bloischambord.com/organiser-son-sejour/pass-chateaux/tous-les-pass-chateaux-de-la-loire/t01-blois-chambord-cheverny-2027/) coûte **51 € par adulte** en précommande pour Blois, Chambord et Cheverny. Les billets définitifs sont envoyés par courriel courant janvier et sont valables en 2027. Ne comptez donc pas sur cette précommande pour une visite début janvier avant réception des billets. La boutique précise que le billet Chambord correspond au tarif résident EEE: vérifiez votre éligibilité. Deux pass adultes coûtent 102 €, auxquels il faut ajouter les éventuels billets enfants. Les grilles individuelles 2027 des trois monuments ne sont pas toutes confirmées: impossible de garantir une économie à ce stade.
+
+Si vous souhaitez plutôt découvrir Chenonceau, comparez le [Pass Châteaux de la Loire sur Tiqets](https://www.tiqets.com/fr/billets-pass-touristiques-de-la-vallee-de-la-loire-l204304/), qui associe Chambord et Chenonceau à un troisième château au choix, dont Blois. Ce n'est pas le T01: Cheverny n'est pas compris dans cette formule. Comparez les prix pour vos dates et les gratuités avant de réserver.
+
+## Quels billets acheter pour les enfants ?
+
+Pour les tarifs 2026, à Chambord, les moins de 18 ans bénéficient de la gratuité, ainsi que les jeunes de 18 à 25 ans remplissant les conditions liées à l'EEE. Il faut retirer le billet gratuit sur place avec un justificatif.
+
+À Blois, l'entrée coûte 8 € de 6 à 17 ans et reste gratuite avant 6 ans. À Cheverny, la visite simple est gratuite avant 7 ans et coûte 11,50 € de 7 à 14 ans.
+
+Pour deux adultes au tarif standard EEE et deux enfants de 5 et 10 ans, sans option supplémentaire, les trois châteaux reviennent à:
+
+- **124,50 €** avec les billets individuels.
+- **116,50 €** avec deux pass T01 adultes et les billets enfants séparés.
+
+Les familles nombreuses et les bénéficiaires de réductions ont intérêt à refaire le calcul. À Cheverny, les adultes de famille nombreuse peuvent notamment bénéficier du tarif réduit sur justificatif. À Chambord, les bénéficiaires des minima sociaux entrent gratuitement sur justificatif de moins de six mois.
+
+## À Noël, une formule différente à 45 €
+
+<!-- article-image-body:02 -->
+
+![Façade sud du château de Chaumont-sur-Loire vue à travers les arbres en août 2012](/images/articles/2026/11/pass-chateaux-du-loir-et-cher-quelles-economies-en-famille-body-02.webp)
+
+*Photo: [Bachelot Pierre J-P](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chaumont-sur-Loire.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Les [pass de Noël du Loir-et-Cher](https://www.val-de-loire-41.com/agenda/noel-aux-chateaux-et-au-zoo/pass-billets-noel/) sont annoncés dans le cadre des festivités du 28 novembre 2026 au 10 janvier 2027. Attention: les fiches du vendeur pour [Blois, Chambord et Cheverny](https://www.bloischambord.com/organiser-son-sejour/pass-chateaux/tous-les-pass-chateaux-de-la-loire/blois-chambord-cheverny-noel/) et pour les quatre châteaux indiquent une validité jusqu'au **3 janvier 2027**. Retenez cette limite prudente et demandez confirmation à la boutique (02 54 90 41 44) avant tout achat destiné à une visite ultérieure. Ils proposent quatre combinaisons de trois monuments à 45 € par adulte et une formule réunissant Blois, Chambord, Cheverny et Chaumont-sur-Loire à 61 €.
+
+Pour Blois, Chambord et Cheverny, les prix individuels 2026 cités plus haut donnent une économie de 7,50 € par adulte avec le pass de Noël, soit 15 € pour deux adultes. Cette comparaison suppose que les tarifs et prestations restent identiques aux dates choisies.
+
+Pour les combinaisons avec Chaumont, ne vous fiez pas uniquement à la remise annoncée: le prix de référence de la formule Chaumont-Chambord-Blois est incohérent. Le Domaine de Chaumont-sur-Loire affiche par ailleurs un tarif ordinaire de basse saison de 16 € en fin d'année 2026, ainsi qu'un billet famille à 32 € pour deux adultes et deux enfants de moins de 12 ans. Vérifiez le tarif applicable aux festivités et comparez le coût réel pour votre groupe plutôt que la remise publicitaire.
+
+Les tarifs individuels 2027 n'étant pas confirmés par les grilles 2026 consultées, les économies calculées ici ne doivent pas être extrapolées aux visites de janvier.
+
+## Les options qui peuvent changer le budget
+
+Le pass classique ne couvre pas toutes les activités. Le T1 2027 exclut également les visites guidées, audioguides, HistoPad, exposition Tintin, promenade sur le canal et location de voiturettes à Cheverny. À Cheverny, par exemple, l'exposition consacrée à Tintin peut être un moment fort pour les enfants. En 2026, le billet individuel associant château, jardins et exposition coûte 20,50 € pour un adulte et 16 € au tarif réduit. Il reste gratuit avant 7 ans. Si cette exposition est indispensable à votre programme, demandez le prix du supplément applicable au pass avant de l'acheter.
+
+Les visites guidées et certains dispositifs de visite sont également exclus du pass. À Blois, le château indique toutefois que l'HistoPad est compris dans le droit d'entrée ordinaire payant, selon disponibilité. Vérifiez les conditions propres à votre billet.
+
+## Peut-on répartir les visites sur plusieurs jours ?
+
+<!-- article-image-body:03 -->
+
+![Vue panoramique du château royal de Blois en 2010](/images/articles/2026/11/pass-chateaux-du-loir-et-cher-quelles-economies-en-famille-body-03.webp)
+
+*Photo: [Temporalior](https://commons.wikimedia.org/wiki/File:Panorama_du_Ch%C3%A2teau_de_Blois.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+Les billets du T01 sont utilisables séparément pendant leur période de validité, qui s'arrête à la fin de 2026. Il est donc possible de consacrer une journée à Chambord et de visiter Blois ou Cheverny un autre jour. Ils ne peuvent être ni échangés ni remboursés.
+
+Pour les offres de Noël, vérifiez les conditions de vente et les dates d'ouverture de chaque château avant de payer. Blois et Chambord ferment notamment le 25 décembre et le 1er janvier, même si ces dates se trouvent dans la période annoncée du pass festif. Prévoyez un programme compatible avec le rythme des enfants: une visite non effectuée peut suffire à annuler l'économie du billet groupé. Pour organiser les trajets, retrouvez notre [itinéraire de trois jours autour de Blois sans voiture](/articles/voyages/blois-sans-voiture-en-2026-3-jours-pour-chambord-cheverny-et-le-centre-ville/).
+
+## Dormir à Blois pour étaler les visites
+
+Si vous passez plusieurs jours dans le département, comparez aussi le coût du logement et des repas. L'[appartement Côté Château à Blois](https://www.booking.com/hotel/fr/cote-chateau-blois.fr.html) dispose de deux chambres et d'une cuisine équipée, à proximité du château royal. La description de l'hébergement indique un troisième étage sans ascenseur, un point à vérifier si vous voyagez avec une poussette. Elle mentionne aussi un lit parapluie et une chaise haute sur demande: confirmez ces équipements avant de réserver. Vérifiez la capacité pour votre famille, le prix total, les conditions d'annulation et de dépôt de garantie ainsi que la disponibilité aux dates choisies.
 
 ## Article source exact à préserver et améliorer
 
