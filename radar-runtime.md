@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature"
-subtitle: Trois façons de découvrir le centre historique, selon l'âge des enfants et le budget
-summary: "Balade sans écran, défis chronométrés ou enquête historique: comparez trois parcours à Dijon pour choisir une aventure adaptée à votre famille."
+subtitle: "Balade libre, enquête en livret ou jeu sur téléphone: distances, âges et budgets"
+summary: "Parcours de la Chouette gratuit, livret d'enquête ou défis numériques: quatre façons de découvrir Dijon en famille, avec les tarifs et les contraintes à connaître."
 slug: jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature
 status: published
 publishedAt: 2026-12-02T05:03:48+01:00
@@ -97,19 +100,27 @@ image:
 sources:
   - title: Dijon Bourgogne Tourisme - Le parcours de la Chouette
     url: https://www.destinationdijon.com/sejourner/on-a-teste-pour-vous/le-parcours-de-la-chouette-a-dijon/
+  - title: Dijon Bourgogne Tourisme - Les livrets Chouette Enquête
+    url: https://www.destinationdijon.com/destination/dijon-destination-durable/nos-activites-bas-carbone/
+  - title: Dijon Bourgogne Tourisme - Prix des livrets Chouette et Chouette Enquête
+    url: https://www.destinationdijon.com/blog-actualites-infos/des-toutous-partout/
+  - title: Chouette Enquête - Fonctionnement des enquêtes et matériel nécessaire
+    url: https://chouetteenquete21.e-monsite.com/
   - title: Urban Quest - Jeu de piste à Dijon
     url: https://urbanquest.fr/jeux-de-piste/dijon/jeu-de-piste-a-dijon/
   - title: Coddy - L'Alchimiste à Dijon
     url: https://www.coddygames.com/fr/family-friends/game/lalchimiste-dijon
   - title: Le Défi des Ducs - Salles et conditions de participation
     url: https://www.ledefidesducs.com/
+  - title: Hôtel des Ducs - Chambre familiale et équipements
+    url: https://www.hoteldesducs.com/fr/chambres/chambre-familiale.html
 affiliate:
   enabled: true
   type: travel
   destination: Dijon
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/activites/(2026)/(12)/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/index.md
   targetSha: 7cedb397505f3f28286f95b834ce662b3ec4b9c5
@@ -135,46 +146,82 @@ radar:
       - chasse au trésor dijon
 ---
 
-## Mission retenue
+À Dijon, en Côte-d'Or, le centre historique se découvre aussi en jouant. On peut suivre gratuitement les chouettes incrustées dans les pavés, résoudre une enquête avec un livret ou choisir des défis sur téléphone. Ces formules ne demandent ni le même budget, ni le même équipement, ni le même effort aux enfants.
 
-Améliorer l'article existant sur les jeux de piste à Dijon, en distinguant clairement la promenade libre du Parcours de la Chouette, les véritables enquêtes papier « Chouette Enquête » de l'office de tourisme, Urban Quest et L'Alchimiste de Coddy.
+## Le parcours de la Chouette: marcher librement, avec ou sans livret
 
-## Pourquoi cette mission
+<!-- article-image-body:01 -->
 
-Sur le snapshot GSC consolidé au 11 décembre, 40 impressions du 4 au 6 décembre contre 10 du 9 au 11 décembre. Signal « uncertain »: aucune perte de classement établie; la baisse n'explique pas à elle seule une réécriture. Lacune éditoriale indépendante: l'article omet « Chouette Enquête », une vraie option d'enquête sans écran documentée par l'office de tourisme, et peut laisser croire que les 4 € du livret sont obligatoires pour marcher sur le circuit balisé. La recette de fougasse classée devant a déjà été rafraîchie lors des passages précédents; ne pas relancer ce travail récent.
+![Marqueur au sol indiquant le parcours de la Chouette dans les rues de Dijon](/images/articles/2026/12/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature-body-01.webp)
 
-## Décision du lecteur
+*Photo: [Sebleouf](https://commons.wikimedia.org/wiki/File:Dijon_-_Marqueur_Parcours_de_la_Chouette.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-Permettre à la famille de choisir objectivement entre circuit urbain libre sans livret, enquête papier achetée à l'office, jeu sur navigateur et jeu sur application, selon le budget, l'âge, la distance et la capacité des enfants à marcher.
+<!-- /article-image-body:01 -->
 
-## Faits à traiter
+Des chouettes en bronze inscrites dans le sol balisent **22 étapes** du centre-ville, entre le palais des Ducs, les Halles et l'église Notre-Dame, où se trouve la petite chouette porte-bonheur. Le départ officiel est au jardin Darcy.
 
-- **Chouette:** les 22 étapes du circuit marqué au sol peuvent se suivre sans acheter de billet. Le prix de 4 € concerne le livret facultatif, disponible notamment au 11 rue des Forges; environ 1 h de marche et 1 h 30 à 2 h avec visites/pauses, d'après Dijon Tourisme. Préserver le repère du jardin Darcy et l'avertissement d'accessibilité (pavés).
-- **Chouette Enquête:** ajout d'une option distincte, réelle et sans écran. Dijon Tourisme parle de livrets d'enquête « pour les plus grands » et mentionne 12 € le livret: vérifier en phase 2 le contenu, le prix du jour, les points de vente et la tranche d'âge exacte avant d'affirmer un âge minimum; éviter de confondre ce produit avec la brochure classique.
-- **Urban Quest:** garder 29,90 € pour 2 à 4 joueurs, dès 7 ans, environ 3,4 km et 1 h de défis; les consignes arrivent par courriel et le jeu se fait dans le navigateur, sans application à installer, avec smartphone connecté. Pour 5 ou 6 personnes, compter deux équipes si ce sont les conditions en vigueur.
-- **Coddy L'Alchimiste:** conserver 39,99 € pour jusqu'à six joueurs, dès 12 ans, environ 2 h et 2,8 km. Application Coddy à installer, départ jardin Darcy, arrivée place Saint-Fiacre; vérifier et préserver la durée de validité annoncée du code avant publication.
-- **Plan B:** conserver Le Défi des Ducs, notamment Nautilus dès 7 ans avec adulte obligatoire pour groupes d'enfants de 7 à 12 ans. Garder les images, crédits, conseils de sécurité et maillage vers la destination Dijon. Remanier le budget quatre personnes pour distinguer gratuité du parcours balisé, brochure 4 €, Chouette Enquête 12 € et jeux numériques, sans présenter les montants comme des tarifs garantis.
-- **Hébergement:** conserver le lien Booking actuel. Fiche du même Hôtel des Ducs retrouvée par la recherche exacte; chambre familiale annoncée pour 4 sur Booking, tandis que le descriptif officiel parle d'un lit double et d'un canapé-lit; lit bébé gratuit à demander. Le groupe possède des annexes distinctes: vérifier précisément le bâtiment et les couchages du logement choisi; ne pas inventer disponibilité, tarif, caution ou annulation.
+**Suivre le circuit à pied est gratuit**: les 4 € annoncés par l'[office de tourisme pour le parcours de la Chouette](https://www.destinationdijon.com/sejourner/on-a-teste-pour-vous/le-parcours-de-la-chouette-a-dijon/) correspondent au **livret facultatif**, proposé notamment à l'accueil du 11 rue des Forges. Les flèches au sol permettent de se promener sans l'acheter.
 
-## Sources de départ
+Comptez environ une heure de marche effective, ou **1 h 30 à 2 h** pour observer les monuments et faire des pauses. Ce n'est pas un escape game: aucune énigme n'empêche d'avancer. Avec de jeunes enfants, proposez-leur de repérer les flèches, les détails des façades ou un monument à dessiner. Rien n'oblige à finir la boucle en une fois.
 
-- Dijon Bourgogne Tourisme, circuit et prix brochure: https://www.destinationdijon.com/sejourner/on-a-teste-pour-vous/le-parcours-de-la-chouette-a-dijon/
-- Dijon Bourgogne Tourisme, « Chouette Enquête »: https://www.destinationdijon.com/destination/dijon-destination-durable/nos-activites-bas-carbone/
-- Dijon Bourgogne Tourisme, brochure 4 € / enquête 12 €: https://www.destinationdijon.com/blog-actualites-infos/des-toutous-partout/
-- Urban Quest Dijon: https://urbanquest.fr/jeux-de-piste/dijon/jeu-de-piste-a-dijon/
-- Coddy, L'Alchimiste Dijon: https://www.coddygames.com/fr/family-friends/game/lalchimiste-dijon
-- Le Défi des Ducs: https://www.ledefidesducs.com/
-- Booking, Hôtel des Ducs: https://www.booking.com/hotel/fr/des-ducs-dijon.fr.html
-- Hôtel des Ducs, chambre familiale: https://www.hoteldesducs.com/fr/chambres/chambre-familiale.html
+## Chouette Enquête: un livret d'énigmes, mais pas sans téléphone
 
-## Affiliation
+Pour les familles qui veulent vraiment résoudre une histoire, l'office de tourisme présente les [livrets « Chouette Enquête »](https://www.destinationdijon.com/destination/dijon-destination-durable/nos-activites-bas-carbone/), destinés plutôt aux plus grands. Le tarif annoncé est de **12 € le livret**, distinct de la brochure classique à 4 €.
 
-Maintenir Booking.com pour l'hébergement pertinent en week-end, avec vérification de la chambre à réserver. Pas d'affiliation artificielle aux jeux: les offres exactes des opérateurs cités ne sont pas confirmées chez les partenaires billetterie du runtime.
+Attention à une différence importante: le [créateur de Chouette Enquête](https://chouetteenquete21.e-monsite.com/) indique qu'il faut un livret-jeu, un stylo, **un smartphone connecté et de quoi lire les QR codes** pour les parcours présentés. Ce n'est donc pas une chasse au trésor garantie sans écran. Vérifiez le scénario et le matériel requis pour le titre choisi au moment de l'achat; l'office ne donne pas un âge minimum unique pour toute la collection.
 
-## Continuations internes
+Si vous souhaitez une promenade entièrement déconnectée ou librement interrompue, restez sur le parcours balisé de la Chouette plutôt que sur une enquête à déverrouiller.
 
-- Préserver le lien déjà présent vers /destinations/bourgogne-franche-comte/cote-d-or/dijon/ pour organiser le reste d'un séjour, sans redévelopper les autres visites.
-- Ne pas créer de nouvel article sur « Chouette Enquête »: l'intégrer à la comparaison existante, de manière proportionnée.
+## Urban Quest: des défis chronométrés dès 7 ans
+
+<!-- article-image-body:02 -->
+
+![Vue de la place de la Libération à Dijon, lieu de départ du parcours Urban Quest](/images/articles/2026/12/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature-body-02.webp)
+
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Place_Lib%C3%A9ration_-_Dijon_(FR21)_-_2022-04-16_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+[Urban Quest Dijon](https://urbanquest.fr/jeux-de-piste/dijon/jeu-de-piste-a-dijon/) propose des énigmes, des défis et un classement entre équipes. Le départ est place de la Libération, devant le palais des Ducs. L'organisateur annonce **29,90 € pour deux à quatre joueurs**, dès 7 ans accompagnés d'un adulte, **environ 3,4 km** et une heure de jeu.
+
+Le lien reçu par courriel après l'achat s'ouvre dans le **navigateur du smartphone**: aucune application à installer, mais une connexion Internet est nécessaire. On démarre le jour de son choix, sans réserver de créneau.
+
+Point décisif avec des enfants: **une fois lancée, la partie ne peut pas être mise en pause**. Prévoyez toilettes, eau et goûter avant le départ. Ce rythme et cette distance conviennent moins aux enfants qui marchent lentement ou réclament des arrêts fréquents. Pour cinq ou six personnes, il faut en principe deux sessions de deux à quatre joueurs, au tarif standard de **59,80 €** au total.
+
+## L'Alchimiste de Coddy: une enquête pour les adolescents
+
+Dans [L'Alchimiste à Dijon](https://www.coddygames.com/fr/family-friends/game/lalchimiste-dijon), les joueurs enquêtent en 1555 sur le sort de Josyne, accusée de sorcellerie, en interrogeant des personnages et en choisissant la suite du récit.
+
+La fiche du jeu indique **39,99 € pour une équipe d'un à six joueurs**, **dès 12 ans**, une durée estimée de **deux heures** et **2,8 km** à pied. Le parcours part du jardin Darcy et se termine place Saint-Fiacre. Le jeu est proposé en français.
+
+Contrairement à Urban Quest, il faut utiliser **l'application gratuite Coddy**. Un téléphone suffit pour l'équipe. Aucun créneau n'est imposé: le code reçu par courriel est annoncé comme **valable trois ans à compter de l'achat** sur la fiche dijonnaise, et remboursable avant son activation selon l'éditeur. Contrôlez les conditions affichées lors de votre achat.
+
+Cette enquête narrative convient davantage à des adolescents qui aiment lire, observer et discuter des indices qu'à de très jeunes enfants.
+
+## Quel budget pour quatre personnes?
+
+Pour une famille de quatre, hors transport, repas et éventuelle connexion mobile, voici les montants annoncés par les organisateurs au **14 décembre 2026**:
+
+- **0 €** pour suivre simplement les flèches du parcours de la Chouette; **4 €** avec un livret classique partagé.
+- **12 €** pour un livret Chouette Enquête partagé, sous réserve de choisir une aventure adaptée à l'âge des enfants et au matériel disponible.
+- **29,90 €** pour une session Urban Quest de quatre joueurs.
+- **39,99 €** pour une session L'Alchimiste de Coddy, jusqu'à six joueurs.
+
+Vérifiez les tarifs avant de payer. Pour un enfant qui a besoin de pauses, la liberté de s'arrêter peut peser davantage dans le choix que l'écart de prix.
+
+## Accessibilité et solution en cas de pluie
+
+Le centre ancien comporte des passages pavés et des rues étroites. L'office de tourisme avertit que certaines portions du parcours de la Chouette compliquent le déplacement en fauteuil roulant. Avec une poussette, prévoyez du temps et soyez prêts à adapter l'itinéraire. Pour les jeux sur téléphone, chargez la batterie et confiez à un adulte la vigilance aux traversées.
+
+Si une balade devient impraticable à cause de la pluie, [Le Défi des Ducs](https://www.ledefidesducs.com/) propose notamment **Nautilus**, une salle inspirée de Jules Verne pour deux à cinq participants, dès 7 ans, d'une durée d'une heure. Un adulte doit accompagner les groupes d'enfants de 7 à 12 ans; les autres salles d'escape game sont annoncées dès 10 ans. Vérifiez les créneaux et le prix du groupe avant de vous déplacer.
+
+## Rester une nuit dans le centre de Dijon
+
+Pour un week-end à pied, l'[Hôtel des Ducs sur Booking.com](https://www.booking.com/hotel/fr/des-ducs-dijon.fr.html), au **5 rue Lamonnoye** près du palais des Ducs, propose des chambres familiales et des appartements. L'établissement décrit notamment une chambre familiale avec **un lit double de 160 cm et un canapé-lit**, et un lit bébé gratuit sur demande à la réservation.
+
+Les catégories ne présentent pas toutes les mêmes couchages, et certaines annexes se trouvent à **150 à 300 m** du bâtiment principal, parfois sans ascenseur. Renseignez l'âge de chaque enfant et contrôlez précisément le logement, les lits, l'accès, le stationnement, le tarif total et les conditions d'annulation pour vos dates, sans supposer que toutes les chambres familiales sont identiques.
+
+Pour organiser d'autres visites à proximité, consultez notre page [Dijon en famille](https://www.fam-space.fr/destinations/bourgogne-franche-comte/cote-d-or/dijon/).
 
 ## Article source exact à préserver et améliorer
 
