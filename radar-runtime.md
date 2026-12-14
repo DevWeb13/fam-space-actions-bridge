@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -60,13 +70,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -104,13 +107,21 @@ sources:
     url: https://musees.aurillac.fr/visite/
   - title: Musées d’Aurillac - Agenda des animations
     url: https://musees.aurillac.fr/evenements/
+  - title: Musées d’Aurillac - Atelier L’art est partout du 22 décembre 2026
+    url: https://musees.aurillac.fr/evenement/lart-est-partout-art-contemporain/
+  - title: Musées d’Aurillac - Atelier P’tites bêtes fantastiques du 23 décembre 2026
+    url: https://musees.aurillac.fr/evenement/ptites-betes-fantastiques/
+  - title: Musées d’Aurillac - Aurillac en jeu aux Écuries le 29 décembre 2026
+    url: https://musees.aurillac.fr/evenement/festival-aurillac-en-jeu-2026/
+  - title: Hôtel des Carmes - Chambre triple et équipements
+    url: https://www.hoteldescarmes.fr/chambres-sejour-hotel-aurillac-auvergne?RoomId=592
 affiliate:
   enabled: true
   type: travel
   destination: Aurillac
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(12)/le-musee-d-art-et-d-archeologie-d-aurillac-en-famille-parapluies-et-tresors-du-cantal/index.md
   targetSha: 396044fbd8977475ffa65b03060b78ef32e1bb3d
@@ -135,51 +146,72 @@ radar:
       - musée aurillac
       - exposition aurillac
       - musée d'art et d'archéologie d'aurillac
+reviewAt: 2026-12-30
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%E2%80%99art_et_d%E2%80%99arch%C3%A9ologie_d%E2%80%99Aurillac_Amigoni_J.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Actualiser le guide **Le musée d’art et d’archéologie d’Aurillac en famille**, en conservant ses collections permanentes et les informations pratiques, et en intégrant les rendez-vous familiaux vérifiés des vacances de Noël 2026. Le musée et les Écuries sont deux lieux distincts proches du jardin des Carmes.
+Pourquoi Aurillac est-elle connue pour ses parapluies? Comment vivaient les premiers habitants du Cantal? Installé dans les anciens haras nationaux, au centre-ville, le musée d'art et d'archéologie réunit des collections très différentes: objets du quotidien, vestiges, peintures et sciences naturelles. On peut le visiter en famille toute l'année, et profiter d'ateliers ou d'animations à certaines dates.
 
-## Pourquoi cette mission
+Pendant les vacances de Noël **2026**, trois rendez-vous donnent le choix entre un atelier avec parent dès 3 ans, une création pour les 7-11 ans et des jeux de société gratuits aux Écuries. Les réservations et les lieux ne sont pas les mêmes.
 
-Dans le snapshot GSC du runtime, article marqué `rapidDrop` avec 31 puis 8 impressions sur deux fenêtres de trois jours; signal `coverage_loss` sans recul de position démontré. Il ne faut pas attribuer arbitrairement la baisse à une erreur SEO. Une lacune indépendante justifie le refresh: l'article décrit génériquement les ateliers, alors que le musée affiche trois séances précises à réserver ou choisir pendant les vacances. La fougasse d'Aigues-Mortes a déjà été corrigée le 13 décembre; Dijon est déjà dans l'historique Radar du 14 décembre et Bergerac a été actualisé le 14 décembre.
+## Explorer les collections: parapluies, archéologie et œuvres d'art
 
-## Décision du lecteur
+<!-- article-image-body:01 -->
 
-Un parent doit pouvoir choisir le bon programme selon l'âge, la date et son budget, éviter de se présenter à une séance sans réservation et ne pas confondre entrée gratuite au musée et atelier payant.
+![Armature de parapluie présentée dans les collections du musée d’art et d’archéologie d’Aurillac](/images/articles/2026/12/le-musee-d-art-et-d-archeologie-d-aurillac-en-famille-parapluies-et-tresors-du-cantal-body-01.webp)
 
-## Faits à traiter
+*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%E2%80%99art_et_d%E2%80%99arch%C3%A9ologie_d%E2%80%99Aurillac_001.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-- **Mardi 22 décembre 2026, 10 h 30-12 h**, « L'art est partout », visite-atelier liée à l'exposition « Unique en son genre », **dès 3 ans avec parent**, **5 € par enfant**, accompagnateur gratuit dans la limite d'un adulte par enfant, **réservation requise**. Réserver la place de l'enfant.
-- **Mercredi 23 décembre, 14 h 30-16 h 30**, « P'tites bêtes fantastiques », **7-11 ans**, **5 € par enfant**, **sur réservation**.
-- **Mardi 29 décembre, 14 h 30-17 h 30**, « Aurillac en jeu » aux **Écuries**, dans l'exposition « Pentes »: **tout public, gratuit, sans réservation**.
-- Conserver les collections parapluies, archéologie, peinture, sciences naturelles, l'adresse du musée **37 rue des Carmes**, l'accessibilité et le téléphone **04 71 45 46 10**; l'accès aux Écuries est gratuit, habituellement **mardi-samedi 14 h-18 h**.
-- **Entrée du musée 5 € adulte, gratuit pour les moins de 26 ans, les Aurillacois et tous le premier dimanche du mois** (grille d'information pratique encore partiellement non actualisée à « moins de 18 ans »; privilégier la page d'accueil et l'annonce municipale de septembre 2026).
-- **Horaires contradictoires** entre accueil (dimanche-vendredi 14 h-18 h) et page pratique (dimanche-vendredi 11 h-18 h): garder l'avertissement de confirmation avant venue le matin. Fermeture 25 décembre et 1er janvier; fermeture à 17 h les 24 et 31 décembre selon la page pratique.
-- Ne pas retirer les crédits images, le lien Destination Cantal, la description des collections ni le passage sur l'hôtel. Indiquer clairement que les ateliers de décembre ne constituent pas une programmation permanente; contrôler le cycle de vie de l'information après les dates.
+<!-- /article-image-body:01 -->
 
-## Sources de départ
+Les parapluies racontent un pan de l'histoire industrielle d'Aurillac. Une sélection d'objets collectés dans les années 1980 révèle notamment leurs usages comme accessoires de mode ou supports publicitaires. Avec de jeunes enfants, comparer couleurs et motifs offre une première manière de regarder les vitrines.
 
-- https://musees.aurillac.fr/evenement/lart-est-partout-art-contemporain/
-- https://musees.aurillac.fr/evenement/ptites-betes-fantastiques/
-- https://musees.aurillac.fr/evenement/festival-aurillac-en-jeu-2026/
-- https://musees.aurillac.fr/evenements/mois/2026-12/
-- https://musees.aurillac.fr/
-- https://musees.aurillac.fr/visite/
-- https://www.aurillac.fr/musee-a-loeil/
-- https://www.hoteldescarmes.fr/
-- https://www.hoteldescarmes.fr/chambres-sejour-hotel-aurillac-auvergne?RoomId=592
+Dans les collections archéologiques, les outils de pierre, les objets antiques et les vestiges médiévaux permettent de remonter le temps. Certains proviennent de l'ancienne abbaye Saint-Géraud. Le musée présente aussi des peintures, sculptures et collections de sciences naturelles. La [présentation des collections par l'office de tourisme](https://www.paysaurillactourisme.com/offres/musee-dart-et-darcheologie-aurillac-fr-5076251/) aide à repérer ce qui intéressera le plus les enfants avant la visite.
 
-## Affiliation
+## Noël 2026: trois animations selon l'âge et l'envie
 
-La prestation principale est une visite municipale et des ateliers: **aucune offre de billetterie partenaire identifiée**. Conserver naturellement l'offre hébergement Booking.com existante pour une famille en week-end, sans ajouter de lien de réservation officiel concurrent ni garantir en temps réel les conditions commerciales. La fiche partenaire exacte est identifiée malgré l'accès direct refusé; adresse et piscine recoupées avec le site hôtelier, chambre triple et conditions de parking sur le site de l'hôtel.
+Les rendez-vous suivants ont été annoncés par les musées d'Aurillac pour **décembre 2026**. Ils sont ponctuels et ne remplacent pas la visite libre habituelle.
 
-## Continuations internes
+- **Mardi 22 décembre, de 10 h 30 à 12 h:** [« L'art est partout »](https://musees.aurillac.fr/evenement/lart-est-partout-art-contemporain/), une visite-atelier de l'exposition « Unique en son genre » avec lectures et manipulations artistiques, **dès 3 ans, avec un parent**. **5 € par enfant**, accompagnateur gratuit dans la limite d'un adulte par enfant. **Réservation obligatoire:** le musée demande de réserver uniquement la place de l'enfant.
+- **Mercredi 23 décembre, de 14 h 30 à 16 h 30:** [« P'tites bêtes fantastiques »](https://musees.aurillac.fr/evenement/ptites-betes-fantastiques/), un atelier créatif destiné aux **7-11 ans** pour inventer des créatures à partir d'éléments naturels. **5 € par enfant, sur réservation**.
+- **Mardi 29 décembre, de 14 h 30 à 17 h 30:** [« Aurillac en jeu »](https://musees.aurillac.fr/evenement/festival-aurillac-en-jeu-2026/), des jeux de société à découvrir dans l'exposition « Pentes », **aux Écuries dans le jardin des Carmes**. **Tout public, gratuit, sans réservation**.
 
-- Préserver le lien vers la [Destination Cantal](https://www.fam-space.fr/destinations/auvergne-rhone-alpes/cantal/) pour prolonger le séjour; ne pas développer un guide général d'Aurillac dans cet article.
-- Présenter les rendez-vous comme **dates 2026**, sans étirer la page en agenda exhaustif; garder la priorité sur la visite du musée en famille après Noël.
-- Ne pas forcer de nouvelle URL, de nouvelle image ou d'`updatedAt` sans correction éditoriale réelle.
+Un enfant de 4 ans pourra donc participer au rendez-vous du 22 décembre accompagné de son parent, mais pas à l'atelier des 7-11 ans du lendemain. Pour une sortie sans réservation, privilégiez l'animation du 29 décembre ou la visite libre aux horaires d'ouverture. Vérifiez les places restantes pour les ateliers auprès du musée.
+
+Les musées organisent d'autres visites racontées et ateliers au fil de l'année. Consultez leur [agenda officiel](https://musees.aurillac.fr/evenements/) si vous venez à une autre date.
+
+## Les Écuries: une exposition gratuite distincte du musée
+
+Dans le jardin des Carmes, les **Écuries** accueillent des expositions temporaires dont **l'entrée est libre**. Elles ouvrent habituellement **du mardi au samedi, de 14 h à 18 h**, contrairement au musée qui est fermé le samedi. Les lieux sont proches, mais possèdent leurs propres horaires.
+
+L'exposition présentée lors de votre passage et les animations éventuelles sont indiquées sur le [site des musées d'Aurillac](https://musees.aurillac.fr/). Si vous venez spécialement pour une activité, vérifiez toujours si son rendez-vous se déroule au musée ou aux Écuries.
+
+## Prix du musée: gratuit pour les moins de 26 ans
+
+Depuis le **1er septembre 2026**, la [Ville d'Aurillac a étendu la gratuité aux moins de 26 ans](https://www.aurillac.fr/musee-a-loeil/), sans condition de résidence. Les habitants d'Aurillac bénéficient également de l'entrée gratuite, sur justificatif. L'accès aux collections est **gratuit pour tous le premier dimanche de chaque mois**.
+
+Le tarif plein adulte est de **5 €** et le tarif réduit affiché de **3,50 €** selon les justificatifs. Pour deux parents au plein tarif et leurs enfants de moins de 26 ans, la visite libre coûte donc **10 € au total**. Attention: la gratuité de la visite ne rend pas les ateliers payants gratuits. Certaines pages pratiques conservent encore l'ancien seuil de 18 ans; l'annonce municipale de septembre 2026 et l'accueil du musée indiquent bien 26 ans.
+
+## Adresse, horaires et accessibilité
+
+Le musée d'art et d'archéologie se trouve au **centre culturel Pierre-Mendès-France, 37 rue des Carmes, 15000 Aurillac**; l'accès se fait par le jardin des Carmes. Les bus urbains desservent l'arrêt **Carmes**.
+
+Les deux pages officielles ne concordent pas sur l'heure d'ouverture: l'[accueil des musées](https://musees.aurillac.fr/) annonce **du dimanche au vendredi de 14 h à 18 h**, alors que la [fiche pratique](https://musees.aurillac.fr/visite/) commence à **11 h**. Le musée est **fermé le samedi**. Le **premier dimanche du mois**, les deux sources indiquent **10 h-12 h et 14 h-18 h**. Si vous envisagez une visite le matin, confirmez l'ouverture auprès de l'accueil.
+
+La fiche pratique indique également une **fermeture les 25 décembre, 1er janvier, 1er mai et 1er novembre**, ainsi qu'une **fermeture anticipée à 17 h les 24 et 31 décembre**. Un atelier programmé le matin peut avoir son propre horaire, distinct de celui des collections.
+
+Le musée dispose d'un ascenseur et bénéficie de la marque Tourisme et Handicap. Une place de stationnement adaptée est indiquée rue des Carmes, à environ **150 mètres**; une dépose plus proche peut être organisée en appelant à l'avance. Pour confirmer l'accès avec une poussette, un fauteuil ou des besoins particuliers, téléphonez au **04 71 45 46 10**.
+
+## Passer une nuit près du musée
+
+Pour un week-end dans le Cantal, l'[Urban Style Hotel des Carmes sur Booking.com](https://www.booking.com/hotel/fr/hoteldelchercitotel.fr.html) se trouve au **20 rue des Carmes**, dans la même rue que le musée. Il possède une **piscine intérieure chauffée**; le [descriptif des chambres de l'établissement](https://www.hoteldescarmes.fr/chambres-sejour-hotel-aurillac-auvergne?RoomId=592) confirme notamment une chambre triple de **25 m²**, avec **un lit double de 160 cm et un lit simple de 90 cm**, ainsi qu'un **parking privé sur réservation, payant**.
+
+La fiche Booking.com retrouvée par recherche indique aussi des chambres familiales et des lits bébé sur demande. Le nombre de couchages autorisés varie selon la chambre; saisissez le nombre et l'âge de tous les enfants pour voir les options adaptées. La fiche indexée mentionne un **lit bébé gratuit sous réserve de disponibilité**, un **lit d'appoint à 10 € par nuit** et un **petit-déjeuner à 5 € pour les moins de 13 ans**: ces conditions sont à **confirmer lors de la réservation**, tout comme l'accès à la piscine, le prix total, le parking et les conditions d'annulation. Aucun tarif de séjour à des dates précises n'a été vérifié en temps réel.
+
+Pour prolonger la visite par d'autres découvertes, retrouvez nos [idées de sorties dans le Cantal en famille](https://www.fam-space.fr/destinations/auvergne-rhone-alpes/cantal/).
 
 ## Article source exact à préserver et améliorer
 
