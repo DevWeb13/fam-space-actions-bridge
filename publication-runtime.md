@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,114 +14,90 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Département: Vienne
 - Région: Nouvelle-Aquitaine
 
-### Articles publiés récemment
-
-- 2026-12-01: Futuroscope en famille: choisir les attractions selon la taille et les envies
-- 2026-11-29: Domaine de Dienné en famille: quel hébergement insolite choisir?
-- 2026-11-17: Chauvigny en famille: cité médiévale et deux chasses aux trésors
-- 2026-11-04: Abbaye de Saint-Savin en famille: tarifs, gratuités et visite avec les enfants
-- 2026-10-24: Espace Mendès France à Poitiers en famille: que faire selon l’âge ?
-- 2026-10-02: Entre Terre et Miel à Marnay: découvrir le miel en famille
-- 2026-09-18: Rénover son logement à Grand Poitiers: par où commencer avant de signer les devis
-- 2026-09-09: Bus gratuit à Poitiers pour les moins de 12 ans: quelle carte faut-il prévoir ?
-- 2026-09-03: Vallée des Singes à Romagne: combien de temps prévoir pour la visite?
-- 2026-08-25: Futuroween 2026 au Futuroscope: billet, programme et conseils avec des enfants
-- 2026-08-25: Les Expressifs 2026 à Poitiers: trois jours de spectacles gratuits
-- 2026-08-17: 3 jours à Poitiers et au Futuroscope en famille: itinéraire jour par jour
-- 2026-07-30: Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026
-
-Ne reproduis pas les mêmes sujets.
-
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour une affectation locale, choisis un sujet concernant tout le département ou une commune ou un lieu de ce département.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Cherche plusieurs sujets avant de choisir. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Penser aussi au potentiel d'affiliation
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-À qualité éditoriale comparable, privilégie clairement le sujet qui possède une piste d'affiliation naturelle et vérifiée. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Si un excellent sujet n'a réellement aucune offre partenaire pertinente après vérification, il peut rester publiable. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+**Gamers Assembly 2027 à Poitiers en famille : que voir et comment préparer sa visite avec des enfants ou des adolescents ?**
+
+Festival de jeux vidéo et d’e-sport organisé par l’association FuturoLAN au Parc des Expositions de Poitiers (Vienne), **du 27 au 29 mars 2027**. Au-delà des compétitions entre joueurs, il ouvre un espace de découverte au grand public : l’article aidera les familles à comprendre ce qui se visite, ce qui suppose une inscription et comment organiser la sortie selon l’âge et les centres d’intérêt.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+Savoir si l’événement convient à une famille qui ne participe à aucun tournoi, distinguer les billets visiteurs des inscriptions de compétiteurs, repérer les temps forts adaptés aux enfants et aux adolescents, comprendre les démarches pour les mineurs, les modalités d’accès au Parc Expo et la possibilité d’un week-end sur place. Vérifier, avant tout achat, les horaires par journée, le programme et la billetterie **2027**.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+- **Dates et lieu confirmés :** 27-29 mars 2027, Parc des Expositions de Poitiers. La page événement de Grand Poitiers annonce 10 h-20 h et un tarif de 15 €, mais **la billetterie de l’organisateur n’est pas encore ouverte** : ne pas traiter ce tarif ni les horaires comme des conditions définitives applicables à toutes les journées ou catégories.
+- **Deux expériences à ne pas confondre :** assister aux matchs et aux animations en visiteur n’est pas la même chose que s’inscrire à un tournoi (places, conditions et programme distincts). Expliquer simplement ce qu’est une LAN-party et pourquoi une famille peut apprécier le festival sans pratiquer l’e-sport.
+- **Pour quel public :** s’appuyer sur les animations décrites par l’office de tourisme (rétrogaming, jeux indépendants, simulateurs, cosplay, ateliers et scène), sans promettre que chacune reviendra à l’identique en 2027. Le détail des jeux, des compétitions et des horaires de passage reste à annoncer.
+- **Mineurs :** la FAQ officielle 2027 prévoit une **autorisation parentale à imprimer et à apporter avec le billet** ; vérifier le formulaire exact et les éventuelles distinctions entre visiteur mineur et joueur inscrit lorsque les modalités 2027 seront détaillées. Ne pas inventer d’âge minimal ni de gratuité.
+- **Sortie concrète :** expliquer l’adresse, les accès, l'intérêt de consulter le programme pour choisir le jour, les pauses possibles avec les plus jeunes et l’intérêt éventuel d'une nuit sur place pour les familles venant de loin. Faire vérifier stationnement, transports, restauration et accessibilité sur les supports à jour, pas à partir d'une édition passée.
+- **Différenciation :** un guide de décision pour parents et adolescents, pas la simple répétition d’un agenda annonçant dates et prix ; ne pas recycler les sujets Futuroscope déjà publiés. Le festival Geek Life annoncé pour septembre 2027 traite davantage de pop culture/manga et n’est pas la même manifestation.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+- **Billets :** recherches ciblées dans les offres visibles de **GetYourGuide** et **Tiqets** pour la Gamers Assembly : aucune fiche de billetterie partenaire 2027 identifiable. Billetterie propre à l’organisateur annoncée prochainement : https://ga2027.gamers-assembly.net/ . Ne pas inventer de lien affilié pour l'entrée ni substituer une visite touristique sans rapport.
+- **Hébergement proche, Booking.com — Green Hôtels Poitiers**, 3 rue des Frères Lumières, quartier Beaulieu, 86000 Poitiers : **https://www.booking.com/hotel/fr/beaulieu.fr.html** . La fiche Booking a été retrouvée par recherche web exacte malgré le contrôle antirobot lors de l'ouverture directe ; l'identité, l'adresse, la situation à environ 1,5 km du Parc Expo et les catégories familiales 4 personnes ont été corroborées avec https://greenhotels.fr/poitiers/ et l'office de tourisme. **La fiche Booking affiche aussi des chambres de six**, mais le site actuel de l’hôtel détaille surtout une chambre familiale de quatre : ne pas garantir la configuration de six sans contrôle au moment de réserver. Parking annoncé gratuit par l'établissement. Les prix, disponibilités et annulations **des 27-29 mars 2027 ne sont pas vérifiés**.
+- **Alternative pour l’autonomie et la gare, Booking.com — Aparthotel Adagio Access Poitiers**, 23 boulevard du Grand Cerf, 86000 Poitiers : **https://www.booking.com/hotel/fr/adagio-access-poitiers.fr.html** . Fiche exacte repérée par recherche web ; adresse, appartements/studios jusqu’à quatre personnes, coin cuisine et proximité de la gare (environ 600 m) corroborés par https://www.adagio-city.com/fr/hotel-8401-aparthotel-adagio-access-poitiers/index.shtml . Ce n'est pas l'hôtel le plus proche du Parc Expo : vérifier le trajet local. Parking payant annoncé par l'établissement et à réserver au préalable. Pas de prix ni de disponibilité vérifiés pour les dates du festival.
+- Il s'agit de **fiches Booking.com correspondant à des offres réelles**, et non de liens de suivi d’affiliation déjà testés. Préserver la priorité à l'offre partenaire au moment de la rédaction. Ne pas intégrer les sites officiels des hôtels comme liens de réservation concurrents : ils servent à recouper les faits.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
+- Gamers Assembly 2027, dates, lieu, billetterie à venir et autorisation parentale : https://ga2027.gamers-assembly.net/
+- Grand Poitiers, agenda 2027, description de l’événement et informations pratiques affichées : https://www.grandpoitiers.fr/information-transversale/agenda/gamers-assembly-festival-edition-65261
+- Office de tourisme de Grand Poitiers, histoire, fonctionnement de la LAN et types d’animations (description générale, non programme 2027) : https://www.visitpoitiers.fr/temps-fort/gamers-assembly/
+- Organisateur, archives des exposants 2026 (uniquement comme exemples, jamais à présenter comme programme 2027) : https://ga2026.gamers-assembly.net/exhibitors
+- Green Hôtels Poitiers, chambres et prestations : https://greenhotels.fr/poitiers/
+- Adagio Access Poitiers, appartements, couchages et services : https://www.adagio-city.com/fr/hotel-8401-aparthotel-adagio-access-poitiers/index.shtml
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département assigné"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -134,30 +110,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
