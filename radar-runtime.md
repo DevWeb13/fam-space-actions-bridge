@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Îles de loisirs d’Île-de-France: comment choisir une sortie adaptée aux enfants"
-subtitle: "Baignade gratuite ou payante, jeux d’eau, activités sportives et accès: les repères 2026 pour comparer avant de partir"
-summary: Comparez Bois-le-Roi, Jablines-Annet, Vaires-Torcy et Buthiers selon l’âge des enfants, le budget, la baignade et les activités payantes.
+subtitle: "Promenades gratuites, activités toute l'année et baignades estivales: quatre bases à comparer"
+summary: "Bois-le-Roi, Jablines-Annet, Vaires-Torcy ou Buthiers: choisissez selon la saison, l'âge des enfants, les activités ouvertes et votre budget."
 slug: choisir-ile-loisirs-ile-de-france-famille
 status: published
 publishedAt: 2026-07-19T13:18:00+02:00
@@ -92,27 +95,23 @@ topic:
     - sortie famille Île-de-France été 2026
     - jeux d’eau enfants Île-de-France
 sources:
-  - title: Les 11 îles de loisirs de la Région Île-de-France
+  - title: Région Île-de-France - Les îles de loisirs
     url: https://www.iledefrance.fr/franciliens-vivre-en-ile-de-france/sport-et-loisirs/les-11-iles-de-loisirs-de-la-region-ile-de-france
-    accessedAt: 2026-09-10
-  - title: Île de loisirs de Bois-le-Roi
+  - title: UCPA Bois-le-Roi
     url: https://www.bois-le-roi.iledeloisirs.fr/
-    accessedAt: 2026-09-10
-  - title: Tarifs d'entrée de Jablines-Annet
+  - title: Jablines-Annet - Tarifs
     url: https://jablines-annet.iledeloisirs.fr/tarifs-entrees-particuliers.html
-    accessedAt: 2026-09-10
-  - title: Espace baignade de Vaires-Torcy
+  - title: Vaires-Torcy - Domaine et activités
+    url: https://vaires-torcy.iledeloisirs.fr/
+  - title: Vaires-Torcy - Baignade
     url: https://vaires-torcy.iledeloisirs.fr/project/acces-espace-baignade/
-    accessedAt: 2026-09-10
-  - title: Piscine et jeux d'eau de Buthiers
-    url: https://www.buthiers.iledeloisirs.fr/activites/piscine-et-jeux-deau/
-    accessedAt: 2026-09-10
-  - title: "Baignades et activités nautiques: attention aux noyades"
+  - title: Buthiers - Activités et ouvertures
+    url: https://www.buthiers.iledeloisirs.fr/nos-activites/
+  - title: Ministère de la Santé - Prévention des noyades
     url: https://sante.gouv.fr/prevention-en-sante/risques-de-la-vie-courante/baignades
-    accessedAt: 2026-09-10
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(07)/choisir-ile-loisirs-ile-de-france-famille/index.md
   targetSha: 5a259299c83f183d4f490daf539786dbdb2d5912
@@ -139,49 +138,85 @@ radar:
       - base de loisir idf
       - base de loisir torcy tarif
       - base de loisirs idf
+reviewAt: 2027-04-01
 ---
 
-## Mission retenue
+Les îles de loisirs franciliennes ne se résument pas aux plages d'été. Pour une promenade avec des enfants, une activité sportive ou une sortie pendant les vacances d'hiver, plusieurs domaines restent accessibles. En revanche, les baignades aménagées et certaines attractions ferment hors saison.
 
-Transformer le comparatif existant des îles de loisirs d'Île-de-France en guide réellement utilisable **en toutes saisons**, sans le vider de ses détails d'été: distinguer activités gratuites accessibles toute l'année, activités réservables hors été et plages/piscines saisonnières sur les quatre sites déjà couverts.
+Voici quatre sites de Seine-et-Marne à comparer. Les conditions estivales de 2026 sont données comme repères historiques: les dates et tarifs de baignade 2027 restent à confirmer.
 
-## Pourquoi cette mission
+## Bois-le-Roi: une journée économique en plein air
 
-Sur le snapshot GSC consolidé au 11 décembre, 29 impressions du 6 au 8 décembre contre 6 du 9 au 11 décembre, signal « uncertain »: aucune perte de classement démontrée. La justification indépendante est éditoriale: en décembre, l'article oriente encore le lecteur principalement vers les horaires de baignade **2026 terminés**, omet des activités effectivement accessibles hors saison et ne distingue pas assez les tarifs de l'année passée des conditions d'ouverture du jour. Une famille peut choisir un site pour une piscine fermée et manquer une sortie praticable en hiver.
+À [Bois-le-Roi](https://www.bois-le-roi.iledeloisirs.fr/), l'accès au domaine et le stationnement sont gratuits. Les aires de jeux, les espaces de pique-nique et les équipements en libre accès permettent une sortie sans frais d'entrée. Le domaine borde la Seine et la forêt de Fontainebleau.
 
-## Décision du lecteur
+Hors été, renseignez-vous sur les créneaux de tennis, de golf et d'équitation. Le site annonce actuellement la fermeture de la baignade et affiche également des horaires d'accrobranche et de location de matériel de mini-golf ou disc golf; confirmez leur fonctionnement le jour choisi.
 
-Savoir quel site choisir maintenant pour une promenade, des jeux extérieurs ou une activité intérieure/encadrée, et lequel réserver à la saison de baignade, en comparant coût d'entrée, parking, réservations, âges et conditions de fonctionnement. Les tarifs et calendriers 2027 non établis restent explicitement à confirmer.
+En été, la baignade aménagée et surveillée est gratuite. Les activités supplémentaires étaient proposées en 2026 aux tarifs suivants:
 
-## Faits à traiter
+- Canoë, kayak, paddle ou barque: 10 € les 30 minutes.
+- Mini-accrobranche de 4 à 8 ans: 8 €.
+- Grand parcours à partir de 9 ans: 14 €.
 
-- **Bois-le-Roi:** accès au parc, parking, aires de jeux, pique-nique et terrains sportifs libres toute l'année selon l'UCPA. Le site publie des plages horaires d'accueil automne/hiver et ouvre le domaine en hiver; la baignade **gratuite surveillée est uniquement estivale**. Golf, équitation et tennis peuvent fonctionner hors saison selon leurs propres horaires/réservations. Conserver de l'article: activités d'été et tarifs 2026 (canoë 10 €/30 min, mini-accrobranche 8 €, grand 14 €) seulement comme références datées et sans les présenter comme offres disponibles en décembre.
-- **Jablines-Annet:** domaine ouvert toute l'année, plage surveillée et droits d'accès saisonniers distincts. Préserver les tarifs d'été 2026: 8 € à partir de 12 ans, 5 € de 3 à 11 ans, gratuit avant 3 ans, soit 26 € pour deux adultes et deux enfants de 6 et 10 ans; saison de baignade terminée le 13 septembre 2026. **Ne pas présumer que l'entrée ou toutes les activités sont gratuites hors saison**: les mentions tarifaires publiées nécessitent une confirmation spécifique des conditions hivernales et des créneaux. Attention: le site Jablines est parfois en maintenance, ne pas déduire une fermeture du domaine de l'indisponibilité du site web.
-- **Vaires-Torcy:** domaine accueillant des visiteurs toute l'année, espaces de promenade et activités équestres/golf/raquettes selon calendrier propre, **plage de Torcy et Aquapark séparés et saisonniers**. Conserver les conditions d'été (6,35 € plein tarif, 4,25 € réduit, Aquapark 12 €, mineurs accompagnés, sortie définitive de la plage) comme renseignements datés 2026, jamais comme promesse de baignade actuelle. Les installations de Vaires et de Torcy sont des secteurs distincts: préciser l'entrée et le trajet réels selon activité.
-- **Buthiers:** la piscine et les jeux d'eau sont fermés hors saison; ses pages actuelles recensent randonnée libre gratuite, **course d'orientation (carte 4 €)**, disc golf (dès 4 €), escalade couverte **ouverte toute l'année (dès 7,50 €)**, surf en salle/fun wall sous créneaux et astronomie. Les soirées astronomie sont annoncées **dès 8 ans**, sur réservation, 21 h–23 h, **18 € en 2026 / 19 € en 2027** et calendrier spécifique. Certaines activités d'extérieur (accrobranche, mini-golf) n'ouvrent de nouveau qu'au printemps 2027; vérifier les dates exactes et ne pas inventer l'ouverture de la piscine en 2027. Préserver les renseignements d'été 2026 dans une formulation historique clairement datée.
-- **Choix et budget:** comparer concrètement une promenade gratuite avec pique-nique et une activité réservée payante, pour une famille de 4. Séparer droit d'entrée, stationnement, activité et éventuel trajet. Mettre la saison en avant, puis seulement les 4 cas existants. Éviter les répétitions en conclusion et dans la checklist; préserver les consignes essentielles de surveillance des enfants près de l'eau, de poussette, d'accessibilité et de météo.
-- **Hébergement secondaire utile:** site officiel UCPA Bois-le-Roi annonce 15 roulottes familiales réservables via Booking. Fiche précise retrouvée par recherche web: [Roulottes de Bois le roi](https://www.booking.com/hotel/fr/roulottes-de-bois-le-roi.fr.html), rue de Tournézy. Elle présente kitchenette, salle de bains, parking gratuit, lit double et lits superposés, mais **vérifier le nombre de personnes et les catégories pour les enfants**. Caution de 150 € et surcoût possible de 15 € pour arrivée tardive à signaler si l'offre est proposée; pas de tarif ni d'annulation affirmés pour des dates non consultées. Pour le lecteur faisant une simple journée, la nuitée n'est pas obligatoire.
+Deux enfants de 4 à 8 ans faisant chacun le mini-parcours représentaient ainsi 16 € d'activités, hors repas. Les feux et barbecues sont interdits: prévoyez un pique-nique froid.
 
-## Sources de départ
+## Jablines-Annet: une grande plage, avec entrée payante en saison
 
-- Île de loisirs de Bois-le-Roi (UCPA), activités, accès et roulottes: https://www.bois-le-roi.iledeloisirs.fr/
-- Bois-le-Roi, activités multisports libres toute l'année: https://www.bois-le-roi.iledeloisirs.fr/multisports
-- Jablines-Annet, tarifs et horaires (vérification saisonnière): https://jablines-annet.iledeloisirs.fr/tarifs-entrees-particuliers.html
-- Vaires-Torcy, ouverture du domaine et saison de la plage: https://vaires-torcy.iledeloisirs.fr/
-- Vaires-Torcy, espace baignade: https://vaires-torcy.iledeloisirs.fr/project/acces-espace-baignade/
-- Buthiers, statut de chaque activité, tarifs actualisés: https://www.buthiers.iledeloisirs.fr/nos-activites/
-- Buthiers, soirées astronomie et conditions: https://www.buthiers.iledeloisirs.fr/activites/astronomie/
-- Booking.com, fiche de l'hébergement exact: https://www.booking.com/hotel/fr/roulottes-de-bois-le-roi.fr.html
-- Ministère chargé de la Santé, surveillance baignade: https://sante.gouv.fr/prevention-en-sante/risques-de-la-vie-courante/baignades
+Le domaine de Jablines-Annet accueille les visiteurs toute l'année. Pour une promenade hors saison, vérifiez les conditions d'accès et les horaires avant de partir: ne supposez pas que tous les équipements sont ouverts ou gratuits.
 
-## Affiliation
+En 2026, la baignade surveillée était programmée les 23 et 24 mai, du 30 mai au 31 août, puis les 5, 6, 12 et 13 septembre. Pendant les périodes payantes, les [tarifs particuliers](https://jablines-annet.iledeloisirs.fr/tarifs-entrees-particuliers.html) étaient de 8 € dès 12 ans, 5 € de 3 à 11 ans et gratuits avant 3 ans.
 
-Une offre d'hébergement directement pertinente et vérifiable sur Booking.com existe sur **Bois-le-Roi**: les roulottes proposées par l'UCPA. Un renvoi discret dans le cas d'un week-end suffit; ne pas insérer de lien officiel de réservation concurrent. Aucune offre de billetterie partenaire précise établie pour les activités citées: conserver les liens officiels qui servent à vérifier les horaires, tarifs et restrictions.
+Deux adultes et deux enfants de 6 et 10 ans payaient donc **26 € d'entrée**, avant restauration ou activité supplémentaire. Les entrées piétons et véhicules étaient annoncées de 10 h à 18 h pendant les périodes payantes. La baignade est réservée aux zones aménagées pendant la surveillance.
 
-## Continuations internes
+Le calendrier hivernal détaillé et les tarifs de la prochaine saison doivent être confirmés auprès du domaine.
 
-- Préserver cet article comme comparatif des quatre sites: ne pas créer un doublon « îles de loisirs en hiver » et ne pas étendre sans nécessité aux 11 îles.
-- Pour d'autres sorties en Île-de-France, mailler seulement une page Fam Space existante réellement vérifiée et complémentaire, sans redévelopper les activités déjà décrites.
+## Vaires-Torcy: choisir le bon secteur avant de partir
+
+Le [domaine de Vaires-Torcy](https://vaires-torcy.iledeloisirs.fr/) accueille les familles toute l'année. Il offre des espaces de promenade et de pique-nique, mais aussi des activités sportives selon leurs calendriers propres.
+
+Attention aux deux secteurs: le stade nautique olympique se situe route de Torcy à Vaires-sur-Marne; la plage, le golf et le centre équestre se trouvent du côté de Torcy, route de Lagny. Vérifiez le point d'accès correspondant à votre activité, notamment en transports en commun.
+
+L'accès général au domaine ne doit pas être confondu avec celui de la [baignade de Torcy](https://vaires-torcy.iledeloisirs.fr/project/acces-espace-baignade/), payante et saisonnière. En 2026, les tarifs affichés étaient de 6,35 € en plein tarif, 4,25 € en tarif réduit et 12 € pour l'Aquapark.
+
+La plage était annoncée du 3 juin au 31 août, les mercredis et week-ends en juin, puis quotidiennement en juillet et août. Les horaires estivaux étaient de 11 h à 18 h en semaine et de 10 h à 19 h le week-end, avec évacuation 30 minutes avant la fermeture.
+
+Les conditions publiées pour cette saison indiquaient un accès à partir de 3 ans, une sortie définitive de l'espace baignade et un accompagnement obligatoire des mineurs. Le site précise également **deux mineurs maximum par adulte**. Vérifiez ces règles et les conditions propres à l'Aquapark avant votre prochaine visite estivale.
+
+## Buthiers: des activités même lorsque la piscine est fermée
+
+À [Buthiers](https://www.buthiers.iledeloisirs.fr/nos-activites/), les familles peuvent choisir entre forêt, jeux sportifs et installations couvertes. En décembre 2026, le domaine affiche notamment:
+
+- Randonnée en libre accès, gratuite.
+- Course d'orientation: 4 € la carte.
+- Disc golf: à partir de 4 €.
+- Escalade accessible toute l'année: à partir de 7,50 €.
+- Surf en salle: à partir de 17,50 €, sur créneaux.
+- Fun wall: 12 € l'heure, sur créneaux.
+
+Avant de réserver une activité sportive, contrôlez les âges, tailles, équipements et conditions d'accompagnement propres à la séance. Les tarifs de départ ne correspondent pas nécessairement à toutes les catégories de participants.
+
+L'accrobranche, annoncé entre 12 et 26 €, doit rouvrir en mars ou avril 2027; le mini-golf et le parcours pieds nus sont annoncés pour avril 2027.
+
+La piscine, les toboggans et les jeux d'eau sont fermés actuellement. En 2026, la piscine était ouverte jusqu'au 30 août, de 10 h 30 à 19 h, avec évacuation du bassin entre 18 h 30 et 18 h 45 selon l'affluence. Les tarifs de cette saison allaient de 4,60 à 10,50 €. Le catalogue affiche désormais une fourchette de 4,70 à 10,90 €, sans calendrier de réouverture confirmé: vérifiez le tarif applicable à votre date.
+
+## Prolonger la sortie à Bois-le-Roi
+
+Pour un week-end près de Fontainebleau, les [Roulottes de Bois le roi](https://www.booking.com/hotel/fr/roulottes-de-bois-le-roi.fr.html), rue de Tournézy, proposent des logements de 20 m² avec deux chambres, kitchenette, douche et stationnement gratuit.
+
+La fiche présente un lit double et des lits superposés, mais la capacité proposée dépend de la composition du groupe: renseignez précisément le nombre et l'âge des enfants. Les lits bébé sont soumis à disponibilité et aucun lit d'appoint n'est annoncé. Les animaux ne sont pas admis.
+
+La fiche indique une caution remboursable de 150 € et un supplément de 15 € pour certaines arrivées tardives, soumises à confirmation. Vérifiez le prix total, les couchages autorisés et les conditions d'annulation pour vos dates.
+
+## Préparer le budget et vérifier les ouvertures
+
+Pour comparer les quatre sites, additionnez le droit d'entrée, le parking, une activité prioritaire par enfant, le trajet et le repas. Une promenade à Bois-le-Roi peut rester gratuite hors transport et repas; à Buthiers, une course d'orientation avec une carte partagée représente 4 € si le parcours convient à toute la famille.
+
+Avant le départ, vérifiez les horaires du jour, les réservations, les restrictions d'âge et de taille, les règles de pique-nique et le dernier transport de retour. Avec une poussette, contrôlez les distances entre l'arrêt, le parking, les sanitaires et l'activité. Adaptez les vêtements et emportez de l'eau.
+
+## Près de l'eau, même hors saison
+
+Respectez les fermetures et ne vous baignez que dans les zones autorisées et surveillées. La météo, la qualité de l'eau ou un incident peuvent entraîner une fermeture temporaire.
+
+Le [ministère chargé de la Santé](https://sante.gouv.fr/prevention-en-sante/risques-de-la-vie-courante/baignades) recommande une surveillance active et permanente des jeunes enfants, y compris au bord de l'eau. Baignez-vous avec eux et désignez clairement l'adulte responsable de chaque enfant. Les brassards et bouées ne remplacent pas cette surveillance.
 
 ## Article source exact à préserver et améliorer
 
