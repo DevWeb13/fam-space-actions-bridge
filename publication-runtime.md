@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,85 +14,173 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Aveyron
 - Région: Occitanie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-**Lieux d'accueil enfants-parents en Aveyron: où rencontrer d'autres familles avec un tout-petit?** Guide départemental des LAEP, espaces de jeu libre et d'échange avec des accueillants, où l'adulte reste avec son enfant. Angle: choisir un lieu proche, comprendre les différences d'âge et préparer une première visite.
-
-## Besoin du lecteur
-Comprendre ce qui se passe lors d'une séance, savoir si un grand-parent ou un futur parent peut venir, distinguer ce dispositif d'une crèche ou d'un relais petite enfance, trouver une adresse adaptée à l'âge de son enfant et vérifier les créneaux, notamment pendant les vacances scolaires.
-
-## Valeur éditoriale
-- Expliquer la libre fréquentation, la confidentialité, l'absence de garde et la gratuité habituelle (participation symbolique possible selon le lieu).
-- La CAF présente un cadre général de moins de six ans, mais plusieurs structures locales accueillent principalement les moins de quatre ans. Familles Rurales annonce 0-4 ans, jusqu'à six ans en cas de fratrie. Ne pas généraliser cette exception.
-- Structurer les adresses par bassin de vie: Rodez, Millau, Villefranche-de-Rouergue, Bozouls, Espalion, Decazeville, Onet-le-Château; vérifier aussi les permanences itinérantes auprès de Familles Rurales.
-- La Cour Verte à Rodez annonce lundi et jeudi matin, avec fermeture partielle pendant les vacances. La Passerelle présente des horaires contradictoires entre deux fiches du réseau: vérifier auprès du gestionnaire avant de publier des créneaux précis.
-- Comparer brièvement LAEP et RPE: le premier accueille l'enfant accompagné pour jouer et échanger, le second renseigne notamment sur les modes de garde. Privilégier les contacts directs et les pages actualisées, sans promettre une couverture exhaustive ni des ouvertures pendant les fêtes.
-
-## Affiliation
-Aucune offre pertinente identifiée. La recherche ciblée sur GetYourGuide, Tiqets et Klook n'a pas fait ressortir de prestation équivalente aux LAEP. Il s'agit d'un service local de soutien à la parentalité, généralement gratuit, et non d'une attraction touristique ou d'un séjour. Aucun hébergement, transport touristique ou billet sans rapport ne doit être ajouté.
-
-## Sources de départ
-- CAF Aveyron, cadre des LAEP: https://www.caf.fr/allocataires/caf-de-l-aveyron/offre-de-service/vie-personnelle/les-laep-lieux-d-accueil-enfants-parents
-- Réseau Parents Aveyron, fonctionnement et annuaire: https://www.reseau-parents-aveyron.fr/vie-du-reseau/les-differents-dispositifs/lien-daccueil-enfant-parent/
-- Brochure départementale, adresses et contacts à recouper: https://www.reseau-parents-aveyron.fr/wp-content/uploads/2025/06/Flyer_Laep_CafAveyron_MaJ-2025-VF.pdf
-- Familles Rurales Aveyron, conditions locales: https://aveyron.famillesrurales.org/259/lieux-daccueils-enfants-parents
-- La Cour Verte: https://www.reseau-parents-aveyron.fr/actions/laep-la-cour-verte/
-- La Passerelle, fiches divergentes à recouper: https://www.reseau-parents-aveyron.fr/actions/lieu-daccueil-enfants-parents/ et https://www.reseau-parents-aveyron.fr/acteurs/la-paserelle/
-- CAF Aveyron, rôle des RPE: https://www.caf.fr/allocataires/caf-de-l-aveyron/offre-de-service/vie-personnelle/les-rpe-relais-petite-enfance
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "parentalite"
+title: "LAEP en Aveyron: où aller avec son bébé ou son jeune enfant?"
+subtitle: "Huit lieux recensés, leurs coordonnées et les précautions à connaître avant une première visite"
+summary: "De Rodez à Millau, trouvez un lieu d'accueil enfants-parents en Aveyron, vérifiez l'âge accepté, les horaires et les fermetures avant de venir."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "LAEP Aveyron"
+  - "lieux accueil enfants parents Aveyron"
+  - "LAEP Rodez Millau"
+  - "LAEP Villefranche-de-Rouergue"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Aveyron"
+  region: "Occitanie"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Caf Aveyron - Les lieux d'accueil enfants-parents"
+    url: "https://www.caf.fr/allocataires/caf-de-l-aveyron/offre-de-service/vie-personnelle/les-laep-lieux-d-accueil-enfants-parents"
+  - title: "Réseau Parents Aveyron - Fonctionnement et annuaire des LAEP"
+    url: "https://www.reseau-parents-aveyron.fr/vie-du-reseau/les-differents-dispositifs/lien-daccueil-enfant-parent/"
+  - title: "La Cour Verte - Fiche locale"
+    url: "https://www.reseau-parents-aveyron.fr/actions/laep-la-cour-verte/"
+  - title: "Familles Rurales Aveyron - Ti Joué et Gran Blabla, suspension du service"
+    url: "https://aveyron.famillesrurales.org/37/laep-ti-joue-gran-blabla"
+  - title: "Réseau Parents Aveyron - La Cazelle à Millau"
+    url: "https://www.reseau-parents-aveyron.fr/acteurs/la-cazelle/"
+  - title: "La Passerelle - Jours d'ouverture publiés par le gestionnaire"
+    url: "https://laep-lapasserelle.org/les-jours-douverture-2/"
+  - title: "Réseau Parents Aveyron - La Passerelle, coordonnées"
+    url: "https://www.reseau-parents-aveyron.fr/acteurs/la-paserelle/"
+  - title: "Centre social de Bozouls - La Papotine"
+    url: "https://centresocial-bozouls.fr/petite-enfance/lieu-daccueil-enfants-parents/"
+  - title: "Réseau Parents Aveyron - La Papotine, contact"
+    url: "https://www.reseau-parents-aveyron.fr/acteurs/le-laep-la-papotine/"
+  - title: "Réseau Parents Aveyron - LudO'Doudou à Espalion"
+    url: "https://www.reseau-parents-aveyron.fr/actions/ludodoudou/"
+  - title: "Réseau Parents Aveyron - Graine de familles à Decazeville"
+    url: "https://www.reseau-parents-aveyron.fr/actions/lieu-daccueil-enfants-parents-laep-graine-de-familles/"
+  - title: "Réseau Parents Aveyron - Maison du Patio à Onet-le-Château"
+    url: "https://www.reseau-parents-aveyron.fr/actualites/un-8eme-laep-ouvre-ce-mois-ci-dans-laveyron-a-onet-le-chateau/"
+  - title: "Maison du Patio - Affiche des accueils du vendredi"
+    url: "https://www.reseau-parents-aveyron.fr/wp-content/uploads/2025/11/LAEP-Onet-le-chateau-vendredis.jpg"
+  - title: "Familles Rurales Aveyron - Âges et modalités d'accueil"
+    url: "https://aveyron.famillesrurales.org/259/lieux-daccueils-enfants-parents"
+  - title: "Caf Aveyron - Les relais petite enfance"
+    url: "https://www.caf.fr/allocataires/caf-de-l-aveyron/offre-de-service/vie-personnelle/les-rpe-relais-petite-enfance"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Un bébé qui découvre d'autres enfants, un parent qui souhaite sortir de chez lui ou simplement échanger avec d'autres adultes: les **lieux d'accueil enfants-parents (LAEP)** offrent un espace de jeux et de rencontres, sans activité imposée. En Aveyron, le réseau départemental recense des accueils à Rodez, Millau, Villefranche-de-Rouergue, Bozouls, Espalion, Decazeville et Onet-le-Château.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+**Ce n'est pas un mode de garde.** L'enfant vient avec son parent, un grand-parent ou un autre adulte qui le connaît, et cet adulte reste présent pendant la séance. Des accueillants formés sont là pour recevoir les familles et faciliter les échanges, pas pour prendre le relais comme à la crèche.
+
+## Peut-on venir librement et jusqu'à quel âge?
+
+La [Caf de l'Aveyron](https://www.caf.fr/allocataires/caf-de-l-aveyron/offre-de-service/vie-personnelle/les-laep-lieux-d-accueil-enfants-parents) décrit un accueil destiné aux enfants de **moins de 6 ans**, généralement gratuit, fondé sur la confidentialité et la participation volontaire. Le [Réseau Parents Aveyron](https://www.reseau-parents-aveyron.fr/vie-du-reseau/les-differents-dispositifs/lien-daccueil-enfant-parent/) précise que l'on peut venir sans inscription, rester le temps souhaité et repartir à son rythme.
+
+**Mais les âges autorisés diffèrent selon les lieux.** Certains s'arrêtent à 3 ou 4 ans; d'autres accueillent jusqu'à 6 ans. Les futurs parents peuvent aussi être reçus dans plusieurs structures. Ce sont donc l'âge de l'enfant et le créneau disponible qui doivent guider le choix, plutôt que la seule proximité.
+
+## Où trouver un accueil dans l'Aveyron?
+
+Le répertoire du Réseau Parents Aveyron compte **huit LAEP**, dont deux à Rodez. Les horaires ci-dessous sont ceux publiés par les gestionnaires ou le réseau: ils peuvent être modifiés, surtout pendant les vacances scolaires.
+
+### À Rodez: La Cour Verte et Ti Joué & Gran Blabla
+
+**La Cour Verte** accueille les enfants jusqu'à 4 ans et les futurs parents au **centre social de Rodez, rue Louis-Dausse**, près de la caserne des pompiers. Les séances sont annoncées **le lundi et le jeudi de 9 h à 12 h**, gratuitement et sans inscription. Le lieu ferme pendant une partie des vacances scolaires. Contact: **05 65 42 10 29**. Voir la [fiche de La Cour Verte](https://www.reseau-parents-aveyron.fr/actions/laep-la-cour-verte/).
+
+**Ti Joué & Gran Blabla**, porté par Familles Rurales, est habituellement situé **12 rue des Sauniers, à Bel-Air**. Attention toutefois: **son accueil est suspendu depuis le 20 novembre 2026**, selon une [annonce explicite de Familles Rurales](https://aveyron.famillesrurales.org/37/laep-ti-joue-gran-blabla). Il ne faut donc pas s'y rendre sans confirmation de reprise. Pour demander si le service a rouvert, notamment dans ses éventuelles antennes itinérantes: **05 65 75 54 00**. Les [règles d'accueil de Familles Rurales](https://aveyron.famillesrurales.org/259/lieux-daccueils-enfants-parents) indiquent normalement 0 à 4 ans, jusqu'à 6 ans en cas de fratrie, mais cette exception ne s'étend pas aux autres LAEP.
+
+### À Millau: La Cazelle
+
+**La Cazelle** reçoit les familles au **Pôle Petite Enfance, 16 rue Mathieu-Prévôt**. Le [Réseau Parents Aveyron](https://www.reseau-parents-aveyron.fr/acteurs/la-cazelle/) annonce des séances **les premier et troisième lundis du mois de 9 h à 11 h 30**, ainsi que **le vendredi de 14 h à 18 h**. Contact: **06 45 95 05 96**. Ce lieu existe depuis 1998 et permet aux enfants de rencontrer d'autres petits sous le regard de leurs proches. Confirmez le créneau avant un déplacement, notamment lors des congés.
+
+### À Villefranche-de-Rouergue: La Passerelle
+
+**La Passerelle**, **place du Présidial, derrière le théâtre**, accueille les enfants **de la naissance jusqu'à leur quatrième anniversaire**, ainsi que les futurs parents. On y vient sans adhésion ni inscription préalable. La participation est libre.
+
+Les fiches du réseau ne s'accordent pas sur les horaires du jeudi. Le [site du gestionnaire](https://laep-lapasserelle.org/les-jours-douverture-2/) annonce **le jeudi de 15 h à 18 h et le samedi de 9 h 30 à 12 h 30**. Ce sont les indications à privilégier, mais elles méritent un appel de confirmation si vous préparez une visite. Contact: **06 95 04 89 44**. La [fiche locale du réseau](https://www.reseau-parents-aveyron.fr/acteurs/la-paserelle/) fournit également les coordonnées du lieu.
+
+### À Bozouls: La Papotine
+
+**La Papotine** se tient à **l'espace Cardamine**. Le [centre social de Bozouls](https://centresocial-bozouls.fr/petite-enfance/lieu-daccueil-enfants-parents/) annonce **le mardi de 9 h 30 à 12 h 30, hors vacances scolaires**, gratuitement et sans inscription. Le [Réseau Parents Aveyron](https://www.reseau-parents-aveyron.fr/acteurs/le-laep-la-papotine/) donne comme adresse **54 rue Henri-Camviel** et le numéro **07 84 58 32 53**. Le lieu a également organisé des accueils nomades à certaines dates de l'été 2026: ne supposez pas que ces rendez-vous ponctuels sont reconduits.
+
+### À Espalion: LudO'Doudou
+
+**LudO'Doudou**, à la **salle d'animation O'Lien, 3 rue Pierre-Frontin**, accueille les **0 à 4 ans** avec leurs parents ou grands-parents. Le [réseau départemental](https://www.reseau-parents-aveyron.fr/actions/ludodoudou/) indique **le lundi et le jeudi de 9 h 30 à 12 h, hors vacances scolaires**. L'accueil est libre et gratuit. Contact: **05 65 48 92 66**.
+
+Ce lieu propose aussi des jeux, des livres ou du matériel de portage à emprunter: **le service de prêt est distinct de l'accueil gratuit** et une cotisation annuelle de 15 € est annoncée pour l'emprunt. Des ateliers ponctuels peuvent également exister, sans être à confondre avec les séances ordinaires du LAEP.
+
+### À Decazeville: Graine de familles
+
+**Graine de familles**, à l'**annexe du centre social Decazeville Communauté, Maison Commune Emploi Formation, zone du Centre**, reçoit les **enfants de 0 à 3 ans** accompagnés d'un adulte. Les séances sont annoncées **le vendredi de 9 h à 12 h pendant les semaines scolaires**. Il n'y a pas d'inscription ni de frais d'entrée. Le lieu dispose notamment d'un espace de jeux et d'un coin change et allaitement. Contact: **05 65 47 96 73**. Voir la [fiche Graine de familles](https://www.reseau-parents-aveyron.fr/actions/lieu-daccueil-enfants-parents-laep-graine-de-familles/).
+
+### À Onet-le-Château: le LAEP de la Maison du Patio
+
+Ouvert en janvier 2026, cet accueil se trouve à la **Maison du Patio, 7 rue des Narcisses**. Il est destiné aux **enfants de 0 à 6 ans avec leurs parents**. L'[affiche diffusée par le Réseau Parents Aveyron](https://www.reseau-parents-aveyron.fr/wp-content/uploads/2025/11/LAEP-Onet-le-chateau-vendredis.jpg) indique **le vendredi de 8 h 45 à 11 h 45 pendant les périodes scolaires**. Le [réseau confirme son ouverture](https://www.reseau-parents-aveyron.fr/actualites/un-8eme-laep-ouvre-ce-mois-ci-dans-laveyron-a-onet-le-chateau/). Pour un premier déplacement, demandez à la Maison du Patio si la séance du vendredi est maintenue.
+
+## Comment se déroule une première visite?
+
+Il n'est pas nécessaire de savoir « quoi faire » en arrivant: les accueillants vous présentent l'espace, puis l'enfant peut observer, jouer à côté de vous ou aller vers d'autres enfants à son rythme. Vous pouvez discuter avec d'autres parents ou simplement passer un moment avec lui. Les échanges ne sont pas un rendez-vous de conseil parental obligatoire.
+
+**Avant de partir, vérifiez surtout trois points:** la limite d'âge du lieu, son calendrier de la semaine (y compris les vacances et les fêtes) et, si nécessaire, les conditions d'accès avec une poussette ou des besoins particuliers. Les pages du réseau ne sont pas toutes actualisées à la même fréquence; un appel au contact indiqué évite un déplacement inutile.
+
+Pour retrouver un accueil plus proche de votre commune ou une mise à jour des horaires, partez du [répertoire du Réseau Parents Aveyron](https://www.reseau-parents-aveyron.fr/vie-du-reseau/les-differents-dispositifs/lien-daccueil-enfant-parent/) et de la recherche d'établissements vers laquelle renvoie la Caf, sur **monenfant.fr**.
+
+Enfin, si votre véritable besoin est de **faire garder votre enfant**, le LAEP n'est pas la bonne structure. Les [relais petite enfance (RPE), présentés par la Caf de l'Aveyron](https://www.caf.fr/allocataires/caf-de-l-aveyron/offre-de-service/vie-personnelle/les-rpe-relais-petite-enfance), orientent les familles dans leurs recherches de modes d'accueil et leurs démarches auprès des professionnels.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -121,4 +209,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
