@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - Phase 1/3
 
 ## Mission
 
@@ -8,34 +8,25 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
+# Radar - Phase 1/3
 
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
+Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
 
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
+Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
 
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
+Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
 
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
+Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
+- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
+- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
+- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
+- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
 
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
+**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
 
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
 
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
+Applique directement les règles partenaires ci-dessous.
 
 ### Partenaires disponibles
 
@@ -71,306 +62,993 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-## Candidat validé de la phase précédente
-
----
-title: "Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature"
-subtitle: "Balade libre, enquête en livret ou jeu sur téléphone: distances, âges et budgets"
-summary: "Parcours de la Chouette gratuit, livret d'enquête ou défis numériques: quatre façons de découvrir Dijon en famille, avec les tarifs et les contraintes à connaître."
-slug: jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature
-status: published
-publishedAt: 2026-12-02T05:03:48+01:00
-updatedAt: null
-category: activites
-readingTime: 4
-location:
-  city: Dijon
-  department: Côte-d'Or
-  region: Bourgogne-Franche-Comté
-topic:
-  key: activites|dijon|jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature|2026
-  keywords:
-    - jeu de piste Dijon
-    - parcours de la Chouette
-    - escape game Dijon en famille
-    - activité enfants Dijon
-image:
-  src: /images/articles/2026/12/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature.webp
-  alt: Un jeune visiteur devant la sculpture de la Chouette sur l'église Notre-Dame de Dijon
-sources:
-  - title: Dijon Bourgogne Tourisme - Le parcours de la Chouette
-    url: https://www.destinationdijon.com/sejourner/on-a-teste-pour-vous/le-parcours-de-la-chouette-a-dijon/
-  - title: Dijon Bourgogne Tourisme - Les livrets Chouette Enquête
-    url: https://www.destinationdijon.com/destination/dijon-destination-durable/nos-activites-bas-carbone/
-  - title: Dijon Bourgogne Tourisme - Prix des livrets Chouette et Chouette Enquête
-    url: https://www.destinationdijon.com/blog-actualites-infos/des-toutous-partout/
-  - title: Chouette Enquête - Fonctionnement des enquêtes et matériel nécessaire
-    url: https://chouetteenquete21.e-monsite.com/
-  - title: Urban Quest - Jeu de piste à Dijon
-    url: https://urbanquest.fr/jeux-de-piste/dijon/jeu-de-piste-a-dijon/
-  - title: Coddy - L'Alchimiste à Dijon
-    url: https://www.coddygames.com/fr/family-friends/game/lalchimiste-dijon
-  - title: Le Défi des Ducs - Salles et conditions de participation
-    url: https://www.ledefidesducs.com/
-  - title: Hôtel des Ducs - Chambre familiale et équipements
-    url: https://www.hoteldesducs.com/fr/chambres/chambre-familiale.html
-affiliate:
-  enabled: true
-  type: travel
-  destination: Dijon
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/activites/(2026)/(12)/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/index.md
-  targetSha: 7cedb397505f3f28286f95b834ce662b3ec4b9c5
-  targetUrl: /articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/
-  decision: Choisir à Dijon une balade libre gratuite, une enquête papier sans écran ou un jeu numérique en fonction de l'âge, de la marche, du nombre de joueurs, du budget total et des contraintes de téléphone; pour un week-end, réserver un hébergement avec des couchages réellement adaptés.
-  affiliationPotential: "Conserver l'Hôtel des Ducs sur Booking.com, fiche exacte retrouvée par recherche web: 5 rue Lamonnoye, chambre familiale pour quatre sur Booking, mais configuration de lits à contrôler pour la catégorie choisie; le site de l'hôtel décrit un lit double 160 cm et un canapé-lit, avec lit bébé gratuit sur demande. Ses annexes ne sont pas toutes dans le bâtiment principal. Prix, disponibilité, annulation et parking à confirmer selon les dates. Pour les jeux précis Urban Quest, Coddy, Parcours de la Chouette et Chouette Enquête, aucune offre exacte vérifiée chez Tiqets, GetYourGuide ou Klook; conserver les liens informatifs officiels utiles sans inventer d'affiliation."
-  gsc:
-    retrievedAt: 2026-12-14T06:52:36.096Z
-    dataThrough: 2026-12-11
-    signal: uncertain
-    basis: "Visibilité récente : 40 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
-    peakStart: 2026-12-04
-    peakEnd: 2026-12-06
-    recentStart: 2026-12-09
-    recentEnd: 2026-12-11
-    peakImpressions: 40
-    recentImpressions: 10
-    commonQueries: 0
-    positionDelta: null
-    impressionRatio: 0.2
-    focusQueries:
-      - chouette jeu dijon
-      - chasse au trésor dijon
----
-
-À Dijon, en Côte-d'Or, le centre historique se découvre aussi en jouant. On peut suivre gratuitement les chouettes incrustées dans les pavés, résoudre une enquête avec un livret ou choisir des défis sur téléphone. Ces formules ne demandent ni le même budget, ni le même équipement, ni le même effort aux enfants.
-
-## Le parcours de la Chouette: marcher librement, avec ou sans livret
-
-<!-- article-image-body:01 -->
-
-![Marqueur au sol indiquant le parcours de la Chouette dans les rues de Dijon](/images/articles/2026/12/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature-body-01.webp)
-
-*Photo: [Sebleouf](https://commons.wikimedia.org/wiki/File:Dijon_-_Marqueur_Parcours_de_la_Chouette.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Des chouettes en bronze inscrites dans le sol balisent **22 étapes** du centre-ville, entre le palais des Ducs, les Halles et l'église Notre-Dame, où se trouve la petite chouette porte-bonheur. Le départ officiel est au jardin Darcy.
-
-**Suivre le circuit à pied est gratuit**: les 4 € annoncés par l'[office de tourisme pour le parcours de la Chouette](https://www.destinationdijon.com/sejourner/on-a-teste-pour-vous/le-parcours-de-la-chouette-a-dijon/) correspondent au **livret facultatif**, proposé notamment à l'accueil du 11 rue des Forges. Les flèches au sol permettent de se promener sans l'acheter.
-
-Comptez environ une heure de marche effective, ou **1 h 30 à 2 h** pour observer les monuments et faire des pauses. Ce n'est pas un escape game: aucune énigme n'empêche d'avancer. Avec de jeunes enfants, proposez-leur de repérer les flèches, les détails des façades ou un monument à dessiner. Rien n'oblige à finir la boucle en une fois.
-
-## Chouette Enquête: un livret d'énigmes, mais pas sans téléphone
-
-Pour les familles qui veulent vraiment résoudre une histoire, l'office de tourisme présente les [livrets « Chouette Enquête »](https://www.destinationdijon.com/destination/dijon-destination-durable/nos-activites-bas-carbone/), destinés plutôt aux plus grands. Le tarif annoncé est de **12 € le livret**, distinct de la brochure classique à 4 €.
-
-Attention à une différence importante: le [créateur de Chouette Enquête](https://chouetteenquete21.e-monsite.com/) indique qu'il faut un livret-jeu, un stylo, **un smartphone connecté et de quoi lire les QR codes** pour les parcours présentés. Ce n'est donc pas une chasse au trésor garantie sans écran. Vérifiez le scénario et le matériel requis pour le titre choisi au moment de l'achat; l'office ne donne pas un âge minimum unique pour toute la collection.
-
-Si vous souhaitez une promenade entièrement déconnectée ou librement interrompue, restez sur le parcours balisé de la Chouette plutôt que sur une enquête à déverrouiller.
-
-## Urban Quest: des défis chronométrés dès 7 ans
 
-<!-- article-image-body:02 -->
-
-![Vue de la place de la Libération à Dijon, lieu de départ du parcours Urban Quest](/images/articles/2026/12/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature-body-02.webp)
-
-*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Place_Lib%C3%A9ration_-_Dijon_(FR21)_-_2022-04-16_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-[Urban Quest Dijon](https://urbanquest.fr/jeux-de-piste/dijon/jeu-de-piste-a-dijon/) propose des énigmes, des défis et un classement entre équipes. Le départ est place de la Libération, devant le palais des Ducs. L'organisateur annonce **29,90 € pour deux à quatre joueurs**, dès 7 ans accompagnés d'un adulte, **environ 3,4 km** et une heure de jeu.
-
-Le lien reçu par courriel après l'achat s'ouvre dans le **navigateur du smartphone**: aucune application à installer, mais une connexion Internet est nécessaire. On démarre le jour de son choix, sans réserver de créneau.
-
-Point décisif avec des enfants: **une fois lancée, la partie ne peut pas être mise en pause**. Prévoyez toilettes, eau et goûter avant le départ. Ce rythme et cette distance conviennent moins aux enfants qui marchent lentement ou réclament des arrêts fréquents. Pour cinq ou six personnes, il faut en principe deux sessions de deux à quatre joueurs, au tarif standard de **59,80 €** au total.
-
-## L'Alchimiste de Coddy: une enquête pour les adolescents
-
-Dans [L'Alchimiste à Dijon](https://www.coddygames.com/fr/family-friends/game/lalchimiste-dijon), les joueurs enquêtent en 1555 sur le sort de Josyne, accusée de sorcellerie, en interrogeant des personnages et en choisissant la suite du récit.
-
-La fiche du jeu indique **39,99 € pour une équipe d'un à six joueurs**, **dès 12 ans**, une durée estimée de **deux heures** et **2,8 km** à pied. Le parcours part du jardin Darcy et se termine place Saint-Fiacre. Le jeu est proposé en français.
-
-Contrairement à Urban Quest, il faut utiliser **l'application gratuite Coddy**. Un téléphone suffit pour l'équipe. Aucun créneau n'est imposé: le code reçu par courriel est annoncé comme **valable trois ans à compter de l'achat** sur la fiche dijonnaise, et remboursable avant son activation selon l'éditeur. Contrôlez les conditions affichées lors de votre achat.
-
-Cette enquête narrative convient davantage à des adolescents qui aiment lire, observer et discuter des indices qu'à de très jeunes enfants.
-
-## Quel budget pour quatre personnes?
-
-Pour une famille de quatre, hors transport, repas et éventuelle connexion mobile, voici les montants annoncés par les organisateurs au **14 décembre 2026**:
-
-- **0 €** pour suivre simplement les flèches du parcours de la Chouette; **4 €** avec un livret classique partagé.
-- **12 €** pour un livret Chouette Enquête partagé, sous réserve de choisir une aventure adaptée à l'âge des enfants et au matériel disponible.
-- **29,90 €** pour une session Urban Quest de quatre joueurs.
-- **39,99 €** pour une session L'Alchimiste de Coddy, jusqu'à six joueurs.
-
-Vérifiez les tarifs avant de payer. Pour un enfant qui a besoin de pauses, la liberté de s'arrêter peut peser davantage dans le choix que l'écart de prix.
-
-## Accessibilité et solution en cas de pluie
-
-Le centre ancien comporte des passages pavés et des rues étroites. L'office de tourisme avertit que certaines portions du parcours de la Chouette compliquent le déplacement en fauteuil roulant. Avec une poussette, prévoyez du temps et soyez prêts à adapter l'itinéraire. Pour les jeux sur téléphone, chargez la batterie et confiez à un adulte la vigilance aux traversées.
-
-Si une balade devient impraticable à cause de la pluie, [Le Défi des Ducs](https://www.ledefidesducs.com/) propose notamment **Nautilus**, une salle inspirée de Jules Verne pour deux à cinq participants, dès 7 ans, d'une durée d'une heure. Un adulte doit accompagner les groupes d'enfants de 7 à 12 ans; les autres salles d'escape game sont annoncées dès 10 ans. Vérifiez les créneaux et le prix du groupe avant de vous déplacer.
-
-## Rester une nuit dans le centre de Dijon
-
-Pour un week-end à pied, l'[Hôtel des Ducs sur Booking.com](https://www.booking.com/hotel/fr/des-ducs-dijon.fr.html), au **5 rue Lamonnoye** près du palais des Ducs, propose des chambres familiales et des appartements. L'établissement décrit notamment une chambre familiale avec **un lit double de 160 cm et un canapé-lit**, et un lit bébé gratuit sur demande à la réservation.
-
-Les catégories ne présentent pas toutes les mêmes couchages, et certaines annexes se trouvent à **150 à 300 m** du bâtiment principal, parfois sans ascenseur. Renseignez l'âge de chaque enfant et contrôlez précisément le logement, les lits, l'accès, le stationnement, le tarif total et les conditions d'annulation pour vos dates, sans supposer que toutes les chambres familiales sont identiques.
-
-Pour organiser d'autres visites à proximité, consultez notre page [Dijon en famille](https://www.fam-space.fr/destinations/bourgogne-franche-comte/cote-d-or/dijon/).
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/activites/(2026)/(12)/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/index.md
-
----
-title: "Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature"
-subtitle: Trois façons de découvrir le centre historique, selon l'âge des enfants et le budget
-summary: "Balade sans écran, défis chronométrés ou enquête historique: comparez trois parcours à Dijon pour choisir une aventure adaptée à votre famille."
-slug: jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature
-status: published
-publishedAt: 2026-12-02T05:03:48+01:00
-updatedAt: null
-category: activites
-readingTime: 4
-location:
-  city: Dijon
-  department: Côte-d'Or
-  region: Bourgogne-Franche-Comté
-topic:
-  key: activites|dijon|jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature|2026
-  keywords:
-    - jeu de piste Dijon
-    - parcours de la Chouette
-    - escape game Dijon en famille
-    - activité enfants Dijon
-image:
-  src: "/images/articles/2026/12/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature.webp"
-  alt: "Un jeune visiteur devant la sculpture de la Chouette sur l'église Notre-Dame de Dijon"
-sources:
-  - title: Dijon Bourgogne Tourisme - Le parcours de la Chouette
-    url: https://www.destinationdijon.com/sejourner/on-a-teste-pour-vous/le-parcours-de-la-chouette-a-dijon/
-  - title: Urban Quest - Jeu de piste à Dijon
-    url: https://urbanquest.fr/jeux-de-piste/dijon/jeu-de-piste-a-dijon/
-  - title: Coddy - L'Alchimiste à Dijon
-    url: https://www.coddygames.com/fr/family-friends/game/lalchimiste-dijon
-  - title: Le Défi des Ducs - Salles et conditions de participation
-    url: https://www.ledefidesducs.com/
-affiliate:
-  enabled: true
-  type: travel
-  destination: Dijon
----
-
-À Dijon, en Côte-d'Or, les rues anciennes, les hôtels particuliers et les sculptures du centre historique offrent un décor idéal pour jouer aux explorateurs. On peut y suivre les traces d'une chouette sculptée, relever des défis en équipe ou mener une enquête inspirée du XVIe siècle. Ces trois expériences ne demandent cependant ni le même budget ni la même endurance aux enfants.
-
-## Le parcours de la Chouette: une découverte à son rythme
-
-<!-- article-image-body:01 -->
-
-![Marqueur au sol indiquant le parcours de la Chouette dans les rues de Dijon](/images/articles/2026/12/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature-body-01.webp)
-
-*Photo: [Sebleouf](https://commons.wikimedia.org/wiki/File:Dijon_-_Marqueur_Parcours_de_la_Chouette.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Des flèches en bronze incrustées dans le sol guident les promeneurs à travers 22 étapes du centre historique. Parmi elles figurent le palais des Ducs, les Halles et l'église Notre-Dame, sur laquelle se trouve la petite chouette devenue porte-bonheur des Dijonnais.
-
-Le [parcours de la Chouette proposé par l'office de tourisme](https://www.destinationdijon.com/sejourner/on-a-teste-pour-vous/le-parcours-de-la-chouette-a-dijon/) est accessible toute l'année. Le livret coûte 4 € et peut notamment être récupéré au 11 rue des Forges. Le départ officiel se situe au jardin Darcy. Comptez une heure de marche effective, mais plutôt une heure et demie à deux heures pour observer les monuments et faire quelques pauses.
-
-Ce n'est pas un escape game: aucune énigme ne bloque la progression. Pour rendre la visite ludique sans téléphone, confiez aux enfants la recherche des flèches, faites-leur repérer les détails des façades et laissez-les choisir un monument à dessiner. Avec des petits, rien ne vous oblige à terminer le circuit en une seule fois.
-
-## Urban Quest: des défis dès 7 ans
-
-<!-- article-image-body:02 -->
-
-![Vue de la place de la Libération à Dijon, lieu de départ du parcours Urban Quest](/images/articles/2026/12/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature-body-02.webp)
-
-*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Place_Lib%C3%A9ration_-_Dijon_(FR21)_-_2022-04-16_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Si vos enfants aiment les jeux d'observation et les petits challenges, [Urban Quest Dijon](https://urbanquest.fr/jeux-de-piste/dijon/jeu-de-piste-a-dijon/) propose une formule plus dynamique. Le départ se situe place de la Libération, devant le palais des Ducs. Les participants utilisent un smartphone pour recevoir les défis et accumuler des points qui alimentent un classement.
-
-Le jeu coûte 29,90 € pour une équipe de deux à quatre personnes. Il est annoncé dès 7 ans, avec une heure de défis et environ 3,4 km à parcourir. Les instructions arrivent par courriel et la session peut être lancée librement.
-
-La distance demande un bon rythme de marche. Avec un enfant qui se fatigue rapidement, mieux vaut privilégier la Chouette. À quatre, chacun peut avoir un rôle: lire les consignes, observer les bâtiments, chercher les réponses ou surveiller l'itinéraire.
-
-## L'Alchimiste: une enquête pour les plus grands
-
-Avec [L'Alchimiste de Coddy](https://www.coddygames.com/fr/family-friends/game/lalchimiste-dijon), la ville devient le décor d'une enquête autour d'une femme accusée de sorcellerie. Les joueurs interrogent des personnages et prennent des décisions qui influencent le récit.
-
-La fiche de cette aventure recommande un âge minimum de 12 ans. Le jeu est disponible en français et coûte 39,99 € pour une équipe de six joueurs maximum. Il n'est pas nécessaire de réserver un créneau et le code reste valable 365 jours. Comptez environ deux heures pour 2,8 km, avec un départ au jardin Darcy.
-
-C'est une formule intéressante avec des adolescents qui apprécient les mystères et les histoires interactives. Elle convient moins à de jeunes enfants qui risquent de décrocher pendant les échanges et les énigmes.
-
-## Quel budget prévoir pour votre famille ?
-
-Pour quatre personnes, un seul livret de la Chouette partagé revient à 4 €, contre 29,90 € pour Urban Quest et 39,99 € pour L'Alchimiste, hors repas et transport. Pour cinq ou six participants, L'Alchimiste conserve son tarif d'équipe, tandis qu'Urban Quest nécessite deux équipes, soit 59,80 € au tarif affiché.
-
-Tarifs consultés le 2 décembre 2026.
-
-## Préparer la sortie et prévoir un plan B
-
-Le centre historique comporte des rues pavées et parfois étroites. L'office de tourisme signale que certaines portions du parcours de la Chouette peuvent compliquer les déplacements en fauteuil roulant. Avec une poussette, prévoyez davantage de temps et adaptez le trajet si nécessaire. Pour les jeux numériques, partez avec un téléphone chargé et gardez un adulte attentif aux traversées pendant que les enfants cherchent les indices.
-
-Si la pluie compromet votre balade, [Le Défi des Ducs](https://www.ledefidesducs.com/) propose notamment Nautilus, un escape game inspiré de Jules Verne pour deux à cinq participants, accessible dès 7 ans. La partie dure une heure et un adulte doit accompagner les groupes d'enfants de 7 à 12 ans. Les autres salles d'escape game sont accessibles dès 10 ans. Vérifiez les créneaux et le tarif correspondant à votre groupe avant de vous déplacer.
-
-## Prolonger la découverte sur un week-end
-
-Pour alterner les jeux de piste et les pauses sans reprendre la voiture, l'[Hôtel des Ducs](https://www.booking.com/hotel/fr/des-ducs-dijon.fr.html) propose des chambres familiales et des appartements dans le centre historique, près du palais des Ducs. Consultez les tarifs selon vos dates et la composition de votre famille. Retrouvez également nos autres idées de sorties sur la page [Dijon en famille](https://www.fam-space.fr/destinations/bourgogne-franche-comte/cote-d-or/dijon/).
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
+Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+
+## Mission retenue
+Le sujet et ce que c'est réellement.
+
+## Pourquoi cette mission
+Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+
+## Décision du lecteur
+Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+
+## Faits à traiter
+Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+
+## Sources de départ
+Les meilleures sources officielles ou directement responsables.
+
+## Affiliation
+Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+
+## Continuations internes
+Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+
+Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+
+## Catégories éditoriales autorisées
+
+- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
+- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
+- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
+- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
+- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
+- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
+- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
+- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
+- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+
+## Snapshot GSC préparé
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T06:52:36.096Z",
+  "dataThrough": "2026-12-11",
+  "from": "2026-11-14",
+  "refresh": [
+    {
+      "url": "/articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/",
+      "title": "Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille",
+      "category": "cuisine",
+      "publishedAt": "2026-11-23T13:58:41+01:00",
+      "location": {
+        "city": "Aigues-Mortes",
+        "department": "Gard",
+        "region": "Occitanie"
+      },
+      "ageDays": 21,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 84,
+      "recentImpressions": 0,
+      "score": 252,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 84 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "recette fougasse d'aigues mortes",
+        "fougasse d'aigues mortes recette",
+        "recette fougasse d'aigues-mortes",
+        "fougasse aigues mortes",
+        "recettes fougasse d'aigues mortes"
+      ]
+    },
+    {
+      "url": "/articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/",
+      "title": "Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature",
+      "category": "activites",
+      "publishedAt": "2026-12-02T05:03:48+01:00",
+      "location": {
+        "city": "Dijon",
+        "department": "Côte-d'Or",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-04",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 40,
+      "recentImpressions": 10,
+      "score": 90,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 40 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.2,
+      "focusQueries": [
+        "chouette jeu dijon",
+        "chasse au trésor dijon"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/",
+      "title": "Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger",
+      "category": "parentalite",
+      "publishedAt": "2026-11-23T10:04:54+01:00",
+      "location": {
+        "city": "Bergerac",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 21,
+      "rapidDrop": true,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 25,
+      "recentImpressions": 0,
+      "score": 75,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "en famille à bergerac",
+        "centre social jean moulin bergerac",
+        "creche bergerac"
+      ]
+    },
+    {
+      "url": "/articles/sorties/choisir-ile-loisirs-ile-de-france-famille/",
+      "title": "Îles de loisirs d’Île-de-France: comment choisir une sortie adaptée aux enfants",
+      "category": "sorties",
+      "publishedAt": "2026-07-19T13:18:00+02:00",
+      "ageDays": 148,
+      "rapidDrop": true,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 29,
+      "recentImpressions": 6,
+      "score": 69,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.182,
+      "focusQueries": [
+        "ile de loisir ile de france",
+        "base de loisir 77",
+        "base de loisir idf",
+        "base de loisir torcy tarif",
+        "base de loisirs idf"
+      ]
+    },
+    {
+      "url": "/articles/sorties/le-musee-d-art-et-d-archeologie-d-aurillac-en-famille-parapluies-et-tresors-du-cantal/",
+      "title": "Le musée d’art et d’archéologie d’Aurillac en famille: parapluies et trésors du Cantal",
+      "category": "sorties",
+      "publishedAt": "2026-12-02T14:00:57+01:00",
+      "location": {
+        "city": "Aurillac",
+        "department": "Cantal",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 31,
+      "recentImpressions": 8,
+      "score": 69,
+      "signal": "coverage_loss",
+      "basis": "Visibilité récente : 31 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.25), sans recul de classement comparable établi.",
+      "commonQueries": 1,
+      "positionDelta": 0.4,
+      "impressionRatio": 0.25,
+      "focusQueries": [
+        "musée aurillac",
+        "exposition aurillac",
+        "musée d'art et d'archéologie d'aurillac"
+      ]
+    },
+    {
+      "url": "/articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/",
+      "title": "Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux",
+      "category": "activites",
+      "publishedAt": "2026-11-15T00:25:33+01:00",
+      "location": {
+        "city": "Nice",
+        "department": "Alpes-Maritimes",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 29,
+      "rapidDrop": true,
+      "peakStart": "2026-11-16",
+      "peakEnd": "2026-11-18",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 22,
+      "recentImpressions": 1,
+      "score": 63,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Parc Phoenix en famille",
+        "activité avec enfants à Nice",
+        "serre tropicale Nice"
+      ]
+    },
+    {
+      "url": "/articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/",
+      "title": "À Lyon, découvrir l’impression sur soie en famille chez Brochier",
+      "category": "activites",
+      "publishedAt": "2026-11-27T21:33:58+01:00",
+      "location": {
+        "city": "Lyon",
+        "department": "Rhône",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 17,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 22,
+      "recentImpressions": 3,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "atelier Brochier Lyon en famille",
+        "impression sur soie",
+        "visite artisanat Lyon"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/",
+      "title": "Langres en famille: deux musées gratuits le premier dimanche du mois",
+      "category": "bons-plans",
+      "publishedAt": "2026-11-18T01:02:48+01:00",
+      "location": {
+        "city": "Langres",
+        "department": "Haute-Marne",
+        "region": "Grand Est"
+      },
+      "ageDays": 26,
+      "rapidDrop": true,
+      "peakStart": "2026-12-04",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 22,
+      "recentImpressions": 5,
+      "score": 51,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "musées gratuits Langres",
+        "sortie famille Haute-Marne",
+        "premier dimanche du mois Langres"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/",
+      "title": "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?",
+      "category": "evenements",
+      "publishedAt": "2026-11-21T05:58:01+01:00",
+      "location": {
+        "city": "",
+        "department": "Lozère",
+        "region": "Occitanie"
+      },
+      "ageDays": 23,
+      "rapidDrop": true,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival Contes et Rencontres 2027",
+        "spectacles famille Lozère",
+        "conte Lozère février 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/",
+      "title": "Festival de l'illusion à Deauville 2027: le spectacle de magie en famille",
+      "category": "evenements",
+      "publishedAt": "2026-12-02T01:35:15+01:00",
+      "location": {
+        "city": "Deauville",
+        "department": "Calvados",
+        "region": "Normandie"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 23,
+      "recentImpressions": 8,
+      "score": 45,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival international de l'illusion Deauville 2027",
+        "Mandrake Tour",
+        "spectacle magie famille Calvados"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-03T15:35:55.581Z",
+      "location": {
+        "city": "Haute-Goulaine",
+        "department": "Loire-Atlantique",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 451,
+      "recentImpressions": 245,
+      "score": 206,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Merveilleuse Histoire du Père Noël Goulaine 2026",
+        "spectacle Noël château de Goulaine enfants",
+        "billets horaires Noël Haute-Goulaine"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "publishedAt": "2026-09-24T05:57:30+02:00",
+      "location": {
+        "city": "Saint-Goazec",
+        "department": "Finistère",
+        "region": "Bretagne"
+      },
+      "ageDays": 81,
+      "rapidDrop": false,
+      "peakStart": "2026-11-19",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 1371,
+      "recentImpressions": 1211,
+      "score": 160,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël à Trévarez 2026",
+        "Trévarez en famille"
+      ]
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "publishedAt": "2026-08-29T00:00:45+02:00",
+      "location": {
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
+      },
+      "ageDays": 107,
+      "rapidDrop": false,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 1715,
+      "recentImpressions": 2103,
+      "score": 140.3,
+      "signal": "search_potential",
+      "basis": "Page visible avec 2103 impressions, 7 clics et une position moyenne de 7.884 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "transport Paris avec enfants",
+        "Paris Visite ou Navigo famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
+      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-20T17:26:32+01:00",
+      "location": {
+        "city": "Sigean",
+        "department": "Aude",
+        "region": "Occitanie"
+      },
+      "ageDays": 24,
+      "rapidDrop": false,
+      "peakStart": "2026-11-22",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 317,
+      "recentImpressions": 205,
+      "score": 112,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Lumières d’Afrique 2026-2027",
+        "Sigean en famille",
+        "festival de lanternes Aude"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/fort-de-france-trois-ilets-en-famille-quelle-navette-prendre-sans-voiture/",
+      "title": "Fort-de-France - Trois-Îlets en famille: quelle navette prendre sans voiture ?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-09T10:14:17+01:00",
+      "location": {
+        "city": "",
+        "department": "Martinique",
+        "region": "Martinique"
+      },
+      "ageDays": 35,
+      "rapidDrop": false,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 275,
+      "recentImpressions": 186,
+      "score": 89,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "navette Fort-de-France Trois-Îlets famille",
+        "Blue Lines Pointe du Bout Anse-à-l'Âne",
+        "Trois-Îlets sans voiture"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 365,
+      "recentClicks": 22,
+      "recentPosition": 4.112,
+      "retention": 1.12
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 236,
+      "recentClicks": 13,
+      "recentPosition": 5.411,
+      "retention": 1.639
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 310,
+      "recentClicks": 10,
+      "recentPosition": 9.174,
+      "retention": 0.987
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 1211,
+      "recentClicks": 9,
+      "recentPosition": 8.571,
+      "retention": 0.883
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 2103,
+      "recentClicks": 7,
+      "recentPosition": 7.884,
+      "retention": 1.226
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 439,
+      "recentClicks": 7,
+      "recentPosition": 7.624,
+      "retention": 0.896
+    },
+    {
+      "url": "/articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/",
+      "title": "Noël à Brive 2026 en famille: animations, dates et parcours",
+      "category": "evenements",
+      "recentImpressions": 292,
+      "recentClicks": 6,
+      "recentPosition": 7.945,
+      "retention": 0.993
+    },
+    {
+      "url": "/articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/",
+      "title": "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates",
+      "category": "vie-pratique",
+      "recentImpressions": 269,
+      "recentClicks": 6,
+      "recentPosition": 5.978,
+      "retention": 0.947
+    },
+    {
+      "url": "/articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/",
+      "title": "Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants?",
+      "category": "cuisine",
+      "recentImpressions": 103,
+      "recentClicks": 6,
+      "recentPosition": 6.757,
+      "retention": 3.029
+    },
+    {
+      "url": "/articles/maison/recycleries-autour-de-chartres-ou-donner-et-acheter-d-occasion/",
+      "title": "Recycleries autour de Chartres: où donner et acheter d'occasion ?",
+      "category": "maison",
+      "recentImpressions": 199,
+      "recentClicks": 5,
+      "recentPosition": 8.025,
+      "retention": 1.076
+    }
+  ],
+  "excluded": {
+    "expired": 233,
+    "cooling": 61
+  },
+  "warnings": [
+    "Certaines fenêtres de requêtes ne retournent aucune ligne GSC: 2.",
+    "Données Windsor.ai en cache lors du relevé (âge maximal: 199 min).",
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Catalogue ciblé (doublons et publications récentes)
+
+### Articles comparables et publications récentes
+
+- /articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/ | Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille | cuisine | Aigues-Mortes, Gard, Occitanie
+- /articles/voyages/ou-dormir-a-aigues-mortes-pour-visiter-a-pied-avec-des-enfants/ | Où dormir à Aigues-Mortes pour visiter à pied avec des enfants? | voyages | Aigues-Mortes, Gard, Occitanie
+- /articles/evenements/monument-jeu-d-enfant-2026-a-aigues-mortes-mini-sacre-ou-escape-game-avec-les-enfants/ | Monument jeu d’enfant à Aigues-Mortes: mini-sacre et escape game les 17 et 18 octobre 2026 | evenements | Aigues-Mortes, Gard, Occitanie
+- /articles/cuisine/garbure-landaise-la-recette-familiale-traditionnelle/ | Garbure landaise: la recette familiale traditionnelle | cuisine | Mont-de-Marsan, Landes, Nouvelle-Aquitaine
+- /articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/ | Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature | activites | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
 - /articles/evenements/fete-foraine-de-dijon-2026-en-famille-horaires-maneges-et-budget/ | Fête foraine de Dijon 2026: dates, horaires et budget avec les enfants | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
 - /articles/evenements/halloween-2026-au-zoo-de-la-fleche-entree-offerte-aux-enfants-deguises/ | Halloween 2026 au Zoo de La Flèche: tarifs, jeux et entrée offerte aux enfants déguisés | evenements | La Flèche, Sarthe, Pays de la Loire
 - /articles/activites/randonnee-famille-ete-parcours-enfants/ | Randonnée en famille cet été: choisir un parcours adapté aux enfants | activites
-- /articles/sorties/cite-des-climats-a-beaune-en-famille-tarifs-parcours-enfants-et-billets/ | Cité des Climats à Beaune en famille: tarifs, parcours enfants et billets | sorties | Beaune, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/activites/musee-de-la-nacre-a-meru-en-famille-des-dominos-aux-ateliers-creatifs/ | Musée de la Nacre à Méru en famille: des dominos aux ateliers créatifs | activites | Méru, Oise, Hauts-de-France
-- /articles/evenements/monument-jeu-d-enfant-2026-a-aigues-mortes-mini-sacre-ou-escape-game-avec-les-enfants/ | Monument jeu d’enfant à Aigues-Mortes: mini-sacre et escape game les 17 et 18 octobre 2026 | evenements | Aigues-Mortes, Gard, Occitanie
-- /articles/evenements/noel-2026-au-chateau-de-cheverny-visite-ou-mapping-seul-en-famille/ | Noël au château de Cheverny 2026: billets, mapping et animations en famille | evenements | Cheverny, Loir-et-Cher, Centre-Val de Loire
-- /articles/sorties/halloween-2026-a-france-miniature-en-famille/ | Halloween 2026 à France Miniature avec des enfants: billets et visite | sorties | Élancourt, Yvelines, Île-de-France
-- /articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/ | Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature | activites | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/ | Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger | parentalite | Bergerac, Dordogne, Nouvelle-Aquitaine
+- /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | LAEP à Rennes: où jouer gratuitement avec son enfant? | parentalite | Rennes, Ille-et-Vilaine, Bretagne
+- /articles/parentalite/laep-a-bastia-et-en-balagne-deux-lieux-gratuits-pour-les-tout-petits/ | LAEP à Bastia et en Balagne: deux lieux gratuits pour les tout-petits | parentalite | Bastia, Haute-Corse, Corse
+- /articles/parentalite/laep-autour-d-annecy-trois-lieux-pour-jouer-avec-son-tout-petit/ | LAEP autour d'Annecy: trois lieux pour jouer avec son tout-petit | parentalite | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/sorties/choisir-ile-loisirs-ile-de-france-famille/ | Îles de loisirs d’Île-de-France: comment choisir une sortie adaptée aux enfants | sorties
+- /articles/evenements/journees-europeennes-patrimoine-2026-en-famille/ | Journées du patrimoine 2026: choisir une visite adaptée aux enfants | evenements
+- /articles/activites/voies-vertes-a-velo-en-famille-comment-choisir-une-balade-adaptee-aux-enfants/ | Voies vertes à vélo en famille: comment choisir une balade adaptée aux enfants | activites
+- /articles/sorties/sortie-ferme-pedagogique-en-famille/ | Ferme pédagogique en famille: comment choisir une visite adaptée aux enfants | sorties
+- /articles/sorties/le-musee-d-art-et-d-archeologie-d-aurillac-en-famille-parapluies-et-tresors-du-cantal/ | Le musée d’art et d’archéologie d’Aurillac en famille: parapluies et trésors du Cantal | sorties | Aurillac, Cantal, Auvergne-Rhône-Alpes
+- /articles/parentalite/laep-dans-le-cantal-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP dans le Cantal: où aller avec un enfant de moins de 6 ans | parentalite | Aurillac, Cantal, Auvergne-Rhône-Alpes
+- /articles/maison/diviser-son-terrain-ou-transformer-une-annexe-a-aurillac-le-coaching-gratuit-bimby-bunti/ | Diviser son terrain ou transformer une annexe à Aurillac: le coaching gratuit BIMBY-BUNTI | maison | Aurillac, Cantal, Auvergne-Rhône-Alpes
+- /articles/sorties/abbaye-de-cluny-avec-des-enfants-retrouver-une-eglise-presque-disparue/ | Abbaye de Cluny avec des enfants: retrouver une église presque disparue | sorties | Cluny, Saône-et-Loire, Bourgogne-Franche-Comté
+- /articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/ | Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux | activites | Nice, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/activites/le-pal-ou-touroparc-en-famille-quel-parc-choisir-en-2026/ | Le PAL ou Touroparc en famille: quel parc choisir en 2026? | activites
+- /articles/activites/parc-de-l-auxois-avec-des-enfants-comment-combiner-animaux-maneges-et-piscine/ | Parc de l'Auxois avec des enfants: comment combiner animaux, manèges et piscine | activites | Arnay-sous-Vitteaux, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/ | Parc animalier d'Auvergne en famille: billets, animaux et conseils de visite | activites | Ardes, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/ | À Lyon, découvrir l’impression sur soie en famille chez Brochier | activites | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/evenements/exposition-papillons-a-lyon-visiter-le-musee-des-confluences-en-famille/ | Exposition Papillons à Lyon: visiter le musée des Confluences en famille | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/cuisine/a-chiconi-decouvrir-la-cuisine-mahoraise-en-famille/ | À Chiconi, découvrir la cuisine mahoraise en famille | cuisine | Chiconi, Mayotte, Mayotte
+- /articles/cuisine/a-claveisolles-decouvrir-comment-le-lait-de-chevre-devient-fromage-avec-les-enfants/ | À Claveisolles, découvrir comment le lait de chèvre devient fromage avec les enfants | cuisine | Claveisolles, Rhône, Auvergne-Rhône-Alpes
+- /articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/ | Langres en famille: deux musées gratuits le premier dimanche du mois | bons-plans | Langres, Haute-Marne, Grand Est
+- /articles/cuisine/visiter-la-divine-fromagerie-a-illoud-en-famille-prix-horaires-et-conseils/ | Visiter la Divine Fromagerie à Illoud en famille: prix, horaires et conseils | cuisine | Illoud, Haute-Marne, Grand Est
+- /articles/bons-plans/deux-musees-a-perigueux-en-famille-gratuites-et-billet-jumele/ | Deux musées à Périgueux en famille: gratuités et billet jumelé | bons-plans | Périgueux, Dordogne, Nouvelle-Aquitaine
+- /articles/parentalite/cote-parents-52-une-ecoute-gratuite-pour-les-parents-en-haute-marne/ | Côté Parents 52: une écoute gratuite pour les parents en Haute-Marne | parentalite | Saint-Dizier, Haute-Marne, Grand Est
+- /articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/ | Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ? | evenements | Lozère, Occitanie
 - /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/ | Électroménager en panne à Dijon: réparer ou acheter reconditionné | maison | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/festival-des-petits-explorateurs-2026-a-dijon-quels-ateliers-choisir-en-famille/ | Festival des Petits Explorateurs 2026 à Dijon: ateliers, horaires et tarifs | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/marche-de-noel-100-cote-d-or-2026-a-dijon-samedi-ou-dimanche-avec-les-enfants/ | Marché de Noël 100 % Côte-d’Or à Dijon 2026: horaires, spectacles et Père Noël | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/foire-de-dijon-2026-en-famille-dates-ateliers-animaux-et-gratuites/ | Foire de Dijon 2026 avec les enfants: gratuités, ateliers et Ferme Côte-d'Or | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/cuisine/a-beaune-fabriquer-sa-moutarde-en-famille-et-l-utiliser-en-cuisine/ | À Beaune, fabriquer sa moutarde en famille et l’utiliser en cuisine | cuisine | Beaune, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/voyages/week-end-dans-l-auxois-en-famille-chateau-de-bussy-rabutin-et-semur-en-auxois/ | Week-end dans l'Auxois en famille: château de Bussy-Rabutin et Semur-en-Auxois | voyages | Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/sorties/visiter-l-abbaye-de-fontenay-avec-des-enfants-meme-en-hiver/ | Visiter l'abbaye de Fontenay avec des enfants, même en hiver | sorties | Marmagne, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/bons-plans/vacaf-2026-en-cote-d-or-jusqu-a-80-du-sejour-pris-en-charge/ | VACAF 2026 en Côte-d'Or: jusqu'à 80 % du séjour pris en charge | bons-plans | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/ | Le lagon de Mayotte en famille: choisir sa journée en bateau | activites | Mayotte
+- /articles/evenements/festival-plein-sens-a-charleville-mezieres-quels-spectacles-voir-en-famille-en-fevrier-2027/ | Festival Plein sens à Charleville-Mézières: quels spectacles voir en famille en février 2027 ? | evenements | Charleville-Mézières, Ardennes, Grand Est
+- /articles/bons-plans/pass-lozere-comment-profiter-des-reductions-en-famille/ | Pass'Lozère: comment profiter des réductions en famille | bons-plans | Mende, Lozère, Occitanie
+- /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
+- /articles/evenements/equidays-2026-en-famille-dans-le-calvados-villages-gratuits-parade-et-animations/ | Équidays 2026 en famille dans le Calvados: villages gratuits, parade et animations | evenements | Caen, Calvados, Normandie
+- /articles/voyages/bayeux-en-famille-1-ou-2-jours-et-quel-budget-prevoir/ | Bayeux en famille: 1 ou 2 jours et quel budget prévoir | voyages | Bayeux, Calvados, Normandie
+- /articles/sorties/conde-cote-plage-2026-famille/ | Condé Côté Plage 2026 en Normandie: activités gratuites en famille jusqu’au 23 août | sorties | Condé-en-Normandie, Calvados, Normandie
+- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
+- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
+- /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille | evenements | Champs-sur-Marne, Seine-et-Marne, Île-de-France
+- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
+- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
+- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
+- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
+- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
+- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/ | Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille | evenements | Sigean, Aude, Occitanie
+- /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | Réserve Africaine de Sigean: combien de temps prévoir entre safari et visite à pied ? | sorties | Sigean, Aude, Occitanie
+- /articles/evenements/chambly-kids-festival-2027-quatre-spectacles-pour-les-enfants-dates-et-ages/ | Chambly Kids Festival 2027: quatre spectacles pour les enfants, dates et âges | evenements | Chambly, Oise, Hauts-de-France
+- /articles/evenements/festival-tete-de-mioche-2027-a-l-horme-quels-spectacles-choisir-avec-les-enfants/ | Festival Tête de mioche 2027 à L'Horme: quels spectacles choisir avec les enfants ? | evenements | L'Horme, Loire, Auvergne-Rhône-Alpes
+- /articles/vie-pratique/fort-de-france-trois-ilets-en-famille-quelle-navette-prendre-sans-voiture/ | Fort-de-France - Trois-Îlets en famille: quelle navette prendre sans voiture ? | vie-pratique | Martinique, Martinique
+- /articles/evenements/carnaval-2027-a-fort-de-france-preparer-une-premiere-sortie-en-famille/ | Carnaval 2027 à Fort-de-France: préparer une première sortie en famille | evenements | Fort-de-France, Martinique, Martinique
+- /articles/voyages/ou-loger-en-martinique-avec-des-enfants-sainte-luce-trois-ilets-ou-le-diamant/ | Où loger en Martinique avec des enfants: Sainte-Luce, Trois-Ilets ou Le Diamant? | voyages | Sainte-Luce, Martinique, Martinique
 - /articles/activites/jardin-de-balata-en-famille-colibris-plantes-etonnantes-et-passerelles/ | Jardin de Balata en famille: colibris, plantes étonnantes et passerelles | activites | Fort-de-France, Martinique, Martinique
+- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
+- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
+- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
+- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
+- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
+- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
+- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
+- /articles/bons-plans/musverre-en-famille-gratuites-et-contes-a-sars-poteries/ | MusVerre en famille: gratuités et contes à Sars-Poteries | bons-plans | Sars-Poteries, Nord, Hauts-de-France
+- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
+- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
+- /articles/voyages/zoo-de-thoiry-en-famille-safari-parc-a-pied-et-conseils-de-visite/ | Zoo de Thoiry en famille: safari, parc à pied et conseils de visite | voyages | Thoiry, Yvelines, Île-de-France
+- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/ | Noël à Brive 2026 en famille: animations, dates et parcours | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
+- /articles/evenements/foire-du-livre-de-brive-2026-en-famille-quel-jour-venir-avec-les-enfants/ | Foire du livre de Brive 2026 en famille: dates, auteurs jeunesse et conseils de visite | evenements | Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine
+- /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | Nevers en fête 2026: illuminations, marché de Noël et animations en famille | evenements | Nevers, Nièvre, Bourgogne-Franche-Comté
+- /articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/ | Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates | vie-pratique | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/cantine-au-college-dans-l-herault-jusqu-a-3-60-d-aide-par-repas/ | Cantine au collège dans l'Hérault: jusqu'à 3,60 € d'aide par repas | bons-plans | Montpellier, Hérault, Occitanie
+- /articles/maison/moustique-tigre-en-haute-garonne-proteger-la-maison-et-le-jardin/ | Moustique tigre en Haute-Garonne: protéger la maison et le jardin | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
+- /articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/ | Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants? | cuisine | Essonne, Île-de-France
+- /articles/cuisine/atelier-cuisine-parent-enfant-a-nantes-gratuit-au-breil-ou-cours-prive/ | Ateliers cuisine parent-enfant à Nantes: où cuisiner ensemble? | cuisine | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/cuisine/ateliers-de-cuisine-parent-enfant-a-toulouse-chocolat-patisserie-ou-menu-complet/ | Ateliers de cuisine parent-enfant à Toulouse: chocolat, pâtisserie ou menu complet ? | cuisine | Toulouse, Haute-Garonne, Occitanie
+- /articles/cuisine/ateliers-de-cuisine-pour-enfants-a-montpellier-ou-aller-selon-leur-age/ | Ateliers de cuisine pour enfants à Montpellier: où aller selon leur âge? | cuisine | Montpellier, Hérault, Occitanie
+- /articles/maison/recycleries-autour-de-chartres-ou-donner-et-acheter-d-occasion/ | Recycleries autour de Chartres: où donner et acheter d'occasion ? | maison | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/cuisine/apres-une-cueillette-en-eure-et-loir-5-recettes-faciles-a-faire-avec-les-enfants/ | Après une cueillette en Eure-et-Loir: 5 recettes faciles à faire avec les enfants | cuisine | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/maison/meubles-d-occasion-en-meurthe-et-moselle-ou-acheter-donner-et-reparer/ | Meubles d'occasion en Meurthe-et-Moselle: où acheter, donner et réparer ? | maison | Meurthe-et-Moselle, Grand Est
+- /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/voyages/tours-de-la-rochelle-en-famille-de-la-chaine-a-la-lanterne/ | Tours de La Rochelle en famille: de la Chaîne à la Lanterne | voyages | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
+- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/sorties/abbaye-de-jumieges-en-famille-quelle-visite-choisir-avec-les-enfants/ | Abbaye de Jumièges en famille: quelle visite choisir avec les enfants? | sorties | Jumièges, Seine-Maritime, Normandie
+- /articles/evenements/carnaval-venitien-d-annecy-2027-en-famille-quel-jour-choisir/ | Carnaval vénitien d’Annecy 2027 en famille: quel jour choisir ? | evenements | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/ | Le lagon de Mayotte en famille: choisir sa journée en bateau | activites | Mayotte
+- /articles/maison/composter-en-famille-en-seine-saint-denis-les-solutions-gratuites-d-est-ensemble/ | Composter en famille en Seine-Saint-Denis: les solutions gratuites d'Est Ensemble | maison | Seine-Saint-Denis, Île-de-France
+- /articles/sorties/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/ | Musée de la Marine à Toulon en famille: navires, plongée et jeux | sorties | Toulon, Var, Provence-Alpes-Côte d’Azur
+- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
 - /articles/activites/musee-des-ursulines-a-macon-en-famille-enquetes-jeux-et-ateliers/ | Musée des Ursulines à Mâcon en famille: enquêtes, jeux et ateliers | activites | Mâcon, Saône-et-Loire, Bourgogne-Franche-Comté
+- /articles/bons-plans/ludotheques-en-deux-sevres-ou-jouer-et-emprunter-des-jeux-en-famille/ | Ludothèques en Deux-Sèvres: où jouer et emprunter des jeux en famille ? | bons-plans | Deux-Sèvres, Nouvelle-Aquitaine
 - /articles/activites/chiens-de-traineau-en-savoie-en-famille-trois-balades-pour-l-hiver-2026-2027/ | Chiens de traîneau en Savoie en famille: trois balades pour l’hiver 2026-2027 | activites | Savoie, Auvergne-Rhône-Alpes
+- /articles/evenements/festival-travelling-2027-a-rennes-quelles-seances-choisir-avec-des-enfants/ | Festival Travelling 2027 à Rennes: quelles séances choisir avec des enfants? | evenements | Rennes, Ille-et-Vilaine, Bretagne
+- /articles/sorties/dragon-de-calais-en-famille-embarquer-ou-l-observer-depuis-la-plage/ | Dragon de Calais en famille: embarquer ou l’observer depuis la plage | sorties | Calais, Pas-de-Calais, Hauts-de-France
+- /articles/maison/meubles-d-occasion-dans-l-eure-ou-s-equiper-a-petit-prix/ | Meubles d’occasion dans l’Eure: où s’équiper à petit prix | maison | Eure, Normandie
+- /articles/vie-pratique/ludotheques-de-la-nievre-ou-emprunter-des-jeux-en-famille/ | Ludothèques de la Nièvre: où emprunter des jeux en famille | vie-pratique | Nièvre, Bourgogne-Franche-Comté
+- /articles/activites/pripris-de-yiyi-en-famille-decouvrir-les-marais-de-sinnamary/ | Pripris de Yiyi en famille: découvrir les marais de Sinnamary | activites | Sinnamary, Guyane, Guyane
+- /articles/evenements/ti-bwa-au-coeur-a-basse-terre-un-conte-musical-a-decouvrir-en-famille/ | Ti Bwa au cœur à Basse-Terre: un conte musical à découvrir en famille | evenements | Basse-Terre, Guadeloupe, Guadeloupe
+- /articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/ | Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ? | bons-plans | Haut-Rhin, Grand Est
+- /articles/evenements/les-petits-as-2027-a-tarbes-en-famille-onze-jours-de-tennis-en-acces-gratuit/ | Les Petits As 2027 à Tarbes en famille: onze jours de tennis en accès gratuit | evenements | Tarbes, Hautes-Pyrénées, Occitanie
+- /articles/cuisine/garbure-bearnaise-en-famille-recette-et-astuces-pour-reussir-cette-soupe-repas/ | Garbure béarnaise en famille: recette et astuces pour réussir cette soupe-repas | cuisine | Pyrénées-Atlantiques, Nouvelle-Aquitaine
+- /articles/vie-pratique/arriver-a-lyon-en-train-avec-des-enfants-part-dieu-perrache-et-transports/ | Arriver à Lyon en train avec des enfants: Part-Dieu, Perrache et transports | vie-pratique | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/voyages/zoo-d-amneville-en-famille-en-hiver-preparer-sa-visite/ | Zoo d’Amnéville en famille en hiver: préparer sa visite | voyages | Amnéville, Moselle, Grand Est
+- /articles/activites/musee-de-la-gendarmerie-nationale-a-melun-que-decouvrir-en-famille/ | Musée de la Gendarmerie nationale à Melun: que découvrir en famille? | activites | Melun, Seine-et-Marne, Île-de-France
+- /articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/ | À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents | sorties | San-Nicolao, Haute-Corse, Corse
+- /articles/cuisine/tourtons-du-champsaur-maison-la-recette-des-petits-chaussons-croustillants/ | Tourtons du Champsaur maison: la recette des petits chaussons croustillants | cuisine | Hautes-Alpes, Provence-Alpes-Côte d’Azur
+- /articles/maison/renover-sa-maison-dans-l-indre-ou-trouver-des-conseils-gratuits-avant-les-travaux/ | Rénover sa maison dans l'Indre: où trouver des conseils gratuits avant les travaux? | maison | Indre, Centre-Val de Loire
 
 ### Historique Radar lié
 
-- refresh | /articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/ | 2026-11-22T15:52:27.624Z
-- refresh | /articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/ | 2026-12-08T22:28:20.074Z
-- opportunity | /articles/evenements/festival-des-petits-explorateurs-2026-a-dijon-quels-ateliers-choisir-en-famille/ | 2026-10-30T03:27:02.483Z
-- opportunity | /articles/evenements/fete-foraine-de-dijon-2026-en-famille-horaires-maneges-et-budget/ | 2026-10-25T17:34:53.718Z
-- refresh | /articles/evenements/fete-foraine-de-dijon-2026-en-famille-horaires-maneges-et-budget/ | 2026-11-12T12:32:06.313Z
-- opportunity | /articles/evenements/foire-de-dijon-2026-en-famille-dates-ateliers-animaux-et-gratuites/ | 2026-10-21T16:31:41.000Z
-- opportunity | /articles/sorties/halloween-2026-a-france-miniature-en-famille/ | 2026-10-08T18:25:52.752Z
 - opportunity | /articles/evenements/halloween-2026-au-zoo-de-la-fleche-entree-offerte-aux-enfants-deguises/ | 2026-10-25T20:27:07.814Z
-- opportunity | /articles/evenements/marche-de-noel-100-cote-d-or-2026-a-dijon-samedi-ou-dimanche-avec-les-enfants/ | 2026-10-29T14:26:32.277Z
-- refresh | /articles/evenements/marche-de-noel-100-cote-d-or-2026-a-dijon-samedi-ou-dimanche-avec-les-enfants/ | 2026-11-28T09:34:30.839Z
+- refresh | /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | 2026-11-09T04:33:48.646Z
+- refresh | /articles/parentalite/laep-autour-d-annecy-trois-lieux-pour-jouer-avec-son-tout-petit/ | 2026-11-08T16:33:51.043Z
+- opportunity | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-10-16T17:46:42.470Z
+- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-07T00:30:17.397Z
+- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
+- opportunity | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-10-29T00:28:19.695Z
+- refresh | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-11-17T19:34:24.194Z
+- refresh | /articles/maison/meubles-d-occasion-en-meurthe-et-moselle-ou-acheter-donner-et-reparer/ | 2026-11-12T01:28:37.978Z
+- refresh | /articles/maison/meubles-d-occasion-en-meurthe-et-moselle-ou-acheter-donner-et-reparer/ | 2026-11-27T17:41:58.650Z
+- opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
+- opportunity | /articles/evenements/monument-jeu-d-enfant-2026-a-aigues-mortes-mini-sacre-ou-escape-game-avec-les-enfants/ | 2026-10-10T17:38:43.806Z
+- refresh | /articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/ | 2026-12-10T15:31:02.072Z
+- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
+- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
+- opportunity | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-10-30T18:26:56.039Z
+- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-11-17T09:28:43.094Z
+- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-12-02T12:28:07.855Z
+- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
+- opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
+- refresh | /articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/ | 2026-12-09T14:27:04.596Z
+- refresh | /articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/ | 2026-11-27T09:00:22.858Z
+- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
+- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-10-02T18:25:59.965Z
+- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-11-21T13:54:20.292Z
+- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-06T21:35:30.246Z
+- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
 
-### Phases 2 et 3
+## Travaux éditoriaux en cours
 
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
+### Publication en cours
 
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
+- Branche: automation/publication-20261214-0903-lieux-d-accueil-enfants-parents-dans-l-yonne-ou-aller-avec-un-enfant-d
+- HEAD: publication: phase 2 20261214-0903-lieux-d-accueil-enfants-parents-dans-l-yonne-ou-aller-avec-un-enfant-d
 
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
+---
+category: "vie-pratique"
+title: "LAEP dans l'Yonne: où aller avec un enfant de moins de 6 ans?"
+subtitle: "Adresses, contacts et conseils pour une première visite, d'Auxerre au nord du département"
+summary: "Découvrez les lieux d'accueil enfants-parents dans l'Yonne, leurs contacts, les conditions d'accès et des créneaux vérifiés pour venir avec votre enfant."
+keywords:
+  - "LAEP Yonne"
+  - "lieu accueil enfants parents Yonne"
+  - "LAEP Auxerre"
+  - "Espaces Parenthèses Yonne Nord"
+location:
+  department: "Yonne"
+  region: "Bourgogne-Franche-Comté"
+sources:
+  - title: "Caf de l'Yonne - Les lieux d'accueil enfants-parents et leurs contacts"
+    url: "https://www.caf.fr/allocataires/caf-de-l-yonne/offre-de-service/vie-personnelle/les-lieux-d-accueil-enfants-parents-laep"
+  - title: "Caf - Fonctionnement et conditions d'accès aux LAEP"
+    url: "https://caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep"
+  - title: "Ville d'Auxerre - Lieu d'accueil enfant-parent"
+    url: "https://www.auxerre.fr/lieu-daccueil-enfant-parent"
+  - title: "Ville de Migennes - La Parent'aise Ludique"
+    url: "https://www.ville-migennes.fr/Accueil/242/"
+  - title: "Communauté de communes Yonne Nord - Espaces Parenthèses et calendrier 2026-2027"
+    url: "https://yonne-nord.fr/vivre/petite-enfance/lieux-daccueil-enfants-parents/"
+---
+
+Un lieu d'accueil enfants-parents (LAEP) permet à un enfant de moins de 6 ans de jouer avec d'autres petits, tout en restant avec son parent ou un adulte de confiance. Pour les adultes, c'est aussi l'occasion de discuter avec d'autres familles ou des accueillants, sans rendez-vous éducatif à prendre. Dans l'Yonne, on trouve ces espaces aussi bien à Auxerre et à Sens que dans des communes plus petites.
+
+Ce n'est **ni une crèche ni une halte-garderie**: l'adulte accompagnateur reste sur place et demeure responsable de l'enfant. Le jeu est libre, sans programme à suivre ni obligation de participer à une activité. La [Caf explique le fonctionnement des LAEP](https://caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep): l'accueil est volontaire, anonyme et sans inscription préalable. Il est généralement gratuit, même si une petite participation peut être demandée dans certaines structures, par exemple pour une cotisation ou un goûter.
+
+## Où trouver un LAEP dans l'Yonne ?
+
+La [Caf de l'Yonne publie un annuaire des LAEP avec les numéros de contact](https://www.caf.fr/allocataires/caf-de-l-yonne/offre-de-service/vie-personnelle/les-lieux-d-accueil-enfants-parents-laep). Voici les lieux qu'elle recense, pour repérer celui à contacter près de chez vous:
+
+- **Auxerre:** Les Belles Rencontres, au 03 86 82 43 80.
+- **Avallon:** La P'tite Ruche, au 03 86 31 08 45.
+- **Bléneau, Champignelles et Saint-Sauveur-en-Puisaye:** Bulle de jeu et Ludo bulles, au 03 79 50 01 80. Demandez sur quelle commune se tient le prochain accueil.
+- **Joigny:** La Petite Madeleine, au 07 48 12 67 94.
+- **Migennes:** La Parent'aise Ludique, également présentée plus bas.
+- **Pont-sur-Yonne:** Espace Parenthèse, également présent à Villeneuve-la-Guyard selon son calendrier.
+- **Saint-Clément:** MJC La Fabrique, au 03 86 83 86 00.
+- **Senan:** Au jardin des bout'choux, au 03 86 62 13 53.
+- **Sens:** 1 2 3 Sourire, au 03 86 95 26 66.
+
+Cette liste sert à trouver un interlocuteur, pas à garantir une ouverture chaque jour: les horaires varient selon les lieux, les semaines et les vacances scolaires. Pour un déplacement, vérifiez toujours le créneau avec la structure.
+
+## Trois exemples pour préparer une visite
+
+### À Auxerre: plusieurs quartiers, des créneaux différents
+
+En complément de l'établissement Les Belles Rencontres mentionné par la Caf, la [Ville d'Auxerre décrit des accueils municipaux](https://www.auxerre.fr/lieu-daccueil-enfant-parent) dans plusieurs quartiers. Elle indique notamment un créneau **le mercredi de 9 h 30 à 11 h 30**, hors vacances scolaires, au **Relais petite enfance, 14 rue Michel-Lepeletier-de-Saint-Fargeau**, en centre-ville. D'autres accueils sont annoncés le mardi à Sainte-Geneviève et le vendredi à la Confluence, rive droite. Pour vérifier le lieu et l'ouverture avant de partir, contactez le service parentalité de la ville au **03 86 72 48 69**.
+
+### À Migennes: La Parent'aise Ludique
+
+La [mairie de Migennes présente La Parent'aise Ludique](https://www.ville-migennes.fr/Accueil/242/), **rue Rabelais**, comme un espace gratuit pour les moins de 6 ans et leurs accompagnateurs. Les séances sont annoncées **certains mercredis de 14 h à 17 h**, hors vacances scolaires: il ne faut donc pas supposer que le lieu ouvre tous les mercredis. Renseignements auprès du service municipal au **03 86 80 51 55** ou à **laep@ville-migennes.fr**.
+
+### Dans le nord de l'Yonne: les Espaces Parenthèses
+
+La communauté de communes Yonne Nord publie un [calendrier des Espaces Parenthèses jusqu'en juillet 2027](https://yonne-nord.fr/vivre/petite-enfance/lieux-daccueil-enfants-parents/). Deux adresses sont à distinguer:
+
+- **Pont-sur-Yonne:** 52 faubourg de Villeperrot. Un accueil figure au calendrier **vendredi 18 décembre 2026, de 9 h à 12 h**; les dates suivantes ne sont pas forcément des vendredis consécutifs.
+- **Villeneuve-la-Guyard:** 24 faubourg de Paris. Un accueil est prévu **mardi 5 janvier 2027, de 8 h 45 à 11 h 45**, puis selon les autres dates du planning publié.
+
+Ici, l'accueil est **gratuit, libre et sans inscription**. Les deux lieux annoncent une fermeture **du 28 décembre 2026 au 1er janvier 2027 inclus**. Pour vérifier une séance ou une éventuelle modification: **03 86 96 33 10** ou **espaceparenthese@ccyn.fr**. Le calendrier complet reste la référence pour les visites suivantes.
+
+## Comment se passe une première séance ?
+
+On vient avec l'enfant et on reste avec lui. Des accueillants sont présents pour recevoir les familles et permettre les échanges; l'enfant peut observer, manipuler des jeux, se rapprocher des autres à son rythme ou rester près de son adulte. Il n'y a pas de performance à attendre, ni d'obligation de raconter ses difficultés: les discussions se font si l'on en a envie.
+
+Pour une première visite, le plus utile est de **vérifier le lieu précis, le jour et l'horaire**. Une simple question par téléphone permet aussi de confirmer la gratuité, la tranche d'âge exacte et, si nécessaire, les conditions d'accès avec une poussette ou un enfant ayant des besoins particuliers. Les conditions matérielles peuvent différer d'une adresse à l'autre.
+
+Un LAEP peut notamment être intéressant quand un parent souhaite rencontrer d'autres adultes, quand un enfant découvre les jeux en groupe, ou simplement quand la famille cherche un moment partagé hors de la maison. En revanche, si vous avez besoin de faire garder votre enfant pendant votre absence, il faut rechercher une crèche, une assistante maternelle ou une halte-garderie: le LAEP ne remplit pas cette fonction.
+
+Si aucun lieu cité n'est proche de chez vous ou si les créneaux ne conviennent pas, consultez l'annuaire de la Caf de l'Yonne et la rubrique « Je recherche un lieu d'accueil enfant-parent » du portail **monenfant.fr**, vers laquelle la Caf renvoie pour retrouver les coordonnées actualisées.
+
+
+### Destination en cours
+
+- Branche: automation/destination-20261010-0720-vincennes
+- HEAD: content: destination candidate Vincennes
+
+---
+result: enriched
+kind: city
+name: "Vincennes"
+url: "/destinations/ile-de-france/val-de-marne/vincennes/"
+intro:
+  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
+sections:
+  - title: "Une journée sur place : associer le château au Parc floral"
+    paragraphs:
+      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
+      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
+  - title: "Sur deux jours, garder le zoo pour une autre sortie"
+    paragraphs:
+      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
+      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
+  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
+    paragraphs:
+      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
+accommodation:
+  title: "Où dormir selon les sorties prévues ?"
+  paragraphs:
+    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
+sources:
+  - title: "Fam Space - Destination Vincennes et ses deux articles"
+    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Château de Vincennes en famille"
+    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
+    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
+    accessedAt: "2026-10-10"
+  - title: "Ville de Paris - Parc floral de Paris"
+    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Informations pratiques"
+    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
+    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
+    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Services et conseils de visite"
+    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
+    accessedAt: "2026-10-10"
+---
+
+### Destination en cours
+
+- Branche: automation/destination-20261013-0112-haut-rhin
+- HEAD: content: destination Haut-Rhin enrichment candidate
+
+---
+result: enriched
+kind: department
+name: "Haut-Rhin"
+url: "/destinations/grand-est/haut-rhin/"
+intro:
+  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
+sections:
+  - title: "Colmar pour les villages, Mulhouse pour les musées"
+    paragraphs:
+      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
+      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
+  - title: "Deux parcs à Ungersheim : prévoir deux journées"
+    paragraphs:
+      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
+      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
+  - title: "Ne pas confondre train et bus touristique"
+    paragraphs:
+      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
+accommodation:
+  title: "Où se baser dans le Haut-Rhin ?"
+  paragraphs:
+    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
+sources:
+  - title: "Fam Space - Haut-Rhin"
+    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
+    accessedAt: "2026-10-13"
+  - title: "Mulhouse Tourisme - Transports en commun"
+    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
+    accessedAt: "2026-10-13"
+  - title: "Parc du Petit Prince - Informations pratiques"
+    url: "https://parcdupetitprince.com/infos-pratiques"
+    accessedAt: "2026-10-13"
+  - title: "Écomusée d'Alsace - Accès"
+    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
+    accessedAt: "2026-10-13"
+  - title: "Ville de Turckheim - Accès"
+    url: "https://www.turckheim.fr/acces-et-plan/"
+    accessedAt: "2026-10-13"
+  - title: "Office de tourisme de Colmar - Kut'zig"
+    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
+    accessedAt: "2026-10-13"
+---
+
+### Phase 1 - refresh
+
+Écris `radar-request.md` avec seulement la décision éditoriale:
+
+```yaml
+---
+action: start
+mode: refresh
+targetUrl: "/articles/categorie/slug/"
+decision: "Décision précise du lecteur à mieux servir"
+affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
+
+### Phase 1 - opportunity
+
+Écris le minimum éditorial nécessaire au futur article:
+
+```yaml
+---
+action: start
+mode: opportunity
+title: "Titre de travail"
+subtitle: "Sous-titre utile"
+summary: "Résumé"
+category: sorties
+location:
+  city: "Ville"
+  department: "Département"
+  region: "Région"
+keywords:
+  - "mot-clé utile"
+sources:
+  - title: "Source officielle"
+    url: "https://..."
+gscSignal: strong_page
+gscSourceUrl: "/articles/categorie/page-forte/"
+decision: "Décision précise du lecteur"
+affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
 
 ## Écriture autorisée
 
