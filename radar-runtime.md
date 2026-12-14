@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger"
+title: "Parents et jeunes enfants à Bergerac: où jouer et échanger ensemble?"
 subtitle: "Café des enfants, accueil itinérant ou lieu d'écoute: comment choisir dans le Bergeracois"
-summary: À Bergerac et dans les communes voisines, découvrez trois lieux parents-enfants, leurs âges d'accueil, tarifs et horaires indicatifs pour choisir une première visite.
+summary: "Café des enfants, accueils itinérants et LAEP à Bergerac et aux alentours: adresses, âges, tarifs et contacts pour préparer une première visite."
 slug: parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger
 status: published
 publishedAt: 2026-11-23T10:04:54+01:00
@@ -99,9 +102,13 @@ sources:
     url: https://la-cab.fr/parentalite/
   - title: "Communauté d'agglomération bergeracoise: petite enfance"
     url: https://la-cab.fr/de-0-a-6-ans-creches-et-relais-assistants-maternels-ram/
+  - title: "Pitchouns et Grands: coordonnées de l'association"
+    url: https://pitchounsetgrands.wordpress.com/contact/
+  - title: "Pitchouns et Grands: accueil itinérant"
+    url: https://pitchounsetgrands.wordpress.com/espace-enfants-parents-itinerants/
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(11)/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/index.md
   targetSha: d1d76ff55230e895cbc299845286979fb65719db
@@ -128,44 +135,55 @@ radar:
       - creche bergerac
 ---
 
-## Mission retenue
+À Bergerac et dans les communes voisines, plusieurs accueils permettent de jouer avec son enfant et de rencontrer d'autres familles. Le café associatif convient aussi aux enfants scolarisés, tandis que les accueils itinérants et Les Petits Cailloux proposent des rencontres de proximité. Dans chaque cas, l'adulte reste avec l'enfant.
 
-Actualiser le guide des accueils parents-enfants de Bergerac: corriger en priorité l'adresse de Pitchouns et Grands et distinguer ses deux formes d'itinérance, sans supprimer les informations encore valables des trois structures déjà présentées.
+## Pitchouns et Grands: le café des enfants à Bergerac
 
-## Pourquoi cette mission
+Le café accueille les enfants de **0 à 12 ans** avec leur accompagnant. Selon le programme, on y trouve des activités musicales, de motricité, de lecture et de création.
 
-Le snapshot GSC consolidé au 11 décembre montre 25 impressions du 28 au 30 novembre puis aucune du 9 au 11 décembre, avec signal « uncertain » et aucune requête comparable diagnostiquée. Ce n'est pas une preuve de perte de classement. En revanche, une erreur pratique indépendante est documentée: l'article envoie la famille à la Petite Maison Jean Moulin, rue des Frères Prêcheurs, alors que le **site actuel de Pitchouns et Grands** indique boulevard Beausoleil en face d'Avia. Le conseil municipal de Bergerac du 2 avril 2026 mentionne explicitement des locaux de l'association boulevard Beausoleil. Deux sources de la CAB continuent à afficher l'ancienne adresse: il faut signaler cette contradiction et ne pas envoyer aveuglément une famille à l'ancien local. Par ailleurs l'article omet le « café des enfants itinérant » gratuit dans les espaces publics de Bergerac, qui est différent de l'Escargot des Pitchouns dans les communes.
+**Adresse à vérifier avant de partir:** le [site de l'association](https://pitchounsetgrands.wordpress.com/contact/) indique boulevard Beausoleil, face à la station Avia, à Bergerac. L'agglomération mentionne encore la Petite Maison Jean Moulin, rue des Frères Prêcheurs. Demandez à l'association de confirmer le lieu exact de votre séance.
 
-## Décision du lecteur
+La [page petite enfance de l'agglomération](https://la-cab.fr/de-0-a-6-ans-creches-et-relais-assistants-maternels-ram/) indique une adhésion de **1 € par semaine, 2 € par mois ou 10 € par an** et les horaires suivants, à confirmer compte tenu de la différence d'adresse:
 
-Pouvoir choisir entre le café associatif (0–12 ans), ses animations mobiles en extérieur à Bergerac, l'Escargot des Pitchouns itinérant (0–6 ans) et le LAEP Les Petits Cailloux (0–3 ans révolus), avec des consignes fiables pour savoir où et quand venir et qui contacter.
+- Lundi, mardi et dimanche: 9 h à 12 h.
+- Mercredi et samedi: 9 h à 12 h et 15 h 30 à 18 h.
 
-## Faits à traiter
+Contact de l'association: **06 29 86 76 80**, pitchounsetgrands@hotmail.com. Ce numéro figure sur son propre site.
 
-- **Adresse critique de Pitchouns et Grands:** ancienne adresse indiquée dans l'article et sur la CAB, Petite Maison Jean Moulin rue des Frères Prêcheurs; adresse désormais publiée sur le site propre de l'association: boulevard Beausoleil (en face d'Avia). Le compte-rendu officiel du conseil municipal du 2 avril 2026 confirme les locaux boulevard Beausoleil. Des annuaires récents précisent 27 boulevard Beausoleil, mais faire confirmer par l'association le numéro exact, le point d'entrée et les horaires avant de l'affirmer comme lieu d'accueil inconditionnellement ouvert; aucun déplacement non vérifié. Réconcilier aussi l'éventuel maintien ponctuel d'activités à Jean Moulin, non établi à ce stade.
-- **Téléphone vérifié de l'association:** 06 29 86 76 80, confirmé par son site et son Linktree; adresse courriel pitchounsetgrands@hotmail.com. Une page CAB petite enfance affiche pour Pitchouns et Grands le 06 28 62 22 90, lequel correspond également aux Petits Cailloux: ne pas le recommander pour contacter Pitchouns et Grands.
-- **Café principal:** conserver accueil 0–12 ans, adhésion 1 €/semaine, 2 €/mois ou 10 €/an, ateliers, horaires indicatifs lundi et mardi matin, mercredi/samedi matin et après-midi, dimanche matin; les faire confirmer auprès de l'association compte tenu du changement de lieu. Préserver la distinction entre adhésion au café et accueils mobiles gratuits.
-- **Deux itinérances différentes:** (a) café des enfants itinérant gratuit et sans inscription dans les espaces publics de Bergerac, notamment parc Jean-Jaurès, Petit Clairat et secteur Restos du Cœur selon la CAB, horaires et points précis soumis à programmation; (b) « L'escargot des Pitchouns » 0–6 ans dans les communes/ALSH de La Force lundi, Sigoulès-et-Flaugeac mardi, Cours-de-Pile jeudi, Prigonrieux vendredi, 10 h–11 h en période scolaire selon la CAB, gratuit et sans inscription; certains vendredis aire d'accueil. Ne pas promettre un programme fixe non vérifié.
-- **Les Petits Cailloux:** préserver 13 boulevard Jean Moulin, 0–3 ans révolus, mardi/jeudi/vendredi 9 h–12 h, participation 0,20 € et téléphone 06 28 62 22 90; ces données figurent toujours sur la page officielle de l'agglomération. Accueil anonyme avec adulte accompagnant, non garderie.
-- **Conseil aux familles:** rappeler que les accompagnants restent présents et qu'aucun de ces lieux n'est un mode de garde. Conserver le lien pertinent vers le guide LAEP général et le renvoi aux crèches et au LAPS de l'agglomération; ne pas diluer l'article en un annuaire de services. Préserver les tarifs et les âges, pas de simple modification de date ni d'updatedAt sans correction substantielle.
+## Le café itinérant: jouer dehors dans Bergerac
 
-## Sources de départ
+La même association propose également des animations gratuites et sans inscription dans les espaces publics de la ville. Le [réseau parentalité du Bergeracois](https://la-cab.fr/parentalite/) cite notamment le parc Jean-Jaurès, le Petit Clairat et le secteur des Restos du Cœur. Demandez le programme, le lieu précis et les âges accueillis pour la prochaine séance avant de vous déplacer.
 
-- Association Pitchouns et Grands, page contact actuelle: https://pitchounsetgrands.wordpress.com/contact/
-- Association Pitchouns et Grands, annuaire des liens et contact: https://linktr.ee/pitchounsetgrands
-- Ville de Bergerac, séance du conseil municipal du 2 avril 2026, décision L20260029 (locaux boulevard Beausoleil): https://www.bergerac.fr/wp-content/uploads/2026/04/GPV-2-avril-ok.pdf
-- Communauté d'agglomération bergeracoise, parentalité: https://la-cab.fr/parentalite/
-- Communauté d'agglomération bergeracoise, petite enfance et Les Petits Cailloux: https://la-cab.fr/de-0-a-6-ans-creches-et-relais-assistants-maternels-ram/
-- Association Pitchouns et Grands, présentation de l'Escargot: https://pitchounsetgrands.wordpress.com/espace-enfants-parents-itinerants/
+## L'Escargot des Pitchouns: des rencontres près de chez soi
 
-## Affiliation
+Cet [accueil enfants-parents itinérant](https://pitchounsetgrands.wordpress.com/espace-enfants-parents-itinerants/) s'adresse aux enfants de **0 à 6 ans** accompagnés d'un adulte. Il permet de rencontrer d'autres familles sans rejoindre le centre de Bergerac.
 
-Aucune: trois structures et leurs permanences sont des services de proximité parentalité, gratuits ou à coût symbolique. Aucune réservation d'hébergement ni billetterie pertinente.
+L'agglomération annonce des séances gratuites et sans inscription, de 10 h à 11 h pendant les périodes scolaires:
 
-## Continuations internes
+- Lundi à La Force.
+- Mardi à Sigoulès-et-Flaugeac.
+- Jeudi à Cours-de-Pile.
+- Vendredi à Prigonrieux.
+- Certains vendredis sur l'aire d'accueil des gens du voyage.
 
-- Préserver le lien vers le guide Fam Space des LAEP pour expliquer leur fonctionnement, sans en refaire une description complète.
-- Laisser au service petite enfance de la CAB les démarches de garde, crèches, LAPS et préinscription; ne conserver ici qu'une orientation courte.
+Confirmez auprès de Pitchouns et Grands le calendrier et l'adresse de la séance, notamment autour des vacances scolaires.
+
+## Les Petits Cailloux: un espace de jeu et d'écoute pour les tout-petits
+
+Ce lieu d'accueil enfants-parents (LAEP) reçoit anonymement les enfants de **0 à 3 ans révolus**, accompagnés d'un parent, d'un grand-parent ou d'une assistante maternelle. Les enfants peuvent jouer, notamment avec des jeux de construction ou des livres, tandis que les adultes échangent avec les accueillants.
+
+L'agglomération indique les renseignements suivants:
+
+- Adresse: 13 boulevard Jean Moulin, 24100 Bergerac.
+- Horaires: mardi, jeudi et vendredi de 9 h à 12 h.
+- Participation: 0,20 € par accueil.
+- Contact: 06 28 62 22 90, lespetitscailloux.bergerac@gmail.com.
+
+Vérifiez les éventuelles fermetures avant votre première visite. Notre [guide des lieux d'accueil enfants-parents](https://www.fam-space.fr/articles/parentalite/laep-enfants-parents-gratuit-sans-inscription/) explique le fonctionnement de ces espaces.
+
+## Et si vous avez besoin d'un mode de garde?
+
+Ces accueils ne remplacent pas une garderie. Pour confier votre enfant à des professionnels, consultez plutôt les crèches et le lieu d'accueil ponctuel et solidaire (LAPS) présentés par le [service petite enfance de l'agglomération](https://la-cab.fr/de-0-a-6-ans-creches-et-relais-assistants-maternels-ram/).
 
 ## Article source exact à préserver et améliorer
 
@@ -263,13 +281,13 @@ Dans ces trois lieux, **l'adulte reste avec l'enfant**. Si vous cherchez à le c
 ### Articles proches préparés mécaniquement
 
 - /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | LAEP à Rennes: où jouer gratuitement avec son enfant? | parentalite | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/parentalite/laep-a-bastia-et-en-balagne-deux-lieux-gratuits-pour-les-tout-petits/ | LAEP à Bastia et en Balagne: deux lieux gratuits pour les tout-petits | parentalite | Bastia, Haute-Corse, Corse
-- /articles/parentalite/laep-autour-d-annecy-trois-lieux-pour-jouer-avec-son-tout-petit/ | LAEP autour d'Annecy: trois lieux pour jouer avec son tout-petit | parentalite | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
 - /articles/parentalite/la-maison-des-petits-pas-a-troyes-un-lieu-pour-souffler-avec-son-jeune-enfant/ | La Maison des Petits Pas à Troyes: un lieu pour souffler avec son jeune enfant | parentalite | Troyes, Aube, Grand Est
 - /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-gard-jouer-rencontrer-d-autres-familles-et-trouver-du-soutien/ | Lieux d'accueil enfants-parents dans le Gard: jouer, rencontrer d'autres familles et trouver du soutien | parentalite | Gard, Occitanie
-- /articles/parentalite/laep-a-caen-4-lieux-pour-venir-avec-un-enfant-sans-inscription/ | LAEP à Caen: 4 lieux pour venir avec un enfant sans inscription | parentalite | Caen, Calvados, Normandie
 - /articles/sorties/lascaux-iv-en-famille-decouvrir-les-peintures-et-choisir-sa-visite/ | Lascaux IV en famille: découvrir les peintures et choisir sa visite | sorties | Montignac-Lascaux, Dordogne, Nouvelle-Aquitaine
-- /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | Lieux d'accueil enfants-parents en Essonne: où rencontrer d'autres familles? | parentalite | Essonne, Île-de-France
+- /articles/parentalite/laep-a-bastia-et-en-balagne-deux-lieux-gratuits-pour-les-tout-petits/ | LAEP à Bastia et en Balagne: deux lieux gratuits pour les tout-petits | parentalite | Bastia, Haute-Corse, Corse
+- /articles/parentalite/laep-dans-l-herault-jouer-avec-son-enfant-et-rencontrer-d-autres-parents/ | LAEP dans l'Hérault: jouer avec son enfant et rencontrer d'autres parents | parentalite | Hérault, Occitanie
+- /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents | parentalite | Martinique
+- /articles/parentalite/laep-dans-l-orne-ou-jouer-gratuitement-avec-son-tout-petit/ | LAEP dans l'Orne: où jouer gratuitement avec son tout-petit ? | parentalite | Orne, Normandie
 - /articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/ | Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger | parentalite | Bergerac, Dordogne, Nouvelle-Aquitaine
 - /articles/bons-plans/deux-musees-a-perigueux-en-famille-gratuites-et-billet-jumele/ | Deux musées à Périgueux en famille: gratuités et billet jumelé | bons-plans | Périgueux, Dordogne, Nouvelle-Aquitaine
 - /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
@@ -282,14 +300,14 @@ Dans ces trois lieux, **l'adulte reste avec l'enfant**. Si vous cherchez à le c
 - /articles/sorties/chateau-de-castelnaud-avec-des-enfants-est-ce-une-bonne-sortie-selon-leur-age/ | Château de Castelnaud avec des enfants: est-ce une bonne sortie selon leur âge? | sorties | Castelnaud-la-Chapelle, Dordogne, Nouvelle-Aquitaine
 - /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
 - /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/ | Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles? | parentalite | Landes, Nouvelle-Aquitaine
+- /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | Lieux d'accueil enfants-parents en Essonne: où rencontrer d'autres familles? | parentalite | Essonne, Île-de-France
 - /articles/parentalite/trouver-un-mode-de-garde-dans-le-finistere-les-demarches-et-les-bons-contacts/ | Trouver un mode de garde dans le Finistère: les démarches et les bons contacts | parentalite | Finistère, Bretagne
-- /articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/ | Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit? | parentalite | Eure-et-Loir, Centre-Val de Loire
 
 ### Historique Radar lié
 
 - refresh | /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | 2026-12-04T06:31:35.038Z
 - refresh | /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | 2026-11-09T04:33:48.646Z
-- refresh | /articles/parentalite/laep-autour-d-annecy-trois-lieux-pour-jouer-avec-son-tout-petit/ | 2026-11-08T16:33:51.043Z
+- refresh | /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | 2026-12-01T12:33:11.563Z
 
 ### Phases 2 et 3
 
