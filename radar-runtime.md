@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,369 +8,1112 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-## Candidat validé de la phase précédente
-
----
-title: "Illusion Nantes en famille: jouer avec les trompe-l’œil"
-subtitle: Des défis à partager et les repères pour préparer cette sortie dans le centre de Nantes.
-summary: Que découvre-t-on à Illusion Nantes? Des idées pour explorer les trompe-l’œil avec les enfants, prévoir le budget et choisir son créneau.
-slug: illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil
-status: published
-publishedAt: 2026-11-27T14:07:42+01:00
-updatedAt: null
-category: sorties
-readingTime: 4
-publicationOrigin: region
-location:
-  city: Nantes
-  department: Loire-Atlantique
-  region: Pays de la Loire
-topic:
-  key: sorties|nantes|illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil|2026
-  keywords:
-    - Illusion Nantes en famille
-    - sortie enfants Nantes
-    - illusions d’optique
-image:
-  src: /images/articles/2026/11/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil.webp
-  alt: La place Royale et sa fontaine dans le centre de Nantes
-sources:
-  - title: "Illusion Nantes: présentation, tarifs et accès"
-    url: https://illusionnantes.fr/fr/
-  - title: "Illusion Nantes: questions fréquentes"
-    url: https://illusionnantes.fr/fr/faq
-  - title: "Illusion Nantes: réservation officielle"
-    url: https://illusionnantes.fr/fr/reservation
-  - title: "Oceania Hôtel de France Nantes: accès et contact"
-    url: https://www.oceaniahotels.com/oceania-hotel-de-france-nantes/acces-contact
-affiliate:
-  enabled: true
-  type: travel
-  destination: Nantes
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/sorties/(2026)/(11)/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/index.md
-  targetSha: cee2aa370d6f94835b87b4c63ab3b1bd94884999
-  targetUrl: /articles/sorties/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/
-  decision: Savoir si Illusion Nantes convient à sa famille, calculer le coût réel de la visite et du vestiaire, prévoir une durée adaptée aux enfants et choisir un billet/créneau en connaissant les conditions de report; si l'on dort sur place, identifier une configuration de couchages adaptée.
-  affiliationPotential: "Billet d'entrée Illusion Nantes déjà présent chez Tiqets et vérifié: billet non remboursable et non reprogrammable; conserver la proposition pratique sans promettre les tarifs du site. Pour un week-end, conserver l'Oceania Hôtel de France Nantes sur Booking.com: même établissement au 24 rue Crébillon et option familiale de deux chambres communicantes (un grand lit double, deux lits simples), vérifiées par recherche web de la fiche exacte et recoupées avec le site de l'hôtel; prix, disponibilité, caution et annulation non validés sans dates."
-  gsc:
-    retrievedAt: 2026-12-13T07:27:52.740Z
-    dataThrough: 2026-12-10
-    signal: coverage_loss
-    basis: "Visibilité récente : 63 impressions sur trois jours, puis 12 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.211), sans recul de classement comparable établi."
-    peakStart: 2026-12-05
-    peakEnd: 2026-12-07
-    recentStart: 2026-12-08
-    recentEnd: 2026-12-10
-    peakImpressions: 63
-    recentImpressions: 12
-    commonQueries: 1
-    positionDelta: -2
-    impressionRatio: 0.211
-    focusQueries:
-      - musee de l'illusion nantes tarif
-      - illusion nantes
-      - illusion nantes - musée de l'illusion photos
-      - photos de illusion nantes - musée de l'illusion
-      - illusion nantes musée de l illusion
----
-
-<!-- article-image-credit -->
-*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Place_Royale_-_Nantes_(FR44)_-_2022-09-19_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Au 3 rue Contrescarpe, dans le centre de Nantes, Illusion Nantes propose plus de 50 illusions et installations interactives. On y observe des trompe-l’œil, on prend la pose et on photographie des effets visuels surprenants. Une sortie à l’abri pour les jours pluvieux, avec un plaisir à partager: découvrir que, devant la même illusion, parents et enfants ne voient pas forcément la même chose.
-
-## Trois façons de jouer ensemble
-
-<!-- article-image-body:01 -->
-
-![Exemple de salle à double perspective à la Cité des sciences de Paris, illustrant une illusion optique](/images/articles/2026/11/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil-body-01.webp)
-
-*Photo: [mosso](https://commons.wikimedia.org/wiki/File:Ames_room_forced_perspective.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Le parcours présente notamment une salle renversée. Les photos et vidéos sont autorisées. Voici trois jeux à improviser selon les installations et l’envie des enfants.
-
-**Comparer ses impressions.** Devant un trompe-l’œil, chacun décrit ce qu’il voit avant d’écouter les autres. Quelle partie semble étrange? Voyez-vous la même chose? Laissez à chacun le temps de défendre son impression: découvrir que le parent hésite aussi fait partie du plaisir.
-
-**Tester une hypothèse.** Lorsqu’une installation invite à manipuler ou à changer de position, choisissez une seule chose à modifier. L’effet tient-il encore si l’on se décale? Que remarque-t-on de près? Les enfants proposent un essai, les adultes le réalisent, puis on inverse les rôles.
-
-**Construire une image impossible.** Dans la salle renversée, imaginez ensemble une pose avant de prendre la photo. Confiez ensuite le cadrage à l’enfant et comparez le résultat à ce que vous voyez dans la pièce. Quel détail permet de comprendre l’illusion?
-
-Ces jeux sont des suggestions pour votre visite, pas des animations annoncées par le lieu. Quelques installations explorées à fond peuvent suffire, sans transformer tout le parcours en exercice.
-
-## Est-ce une sortie pour votre famille?
-
-L’expérience conviendra surtout aux enfants qui aiment chercher une astuce, prendre la pose ou faire essayer quelque chose à leurs parents. Avec les plus jeunes, privilégiez la surprise et l’imitation, sans attendre qu’ils expliquent les phénomènes.
-
-Prévoyez environ une heure: le musée indique une durée habituelle de 45 minutes à 1 h 45 selon le rythme et le temps consacré aux photos. La réservation est recommandée, surtout les week-ends et pendant les vacances scolaires.
-
-## Le budget et la réservation
-
-Les tarifs annoncés par le lieu, vérifiés le 14 décembre 2026, sont:
-
-- 15 € par adulte à partir de 18 ans;
-- 12 € pour les 7 à 17 ans;
-- 14 € pour les étudiants, enseignants et personnes à mobilité réduite, sur justificatif.
-
-Comptez donc **54 € pour deux adultes et deux enfants de 7 à 17 ans**, sur cette base tarifaire. Certains créneaux moins fréquentés peuvent être moins chers, selon le calendrier.
-
-Les moins de 7 ans entrent gratuitement, avec une limite à connaître pour les fratries: **un seul enfant gratuit par adulte payant, y compris au tarif réduit**. Les petits supplémentaires sont facturés au tarif enfant. Le vestiaire facultatif coûte 1 € par objet déposé; vous pouvez garder vos sacs avec vous.
-
-Vous pouvez [consulter les disponibilités du billet d’entrée à Illusion Nantes sur Tiqets](https://www.tiqets.com/fr/activites-attractions-nantes-c66776/billets-pour-musee-de-l-illusion-de-nantes-billet-d-entree-p1135329/). Vérifiez les catégories et le total pour votre famille: les montants ci-dessus sont ceux du lieu, pas un devis Tiqets. **L’offre Tiqets consultée ne permet ni remboursement ni report.**
-
-Pour les achats directs, les informations du musée restent contradictoires: l’accueil annonce des billets non modifiables en cas d’annulation, tandis que la [FAQ du musée](https://illusionnantes.fr/fr/faq) annonce un déplacement sans frais jusqu’à trois heures avant la visite. Si cette souplesse compte pour vous, faites confirmer les conditions du billet choisi avant l’achat. La possibilité évoquée dans la FAQ ne doit pas être présumée applicable au billet Tiqets.
-
-## Choisir son horaire et venir
-
-<!-- article-image-body:02 -->
-
-![Croisement des tramways au pôle Commerce dans le centre de Nantes](/images/articles/2026/11/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil-body-02.webp)
-
-*Photo: [BN&Cie](https://commons.wikimedia.org/wiki/File:Crois%C3%A9e_trams_Nantes.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Le site officiel annonce une ouverture de **10 h à 18 h du lundi au jeudi**, et de **9 h à 20 h du vendredi au dimanche**. Il affiche également 9 h à 20 h pendant les vacances scolaires, en juillet et août et les jours fériés. Pour votre date, vérifiez le créneau proposé: la FAQ précise que le calendrier de réservation fait référence pour les ouvertures effectives. La dernière entrée est annoncée 45 minutes avant la fermeture.
-
-Le musée se trouve près de la place Royale. L’arrêt de tramway Commerce permet de poursuivre à pied jusqu’au 3 rue Contrescarpe.
-
-L’établissement annonce que tout le parcours est accessible en fauteuil roulant, avec un ascenseur desservant les niveaux. Les informations consultées ne précisent pas les conditions d’accueil des poussettes: contactez le lieu si vous avez besoin d’en garder une pendant la visite.
-
-## Rester une nuit dans le centre de Nantes
-
-Si cette sortie s’inscrit dans un week-end, le secteur Royale-Graslin permet de poursuivre les découvertes à pied. L’Oceania Hôtel de France se trouve au 24 rue Crébillon, près de la place Graslin. Pour quatre personnes, vous pouvez [examiner son offre familiale avec deux chambres communicantes sur Booking](https://www.booking.com/hotel/fr/de-france-nantes.fr.html). Cette catégorie comprend un grand lit double et deux lits simples. L’hôtel propose aussi des équipements pour bébés, notamment une baignoire et une chaise haute. Il ne dispose pas de parking privé et recommande le parking public Graslin à 300 m. Renseignez l’âge des enfants et sélectionnez cette catégorie pour vérifier la disponibilité, le prix total et les conditions d’annulation à vos dates.
-
-Pour compléter le séjour, notre [guide du musée Dobrée en famille](/articles/activites/musee-dobree-en-famille-a-nantes-jeux-et-parcours-selon-l-age/) présente les jeux et parcours selon l’âge, ainsi que le jardin pour une pause dehors.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/sorties/(2026)/(11)/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/index.md
-
----
-title: "Illusion Nantes en famille: jouer avec les trompe-l’œil"
-subtitle: Des défis à partager et les repères pour préparer cette sortie dans le centre de Nantes.
-summary: Que découvre-t-on à Illusion Nantes? Des idées pour explorer les trompe-l’œil avec les enfants, prévoir le budget et choisir son créneau.
-slug: illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil
-status: published
-publishedAt: 2026-11-27T14:07:42+01:00
-updatedAt: null
-category: sorties
-readingTime: 4
-publicationOrigin: region
-location:
-  city: Nantes
-  department: Loire-Atlantique
-  region: Pays de la Loire
-topic:
-  key: sorties|nantes|illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil|2026
-  keywords:
-    - Illusion Nantes en famille
-    - sortie enfants Nantes
-    - illusions d’optique
-image:
-  src: "/images/articles/2026/11/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil.webp"
-  alt: "La place Royale et sa fontaine dans le centre de Nantes"
-sources:
-  - title: "Illusion Nantes: présentation, tarifs et accès"
-    url: https://illusionnantes.fr/fr/
-  - title: "Illusion Nantes: questions fréquentes"
-    url: https://illusionnantes.fr/fr/faq
-  - title: "Illusion Nantes: réservation officielle"
-    url: https://illusionnantes.fr/fr/reservation
-  - title: "Oceania Hôtel de France Nantes: accès et contact"
-    url: https://www.oceaniahotels.com/oceania-hotel-de-france-nantes/acces-contact
-affiliate:
-  enabled: true
-  type: travel
-  destination: Nantes
----
-<!-- article-image-credit -->
-*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Place_Royale_-_Nantes_(FR44)_-_2022-09-19_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Au 3 rue Contrescarpe, dans le centre de Nantes, Illusion Nantes propose plus de 50 illusions et installations interactives. On y observe des trompe-l’œil, on prend la pose et on photographie des effets visuels surprenants. Une sortie à l’abri pour les jours pluvieux, avec un plaisir à partager: découvrir que, devant la même illusion, parents et enfants ne voient pas forcément la même chose.
-
-## Trois façons de jouer ensemble
-
-<!-- article-image-body:01 -->
-
-![Exemple de salle à double perspective à la Cité des sciences de Paris, illustrant une illusion optique](/images/articles/2026/11/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil-body-01.webp)
-
-*Photo: [mosso](https://commons.wikimedia.org/wiki/File:Ames_room_forced_perspective.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Le parcours fait une large place aux photos et présente notamment une salle renversée. Voici trois jeux à improviser selon les installations et l’envie des enfants.
-
-**Comparer ses impressions.** Devant un trompe-l’œil, chacun décrit ce qu’il voit avant d’écouter les autres. Quelle partie semble étrange? Voyez-vous la même chose? Laissez à chacun le temps de défendre son impression: découvrir que le parent hésite aussi fait partie du plaisir.
-
-**Tester une hypothèse.** Lorsqu’une installation invite à manipuler ou à changer de position, choisissez une seule chose à modifier. L’effet tient-il encore si l’on se décale? Que remarque-t-on de près? Les enfants proposent un essai, les adultes le réalisent, puis on inverse les rôles.
-
-**Construire une image impossible.** Dans la salle renversée, imaginez ensemble une pose avant de prendre la photo. Confiez ensuite le cadrage à l’enfant et comparez le résultat à ce que vous voyez dans la pièce. Quel détail permet de comprendre l’illusion?
-
-Ces jeux sont des suggestions pour votre visite, pas des animations annoncées par le lieu. Quelques installations explorées à fond peuvent suffire, sans transformer tout le parcours en exercice.
-
-## Est-ce une sortie pour votre famille?
-
-L’expérience conviendra surtout aux enfants qui aiment chercher une astuce, prendre la pose ou faire essayer quelque chose à leurs parents. Avec les plus jeunes, privilégiez la surprise et l’imitation, sans attendre qu’ils expliquent les phénomènes.
-
-La FAQ du lieu conseille de prévoir environ une heure, davantage si votre famille s’attarde sur les photos. La réservation est recommandée, surtout les week-ends et pendant les vacances scolaires.
-
-## Le budget et la réservation
-
-Les tarifs annoncés par le lieu, vérifiés le 27 novembre 2026, sont:
-
-- 15 € par adulte à partir de 18 ans;
-- 12 € pour les 7 à 17 ans;
-- 14 € pour les étudiants, enseignants et personnes à mobilité réduite, sur justificatif.
-
-Comptez donc **54 € pour deux adultes et deux enfants de 7 à 17 ans**, sur cette base tarifaire.
-
-Les moins de 7 ans entrent gratuitement, avec une limite à connaître pour les fratries: **un seul enfant gratuit par adulte payant, y compris au tarif réduit**. Les petits supplémentaires sont facturés au tarif enfant.
-
-Vous pouvez [consulter les disponibilités du billet d’entrée à Illusion Nantes sur Tiqets](https://www.tiqets.com/fr/activites-attractions-nantes-c66776/billets-pour-musee-de-l-illusion-de-nantes-billet-d-entree-p1135329/). Vérifiez les catégories et le total pour votre famille: les montants ci-dessus sont ceux du lieu, pas un devis Tiqets. **L’offre Tiqets consultée ne permet ni remboursement ni report.**
-
-Pour les achats directs, les informations du musée restent contradictoires: l’accueil annonce des billets non modifiables en cas d’annulation, tandis que la FAQ autorise un déplacement sans frais jusqu’à trois heures avant la visite. Si cette souplesse compte pour vous, faites confirmer les conditions du billet choisi avant l’achat. La possibilité évoquée dans la FAQ ne doit pas être présumée applicable au billet Tiqets.
-
-## Choisir son horaire et venir
-
-<!-- article-image-body:02 -->
-
-![Croisement des tramways au pôle Commerce dans le centre de Nantes](/images/articles/2026/11/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil-body-02.webp)
-
-*Photo: [BN&Cie](https://commons.wikimedia.org/wiki/File:Crois%C3%A9e_trams_Nantes.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Le site officiel annonce une ouverture de **10 h à 18 h du lundi au jeudi**, et de **9 h à 20 h du vendredi au dimanche**. Il affiche également 9 h à 20 h pendant les vacances scolaires, en juillet et août et les jours fériés. Pour votre date, vérifiez le créneau proposé: la FAQ précise que le calendrier de réservation fait référence pour les ouvertures effectives. La dernière entrée est annoncée 45 minutes avant la fermeture.
-
-Le musée se trouve près de la place Royale. L’arrêt de tramway Commerce permet de poursuivre à pied jusqu’au 3 rue Contrescarpe.
-
-L’établissement annonce que tout le parcours est accessible en fauteuil roulant, avec un ascenseur desservant les niveaux. Les informations consultées ne précisent pas les conditions d’accueil des poussettes: contactez le lieu si vous avez besoin d’en garder une pendant la visite.
-
-## Rester une nuit dans le centre de Nantes
-
-Si cette sortie s’inscrit dans un week-end, le secteur Royale-Graslin permet de poursuivre les découvertes à pied. L’Oceania Hôtel de France se trouve au 24 rue Crébillon, près de la place Graslin. Pour quatre personnes, vous pouvez [examiner son offre familiale avec deux chambres communicantes sur Booking](https://www.booking.com/hotel/fr/de-france-nantes.fr.html). Renseignez l’âge des enfants et sélectionnez cette catégorie pour vérifier la disponibilité, le prix total et les conditions d’annulation à vos dates.
-
-Pour compléter le séjour, notre [guide du musée Dobrée en famille](/articles/activites/musee-dobree-en-famille-a-nantes-jeux-et-parcours-selon-l-age/) présente les jeux et parcours selon l’âge, ainsi que le jardin pour une pause dehors.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/evenements/la-folle-journee-de-nantes-2027-en-famille-decouvrir-beethoven-avec-les-enfants/ | La Folle Journée de Nantes 2027 en famille: découvrir Beethoven avec les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/ | Noël à Nantes 2026: marché de Noël et Voyage en hiver en famille | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/sorties/musee-de-l-illusion-de-bordeaux-en-famille-experiences-et-conseils-de-visite/ | Musée de l'Illusion de Bordeaux en famille: expériences et conseils de visite | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/utopiales-2026-a-nantes-en-famille-dates-billets-et-conseils-pour-preparer-la-visite/ | Utopiales 2026 à Nantes en famille: dates, billets et conseils pour préparer la visite | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/activites/musee-dobree-en-famille-a-nantes-jeux-et-parcours-selon-l-age/ | Musée Dobrée en famille à Nantes: jeux et parcours selon l’âge | activites | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/bons-plans/pass-nantes-en-famille-en-2026-tarifs-visites-incluses-et-alternatives-gratuites/ | Pass Nantes en famille en 2026: tarifs, visites incluses et alternatives gratuites | bons-plans | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/cuisine/atelier-cuisine-parent-enfant-a-nantes-gratuit-au-breil-ou-cours-prive/ | Ateliers cuisine parent-enfant à Nantes: où cuisiner ensemble? | cuisine | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Nantes: où aller avec un enfant de moins de 6 ans ? | parentalite | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes: vacances de février et mars 2027 | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/sorties/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/ | Illusion Nantes en famille: jouer avec les trompe-l’œil | sorties | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/festi-momes-2026-a-nantes-quelle-seance-choisir-selon-l-age-des-enfants/ | Festi'Mômes 2026 à Nantes: séances, spectacles et tarifs en famille | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/maison/broyeur-de-vegetaux-a-nantes-metropole-acheter-a-plusieurs-ou-profiter-des-operations-gratuites/ | Broyeur de végétaux à Nantes Métropole: acheter à plusieurs ou profiter des opérations gratuites ? | maison | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/vie-pratique/tarification-solidaire-naolib-a-nantes-combien-paie-une-famille-et-comment-faire-la-demande/ | Tarification solidaire Naolib à Nantes: combien paie une famille et comment faire la demande? | vie-pratique | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/folie-plantes-nantes-2026-famille/ | Folie des plantes 2026 à Nantes: un week-end gratuit à découvrir en famille | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/voyages/saint-nazaire-en-famille-paquebots-sous-marin-et-balade-en-bord-de-mer/ | Saint-Nazaire en famille: paquebots, sous-marin et balade en bord de mer | voyages | Saint-Nazaire, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
-- /articles/sorties/ocearium-du-croisic-en-famille-animations-tarifs-et-visite/ | Océarium du Croisic en famille: animations, tarifs et visite | sorties | Le Croisic, Loire-Atlantique, Pays de la Loire
-- /articles/bons-plans/chateau-de-chateaubriant-en-famille-une-sortie-a-petit-budget/ | Château de Châteaubriant en famille, une sortie à petit budget | bons-plans | Châteaubriant, Loire-Atlantique, Pays de la Loire
-- /articles/sorties/abbaye-de-jumieges-en-famille-quelle-visite-choisir-avec-les-enfants/ | Abbaye de Jumièges en famille: quelle visite choisir avec les enfants? | sorties | Jumièges, Seine-Maritime, Normandie
-- /articles/sorties/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/ | Musée de la Marine à Toulon en famille: navires, plongée et jeux | sorties | Toulon, Var, Provence-Alpes-Côte d’Azur
-- /articles/sorties/dragon-de-calais-en-famille-embarquer-ou-l-observer-depuis-la-plage/ | Dragon de Calais en famille: embarquer ou l’observer depuis la plage | sorties | Calais, Pas-de-Calais, Hauts-de-France
-- /articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/ | À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents | sorties | San-Nicolao, Haute-Corse, Corse
-
-### Historique Radar lié
-
-- opportunity | /articles/evenements/festi-momes-2026-a-nantes-quelle-seance-choisir-selon-l-age-des-enfants/ | 2026-10-17T11:48:00.184Z
-- refresh | /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | 2026-10-17T18:40:41.973Z
-- refresh | /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | 2026-11-02T06:34:10.210Z
-- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
-- opportunity | /articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/ | 2026-10-24T15:27:41.430Z
-- refresh | /articles/bons-plans/pass-nantes-en-famille-en-2026-tarifs-visites-incluses-et-alternatives-gratuites/ | 2026-11-11T11:27:51.931Z
-- refresh | /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | 2026-12-10T03:29:43.787Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-13T07:27:52.740Z",
+  "dataThrough": "2026-12-10",
+  "from": "2026-11-13",
+  "refresh": [
+    {
+      "url": "/articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/",
+      "title": "Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille",
+      "category": "cuisine",
+      "publishedAt": "2026-11-23T13:58:41+01:00",
+      "location": {
+        "city": "Aigues-Mortes",
+        "department": "Gard",
+        "region": "Occitanie"
+      },
+      "ageDays": 20,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 84,
+      "recentImpressions": 1,
+      "score": 249,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 84 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "recette fougasse d'aigues mortes",
+        "recette fougasse d'aigues-mortes",
+        "fougasse d'aigues mortes recette",
+        "fougasse aigues mortes",
+        "recettes fougasse d'aigues mortes"
+      ]
+    },
+    {
+      "url": "/articles/sorties/illusion-nantes-en-famille-jouer-avec-les-trompe-l-oeil/",
+      "title": "Illusion Nantes en famille: jouer avec les trompe-l’œil",
+      "category": "sorties",
+      "publishedAt": "2026-11-27T14:07:42+01:00",
+      "location": {
+        "city": "Nantes",
+        "department": "Loire-Atlantique",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 63,
+      "recentImpressions": 12,
+      "score": 153,
+      "signal": "coverage_loss",
+      "basis": "Visibilité récente : 63 impressions sur trois jours, puis 12 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.211), sans recul de classement comparable établi.",
+      "commonQueries": 1,
+      "positionDelta": -2,
+      "impressionRatio": 0.211,
+      "focusQueries": [
+        "musee de l'illusion nantes tarif",
+        "illusion nantes",
+        "illusion nantes - musée de l'illusion photos",
+        "photos de illusion nantes - musée de l'illusion",
+        "illusion nantes musée de l illusion"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/transports-scolaires-optymo-dans-le-territoire-de-belfort-quelle-carte-choisir/",
+      "title": "Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-27T14:01:23+01:00",
+      "location": {
+        "city": "",
+        "department": "Territoire de Belfort",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-12-01",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 44,
+      "recentImpressions": 14,
+      "score": 90,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 44 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "optymo",
+        "pass optymo",
+        "transport en commun belfort",
+        "carte optymo",
+        "faire une carte optymo"
+      ]
+    },
+    {
+      "url": "/articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/",
+      "title": "Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature",
+      "category": "activites",
+      "publishedAt": "2026-12-02T05:03:48+01:00",
+      "location": {
+        "city": "Dijon",
+        "department": "Côte-d'Or",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 11,
+      "rapidDrop": true,
+      "peakStart": "2026-12-04",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 40,
+      "recentImpressions": 14,
+      "score": 78,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 40 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 1 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 1,
+      "positionDelta": 1,
+      "impressionRatio": 0.4,
+      "focusQueries": [
+        "chouette jeu dijon",
+        "chasse au trésor dijon"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/pass-chateaux-du-loir-et-cher-quelles-economies-en-famille/",
+      "title": "Pass châteaux du Loir-et-Cher: quelles économies en famille ?",
+      "category": "bons-plans",
+      "publishedAt": "2026-11-25T19:59:08+01:00",
+      "location": {
+        "city": "",
+        "department": "Loir-et-Cher",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 18,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 30,
+      "recentImpressions": 4,
+      "score": 78,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 30 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "pass chateaux",
+        "pass chateau"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/",
+      "title": "Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger",
+      "category": "parentalite",
+      "publishedAt": "2026-11-23T10:04:54+01:00",
+      "location": {
+        "city": "Bergerac",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 20,
+      "rapidDrop": true,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 25,
+      "recentImpressions": 0,
+      "score": 75,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "lieu accueil parents enfants Bergerac",
+        "Pitchouns et Grands Bergerac",
+        "Les Petits Cailloux Bergerac",
+        "Escargot des Pitchouns"
+      ]
+    },
+    {
+      "url": "/articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/",
+      "title": "Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux",
+      "category": "activites",
+      "publishedAt": "2026-11-15T00:25:33+01:00",
+      "location": {
+        "city": "Nice",
+        "department": "Alpes-Maritimes",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 28,
+      "rapidDrop": true,
+      "peakStart": "2026-11-16",
+      "peakEnd": "2026-11-18",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 22,
+      "recentImpressions": 0,
+      "score": 66,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Parc Phoenix en famille",
+        "activité avec enfants à Nice",
+        "serre tropicale Nice"
+      ]
+    },
+    {
+      "url": "/articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/",
+      "title": "À Lyon, découvrir l’impression sur soie en famille chez Brochier",
+      "category": "activites",
+      "publishedAt": "2026-11-27T21:33:58+01:00",
+      "location": {
+        "city": "Lyon",
+        "department": "Rhône",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 22,
+      "recentImpressions": 2,
+      "score": 60,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "atelier Brochier Lyon en famille",
+        "impression sur soie",
+        "visite artisanat Lyon"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/",
+      "title": "Langres en famille: deux musées gratuits le premier dimanche du mois",
+      "category": "bons-plans",
+      "publishedAt": "2026-11-18T01:02:48+01:00",
+      "location": {
+        "city": "Langres",
+        "department": "Haute-Marne",
+        "region": "Grand Est"
+      },
+      "ageDays": 25,
+      "rapidDrop": true,
+      "peakStart": "2026-12-04",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 22,
+      "recentImpressions": 2,
+      "score": 60,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "musées gratuits Langres",
+        "sortie famille Haute-Marne",
+        "premier dimanche du mois Langres"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/manger-local-dans-le-val-d-oise-paniers-fermes-et-repas-de-saison/",
+      "title": "Manger local dans le Val-d'Oise: paniers, fermes et repas de saison",
+      "category": "cuisine",
+      "publishedAt": "2026-11-19T00:06:54+01:00",
+      "location": {
+        "city": "",
+        "department": "Val-d'Oise",
+        "region": "Île-de-France"
+      },
+      "ageDays": 24,
+      "rapidDrop": true,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-01",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 22,
+      "recentImpressions": 3,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "producteurs locaux Val-d'Oise",
+        "panier légumes Cergy",
+        "vente directe ferme Val-d'Oise",
+        "cuisine de saison en famille"
+      ]
+    },
+    {
+      "url": "/articles/voyages/ilet-chancel-en-famille-kayak-iguanes-et-vestiges/",
+      "title": "Îlet Chancel en famille: kayak, iguanes et vestiges",
+      "category": "voyages",
+      "publishedAt": "2026-11-30T18:24:40+01:00",
+      "location": {
+        "city": "Le Robert",
+        "department": "Martinique",
+        "region": "Martinique"
+      },
+      "ageDays": 13,
+      "rapidDrop": true,
+      "peakStart": "2026-12-02",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 21,
+      "recentImpressions": 5,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "îlet Chancel en famille",
+        "kayak Le Robert",
+        "iguanes Martinique"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/",
+      "title": "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?",
+      "category": "evenements",
+      "publishedAt": "2026-11-21T05:58:01+01:00",
+      "location": {
+        "city": "",
+        "department": "Lozère",
+        "region": "Occitanie"
+      },
+      "ageDays": 22,
+      "rapidDrop": true,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival Contes et Rencontres 2027",
+        "spectacles famille Lozère",
+        "conte Lozère février 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/",
+      "title": "Festival de l'illusion à Deauville 2027: le spectacle de magie en famille",
+      "category": "evenements",
+      "publishedAt": "2026-12-02T01:35:15+01:00",
+      "location": {
+        "city": "Deauville",
+        "department": "Calvados",
+        "region": "Normandie"
+      },
+      "ageDays": 11,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 23,
+      "recentImpressions": 6,
+      "score": 51,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival international de l'illusion Deauville 2027",
+        "Mandrake Tour",
+        "spectacle magie famille Calvados"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-03T15:35:55.581Z",
+      "location": {
+        "city": "Haute-Goulaine",
+        "department": "Loire-Atlantique",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 40,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-04",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 451,
+      "recentImpressions": 266,
+      "score": 185,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Merveilleuse Histoire du Père Noël Goulaine 2026",
+        "spectacle Noël château de Goulaine enfants",
+        "billets horaires Noël Haute-Goulaine"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "publishedAt": "2026-09-24T05:57:30+02:00",
+      "location": {
+        "city": "Saint-Goazec",
+        "department": "Finistère",
+        "region": "Bretagne"
+      },
+      "ageDays": 80,
+      "rapidDrop": false,
+      "peakStart": "2026-11-19",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-12-04",
+      "recentEnd": "2026-12-10",
+      "peakImpressions": 1371,
+      "recentImpressions": 1194,
+      "score": 177,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël à Trévarez 2026",
+        "Trévarez en famille"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/cirque-de-noel-2026-au-mans-horaires-tarifs-et-seance-a-choisir-avec-des-enfants/",
+      "title": "Cirque de Noël 2026 au Mans: horaires, tarifs et séance à choisir avec des enfants",
+      "category": "evenements",
+      "recentImpressions": 1146,
+      "recentClicks": 38,
+      "recentPosition": 6.763,
+      "retention": 1.53
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 346,
+      "recentClicks": 17,
+      "recentPosition": 4.488,
+      "retention": 1.018
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 223,
+      "recentClicks": 12,
+      "recentPosition": 5.413,
+      "retention": 1.689
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 1194,
+      "recentClicks": 8,
+      "recentPosition": 8.535,
+      "retention": 0.871
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 292,
+      "recentClicks": 8,
+      "recentPosition": 8.726,
+      "retention": 0.93
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 1973,
+      "recentClicks": 7,
+      "recentPosition": 8.001,
+      "retention": 1.186
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 442,
+      "recentClicks": 6,
+      "recentPosition": 7.532,
+      "retention": 0.863
+    },
+    {
+      "url": "/articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/",
+      "title": "Noël à Brive 2026 en famille: animations, dates et parcours",
+      "category": "evenements",
+      "recentImpressions": 289,
+      "recentClicks": 6,
+      "recentPosition": 8.031,
+      "retention": 0.983
+    },
+    {
+      "url": "/articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/",
+      "title": "Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants?",
+      "category": "cuisine",
+      "recentImpressions": 95,
+      "recentClicks": 6,
+      "recentPosition": 6.663,
+      "retention": 2.794
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-grignan-dates-tarifs-et-visite-en-famille/",
+      "title": "Noël 2026 au château de Grignan: dates, tarifs et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 82,
+      "recentClicks": 6,
+      "recentPosition": 7.622,
+      "retention": 0.911
+    }
+  ],
+  "excluded": {
+    "expired": 225,
+    "cooling": 64
+  },
+  "warnings": [
+    "Certaines fenêtres de requêtes ne retournent aucune ligne GSC: 3.",
+    "Données Windsor.ai en cache lors du relevé (âge maximal: 359 min).",
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const lastRefresh = history
+      .filter((item) => item.url === page && item.mode === "refresh")
+      .map((item) => item.publishedAt)
+      .sort()
+      .at(-1);
+    const cooling = Boolean(
+      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+    );
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || cooling
+        ? 0
+        : Math.max(rapidScore, weeklyDecline, clickPotentialScore) +
+          (reviewDue ? 35 : 0);
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
