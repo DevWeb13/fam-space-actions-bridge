@@ -591,3 +591,4 @@ automation/image-20261213-hero-balata-mayotte-46202f1b|15def43c746ca75d1f20fd388
 automation/image-20261213-annecy-limoges-jumieges-rochelle-75e924ed|b240b0fd0854f750f8657668595f464351b20954
 automation/image-20261213-annecy-limoges-jumieges-rochelle-75e924ed|2d3da89fe338d3dbdc1ee73f25a3d74a8aa6f805
 automation/image-20261213-mazamet-morbihan-e2c2195|e2c21957e33a57613d8a4c821e71a7bc07225cc8
+automation/image-20261213-mazamet-morbihan-e2c2195|c9d77dc059e6ef247f57139646de6ae43f69b322
