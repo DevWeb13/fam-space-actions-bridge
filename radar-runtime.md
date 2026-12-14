@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: À Lyon, découvrir l’impression sur soie en famille chez Brochier
 subtitle: Rue Romarin, les artisans montrent comment les couleurs deviennent des motifs
-summary: Dans l’atelier Brochier à Lyon, observez en famille les gestes de l’impression sur soie et choisissez entre découverte libre, visite guidée et initiation.
+summary: À Lyon, découvrez les gestes des soyeux chez Brochier et choisissez entre accès libre, visite guidée, peinture sur soie et impression au cadre selon l'âge et le budget.
 slug: a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier
 status: published
 publishedAt: 2026-11-27T21:33:58+01:00
@@ -111,13 +114,19 @@ sources:
     url: https://visites.brochiersoieries.com/atelier-d-impression-brochier-soieries/
   - title: "Office du tourisme de Lyon: musée Soieries Brochier au Grand Hôtel-Dieu"
     url: https://www.visiterlyon.com/sortir/culture-et-loisirs/culture-et-musees/visites-et-ateliers/brochier-soieries-130-ans-de-soie-d-or-et-d-argent
+  - title: "Brochier Soieries: présentation de la peinture sur soie"
+    url: https://www.brochiersoieries.com/atelier-peinture-soie-lyon-brochier/
+  - title: "Brochier Soieries: initiation au peint-main"
+    url: https://visites.brochiersoieries.com/produit/atelier-de-soierie-initiation-au-peint-main-sur-soie-lyon/
+  - title: "Brochier Soieries: horaires des boutiques"
+    url: https://www.brochiersoieries.com/nos-boutiques/
 affiliate:
   enabled: true
   type: travel
   destination: Lyon
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/activites/(2026)/(11)/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/index.md
   targetSha: 031a996ef708233c0cf314cad50e8f893b6ba637
@@ -142,49 +151,90 @@ radar:
       - atelier Brochier Lyon en famille
       - impression sur soie
       - visite artisanat Lyon
+reviewAt: 2027-01-03
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [Corentin Eustacchi](https://commons.wikimedia.org/wiki/File:Rue_Romarin_(Lyon,_2026).jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Actualiser « À Lyon, découvrir l'impression sur soie en famille chez Brochier » pour distinguer clairement les **quatre expériences** au 33 rue Romarin : découverte libre gratuite, visite guidée, **peint-main sur soie dès 8 ans selon Brochier**, initiation à **l'impression au cadre dès 15 ans**. Préserver la présentation de l'atelier en activité, les explications techniques, les crédits des deux images, les accès et l'autre adresse du musée Brochier.
+Au 33 rue Romarin, dans le centre de Lyon, l’atelier Brochier imprime et peint des étoffes sous les yeux des visiteurs. Sur les longues tables, un dessin se construit couleur après couleur. Pour les enfants curieux de comprendre comment un motif apparaît sur un foulard, ce lieu de production en activité donne à voir des gestes précis et des outils étonnants. La découverte libre est gratuite; une visite guidée permet d’en suivre les explications.
 
-## Pourquoi cette mission
+## Un dessin, plusieurs passages de couleur
 
-Dans le snapshot GSC préparé, baisse de **22 à 3 impressions** sur les fenêtres étudiées, `rapidDrop: true`, signal `needs_query_check`: **aucune perte de classement démontrée**. La motivation éditoriale indépendante est solide : l'article dit que seule une initiation de 250 € dès 15 ans permet de créer un carré de soie, alors que Brochier vend aussi un atelier **différent**, de peinture sur soie dès 8 ans et à partir de 160 €. C'est une lacune décisive pour une famille, et non une simple modification de date. Les articles Fougasse, Dijon, Bergerac, Îles de loisirs et musée d'Aurillac ont déjà fait l'objet de passages récents; l'article Lyon n'est pas dans l'historique Radar du runtime.
+<!-- article-image-body:01 -->
 
-## Décision du lecteur
+![Cadre de sérigraphie, raclette et charnières de maintien](/images/articles/2026/11/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier-body-01.webp)
 
-Permettre au parent de choisir une expérience réellement accessible à l'âge de ses enfants, sans confondre observer une démonstration, visiter avec un guide, peindre au pinceau et imprimer avec un cadre; calculer le coût et sélectionner la réservation compatible.
+*Photo: [Squeegee](https://commons.wikimedia.org/wiki/File:Screen_Stretch_screen_and_squeegee_and_hinge_clamps.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Faits à traiter
+<!-- /article-image-body:01 -->
 
-- **Peint-main sur soie** avec Philippine : **2 heures**, **dès 8 ans selon la maison**, **à partir de 160 € par participant**, à partir de **2 personnes** selon la présentation officielle du 29 avril 2026. Matériel fourni, carré personnel fixé et façonné puis expédié par la poste. La fiche de billetterie officielle confirme âge, durée, lieu et prix de départ.
-- **Ne pas confondre** avec l'initiation **à l'impression au cadre**, **2 heures**, **250 € par personne**, **dès 15 ans**, **3 participants maximum** selon la fiche de réservation. Préserver la réserve sur l'autre page qui parle de « à partir de trois personnes ».
-- **GetYourGuide peinture sur soie** : produit partenaire retrouvé, même atelier/lieu et même création, mais **contradiction interne** entre « dès 8 ans » dans la description et « enfants de moins de 10 ans » dans la rubrique d'exclusion. Ne pas affirmer que les 8-9 ans peuvent réserver ce produit; orienter vers confirmation directe de l'admissibilité de leur âge. **GetYourGuide visite guidée** : produit partenaire existant, dès 10 ans, annoncé 50 minutes, tandis que Brochier affiche 1 h et 12 € adulte/8 € moins de 15 ans; comparer le prix réel du partenaire aux dates choisies.
-- **Accès libre gratuit** sous réserve du fonctionnement de l'atelier; visite guidée sans fabrication personnelle; préserver 33 rue Romarin (entrée par la cour), métro Croix-Paquet et Hôtel de Ville, contraintes d'accès à l'étage et distinction avec le musée au **18 quai Jules Courmont**.
-- **Horaires spéciaux** : la page dédiée à l'atelier annonce **24 décembre à 13 h et 25 décembre fermés**, tandis que la page des boutiques mentionne une fermeture du 24 décembre après 13 h au **26 décembre inclus**, ainsi que les 1er et 2 janvier. Les deux pages ne concordent pas complètement : faire confirmer **ouverture et démonstrations** avant une sortie de fêtes; ne pas généraliser les horaires de boutique à tous les rendez-vous de visite.
-- Ne pas supprimer les informations encore exactes sur l'impression au cadre, l'impression à la planche, la peinture sur panne de velours, les deux photographies et leurs licences.
+Le cadre d’impression fonctionne comme un pochoir très fin. Une toile tendue dans un châssis laisse passer la couleur à certains endroits et la bloque ailleurs. L’artisan fait glisser une racle sur cette surface pour déposer la pâte colorée sur la soie.
 
-## Sources de départ
+Chaque couleur possède son cadre. Leur placement précis permet de réunir les différentes parties du dessin. Une seule couleur ne révèle qu’une partie du motif; les passages suivants le complètent.
 
-- https://www.brochiersoieries.com/atelier-peinture-soie-lyon-brochier/
-- https://visites.brochiersoieries.com/produit/atelier-de-soierie-initiation-au-peint-main-sur-soie-lyon/
-- https://visites.brochiersoieries.com/produit/initiation-a-limpression-au-cadre-a-la-lyonnaise/
-- https://visites.brochiersoieries.com/atelier-d-impression-brochier-soieries/
-- https://www.brochiersoieries.com/nos-boutiques/
-- https://www.getyourguide.com/fr-fr/lyon-l295/lyon-visite-guidee-du-dernier-atelier-lyonnais-d-impression-sur-soie-t1083852/
-- https://www.getyourguide.com/fr-fr/lyon-l295/lyon-creez-votre-propre-foulard-en-soie-t671348/
-- https://www.booking.com/hotel/fr/central-atypique-t3-parking-prive-opera-terreaux.fr.html
+Après l’impression, le tissu sèche, puis la vapeur fixe les colorants sur les fibres. Viennent ensuite le lavage et le contrôle de qualité.
 
-## Affiliation
+L’impression à la planche utilise un autre outil: un bloc de bois gravé, appliqué comme un tampon. Brochier conserve des planches anciennes et les emploie encore pour certaines créations.
 
-Les **deux offres GetYourGuide** directement liées au sujet sont vérifiées par leur fiche : proposer naturellement la **visite** et le **peint-main**, sans lien d'achat officiel concurrent pour la même prestation. Pour le peint-main, mentionner expressément la contradiction sur l'âge minimum du partenaire. Le cadre dès 15 ans reste une prestation distincte. Préserver le logement Booking.com existant : l'accès direct a présenté une vérification antirobot, mais le repli web a confirmé l'identité, l'adresse, les deux chambres, la cuisine, la mezzanine basse et un parking annoncé; tarifs par date, disponibilité, caution et configuration exacte des lits restent à confirmer. Aucune attribution de commission testée.
+À l’étage, le geste change avec la peinture sur panne de velours. Les motifs existent déjà en relief dans le tissu et sont colorés au pinceau. Les colorants, très liquides, se diffusent facilement: leur dosage demande une grande précision.
 
-## Continuations internes
+Avec les enfants, quelques pistes suffisent pour accompagner l’observation:
 
-- Préserver le renvoi vers la destination [Lyon en famille](/destinations/auvergne-rhone-alpes/rhone/lyon/) sans développer une seconde page touristique générale.
-- Ne pas confondre **l'atelier rue Romarin** et le **musée au Grand Hôtel-Dieu**; limiter la présentation du second à une courte orientation utile.
-- Préserver l'article existant, ses images et informations pratiques sans allonger artificiellement le texte ni modifier `updatedAt` pour la seule variation des horaires.
+- Repérer où un motif recommence sur la longueur du tissu.
+- Suivre ce qu’une nouvelle couleur ajoute au dessin.
+- Comparer les empreintes obtenues par impression et les nuances créées au pinceau.
+
+## Découverte libre ou visite guidée?
+
+**L’accès libre permet un passage spontané, sans réservation.** L’office du tourisme de Lyon confirme sa gratuité et la possibilité d’observer les imprimeurs sur leur site de production. Les gestes visibles dépendent du travail en cours.
+
+**La visite guidée aide à comprendre l’ensemble des opérations.** Les imprimeurs expliquent la préparation des étoffes et des couleurs, les techniques d’impression, le séchage et la fixation. Une démonstration de peinture sur velours est également annoncée à l’étage.
+
+Brochier indique une durée d’une heure et affiche, sur sa billetterie, 12 € par adulte et 8 € pour les moins de 15 ans. Ces tarifs constituent un repère et ne garantissent pas le prix proposé par un autre vendeur.
+
+Pour choisir une séance, vous pouvez [consulter les disponibilités de la visite guidée Brochier sur GetYourGuide](https://www.getyourguide.com/fr-fr/lyon-l295/lyon-guided-visit-of-the-last-silk-printing-workshop-in-lyon-t1083852/). **Cette offre s’adresse aux participants à partir de 10 ans** et annonce 50 minutes, avec des séances en français ou en anglais. Prévoyez environ une heure sur place et sélectionnez la langue souhaitée avant de vérifier le prix total et les conditions de réservation.
+
+La limite d’âge indiquée concerne cette offre guidée. Pour une visite avec un enfant plus jeune, demandez directement à l’atelier quelle formule convient.
+
+## Peindre son carré de soie dès 8 ans
+
+Pour créer un foulard sans manipuler les cadres, Brochier propose une initiation à la peinture sur soie avec Philippine. Pendant **2 heures**, les participants choisissent leurs motifs et appliquent les couleurs au pinceau. Le matériel est fourni; la maison fixe les couleurs, confectionne le carré et l'expédie ensuite à domicile.
+
+La maison annonce cette activité **dès 8 ans, à partir de 160 € par personne**, avec un minimum de deux participants selon sa présentation. Comptez donc au moins 320 € pour deux personnes au tarif de départ.
+
+Vous pouvez [consulter l'atelier de peinture sur soie sur GetYourGuide](https://www.getyourguide.com/fr-fr/lyon-l295/lyon-creez-votre-propre-foulard-en-soie-t671348/). Attention: la description évoque les enfants dès 8 ans, mais les conditions excluent les moins de 10 ans. Pour un enfant de 8 ou 9 ans, contactez Brochier avant tout achat afin de confirmer une formule adaptée. Vérifiez le prix et les places pour votre groupe.
+
+## Imprimer son propre carré de soie dès 15 ans
+
+La visite guidée est une découverte des savoir-faire, sans réalisation personnelle d’un foulard.
+
+Pour manipuler les cadres et imprimer ses couleurs, Brochier propose une **initiation distincte de deux heures, à partir de 15 ans**, au tarif annoncé de 250 € par personne. Le carré de soie est ensuite fixé, confectionné et envoyé par courrier.
+
+Les pages officielles divergent sur l’effectif: la présentation générale mentionne une initiation à partir de trois personnes, tandis que la fiche de réservation indique trois participants maximum. Faites confirmer les conditions de participation avant d’organiser cette séance en famille.
+
+## Préparer sa venue rue Romarin
+
+L’entrée de l’atelier se trouve **au 33 rue Romarin, dans le 1er arrondissement, par la cour**. Brochier indique environ deux minutes de marche depuis Croix-Paquet, sur la ligne C du métro, ou cinq minutes depuis Hôtel de Ville - Louis Pradel, sur la ligne A.
+
+Selon les horaires publiés par l’atelier, l’accès libre et la boutique ouvrent:
+
+- Le lundi et le vendredi, de 9 h 30 à 13 h et de 14 h à 18 h.
+- Du mardi au jeudi, de 9 h 30 à 13 h et de 14 h à 18 h 30.
+- Le samedi, de 9 h à 13 h et de 14 h à 18 h.
+
+L’atelier est fermé le dimanche. Ces horaires ne correspondent pas aux départs des visites guidées. Pour les fêtes de fin d'année 2026, la [page des horaires de l'atelier](https://visites.brochiersoieries.com/atelier-d-impression-brochier-soieries/) annonce une fermeture le 24 décembre à 13 h et le 25 décembre. La [page des boutiques](https://www.brochiersoieries.com/nos-boutiques/) indique aussi le 26 décembre et les 1er et 2 janvier 2027 pour la boutique de l'atelier. Confirmez l'ouverture et les démonstrations avant de partir au **04 72 07 97 83**.
+
+La démonstration de peinture se déroule à l’étage. Si un membre de la famille a besoin d’un accès sans escalier, faites préciser les espaces accessibles avant de réserver.
+
+Attention enfin à l’adresse: le [musée Soieries Brochier au Grand Hôtel-Dieu](https://www.visiterlyon.com/sortir/culture-et-loisirs/culture-et-musees/visites-et-ateliers/brochier-soieries-130-ans-de-soie-d-or-et-d-argent), au 18 quai Jules Courmont, est un autre lieu. Pour découvrir les imprimeurs au travail, rendez-vous rue Romarin.
+
+## Prolonger la sortie par un week-end à Lyon
+
+Pour séjourner près de l’atelier, l’[appartement Central & Atypique T3 Parking privé Opéra/Terreaux sur Booking.com](https://www.booking.com/hotel/fr/central-atypique-t3-parking-prive-opera-terreaux.fr.html), au 24 rue Pizay, présente deux chambres et une cuisine. Un point à examiner avec des enfants: l’annonce décrit une mezzanine de 1,60 m de hauteur. La fiche retrouvée annonce un logement pour cinq personnes, avec deux lits doubles et un lit simple, une baignoire, un lave-linge et un parking gratuit à proximité. Un lit bébé gratuit sur demande est annoncé pour les 0-3 ans, sans lit d'appoint; des frais pouvant atteindre 300 € en cas de dommages sont mentionnés. Vérifiez la sécurité de la mezzanine, la disposition des couchages, la disponibilité du lit bébé, les conditions de stationnement, le tarif total et les conditions d'annulation aux dates choisies.
+
+Pour compléter le séjour, retrouvez nos [repères pour découvrir Lyon en famille](/destinations/auvergne-rhone-alpes/rhone/lyon/), entre Vieux-Lyon, Fourvière et parc de la Tête d’Or.
 
 ## Article source exact à préserver et améliorer
 
