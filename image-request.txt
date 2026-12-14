@@ -594,3 +594,4 @@ automation/image-20261213-mazamet-morbihan-e2c2195|e2c21957e33a57613d8a4c821e71a
 automation/image-20261213-mazamet-morbihan-e2c2195|c9d77dc059e6ef247f57139646de6ae43f69b322
 automation/image-20261214-rodez-bar-aube-d1359608|d13596087bfbdb90ce7f18336da18bbff4f7702a
 automation/image-20261214-rodez-bar-aube-d1359608|e9c14b5d2eff1ccc377096d5f68205fd963c5725
+automation/image-20261214-guerande-avignon-yonne-ae14142a|ae14142ac83cbbeeca89ecd2c58731c3f4d191e7
