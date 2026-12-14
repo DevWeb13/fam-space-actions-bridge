@@ -596,3 +596,4 @@ automation/image-20261214-rodez-bar-aube-d1359608|d13596087bfbdb90ce7f18336da18b
 automation/image-20261214-rodez-bar-aube-d1359608|e9c14b5d2eff1ccc377096d5f68205fd963c5725
 automation/image-20261214-guerande-avignon-yonne-ae14142a|ae14142ac83cbbeeca89ecd2c58731c3f4d191e7
 automation/image-20261214-guerande-avignon-yonne-ae14142a|f457046a5f574b82b0de2e2b932f1c55b28dff0d
+automation/image-20261214-haute-loire-c90e8c4c|c90e8c4cffad7a26aa1f9645cbf3596fa85c099a
