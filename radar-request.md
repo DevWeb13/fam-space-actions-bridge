@@ -1,5 +1,16 @@
 ---
 action: advance
+sources:
+  - title: "Pays des Herbiers: tarifs Puy du Fou 2026-2027"
+    url: "https://www.ot-lesherbiers.fr/puy-du-fou-2026-2027/"
+  - title: "Puy du Fou: guide CSE 2027"
+    url: "https://w4.puydufou.com/hubfs/G%C3%A9n%C3%A9ral/Brochures%202027/Brochures%20unifi%C3%A9es%202027/Puy%20du%20Fou%20Guide%20CSE%202027.pdf"
+  - title: "Pays des Herbiers: venir sur le territoire"
+    url: "https://www.ot-lesherbiers.fr/venir-au-pays-des-herbiers/"
+  - title: "Pays des Herbiers: vacances accessibles"
+    url: "https://www.ot-lesherbiers.fr/vacances-accessibles-hebergements-et-loisirs/"
+  - title: "Domaine Mélusine: cottage quatre personnes"
+    url: "https://www.domainemelusine.com/hebergement/cottage-4-personnes/"
 radarReview:
   summary: "Grilles 2027 et calculs recoupés auprès de deux offices de tourisme; dates estivales Cinéscénie précisées, prix dernière minute ajoutés. Tiqets propose une fiche un jour et une fiche multijours, disponibilité saison principale non confirmée. Booking direct bloqué, recherche alternative retrouvant la fiche exacte et recoupement du cottage avec le domaine. Route Noël vérifiée publiquement. Liens directs officiels concurrents retirés."
   sources:
