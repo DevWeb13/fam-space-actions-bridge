@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,385 +8,1103 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-## Candidat validé de la phase précédente
-
----
-title: "Langres en famille: deux musées gratuits le premier dimanche du mois"
-subtitle: Diderot, archéologie et promenade dans la cité fortifiée de Haute-Marne
-summary: À Langres, la Maison des Lumières Denis Diderot et le Musée d'Art et d'Histoire ouvrent gratuitement leurs collections permanentes le premier dimanche du mois. Dates, horaires et idées de visite en famille.
-slug: langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois
-status: published
-publishedAt: 2026-11-18T01:02:48+01:00
-updatedAt: null
-category: bons-plans
-readingTime: 4
-location:
-  city: Langres
-  department: Haute-Marne
-  region: Grand Est
-topic:
-  key: bons-plans|langres|langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois|2026
-  keywords:
-    - musées gratuits Langres
-    - sortie famille Haute-Marne
-    - premier dimanche du mois Langres
-image:
-  src: /images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois.webp
-  alt: Vue extérieure du Musée d'art et d'histoire de Langres en Haute-Marne
-sources:
-  - title: Musées de Langres - Premier dimanche du mois
-    url: https://www.musees-langres.fr/agenda/premier-dimanche-du-mois/
-  - title: Musées de Langres - Agenda
-    url: https://www.musees-langres.fr/agenda/
-  - title: Musées de Langres - Présentation et coordonnées
-    url: https://www.musees-langres.fr/
-  - title: Musées de Langres - Horaires
-    url: https://www.musees-langres.fr/non-classe/horaires/
-  - title: Musées de Langres - Tarifs
-    url: https://www.musees-langres.fr/infos-pratiques/infos-pratiques/
-affiliate:
-  enabled: true
-  type: travel
-  destination: Langres
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/bons-plans/(2026)/(11)/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/index.md
-  targetSha: a006222a3d6aad7aca04831eb33825e15c3ea31f
-  targetUrl: /articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/
-  decision: Choisir entre dimanche gratuit, visite en semaine et ateliers de vacances selon l'âge et le budget.
-  affiliationPotential: Conserver les deux appartements Booking.com existants, identifiés par recherche alternative; aucune billetterie partenaire exacte identifiée.
-  gsc:
-    retrievedAt: 2026-12-14T06:52:36.096Z
-    dataThrough: 2026-12-11
-    signal: needs_query_check
-    basis: "Visibilité récente : 22 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie."
-    peakStart: 2026-12-04
-    peakEnd: 2026-12-06
-    recentStart: 2026-12-09
-    recentEnd: 2026-12-11
-    peakImpressions: 22
-    recentImpressions: 5
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - musées gratuits Langres
-      - sortie famille Haute-Marne
-      - premier dimanche du mois Langres
-reviewAt: 2027-01-04
----
-
-<!-- article-image-credit -->
-*Photo: [Ji-Elle](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27art_et_d%27histoire_de_Langres_(1).jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-À Langres, cité fortifiée de Haute-Marne, deux musées permettent de passer un après-midi culturel en famille sans payer d'entrée. **Chaque premier dimanche du mois, leurs collections permanentes sont gratuites**. Entre les idées de Denis Diderot, les objets archéologiques et les œuvres d'art, chacun peut choisir sa découverte avant une promenade dans le centre historique.
-
-## Deux musées à découvrir avec les enfants
-
-<!-- article-image-body:01 -->
-
-![Façade de la Maison des Lumières Denis Diderot à Langres](/images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois-body-01.webp)
-
-*Photo: [C DIMEY 5252](https://commons.wikimedia.org/wiki/File:LANGRES_(_52_)_la_Maison_des_Lumi%C3%A8res_Denis_Diderot.jpg) - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-### La Maison des Lumières Denis Diderot: livres, images et grandes idées
-
-Né à Langres en 1713, Denis Diderot a codirigé avec Jean le Rond d'Alembert l'*Encyclopédie*, un projet destiné à rassembler et diffuser les connaissances de son époque.
-
-À la Maison des Lumières, livres, documents, œuvres et objets racontent le siècle des Lumières. Pour intéresser les enfants, cherchez ensemble une image ou une planche illustrant un métier: que reconnaissent-ils, et comment ce travail a-t-il changé depuis? Une visite particulièrement intéressante pour les enfants plus grands, sensibles aux inventions et aux questions.
-
-**Adresse:** 1, place Pierre Burelle, 52200 Langres.
-
-### Le Musée d'Art et d'Histoire: des objets de la Préhistoire aux tableaux
-
-Les collections du Musée d'Art et d'Histoire vont de la Préhistoire au XXe siècle. Elles associent archéologie et beaux-arts, ce qui permet de varier les découvertes au fil des salles.
-
-Avec de jeunes visiteurs, choisissez trois objets et imaginez ensemble leur usage. Devant une peinture, chacun peut montrer un détail que les autres n'avaient pas remarqué. Ces petits jeux se font librement, sans animation organisée.
-
-**Adresse:** place du Centenaire, 52200 Langres.
-
-Les deux établissements sont présentés sur le [site des Musées de Langres](https://www.musees-langres.fr/).
-
-## Une heure ou tout un après-midi?
-
-<!-- article-image-body:02 -->
-
-![Maquette de la statue de Denis Diderot exposée au Musée d'Art et d'Histoire de Langres](/images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois-body-02.webp)
-
-*Photo: [TaupeGun](https://commons.wikimedia.org/wiki/File:Maquette_statue_Diderot_2.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Pour une sortie courte, choisissez un seul musée et prévoyez environ 45 minutes à une heure, à ajuster selon les enfants. Les amateurs d'objets anciens préféreront peut-être le Musée d'Art et d'Histoire; ceux qui aiment les livres et les idées pourront commencer par la Maison des Lumières.
-
-Si vous disposez de l'après-midi, visitez quelques salles du premier musée, faites une pause dans le centre ancien, puis rejoignez le second. Vous pouvez aussi profiter des remparts et des rues historiques de Langres sans chercher à tout parcourir.
-
-## Quel budget prévoir, même hors dimanche gratuit?
-
-Le [billet commun aux deux musées](https://www.musees-langres.fr/infos-pratiques/infos-pratiques/) coûte 8 € au plein tarif et 4,50 € au tarif réduit, notamment pour les 12-18 ans. Les moins de 12 ans entrent gratuitement toute l'année. Deux adultes accompagnés de deux enfants de moins de 12 ans paient donc 16 € pour les collections hors dimanche gratuit.
-
-## Dimanche gratuit du 3 janvier 2027
-
-Les deux musées ouvrent de 13 h 30 à 17 h 30. L'[agenda officiel](https://www.musees-langres.fr/agenda/) annonce une visite guidée gratuite à 14 h 30 à la Maison des Lumières et une autre à 16 h autour de l'exposition *Faire corps* au Musée d'Art et d'Histoire. Le cours de dessin proposé séparément coûte 20 €.
-
-## Ateliers des vacances de Noël 2026
-
-Chaque séance coûte 3 € par enfant et nécessite une réservation.
-
-- Mardi 22 décembre, Maison des Lumières: carte de Noël en gravure pour les 7-11 ans de 14 h à 15 h 30, puis carte au tampon pour les 4-6 ans de 16 h 15 à 17 h 15.
-- Lundi 28 décembre, Musée d'Art et d'Histoire: fabrication d'un vitrail en papier pour les 7-11 ans de 14 h à 15 h 30, puis pour les 4-6 ans de 16 h 15 à 17 h 15.
-
-Réservez auprès des musées au 03 25 86 86 86 ou à accueil.musees@langres.fr.
-
-## Informations pratiques
-
-Les deux musées sont situés dans le centre de Langres. En temps normal, la Maison des Lumières ferme le lundi et le Musée d'Art et d'Histoire le mardi. En hiver, les horaires habituels sont de 13 h 30 à 17 h 30. Les deux établissements ferment le 25 décembre et le 1er janvier. Vérifiez les [horaires officiels](https://www.musees-langres.fr/non-classe/horaires/) avant de partir, notamment en cas de fermeture exceptionnelle.
-
-Pour vérifier les horaires, l'accès avec une poussette, les conditions d'accessibilité ou une visite guidée, contactez les musées au **03 25 86 86 86** ou à **accueil.musees@langres.fr**. Retrouvez également les coordonnées et horaires sur leur [site officiel](https://www.musees-langres.fr/).
-
-L'entrée gratuite concerne les collections permanentes. Prévoyez séparément les frais de déplacement et les éventuelles activités payantes.
-
-## Prolonger la visite à Langres
-
-<!-- article-image-body:03 -->
-
-![Vue d'une portion des remparts historiques de Langres](/images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois-body-03.webp)
-
-*Photo: [Celeda](https://commons.wikimedia.org/wiki/File:Langres,_remparts.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:03 -->
-
-Pour les familles venues de plus loin, une nuit sur place permet de découvrir les remparts et le centre ancien à un rythme plus tranquille. Deux hébergements avec cuisine peuvent convenir: [Le vieux Langres, dans le centre historique](https://www.booking.com/hotel/fr/appartement-au-centre-ville-historique-de-langres.fr.html), et [l'appartement proche des remparts](https://www.booking.com/hotel/fr/appartement-proche-des-remparts-langres.fr.html). Le premier, au 17 rue Cardinal Morlot, accueille quatre personnes dans deux chambres avec lits doubles, dont une en mezzanine. Un lit parapluie est annoncé; vérifiez les escaliers et la protection de la mezzanine avec de jeunes enfants. Le second, avenue de Chaumont, accueille cinq personnes dans deux chambres avec deux lits doubles et un simple; il annonce du stationnement gratuit dans la rue et des frais éventuels pour dommages pouvant atteindre 300 €. Vérifiez les équipements bébé, le prix total, les conditions de séjour et les disponibilités aux dates choisies.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/bons-plans/(2026)/(11)/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/index.md
-
----
-title: "Langres en famille: deux musées gratuits le premier dimanche du mois"
-subtitle: Diderot, archéologie et promenade dans la cité fortifiée de Haute-Marne
-summary: À Langres, la Maison des Lumières Denis Diderot et le Musée d'Art et d'Histoire ouvrent gratuitement leurs collections permanentes le premier dimanche du mois. Dates, horaires et idées de visite en famille.
-slug: langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois
-status: published
-publishedAt: 2026-11-18T01:02:48+01:00
-updatedAt: null
-category: bons-plans
-readingTime: 4
-location:
-  city: Langres
-  department: Haute-Marne
-  region: Grand Est
-topic:
-  key: bons-plans|langres|langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois|2026
-  keywords:
-    - musées gratuits Langres
-    - sortie famille Haute-Marne
-    - premier dimanche du mois Langres
-image:
-  src: "/images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois.webp"
-  alt: "Vue extérieure du Musée d'art et d'histoire de Langres en Haute-Marne"
-sources:
-  - title: Musées de Langres - Premier dimanche du mois
-    url: https://www.musees-langres.fr/agenda/premier-dimanche-du-mois/
-  - title: Musées de Langres - Agenda
-    url: https://www.musees-langres.fr/agenda/
-  - title: Musées de Langres - Présentation et coordonnées
-    url: https://www.musees-langres.fr/
-  - title: Musées de Langres - Horaires
-    url: https://www.musees-langres.fr/non-classe/horaires/
-affiliate:
-  enabled: true
-  type: travel
-  destination: Langres
----
-<!-- article-image-credit -->
-*Photo: [Ji-Elle](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27art_et_d%27histoire_de_Langres_(1).jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-À Langres, cité fortifiée de Haute-Marne, deux musées permettent de passer un après-midi culturel en famille sans payer d'entrée. **Chaque premier dimanche du mois, leurs collections permanentes sont gratuites**. Entre les idées de Denis Diderot, les objets archéologiques et les œuvres d'art, chacun peut choisir sa découverte avant une promenade dans le centre historique.
-
-## Deux musées à découvrir avec les enfants
-
-<!-- article-image-body:01 -->
-
-![Façade de la Maison des Lumières Denis Diderot à Langres](/images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois-body-01.webp)
-
-*Photo: [C DIMEY 5252](https://commons.wikimedia.org/wiki/File:LANGRES_(_52_)_la_Maison_des_Lumi%C3%A8res_Denis_Diderot.jpg) - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-### La Maison des Lumières Denis Diderot: livres, images et grandes idées
-
-Né à Langres en 1713, Denis Diderot a codirigé avec Jean le Rond d'Alembert l'*Encyclopédie*, un projet destiné à rassembler et diffuser les connaissances de son époque.
-
-À la Maison des Lumières, livres, documents, œuvres et objets racontent le siècle des Lumières. Pour intéresser les enfants, cherchez ensemble une image ou une planche illustrant un métier: que reconnaissent-ils, et comment ce travail a-t-il changé depuis? Une visite particulièrement intéressante pour les enfants plus grands, sensibles aux inventions et aux questions.
-
-**Adresse:** 1, place Pierre Burelle, 52200 Langres.
-
-### Le Musée d'Art et d'Histoire: des objets de la Préhistoire aux tableaux
-
-Les collections du Musée d'Art et d'Histoire vont de la Préhistoire au XXe siècle. Elles associent archéologie et beaux-arts, ce qui permet de varier les découvertes au fil des salles.
-
-Avec de jeunes visiteurs, choisissez trois objets et imaginez ensemble leur usage. Devant une peinture, chacun peut montrer un détail que les autres n'avaient pas remarqué. Ces petits jeux se font librement, sans animation organisée.
-
-**Adresse:** place du Centenaire, 52200 Langres.
-
-Les deux établissements sont présentés sur le [site des Musées de Langres](https://www.musees-langres.fr/).
-
-## Une heure ou tout un après-midi?
-
-<!-- article-image-body:02 -->
-
-![Maquette de la statue de Denis Diderot exposée au Musée d'Art et d'Histoire de Langres](/images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois-body-02.webp)
-
-*Photo: [TaupeGun](https://commons.wikimedia.org/wiki/File:Maquette_statue_Diderot_2.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Pour une sortie courte, choisissez un seul musée et prévoyez environ 45 minutes à une heure, à ajuster selon les enfants. Les amateurs d'objets anciens préféreront peut-être le Musée d'Art et d'Histoire; ceux qui aiment les livres et les idées pourront commencer par la Maison des Lumières.
-
-Si vous disposez de l'après-midi, visitez quelques salles du premier musée, faites une pause dans le centre ancien, puis rejoignez le second. Vous pouvez aussi profiter des remparts et des rues historiques de Langres sans chercher à tout parcourir.
-
-## Dates et horaires des prochains dimanches gratuits
-
-La [gratuité annoncée par les musées](https://www.musees-langres.fr/agenda/premier-dimanche-du-mois/) concerne les **collections permanentes** des deux établissements, chaque premier dimanche du mois.
-
-Les prochains rendez-vous inscrits à l'[agenda officiel](https://www.musees-langres.fr/agenda/) sont **dimanche 6 décembre 2026** et **dimanche 3 janvier 2027**, avec une ouverture **de 13 h 30 à 17 h 30**.
-
-Pour ces deux dates, le programme annonce une visite guidée des collections de la Maison des Lumières à **14 h 30**, puis une visite de l'exposition *Faire corps* au Musée d'Art et d'Histoire à **16 h**, dans le cadre du dimanche gratuit. D'autres activités, comme les cours de dessin, peuvent être payantes: vérifiez toujours leurs conditions particulières.
-
-**À noter:** une ancienne page générale mentionne également une ouverture le matin, mais les horaires d'hiver et les annonces datées de décembre et janvier indiquent uniquement l'après-midi. Fiez-vous à l'agenda de votre date de visite et confirmez les horaires avant de partir.
-
-## Informations pratiques
-
-Les deux musées sont situés dans le centre de Langres. En temps normal, la Maison des Lumières ferme le lundi et le Musée d'Art et d'Histoire le mardi. Des fermetures exceptionnelles peuvent intervenir.
-
-Pour vérifier les horaires, l'accès avec une poussette, les conditions d'accessibilité ou une visite guidée, contactez les musées au **03 25 86 86 86** ou à **accueil.musees@langres.fr**. Retrouvez également les coordonnées et horaires sur leur [site officiel](https://www.musees-langres.fr/).
-
-L'entrée gratuite concerne les collections permanentes. Prévoyez séparément les frais de déplacement et les éventuelles activités payantes.
-
-## Prolonger la visite à Langres
-
-<!-- article-image-body:03 -->
-
-![Vue d'une portion des remparts historiques de Langres](/images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois-body-03.webp)
-
-*Photo: [Celeda](https://commons.wikimedia.org/wiki/File:Langres,_remparts.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:03 -->
-
-Pour les familles venues de plus loin, une nuit sur place permet de découvrir les remparts et le centre ancien à un rythme plus tranquille. Deux hébergements avec cuisine peuvent convenir: [Le vieux Langres, dans le centre historique](https://www.booking.com/hotel/fr/appartement-au-centre-ville-historique-de-langres.fr.html), et [l'appartement proche des remparts](https://www.booking.com/hotel/fr/appartement-proche-des-remparts-langres.fr.html). Tous deux proposent deux chambres. Vérifiez la capacité d'accueil, les conditions pour les enfants, le prix et la disponibilité pour vos dates.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/cuisine/visiter-la-divine-fromagerie-a-illoud-en-famille-prix-horaires-et-conseils/ | Visiter la Divine Fromagerie à Illoud en famille: prix, horaires et conseils | cuisine | Illoud, Haute-Marne, Grand Est
-- /articles/bons-plans/deux-musees-a-perigueux-en-famille-gratuites-et-billet-jumele/ | Deux musées à Périgueux en famille: gratuités et billet jumelé | bons-plans | Périgueux, Dordogne, Nouvelle-Aquitaine
-- /articles/parentalite/cote-parents-52-une-ecoute-gratuite-pour-les-parents-en-haute-marne/ | Côté Parents 52: une écoute gratuite pour les parents en Haute-Marne | parentalite | Saint-Dizier, Haute-Marne, Grand Est
-- /articles/bons-plans/musees-gratuits-autour-de-rouen-lesquels-choisir-avec-des-enfants/ | Musées gratuits autour de Rouen: lesquels choisir avec des enfants ? | bons-plans | Rouen, Seine-Maritime, Normandie
-- /articles/bons-plans/pass-4-musees-a-saint-etienne-est-il-interessant-pour-une-famille/ | Pass 4 musées à Saint-Étienne: est-il intéressant pour une famille? | bons-plans | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
-- /articles/parentalite/laep-a-bastia-et-en-balagne-deux-lieux-gratuits-pour-les-tout-petits/ | LAEP à Bastia et en Balagne: deux lieux gratuits pour les tout-petits | parentalite | Bastia, Haute-Corse, Corse
-- /articles/bons-plans/musees-de-niort-en-famille-le-donjon-et-bernard-d-agesci-a-petit-budget/ | Musées de Niort en famille: le Donjon et Bernard d’Agesci à petit budget | bons-plans | Niort, Deux-Sèvres, Nouvelle-Aquitaine
-- /articles/bons-plans/musees-de-sete-en-famille-gratuites-tarifs-reduits-et-pass/ | Musées de Sète en famille: gratuités, tarifs réduits et pass | bons-plans | Sète, Hérault, Occitanie
-- /articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/ | Langres en famille: deux musées gratuits le premier dimanche du mois | bons-plans | Langres, Haute-Marne, Grand Est
-- /articles/maison/dechets-de-cuisine-a-chaumont-s-organiser-avec-ou-sans-jardin/ | Déchets de cuisine à Chaumont: s’organiser avec ou sans jardin | maison | Chaumont, Haute-Marne, Grand Est
-- /articles/maison/a-saint-dizier-ou-jeter-desormais-les-papiers-et-petits-cartons/ | À Saint-Dizier, où jeter désormais les papiers et petits cartons ? | maison | Saint-Dizier, Haute-Marne, Grand Est
-- /articles/bons-plans/mazamet-en-famille-passerelle-hautpoul-et-chasse-au-tresor-gratuite/ | Mazamet en famille: passerelle, Hautpoul et chasse au trésor gratuite | bons-plans | Mazamet, Tarn, Occitanie
-- /articles/bons-plans/ludotheques-en-deux-sevres-ou-jouer-et-emprunter-des-jeux-en-famille/ | Ludothèques en Deux-Sèvres: où jouer et emprunter des jeux en famille ? | bons-plans | Deux-Sèvres, Nouvelle-Aquitaine
-- /articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/ | Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ? | bons-plans | Haut-Rhin, Grand Est
-- /articles/bons-plans/angers-city-pass-en-famille-quand-est-il-vraiment-rentable/ | Angers City Pass en famille: quand est-il vraiment rentable ? | bons-plans | Angers, Maine-et-Loire, Pays de la Loire
-- /articles/bons-plans/dans-le-cher-voyager-en-famille-moins-cher-avec-remi-billets-pass-et-reductions/ | Dans le Cher, voyager en famille moins cher avec Rémi: billets, pass et réductions | bons-plans | Cher, Centre-Val de Loire
-- /articles/bons-plans/la-roche-sur-yon-en-famille-une-journee-gratuite-ou-a-petit-prix-meme-en-hiver/ | La Roche-sur-Yon en famille: une journée gratuite ou à petit prix, même en hiver | bons-plans | La Roche-sur-Yon, Vendée, Pays de la Loire
-- /articles/bons-plans/chateau-d-aubenas-en-famille-gratuites-forfait-et-pass-annuel/ | Château d'Aubenas en famille: gratuités, forfait et pass annuel | bons-plans | Aubenas, Ardèche, Auvergne-Rhône-Alpes
-- /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille | bons-plans | Bas-Rhin, Grand Est
-- /articles/bons-plans/musee-des-beaux-arts-de-draguignan-en-famille-gratuites-et-ateliers/ | Musée des Beaux-Arts de Draguignan en famille: gratuités et ateliers | bons-plans | Draguignan, Var, Provence-Alpes-Côte d’Azur
-- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
-- /articles/bons-plans/pass-chateaux-du-loir-et-cher-quelles-economies-en-famille/ | Pass châteaux du Loir-et-Cher: quelles économies en famille ? | bons-plans | Loir-et-Cher, Centre-Val de Loire
-
-### Historique Radar lié
-
-- refresh | /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | 2026-12-11T14:06:49.468Z
-- refresh | /articles/bons-plans/pass-chateaux-du-loir-et-cher-quelles-economies-en-famille/ | 2026-12-13T14:26:39.837Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T06:52:36.096Z",
+  "dataThrough": "2026-12-11",
+  "from": "2026-11-14",
+  "refresh": [
+    {
+      "url": "/articles/cuisine/fougasse-d-aigues-mortes-recette-moelleuse-a-faire-en-famille/",
+      "title": "Fougasse d’Aigues-Mortes: recette moelleuse à faire en famille",
+      "category": "cuisine",
+      "publishedAt": "2026-11-23T13:58:41+01:00",
+      "location": {
+        "city": "Aigues-Mortes",
+        "department": "Gard",
+        "region": "Occitanie"
+      },
+      "ageDays": 21,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 84,
+      "recentImpressions": 0,
+      "score": 252,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 84 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "recette fougasse d'aigues mortes",
+        "fougasse d'aigues mortes recette",
+        "recette fougasse d'aigues-mortes",
+        "fougasse aigues mortes",
+        "recettes fougasse d'aigues mortes"
+      ]
+    },
+    {
+      "url": "/articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/",
+      "title": "Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature",
+      "category": "activites",
+      "publishedAt": "2026-12-02T05:03:48+01:00",
+      "location": {
+        "city": "Dijon",
+        "department": "Côte-d'Or",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-04",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 40,
+      "recentImpressions": 10,
+      "score": 90,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 40 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.2,
+      "focusQueries": [
+        "chouette jeu dijon",
+        "chasse au trésor dijon"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/",
+      "title": "Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger",
+      "category": "parentalite",
+      "publishedAt": "2026-11-23T10:04:54+01:00",
+      "location": {
+        "city": "Bergerac",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 21,
+      "rapidDrop": true,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 25,
+      "recentImpressions": 0,
+      "score": 75,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "en famille à bergerac",
+        "centre social jean moulin bergerac",
+        "creche bergerac"
+      ]
+    },
+    {
+      "url": "/articles/sorties/choisir-ile-loisirs-ile-de-france-famille/",
+      "title": "Îles de loisirs d’Île-de-France: comment choisir une sortie adaptée aux enfants",
+      "category": "sorties",
+      "publishedAt": "2026-07-19T13:18:00+02:00",
+      "ageDays": 148,
+      "rapidDrop": true,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 29,
+      "recentImpressions": 6,
+      "score": 69,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.182,
+      "focusQueries": [
+        "ile de loisir ile de france",
+        "base de loisir 77",
+        "base de loisir idf",
+        "base de loisir torcy tarif",
+        "base de loisirs idf"
+      ]
+    },
+    {
+      "url": "/articles/sorties/le-musee-d-art-et-d-archeologie-d-aurillac-en-famille-parapluies-et-tresors-du-cantal/",
+      "title": "Le musée d’art et d’archéologie d’Aurillac en famille: parapluies et trésors du Cantal",
+      "category": "sorties",
+      "publishedAt": "2026-12-02T14:00:57+01:00",
+      "location": {
+        "city": "Aurillac",
+        "department": "Cantal",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 31,
+      "recentImpressions": 8,
+      "score": 69,
+      "signal": "coverage_loss",
+      "basis": "Visibilité récente : 31 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.25), sans recul de classement comparable établi.",
+      "commonQueries": 1,
+      "positionDelta": 0.4,
+      "impressionRatio": 0.25,
+      "focusQueries": [
+        "musée aurillac",
+        "exposition aurillac",
+        "musée d'art et d'archéologie d'aurillac"
+      ]
+    },
+    {
+      "url": "/articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/",
+      "title": "Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux",
+      "category": "activites",
+      "publishedAt": "2026-11-15T00:25:33+01:00",
+      "location": {
+        "city": "Nice",
+        "department": "Alpes-Maritimes",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 29,
+      "rapidDrop": true,
+      "peakStart": "2026-11-16",
+      "peakEnd": "2026-11-18",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 22,
+      "recentImpressions": 1,
+      "score": 63,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Parc Phoenix en famille",
+        "activité avec enfants à Nice",
+        "serre tropicale Nice"
+      ]
+    },
+    {
+      "url": "/articles/activites/a-lyon-decouvrir-l-impression-sur-soie-en-famille-chez-brochier/",
+      "title": "À Lyon, découvrir l’impression sur soie en famille chez Brochier",
+      "category": "activites",
+      "publishedAt": "2026-11-27T21:33:58+01:00",
+      "location": {
+        "city": "Lyon",
+        "department": "Rhône",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 17,
+      "rapidDrop": true,
+      "peakStart": "2026-12-03",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 22,
+      "recentImpressions": 3,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "atelier Brochier Lyon en famille",
+        "impression sur soie",
+        "visite artisanat Lyon"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/",
+      "title": "Langres en famille: deux musées gratuits le premier dimanche du mois",
+      "category": "bons-plans",
+      "publishedAt": "2026-11-18T01:02:48+01:00",
+      "location": {
+        "city": "Langres",
+        "department": "Haute-Marne",
+        "region": "Grand Est"
+      },
+      "ageDays": 26,
+      "rapidDrop": true,
+      "peakStart": "2026-12-04",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 22,
+      "recentImpressions": 5,
+      "score": 51,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "musées gratuits Langres",
+        "sortie famille Haute-Marne",
+        "premier dimanche du mois Langres"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/",
+      "title": "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?",
+      "category": "evenements",
+      "publishedAt": "2026-11-21T05:58:01+01:00",
+      "location": {
+        "city": "",
+        "department": "Lozère",
+        "region": "Occitanie"
+      },
+      "ageDays": 23,
+      "rapidDrop": true,
+      "peakStart": "2026-11-24",
+      "peakEnd": "2026-11-26",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival Contes et Rencontres 2027",
+        "spectacles famille Lozère",
+        "conte Lozère février 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/",
+      "title": "Festival de l'illusion à Deauville 2027: le spectacle de magie en famille",
+      "category": "evenements",
+      "publishedAt": "2026-12-02T01:35:15+01:00",
+      "location": {
+        "city": "Deauville",
+        "department": "Calvados",
+        "region": "Normandie"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 23,
+      "recentImpressions": 8,
+      "score": 45,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival international de l'illusion Deauville 2027",
+        "Mandrake Tour",
+        "spectacle magie famille Calvados"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-03T15:35:55.581Z",
+      "location": {
+        "city": "Haute-Goulaine",
+        "department": "Loire-Atlantique",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 41,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 451,
+      "recentImpressions": 245,
+      "score": 206,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Merveilleuse Histoire du Père Noël Goulaine 2026",
+        "spectacle Noël château de Goulaine enfants",
+        "billets horaires Noël Haute-Goulaine"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "publishedAt": "2026-09-24T05:57:30+02:00",
+      "location": {
+        "city": "Saint-Goazec",
+        "department": "Finistère",
+        "region": "Bretagne"
+      },
+      "ageDays": 81,
+      "rapidDrop": false,
+      "peakStart": "2026-11-19",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 1371,
+      "recentImpressions": 1211,
+      "score": 160,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël à Trévarez 2026",
+        "Trévarez en famille"
+      ]
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "publishedAt": "2026-08-29T00:00:45+02:00",
+      "location": {
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
+      },
+      "ageDays": 107,
+      "rapidDrop": false,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 1715,
+      "recentImpressions": 2103,
+      "score": 140.3,
+      "signal": "search_potential",
+      "basis": "Page visible avec 2103 impressions, 7 clics et une position moyenne de 7.884 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "transport Paris avec enfants",
+        "Paris Visite ou Navigo famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
+      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-20T17:26:32+01:00",
+      "location": {
+        "city": "Sigean",
+        "department": "Aude",
+        "region": "Occitanie"
+      },
+      "ageDays": 24,
+      "rapidDrop": false,
+      "peakStart": "2026-11-22",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 317,
+      "recentImpressions": 205,
+      "score": 112,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Lumières d’Afrique 2026-2027",
+        "Sigean en famille",
+        "festival de lanternes Aude"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/fort-de-france-trois-ilets-en-famille-quelle-navette-prendre-sans-voiture/",
+      "title": "Fort-de-France - Trois-Îlets en famille: quelle navette prendre sans voiture ?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-09T10:14:17+01:00",
+      "location": {
+        "city": "",
+        "department": "Martinique",
+        "region": "Martinique"
+      },
+      "ageDays": 35,
+      "rapidDrop": false,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-05",
+      "recentEnd": "2026-12-11",
+      "peakImpressions": 275,
+      "recentImpressions": 186,
+      "score": 89,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "navette Fort-de-France Trois-Îlets famille",
+        "Blue Lines Pointe du Bout Anse-à-l'Âne",
+        "Trois-Îlets sans voiture"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 365,
+      "recentClicks": 22,
+      "recentPosition": 4.112,
+      "retention": 1.12
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 236,
+      "recentClicks": 13,
+      "recentPosition": 5.411,
+      "retention": 1.639
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 310,
+      "recentClicks": 10,
+      "recentPosition": 9.174,
+      "retention": 0.987
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 1211,
+      "recentClicks": 9,
+      "recentPosition": 8.571,
+      "retention": 0.883
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 2103,
+      "recentClicks": 7,
+      "recentPosition": 7.884,
+      "retention": 1.226
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 439,
+      "recentClicks": 7,
+      "recentPosition": 7.624,
+      "retention": 0.896
+    },
+    {
+      "url": "/articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/",
+      "title": "Noël à Brive 2026 en famille: animations, dates et parcours",
+      "category": "evenements",
+      "recentImpressions": 292,
+      "recentClicks": 6,
+      "recentPosition": 7.945,
+      "retention": 0.993
+    },
+    {
+      "url": "/articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/",
+      "title": "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates",
+      "category": "vie-pratique",
+      "recentImpressions": 269,
+      "recentClicks": 6,
+      "recentPosition": 5.978,
+      "retention": 0.947
+    },
+    {
+      "url": "/articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/",
+      "title": "Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants?",
+      "category": "cuisine",
+      "recentImpressions": 103,
+      "recentClicks": 6,
+      "recentPosition": 6.757,
+      "retention": 3.029
+    },
+    {
+      "url": "/articles/maison/recycleries-autour-de-chartres-ou-donner-et-acheter-d-occasion/",
+      "title": "Recycleries autour de Chartres: où donner et acheter d'occasion ?",
+      "category": "maison",
+      "recentImpressions": 199,
+      "recentClicks": 5,
+      "recentPosition": 8.025,
+      "retention": 1.076
+    }
+  ],
+  "excluded": {
+    "expired": 233,
+    "cooling": 61
+  },
+  "warnings": [
+    "Certaines fenêtres de requêtes ne retournent aucune ligne GSC: 2.",
+    "Données Windsor.ai en cache lors du relevé (âge maximal: 199 min).",
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const lastRefresh = history
+      .filter((item) => item.url === page && item.mode === "refresh")
+      .map((item) => item.publishedAt)
+      .sort()
+      .at(-1);
+    const cooling = Boolean(
+      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+    );
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || cooling
+        ? 0
+        : Math.max(rapidScore, weeklyDecline, clickPotentialScore) +
+          (reviewDue ? 35 : 0);
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
