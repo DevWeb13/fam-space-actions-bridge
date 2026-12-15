@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261215-1349-sujet-la-12e-edition-du-festival-les-rendez-vous-de-l-aventure-a-lons-",
+  "lastProcessedCommit": "5b6383e7f2f246f3d10cf57317fa2eb7910db0d3"
 }
