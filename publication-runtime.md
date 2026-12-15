@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,95 +14,142 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Ardèche
 - Région: Auvergne-Rhône-Alpes
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Sujet:** Ardelaine, musée vivant et coopérative textile à Saint-Pierreville (Ardèche).
-
-**Titre de travail:** « Ardelaine à Saint-Pierreville: une sortie en famille pour découvrir la laine ».
-
-**Angle:** comprendre comment la laine passe du mouton au textile grâce à une visite sensorielle et, si le programme le permet, un atelier créatif. Ardelaine n'est pas seulement une boutique: ce site touristique ouvert toute l'année fait découvrir des savoir-faire textiles, le patrimoine d'une ancienne filature et le fonctionnement d'une coopérative, avec café-librairie, restauration et boutique sur place.
-
-## Besoin du lecteur
-
-Savoir ce que les enfants voient et font réellement, quelle visite convient à leur âge, ce qui distingue visite guidée et atelier réservé, combien prévoir pour une famille, comment organiser une demi-journée et comment vérifier les créneaux, notamment pendant les vacances. Expliquer l'accès à Saint-Pierreville, le stationnement et les possibilités de pause sur place, sans promettre que toutes les animations sont proposées chaque jour.
-
-## Valeur éditoriale
-
-- **Sortie vérifiée et disponible:** site ouvert du 19 décembre 2026 au 3 janvier 2027 de 10 h à 18 h, sauf les 25 décembre et 1er janvier; activité pérenne au-delà des fêtes. La visite « Les secrets de la laine » dure environ 1 h 30, est programmée toute l'année à dates fixes, sans réservation pour les individuels. Créneaux publiés les 19-23 et 26-30 décembre à 15 h, le 24 décembre à 11 h: contrôler l'agenda pour toute autre date.
-- **Tarifs officiels distincts:** visite 9,50 € à partir de 16 ans, 6,50 € de 5 à 15 ans, gratuite avant 5 ans. Ateliers créatifs ordinaires 10 € par participant, sur réservation téléphonique; pack visite + atelier 17 € par adulte, 15 € de 5 à 15 ans et 10 € avant 5 ans. Ne pas présenter l'atelier comme gratuit pour les moins de 5 ans.
-- **Choix selon l'âge:** feutrage et fabrication d'un coussin à partir de 5 ans seul ou 3 ans accompagné; tissage à partir de 5 ans seul ou 4 ans accompagné. Exemple daté et vérifié: tissage le 30 décembre 2026 à 11 h. Différencier les visites de machines/coopérative dont les prochains créneaux sont annoncés au printemps 2027: elles ne sont pas toutes disponibles à Noël.
-- **Pratique:** 363 A route de Tauzuc, 07190 Saint-Pierreville; parking gratuit, accès aux espaces annoncé pour personnes à mobilité réduite, café-librairie et restaurant sur place. Route d'accès de montagne avec environ 12 km de montée depuis Saint-Sauveur-de-Montagut; recommander de préparer l'itinéraire.
-- **Plus-value:** comparer les formats réellement accessibles et leurs budgets, puis proposer un parcours familial raisonnable sans reprendre le catalogue d'Ardelaine. Aucun doublon avec les articles récents sur Chauvet 2, le château d'Aubenas, le Safari de Peaugres ou le Train de l'Ardèche. Autres candidats examinés: musée des Papeteries Canson-Montgolfier à Davézieux (créneaux d'hiver limités, site affichant encore une fermeture de Noël 2025-2026) et Maison du Châtaignier à Saint-Pierreville (saison 2026 publiée jusqu'au 1er novembre, donc non retenue pour une sortie hivernale).
-
-## Affiliation
-
-- **Activité principale:** aucune offre exacte d'entrée ou d'atelier Ardelaine identifiée sur **GetYourGuide, Tiqets ou Klook** lors des recherches ciblées. Conserver les liens officiels d'information et de réservation d'ateliers puisqu'aucun équivalent partenaire pertinent n'est établi; ne pas inventer d'offre de billetterie.
-- **Hébergement secondaire vérifié:** **Booking.com, « Le Temps Suspendu » (maison de vacances à Saint-Pierreville)**, fiche exacte https://www.booking.com/hotel/fr/le-temps-suspendu-saint-pierreville.fr.html . La recherche web a retrouvé cette page Booking.com malgré la vérification antirobot en accès direct. La fiche indexée annonce **« Maison 2 chambres » pour cinq personnes**, avec une chambre comprenant un lit double et un lit simple, et une seconde avec deux lits simples. L'office de tourisme confirme le même gîte au **133 Le Cros de Leyral, 07190 Saint-Pierreville**, capacité cinq personnes, cuisine équipée, parking, lits préparés et linge de toilette, ainsi qu'un supplément de ménage de fin de séjour annoncé à 50 € sur sa fiche (à reconfirmer à la réservation). Source de recoupement: https://www.ardeche-hautes-vallees.fr/location/le-temps-suspendu-gite-en-pleine-nature-dans-les-monts-dardeche/ . **Attention à ne pas confondre cette maison de vacances avec les chambres d'hôtes du même nom**, dont une fiche Booking.com précise « adultes seulement ». Disponibilités, prix exacts, frais et conditions d'annulation aux dates choisies non vérifiés; attribution d'une commission non testée. À envisager pour des familles prolongeant la visite par un séjour, pas pour celles venant uniquement l'après-midi.
-- Pas de second partenaire nécessaire, ni de location de voiture ou transfert artificiel.
-
-## Sources de départ
-
-- Ardelaine, présentation du site: https://www.ardelaine.fr/le-site-touristique
-- Ardelaine, ouvertures 2026-2027, tarifs, accès et services: https://www.ardelaine.fr/le-site-touristique/infos-pratiques
-- Ardelaine, visites guidées, durée, dates et particularités: https://www.ardelaine.fr/le-site-touristique/les-visites
-- Ardelaine, ateliers créatifs, âges, réservations et calendrier: https://www.ardelaine.fr/le-site-touristique/les-ateliers-creatifs
-- Office de tourisme Ardèche Hautes Vallées, atelier tissage du 30 décembre: https://www.ardeche-hautes-vallees.fr/agenda/atelier-tissage/occ/2/
-- Office de tourisme Ardèche Hautes Vallées, gîte Le Temps Suspendu (identité et caractéristiques): https://www.ardeche-hautes-vallees.fr/location/le-temps-suspendu-gite-en-pleine-nature-dans-les-monts-dardeche/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Ardelaine à Saint-Pierreville: découvrir la laine en famille"
+subtitle: "Du mouton au textile, entre musée vivant et ateliers créatifs en Ardèche"
+summary: "Visitez Ardelaine avec vos enfants, découvrez les gestes du travail de la laine et choisissez un atelier adapté à leur âge et à votre budget."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Ardelaine Saint-Pierreville"
+  - "musée de la laine Ardèche"
+  - "atelier laine enfants"
+  - "sortie famille Ardèche"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Saint-Pierreville"
+  department: "Ardèche"
+  region: "Auvergne-Rhône-Alpes"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ardelaine - Site touristique"
+    url: "https://www.ardelaine.fr/le-site-touristique"
+  - title: "Ardelaine - Informations pratiques et tarifs"
+    url: "https://www.ardelaine.fr/le-site-touristique/infos-pratiques"
+  - title: "Ardelaine - Visites guidées"
+    url: "https://www.ardelaine.fr/le-site-touristique/les-visites"
+  - title: "Ardelaine - Calendrier des secrets de la laine"
+    url: "https://www.ardelaine.fr/evenement/visite-les-secrets-de-la-laine"
+  - title: "Ardelaine - Ateliers créatifs"
+    url: "https://www.ardelaine.fr/le-site-touristique/les-ateliers-creatifs"
+  - title: "Ardelaine - Prochains rendez-vous"
+    url: "https://www.ardelaine.fr/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Comment une toison devient-elle un pull ou une couette ? À Saint-Pierreville, dans les monts d'Ardèche, la coopérative textile Ardelaine propose de découvrir cette transformation en manipulant la matière et en rencontrant des guides. Installé autour d'une ancienne filature, ce [site touristique](https://www.ardelaine.fr/le-site-touristique) associe patrimoine industriel, fabrication textile et activités manuelles. Une sortie qui permet aux enfants de comprendre d'où viennent des objets qu'ils utilisent quotidiennement.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Une visite pour comprendre le chemin de la laine
+
+Pour une première découverte, choisissez **Les secrets de la laine**. Pendant environ 1 h 30, le parcours aborde les races de brebis, la tonte et les transformations nécessaires pour obtenir un textile. Les visiteurs peuvent notamment essayer le cardage, qui prépare les fibres, et le filage, qui permet de former un fil.
+
+Cette approche concrète est particulièrement intéressante pour les enfants qui aiment toucher et expérimenter. Avec un tout-petit, prévoyez néanmoins que la visite guidée dure une heure et demie.
+
+Les autres [visites guidées d'Ardelaine](https://www.ardelaine.fr/le-site-touristique/les-visites) permettent d'approfondir le fonctionnement de la coopérative, l'histoire industrielle ou les machines de production. Elles ne sont pas toutes proposées simultanément: les prochains rendez-vous consacrés à la coopérative sont annoncés en mars 2027, ceux sur les machines et l'histoire de la filature en avril.
+
+## Quel atelier choisir selon l'âge des enfants ?
+
+Les ateliers permettent de passer de la découverte à la fabrication. Parmi les activités du [catalogue officiel](https://www.ardelaine.fr/le-site-touristique/les-ateliers-creatifs), trois formats sont particulièrement intéressants pour une première expérience:
+
+- **Feutrage ou coussin:** dès 3 ans avec un accompagnateur, ou dès 5 ans seul. Le premier permet de transformer les fibres avec de l'eau savonneuse; le second de garnir un petit coussin.
+- **Tissage:** dès 4 ans accompagné ou 5 ans seul, pour apprendre à entrecroiser des fils et composer un motif.
+- **Teinture végétale ou création à partir de chutes textiles:** dès 5 ans accompagné ou 7 ans seul, pour une activité de deux heures.
+
+Les trois premiers formats durent environ 1 h 30. Les ateliers sont principalement programmés pendant les vacances scolaires et nécessitent une réservation au **04 75 66 63 08**. Les âges indiqués concernent la participation à l'activité, pas une possibilité de laisser les enfants sans surveillance sur le site.
+
+## Combien coûte la sortie ?
+
+Selon les [tarifs officiels](https://www.ardelaine.fr/le-site-touristique/infos-pratiques) consultés le 15 décembre 2026, une visite coûte 9,50 € dès 16 ans, 6,50 € de 5 à 15 ans et rien avant 5 ans.
+
+Un atelier ordinaire coûte 10 € par participant, y compris avant 5 ans. La broderie à l'aiguille constitue une exception: 20 €, avec un âge conseillé de 14 ans.
+
+La formule associant une visite et un atelier le même jour coûte 17 € dès 16 ans, 15 € de 5 à 15 ans et 10 € avant 5 ans. Pour deux adultes et deux enfants de 5 à 15 ans, comptez **32 € pour la visite seule ou 64 € pour la formule combinée**, si tous participent. Cela représente 8 € d'économie par rapport à quatre visites et quatre ateliers ordinaires achetés séparément.
+
+Si un adulte accompagne un enfant sans réaliser sa propre création, demandez à Ardelaine comment sa présence est facturée avant de réserver.
+
+## Venir pendant les vacances de Noël 2026
+
+Le site annonce une ouverture quotidienne de 10 h à 18 h du 19 décembre 2026 au 3 janvier 2027, sauf les 25 décembre et 1er janvier.
+
+La [visite Les secrets de la laine](https://www.ardelaine.fr/evenement/visite-les-secrets-de-la-laine) est annoncée à 15 h du 19 au 23 décembre, du 26 au 30 décembre et les 2 et 3 janvier; les 24 et 31 décembre, elle commence à 11 h. Les visites individuelles sont proposées sans réservation, contrairement aux ateliers.
+
+Le [calendrier de l'organisateur](https://www.ardelaine.fr/) annonce également un atelier de feutrage le 21 décembre à 11 h. Si vous souhaitez combiner les deux activités, ce créneau permet de prévoir une pause déjeuner entre elles, sous réserve de places disponibles à l'atelier.
+
+## Préparer son trajet et sa pause sur place
+
+Saint-Pierreville se trouve dans l'intérieur montagneux de l'Ardèche. L'organisateur estime le trajet à environ une heure depuis Valence, Privas ou Aubenas. Depuis Saint-Sauveur-de-Montagut, la dernière partie du trajet monte vers le village sur une douzaine de kilomètres. En hiver, vérifiez les conditions de circulation avant de partir.
+
+Le café-librairie, le restaurant et la boutique permettent de prolonger la visite sans reprendre immédiatement la voiture. Vérifiez les horaires propres à la restauration si vous comptez déjeuner sur place. Pour une visite hors des vacances de Noël, consultez les horaires et le calendrier actualisés avant de vous déplacer.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -131,4 +178,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
