@@ -600,3 +600,4 @@ automation/image-20261214-haute-loire-c90e8c4c|c90e8c4cffad7a26aa1f9645cbf3596fa
 automation/image-20261214-haute-loire-c90e8c4c|b0f05fb4f15fc42304b3706a30bb102f90a34ee4
 automation/image-20261215-poitiers-aveyron-villa-yvelines-5b135d5f|5b135d5f27ca6616d1994e745f23c5eb006cda47
 automation/image-20261215-poitiers-aveyron-villa-yvelines-5b135d5f|e285533d0b2fe7f85f302e99f9f740304ed1439b
+automation/image-20261215-savigny-poires-andilly-dizier-361558cd|acc2b7884b7d0180a69dd4d30efafc096838b4d9
