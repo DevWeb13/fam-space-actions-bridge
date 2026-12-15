@@ -602,3 +602,4 @@ automation/image-20261215-poitiers-aveyron-villa-yvelines-5b135d5f|5b135d5f27ca6
 automation/image-20261215-poitiers-aveyron-villa-yvelines-5b135d5f|e285533d0b2fe7f85f302e99f9f740304ed1439b
 automation/image-20261215-savigny-poires-andilly-dizier-361558cd|acc2b7884b7d0180a69dd4d30efafc096838b4d9
 automation/image-20261215-savigny-poires-andilly-dizier-361558cd|a997076d1ba5d9b6cea168c359582e9ac7e540c7
+automation/image-20261215-carnac-lons-7bb3d0cf-1948|eb6093c6b58dea601dd17c24b526a24f3d40bab4
