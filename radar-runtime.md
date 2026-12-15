@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Composter en Charente-Maritime: quelles solutions avec ou sans jardin ?"
-subtitle: Composteurs gratuits, équipements collectifs et collecte des déchets alimentaires
+subtitle: Composteurs gratuits ou à 10 €, équipements collectifs et collecte des déchets alimentaires
 summary: À La Rochelle, Rochefort ou Saintes, découvrez les démarches pour trier vos déchets alimentaires et choisir une solution adaptée à votre logement.
 slug: composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin
 status: published
 publishedAt: 2026-12-03T07:59:49+01:00
 updatedAt: null
 category: maison
-readingTime: 4
+readingTime: 5
 location:
   city: ""
   department: Charente-Maritime
@@ -105,9 +108,13 @@ sources:
     url: https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/regles-pour-reussir-compost
   - title: "ADEME: composter en appartement"
     url: https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/composter-dechets-appartement
+  - title: "Saintes Grandes Rives: tri et biodéchets"
+    url: https://agglo-saintes.fr/au-quotidien/transition-ecologique/tri-et-biodechets/
+  - title: "ADEME: tri des biodéchets"
+    url: https://quefairedemesdechets.ademe.fr/categories/biodechets/
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/maison/(2026)/(12)/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin/index.md
   targetSha: d7a7ead9d2056b3a46b4017e51a25c3825b6117b
@@ -135,42 +142,78 @@ radar:
       - compostage partagé
 ---
 
-## Mission retenue
+Que faire des épluchures du dîner, du marc de café et des fruits abîmés quand on vit en appartement ou dans une maison avec jardin ? En Charente-Maritime, plusieurs collectivités fournissent gratuitement du matériel pour trier les déchets alimentaires.
 
-Actualiser « Composter en Charente-Maritime: quelles solutions avec ou sans jardin ? » pour distinguer précisément les équipements gratuits de La Rochelle et Rochefort Océan du **composteur individuel à 10 € proposé par Saintes Grandes Rives**, et rendre réellement utile la démarche **sans jardin à Saintes** (points d'apport de biodéchets et compostage en pied d'immeuble). Garder la portée limitée aux trois agglomérations documentées; les autres communes doivent consulter leur propre service déchets.
+Avec un composteur, vous pouvez transformer ces déchets en amendement pour vos plantations. Sans jardin, les équipements partagés et les bornes de collecte permettent aussi de réduire le contenu de votre poubelle. Depuis le 1er janvier 2024, le tri à la source des biodéchets concerne aussi les ménages. Cela ne signifie pas qu'il faut acheter un composteur: la collectivité doit proposer une solution adaptée, comme le rappelle [l'ADEME](https://quefairedemesdechets.ademe.fr/categories/biodechets/). Voici les démarches dans trois agglomérations du département.
 
-## Pourquoi cette mission
+## À La Rochelle: une solution pour chaque type de logement
 
-Signal GSC `needs_query_check`: 23 impressions sur la fenêtre haute, puis 4 sur la récente, sans diagnostic par requêtes; aucune baisse de classement ni cause SEO établie. Lacune éditoriale indépendante: l'article laisse « le prix éventuel » d'un composteur à Saintes non précisé, alors que la [page officielle de l'agglomération](https://agglo-saintes.fr/au-quotidien/transition-ecologique/tri-et-biodechets/) affiche **10 €**, une capacité d'environ **400 litres**, une **emprise de 1 m²** et l'absence de composteur déjà fourni comme condition. Le lecteur en appartement n'est pas orienté vers la carte officielle des points d'apport ni vers le compostage en pied d'immeuble. Le sous-titre actuel « composteurs gratuits » crée une généralisation trompeuse pour Saintes.
+<!-- article-image-body:01 -->
 
-## Décision du lecteur
+![Restes alimentaires de cuisine rassemblés en vue du compostage, photographie illustrative](/images/articles/2026/12/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin-body-01.webp)
 
-Savoir, selon son domicile et l'existence d'un jardin, s'il peut obtenir gratuitement un composteur ou un bioseau, s'il doit payer 10 € et suivre une formation à Saintes, ou s'il vaut mieux utiliser un site partagé ou un point de collecte; connaître les démarches sans déplacement inutile.
+*Photo: [Anna.Massini](https://commons.wikimedia.org/wiki/File:Nothing_will_be_wasted!_Kitchen_scraps_for_compost!.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Faits à traiter
+<!-- /article-image-body:01 -->
 
-- **Saintes:** préciser le tarif individuel **10 €**, le volume **environ 400 L**, l'absence d'équipement préalable, l'inscription via **dechets@agglo-saintes.fr / 05 46 93 41 50**, la formation **obligatoire le samedi matin** avant remise. Faire le lien vers la [carte officielle des points d'apport biodéchets](https://agglo-saintes.fr/au-quotidien/transition-ecologique/tri-et-biodechets/) et expliquer l'option du compostage en pied d'immeuble: deux bacs pour déchets compostables et matières sèches, avec organisation locale à confirmer auprès de l'agglomération. Éviter de qualifier tous les points de collecte de « composteurs ».
-- **La Rochelle:** maintenir le composteur individuel gratuit si pas déjà équipé, l'implantation sur **1 m² de pleine terre**, la livraison possible, le composteur collectif avec accompagnement six mois et le bioseau vers les points d'apport pour les foyers sans possibilité de compostage.
-- **Rochefort Océan:** préserver la distribution gratuite le lundi **9 h-12 h**, **3 avenue Maurice Chupin**, la facture de redevance et la pièce d'identité, les **60 sites de compostage partagé**, les **100 points d'apport à badge** à Rochefort/Tonnay-Charente/Fouras et la demande de badge à **redevance@agglo-rochefortocean.fr**. Ne pas annoncer de bornes sur toutes les communes.
-- **Permanences et limite géographique:** conserver les conseils ADEME (mélange des matières, humidité, lombricompostage et limites d'apports), toutes les illustrations et leurs crédits, le lien interne déjà pertinent et les démarches locales. Ajouter une explication courte: depuis 2024, les collectivités doivent proposer une solution de tri à la source, **sans obligation pour chaque famille d'acheter un composteur individuel**. Éviter de présenter trois agglomérations comme un inventaire exhaustif du département.
+Si vous habitez dans l'agglomération rochelaise et possédez un jardin, vous pouvez demander un composteur individuel gratuit à condition de ne pas être déjà équipé. Il faut prévoir environ un mètre carré de pleine terre. La livraison à domicile est possible sur demande.
 
-## Sources de départ
+Dans une résidence avec un espace vert, contactez votre syndic ou votre bailleur pour envisager un composteur commun. L'agglomération fournit et installe gratuitement le matériel, forme les habitants volontaires et les accompagne pendant six mois.
 
-- [Agglo de Saintes: tri et biodéchets, carte et tarif individuel](https://agglo-saintes.fr/au-quotidien/transition-ecologique/tri-et-biodechets/)
-- [Agglo de Saintes: FAQ distributions et formation](https://agglo-saintes.fr/faq/)
-- [Agglo de La Rochelle: composteurs, collecte et bioseaux](https://www.agglo-larochelle.fr/-/besoin-d-un-composteur-rien-de-plus-facile-)
-- [Rochefort Océan: composter, points d'apport et équipements](https://www.agglo-rochefortocean.fr/composter-0)
-- [ADEME: obligations et solutions de tri des biodéchets](https://agirpourlatransition.ademe.fr/particuliers/actualites/biodechets-gachis-de-les-gacher)
+Si vous ne pouvez pas composter, vous pouvez obtenir un bioseau pour apporter vos déchets alimentaires aux points de dépôt prévus à cet effet. Ils sont ensuite acheminés vers le centre de valorisation organique de Périgny.
 
-## Affiliation
+Les formulaires et la carte des points de dépôt figurent sur la [page compostage de l'agglomération de La Rochelle](https://www.agglo-larochelle.fr/-/besoin-d-un-composteur-rien-de-plus-facile-), mise à jour le 7 octobre 2026.
 
-Aucune. Orientation vers les services publics territoriaux et le tri des biodéchets, sans achat partenaire pertinent.
+## À Rochefort Océan: où récupérer le matériel ?
 
-## Continuations internes
+Les composteurs et bioseaux sont gratuits. La distribution a lieu le lundi de 9 h à midi, au service de gestion des déchets, 3 avenue Maurice Chupin, à Rochefort. Pour retirer un composteur, apportez votre dernière facture de redevance des ordures ménagères et une pièce d'identité. Vous pouvez également vous renseigner auprès de votre commune.
 
-- Préserver l'URL, les cinq sources existantes encore pertinentes, les trois images et crédits, ainsi que l'information pratique utile déjà publiée; corriger seulement les imprécisions vérifiées. `updatedAt` uniquement en cas de révision substantielle lors de la rédaction.
-- Conserver le lien vers le guide de conservation des restes de repas si le passage sur la réduction des déchets reste naturel; éviter de redévelopper ce sujet ici.
-- Ne pas modifier d'autres articles, les rotations Publication/Destination ni la planification.
+L'agglomération recense 60 sites de compostage partagé dans ses communes. Ils permettent de déposer vos déchets alimentaires sans entretenir un bac chez vous. Recouvrez chaque apport de broyat disponible sur place. N'y déposez pas vos déchets de jardin.
+
+À Rochefort, Tonnay-Charente et Fouras, l'agglomération indique disposer de 100 points de collecte accessibles avec un badge. Le badge et le bioseau sont gratuits. Vous pouvez demander à recevoir le badge chez vous en écrivant à redevance@agglo-rochefortocean.fr.
+
+Consultez la [page compostage de Rochefort Océan](https://www.agglo-rochefortocean.fr/composter-0) pour retrouver les sites partagés et les coordonnées du service. Vérifiez les fermetures exceptionnelles avant de vous déplacer.
+
+## À Saintes: un composteur à 10 € ou une solution collective
+
+Saintes Grandes Rives propose un composteur individuel à **10 €**, d'environ 400 litres, occupant 1 m² au sol, pour les logements qui ne sont pas déjà équipés. Inscrivez-vous à dechets@agglo-saintes.fr ou au 05 46 93 41 50. Les distributions ont lieu le samedi matin avec une formation préalable, selon la [FAQ de l'agglomération](https://agglo-saintes.fr/faq/). Demandez la prochaine date avant de vous déplacer.
+
+Sans jardin, consultez la [page tri et biodéchets de Saintes Grandes Rives](https://agglo-saintes.fr/au-quotidien/transition-ecologique/tri-et-biodechets/) pour localiser les points d'apport et connaître les possibilités de compostage en pied d'immeuble. Dans un site partagé, les déchets alimentaires sont déposés dans un bac puis recouverts de matière sèche provenant d'un autre bac; le compost poursuit ensuite sa maturation avant d'être partagé. Renseignez-vous auprès du service déchets pour connaître les modalités d'accès de votre résidence ou de votre commune.
+
+Si vous résidez ailleurs en Charente-Maritime, renseignez-vous auprès du service déchets de votre intercommunalité avant d'acheter un composteur: les modalités de distribution varient selon le territoire.
+
+## Comment éviter les mauvaises odeurs dans son composteur ?
+
+<!-- article-image-body:02 -->
+
+![Feuilles mortes sèches au sol, exemple de matière sèche utile au compost](/images/articles/2026/12/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin-body-02.webp)
+
+<!-- /article-image-body:02 -->
+
+Gardez une réserve de feuilles mortes ou de branchages broyés près de votre composteur de jardin pour équilibrer les apports humides de la cuisine.
+
+- Alternez les déchets alimentaires et les matières sèches.
+- Fragmentez les végétaux encombrants et brassez régulièrement le mélange pour l'aérer.
+- En cas d'excès d'humidité ou de mauvaises odeurs, ajoutez des matières sèches.
+- Si le contenu se dessèche, arrosez-le légèrement.
+
+Les [cinq règles de l'ADEME pour réussir son compost](https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/regles-pour-reussir-compost) détaillent ces gestes. Vérifiez les consignes de votre équipement avant d'y déposer de la viande, du poisson, des produits laitiers ou des emballages compostables: les matières acceptées diffèrent selon le dispositif.
+
+## Peut-on composter directement dans son appartement ?
+
+<!-- article-image-body:03 -->
+
+![Vers de terre dans la matière organique d’un bac de lombricompostage](/images/articles/2026/12/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin-body-03.webp)
+
+<!-- /article-image-body:03 -->
+
+Un lombricomposteur utilise des vers pour transformer une partie des déchets de cuisine en amendement pour vos plantes. Il peut être installé dans un espace ventilé, protégé de la pluie et du soleil direct. L'ADEME recommande une température comprise entre 15 et 25 °C: en hiver, mieux vaut donc le rentrer si votre balcon devient trop froid.
+
+Les vers ne supportent pas tous les déchets alimentaires. Évitez notamment la viande, les laitages, les agrumes, l'ail et les oignons. Le [guide de l'ADEME sur le compostage en appartement](https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/composter-dechets-appartement) explique comment démarrer et entretenir ce dispositif.
+
+Pour faciliter le tri en famille, placez un petit récipient lavable près du plan de travail. Les enfants peuvent y déposer leurs épluchures en suivant les consignes du composteur ou de la borne utilisée.
+
+Et pour éviter de produire des déchets alimentaires inutilement, retrouvez nos conseils pour [conserver les plats maison au réfrigérateur](/articles/cuisine/restes-de-repas-maison-combien-de-temps-les-garder-au-refrigerateur/).
 
 ## Article source exact à préserver et améliorer
 
