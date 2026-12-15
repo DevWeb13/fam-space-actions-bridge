@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,84 +14,124 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Charente
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-« Composteur en Charente : comment s'équiper gratuitement et composter à la maison ». Comparer les trois territoires de collecte et les solutions de compostage des déchets alimentaires selon le logement.
-
-## Besoin du lecteur
-
-Identifier son interlocuteur, choisir un équipement adapté à son jardin ou appartement, connaître les conditions de retrait et les coûts éventuels, puis démarrer sans nuisances.
-
-## Valeur éditoriale
-
-Calitom annonce un premier composteur plastique de 400 L gratuit, demande en mairie ; GrandAngoulême annonce un premier 400 L gratuit dans la limite d'une unité tous les cinq ans, retrait à La Couronne avec justificatif et pièce d'identité ; Grand Cognac propose un 340 L gratuit sur réservation au 05 86 19 00 95. Le modèle bois 600 L est annoncé à 50 € par Grand Cognac et GrandAngoulême pour le premier équipement. Vérifier les conditions et tarifs en vigueur avant rédaction, notamment ceux de Calitom dont la page date de 2024. GrandAngoulême propose aussi des solutions de lombricompostage : vérifier modalités et alternatives collectives. Une annonce municipale du 11 décembre 2026 confirme une distribution Grand Cognac le 18 décembre et des retraits toute l'année à Jarnac ; privilégier le dispositif durable plutôt que cette date imminente. Expliquer les gestes de démarrage à partir de guides officiels. Aucun doublon dans la liste récente. Le réemploi en recyclerie a aussi été envisagé, mais les informations Calitom retrouvées sont archivées et moins solides.
-
-## Affiliation
-
-Aucune catégorie de partenaire du runtime ne correspond à la démarche de compostage domestique : fourniture municipale, sans billetterie, séjour ou déplacement touristique. Ne pas ajouter de lien commercial artificiel. Conserver les liens directs des collectivités.
-
-## Sources de départ
-
-- https://www.calitom.fr/mes-demarches/demande-composteurs
-- https://ppmv.grandangouleme.fr/reduire/le-compostage-individuel/
-- https://www.grand-cognac.fr/vivre-et-participer/gestion-des-dechets/reduire-ses-dechets-cest-possible
-- https://www.ville-chateaubernard.fr/vie-quotidienne/environnement-et-cadre-de-vie/compostage/
-- https://app.panneaupocket.com/ville/1825550594-ars-16130?panneau=1721726972
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "maison"
+title: "Composteur en Charente: comment s'équiper gratuitement et composter à la maison"
+subtitle: "Calitom, GrandAngoulême et Grand Cognac proposent des solutions selon votre commune et votre logement."
+summary: "En Charente, comment demander un composteur gratuit, où le retirer et quelles solutions choisir sans jardin pour recycler ses déchets de cuisine ?"
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "composteur gratuit Charente"
+  - "compostage Calitom"
+  - "composteur GrandAngoulême"
+  - "composteur Grand Cognac"
+  - "lombricompostage appartement"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Charente"
+  region: "Nouvelle-Aquitaine"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Calitom - Demande de composteurs"
+    url: "https://www.calitom.fr/mes-demarches/demande-composteurs"
+  - title: "GrandAngoulême - Le compostage individuel"
+    url: "https://ppmv.grandangouleme.fr/reduire/le-compostage-individuel/"
+  - title: "Grand Cognac - Réduire ses déchets"
+    url: "https://www.grand-cognac.fr/vivre-et-participer/gestion-des-dechets/reduire-ses-dechets-cest-possible"
+  - title: "Grand Cognac - Trier ses déchets"
+    url: "https://prod-v2.grand-cognac.fr/vivre-et-participer/gestion-des-dechets/trier-ses-dechets"
+  - title: "GrandAngoulême - Les déchets alimentaires"
+    url: "https://ppmv.grandangouleme.fr/trier/les-dechets-alimentaires/"
+  - title: "ADEME - 5 règles pour réussir son compost"
+    url: "https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/regles-pour-reussir-compost"
+  - title: "ADEME - Composter ses déchets en appartement"
+    url: "https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/composter-dechets-appartement"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+En Charente, vous pouvez demander un composteur individuel auprès du service qui gère les déchets de votre commune. Calitom, GrandAngoulême et Grand Cognac annoncent chacun une offre de composteur gratuit, avec des modalités de retrait différentes. Voici comment trouver le bon interlocuteur, y compris si vous vivez en appartement.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## À qui demander un composteur gratuit ?
+
+**Dans les communes desservies par Calitom**, la demande se fait auprès de votre mairie. D'après la [fiche de Calitom](https://www.calitom.fr/mes-demarches/demande-composteurs), le premier composteur en plastique de 400 litres est gratuit. Vous pouvez aussi demander un bioseau lors de l'inscription. La mairie vous indique ensuite quand et dans quelles conditions récupérer le matériel. La grille affichée date de janvier 2024 et mentionne 40 € à partir du deuxième composteur. Faites confirmer le tarif avant de commander un équipement supplémentaire.
+
+**Dans les 38 communes de GrandAngoulême**, le [service déchets de l'agglomération](https://ppmv.grandangouleme.fr/reduire/le-compostage-individuel/) indique un premier composteur en plastique de 400 litres gratuit, dans la limite d'une unité par foyer tous les cinq ans. Sa grille 2025 affiche aussi 50 € pour un premier modèle en bois de 600 litres et 40 € pour un composteur plastique supplémentaire. Les montants étant datés, vérifiez le tarif actuel au 0 800 77 99 20 avant de vous déplacer. Le retrait est indiqué au 103 route de Saint-Michel, à La Couronne, avec une pièce d'identité et un justificatif de domicile. Les horaires affichés sont du lundi au vendredi, de 9 h à 12 h et de 13 h 30 à 16 h 30.
+
+**Dans le Grand Cognac**, [l'agglomération](https://www.grand-cognac.fr/vivre-et-participer/gestion-des-dechets/reduire-ses-dechets-cest-possible) propose gratuitement un composteur en plastique recyclé de 340 litres et un bioseau de 7 litres. Réservez auprès du service Prévention des déchets au 05 86 19 00 95 ou à [collecte.dechets@grand-cognac.fr](mailto:collecte.dechets@grand-cognac.fr). Le retrait se fait sur rendez-vous. Des [campagnes de distribution](https://prod-v2.grand-cognac.fr/vivre-et-participer/gestion-des-dechets/trier-ses-dechets) sont également organisées sur réservation. Demandez au service le lieu de retrait et les justificatifs à prévoir.
+
+## Sans jardin, quelles solutions choisir ?
+
+Un lombricomposteur utilise des vers pour transformer une partie des déchets de cuisine. À GrandAngoulême, la [page consacrée au compostage individuel](https://ppmv.grandangouleme.fr/reduire/le-compostage-individuel/) mentionne une demande de soutien financier à l'acquisition d'un lombricomposteur, fourniture des vers comprise. Le montant et les conditions sont à confirmer auprès du service. Calitom mentionne également une [aide à l'achat d'un lombricomposteur et de vers](https://www.calitom.fr/mes-demarches/demande-subvention) pour les habitants concernés.
+
+Si vous préférez ne pas garder de vers chez vous, demandez à votre mairie où se trouve le point de compostage partagé ou de collecte des déchets alimentaires le plus proche. À GrandAngoulême, l'agglomération présente ses [sites de compostage et ses bornes de collecte](https://ppmv.grandangouleme.fr/trier/les-dechets-alimentaires/). Les déchets acceptés peuvent varier selon le dispositif. Consultez les consignes affichées avant d'y déposer vos restes.
+
+## Bien démarrer dans le jardin
+
+Installez le composteur sur la terre, dans un endroit qui reçoit du soleil et de l'ombre. Ajoutez des épluchures et du marc de café, puis mélangez-les avec des matières sèches comme des feuilles mortes ou du carton non souillé, déchiré en petits morceaux. Gardez une réserve de feuilles sèches à proximité pour pouvoir en ajouter au fil des apports.
+
+Selon les [conseils de l'ADEME](https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/regles-pour-reussir-compost), le compost doit rester humide sans être détrempé. Si une mauvaise odeur apparaît et que le mélange est très mouillé, ajoutez de la matière sèche et brassez pour faire circuler l'air. S'il est trop sec, humidifiez-le légèrement.
+
+En lombricomposteur, commencez avec de petites quantités de déchets coupés et une litière humide. L'[ADEME recommande](https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/composter-dechets-appartement) d'éviter notamment les agrumes, les poireaux, les oignons et les restes très salés ou épicés. Placez le bac à l'abri du soleil direct et des températures extrêmes.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -120,4 +160,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
