@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Puy du Fou en famille en 2026: combien de jours, quel hôtel et quel budget prévoir"
-subtitle: Une méthode concrète pour choisir les billets, la durée du séjour et un hébergement adapté aux enfants
-summary: "Durée idéale, Cinéscénie, hôtels et exemples de budgets: organisez un séjour familial au Puy du Fou sans options inutiles."
+title: "Puy du Fou en famille en 2027: 1, 2 ou 3 jours, billets, Cinéscénie et budget"
+subtitle: "Durée, tarifs 2027 pour quatre personnes, spectacle nocturne et hébergement: comment choisir sans mauvaise surprise"
+summary: "Comparez 1, 2 ou 3 jours au Puy du Fou en famille en 2027: billets, Cinéscénie, logement et scénarios de budget qui séparent prix officiels et hypothèses."
 slug: puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir
 status: published
 publishedAt: 2026-07-31T13:01:07+02:00
@@ -100,7 +103,7 @@ affiliate:
   destination: Les Epesses
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/voyages/(2026)/(07)/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/index.md
   targetSha: ed88bc7798c56da21700387923c0492812020532
@@ -126,36 +129,89 @@ radar:
       - hôtel près du Puy du Fou
       - budget séjour Puy du Fou
       - Puy du Fou combien de jours
+reviewAt: 2027-03-15
+sources:
+  - https://www.ot-lesherbiers.fr/puy-du-fou-2026-2027/
+  - https://w4.puydufou.com/hubfs/G%C3%A9n%C3%A9ral/Brochures%202027/Brochures%20unifi%C3%A9es%202027/Puy%20du%20Fou%20Guide%20CSE%202027.pdf
+  - https://www.ot-lesherbiers.fr/venir-au-pays-des-herbiers/
+  - https://www.ot-lesherbiers.fr/vacances-accessibles-hebergements-et-loisirs/
+  - https://www.domainemelusine.com/hebergement/cottage-4-personnes/
 ---
 
-## Mission retenue
-Rafraîchir le guide existant « Puy du Fou en famille en 2026: combien de jours, quel hôtel et quel budget prévoir » afin de permettre des choix de séjour pour 2027. Préserver son angle pratique (durée, billets, nuits, budget, jeunes enfants et accès), sans créer un doublon ni modifier le slug technique.
+Pour préparer le Puy du Fou en famille en 2027, commencez par choisir le nombre de journées de visite. Ce choix détermine les billets, le rythme des enfants et le nombre de nuits utiles. Deux jours restent le meilleur compromis pour une première découverte; une seule journée oblige à sélectionner les spectacles, tandis que trois jours laissent davantage de marge pour la Cinéscénie ou les pauses.
 
-## Pourquoi cette mission
-Le snapshot GSC signale une baisse rapide de 29 à 7 impressions, mais le statut needs_query_check ne démontre ni recul de classement ni cause SEO. Amélioration éditoriale indépendante: le guide affiche des tarifs et boutons 2026, ainsi que des coûts hôteliers estimés en juillet 2026, alors que le calendrier et les tarifs publics 2027 sont déjà publiés. Le principal guide de Noël 2026-2027 est un autre article: ne pas le recopier.
+## Une, deux ou trois journées: que pourrez-vous vraiment faire?
 
-## Décision du lecteur
-Choisir le nombre de jours, les billets, une éventuelle Cinéscénie et un hébergement, avec une estimation complète et honnête du coût pour une famille, en vérifiant les disponibilités réellement réservables en 2027.
+<!-- article-image-body:01 -->
 
-## Faits à traiter
-- L'office de tourisme du Pays des Herbiers publie les tarifs 2027 des billets datés réservés au moins 72 heures avant: un jour 38-48 euros par adulte et 28-35 euros par enfant; deux jours 66-83 euros par adulte et 47-60 euros par enfant (enfants de 3 à 11 ans). Pour deux adultes et deux enfants de 7 et 10 ans: billets seuls de 132 à 166 euros pour un jour, 226 à 286 euros pour deux jours. Deux jours avec Cinéscénie: 111 euros par adulte et 89 euros par enfant, soit 400 euros pour quatre. Vérifier la période, le placement, les disponibilités et les autres options; distinguer toujours prix des billets, repas, transport et nuitées.
-- Le calendrier officiel 2027 distingue les jours avec Noces de Feu incluses et les jours avec Cinéscénie sur réservation supplémentaire. Vérifier les dates exactes et horaires avant d'encourager une nuit ou un forfait. La brochure CSE fournit des informations sur les périodes mais ses tarifs remisés ne sont pas des prix publics universels.
-- Conserver les conseils encore vrais sur une, deux ou trois journées, les hôtels du parc versus extérieurs, les enfants en poussette, les pauses, le stationnement, le train et les navettes. Mettre à jour les budgets historiques et le Pass Emotion seulement avec preuve 2027. Retirer le tableau 2026 au profit de scénarios lisibles sur mobile, sans effacer les coûts annexes utiles.
-- Vérifier les liens Expedia 1 jour et multijours présents dans l'article. La fiche multijours affiche aussi des indications historiques datées de 2023: ne pas présumer ses conditions 2027. Chercher des offres correspondantes chez Tiqets/GetYourGuide si nécessaire. Pour Booking.com, le lien existant est une recherche autour des Epesses, pas une chambre ou une disponibilité vérifiée; toute nouvelle recommandation d'hôtel précis exige le contrôle complet de la fiche et le repli web prévu.
+![Scène de la Cinéscénie au Puy du Fou](/images/articles/2026/07/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir-body-01.webp)
 
-## Sources de départ
-- [Puy du Fou: calendrier officiel 2027, brochure organisateur, page 9](https://w4.puydufou.com/hubfs/G%C3%A9n%C3%A9ral/Brochures%202027/Brochures%20unifi%C3%A9es%202027/Puy%20du%20Fou%20Guide%20CSE%202027.pdf#page=9)
-- [Office de tourisme du Pays des Herbiers: tarifs publics 2027](https://www.ot-lesherbiers.fr/puy-du-fou-2026-2027/)
-- [Puy du Fou: calendrier et horaires](https://www.puydufou.com/france/fr/calendrier-horaires)
-- [Puy du Fou: comment venir](https://www.puydufou.com/france/fr/comment-venir-au-puy-du-fou)
+*Photo: [Pierre André Leclercq](https://commons.wikimedia.org/wiki/File:Le_Puy_du_Fou_spectacle_de_la_Cinescenie_(1).jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Affiliation
-Action principale: billets de 1 à 3 jours réellement disponibles chez un partenaire, puis hébergement autour des Epesses. Expedia multijours actuellement affiché mais mention historique 2023; Tiqets et GetYourGuide disposent aussi de fiches de billetterie, sans disponibilité 2027 confirmée ici. Ne pas annoncer de prix, de date réservable ou de commission sans preuve. Aucun lien officiel d'achat concurrent lorsqu'un lien partenaire pertinent est proposé.
+<!-- /article-image-body:01 -->
 
-## Continuations internes
-- Vérifier les billets et les nuits sans confondre cet article evergreen et l'article Noël 2026 au Puy du Fou; renvoyer à ce dernier seulement si cela aide la famille.
-- Conserver la photo et son crédit, les services pratiques vrais et l'orientation 1/2/3 jours. Contrôle anti-régression complet en phase 3.
-- Aucune action sur Publication, Destination, leurs rotations ou les planifications.
+**Un jour** convient si vous habitez à proximité, que vos enfants marchent volontiers et que vous acceptez de manquer plusieurs spectacles. Repérez trois ou quatre priorités et les horaires compatibles, au lieu de multiplier les allers-retours dans le parc. Une fermeture tardive augmente les possibilités, mais aussi la fatigue.
+
+**Deux jours** permettent de répartir les grands spectacles et les villages, de refaire une attraction appréciée et de prévoir un vrai temps de repos. C'est notre choix pour une première visite avec des enfants d'âge scolaire. Les billets de plusieurs jours se prennent pour des journées consécutives: vérifiez la formule exacte avant de payer.
+
+**Trois jours** sont surtout intéressants si vous venez de loin, si un enfant fait encore la sieste ou si vous ajoutez une soirée de Cinéscénie. Inutile de payer une troisième journée uniquement pour « tout voir » si votre programme tient déjà confortablement sur deux.
+
+## Billets 2027: les prix pour deux adultes et deux enfants
+
+L'[office de tourisme du Pays des Herbiers](https://www.ot-lesherbiers.fr/puy-du-fou-2026-2027/) publie les tarifs 2027 des billets datés réservés **au moins 72 heures à l'avance**, selon la période. Le tarif enfant concerne les 3 à 11 ans inclus; l'entrée est gratuite pour les moins de 3 ans.
+
+Pour une famille avec deux adultes et deux enfants de **7 et 10 ans**, les **entrées du parc seules** représentent:
+
+- **1 jour: 132 à 166 €** (38 à 48 € par adulte, 28 à 35 € par enfant).
+- **2 jours: 226 à 286 €** (66 à 83 € par adulte, 47 à 60 € par enfant).
+- **3 jours: 252 à 320 €** (73 à 93 € par adulte, 53 à 67 € par enfant).
+
+Ces fourchettes officielles ne sont pas un devis pour une date précise. Les prix de dernière minute ou sur place sont plus élevés, et les offres disponibles chez un revendeur peuvent différer.
+
+Pour **un billet 1 jour**, vous pouvez examiner la [fiche Expedia](https://www.expedia.fr/things-to-do/les-epesses-billet-dentree-1-jour-pour-le-parc-a-theme-du-puy-du-fou.a48332474.details-activites) ou la [fiche Tiqets](https://www.tiqets.com/fr/activites-attractions-les-epesses-c180481/billets-pour-puy-du-fou-billet-d-entree-p979891/). Elles correspondent bien à une entrée d'une journée, mais leur disponibilité **pour les dates 2027 de votre choix n'est pas confirmée ici**. Sélectionnez votre date et les quatre visiteurs, puis vérifiez le total, les conditions d'annulation et le spectacle éventuellement inclus. Pour deux ou trois jours, exigez que la période de validité 2027 et le nombre de journées figurent explicitement dans l'offre avant toute réservation.
+
+## Cinéscénie ou Noces de Feu: le choix qui change la nuitée
+
+**Les Noces de Feu** sont comprises dans l'entrée les jours où ce spectacle apparaît au programme. **La Cinéscénie** est une représentation distincte, sur réservation et dans la limite des places disponibles. Ne réservez donc pas un hôtel en supposant que les deux spectacles sont interchangeables.
+
+Pour 2027, l'office de tourisme annonce le forfait **2 jours de parc + Cinéscénie à 111 € par adulte et 89 € par enfant**, soit **400 € pour notre famille de quatre**. Le forfait 3 jours avec Cinéscénie revient à **430 € pour quatre**. Une place de Cinéscénie seule en placement Bronze est affichée à 33 € par personne, soit 132 € pour quatre: selon les dates et les places restantes, comparez le billet parc et la séance séparés avec le forfait plutôt que de présumer que l'un est toujours moins cher. Les placements Argent et Carré Or coûtent davantage.
+
+Le [calendrier 2027 de l'organisateur](https://w4.puydufou.com/hubfs/G%C3%A9n%C3%A9ral/Brochures%202027/Brochures%20unifi%C3%A9es%202027/Puy%20du%20Fou%20Guide%20CSE%202027.pdf) distingue les soirées de Cinéscénie de celles des Noces de Feu. Il indique un début de Cinéscénie à **22 h 30 en juin-juillet** et **22 h en août-septembre**, avec arrivée conseillée une heure avant. L'horaire réel et la programmation pouvant changer, recontrôlez le [calendrier et les horaires](https://www.puydufou.com/france/fr/calendrier-horaires) avant de fixer le retour. Avec de jeunes enfants, évitez la Cinéscénie le soir d'un long trajet et prévoyez de dormir à proximité après le spectacle.
+
+## Hôtel du parc ou cottage près des Épesses?
+
+Les hôtels thématisés du Puy du Fou facilitent un séjour regroupant chambre, billets et petit déjeuner, avec un accès pratique au parc. Comparez néanmoins **le contenu exact du forfait**: une formule parc et hôtel ne comprend pas nécessairement la Cinéscénie, et la taxe de séjour peut s'ajouter.
+
+À l'extérieur, une chambre familiale ou un logement avec cuisine peut mieux convenir à quatre personnes, surtout pour plusieurs nuits. **Un exemple concret:** le Domaine Mélusine, au **70 rue du Puy du Fou, aux Épesses**, présente un cottage quatre personnes de **deux chambres** (lit double parental et deux lits simples ou superposés), avec cuisine équipée et terrasse. Sa fiche indique également un stationnement sur place. Vous pouvez [consulter sa fiche Booking.com](https://www.booking.com/hotel/fr/domaine-de-melusine.fr.html) ou [comparer les hébergements près du Puy du Fou](https://www.booking.com/searchresults.fr.html?ss=Puy%20du%20Fou%2C%20Les%20Epesses%2C%20France).
+
+**Important:** l'existence de ce cottage et sa configuration ont été recoupées; son ouverture, son prix total, sa disponibilité pour quatre personnes aux dates choisies, l'éventuelle caution et les conditions d'annulation **ne sont pas établis pour 2027**. Vérifiez-les dans la réservation réelle, ainsi que l'âge des enfants, les frais annexes, le petit déjeuner et l'heure d'arrivée après le spectacle. Une recherche d'hébergements sans dates confirmées n'est pas une disponibilité.
+
+## Quel budget prévoir en 2027 pour quatre personnes?
+
+Les **tarifs de billets ci-dessus sont publiés pour 2027**. Pour éviter de transformer d'anciens prix d'hôtel ou de restaurant en fausses promesses, voici un **exemple de calcul**, à personnaliser: **80 € de provision pour le déjeuner de quatre personnes par jour** et **180 € par nuit pour un hébergement familial**. Ces deux montants sont de simples hypothèses de préparation, **pas des tarifs observés ni des offres réservables**.
+
+- **1 jour, sans nuitée:** 132 à 166 € d'entrées + 80 € de déjeuner = **212 à 246 €**.
+- **2 jours, 1 nuit:** 226 à 286 € d'entrées + 160 € de déjeuners + 180 € de logement = **566 à 626 €**.
+- **2 jours avec Cinéscénie, 1 nuit:** 400 € de forfait + 160 € de déjeuners + 180 € de logement = **740 €**.
+- **3 jours, 2 nuits, sans Cinéscénie:** 252 à 320 € d'entrées + 240 € de déjeuners + 360 € de logement = **852 à 920 €**.
+
+Pour obtenir votre **vrai budget**, remplacez les 80 € et les 180 € par vos coûts constatés aux dates réservables. Ajoutez le trajet, les dîners, les petits déjeuners s'ils ne sont pas inclus, la taxe de séjour, les éventuels frais de stationnement particulier et l'assurance facultative. Une deuxième nuit peut être préférable après la Cinéscénie: ajoutez-la avant de comparer les scénarios.
+
+Le **Pass Émotion** est une option payante de placement réservé dans certains spectacles, par personne et par jour, selon disponibilité. Il peut peser lourd pour quatre, mais aucun **tarif public 2027 applicable à votre réservation** n'a été retenu ici: demandez son prix au moment du choix des billets plutôt que de reprendre un chiffre de 2026 ou une remise réservée aux CSE.
+
+## Avec un bébé ou un enfant sensible à la fatigue
+
+Le parc se découvre principalement à pied, avec des déplacements et des attentes entre les spectacles. Une poussette et des pauses planifiées sont utiles pour les petits, mais ne garantissent pas l'accès avec la poussette à chaque emplacement. Prenez en compte la durée des spectacles, le bruit, la météo, la nécessité d'un change et l'heure du coucher. Les espaces de pique-nique sont à utiliser là où ils sont prévus; pensez à vérifier les services et les possibilités de repas pour votre journée.
+
+Si un membre de la famille a besoin d'un aménagement, renseignez-vous sur l'[accessibilité et les possibilités d'aide à la mobilité](https://www.ot-lesherbiers.fr/vacances-accessibles-hebergements-et-loisirs/) avant de choisir vos spectacles et vos places. Le programme des représentations est généralement consultable la veille: l'application du parc aide à préparer un parcours réaliste sans courir d'un bout à l'autre.
+
+## Venir au parc, stationner et rentrer
+
+Le Puy du Fou se trouve aux **Épesses, en Vendée**, avec un accès routier par l'**A87, sortie 28**. Le stationnement classique du parc est gratuit, contrairement à certaines zones particulières comme l'aire de camping-cars et le parking H. Arrivez suffisamment tôt pour les contrôles et les déplacements jusqu'aux spectacles; les horaires des parkings et du parc sont à revérifier pour la date de visite.
+
+Sans voiture, la **gare d'Angers** constitue un point d'arrivée possible. Une **navette payante sur réservation** relie Angers au parc; l'office de tourisme mentionne un trajet d'environ **1 h 30**. Selon le lieu de départ, une arrivée par Nantes ou Cholet peut aussi être envisagée avec un transfert adapté. Vérifiez le dernier retour, surtout les soirs de Cinéscénie, avec les [informations de transport du territoire](https://www.ot-lesherbiers.fr/venir-au-pays-des-herbiers/) et la [page d'accès du parc](https://www.puydufou.com/france/fr/comment-venir-au-puy-du-fou).
+
+Si votre projet concerne **les fêtes de fin d'année 2026**, les spectacles et l'organisation sont différents: consultez le [guide Fam Space consacré à Noël 2026 au Puy du Fou](/articles/evenements/noel-2026-au-puy-du-fou-en-famille-spectacles-et-visite-en-hiver/).
 
 ## Article source exact à préserver et améliorer
 
@@ -273,14 +329,14 @@ En train, les principales gares utilisées sont Nantes, Angers et Cholet. Une na
 
 ### Articles proches préparés mécaniquement
 
-- /articles/voyages/disneyland-paris-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Disneyland Paris en famille en 2026: combien de jours, quel hôtel et quel budget prévoir | voyages | Chessy, Seine-et-Marne, Île-de-France
 - /articles/voyages/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026 | voyages | Chasseneuil-du-Poitou, Vienne, Nouvelle-Aquitaine
+- /articles/voyages/disneyland-paris-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Disneyland Paris en famille en 2026: combien de jours, quel hôtel et quel budget prévoir | voyages | Chessy, Seine-et-Marne, Île-de-France
 - /articles/voyages/zooparc-de-beauval-en-famille-en-2026-un-ou-deux-jours-quel-hotel-et-quel-budget-prevoir/ | ZooParc de Beauval: billets, 1 ou 2 jours, hôtel et budget 2026 | voyages | Saint-Aignan, Loir-et-Cher, Centre-Val de Loire
-- /articles/voyages/parc-asterix-en-famille-en-2026-une-ou-deux-journees-quel-hotel-et-quel-budget-prevoir/ | Parc Astérix en famille en 2026: une ou deux journées, quel hôtel et quel budget prévoir | voyages | Plailly, Oise, Hauts-de-France
 - /articles/evenements/noel-2026-au-puy-du-fou-en-famille-spectacles-et-visite-en-hiver/ | Noël 2026 au Puy du Fou en famille: spectacles et visite en hiver | evenements | Les Epesses, Vendée, Pays de la Loire
-- /articles/voyages/carcassonne-en-famille-1-ou-2-jours-billets-et-budget-a-prevoir/ | Carcassonne en famille: 1 ou 2 jours, billets et budget à prévoir | voyages | Carcassonne, Aude, Occitanie
+- /articles/voyages/parc-asterix-en-famille-en-2026-une-ou-deux-journees-quel-hotel-et-quel-budget-prevoir/ | Parc Astérix en famille en 2026: une ou deux journées, quel hôtel et quel budget prévoir | voyages | Plailly, Oise, Hauts-de-France
 - /articles/voyages/vulcania-en-famille-en-2026-un-ou-deux-jours-ou-dormir-et-quel-budget-prevoir/ | Vulcania en famille: 1 ou 2 jours, tarifs et hébergements 2026 | voyages | Saint-Ours-les-Roches, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/voyages/bayeux-en-famille-1-ou-2-jours-et-quel-budget-prevoir/ | Bayeux en famille: 1 ou 2 jours et quel budget prévoir | voyages | Bayeux, Calvados, Normandie
+- /articles/voyages/carcassonne-en-famille-1-ou-2-jours-billets-et-budget-a-prevoir/ | Carcassonne en famille: 1 ou 2 jours, billets et budget à prévoir | voyages | Carcassonne, Aude, Occitanie
+- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
 - /articles/voyages/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Puy du Fou en famille en 2026: combien de jours, quel hôtel et quel budget prévoir | voyages | Les Epesses, Vendée, Pays de la Loire
 - /articles/bons-plans/la-roche-sur-yon-en-famille-une-journee-gratuite-ou-a-petit-prix-meme-en-hiver/ | La Roche-sur-Yon en famille: une journée gratuite ou à petit prix, même en hiver | bons-plans | La Roche-sur-Yon, Vendée, Pays de la Loire
 - /articles/parentalite/lieux-d-accueil-enfants-parents-en-vendee-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents en Vendée: où aller avec un tout-petit ? | parentalite | Vendée, Pays de la Loire
