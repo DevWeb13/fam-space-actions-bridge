@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,13 +71,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
@@ -102,13 +105,15 @@ sources:
     url: https://www.musees-langres.fr/
   - title: Musées de Langres - Horaires
     url: https://www.musees-langres.fr/non-classe/horaires/
+  - title: Musées de Langres - Tarifs
+    url: https://www.musees-langres.fr/infos-pratiques/infos-pratiques/
 affiliate:
   enabled: true
   type: travel
   destination: Langres
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/bons-plans/(2026)/(11)/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/index.md
   targetSha: a006222a3d6aad7aca04831eb33825e15c3ea31f
@@ -133,39 +138,93 @@ radar:
       - musées gratuits Langres
       - sortie famille Haute-Marne
       - premier dimanche du mois Langres
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
-Compléter le guide des deux musées de Langres avec les tarifs ordinaires et les ateliers enfants de Noël 2026.
+<!-- article-image-credit -->
+*Photo: [Ji-Elle](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27art_et_d%27histoire_de_Langres_(1).jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Baisse rapide d'exposition, cause non établie. Lacune indépendante: gratuité permanente des moins de 12 ans, billet commun et quatre ateliers de vacances absents de l'article.
+À Langres, cité fortifiée de Haute-Marne, deux musées permettent de passer un après-midi culturel en famille sans payer d'entrée. **Chaque premier dimanche du mois, leurs collections permanentes sont gratuites**. Entre les idées de Denis Diderot, les objets archéologiques et les œuvres d'art, chacun peut choisir sa découverte avant une promenade dans le centre historique.
 
-## Décision du lecteur
-Choisir date, musée et activité selon l'âge et le budget, même hors dimanche gratuit.
+## Deux musées à découvrir avec les enfants
 
-## Faits à traiter
-- Billet commun 8 € plein tarif, 4,50 € réduit (12-18 ans notamment), gratuit moins de 12 ans. Deux adultes et deux enfants de moins de 12 ans: 16 € hors dimanche gratuit.
-- 22 décembre 2026 Maison des Lumières: carte en gravure 7-11 ans 14 h-15 h 30; carte au tampon 4-6 ans 16 h 15-17 h 15. 28 décembre Musée d'Art et d'Histoire: vitrail en papier, mêmes âges et horaires respectifs. Chaque atelier 3 €, réservation obligatoire au 03 25 86 86 86 ou accueil.musees@langres.fr.
-- 3 janvier 2027: 13 h 30-17 h 30, visites gratuites à 14 h 30 Maison des Lumières et 16 h exposition Faire corps. Cours de dessin distinct à 20 €. Retirer le 6 décembre des prochaines dates.
-- Horaires d'hiver 13 h 30-17 h 30, fermeture lundi Maison des Lumières, mardi Musée d'Art et d'Histoire; tous deux fermés 25 décembre et 1er janvier. Préserver descriptions, jeux, adresses, promenade, images et crédits. Réexaminer les dates après le 3 janvier.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- https://www.musees-langres.fr/agenda/
-- https://www.musees-langres.fr/infos-pratiques/infos-pratiques/
-- https://www.musees-langres.fr/actualites/attention-nouvelle-tarification-des-musees-de-langres/
-- https://www.musees-langres.fr/non-classe/horaires/
-- https://www.musees-langres.fr/agenda/premier-dimanche-du-mois/
-- https://www.musees-langres.fr/
+![Façade de la Maison des Lumières Denis Diderot à Langres](/images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois-body-01.webp)
 
-## Affiliation
-Aucune billetterie partenaire exacte identifiée. Deux fiches Booking.com existantes retrouvées après challenge direct:
-- https://www.booking.com/hotel/fr/appartement-au-centre-ville-historique-de-langres.fr.html : 17 rue Cardinal Morlot, 4 personnes, deux lits doubles, cuisine, deuxième étage, chambre en mezzanine, lit bébé annoncé; vérifier escaliers et protection mezzanine, parking.
-- https://www.booking.com/hotel/fr/appartement-proche-des-remparts-langres.fr.html : avenue de Chaumont, 5 personnes, deux doubles et un simple, cuisine, premier étage, stationnement de rue annoncé gratuit, lit parapluie annoncé; jusqu'à 300 € en cas de dommages selon fiche, pas une caution systématique.
-Tarifs, disponibilités, équipements bébé et conditions contractuelles à confirmer aux dates choisies.
+*Photo: [C DIMEY 5252](https://commons.wikimedia.org/wiki/File:LANGRES_(_52_)_la_Maison_des_Lumi%C3%A8res_Denis_Diderot.jpg) - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-Conserver le périmètre des deux musées et de la promenade, sans créer de guide général de Langres.
+<!-- /article-image-body:01 -->
+
+### La Maison des Lumières Denis Diderot: livres, images et grandes idées
+
+Né à Langres en 1713, Denis Diderot a codirigé avec Jean le Rond d'Alembert l'*Encyclopédie*, un projet destiné à rassembler et diffuser les connaissances de son époque.
+
+À la Maison des Lumières, livres, documents, œuvres et objets racontent le siècle des Lumières. Pour intéresser les enfants, cherchez ensemble une image ou une planche illustrant un métier: que reconnaissent-ils, et comment ce travail a-t-il changé depuis? Une visite particulièrement intéressante pour les enfants plus grands, sensibles aux inventions et aux questions.
+
+**Adresse:** 1, place Pierre Burelle, 52200 Langres.
+
+### Le Musée d'Art et d'Histoire: des objets de la Préhistoire aux tableaux
+
+Les collections du Musée d'Art et d'Histoire vont de la Préhistoire au XXe siècle. Elles associent archéologie et beaux-arts, ce qui permet de varier les découvertes au fil des salles.
+
+Avec de jeunes visiteurs, choisissez trois objets et imaginez ensemble leur usage. Devant une peinture, chacun peut montrer un détail que les autres n'avaient pas remarqué. Ces petits jeux se font librement, sans animation organisée.
+
+**Adresse:** place du Centenaire, 52200 Langres.
+
+Les deux établissements sont présentés sur le [site des Musées de Langres](https://www.musees-langres.fr/).
+
+## Une heure ou tout un après-midi?
+
+<!-- article-image-body:02 -->
+
+![Maquette de la statue de Denis Diderot exposée au Musée d'Art et d'Histoire de Langres](/images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois-body-02.webp)
+
+*Photo: [TaupeGun](https://commons.wikimedia.org/wiki/File:Maquette_statue_Diderot_2.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Pour une sortie courte, choisissez un seul musée et prévoyez environ 45 minutes à une heure, à ajuster selon les enfants. Les amateurs d'objets anciens préféreront peut-être le Musée d'Art et d'Histoire; ceux qui aiment les livres et les idées pourront commencer par la Maison des Lumières.
+
+Si vous disposez de l'après-midi, visitez quelques salles du premier musée, faites une pause dans le centre ancien, puis rejoignez le second. Vous pouvez aussi profiter des remparts et des rues historiques de Langres sans chercher à tout parcourir.
+
+## Quel budget prévoir, même hors dimanche gratuit?
+
+Le [billet commun aux deux musées](https://www.musees-langres.fr/infos-pratiques/infos-pratiques/) coûte 8 € au plein tarif et 4,50 € au tarif réduit, notamment pour les 12-18 ans. Les moins de 12 ans entrent gratuitement toute l'année. Deux adultes accompagnés de deux enfants de moins de 12 ans paient donc 16 € pour les collections hors dimanche gratuit.
+
+## Dimanche gratuit du 3 janvier 2027
+
+Les deux musées ouvrent de 13 h 30 à 17 h 30. L'[agenda officiel](https://www.musees-langres.fr/agenda/) annonce une visite guidée gratuite à 14 h 30 à la Maison des Lumières et une autre à 16 h autour de l'exposition *Faire corps* au Musée d'Art et d'Histoire. Le cours de dessin proposé séparément coûte 20 €.
+
+## Ateliers des vacances de Noël 2026
+
+Chaque séance coûte 3 € par enfant et nécessite une réservation.
+
+- Mardi 22 décembre, Maison des Lumières: carte de Noël en gravure pour les 7-11 ans de 14 h à 15 h 30, puis carte au tampon pour les 4-6 ans de 16 h 15 à 17 h 15.
+- Lundi 28 décembre, Musée d'Art et d'Histoire: fabrication d'un vitrail en papier pour les 7-11 ans de 14 h à 15 h 30, puis pour les 4-6 ans de 16 h 15 à 17 h 15.
+
+Réservez auprès des musées au 03 25 86 86 86 ou à accueil.musees@langres.fr.
+
+## Informations pratiques
+
+Les deux musées sont situés dans le centre de Langres. En temps normal, la Maison des Lumières ferme le lundi et le Musée d'Art et d'Histoire le mardi. En hiver, les horaires habituels sont de 13 h 30 à 17 h 30. Les deux établissements ferment le 25 décembre et le 1er janvier. Vérifiez les [horaires officiels](https://www.musees-langres.fr/non-classe/horaires/) avant de partir, notamment en cas de fermeture exceptionnelle.
+
+Pour vérifier les horaires, l'accès avec une poussette, les conditions d'accessibilité ou une visite guidée, contactez les musées au **03 25 86 86 86** ou à **accueil.musees@langres.fr**. Retrouvez également les coordonnées et horaires sur leur [site officiel](https://www.musees-langres.fr/).
+
+L'entrée gratuite concerne les collections permanentes. Prévoyez séparément les frais de déplacement et les éventuelles activités payantes.
+
+## Prolonger la visite à Langres
+
+<!-- article-image-body:03 -->
+
+![Vue d'une portion des remparts historiques de Langres](/images/articles/2026/11/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois-body-03.webp)
+
+*Photo: [Celeda](https://commons.wikimedia.org/wiki/File:Langres,_remparts.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+Pour les familles venues de plus loin, une nuit sur place permet de découvrir les remparts et le centre ancien à un rythme plus tranquille. Deux hébergements avec cuisine peuvent convenir: [Le vieux Langres, dans le centre historique](https://www.booking.com/hotel/fr/appartement-au-centre-ville-historique-de-langres.fr.html), et [l'appartement proche des remparts](https://www.booking.com/hotel/fr/appartement-proche-des-remparts-langres.fr.html). Le premier, au 17 rue Cardinal Morlot, accueille quatre personnes dans deux chambres avec lits doubles, dont une en mezzanine. Un lit parapluie est annoncé; vérifiez les escaliers et la protection de la mezzanine avec de jeunes enfants. Le second, avenue de Chaumont, accueille cinq personnes dans deux chambres avec deux lits doubles et un simple; il annonce du stationnement gratuit dans la rue et des frais éventuels pour dommages pouvant atteindre 300 €. Vérifiez les équipements bébé, le prix total, les conditions de séjour et les disponibilités aux dates choisies.
 
 ## Article source exact à préserver et améliorer
 
