@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -60,13 +70,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -115,7 +118,7 @@ sources:
     url: https://www.saint-jean.fr/les-ravioles-a-poeler
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/cuisine/(2026)/(12)/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/index.md
   targetSha: f2253f4a90ef4da34b0d95c0435ce1fc0b8d55ea
@@ -144,28 +147,116 @@ radar:
       - ravioles de dauphiné
 ---
 
-## Mission retenue
-Les trois façons de cuisiner les ravioles du Dauphiné, avec un repère de portions fiable.
+<!-- article-image-credit -->
+*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_de_romans_cuits.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le signal GSC indique une baisse d’exposition, sans cause établie. Le texte attribue au fabricant deux à trois plaques par personne en plat principal. Sa fiche distingue deux plaques en accompagnement et trois en plat unique. Cette différence change la quantité à acheter pour une famille.
+Dans la Drôme, autour de Romans-sur-Isère et du Royans, les ravioles se cuisinent à l'eau, au four ou à la poêle. Pour réussir ces trois repas familiaux, le point décisif est de ne pas confondre les plaques fraîches, les ravioles surgelées détachées et les produits vendus spécialement « à poêler ». Les quantités dépendent aussi de ce qui accompagne les ravioles.
 
-## Décision du lecteur
-Déterminer combien de ravioles acheter pour quatre selon le rôle du plat et le format choisi.
+## Quelles ravioles acheter pour quatre personnes ?
 
-## Faits à traiter
-Corriger la distinction des portions d’après Saint Jean. Présenter les quantités pour quatre en séparant plaques fraîches et ravioles surgelées, et inviter à vérifier le poids réel de la barquette. Préserver les trois recettes, leurs précautions de cuisson, les allergènes et le lien vers le guide des trois repas simples.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Saint Jean, plaques fraîches : https://www.mysaintjean.fr/accueil/83-ravioles-du-dauphine-label-rouge-igp-4-plaques-240g-3266140062125.html
-- Saint Jean, surgelées : https://www.mysaintjean.fr/ravioles/16-ravioles-surgelees-3266140050788.html
-- INAO, dénomination et composition : https://www.inao.gouv.fr/produit/raviole-du-dauphine-21896
+![Plaque de ravioles de Romans crues, avec leurs petits carrés de pâte farcie](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-01.webp)
 
-## Affiliation
-Aucune offre commerciale pertinente identifiée pour ce guide de recettes.
+*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_de_Romans.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-Le guide /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ propose d’autres menus. Conserver ce relais sans répéter ses recettes.
+<!-- /article-image-body:01 -->
+
+- **Pour les ravioles pochées:** préférez les plaques fraîches, faciles à plonger délicatement dans l'eau frémissante. Selon les [repères de Saint Jean](https://www.mysaintjean.fr/accueil/83-ravioles-du-dauphine-label-rouge-igp-4-plaques-240g-3266140062125.html), prévoyez deux plaques par personne en accompagnement et trois pour un plat unique. Pour quatre personnes, cela représente **8 plaques en accompagnement ou 12 en plat unique**, soit deux ou trois paquets de quatre. Si votre paquet de quatre plaques pèse 240 g, comptez respectivement **480 g ou 720 g**. Vérifiez le poids sur l'emballage avant l'achat.
+- **Pour le gratin:** choisissez des ravioles surgelées détachées dont le paquet prévoit une cuisson directe au four. Les **500 g** de la recette ci-dessous s'accompagnent de poireaux et d'une salade.
+- **Pour la poêle:** choisissez des ravioles du Dauphiné surgelées détachées dont la cuisson à la poêle est prévue. La gamme commerciale « [ravioles à poêler](https://www.saint-jean.fr/les-ravioles-a-poeler) » de Saint Jean est différente: suivez les indications de son propre emballage plutôt que de lui appliquer automatiquement cette recette.
+
+Pour les [surgelées détachées Saint Jean](https://www.mysaintjean.fr/ravioles/16-ravioles-surgelees-3266140050788.html): **125 g par personne en accompagnement, 185 g en plat unique**, soit **500 g ou 740 g pour quatre**. Avec des sachets de 500 g, un sachet suffit pour l'accompagnement et deux sont nécessaires pour préparer 740 g; gardez le reste au congélateur. Ce sont des repères fabricant, pas des portions imposées aux enfants: ajustez-les aux âges, aux appétits et à la place des légumes dans le repas. Pour approfondir les formats frais ou surgelés et découvrir trois autres menus, consultez nos [trois repas simples autour des ravioles du Dauphiné](/articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/).
+
+La [Raviole du Dauphiné est protégée par une IGP depuis 2009](https://www.inao.gouv.fr/produit/raviole-du-dauphine-21896). Pour identifier cette spécialité, cherchez la dénomination « Raviole du Dauphiné » et le logo IGP sur l'emballage. Sa fine pâte contient du blé tendre et des œufs; sa farce associe fromage blanc, comté AOP ou emmental français Est-Central IGP et persil. Les allergènes à surveiller sont notamment le **blé (gluten), le lait et les œufs**; vérifiez la liste et les éventuelles traces sur le produit choisi. [Drôme Tourisme](https://www.drome-cestmanature.com/lactudrome/gastronomie/la-bonne-recette-pour-deguster-les-ravioles/) rappelle sa préparation traditionnelle dans un bouillon de poule, avant les nombreuses variantes actuelles.
+
+## 1. Ravioles pochées au beurre et aux carottes
+
+<!-- article-image-body:02 -->
+
+![Ravioles de Romans en cours de cuisson dans une casserole d'eau](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-02.webp)
+
+*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_-_cuisson.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Comptez environ **20 minutes**, préparation et cuisson comprises. Cette recette avec carottes donne quatre portions modérées; pour de plus gros appétits, augmentez les ravioles selon les repères ci-dessus.
+
+**Ingrédients pour quatre personnes**
+
+- 8 plaques de ravioles fraîches (480 g si chaque plaque pèse 60 g)
+- 3 carottes
+- 30 g de beurre
+- 1 cuillère à soupe de persil haché
+- Sel et poivre
+
+**Préparation**
+
+1. Épluchez les carottes et taillez-les en fines rondelles. Faites-les revenir dans la moitié du beurre, ajoutez un peu d'eau et couvrez une dizaine de minutes, jusqu'à ce qu'elles soient tendres.
+2. Chauffez une grande casserole d'eau légèrement salée. Dès qu'elle bout, baissez le feu pour maintenir un léger frémissement.
+3. Retirez délicatement le papier séparant les plaques. Plongez-les dans l'eau à l'aide d'une écumoire, en plusieurs fois si nécessaire. Séparez doucement les petits carrés.
+4. Pour certaines plaques fraîches, [Saint Jean indique une minute à l'eau frémissante](https://www.saint-jean.fr/front/customized/action/recipe-pdf/20/fr). Vérifiez toujours votre emballage. Récupérez les ravioles à l'écumoire plutôt que de les verser dans une passoire: elles sont fragiles.
+5. Répartissez-les directement dans les assiettes avec les carottes, le reste du beurre et le persil.
+
+Si vous remplacez les plaques par des ravioles surgelées, respectez la cuisson propre au produit, sans décongélation lorsqu'elle n'est pas prévue. [Saint Jean indique par exemple deux minutes à l'eau frémissante pour ses surgelées](https://www.saint-jean.fr/front/customized/action/recipe-pdf/12/fr). Pour les enfants qui aiment les sauces douces, remplacez le beurre ajouté au service par une petite cuillerée de crème.
+
+## 2. Gratin de ravioles aux poireaux et au comté
+
+<!-- article-image-body:03 -->
+
+![Tian de ravioles aux poireaux présenté dans un plat](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-03.webp)
+
+*Photo: [fred\_v](https://commons.wikimedia.org/wiki/File:Tian_de_ravioles_aux_poireaux.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+Prévoyez environ **45 minutes**, préparation des poireaux comprise.
+
+**Ingrédients pour quatre personnes**
+
+- 500 g de ravioles surgelées détachées, adaptées à la cuisson au four
+- 2 poireaux
+- 45 cl de crème liquide
+- 20 cl de lait
+- 80 g de comté râpé
+- 15 g de beurre
+- Poivre et une pincée de muscade facultative
+
+**Préparation**
+
+1. Préchauffez le four à 200 °C. Lavez les poireaux, émincez-les et faites-les fondre au beurre pendant 12 à 15 minutes. Laissez évaporer l'excès d'eau.
+2. Dans un plat à gratin peu profond, répartissez les poireaux et les ravioles encore surgelées, **uniquement si le produit prévoit cette cuisson directe**.
+3. Mélangez le lait et la crème, poivrez et versez sur les ravioles. Elles doivent être suffisamment immergées pour cuire sans sécher. Ajoutez un peu de lait si nécessaire.
+4. Parsemez de comté et enfournez environ 25 à 30 minutes. Vérifiez que les ravioles sont tendres et bien chaudes à cœur avant de servir.
+
+Cette durée est indicative pour la variante aux légumes. La [recette de gratin direct de Saint Jean](https://www.saint-jean.fr/front/customized/action/recipe-pdf/4/fr), sans poireaux, prévoit 25 minutes à 210 °C avec ses ravioles surgelées et une sauce couvrante. Ajustez durée et température à l'emballage et à votre four.
+
+Vous pouvez remplacer les poireaux par du potimarron coupé en petits dés et précuit jusqu'à ce qu'il soit tendre. Servez avec une salade de mâche. Pour une autre idée de gratin régional, découvrez aussi la [ficelle picarde, à base de crêpes et de champignons](https://www.fam-space.fr/articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/).
+
+## 3. Ravioles dorées à la poêle et sauce au fromage blanc
+
+Avec les crudités et la sauce froide, les **400 g pour quatre (100 g par personne)** conviennent à un repas léger. Pour de plus gros appétits, augmentez la quantité de ravioles selon les repères précédents.
+
+**Ingrédients pour quatre personnes**
+
+- 400 g de ravioles du Dauphiné surgelées détachées adaptées à la cuisson à la poêle
+- 2 cuillères à soupe d'huile de tournesol
+- 200 g de fromage blanc
+- 1 cuillère à soupe de ciboulette ciselée
+- Un filet de jus de citron
+- 2 carottes râpées et quelques feuilles de mâche
+- Sel et poivre
+
+**Préparation**
+
+1. Mélangez le fromage blanc, la ciboulette et le citron. Réservez au réfrigérateur pendant la cuisson.
+2. Chauffez une grande poêle avec un peu d'huile. Ajoutez une première portion de ravioles encore surgelées, en une seule couche, **si leur mode d'emploi autorise cette cuisson sans décongélation**.
+3. Faites-les dorer à feu moyen en les retournant délicatement. Procédez en plusieurs fournées pour éviter de les entasser.
+4. Suivez le temps indiqué par le fabricant et assurez-vous que les ravioles sont bien chaudes à cœur. La [recette de ravioles frites de Saint Jean](https://www.saint-jean.fr/front/customized/action/recipe-pdf/14/fr) utilise des ravioles du Dauphiné surgelées directement à la poêle et donne un repère de cinq minutes pour ce produit.
+5. Servez aussitôt avec les crudités et la sauce à part.
+
+Pour l'apéritif plutôt qu'un repas, **250 g de ravioles pour quatre** suffisent comme petite bouchée à partager, à ajuster aux autres choses servies. Les enfants peuvent préparer la sauce froide pendant qu'un adulte s'occupe de la poêle.
 
 ## Article source exact à préserver et améliorer
 
