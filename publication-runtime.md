@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,83 +14,144 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Yvelines
 - Région: Île-de-France
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-**Sport, culture et centres de loisirs dans les Yvelines: quelles aides pour les enfants en 2026-2027?** Comparer l'aide aux loisirs de la Caf et le nouveau Pass Yvelines +, deux dispositifs de financement des activités extrascolaires.
-
-## Besoin du lecteur
-Identifier les droits selon l'âge, la scolarité et les ressources, les activités admissibles, les modalités de paiement, les justificatifs et les échéances du printemps 2027.
-
-## Valeur éditoriale
-- Caf: enfants nés entre le 01/01/2015 et le 31/12/2022, quotient familial de janvier au plus égal à 600 €, notification automatique en juillet. Plafonds de 250 € jusqu'à 300 € de QF et 200 € entre 301 et 600 €, majoration de 150 € pour bénéficiaires AEEH, dans la limite des dépenses et fonds disponibles. Attestation à retourner avant le 31 mars 2027. Activités annuelles et ALSH des mercredis et certaines vacances; exclusions du matériel, cours particuliers, séjours et périscolaire. Expliquer le remboursement et la solution en cas de perte d'attestation.
-- Pass Yvelines +: campagne ouverte le 1er juillet 2026, demandes jusqu'au 30 avril 2027 selon règlement. Collégiens domiciliés ou scolarisés dans le département et autres publics définis par le règlement. 70 € (50/20) ou 100 € (80/20) selon éligibilité; choix sport/culture verrouillé dès utilisation partielle. Vérifier la date limite d'utilisation et les modalités auprès des organismes affiliés.
-- Ancien Pass+ interdépartemental terminé le 31 mai 2026. Certaines pages anciennes annoncent encore 80 €: privilégier le règlement actuel et la page départementale actualisée le 2 novembre 2026.
-- Ne pas garantir un cumul ou une double prise en charge d'une même dépense sans confirmation institutionnelle, notamment pour un enfant de 11 ans éligible aux deux dispositifs.
-- Distinguer du Pass Destination touristique déjà traité le 4 octobre 2026 et d'imagine R.
-
-## Affiliation
-Recherche ciblée sur GetYourGuide, Tiqets et Klook avec les noms des dispositifs: aucune offre permettant de demander ou d'utiliser ces aides identifiée. Les inscriptions passent par les structures éligibles et les canaux officiels. Aucun hébergement ni billet touristique sans rapport.
-
-## Sources de départ
-- Caf des Yvelines, aide aux loisirs 2026: https://www.caf.fr/allocataires/caf-des-yvelines/offre-de-service/vie-personnelle/l-aide-aux-loisirs
-- Département, Pass Yvelines + collégiens: https://www.yvelines.fr/aides-et-services/pass-yvelines-pour-les-collegiens/
-- Règlement actuel: https://www.passyvelinesplus.fr/reglement-interieur
-- Formulaire officiel parent: https://www.passyvelinesplus.fr/beneficiary/register
-- Communication départementale du 24 juin 2026: https://www.yvelines.fr/kit-communication/pass-yvelines/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "vie-pratique"
+title: "Aides aux loisirs dans les Yvelines: Caf et Pass Yvelines + en 2026-2027"
+subtitle: "Activités sportives, culturelles et centres de loisirs: les droits et démarches selon l'âge de votre enfant"
+summary: "Découvrez les aides aux loisirs des enfants dans les Yvelines en 2026-2027, leurs montants, les conditions d'accès et les démarches à effectuer."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "aide loisirs CAF Yvelines 2026"
+  - "Pass Yvelines plus 2026 2027"
+  - "aide sport culture enfants Yvelines"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Yvelines"
+  region: "Île-de-France"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Caf des Yvelines - Aide aux loisirs"
+    url: "https://www.caf.fr/allocataires/caf-des-yvelines/offre-de-service/vie-personnelle/l-aide-aux-loisirs"
+  - title: "Caf des Yvelines - Campagne 2026 du 15 juillet"
+    url: "https://www.caf.fr/allocataires/caf-des-yvelines/actualites-departementales/aide-aux-loisirs-2026-financez-les-loisirs-de-vos-enfants"
+  - title: "Département des Yvelines - Pass Yvelines + pour les collégiens"
+    url: "https://www.yvelines.fr/aides-et-services/pass-yvelines-pour-les-collegiens/"
+  - title: "Département des Yvelines - Lancement de la campagne 2026-2027"
+    url: "https://www.yvelines.fr/kit-communication/pass-yvelines/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Une licence sportive, des cours de musique ou les mercredis au centre de loisirs peuvent peser sur le budget familial. Dans les Yvelines, deux dispositifs locaux permettent de réduire ces dépenses: **l'aide aux loisirs de la Caf**, destinée aux jeunes enfants sous conditions de ressources, et **le Pass Yvelines +**, notamment destiné aux collégiens. Les deux aides ne fonctionnent pas de la même manière.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## L'aide aux loisirs de la Caf: jusqu'à 250 € par enfant, hors majoration
+
+Pour la campagne 2026, la [Caf des Yvelines](https://www.caf.fr/allocataires/caf-des-yvelines/actualites-departementales/aide-aux-loisirs-2026-financez-les-loisirs-de-vos-enfants) retient les enfants nés entre le **1er janvier 2015 et le 31 décembre 2022**. La famille doit être allocataire et son quotient familial de janvier 2026 ne doit pas dépasser 600 €.
+
+Le plafond par enfant dépend du quotient familial:
+
+- Jusqu'à 300 €: 250 € d'aide.
+- De 301 à 600 €: 200 € d'aide.
+
+Une majoration de 150 € est prévue pour les enfants bénéficiaires de l'allocation d'éducation de l'enfant handicapé (AEEH). L'aide reste limitée aux frais d'inscription et aux crédits disponibles: une activité moins chère que le plafond ne donne pas droit au versement de la différence.
+
+### Quelles dépenses sont acceptées?
+
+Les inscriptions à l'année dans une association ou une structure municipale peuvent être financées, par exemple pour le judo, la danse ou la musique. Les accueils de loisirs sans hébergement du mercredi et des vacances d'automne, d'hiver et de printemps sont également concernés.
+
+En revanche, la Caf exclut les équipements, les cours individuels, les séjours scolaires ou de vacances et les accueils périscolaires. Ne comptez pas sur cette aide pour acheter une tenue de sport ou financer un stage ponctuel sans avoir vérifié son admissibilité.
+
+### Comment obtenir le remboursement?
+
+Les familles éligibles reçoivent normalement une attestation pour chaque enfant en juillet. Faites-la remplir et signer par la structure lors de l'inscription, puis adressez-la à la Caf des Yvelines, 78090 YVELINES CEDEX 9, **avant le 31 mars 2027**. Le versement intervient ensuite selon le mode de paiement habituel de vos prestations: il ne s'agit pas d'une réduction automatique à la caisse du club.
+
+Vous avez perdu le document? La [fiche pratique de la Caf](https://www.caf.fr/allocataires/caf-des-yvelines/offre-de-service/vie-personnelle/l-aide-aux-loisirs) prévoit une solution: demander à l'association une attestation d'inscription nominative pour l'enfant, signée et portant son cachet.
+
+## Pass Yvelines +: 70 ou 100 € pour le sport et la culture
+
+Le Département a ouvert la [campagne 2026-2027](https://www.yvelines.fr/kit-communication/pass-yvelines/) le 1er juillet 2026. Le nouveau dispositif concerne les collégiens qui résident dans les Yvelines ou y sont scolarisés. Il existe aussi des conditions spécifiques pour certains jeunes suivis par l'aide sociale à l'enfance et jeunes majeurs en situation précaire.
+
+La [page départementale actualisée le 2 novembre 2026](https://www.yvelines.fr/aides-et-services/pass-yvelines-pour-les-collegiens/) précise les montants:
+
+- Collégiens non boursiers: 70 €, répartis entre sport et culture en deux enveloppes de 50 et 20 €.
+- Collégiens boursiers et jeunes suivis par l'aide sociale à l'enfance éligibles: 100 €, répartis en enveloppes de 80 et 20 €.
+
+Choisissez la répartition adaptée aux activités de votre enfant avant d'utiliser le crédit. Les anciennes informations annonçant un montant ordinaire de 80 € correspondent à un autre dispositif et ne doivent pas servir à établir votre budget pour cette campagne.
+
+### Comment utiliser le Pass?
+
+L'inscription se fait sur le portail indiqué par le Département, passyvelinesplus.fr. Préparez les justificatifs correspondant à la situation du jeune, notamment sa scolarité ou son domicile et, le cas échéant, son statut de boursier.
+
+Avant de payer une activité, vérifiez que le club ou l'établissement culturel figure parmi les organismes affiliés et demandez-lui comment utiliser le crédit. Le Pass n'est pas un remboursement bancaire librement utilisable pour tous les achats.
+
+Les dates de clôture des inscriptions et d'utilisation du crédit doivent être confirmées sur le portail de la campagne 2026-2027 avant de différer une démarche au printemps. En cas de difficulté, le Département indique le **01 39 07 58 30** et l'adresse passyvelinesplus@yvelines.fr.
+
+## Peut-on bénéficier des deux aides?
+
+Un enfant entrant au collège peut remplir les conditions des deux dispositifs. La Caf mentionne elle-même la possibilité de bénéficier également du Pass selon l'âge. Cela ne signifie toutefois pas que les deux organismes rembourseront intégralement la même inscription.
+
+Si votre enfant pratique deux activités, envisagez de répartir les aides entre elles, sous réserve de leur admissibilité. Pour une seule inscription, demandez à la Caf et au club comment déclarer la réduction obtenue avec le Pass et le montant restant à votre charge. Les modalités précises de cumul sur une même facture ne sont pas établies par les pages institutionnelles consultées.
+
+Le Pass Yvelines + est une aide aux pratiques sportives et culturelles: il ne faut pas le confondre avec le Pass Destination, consacré aux avantages touristiques, ni avec les abonnements de transport scolaire.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -119,4 +180,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
