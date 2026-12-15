@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261215-0904-cuisine-indre-et-loire-poires-tapees-de-rivarennes-comment-cuisiner-ce",
+  "lastProcessedCommit": "85a1fd1c19fffe1d70abb20d2f95b8e0d2db7254"
 }
