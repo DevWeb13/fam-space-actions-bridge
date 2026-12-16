@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Petit Cocotier au Morne-Rouge: découvrir la vanille en famille"
-subtitle: Une balade guidée entre vanilleraie et cultures tropicales, suivie d’une dégustation de jus
-summary: Au Morne-Rouge, Petit Cocotier ouvre sa ferme tropicale aux visiteurs. Découvrez le programme et les repères utiles pour préparer cette sortie en famille.
+subtitle: "Visite guidée de la vanilleraie: horaires, durée, tarifs et conseils avec des enfants"
+summary: "Préparez la visite de Petit Cocotier au Morne-Rouge: réservation, budget familial, durée indicative, accès et découverte des cultures tropicales."
 slug: petit-cocotier-au-morne-rouge-decouvrir-la-vanille-en-famille
 status: published
 publishedAt: 2026-11-26T14:11:04+01:00
@@ -103,13 +106,15 @@ sources:
     url: https://www.petitcocotier.co/
   - title: "Martinique Tourisme: informations pratiques et climat"
     url: https://www.martinique.org/en/travel/pratical-info
+  - title: "Martinique Tourisme: Ferme Vanille Petit Cocotier"
+    url: https://www.martinique.org/fr/que-faire/sites-naturels-publics/ferme-vanille-unesco-petit-cocotier
 affiliate:
   enabled: true
   type: travel
   destination: Le Morne-Rouge
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(11)/petit-cocotier-au-morne-rouge-decouvrir-la-vanille-en-famille/index.md
   targetSha: fb3d85e2ca85e9d29e9fe56d4c9dc91f5ef32f89
@@ -136,40 +141,59 @@ radar:
       - sortie en famille au Morne-Rouge
 ---
 
-## Mission retenue
+Au Morne-Rouge, dans le nord de la Martinique, Petit Cocotier accueille les visiteurs dans sa ferme familiale, sur les flancs de la montagne Pelée. Sa [promenade commentée à travers les cultures et la vanilleraie](https://www.vanillevolcan.com/visiteagrofermetropicale) se termine par une dégustation de jus de fruits frais. Pour les enfants curieux de ce qui pousse, c’est l’occasion de découvrir les plantes derrière des saveurs familières.
 
-Actualiser le guide familial de la visite de Petit Cocotier au Morne-Rouge.
+## La vanille, à découvrir avant la pâtisserie
 
-## Pourquoi cette mission
+<!-- article-image-body:01 -->
 
-Le signal GSC reste incertain et ne prouve pas une perte de classement. Une lacune pratique indépendante est néanmoins vérifiable: l’exploitant décrit une durée variable et affiche les visites les mardis, jeudis et samedis à 10 h, tandis que Martinique Tourisme publie un créneau de 10 h à 11 h 30. Les pages officielles indiquent aussi des présentations différentes du tarif adulte: « 6 € au lieu de 12 € » sur la page de réservation et une fourchette de 6 à 10 € chez Martinique Tourisme. Le guide peut aider les parents à comprendre ces écarts avant de réserver.
+![Gousses vertes de vanille sur un vanillier au Jardin des parfums et des épices à La Réunion](/images/articles/2026/11/petit-cocotier-au-morne-rouge-decouvrir-la-vanille-en-famille-body-01.webp)
 
-## Décision du lecteur
+*Photo: [B.navez](https://commons.wikimedia.org/wiki/File:Vanilla_planifolia_cluster_of_green_pods.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-Savoir quand arriver, combien de temps bloquer, quel montant prévoir selon l’âge des enfants et où rejoindre la ferme, sans confondre prix promotionnel, tarif de base et durée du créneau.
+<!-- /article-image-body:01 -->
 
-## Faits à traiter
+À quoi ressemble la plante qui parfume un gâteau? Le vanillier est une orchidée qui pousse sous forme de liane. Ce que l’on appelle couramment une gousse est son fruit, comme l’explique le [Muséum national d’Histoire naturelle](https://www.mnhn.fr/fr/vanille).
 
-- Comparer la page de réservation de Petit Cocotier et la fiche de Martinique Tourisme: horaires, durée, tarif adulte, gratuité annoncée jusqu’à 14 ans, réservation en ligne et délai de réservation de 30 minutes. Expliquer les différences sans présenter une promotion comme un tarif garanti si ses dates ou conditions ne sont pas établies.
-- Ajouter l’adresse publiée par Martinique Tourisme, quartier Sica, 97260 Le Morne-Rouge, et conseiller de reprendre le point de rendez-vous de la confirmation de réservation.
-- Préserver les conseils familiaux sur le parcours, la pluie et les questions à poser à l’exploitant, ainsi que le lien vers le guide de location de voiture en Martinique.
-- Préserver la piste d’hébergement Booking.com après contrôle: la recherche web retrouve la même annonce « 972B-Coin de verdure au pied de la Montagne Pelée », à National 3 Habitation Gutemberg, avec deux chambres, deux salles de bains, une cuisine et un parking privé gratuit. La page indique que le tarif et la disponibilité dépendent des dates et du nombre d’enfants; ne pas affirmer une capacité maximale, un tarif daté ou une disponibilité. Le lit bébé 0–3 ans est sur demande et soumis à disponibilité; aucun lit d’appoint n’est proposé.
-- L’accès direct à la fiche Booking.com a rencontré un écran de vérification. La recherche par nom exact, commune et URL a retrouvé la même fiche; cette vérification confirme l’identité et les équipements ci-dessus, pas les disponibilités ni les tarifs.
+Sur place, proposez aux enfants de suivre la tige du regard et de repérer son support. Avec les plus grands, une question peut ouvrir la discussion avec le guide: quelles étapes séparent la plante de la vanille utilisée en cuisine?
 
-## Sources de départ
+La découverte s’élargit aux autres cultures tropicales de la ferme. Pour donner un fil conducteur aux plus jeunes, quelques pistes suffisent:
 
-- Petit Cocotier — réservation de la visite: https://www.vanillevolcan.com/visiteagrofermetropicale
-- Petit Cocotier — site officiel: https://www.petitcocotier.co/
-- Martinique Tourisme — Ferme Vanille UNESCO Petit Cocotier: https://www.martinique.org/fr/que-faire/sites-naturels-publics/ferme-vanille-unesco-petit-cocotier
-- Booking.com — fiche de l’hébergement retrouvée par recherche web: https://www.booking.com/hotel/mq/972b-coin-de-verdure-au-pied-de-la-montagne-pelee-le-morne-rouge.fr.html
+- Demander quelle partie d’une plante se mange.
+- Comparer une plante qui pousse au sol et une autre qui grimpe.
+- Chercher à quoi ressemble la plante d’un fruit connu.
 
-## Affiliation
+Le programme décrit une promenade accompagnée d’explications sur les plantes, l’histoire et les cultures locales. Aucun atelier de cuisine, de cueillette ou de pollinisation n’y est annoncé. Les fleurs et les fruits visibles varient selon le cycle des plantes: mieux vaut venir pour découvrir la ferme que pour assister à une récolte précise.
 
-Conserver le lien Booking.com existant s’il reste utile à un séjour dans le nord de l’île. Aucun lien officiel de réservation concurrent dans le corps si cette offre partenaire demeure pertinente. La visite elle-même se réserve auprès de l’exploitant; ne pas laisser entendre qu’un partenaire vend ses billets.
+## Un format à choisir selon le rythme des enfants
 
-## Continuations internes
+Cette visite peut plaire aux enfants qui aiment observer et poser des questions. Avec un plus jeune, choisissez quelques découvertes concrètes plutôt que de chercher à lui faire suivre toutes les explications.
 
-Garder le lien existant vers le guide de location de voiture en Martinique. Ne pas redévelopper les conseils généraux sur la conduite ou les sièges enfants; renvoyer au guide existant.
+La réservation indique une **durée variable** pour la visite principale, tandis que [Martinique Tourisme](https://www.martinique.org/fr/que-faire/sites-naturels-publics/ferme-vanille-unesco-petit-cocotier) annonce un créneau de 10 h à 11 h 30. Prévoyez donc environ une heure et demie, plus une marge, sans considérer cette durée comme garantie. Faites confirmer le temps de marche et l’heure de fin avant d’enchaîner avec une autre activité.
+
+La distance, les pentes et les éventuelles marches ne sont pas détaillées dans la présentation. **L’accès en poussette n’est pas confirmé.** Avec un bébé, un enfant qui fatigue vite ou une personne ayant des difficultés à marcher, demandez des précisions sur le parcours avant de réserver.
+
+## Réserver et préparer l’arrivée
+
+Au 16 décembre 2026, [Petit Cocotier](https://www.petitcocotier.co/) annonce des visites **à 10 h les mardis, jeudis et samedis**, sur réservation en ligne obligatoire, possible jusqu’à 30 minutes avant le départ sous réserve de places. Réservez de préférence plus tôt.
+
+La page de réservation affiche un prix promotionnel de 6 € au lieu de 12 €, sans date de fin confirmée. Martinique Tourisme indique pour sa part une fourchette adulte de 6 à 10 €. L’exploitant annonce la gratuité pour les enfants jusqu’à 14 ans. Pour deux adultes et deux enfants bénéficiant de cette gratuité, le total serait de 12 € au tarif promotionnel, ou de 24 € au tarif de référence affiché. Vérifiez le prix applicable et la limite d’âge exacte lors de la réservation.
+
+Lors de la réservation, renseignez toute la famille et vérifiez le total, le créneau retenu ainsi que les conditions d’annulation. Pour les questions sur le parcours ou l’accueil des enfants, l’adresse publiée est [vanille@petitcocotier.co](mailto:vanille@petitcocotier.co).
+
+L’adresse publiée par Martinique Tourisme est **quartier Sica, 97260 Le Morne-Rouge**. Utilisez le point de rendez-vous communiqué avec votre confirmation pour préparer l’itinéraire. Si vous venez en voiture, faites préciser l’emplacement du stationnement et l’endroit où retrouver le guide.
+
+Vous devez encore choisir un véhicule pour le séjour? Notre guide pour [louer une voiture en Martinique avec des enfants](/articles/vie-pratique/louer-une-voiture-en-martinique-en-famille-bien-choisir-et-preparer-ses-trajets/) détaille les points à vérifier, des sièges enfants au coffre.
+
+## Prévoir une tenue pour marcher dehors
+
+Emportez des chaussures fermées à semelle adhérente, de l’eau, un chapeau et une protection légère contre la pluie. Le [Comité martiniquais du tourisme](https://www.martinique.org/en/travel/pratical-info) situe la saison humide de juin à novembre, mais une averse reste à anticiper le reste de l’année.
+
+Les modalités de maintien ou de report en cas de pluie ne sont pas précisées dans la présentation de la visite. Demandez-les à l’exploitant, avec les conditions attendues sur le terrain, si la météo rend votre venue incertaine.
+
+## Passer quelques jours dans le nord de l’île
+
+Pour intégrer la visite à un séjour au Morne-Rouge, la [maison 972B-Coin de verdure au pied de la Montagne Pelée, proposée sur Booking.com](https://www.booking.com/hotel/mq/972b-coin-de-verdure-au-pied-de-la-montagne-pelee-le-morne-rouge.fr.html), est une piste à examiner. Située à National 3, Habitation Gutemberg, l’annonce décrit deux chambres avec chacune un lit double, deux salles de bains, une cuisine équipée et un parking privé gratuit. Un lit bébé pour les 0 à 3 ans est annoncé sur demande, selon disponibilité; aucun lit d’appoint n’est proposé. Un bain à remous est également annoncé: avec de jeunes enfants, renseignez-vous sur sa sécurisation. Vérifiez les disponibilités, les couchages adaptés à votre famille, le prix total, les conditions d’annulation et les éventuels frais ou caution pour vos dates. Indiquez l’âge des enfants et consultez l’itinéraire jusqu’au rendez-vous de la ferme avant de réserver.
 
 ## Article source exact à préserver et améliorer
 
