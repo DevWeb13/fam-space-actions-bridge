@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Bus et tram à Besançon en famille: tarifs et gratuités Ginko en 2026"
-subtitle: PASS enfants, samedi gratuit, billets pour un ou plusieurs jours et parkings relais
-summary: "Bus et tram à Besançon: quels voyages sont gratuits, quel PASS choisir en famille et comment utiliser les parkings relais Ginko en 2026?"
+title: "Bus et tram à Besançon en famille: gratuités, PASS Noël et lignes T1/T2"
+subtitle: Quel billet choisir selon le jour, l'âge des enfants et les trajets prévus?
+summary: À Besançon, comparez le samedi gratuit, le PASS enfant, les billets à l'unité et le PASS Tribu Noël à 4 € jusqu'au 3 janvier 2027. Repérez aussi les nouvelles lignes de tram T1 et T2.
 slug: bus-et-tram-a-besancon-en-famille-tarifs-et-gratuites-ginko-en-2026
 status: published
 publishedAt: 2026-10-14T06:25:27+02:00
@@ -107,13 +110,17 @@ sources:
     url: https://www.ginko.voyage/reglement-dusage-des-services-ginko
   - title: Ginko - Accessibilité des trams, bus et arrêts
     url: https://www.ginko.voyage/decouvrir-visiter/bien-voyager-avec-ginko/accessibilite/accessibilite-du-reseau-ginko-trams-bus-et-arrets
+  - title: Ginko - Évolutions du réseau depuis le 28 novembre 2026
+    url: https://www.ginko.voyage/decouvrir-visiter/decouvrir-le-reseau-ginko/evolutions-du-reseau-ginko
+  - title: Ginko - Nouvelles lignes et nouvelles rames de tramway
+    url: https://www.ginko.voyage/decouvrir-visiter/decouvrir-le-reseau-ginko/nouvelles-lignes-et-nouvelles-rames-de-tramway
 affiliate:
   enabled: true
   type: travel
   destination: Besançon
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(10)/bus-et-tram-a-besancon-en-famille-tarifs-et-gratuites-ginko-en-2026/index.md
   targetSha: 690282dfaf76573bc2106220586a1b149cad9cde
@@ -139,43 +146,108 @@ radar:
       - bus tram Besançon enfants gratuit
       - PASS 24h Tribu Ginko
       - transport Besançon samedi gratuit
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [Florian Fèvre](https://commons.wikimedia.org/wiki/File:CAF_Urbos_3_n%C2%B0812_GINKO_R%C3%A9publique.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Actualiser le guide « Bus et tram à Besançon en famille » pour inclure le PASS 24h Tribu Noël réellement proposé en décembre 2026 et les deux nouveaux tracés du tram depuis le 28 novembre. Il s'agit d'une économie et d'une organisation concrètes pour les familles, pas d'un simple changement de date.
+À Besançon, dans le Doubs, les bus, trams et cars Ginko permettent de circuler dans la ville et le Grand Besançon Métropole. En famille, le bon titre dépend d'abord du jour de visite, puis de l'âge des enfants et du nombre de trajets. Pour les fêtes de fin d'année 2026, une offre à **4 € pour deux à cinq personnes** peut changer le calcul. Les deux lignes de tram ont aussi été réorganisées depuis le 28 novembre.
 
-## Pourquoi cette mission
+## Le samedi, faut-il acheter un billet?
 
-Les deux articles `rapidDrop` du snapshot (Fontfroide et Contes et Rencontres) ont déjà été actualisés le 16 décembre ; leurs signaux `uncertain` et leurs très faibles volumes ne prouvent pas de perte de classement. ÉduConnect traite déjà l'activation par SMS ou e-mail, les enfants manquants et les délais de rectification : ne pas répéter son précédent refresh. Le guide Ginko, encore inchangé sur `master`, affiche le seul PASS Tribu ordinaire à 7,50 € et ne renseigne pas les changements de tram intervenus après sa publication. Le signal GSC `needs_query_check` (211 puis 142 impressions) ne démontre pas une perte de position ; l'amélioration est justifiée indépendamment par les annonces officielles de Ginko.
+**Non. Le samedi, les bus, trams, cars et parkings relais Ginko sont gratuits pour tout le monde**, sans titre ni validation. Cette gratuité court **du samedi à 4h30 au dimanche à 2h30**. Elle ne s'étend donc pas à toute la journée du dimanche.
 
-## Décision du lecteur
+Si vous visitez Besançon un samedi, inutile d'acheter un PASS 24h Tribu, même au tarif promotionnel. Les [conditions officielles de Ginko](https://www.ginko.voyage/tarifs/titres-et-tarifs/tous-les-titres/) précisent le périmètre et les horaires.
 
-Permettre à des parents de comparer la gratuité du samedi, les PASS gratuits des enfants et les tickets individuels avec la formule de Noël à 4 €, puis de choisir leur itinéraire actuel sans utiliser une ancienne ligne de tram.
+## Enfants: gratuité automatique ou PASS à créer?
 
-## Faits à traiter
+**Avant 4 ans**, les enfants voyagent gratuitement sans titre de transport.
 
-- **PASS 24h Tribu Noël à 4 €** au lieu de 7,50 €, pour **2 à 5 personnes** voyageant ensemble, utilisable jusqu'au **3 janvier 2027 inclus** sur bus et tram. Contrairement au PASS Tribu ordinaire (3 à 5 personnes), le titre Noël fonctionne aussi à deux. Il est à valider à chaque montée, une fois pour le groupe, même en correspondance. Carte rechargeable à 0,20 € ou Ginko Mobilités ; si cette dernière porte déjà un abonnement valide, le PASS Noël ne peut pas être utilisé dessus. La page Ginko donne deux dates de début contradictoires (27 et 29 novembre) : ne pas en affirmer une ; le titre est actuellement disponible.
-- Le samedi, la gratuité pour tous reste valable de 4h30 à 2h30 le dimanche : ne pas suggérer l'achat du PASS Noël ce jour-là. Le PASS annuel 4-14 ans à 0 € nécessite une carte nominative à 4 €, et les moins de 4 ans restent gratuits ; comparer la dépense réellement utile selon le nombre de trajets.
-- Depuis le **28 novembre 2026**, tram **T1 Hauts du Chazal–Gare Viotte** (environ 5 minutes en pointe) et **T2 Brulard–Chalezeule** (environ 9 minutes en pointe). Vérifier l'itinéraire réellement nécessaire aux visites ou aux hôtels ; les adaptations des lignes de bus ne doivent être mentionnées que si pertinentes.
-- Préserver les tarifs des autres PASS utiles, conditions de validation et paiement bancaire multi-voyageurs, gratuité enfant, Besançon PASS Tourisme, P+R, accessibilité et poussettes, et liens existants. Éviter de supposer que le PASS Noël comprend les parkings relais : l'offre publiée concerne bus et tram.
-- Comme l'offre est temporaire dans un guide durable, prévoir `reviewAt: 2027-01-04` pour retirer ou réviser le passage après le 3 janvier ; `updatedAt` ne doit changer que pour la mise à jour éditoriale significative.
+**De 4 à 14 ans**, le **PASS annuel 4/14 ans coûte 0 €**, mais il faut une **carte nominative Ginko Mobilités à 4 €**, sur laquelle charger le PASS, à renouveler chaque année. Ginko demande une pièce d'identité ou un livret de famille et une photo d'identité (réalisable sur place). Les collégiens plus âgés peuvent également en bénéficier avec un certificat de scolarité.
 
-## Sources de départ
+La carte doit être **validée à chaque montée**, y compris en correspondance. Le PASS couvre les lignes Ginko du territoire de Grand Besançon Métropole, certains trajets TER à l'intérieur de ce territoire ainsi que des services indiqués dans les [conditions du PASS enfant](https://www.ginko.voyage/tarifs/titres-et-tarifs/tous-les-titres/).
 
-- Ginko, tarif, validité, support et règles du PASS Tribu Noël ainsi que titres habituels : https://www.ginko.voyage/tarifs/titres-et-tarifs/tous-les-titres/
-- Ginko, réseau T1/T2 et ajustements du 28 novembre : https://www.ginko.voyage/decouvrir-visiter/decouvrir-le-reseau-ginko/evolutions-du-reseau-ginko
-- Ginko, accès et services du réseau : https://www.ginko.voyage/
-- Ginko, parkings relais : https://www.ginko.voyage/les-mobilites-ginko/parkings-relais-p-r
+Pour les déplacements réguliers, la carte à 4 € se rentabilise vite. Pour une visite unique, vérifiez si les enfants disposent déjà de ce PASS avant de payer la création de plusieurs cartes.
 
-## Affiliation
+## Jusqu'au 3 janvier 2027: le PASS Tribu Noël à 4 €
 
-Conserver le [Comfort Aparthotel Besancon La City](https://www.booking.com/hotel/fr/citea-besancon.fr.html), même établissement trouvé à l'adresse 11 avenue Louise Michel, avec kitchenette, studios/appartements et stationnement intérieur annoncé. Conserver l'[Appartement Climatisé / Centre-ville / 4 personnes](https://www.booking.com/hotel/fr/appartement-climatise-centre-ville-4-personnes.fr.html), identifié comme un appartement près de la gare Viotte, avec cuisine, chambre séparée, lit double et canapé convertible, capacité annoncée de quatre personnes. Les pages Booking exactes opposent un contrôle robot mais les fiches indexées ont été retrouvées, la seconde recoupée avec l'annonce de l'hôte. Ne confirmer ni tarif daté, ni disponibilité, ni annulation ou capacité des options particulières sans consultation de réservation ; garder les liens Booking existants, sans lien officiel concurrent.
+Le **PASS 24h Tribu Noël coûte 4 €**, contre **7,50 €** pour le PASS Tribu classique. Il permet à **deux à cinq personnes voyageant ensemble** de prendre les bus et trams à volonté pendant 24 heures à partir de la première validation. C'est une différence importante: le PASS Tribu ordinaire commence à **trois personnes**, tandis que le PASS Noël fonctionne aussi **à deux**.
 
-## Continuations internes
+Cette offre est annoncée **jusqu'au 3 janvier 2027 inclus**. Ginko donne deux dates de début différentes sur sa page tarifaire; l'offre étant disponible en décembre, il n'est pas nécessaire de retenir l'une d'elles. Le titre s'achète notamment à bord des bus, aux distributeurs automatiques, à l'agence Ginko ou dans les Relais Ginko. Il se charge sur une **carte Voyages rechargeable à 0,20 €** ou sur une **carte Ginko Mobilités**, à condition que celle-ci ne porte pas déjà un abonnement valide incompatible. **Une seule validation pour tout le groupe est nécessaire à chaque montée**, même lors d'une correspondance.
 
-- Préserver le lien déjà présent vers le guide des sorties dans le Doubs pour les visites, sans élargir le sujet du guide transports.
-- Vérifier les correspondances concrètes T1/T2 avec les logements cités plutôt que développer un guide complet des nouvelles lignes.
+### Deux exemples pour choisir sans surpayer
+
+- **Deux adultes, un seul trajet d'une heure chacun:** deux PASS 1h reviennent à **2,80 €**, moins que le PASS Noël à 4 €.
+- **Deux adultes, un aller et un retour distincts dans la journée:** quatre PASS 1h à **1,40 €** coûtent **5,60 €**. Le PASS Noël à **4 €** devient plus intéressant si les adultes voyagent ensemble. Si vous devez acheter une carte rechargeable, ajoutez **0,20 €** au coût initial.
+- **Deux adultes et deux enfants de 4 à 14 ans:** si les enfants ont déjà leur PASS gratuit, ne leur achetez pas de billets individuels. Si personne n'a de titre et que les quatre voyagent ensemble, le PASS Noël peut être avantageux dès plusieurs trajets.
+
+Ces exemples supposent des déplacements distincts dépassant la durée d'une heure d'un billet simple. Pour vérifier le tarif et les supports réellement proposés, consultez la [grille de titres Ginko](https://www.ginko.voyage/tarifs/titres-et-tarifs/tous-les-titres/). **Le PASS Noël est annoncé pour les bus et trams**: ne présumez pas qu'il ouvre aussi la sortie des parkings relais.
+
+## Hors promotion: billets à l'unité ou PASS 24h?
+
+<!-- article-image-body:01 -->
+
+![Bus articulé Iveco Urbanway du réseau Ginko au pôle République à Besançon en 2022](/images/articles/2026/10/bus-et-tram-a-besancon-en-famille-tarifs-et-gratuites-ginko-en-2026-body-01.webp)
+
+*Photo: [Gbus25](https://commons.wikimedia.org/wiki/File:Bus_Ginko_R%C3%A9publique.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le **PASS 1h à 1,40 €** permet les correspondances pendant une heure à compter de sa première validation. Le **PASS 24h individuel à 4,50 €** convient à une personne qui multiplie les déplacements. Le **PASS 24h Tribu ordinaire à 7,50 €** couvre **trois à cinq personnes** voyageant ensemble pendant 24 heures.
+
+Pour le PASS 1h, vous pouvez aussi utiliser directement une **carte bancaire sans contact ou un smartphone compatible**. Il faut garder **exactement le même moyen de paiement** et le présenter à chaque montée: passer de la carte physique au téléphone peut déclencher une facturation supplémentaire. Une même carte permet de payer pour **jusqu'à neuf accompagnants**, à condition de procéder à la multivalidation à chaque montée, correspondances comprises. La [procédure Ginko pour la carte bancaire](https://www.ginko.voyage/tarifs/cartes/valider-avec-sa-carte-bancaire/) explique comment faire.
+
+Les PASS 24h peuvent être chargés sur une carte rechargeable à 0,20 € ou une carte Ginko Mobilités. Les titres sur support doivent être validés à chaque montée, même en correspondance. Avant d'acheter un PASS collectif, comptez uniquement les voyageurs qui ont vraiment besoin d'un titre payant.
+
+## Depuis le 28 novembre, quelles lignes de tram prendre?
+
+Les numéros et trajets ont changé le **28 novembre 2026**:
+
+- **T1, bleue: Hauts du Chazal – Gare Viotte**, avec un tram environ **toutes les 5 minutes aux heures de pointe**.
+- **T2, rose: Brulard – Chalezeule**, avec un tram environ **toutes les 9 minutes aux heures de pointe**.
+
+Les deux lignes desservent le centre-ville sur leur tronçon commun entre **Brulard et Parc Micaud**. Si vous venez de **Chalezeule** et poursuivez au-delà de **Brulard** vers les Hauts du Chazal, une **correspondance T2/T1** peut désormais être nécessaire. Quelques rames T2 circulent directement entre Chalezeule et les Hauts du Chazal à certains horaires; ne les supposez pas systématiques.
+
+Pour une arrivée à **Gare Viotte**, la ligne à repérer est maintenant **T1**. Le **Comfort Aparthotel La City** est proche de l'arrêt **Canot**, sur le tronçon commun aux deux trams; depuis la gare Viotte, le trajet direct se fait en T1. Pour les visites ou un départ depuis un autre quartier, vérifiez toujours l'itinéraire précis, les horaires du jour et les éventuelles perturbations dans le calculateur Ginko. Les [changements de lignes officiels](https://www.ginko.voyage/decouvrir-visiter/decouvrir-le-reseau-ginko/evolutions-du-reseau-ginko) et les [explications des correspondances T1/T2](https://www.ginko.voyage/decouvrir-visiter/decouvrir-le-reseau-ginko/nouvelles-lignes-et-nouvelles-rames-de-tramway) permettent d'éviter les anciens tracés.
+
+## Un PASS Tourisme pour visiter les monuments?
+
+Le **Besançon PASS Tourisme** n'est pas le PASS 24h Tribu. Il donne accès aux transports pendant **24, 48 ou 72 heures** et à une entrée dans chacun de quatre sites: **la Citadelle, le musée des Beaux-Arts et d'Archéologie, le musée du Temps et la maison natale de Victor Hugo**. Il comprend aussi des réductions pour d'autres visites.
+
+Pour **24 heures**, les tarifs annoncés sont **14,90 €** (plein), **10,90 €** (réduit, notamment de 4 à moins de 18 ans) et **29,90 €** pour une **Tribu de trois à cinq personnes**, hors éventuelle carte rechargeable à 0,20 €. Les [formules et lieux inclus](https://www.ginko.voyage/tarifs/titres-et-tarifs/besancon-pass-tourisme/) permettent de vérifier si les entrées prévues justifient ce prix. Pour de simples trajets, un titre de transport classique suffit.
+
+Notre guide [Week-end dans le Doubs en famille: budget pour trois sorties](https://www.fam-space.fr/articles/voyages/week-end-dans-le-doubs-en-famille-quel-budget-pour-3-grandes-sorties-en-2026/) compare la Citadelle, Dino-Zoo et le Gouffre de Poudrey. Pour Dino-Zoo et le Gouffre, prévoyez un déplacement distinct du réseau urbain Ginko.
+
+## Six parkings relais: comment repartir?
+
+Ginko propose **six parkings relais (P+R)** reliés au bus ou au tram. En dehors du samedi gratuit, pour sortir d'un P+R, il faut normalement présenter **un titre Ginko validé au cours de la journée de transport**, entre **4h30 et 2h30 le lendemain**. Le **P+R Vesoul** fait exception, avec entrée et sortie libres. Le stationnement est limité à **24 heures**.
+
+**Le samedi**, les barrières sont ouvertes librement à l'entrée et à la sortie. Pour les autres jours, les [règles officielles des P+R](https://www.ginko.voyage/les-mobilites-ginko/parkings-relais-p-r) doivent être consultées avant de choisir un titre, surtout si vous comptez utiliser le PASS promotionnel Noël: son inclusion dans les conditions de sortie du parking n'est pas explicitement confirmée.
+
+## Tram, bus et poussette: les règles à connaître
+
+<!-- article-image-body:02 -->
+
+![Intérieur d'une rame de tramway CAF Urbos 3 à Besançon avec les portes et l'espace voyageurs](/images/articles/2026/10/bus-et-tram-a-besancon-en-famille-tarifs-et-gratuites-ginko-en-2026-body-02.webp)
+
+*Photo: [Smiley.toerist](https://commons.wikimedia.org/wiki/File:Besan%C3%A7on_tram_interieur.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Les poussettes sont autorisées à bord, mais doivent être **tenues avec le frein bloqué** pendant le trajet. **Dans les bus et cars, en cas de forte affluence, la poussette doit être pliée et l'enfant tenu dans les bras**, conformément au [règlement Ginko](https://www.ginko.voyage/reglement-dusage-des-services-ginko).
+
+Les trams disposent d'espaces centraux dédiés aux fauteuils roulants et poussettes; les bus sont à plancher bas et équipés de rampes. Les conditions varient selon les arrêts: consultez la [page d'accessibilité Ginko](https://www.ginko.voyage/decouvrir-visiter/bien-voyager-avec-ginko/accessibilite/accessibilite-du-reseau-ginko-trams-bus-et-arrets) et les horaires du trajet prévu.
+
+## Deux logements pour prolonger la visite sans voiture
+
+Pour une nuit à Besançon, ces deux hébergements existants permettent de cuisiner sur place et de rejoindre les transports:
+
+- Le [Comfort Aparthotel Besancon La City](https://www.booking.com/hotel/fr/citea-besancon.fr.html), **11 avenue Louise Michel**, se trouve près de **Canot**, desservi par les trams T1 et T2. L'établissement annonce des **studios pour deux** et des **appartements pour quatre**, avec kitchenette. Un **lit bébé en prêt** est mentionné; garage et certains services sont proposés avec supplément. Vérifiez la configuration exacte réservée.
+- L'[Appartement Climatisé / Centre-ville / 4 personnes](https://www.booking.com/hotel/fr/appartement-climatise-centre-ville-4-personnes.fr.html), **1 rue du Balcon**, est à environ **400 m de Gare Viotte** (terminus de la T1). Cet appartement d'une chambre dispose d'un **lit double, d'un canapé convertible** et d'une **cuisine équipée**, pour **quatre voyageurs au maximum**. Les conditions indexées signalent une **caution de 100 €** et un **lit bébé payant sur demande**: faites confirmer le montant et la disponibilité de cet équipement au moment de réserver.
+
+Pour les deux adresses, les **prix par date, disponibilités, conditions d'annulation et éventuels frais** doivent être contrôlés sur l'option choisie avant de valider la réservation.
 
 ## Article source exact à préserver et améliorer
 
@@ -310,13 +382,13 @@ Les prix, disponibilités, conditions d'annulation et capacités dépendent des 
 ### Articles proches préparés mécaniquement
 
 - /articles/sorties/vital-ete-besancon-2026-famille/ | Vital’Été Besançon 2026: inscription et activités gratuites | sorties | Besançon, Doubs, Bourgogne-Franche-Comté
-- /articles/voyages/week-end-dans-le-doubs-en-famille-quel-budget-pour-3-grandes-sorties-en-2026/ | Week-end dans le Doubs en famille: quel budget pour 3 grandes sorties en 2026 | voyages | Besançon, Doubs, Bourgogne-Franche-Comté
 - /articles/evenements/noel-2026-a-besancon-en-famille-contes-gratuits-marche-solidaire-ou-artisans/ | Noël 2026 à Besançon en famille: contes, marché solidaire et artisans | evenements | Besançon, Doubs, Bourgogne-Franche-Comté
+- /articles/voyages/week-end-dans-le-doubs-en-famille-quel-budget-pour-3-grandes-sorties-en-2026/ | Week-end dans le Doubs en famille: quel budget pour 3 grandes sorties en 2026 | voyages | Besançon, Doubs, Bourgogne-Franche-Comté
 - /articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/ | Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille? | vie-pratique | Pas-de-Calais, Hauts-de-France
 - /articles/vie-pratique/se-deplacer-a-nancy-en-famille-gratuites-bus-et-parkings-relais/ | Se déplacer à Nancy en famille: gratuités, bus et parkings relais | vie-pratique | Nancy, Meurthe-et-Moselle, Grand Est
 - /articles/vie-pratique/metz-en-famille-sans-voiture-train-bus-et-bagages/ | Metz en famille sans voiture: train, bus et bagages | vie-pratique | Metz, Moselle, Grand Est
+- /articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/ | Noël 2026 à Quimper en famille: village, concert et animations gratuites | evenements | Quimper, Finistère, Bretagne
 - /articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/ | Montluçon sans voiture: bus Maelis et transport à la demande en famille | vie-pratique | Montluçon, Allier, Auvergne-Rhône-Alpes
-- /articles/bons-plans/saint-remy-de-provence-en-famille-glanum-musees-et-entrees-gratuites/ | Saint-Rémy-de-Provence en famille: Glanum, musées et entrées gratuites | bons-plans | Saint-Rémy-de-Provence, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
 - /articles/vie-pratique/bus-et-tram-a-besancon-en-famille-tarifs-et-gratuites-ginko-en-2026/ | Bus et tram à Besançon en famille: tarifs et gratuités Ginko en 2026 | vie-pratique | Besançon, Doubs, Bourgogne-Franche-Comté
 - /articles/evenements/a-montbeliard-une-exposition-sur-le-corps-pour-les-3-6-ans/ | À Montbéliard, une exposition sur le corps pour les 3-6 ans | evenements | Montbéliard, Doubs, Bourgogne-Franche-Comté
 - /articles/cuisine/mont-d-or-du-haut-doubs-au-four-la-recette-sans-vin/ | Mont d’Or du Haut-Doubs au four: la recette sans vin | cuisine | Doubs, Bourgogne-Franche-Comté
@@ -335,6 +407,8 @@ Les prix, disponibilités, conditions d'annulation et capacités dépendent des 
 ### Historique Radar lié
 
 - opportunity | /articles/evenements/noel-2026-a-besancon-en-famille-contes-gratuits-marche-solidaire-ou-artisans/ | 2026-11-01T06:27:50.817Z
+- opportunity | /articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/ | 2026-11-01T18:35:45.871Z
+- refresh | /articles/evenements/noel-2026-a-quimper-en-famille-village-concert-ou-ateliers-gratuits/ | 2026-12-01T15:27:55.115Z
 
 ### Phases 2 et 3
 
