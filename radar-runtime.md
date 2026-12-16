@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Abbaye de Fontfroide en famille: une chasse au trésor au cœur du Moyen Âge"
-subtitle: Choisir son parcours et préparer une visite près de Narbonne
-summary: "Explorez l’abbaye de Fontfroide avec vos enfants: chasse au trésor, vie des moines, tarifs familiaux et conseils pour organiser votre visite."
+subtitle: Choisir la visite, comparer les billets et préparer l'accès depuis Narbonne
+summary: "Chasse au trésor, visite libre ou guidée: comparez les durées, les tarifs familiaux et les transports pour découvrir l'abbaye de Fontfroide avec les enfants."
 slug: abbaye-de-fontfroide-en-famille-une-chasse-au-tresor-au-coeur-du-moyen-age
 status: published
 publishedAt: 2026-12-03T01:58:35+01:00
@@ -97,21 +100,30 @@ image:
 sources:
   - title: "Abbaye de Fontfroide: visites, tarifs et horaires"
     url: https://www.fontfroide.com/visiter-labbaye-de-fontfroide/
+    accessedAt: 2026-12-16
   - title: "Abbaye de Fontfroide: questions fréquentes"
     url: https://www.fontfroide.com/faq/
+    accessedAt: 2026-12-16
   - title: "Office de tourisme de Carcassonne: abbaye de Fontfroide"
     url: https://www.tourisme-carcassonne.fr/activite-loisir/abbaye-de-fontfroide/
   - title: Billetterie officielle de Fontfroide
     url: https://www.billetweb.fr/pro/abbayedefontfroide
+    accessedAt: 2026-12-16
   - title: "Abbaye de Fontfroide: annonce concernant le marché de Noël"
     url: https://www.fontfroide.com/
+  - title: "Tourisme Occitanie: ligne liO car 407"
+    url: https://www.tourisme-occitanie.com/rail-tour/car/ligne-407-lio-car/
+    accessedAt: 2026-12-16
+  - title: "Accor: ibis budget Narbonne Sud"
+    url: https://all.accor.com/hotel/2572/index.fr.shtml
+    accessedAt: 2026-12-16
 affiliate:
   enabled: true
   type: travel
   destination: Narbonne
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/activites/(2026)/(12)/abbaye-de-fontfroide-en-famille-une-chasse-au-tresor-au-coeur-du-moyen-age/index.md
   targetSha: 524092caf9368e4480b97a21de7c5a35c6ae22b4
@@ -136,35 +148,77 @@ radar:
       - abadía de fontfroide
       - abbaye de fontfroide tarif
       - abbaye de fontfroide visite
+reviewAt: 2027-01-02
 ---
 
-## Mission retenue
-Améliorer le guide familial de l'abbaye de Fontfroide, près de Narbonne, sans changer de sujet ni refaire l'article.
+<!-- article-image-credit -->
+*Photo: [Emmanuel Verhaque](https://commons.wikimedia.org/wiki/File:Cloitre_Abbaye_de_Fontfroide.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le signal GSC « uncertain » (21 puis 4 impressions sur deux fenêtres de trois jours) ne prouve aucune perte de classement. En revanche, des lacunes pratiques ont été constatées indépendamment dans l'article : le paragraphe transport évoque un bus saisonnier Narbonne-Fontfroide, alors que la FAQ actuelle de l'abbaye ne confirme aucun bus direct. La ligne 12 affichée par Citibus dans ses horaires 2026-2027 dessert Narbonne-Gruissan, et non l'abbaye. Les modalités et coûts du jeu et des différentes visites restent également à distinguer clairement.
+Dans les collines boisées des Corbières, près de Narbonne, l'abbaye de Fontfroide permet aux enfants de découvrir le Moyen Âge autrement qu'avec un livre d'histoire. On y explore les lieux où vivaient les moines cisterciens. Pour une sortie réussie, il faut surtout choisir entre une découverte libre, une chasse au trésor et une visite commentée, puis calculer le budget selon l'âge des enfants.
 
-## Décision du lecteur
-Savoir quelle formule convient à l'âge des enfants, combien payer réellement selon leur âge et la composition familiale, et s'il est possible de rejoindre le monument sans voiture.
+## Explorer le cloître et comprendre la vie des moines
 
-## Faits à traiter
-- Recontrôler à la billetterie la différence entre le jeu de chasse au trésor (+5 € selon la FAQ, unité non précisée) et le tarif d'entrée annoncé « à partir de 10 € » sur la page famille : ne pas les additionner ou les confondre sans preuve. Vérifier également l'éligibilité des enfants de six ans, la grille famille à 42 € / 51 € et le prix adulte de 14 € présent dans la grille face aux 14,50 € cités ailleurs.
-- Présenter la durée et les contraintes de chaque formule selon les sources actuelles (libre environ 1 h à 1 h 30; visite guidée classique et visite Fayet distinctes; la FAQ donne une durée différente). Ne pas annoncer une activité disponible à une date donnée sans contrôle de la billetterie.
-- Corriger l'information de transport : aucun bus direct confirmé; ne pas affirmer l'existence d'une navette estivale ou conseiller une ligne 12 vers Bizanet sans itinéraire 2026-2027 vérifié. Pour une visite sans voiture, prévoir l'organisation d'un taxi aller-retour et son coût avant l'achat des billets.
-- Conserver les explications du patrimoine, la chasse au trésor, l'accessibilité et ses réserves, les horaires hivernaux sous réserve de vérification, le stationnement, la restauration, les deux images et crédits, ainsi que l'hébergement existant. Ne modifier `updatedAt` que si la correction éditoriale est significative.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Exploitant, visites et grille : https://www.fontfroide.com/visiter-labbaye-de-fontfroide/
-- Exploitant, FAQ transport, jeu et accessibilité : https://www.fontfroide.com/faq/
-- Billetterie organisateur : https://www.billetweb.fr/pro/abbayedefontfroide
-- Transporteur Citibus, itinéraire ligne 12 et horaires en vigueur : https://www.citibus.fr/se-deplacer/lignes/ligne-bus-12-0
-- Hôtelier Accor, chambre familiale : https://all.accor.com/hotel/2572/index.fr.shtml
+![Salle capitulaire de l’abbaye de Fontfroide et sa voûte gothique](/images/articles/2026/12/abbaye-de-fontfroide-en-famille-une-chasse-au-tresor-au-coeur-du-moyen-age-body-01.webp)
 
-## Affiliation
-Conserver https://www.booking.com/hotel/fr/etap-narbonne-sud.fr.html : la recherche web alternative a retrouvé la même adresse (rue Becquerel, ZI La Coupe, Narbonne), des chambres familiales de quatre personnes et le stationnement gratuit; Accor corrobore la capacité familiale. Les prix, disponibilités et conditions d'annulation pour les dates des lecteurs restent à vérifier à la réservation. Aucun billet partenaire précis pour l'abbaye n'a été vérifié.
+*Photo: [Calblas78](https://commons.wikimedia.org/wiki/File:Sala_Capitular_de_la_Abad%C3%ADa_Fonfroide,_cuya_crucer%C3%ADa_g%C3%B3tica_fue_construida_entre_1180_y_1280.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-Le guide « Narbonne en famille hors saison » peut prendre le relais pour l'organisation plus large d'un week-end : /articles/voyages/narbonne-en-famille-hors-saison-un-week-end-entre-romains-halles-et-canal/.
+<!-- /article-image-body:01 -->
+
+Le cloître, galerie entourant une cour, reliait les principaux espaces de vie. Dans le réfectoire, les religieux prenaient leurs repas; dans la salle capitulaire, ils se réunissaient pour discuter des affaires de la communauté. L'église était consacrée à la prière.
+
+Avec les enfants, cherchez les différences entre les ouvertures arrondies et pointues, observez les colonnes du cloître et comparez la hauteur des salles. Pourquoi une église est-elle si haute alors que les autres pièces ont des proportions plus modestes ? Ces questions donnent du sens aux pierres sans transformer la promenade en cours d'histoire.
+
+Fontfroide ne raconte pas seulement le Moyen Âge. Comme le rappelle [l'office de tourisme de Carcassonne](https://www.tourisme-carcassonne.fr/activite-loisir/abbaye-de-fontfroide/), Gustave Fayet, artiste et collectionneur, a acquis le monument en 1908. Les jardins et le patrimoine artistique témoignent aussi de cette seconde vie.
+
+## Chasse au trésor, visite libre ou visite guidée ?
+
+**La chasse au trésor** est le choix le plus ludique pour des enfants qui aiment chercher des indices et résoudre des énigmes. L'[abbaye présente son parcours familial](https://www.fontfroide.com/visiter-labbaye-de-fontfroide/) comme une activité d'environ 1 h à 1 h 30. Sa FAQ mentionne un supplément de 5 € pour le jeu proposé à l'accueil, tandis que la rubrique « visites en famille » affiche « à partir de 10 € ». Ces indications ne précisent pas clairement si le supplément se paie par enfant ou par support ni comment il se combine avec le billet d'entrée. Faites confirmer le coût total, la disponibilité du jeu et l'âge conseillé avant de réserver; un adulte pourra aider les enfants qui ne lisent pas encore.
+
+**La visite libre** dure en moyenne 1 h à 1 h 30. Elle permet de parcourir les salles et les jardins à son rythme avec un plan ou un dépliant. C'est l'option la plus souple avec de jeunes enfants, notamment si l'on souhaite prévoir des pauses.
+
+**La visite guidée classique** aide à comprendre l'architecture et la vie monastique, mais demande davantage d'attention. La page des visites annonce environ une heure; la FAQ évoque plutôt 1 h 15 à 1 h 30, avec une durée réduite pour certaines visites estivales. Vérifiez la durée du créneau choisi. Les parcours artistiques consacrés à Gustave Fayet et aux œuvres de Fontfroide constituent une autre option, avec des conditions et parfois un billet distincts: ils ne remplacent pas automatiquement la visite familiale.
+
+## Combien coûte la visite pour une famille ?
+
+La grille générale publiée par [l'abbaye](https://www.fontfroide.com/visiter-labbaye-de-fontfroide/) indique, pour **la visite libre**:
+
+- Adulte: 14 €.
+- Jeune de 6 à 25 ans: 10 €.
+- Petit enfant: gratuit selon la tranche « 0-6 ans » affichée.
+- Forfait de deux adultes et deux enfants: 42 €.
+
+Deux adultes avec deux enfants payant chacun 10 € dépenseraient 48 € à l'unité: le forfait à 42 € économise alors 6 €. Avec un enfant de 4 ans et un autre de 9 ans, les billets à l'unité totalisent en revanche 38 €. Le forfait n'est donc pas automatiquement avantageux. **À 6 ans exactement**, les tranches « 0-6 ans » et « 6-25 ans » se chevauchent sur la grille: demandez quel tarif s'applique.
+
+Pour **la visite guidée**, la grille affiche 17,50 € par adulte, 12 € par jeune et 51 € pour deux adultes et deux enfants. Un autre passage de la page détaille le prix adulte sous la forme « entrée à 14,50 € + 3 € de guidage », tandis que la visite libre est annoncée à 14 € dans le tableau. Ce décalage appelle une vérification du prix réellement facturé. Le site présente aussi des parcours thématiques plus chers ou à réserver séparément.
+
+Ces montants sont des repères affichés, pas un devis de réservation. La chasse au trésor, lorsqu'elle fait l'objet d'un supplément, n'est pas incluse dans ces comparaisons. Pour éviter une mauvaise surprise, confirmez les billets familiaux, l'âge des enfants et le jeu auprès de la billetterie ou au 04 68 45 11 08.
+
+## Quand venir en hiver ?
+
+Pour la période de novembre à mars, l'abbaye annonce une ouverture de 10 h 30 à 17 h et une dernière admission trente minutes avant la fermeture. Avec des enfants, arriver avant 15 h permet de profiter du monument sans terminer la visite à la hâte.
+
+Le calendrier officiel indique une fermeture le **25 décembre 2026**, le **1er janvier 2027** et du **4 au 10 janvier 2027**. Avant de partir, vérifiez toujours les dates d'ouverture et les créneaux réservables: certaines anciennes pages de billetterie affichent encore des sessions estivales.
+
+Prévoyez des vêtements chauds et des chaussures adaptées aux pavements parfois humides. Le cloître est ouvert sur sa cour; les jardins peuvent compléter la sortie si la météo le permet.
+
+## Accès, poussettes et restauration
+
+L'abbaye se trouve sur la route départementale 613, à Narbonne. En voiture, suivez la direction de Fontfroide depuis la sortie Narbonne Sud des autoroutes A9 ou A61. **Le parking est gratuit.**
+
+**Sans voiture, la saison est décisive.** La [ligne régionale liO 407 Narbonne-Lagrasse](https://www.tourisme-occitanie.com/rail-tour/car/ligne-407-lio-car/) dessert l'arrêt « Abbaye de Fontfroide » **en été**, selon l'office régional de tourisme. Ne transposez pas ses horaires de juillet-août au reste de l'année. Avant un voyage estival, consultez le calendrier et les horaires de l'aller **et du retour** sur liO. Hors saison, ne comptez pas sur une liaison directe: organisez plutôt un taxi aller-retour depuis Narbonne et vérifiez son tarif avant d'acheter les billets. Bizanet se trouve à plusieurs kilomètres du monument et n'est pas un arrêt de remplacement pratique à pied avec de jeunes enfants.
+
+Les pavements anciens et les cours gravillonnées compliquent parfois les déplacements avec une poussette; un porte-bébé peut être plus pratique sur certains passages. Des rampes desservent les principales salles, mais le dortoir des convers à l'étage et les jardins en terrasses ne sont pas accessibles en fauteuil roulant. Une dépose-minute facilite l'accès à l'accueil. Les familles ayant des besoins d'accessibilité particuliers peuvent demander un parcours adapté.
+
+Un restaurant et un espace de restauration rapide sont annoncés sur place. Vérifiez leurs jours d'ouverture en basse saison; la réservation est conseillée pour le restaurant, surtout si vous prévoyez de déjeuner à une heure précise.
+
+## Faire étape au sud de Narbonne
+
+Pour intégrer Fontfroide à un week-end dans l'Aude, l'[ibis budget Narbonne Sud A9/A61](https://www.booking.com/hotel/fr/etap-narbonne-sud.fr.html), rue Becquerel dans la zone de La Coupe, propose des chambres familiales pour quatre personnes et un parking gratuit. Comparez les couchages réellement proposés, les tarifs, les disponibilités et les conditions d'annulation pour vos dates, avec l'âge des enfants.
+
+Pour organiser les autres visites du séjour sans rallonger inutilement cette sortie, retrouvez notre guide [Narbonne en famille hors saison](https://www.fam-space.fr/articles/voyages/narbonne-en-famille-hors-saison-un-week-end-entre-romains-halles-et-canal/).
 
 ## Article source exact à préserver et améliorer
 
