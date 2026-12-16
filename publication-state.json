@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261216-1954-titre-de-travail-un-week-end-a-montargis-en-famille-canaux-musee-girod",
+  "lastProcessedCommit": "7a89b04db995cc40820a7037232b1c54855e68c1"
 }
