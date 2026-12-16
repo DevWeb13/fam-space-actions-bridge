@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ?"
-subtitle: Du 13 au 27 février, le conte s'invite dans les villages lozériens. Nos repères pour choisir une séance adaptée aux enfants.
-summary: Le festival Contes et Rencontres revient en Lozère du 13 au 27 février 2027. Spectacles, âges conseillés, tarifs de clôture et conseils pour préparer une sortie en famille.
+subtitle: "Du 13 au 27 février 2027, des contes dans les villages lozériens: choisissez votre séance selon l’âge des enfants, les horaires et le budget."
+summary: Le festival Contes et Rencontres revient en Lozère du 13 au 27 février 2027. Spectacles annoncés dès 7, 9, 10 et 12 ans, tarifs de Marvejols et de la clôture, réservations et conseils de séjour.
 slug: festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille
 status: published
 publishedAt: 2026-11-21T05:58:01+01:00
@@ -97,17 +100,38 @@ image:
 sources:
   - title: Fédération des Foyers ruraux de Lozère - Présentation du festival
     url: https://lozere.foyersruraux.org/presentation/nos-actions/contes-et-rencontres-en-lozere/
-  - title: Fédération des Foyers ruraux - Programme 2026, à titre de comparaison
-    url: https://lozere.foyersruraux.org/contes-et-rencontres-en-lozere-2026/
+    accessedAt: 2026-12-16
+  - title: RNCAP - Annonce de la 36e édition par la Fédération
+    url: https://rncap.org/evenement/?oa_event=53376279
+    accessedAt: 2026-12-16
+  - title: Scènes Croisées de Lozère - L’Oiseau de feu
+    url: https://www.scenescroisees.fr/evenement/loiseau-de-feu-26-27/
+    accessedAt: 2026-12-16
+  - title: Conseil départemental de Lozère - L’Oiseau de feu
+    url: https://culture.lozere.fr/spectacle/theatre/loiseau-de-feu.html
+    accessedAt: 2026-12-16
+  - title: Mende Cœur de Lozère - La Soupe à l’Oignon à Chastel-Nouvel
+    url: https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/agenda-temps-forts/agenda-des-animations/contes-rencontres-2027-la-soupe-a-loignon-chastel-nouvel-fr-6963024/
+    accessedAt: 2026-12-16
+  - title: Lozère Tourisme - La Soupe à l’Oignon à Sainte-Croix-Vallée-Française
+    url: https://www.lozere-tourisme.com/fete-manifestation/contes-rencontres-2027-la-soupe-a-loignon/
+    accessedAt: 2026-12-16
+  - title: Mende Cœur de Lozère - Les Oiseaux conteurs
+    url: https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/agenda-temps-forts/agenda-des-animations/contes-rencontres-2027-les-oiseaux-conteurs-grezes-grezes-fr-6963037/
+    accessedAt: 2026-12-16
+  - title: Mende Cœur de Lozère - Je n’ai pas lu Foucault
+    url: https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/agenda-temps-forts/agenda-des-animations/contes-rencontres-2027-je-nai-pas-lu-foucault-chefs-doeuvre-en-prison-allenc-fr-6963025/
+    accessedAt: 2026-12-16
   - title: HelloAsso - Soirée de clôture du festival 2027
     url: https://www.helloasso.com/associations/federation-departementale-des-foyers-ruraux-de-lozere/evenements/la-soiree-de-cloture-festival-contes-et-rencontres-2027
+    accessedAt: 2026-12-16
 affiliate:
   enabled: true
   type: travel
   destination: Lozère
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/index.md
   targetSha: af9f74bf9f6baa10664402038d2fff109c6e9d7c
@@ -131,45 +155,76 @@ radar:
     focusQueries: []
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [Didier Azéma](https://commons.wikimedia.org/wiki/File:Mont_Loz%C3%A8re_panorama.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Actualiser le guide du festival itinérant Contes et Rencontres en Lozère du 13 au 27 février 2027, 36e édition sur le thème des métamorphoses.
+Du **13 au 27 février 2027**, le festival **Contes et Rencontres** revient en Lozère pour sa 36e édition, consacrée aux métamorphoses. Créé en 1992 et coordonné par la [Fédération départementale des Foyers ruraux](https://lozere.foyersruraux.org/presentation/nos-actions/contes-et-rencontres-en-lozere/), ce rendez-vous itinérant fait découvrir les arts de la parole jusque dans les salles des petites communes.
 
-## Pourquoi cette mission
+Des séances sont déjà annoncées pour des enfants dès 7 ans, des préadolescents et des adolescents. Les histoires, parfois drôles, parfois plus graves, ne s'adressent pas toutes au même public.
 
-Le snapshot signale une perte rapide d'impressions dont la cause n'est pas établie. La priorité éditoriale est indépendante de cette baisse : l'article du 21 novembre ne disposait que de la clôture 2027 et d'un exemple de 2026, alors que plusieurs séances 2027 sont désormais documentées par le département et les offices de tourisme. L'autre article à baisse rapide, Fontfroide, a été examiné en premier : ses principales informations de visite et ses précautions tarifaires restent concordantes; sa fiche officielle ajoute un prix d'appel de 10 € pour la chasse au trésor à clarifier avec le supplément de 5 €, mais la lacune du guide lozérien est plus substantielle.
+## Quels spectacles choisir selon l'âge des enfants?
 
-## Décision du lecteur
+Voici une sélection de séances de l'édition 2027, et non le programme complet. Les fiches de l'office de tourisme de Mende présentent une mention de fin d'événement incohérente avec les dates futures affichées: confirmez notamment leurs horaires et leur maintien auprès des organisateurs avant de vous déplacer.
 
-Sélectionner un spectacle dont l'âge conseillé, le lieu et l'horaire conviennent réellement à sa famille, en distinguant les tarifs par séance et la soirée de clôture.
+### Dès 7 ans: La Soupe à l'Oignon
 
-## Faits à traiter
+Arnaud Cance mêle récits, musique, humour et cuisine dans un spectacle en français et en occitan. Deux représentations d'une heure sont annoncées:
 
-- Remplacer l'exemple de 2026 par des séances 2027 vérifiées : L'Oiseau de feu, dès 9 ans, le 13 février à 18 h, salle polyvalente de Marvejols, adulte 10 à 12 € selon le tarif, moins de 12 ans 6 € (portail culturel départemental). Ne pas inventer la durée.
-- La Soupe à l'Oignon, dès 7 ans, le 17 février de 20 h 30 à 21 h 30 au foyer rural de Chastel-Nouvel, ou le 18 février de 18 h 30 à 19 h 30 au Piboulio à Sainte-Croix-Vallée-Française. Conte musical français-occitan; l'horaire le plus tôt peut être préférable avec un enfant. Vérifier les tarifs et les modalités locales; repas partagé annoncé pour la séance du 18.
-- Les Oiseaux conteurs, dès 10 ans, le 17 février de 17 h à 17 h 50 à la salle du moulin du vent de Grèzes : thème de la mort à signaler. Je n'ai pas lu Foucault, dès 12 ans, le 19 février de 19 h à 20 h à Allenc, local du foyer rural : sujet carcéral et ateliers d'écriture. Sélectionner les exemples utiles et préciser que le programme n'est pas exhaustif. Les fiches Mende affichent paradoxalement « événement terminé » malgré les dates futures 2027 et des horaires non garantis, donc recouper auprès des Foyers ruraux avant validation; à défaut, présenter les séances comme annoncées et à confirmer.
-- Le communiqué du festival actualisé le 10 décembre mentionne un public de 4 à 99 ans au niveau général; ne pas en déduire que chaque spectacle convient dès 4 ans. Chercher des séances explicitement destinées aux moins de 7 ans, sans en inventer si le programme détaillé reste inaccessible.
-- Conserver la clôture du 27 février à Saint-Étienne-du-Valdonnez, Olivier de Robert, tarifs HelloAsso confirmés de 15 €, 12 € selon conditions et 8 € pour les moins de 14 ans. Vérifier l'âge conseillé et l'heure avant d'affirmer ces éléments. Conserver le contact de la Fédération, les conseils de trajet hivernal, d'accessibilité selon les salles et la date de fin du festival.
-- Adapter l'introduction et le résumé aux séances désormais documentées, conserver le contexte du festival, les crédits et l'illustration existants. Ne pas multiplier les conseils génériques. La page officielle 2027 est référencée par l'agenda du festival mais son contenu n'a pas été accessible à la consultation; ne pas prétendre avoir vérifié un programme complet.
+- Mercredi 17 février, de 20h30 à 21h30, à la salle du Foyer rural de [Chastel-Nouvel](https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/agenda-temps-forts/agenda-des-animations/contes-rencontres-2027-la-soupe-a-loignon-chastel-nouvel-fr-6963024/). Des boissons chaudes et des gâteaux sont annoncés après le spectacle.
+- Jeudi 18 février, de 18h30 à 19h30, au Piboulio à [Sainte-Croix-Vallée-Française](https://www.lozere-tourisme.com/fete-manifestation/contes-rencontres-2027-la-soupe-a-loignon/). Un repas partagé est prévu ensuite.
 
-## Sources de départ
+La deuxième séance se termine plus tôt, ce qui peut mieux convenir aux enfants, à condition de tenir compte du trajet. Demandez les tarifs et les modalités du repas au foyer rural concerné.
 
-- https://lozere.foyersruraux.org/contes-rencontres-en-lozere-2027/ (lien du programme annoncé, à retenter)
-- https://rncap.org/evenement/?oa_event=53376279
-- https://culture.lozere.fr/spectacle/theatre/loiseau-de-feu.html
-- https://www.lozere-tourisme.com/fete-manifestation/contes-rencontres-2027-la-soupe-a-loignon/
-- https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/agenda-temps-forts/agenda-des-animations/contes-rencontres-2027-la-soupe-a-loignon-chastel-nouvel-fr-6963024/
-- https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/agenda-temps-forts/agenda-des-animations/contes-rencontres-2027-les-oiseaux-conteurs-grezes-grezes-fr-6963037/
-- https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/agenda-temps-forts/agenda-des-animations/contes-rencontres-2027-je-nai-pas-lu-foucault-chefs-doeuvre-en-prison-allenc-fr-6963025/
-- https://www.helloasso.com/associations/federation-departementale-des-foyers-ruraux-de-lozere/evenements/la-soiree-de-cloture-festival-contes-et-rencontres-2027
+### Dès 9 ans: L'Oiseau de feu à Marvejols
 
-## Affiliation
+Le samedi 13 février à 18h, Frédéric Naud raconte comment un collégien invente un jeu vidéo pour se faire accepter par ses camarades. Une proposition qui parle d'imagination et du regard des autres.
 
-Recherche nominative GetYourGuide, Tiqets, Klook, KKday et WeGoTrip sans offre pertinente pour le festival. Billetterie locale à conserver. Les fiches Booking.com exactes sont retrouvées via la recherche web après le blocage de leur consultation directe : le premier appartement (10 rue du Pré Claux) indique un lit double, un canapé-lit, capacité quatre, cuisine, stationnement privé et lit bébé sur demande. Le second (10 allée Piencourt) annonce deux chambres, deux lits doubles, canapé-lit, cuisine et stationnement, au quatrième étage accessible uniquement par escalier. Conserver les liens existants et préférer le premier pour une famille avec poussette; demander confirmation des conditions, du nombre de voyageurs et des tarifs pour les dates voulues. Ne pas déduire les disponibilités de pages indexées; ne pas promettre un équipement bébé non confirmé pour le second.
+La séance dure **60 minutes**, à la salle polyvalente, rue du Stade. Le [coorganisateur Scènes Croisées de Lozère](https://www.scenescroisees.fr/evenement/loiseau-de-feu-26-27/) affiche les tarifs suivants:
 
-## Continuations internes
+- 12 € en plein tarif.
+- 10 € en tarif réduit, notamment pour les 12-18 ans, les étudiants, les demandeurs d'emploi et les plus de 65 ans.
+- 6 € pour les moins de 12 ans.
 
-Vérifier si une page destination Mende ou Lozère déjà publiée aide à prolonger le séjour; utiliser seulement si la route et le contenu sont pertinents. Ne pas ajouter le Pass'Lozère sans preuve d'un avantage applicable à cette sortie.
+Deux adultes au plein tarif et deux enfants de 9 à 11 ans paieraient donc 36 €, hors éventuels frais de réservation. Vérifiez les places auprès de Scènes Croisées au 04 66 65 75 75.
+
+### Dès 10 ans et avec les adolescents
+
+- [Les Oiseaux conteurs](https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/agenda-temps-forts/agenda-des-animations/contes-rencontres-2027-les-oiseaux-conteurs-grezes-grezes-fr-6963037/), conseillé dès 10 ans: le mercredi 17 février de 17h à 17h50, à la salle du moulin du vent de Grèzes. Ces récits abordent la mort avec humour et poésie; choisissez-les en fonction de la sensibilité de votre enfant.
+- [Je n'ai pas lu Foucault, chefs-d'œuvre en prison](https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/agenda-temps-forts/agenda-des-animations/contes-rencontres-2027-je-nai-pas-lu-foucault-chefs-doeuvre-en-prison-allenc-fr-6963025/), dès 12 ans: le vendredi 19 février de 19h à 20h, au local du Foyer rural d'Allenc. Céline Caussimon évoque son expérience d'ateliers d'écriture en détention, autour de tableaux célèbres.
+
+Les tarifs de ces deux séances restent à confirmer.
+
+Avec un enfant de moins de 7 ans, contactez la Fédération pour identifier une représentation adaptée. Son [annonce générale du festival](https://rncap.org/evenement/?oa_event=53376279) indique un public de 4 à 99 ans, mais cela ne signifie pas que chaque spectacle est accessible dès 4 ans.
+
+## La clôture du 27 février: spectacle et tarifs
+
+La soirée de clôture est annoncée à la **salle polyvalente de Saint-Étienne-du-Valdonnez**, près de Mende. Au programme: un tour de contes, puis *La dernière danse de l'ours* d'Olivier de Robert.
+
+La [billetterie de la Fédération sur HelloAsso](https://www.helloasso.com/associations/federation-departementale-des-foyers-ruraux-de-lozere/evenements/la-soiree-de-cloture-festival-contes-et-rencontres-2027) indique, pour cette soirée uniquement:
+
+- 15 € en plein tarif.
+- 12 € en tarif réduit, pour les moins de 26 ans, adhérents des foyers ruraux, demandeurs d'emploi et bénéficiaires du RSA.
+- 8 € pour les moins de 14 ans.
+
+L'âge recommandé, l'horaire précis et la durée de la soirée ne sont pas détaillés dans la billetterie consultée. Le tarif enfant ne suffit pas à garantir que le spectacle conviendra aux plus jeunes.
+
+## Programme, réservation et déplacements
+
+Vérifiez les dates auprès de la Fédération, qui annonce le [programme de l'édition 2027](https://lozere.foyersruraux.org/contes-rencontres-en-lozere-2027/) et peut renseigner les familles au **04 66 49 23 93** ou à **foyersruraux48@gmail.com**. La liste exhaustive n'a pas pu être confirmée à ce stade. Les modalités de réservation et tarifs varient d'une commune à l'autre; la billetterie HelloAsso de clôture ne couvre pas tout le festival.
+
+En février, prévoyez du temps pour les trajets hivernaux et vérifiez la météo et l'état des routes, surtout après une séance du soir. Demandez directement à la salle les conditions d'accès avec une poussette ou en cas de mobilité réduite.
+
+## Dormir près de Mende après la clôture
+
+Pour éviter un long trajet après le spectacle, deux appartements avec cuisine peuvent convenir aux familles:
+
+- [Appartement calme, lumineux, 4 personnes, parking](https://www.booking.com/hotel/fr/appartement-calme-lumineux-4-personnes-parking.fr.html), rue du Pré Claux: logement de plain-pied pour quatre personnes, avec un lit double, un canapé-lit et du stationnement privé. Un lit bébé est annoncé sur demande, sous réserve de disponibilité.
+- [Appartement Mende 2 Chambres Canapé lit WIFI Gratuit](https://www.booking.com/hotel/fr/appartement-mende.fr.html), allée Piencourt: deux chambres avec lits doubles, canapé-lit, cuisine et stationnement. Attention au quatrième étage, accessible uniquement par escalier: le premier logement sera généralement plus pratique avec une poussette.
+
+Ces deux logements se trouvent à Mende, et non à la salle de Saint-Étienne-du-Valdonnez. Renseignez les âges des enfants et confirmez le prix, les disponibilités, les conditions d'annulation et l'heure d'arrivée avant de réserver, notamment pour une arrivée tardive après le spectacle.
+
+Si vous souhaitez prolonger le séjour, notre [guide de la Lozère en famille](/destinations/occitanie/lozere/) vous aide à choisir une base selon les autres sorties envisagées.
 
 ## Article source exact à préserver et améliorer
 
