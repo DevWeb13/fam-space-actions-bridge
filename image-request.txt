@@ -605,3 +605,4 @@ automation/image-20261215-savigny-poires-andilly-dizier-361558cd|a997076d1ba5d9b
 automation/image-20261215-carnac-lons-7bb3d0cf-1948|eb6093c6b58dea601dd17c24b526a24f3d40bab4
 automation/image-20261215-carnac-lons-7bb3d0cf-1948|625d7961fd1b9ea6ec4a8e3dfafa4b57fcf20fab
 automation/image-20261216-hero-croustade-remiremont-charente-ardelaine-a86aa8a|a86aa8a46531038d3163a4373b410c97a0070c85
+automation/image-20261216-hero-croustade-remiremont-charente-ardelaine-a86aa8a|27fa313c41ed699b65410eda56c4e3adc26710af
