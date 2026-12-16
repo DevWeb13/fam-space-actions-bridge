@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,112 +14,101 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Département: Manche
 - Région: Normandie
 
-### Articles publiés récemment
-
-- 2026-11-27: Alligator Bay en famille: découvrir les reptiles et préparer sa visite
-- 2026-11-19: La Cité de la Mer à Cherbourg en famille: préparer sa journée
-- 2026-11-19: LAEP dans la Manche: où aller avec son enfant de moins de 6 ans ?
-- 2026-11-13: Le Mont-Saint-Michel en famille à petit prix en automne et en hiver
-- 2026-11-08: Rejouets à Cérences: donner, compléter et acheter des jouets d’occasion
-- 2026-10-28: À Villedieu-les-Poêles, choisir ou faire restaurer ses casseroles en cuivre
-- 2026-10-26: À Granville, cuisiner Saint-Jacques, bulots et moules en famille
-- 2026-09-20: Rénover une maison dans la Manche: dans quel ordre demander les aides en 2026 ?
-- 2026-09-04: SPOT50 2026/2027 dans la Manche: 75 € d'activités pour 5 €
-- 2026-08-18: La Cité de la Mer à Cherbourg en famille: tarifs, visite et billets 2026
-- 2026-08-02: Mont-Saint-Michel en famille en 2026: une journée ou un week-end, où dormir et quel budget prévoir
-
-Ne reproduis pas les mêmes sujets.
-
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour une affectation locale, choisis un sujet concernant tout le département ou une commune ou un lieu de ce département.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Cherche plusieurs sujets avant de choisir. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Penser aussi au potentiel d'affiliation
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-À qualité éditoriale comparable, privilégie clairement le sujet qui possède une piste d'affiliation naturelle et vérifiée. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Si un excellent sujet n'a réellement aucune offre partenaire pertinente après vérification, il peut rester publiable. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+
+**Titre de travail:** Coutances en famille à petit prix: jardin des plantes, cathédrale et découvertes gratuites
+
+**Sujet et angle:** Concevoir une sortie familiale accessible à Coutances, dans la Manche, en associant une promenade au jardin des plantes, une découverte de la cathédrale Notre-Dame, un parcours dans le centre historique et, lorsque le calendrier le permet, une visite du musée Quesnel-Morinière. L'angle « bons plans » porte sur la différence entre les visites entièrement gratuites et les options payantes facultatives, sans promettre que tous les lieux sont ouverts aux mêmes dates.
+
+Coutances est une ville patrimoniale dont le centre rassemble un jardin public avec jeux pour enfants, une cathédrale accessible en visite libre et un circuit de découverte. Le sujet est une proposition de sortie urbaine, pas une simple présentation de monument.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+
+Permettre à des parents d'organiser une demi-journée ou une journée à Coutances sans multiplier les dépenses: choisir l'ordre des visites selon l'âge des enfants et la météo, savoir ce qui est gratuit, comprendre ce qui mérite une dépense supplémentaire, connaître les restrictions et éviter les déplacements vers un lieu saisonnièrement fermé. Prévoir une extension en week-end pour les familles de passage dans la Manche, sans faire d'un hébergement une condition de la sortie.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+
+- **Trois expériences gratuites complémentaires:** découvrir les vitraux et l'architecture de la cathédrale Notre-Dame en visite libre; suivre le circuit urbain du centre historique dont la brochure est disponible gratuitement auprès de l'office de tourisme; jouer et se promener au jardin des plantes, qui comprend une aire de jeux et un labyrinthe végétal.
+- **Un jardin pertinent en hiver:** du 1er octobre 2026 au 31 mars 2027, l'office de tourisme annonce une ouverture quotidienne de 9 h à 17 h 30, sauf neige ou vents supérieurs à 80 km/h. Le jardin interdit les chiens, même tenus en laisse.
+- **Des options facultatives à distinguer:** livret gratuit de découverte de la cathédrale, audioguide annoncé à 3 €, visites guidées sur calendrier avec réservation. L'accès aux parties hautes de la cathédrale est réservé aux visiteurs d'au moins 10 ans; ne pas le présenter comme une activité pour les tout-petits, ni garantir une visite guidée à une date donnée.
+- **Le musée Quesnel-Morinière comme option conditionnelle:** entrée gratuite annoncée par l'office de tourisme, mais saison 2026 limitée jusqu'au 19 décembre selon la fiche touristique. Ne pas proposer une visite du musée comme solution d'intérieur garantie pour les vacances de Noël ou l'hiver 2027; vérifier le calendrier de réouverture avant la rédaction.
+- **Valeur ajoutée Fam Space:** proposer des parcours concrets selon la durée, la pluie ou le beau temps et l'âge des enfants, avec une sélection utile et les restrictions décisives, plutôt qu'une reprise linéaire du circuit officiel de l'office de tourisme. Ne pas inventer de durée de marche, d'accessibilité totale en poussette ni de possibilité de visite payante sans confirmation.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+
+**Besoin principal:** la balade libre et les visites gratuites de Coutances ne nécessitent aucune billetterie. Aucune offre de billet précisément adaptée à ce programme n'a été identifiée sur Tiqets, GetYourGuide ou Klook; ne pas forcer une activité payante partenaire hors sujet.
+
+**Besoin secondaire naturel pour un week-end dans la Manche:**
+- **Partenaire:** Booking.com.
+- **Offre vérifiée:** Hôtel Cositel, CIT'HOTEL Coutances, 29 rue Gérard Gaunelle, 50200 Coutances. La fiche Booking.com correspond au même établissement que le site de l'hôtel et l'office de tourisme. Chambres familiales disponibles dans l'offre de l'établissement, notamment chambre quadruple de 1 à 4 personnes; Wi-Fi et parking annoncés. Hôtel situé en périphérie de Coutances: ne pas le présenter comme un logement au pied de la cathédrale.
+- **URL exacte de la fiche partenaire:** https://www.booking.com/hotel/fr/cositel.fr.html
+- **Conditions:** existence, identité, adresse et capacité de chambre recoupées par la recherche web, après consultation directe peu exploitable de Booking.com. Aucun tarif applicable à une date donnée, aucune disponibilité, politique d'annulation ni attribution de commission n'ont été vérifiés. À l'écriture, présenter cette option seulement aux familles souhaitant prolonger leur passage et inviter à confirmer le logement adapté à la composition familiale au moment de réserver.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+1. **Coutances Tourisme, visite du centre historique et parcours gratuit, cathédrale, jardin:** https://www.tourisme-coutances.fr/vivez-lexperience/en-balade/coutances-excursion-citadine/
+2. **Coutances Tourisme, jardin des plantes, aire de jeux, horaires saisonniers et restrictions météo:** https://www.tourisme-coutances.fr/vivez-lexperience/en-famille-avec-les-enfants/jardin-plantes-coutances-voir-revoir/
+3. **Coutances Tourisme, sorties ouvertes en hiver, cathédrale gratuite et audioguide:** https://www.tourisme-coutances.fr/vivez-lexperience/du-patrimoine/ouvert-meme-lhiver/
+4. **Coutances Tourisme, cathédrale Notre-Dame, modalités de visite:** https://www.tourisme-coutances.fr/sortez-et-bougez/lieux-de-visite/patrimoine-culturel-lieux-de-visite/cathedrale-notre-dame-coutances-fr-3033787/
+5. **Coutances Tourisme, musée Quesnel-Morinière, entrée gratuite et ouverture 2026:** https://www.tourisme-coutances.fr/sortez-et-bougez/lieux-de-visite/patrimoine-culturel-lieux-de-visite/musee-quesnel-moriniere-coutances-fr-3033744/
+6. **Ville de Coutances, expositions et calendrier 2026 du musée:** https://www.coutances.fr/agenda/saison-2026-du-musee-quesnel-moriniere/
+7. **Office de tourisme, fiche de l'hôtel Cositel:** https://www.tourisme-coutances.fr/organisez-votre-sejour/les-hebergements/hotels/hotel-cositel-coutances-fr-3033809/
+8. **Hôtel Cositel, chambres et capacité directement déclarées par l'établissement:** https://www.cositel.fr/hotel-coutances/soiree-etape-chambres.php
+
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département assigné"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -132,30 +121,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
