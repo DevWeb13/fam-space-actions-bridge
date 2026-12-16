@@ -607,3 +607,4 @@ automation/image-20261215-carnac-lons-7bb3d0cf-1948|625d7961fd1b9ea6ec4a8e3dfafa
 automation/image-20261216-hero-croustade-remiremont-charente-ardelaine-a86aa8a|a86aa8a46531038d3163a4373b410c97a0070c85
 automation/image-20261216-hero-croustade-remiremont-charente-ardelaine-a86aa8a|27fa313c41ed699b65410eda56c4e3adc26710af
 automation/image-20261216-hero-laep-closluce-biguglia-f31f42d-1250|a476867eb3de3d8509b33ec6c1fef9ff308b8b5e
+automation/image-20261216-hero-laep-closluce-biguglia-f31f42d-1250|762c0d9a98dd6d19fa9827dda5a8eb71d954e1e2
