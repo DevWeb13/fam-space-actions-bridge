@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,105 +14,135 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Loiret
 - Région: Centre-Val de Loire
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail:** Un week-end à Montargis en famille: canaux, musée Girodet et balades sans voiture
-
-**Angle:** Construire un séjour familial d'une ou deux journées dans le centre de Montargis, dans le Loiret, en associant la promenade gratuite du circuit des ponts, une découverte artistique réellement adaptée aux enfants au musée Girodet et, selon l'âge et l'énergie des familles, une chasse aux indices CurioCity ou un parcours street art. Montrer comment organiser ces visites à pied, les économies possibles et les précautions si l'on vient en train.
-
-Montargis, surnommée « Venise du Gâtinais », est parcourue de canaux et de cours d'eau franchis par de nombreux ponts. Sa taille et ses parcours patrimoniaux permettent de composer un court séjour urbain, différent des excursions autour des châteaux déjà traitées par Fam Space.
-
-## Besoin du lecteur
-
-Permettre à une famille de préparer une journée ou un week-end à Montargis, de choisir un parcours pour les petits ou les plus grands, d'identifier les activités gratuites et celles qui coûtent réellement, de prévoir une alternative intérieure par mauvais temps et de savoir où dormir à proximité des visites sans avoir besoin de voiture. Préciser les limites des horaires d'ouverture, de l'accessibilité et des transports, notamment les travaux sur la ligne R, plutôt que garantir une excursion sans contraintes.
-
-## Valeur éditoriale
-
-- **Circuit des ponts gratuit et réellement faisable:** l'office de tourisme décrit environ une heure de balade passant par 17 ponts et passerelles sur les 132 que compte Montargis, dont la passerelle Victor-Hugo. Brochure gratuite à l'office de tourisme. Ne pas confondre avec le parcours général de la « Venise du Gâtinais » (3 km), ni promettre une durée identique avec des enfants.
-- **Autres pistes familiales, sans empilement de circuits:** CurioCity propose environ deux heures de recherche d'indices sur les quartiers, monuments et jardins, avec document gratuit; une variante destinée aux enfants est disponible. Le parcours de street art permet de voir neuf fresques avec support gratuit. Proposer le choix d'un seul parcours complémentaire selon l'âge et l'envie, sans recommander de tous les effectuer le même jour. Le livret-jeu Gâtix, détective privé, pour les 5 à 10 ans est annoncé à 4,50 €; le distinguer clairement des supports gratuits.
-- **Musée Girodet réellement orienté familles:** le musée propose des boîtes sensorielles de « mini explorateurs », des gilets et des supports pour découvrir les collections. Son site confirme la gratuité pour les moins de 18 ans, une table à langer et un ascenseur desservant les étages. Horaires de référence du mercredi au dimanche, 10 h-12 h et 14 h-18 h, sauf jours fériés listés par le musée, notamment le 25 décembre et le 1er janvier. Plein tarif 4 € et tarif réduit 2 €, majorés à 6 € et 4 € en exposition temporaire. Attention: le musée peut être inaccessible si le parc Durzy ferme pour intempéries. Les anciennes brochures mentionnant la gratuité pour tous le premier dimanche du mois ne suffisent pas à confirmer la reconduction de cette règle en 2027: vérifier avant toute affirmation.
-- **Venue sans voiture, avec précautions réelles:** Montargis est desservie depuis Paris-Gare-de-Lyon par la ligne R, avec correspondances TER; Montargis est hors tarification Île-de-France. La SNCF signale des travaux et bus de remplacement sur certains créneaux, notamment entre le 14 et le 25 décembre 2026. Vérifier les trajets aller et retour pour la date retenue, surtout en soirée et pendant les fêtes, et le titre de transport applicable. Éviter de promettre une liaison directe à toute heure. Ne pas inventer de temps de marche depuis la gare ou d'accessibilité sans obstacles pour les poussettes.
-- **Rythme éditorial:** proposer un programme de demi-journée (ponts + halte libre), une journée avec musée selon son ouverture et une variante de week-end avec street art/CurioCity. La valeur de l'article est la sélection judicieuse, la météo, la gratuité enfant, le calendrier et la logistique, pas une recopie des fiches officielles.
-
-## Affiliation
-
-**Action principale:** promenade autonome, musée Girodet et circuits urbains. Aucune offre de réservation correspondante à ces activités précises n'a été identifiée sur GetYourGuide, Tiqets ou Klook dans les recherches ciblées; ne pas fabriquer de billet partenaire pour un parcours gratuit. Conserver les liens officiels qui servent les visites et les livrets, en l'absence de prestation payante affiliée comparable.
-
-**Besoin secondaire naturel pour un week-end:**
-- **Partenaire:** Booking.com.
-- **Offre retrouvée:** Logis Hôtel Central, 2 rue Gudin, 45200 Montargis. L'établissement existe sur la fiche Booking.com et son identité et son adresse sont corroborées par son site officiel et Tourisme Loiret. Il est situé en centre-ville, près du parcours des ponts. Chambre familiale annoncée pour quatre personnes, de 18 m², avec deux lits doubles de 140 × 190 cm; Wi-Fi gratuit. Les étages supérieurs sont accessibles uniquement par les escaliers, un point décisif pour les poussettes et besoins de mobilité. Le site partenaire indique l'absence de parking sur place; petit-déjeuner en supplément, montant à vérifier à la réservation. Ne pas présenter cet hôtel comme adapté à tous les besoins PMR.
-- **URL exacte de la fiche partenaire:** https://www.booking.com/hotel/fr/hotelcentral2.fr.html
-- **Vérification alternative:** la consultation directe de Booking.com n'affichait pas de fiche suffisamment lisible pour tout confirmer. Recherche ciblée du nom, de Montargis et du slug « hotelcentral2 », puis recoupement avec la fiche indexée Booking.com, le site de l'hôtel et Tourisme Loiret: concordance d'identité, adresse, capacité de la chambre et couchages. Parking absent confirmé sur Booking.com et Expedia; escaliers confirmés sur la fiche de chambre du propriétaire. Ne pas déduire une garantie d'attribution de commission de la simple existence du lien.
-- **Non confirmé:** disponibilité d'une chambre familiale à une date donnée, montant réellement applicable, lit bébé, annulation et conditions de réservation. Les faire vérifier par le lecteur avant de réserver.
-- **Emplacement conseillé:** courte section naturelle après l'itinéraire, réservée aux familles qui prolongent leur découverte. Dans l'article, utiliser le lien Booking.com; le site officiel de l'hébergement reste une source de vérification factuelle, pas un lien concurrent vers la réservation.
-
-## Sources de départ
-
-1. **Office de tourisme de l'agglomération de Montargis: circuits des ponts, CurioCity, street art, circuit chinois et Gâtix, durées et coûts:** https://www.tourisme-montargis.fr/a-voir-a-faire/visites/visites-en-liberte/
-2. **Office de tourisme: incontournables de Montargis, canaux et musée:** https://www.tourisme-montargis.fr/decouvrir/incontournables/
-3. **Musée Girodet: accueil des familles, gratuité jusqu'à 18 ans et équipements:** https://www.musee-girodet.fr/pour-les-familles
-4. **Musée Girodet: jours et horaires, tarifs, fermetures et accès:** https://www.musee-girodet.fr/informations-pratiques
-5. **Transilien: ligne R, branche Montargis, horaires et travaux:** https://www.transilien.com/fr/page-lignes/ligne-r
-6. **Blog SNCF Ligne R: travaux du second semestre 2026 et actualisations:** https://maligner.transilien.com/2026/06/04/2e-semestre-de-travaux-2026/
-7. **Blog SNCF Ligne R: nouveau titre hors Île-de-France depuis décembre 2026:** https://maligner.transilien.com/2026/12/14/nouvelle-tarification-de-la-ligne-r-2026/
-8. **Hôtel Central: chambre familiale, capacité, literie et accès par escaliers:** https://www.hotel-montargis.com/chambres/chambre-familiale-4-pers-.html
-9. **Hôtel Central: implantation et services:** https://www.hotel-montargis.com/
-10. **Tourisme Loiret: fiche établissement Logis Hôtel Central:** https://www.tourismeloiret.com/fr/diffusio/hotels/logis-hotel-central-montargis_TFOHOTCEN0450010098
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Un week-end à Montargis en famille: canaux, musée et balades sans voiture"
+subtitle: "Des parcours gratuits dans la Venise du Gâtinais et une découverte artistique adaptée aux enfants"
+summary: "Explorez Montargis à pied avec vos enfants, entre ponts, jeux de piste et musée Girodet. Préparez votre séjour et votre trajet en train."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Montargis en famille"
+  - "week-end Montargis"
+  - "Montargis sans voiture"
+  - "musée Girodet enfants"
+  - "circuit des ponts Montargis"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Montargis"
+  department: "Loiret"
+  region: "Centre-Val de Loire"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Office de tourisme de Montargis: circuits en autonomie"
+    url: "https://www.tourisme-montargis.fr/a-voir-a-faire/visites/visites-en-liberte/"
+  - title: "Musée Girodet: accueil des familles"
+    url: "https://www.musee-girodet.fr/pour-les-familles"
+  - title: "Musée Girodet: informations pratiques"
+    url: "https://www.musee-girodet.fr/informations-pratiques"
+  - title: "Transilien: horaires et travaux de la ligne R"
+    url: "https://www.transilien.com/fr/page-lignes/ligne-r"
+  - title: "Transilien: calendrier des travaux de la ligne R"
+    url: "https://maligner.transilien.com/travaux-ligne-r/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Dans le Loiret, Montargis doit son surnom de Venise du Gâtinais aux cours d'eau qui traversent son centre. Le canal de Briare, le Loing et leurs passerelles composent un décor propice aux promenades avec les enfants. On peut y passer une journée sans voiture ou prolonger la découverte par un week-end, en alternant les rues au bord de l'eau et les collections du musée Girodet.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Une première balade au fil des ponts
+
+Pour découvrir la ville, commencez par le circuit des ponts. L'itinéraire proposé par l'office de tourisme passe par 17 ouvrages, dont la passerelle Victor-Hugo. Comptez environ une heure de marche selon le parcours annoncé, davantage si les enfants s'arrêtent pour observer les canaux.
+
+Le [plan du circuit](https://www.tourisme-montargis.fr/a-voir-a-faire/visites/visites-en-liberte/) est accessible en ligne et disponible gratuitement à l'office de tourisme, au 35, rue Renée-de-France. Il existe aussi un parcours distinct de trois kilomètres consacré au patrimoine de la ville.
+
+Avec de jeunes enfants, mieux vaut choisir quelques ponts plutôt que chercher à terminer absolument la boucle. Gardez les petits près de vous au bord de l'eau et vérifiez les passages empruntés si vous utilisez une poussette: l'accessibilité de l'ensemble du circuit n'est pas garantie.
+
+## Le musée Girodet, une pause culturelle à hauteur d'enfant
+
+Installé au 2, rue du Faubourg-de-la-Chaussée, le musée permet de découvrir notamment les peintures de Girodet et les sculptures de Henry de Triqueti. Les enfants peuvent aborder les œuvres autrement qu'en lisant les cartels: l'établissement propose des accessoires d'exploration et des boîtes sensorielles adaptées aux jeunes visiteurs.
+
+La [page consacrée aux familles](https://www.musee-girodet.fr/pour-les-familles) annonce la gratuité pour les jeunes jusqu'à 18 ans, ainsi qu'une réduction pour les titulaires de la carte famille nombreuse. Un ascenseur dessert les étages et une table à langer est disponible.
+
+Le billet adulte coûte 4 € en temps normal et 6 € pendant une exposition temporaire. Les tarifs réduits correspondants sont de 2 € et 4 €. Le musée ouvre du mercredi au dimanche, de 10 h à midi puis de 14 h à 18 h, avec des fermetures certains jours fériés, notamment Noël et le jour de l'An.
+
+En cas de mauvais temps, vérifiez les [informations pratiques du musée](https://www.musee-girodet.fr/informations-pratiques) avant de vous déplacer: si la municipalité ferme le parc Durzy pour des raisons de sécurité, le musée devient lui aussi inaccessible.
+
+## Transformer la deuxième balade en jeu
+
+Si vous restez deux jours, choisissez une autre manière de parcourir la ville plutôt que de refaire le circuit des ponts.
+
+- **CurioCity:** une enquête urbaine d'environ deux heures, avec des indices à chercher dans les quartiers et une version destinée aux enfants.
+- **Street art:** neuf fresques répertoriées à découvrir dans les rues, une formule plus souple si vous préférez écourter la promenade.
+- **Gâtix détective:** un livret pour les 5 à 10 ans, vendu 4,50 € à l'office de tourisme, qui transforme la découverte en enquête.
+
+Les deux premiers parcours disposent de supports gratuits. Les documents et les détails des jeux figurent sur la [page des visites en liberté](https://www.tourisme-montargis.fr/a-voir-a-faire/visites/visites-en-liberte/). Pour le livret payant, prévoyez de passer à l'office pendant ses heures d'accueil.
+
+## Venir en train et organiser son séjour
+
+Depuis Paris, la ligne R dessert Montargis au départ de la gare de Lyon. Consultez les [horaires Transilien](https://www.transilien.com/fr/page-lignes/ligne-r) pour votre date et vérifiez le billet nécessaire pour Montargis, située hors Île-de-France. Les horaires peuvent changer, notamment lors des travaux ferroviaires. Le [calendrier des travaux](https://maligner.transilien.com/travaux-ligne-r/) permet d'anticiper les substitutions par autocar et les modifications des derniers trains, y compris pendant les vacances.
+
+Pour une seule journée, privilégiez le circuit des ponts le matin et le musée après le déjeuner, un jour où il est ouvert. Pour un week-end, gardez le deuxième matin pour CurioCity ou les fresques. Un hébergement dans le centre permet de limiter les déplacements entre les visites; vérifiez toutefois le trajet depuis la gare et les possibilités d'accès avec les bagages.
+
+Si vous voyagez avec des tout-petits, ne chargez pas trop le programme: une promenade courte, un déjeuner tranquille et une visite au musée peuvent suffire. Avec des enfants plus grands, le jeu de piste donne une raison supplémentaire de rester une nuit.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -141,4 +171,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
