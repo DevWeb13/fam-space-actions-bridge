@@ -608,3 +608,4 @@ automation/image-20261216-hero-croustade-remiremont-charente-ardelaine-a86aa8a|a
 automation/image-20261216-hero-croustade-remiremont-charente-ardelaine-a86aa8a|27fa313c41ed699b65410eda56c4e3adc26710af
 automation/image-20261216-hero-laep-closluce-biguglia-f31f42d-1250|a476867eb3de3d8509b33ec6c1fef9ff308b8b5e
 automation/image-20261216-hero-laep-closluce-biguglia-f31f42d-1250|762c0d9a98dd6d19fa9827dda5a8eb71d954e1e2
+automation/image-20261216-hero-gosier-coutances-montclar-efa35cd-1853|bf023d59e952eb8e8d2530fcf448e6acc922b3bd
