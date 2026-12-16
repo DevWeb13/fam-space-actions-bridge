@@ -610,3 +610,4 @@ automation/image-20261216-hero-laep-closluce-biguglia-f31f42d-1250|a476867eb3de3
 automation/image-20261216-hero-laep-closluce-biguglia-f31f42d-1250|762c0d9a98dd6d19fa9827dda5a8eb71d954e1e2
 automation/image-20261216-hero-gosier-coutances-montclar-efa35cd-1853|bf023d59e952eb8e8d2530fcf448e6acc922b3bd
 automation/image-20261216-hero-gosier-coutances-montclar-efa35cd-1853|036fc030173f390948a73adf8b7bb7702d5a30fa
+automation/image-20261217-hero-macouria-montargis-691d190e-r01|dc9a62ef96331c238eecb46b9896b695d3aba50d
