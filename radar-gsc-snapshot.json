@@ -1,309 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T06:35:48.400Z",
-  "dataThrough": "2026-12-12",
-  "from": "2026-11-15",
+  "generatedAt": "2026-12-16T06:33:48.216Z",
+  "dataThrough": "2026-12-14",
+  "from": "2026-11-17",
   "refresh": [
-    {
-      "url": "/articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/",
-      "title": "Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille",
-      "category": "cuisine",
-      "publishedAt": "2026-12-04T14:00:07+01:00",
-      "location": {
-        "city": "",
-        "department": "Drôme",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 11,
-      "rapidDrop": true,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-07",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 312,
-      "recentImpressions": 103,
-      "score": 627,
-      "signal": "coverage_loss",
-      "basis": "Visibilité récente : 312 impressions sur trois jours, puis 103 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.193), sans recul de classement comparable établi.",
-      "commonQueries": 1,
-      "positionDelta": 0.189,
-      "impressionRatio": 0.193,
-      "focusQueries": [
-        "ravioles du dauphiné",
-        "ravioles du dauphine",
-        "les ravioles",
-        "ravioles de romans",
-        "ravioles de dauphiné"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/",
-      "title": "Transport scolaire en Ariège: gratuité liO, inscription et aide si aucun car ne dessert votre domicile",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-06T13:59:34+01:00",
-      "location": {
-        "city": "",
-        "department": "Ariège",
-        "region": "Occitanie"
-      },
-      "ageDays": 39,
-      "rapidDrop": true,
-      "peakStart": "2026-11-23",
-      "peakEnd": "2026-11-25",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 32,
-      "recentImpressions": 0,
-      "score": 96,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "lio ariege",
-        "transport scolaire"
-      ]
-    },
-    {
-      "url": "/articles/sorties/le-musee-d-art-et-d-archeologie-d-aurillac-en-famille-parapluies-et-tresors-du-cantal/",
-      "title": "Le musée d’art et d’archéologie d’Aurillac en famille: parapluies et trésors du Cantal",
-      "category": "sorties",
-      "publishedAt": "2026-12-02T14:00:57+01:00",
-      "location": {
-        "city": "Aurillac",
-        "department": "Cantal",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 13,
-      "rapidDrop": true,
-      "peakStart": "2026-12-06",
-      "peakEnd": "2026-12-08",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 31,
-      "recentImpressions": 5,
-      "score": 78,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 31 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.083,
-      "focusQueries": [
-        "musée aurillac",
-        "exposition aurillac",
-        "musée d'art et d'archéologie d'aurillac"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/parents-et-jeunes-enfants-a-bergerac-trois-lieux-pour-jouer-et-echanger/",
-      "title": "Parents et jeunes enfants à Bergerac: trois lieux pour jouer et échanger",
-      "category": "parentalite",
-      "publishedAt": "2026-11-23T10:04:54+01:00",
-      "location": {
-        "city": "Bergerac",
-        "department": "Dordogne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 22,
-      "rapidDrop": true,
-      "peakStart": "2026-11-28",
-      "peakEnd": "2026-11-30",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 25,
-      "recentImpressions": 0,
-      "score": 75,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "en famille à bergerac",
-        "centre social jean moulin bergerac",
-        "creche bergerac"
-      ]
-    },
-    {
-      "url": "/articles/sorties/choisir-ile-loisirs-ile-de-france-famille/",
-      "title": "Îles de loisirs d’Île-de-France: comment choisir une sortie adaptée aux enfants",
-      "category": "sorties",
-      "publishedAt": "2026-07-19T13:18:00+02:00",
-      "ageDays": 149,
-      "rapidDrop": true,
-      "peakStart": "2026-12-06",
-      "peakEnd": "2026-12-08",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 29,
-      "recentImpressions": 6,
-      "score": 69,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.182,
-      "focusQueries": [
-        "ile de loisir ile de france",
-        "base de loisir 77",
-        "base de loisir idf",
-        "base de loisir torcy tarif",
-        "base de loisirs idf"
-      ]
-    },
-    {
-      "url": "/articles/voyages/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/",
-      "title": "Puy du Fou en famille en 2026: combien de jours, quel hôtel et quel budget prévoir",
-      "category": "voyages",
-      "publishedAt": "2026-07-31T13:01:07+02:00",
-      "location": {
-        "city": "Les Epesses",
-        "department": "Vendée",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 137,
-      "rapidDrop": true,
-      "peakStart": "2026-12-07",
-      "peakEnd": "2026-12-09",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 29,
-      "recentImpressions": 7,
-      "score": 66,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Puy du Fou en famille 2026",
-        "hôtel près du Puy du Fou",
-        "budget séjour Puy du Fou",
-        "Puy du Fou combien de jours"
-      ]
-    },
-    {
-      "url": "/articles/activites/parc-phoenix-a-nice-en-famille-serre-tropicale-animaux-et-jeux/",
-      "title": "Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux",
-      "category": "activites",
-      "publishedAt": "2026-11-15T00:25:33+01:00",
-      "location": {
-        "city": "Nice",
-        "department": "Alpes-Maritimes",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-11-16",
-      "peakEnd": "2026-11-18",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 22,
-      "recentImpressions": 1,
-      "score": 63,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Parc Phoenix en famille",
-        "activité avec enfants à Nice",
-        "serre tropicale Nice"
-      ]
-    },
-    {
-      "url": "/articles/maison/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin/",
-      "title": "Composter en Charente-Maritime: quelles solutions avec ou sans jardin ?",
-      "category": "maison",
-      "publishedAt": "2026-12-03T07:59:49+01:00",
-      "location": {
-        "city": "",
-        "department": "Charente-Maritime",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 12,
-      "rapidDrop": true,
-      "peakStart": "2026-12-07",
-      "peakEnd": "2026-12-09",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 23,
-      "recentImpressions": 4,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "compostage Charente-Maritime",
-        "composteur gratuit",
-        "tri des biodéchets",
-        "compostage partagé"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/langres-en-famille-deux-musees-gratuits-le-premier-dimanche-du-mois/",
-      "title": "Langres en famille: deux musées gratuits le premier dimanche du mois",
-      "category": "bons-plans",
-      "publishedAt": "2026-11-18T01:02:48+01:00",
-      "location": {
-        "city": "Langres",
-        "department": "Haute-Marne",
-        "region": "Grand Est"
-      },
-      "ageDays": 27,
-      "rapidDrop": true,
-      "peakStart": "2026-12-04",
-      "peakEnd": "2026-12-06",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 22,
-      "recentImpressions": 5,
-      "score": 51,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "musées gratuits Langres",
-        "sortie famille Haute-Marne",
-        "premier dimanche du mois Langres"
-      ]
-    },
-    {
-      "url": "/articles/sorties/petit-cocotier-au-morne-rouge-decouvrir-la-vanille-en-famille/",
-      "title": "Petit Cocotier au Morne-Rouge: découvrir la vanille en famille",
-      "category": "sorties",
-      "publishedAt": "2026-11-26T14:11:04+01:00",
-      "location": {
-        "city": "Le Morne-Rouge",
-        "department": "Martinique",
-        "region": "Martinique"
-      },
-      "ageDays": 19,
-      "rapidDrop": true,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-01",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 23,
-      "recentImpressions": 7,
-      "score": 48,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Petit Cocotier",
-        "vanilleraie en Martinique",
-        "sortie en famille au Morne-Rouge"
-      ]
-    },
     {
       "url": "/articles/activites/abbaye-de-fontfroide-en-famille-une-chasse-au-tresor-au-coeur-du-moyen-age/",
       "title": "Abbaye de Fontfroide en famille: une chasse au trésor au cœur du Moyen Âge",
@@ -314,25 +14,24 @@
         "department": "Aude",
         "region": "Occitanie"
       },
-      "ageDays": 12,
+      "ageDays": 13,
       "rapidDrop": true,
       "peakStart": "2026-12-06",
       "peakEnd": "2026-12-08",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
+      "recentStart": "2026-12-12",
+      "recentEnd": "2026-12-14",
       "peakImpressions": 21,
-      "recentImpressions": 6,
-      "score": 45,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
+      "recentImpressions": 4,
+      "score": 51,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": null,
+      "impressionRatio": 0,
       "focusQueries": [
-        "abbaye de Fontfroide en famille",
-        "chasse au trésor Fontfroide",
-        "activité enfants Narbonne",
-        "visite abbaye Aude"
+        "abadía de fontfroide",
+        "abbaye de fontfroide tarif",
+        "abbaye de fontfroide visite"
       ]
     },
     {
@@ -345,25 +44,21 @@
         "department": "Lozère",
         "region": "Occitanie"
       },
-      "ageDays": 24,
+      "ageDays": 25,
       "rapidDrop": true,
       "peakStart": "2026-11-24",
       "peakEnd": "2026-11-26",
-      "recentStart": "2026-12-10",
-      "recentEnd": "2026-12-12",
+      "recentStart": "2026-12-12",
+      "recentEnd": "2026-12-14",
       "peakImpressions": 23,
       "recentImpressions": 1,
       "score": 66,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
       "positionDelta": null,
       "impressionRatio": null,
-      "focusQueries": [
-        "festival Contes et Rencontres 2027",
-        "spectacles famille Lozère",
-        "conte Lozère février 2027"
-      ]
+      "focusQueries": []
     },
     {
       "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
@@ -375,24 +70,26 @@
         "department": "Loire-Atlantique",
         "region": "Pays de la Loire"
       },
-      "ageDays": 42,
+      "ageDays": 43,
       "rapidDrop": false,
       "peakStart": "2026-11-23",
       "peakEnd": "2026-11-29",
-      "recentStart": "2026-12-06",
-      "recentEnd": "2026-12-12",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
       "peakImpressions": 451,
-      "recentImpressions": 251,
-      "score": 200,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
+      "recentImpressions": 252,
+      "score": 199,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 2 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 2,
+      "positionDelta": 0.24,
+      "impressionRatio": 0.602,
       "focusQueries": [
-        "Merveilleuse Histoire du Père Noël Goulaine 2026",
-        "spectacle Noël château de Goulaine enfants",
-        "billets horaires Noël Haute-Goulaine"
+        "chateau de goulaine noel 2026",
+        "spectacle château de goulaine 2026",
+        "spectacle château de goulaine 2026 noel",
+        "chateau de goulaine spectacle noel 2026",
+        "haute goulaine chateau noel"
       ]
     },
     {
@@ -405,23 +102,26 @@
         "department": "Paris",
         "region": "Île-de-France"
       },
-      "ageDays": 108,
+      "ageDays": 109,
       "rapidDrop": false,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-05",
-      "recentStart": "2026-12-06",
-      "recentEnd": "2026-12-12",
-      "peakImpressions": 1751,
-      "recentImpressions": 2236,
-      "score": 143.6,
+      "peakStart": "2026-11-30",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 1760,
+      "recentImpressions": 2517,
+      "score": 181.7,
       "signal": "search_potential",
-      "basis": "Page visible avec 2236 impressions, 8 clics et une position moyenne de 7.71 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
+      "basis": "Page visible avec 2517 impressions, 7 clics et une position moyenne de 7.649 sur sept jours; intention de recherche à examiner. Les requêtes visibles ne démontrent pas une perte de classement.",
+      "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": null,
+      "impressionRatio": 1.824,
       "focusQueries": [
-        "transport Paris avec enfants",
-        "Paris Visite ou Navigo famille"
+        "tarif metro paris enfant",
+        "tarif ratp enfant 3 ans",
+        "metro paris enfant",
+        "tarif enfant",
+        "metro gratuit enfant"
       ]
     },
     {
@@ -434,125 +134,423 @@
         "department": "Finistère",
         "region": "Bretagne"
       },
-      "ageDays": 82,
+      "ageDays": 83,
       "rapidDrop": false,
       "peakStart": "2026-11-19",
       "peakEnd": "2026-11-25",
-      "recentStart": "2026-12-06",
-      "recentEnd": "2026-12-12",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
       "peakImpressions": 1371,
-      "recentImpressions": 1228,
-      "score": 143,
+      "recentImpressions": 1201,
+      "score": 170,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 1 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 1,
+      "positionDelta": -0.366,
+      "impressionRatio": 0.655,
+      "focusQueries": [
+        "noël à trévarez tarif",
+        "noel à trevarez 2026 reservation",
+        "château de trévarez horaire d'ouverture 2026",
+        "noel a trevarez 2026 billetterie",
+        "noel a trevarez"
+      ]
+    },
+    {
+      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
+      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-20T17:26:32+01:00",
+      "location": {
+        "city": "Sigean",
+        "department": "Aude",
+        "region": "Occitanie"
+      },
+      "ageDays": 26,
+      "rapidDrop": false,
+      "peakStart": "2026-11-22",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 317,
+      "recentImpressions": 150,
+      "score": 167,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
       "positionDelta": null,
       "impressionRatio": null,
       "focusQueries": [
-        "Noël à Trévarez 2026",
-        "Trévarez en famille"
+        "Lumières d’Afrique 2026-2027",
+        "Sigean en famille",
+        "festival de lanternes Aude"
+      ]
+    },
+    {
+      "url": "/articles/evenements/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel/",
+      "title": "Saint-Nicolas 2026 à Épinal: cortège du 5 décembre et marché de Noël en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T21:31:28.086Z",
+      "location": {
+        "city": "Épinal",
+        "department": "Vosges",
+        "region": "Grand Est"
+      },
+      "ageDays": 45,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 125,
+      "recentImpressions": 9,
+      "score": 116,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Saint-Nicolas Épinal 2026",
+        "cortège Saint-Nicolas Épinal 5 décembre",
+        "marché de Noël Épinal 2026"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/",
+      "title": "ÉduConnect parents: activer son compte et retrouver ses enfants",
+      "category": "parentalite",
+      "publishedAt": "2026-09-12T20:02:41+02:00",
+      "ageDays": 95,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 170,
+      "recentImpressions": 62,
+      "score": 108,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "EduConnect parents",
+        "Scolarité Services"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/fort-de-france-trois-ilets-en-famille-quelle-navette-prendre-sans-voiture/",
+      "title": "Fort-de-France - Trois-Îlets en famille: quelle navette prendre sans voiture ?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-09T10:14:17+01:00",
+      "location": {
+        "city": "",
+        "department": "Martinique",
+        "region": "Martinique"
+      },
+      "ageDays": 37,
+      "rapidDrop": false,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 275,
+      "recentImpressions": 171,
+      "score": 104,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "navette Fort-de-France Trois-Îlets famille",
+        "Blue Lines Pointe du Bout Anse-à-l'Âne",
+        "Trois-Îlets sans voiture"
+      ]
+    },
+    {
+      "url": "/articles/evenements/carnaval-de-guyane-2027-en-famille-preparer-ses-premieres-sorties/",
+      "title": "Carnaval de Guyane 2027 en famille: préparer ses premières sorties",
+      "category": "evenements",
+      "publishedAt": "2026-11-11T19:58:56+01:00",
+      "location": {
+        "city": "",
+        "department": "",
+        "region": "Guyane"
+      },
+      "ageDays": 35,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 322,
+      "recentImpressions": 221,
+      "score": 101,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "carnaval de Guyane 2027",
+        "carnaval en famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/",
+      "title": "Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T18:37:08.909Z",
+      "location": {
+        "city": "Saint-Étienne",
+        "department": "Loire",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 49,
+      "rapidDrop": false,
+      "peakStart": "2026-11-18",
+      "peakEnd": "2026-11-24",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 93,
+      "recentImpressions": 27,
+      "score": 101,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Saint-Étienne 2026",
+        "marché de Noël Saint-Étienne horaires",
+        "Noël à Sainté avec enfants"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/",
+      "title": "Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-29T23:05:18+01:00",
+      "location": {
+        "city": "",
+        "department": "Pas-de-Calais",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 17,
+      "rapidDrop": false,
+      "peakStart": "2026-12-01",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 451,
+      "recentImpressions": 360,
+      "score": 91,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Tadao gratuit 2026",
+        "bus gratuits Lens Béthune",
+        "TER gratuit Tadao Pass Pass",
+        "transport scolaire Pas-de-Calais"
+      ]
+    },
+    {
+      "url": "/articles/voyages/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite/",
+      "title": "Alligator Bay en famille: découvrir les reptiles et préparer sa visite",
+      "category": "voyages",
+      "publishedAt": "2026-11-27T10:51:21+01:00",
+      "location": {
+        "city": "Beauvoir",
+        "department": "Manche",
+        "region": "Normandie"
+      },
+      "ageDays": 19,
+      "rapidDrop": false,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 197,
+      "recentImpressions": 120,
+      "score": 77,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Alligator Bay en famille",
+        "visite reptiles Normandie",
+        "Alligator Bay Beauvoir"
+      ]
+    },
+    {
+      "url": "/articles/voyages/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille/",
+      "title": "Musée de l’Illusion à Lille: une visite à partager en famille",
+      "category": "voyages",
+      "publishedAt": "2026-11-25T04:18:30+01:00",
+      "location": {
+        "city": "Lille",
+        "department": "Nord",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 21,
+      "rapidDrop": false,
+      "peakStart": "2026-11-26",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 172,
+      "recentImpressions": 100,
+      "score": 72,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Musée de l’Illusion Lille en famille",
+        "visiter Lille avec des enfants"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/bus-et-tram-a-besancon-en-famille-tarifs-et-gratuites-ginko-en-2026/",
+      "title": "Bus et tram à Besançon en famille: tarifs et gratuités Ginko en 2026",
+      "category": "vie-pratique",
+      "publishedAt": "2026-10-14T06:25:27+02:00",
+      "location": {
+        "city": "Besançon",
+        "department": "Doubs",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 63,
+      "rapidDrop": false,
+      "peakStart": "2026-11-30",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-08",
+      "recentEnd": "2026-12-14",
+      "peakImpressions": 211,
+      "recentImpressions": 142,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Ginko Besançon famille",
+        "bus tram Besançon enfants gratuit",
+        "PASS 24h Tribu Ginko",
+        "transport Besançon samedi gratuit"
       ]
     }
   ],
   "strongPages": [
     {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 366,
-      "recentClicks": 21,
-      "recentPosition": 3.328,
-      "retention": 1.109
-    },
-    {
       "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
       "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
       "category": "maison",
-      "recentImpressions": 257,
-      "recentClicks": 12,
-      "recentPosition": 5.568,
-      "retention": 1.658
+      "recentImpressions": 485,
+      "recentClicks": 32,
+      "recentPosition": 5.212,
+      "retention": 2.513
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 368,
+      "recentClicks": 26,
+      "recentPosition": 2.813,
+      "retention": 1.112
     },
     {
       "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
       "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
       "category": "evenements",
-      "recentImpressions": 1228,
-      "recentClicks": 11,
-      "recentPosition": 8.564,
-      "retention": 0.896
+      "recentImpressions": 1201,
+      "recentClicks": 12,
+      "recentPosition": 8.072,
+      "retention": 0.876
     },
     {
       "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
       "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
       "category": "voyages",
-      "recentImpressions": 2236,
-      "recentClicks": 8,
-      "recentPosition": 7.71,
-      "retention": 1.277
+      "recentImpressions": 2517,
+      "recentClicks": 7,
+      "recentPosition": 7.649,
+      "retention": 1.43
     },
     {
       "url": "/articles/maison/recycleries-autour-de-chartres-ou-donner-et-acheter-d-occasion/",
       "title": "Recycleries autour de Chartres: où donner et acheter d'occasion ?",
       "category": "maison",
-      "recentImpressions": 196,
-      "recentClicks": 8,
-      "recentPosition": 7.765,
-      "retention": 0.966
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 430,
-      "recentClicks": 6,
-      "recentPosition": 7.686,
-      "retention": 0.879
+      "recentImpressions": 190,
+      "recentClicks": 7,
+      "recentPosition": 7.011,
+      "retention": 0.864
     },
     {
       "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
       "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
       "category": "cuisine",
-      "recentImpressions": 377,
+      "recentImpressions": 465,
       "recentClicks": 6,
-      "recentPosition": 9.212,
-      "retention": 1.201
+      "recentPosition": 8.312,
+      "retention": 1.481
     },
     {
       "url": "/articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/",
       "title": "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates",
       "category": "vie-pratique",
-      "recentImpressions": 250,
+      "recentImpressions": 268,
       "recentClicks": 6,
-      "recentPosition": 5.856,
-      "retention": 0.859
-    },
-    {
-      "url": "/articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/",
-      "title": "À pas contés 2027 à Dijon: quels spectacles choisir en famille?",
-      "category": "evenements",
-      "recentImpressions": 125,
-      "recentClicks": 6,
-      "recentPosition": 5.072,
-      "retention": 0.806
+      "recentPosition": 5.649,
+      "retention": 0.921
     },
     {
       "url": "/articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/",
       "title": "Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants?",
       "category": "cuisine",
-      "recentImpressions": 111,
+      "recentImpressions": 133,
       "recentClicks": 6,
-      "recentPosition": 6.784,
-      "retention": 3.265
+      "recentPosition": 6.985,
+      "retention": 2.83
+    },
+    {
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
+      "category": "evenements",
+      "recentImpressions": 103,
+      "recentClicks": 6,
+      "recentPosition": 5.913,
+      "retention": 4.478
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 427,
+      "recentClicks": 5,
+      "recentPosition": 7.52,
+      "retention": 0.866
     }
   ],
   "excluded": {
-    "expired": 233,
-    "cooling": 58
+    "expired": 234,
+    "cooling": 63
   },
   "warnings": [
-    "Certaines fenêtres de requêtes ne retournent aucune ligne GSC: 2.",
-    "Données Windsor.ai en cache lors du relevé (âge maximal: 2 min).",
+    "La dernière période de sept jours a été scindée pour obtenir toutes les lignes Windsor.ai.",
+    "Certaines fenêtres de requêtes ne retournent aucune ligne GSC: 3.",
+    "Données Windsor.ai en cache lors du relevé (âge maximal: 7 s).",
     "Diagnostics par requêtes : 5/5.",
     "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
   ]
