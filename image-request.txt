@@ -612,3 +612,4 @@ automation/image-20261216-hero-gosier-coutances-montclar-efa35cd-1853|bf023d59e9
 automation/image-20261216-hero-gosier-coutances-montclar-efa35cd-1853|036fc030173f390948a73adf8b7bb7702d5a30fa
 automation/image-20261217-hero-macouria-montargis-691d190e-r01|dc9a62ef96331c238eecb46b9896b695d3aba50d
 automation/image-20261217-hero-macouria-montargis-691d190e-r01|c0fb67fcdc8ba939e95461bbd5723a3995f5c24e
+automation/image-20261217-hero-tulle-drome-roubaix-ed35126a-r01|25bd26b7054570a5f6c404498eea41f14cca6a5b
