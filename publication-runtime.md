@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,96 +14,135 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Lot
 - Région: Occitanie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail :** « Composter dans le Lot : les solutions pour les familles, avec ou sans jardin ».
-
-**Angle :** aider une famille lotoise à choisir une solution réaliste pour ses déchets de cuisine, à la mettre en place et à éviter les erreurs fréquentes, avec les dispositifs réellement disponibles sur le territoire.
-
-Le SYDED du Lot accompagne le compostage individuel, partagé et le lombricompostage. Il propose notamment un kit subventionné pour les jardins, des points de compostage partagés et une carte pour les localiser. Sujet pérenne relevant de la catégorie maison, distinct des derniers articles publiés sur le département.
-
-## Besoin du lecteur
-
-Comprendre la différence entre le **tri des biodéchets**, généralisé depuis 2024, et l'achat d'un composteur : **posséder un composteur personnel n'est pas obligatoire**. Identifier la solution adaptée à une maison avec jardin, un appartement ou un foyer sans jardin ; savoir où trouver un composteur partagé ; connaître le coût, les conditions et le retrait d'un kit SYDED ; démarrer sans odeurs, nuisibles ni matériel superflu.
-
-## Valeur éditoriale
-
-- **Comparer des situations réelles, plutôt que réécrire la page institutionnelle :** jardin (tas ou composteur individuel), logement sans jardin avec composteur partagé, appartement avec éventuellement un lombricomposteur. Expliquer les contraintes et les avantages de chacune, sans présenter une solution unique comme obligatoire.
-- **Pratique locale vérifiée :** le SYDED affiche un kit à **20 €**, avec composteur de **320 litres**, tige aératrice, bio-seau de **10 litres** et guide. Offre subventionnée limitée à **un kit par foyer**, avec commande en ligne et retrait en déchèterie choisie. La fiche de la boutique précise deux **communes exclues** de cette offre, **Promilhanes et Laramière** : ne pas écrire « tous les habitants du Lot sans exception ». Vérifier les conditions au moment de la rédaction, notamment le délai réel de disponibilité du lieu de retrait. Certaines collectivités organisent aussi des initiations et distributions gratuites ; ne pas promettre une séance sans date actuelle.
-- **Sans jardin :** la carte des composteurs partagés du SYDED permet de chercher un point près du domicile ; l'accès et les modalités se vérifient selon le site. Le SYDED décrit une initiation et la remise possible d'un bio-seau aux foyers concernés. Ne pas reprendre comme actuel un ancien décompte de sites contradictoire entre les pages.
-- **Conseils familiaux concrets :** collecte dans un bio-seau, mélange des matières humides et sèches, aération, prévention des odeurs et moucherons ; ce que l'enfant peut faire avec un adulte et les précautions d'hygiène. Ne pas promettre un compost utilisable à date fixe ni assimiler tous les biodéchets aux apports acceptés dans chaque composteur.
-- **Cadre réglementaire :** distinguer la mise à disposition de solutions de tri par les collectivités de l'idée fausse selon laquelle chaque ménage devrait acheter un composteur ou serait automatiquement verbalisé. La page ministérielle de novembre 2026 corrige explicitement ces idées reçues.
-- **Intérêt éditorial :** sujet utile toute l'année, dont les réponses dépendent du lieu de résidence, des contraintes du logement et de l'offre locale. Rénovation énergétique (France Rénov' 46) et réemploi des objets (espaces SYDED) ont aussi été étudiés mais sont moins adaptés à ce prochain article pratique, le premier étant très dépendant des aides et situations individuelles et le second d'une actualisation des points de dépôt. Aucun doublon avec les six publications récentes du Lot fournies dans le runtime.
-
-## Affiliation
-
-**Aucune offre partenaire pertinente vérifiée.** Recherches ciblées sur GetYourGuide, Tiqets, Klook et les autres pistes de visites/ateliers réservables pour du compostage dans le Lot : pas de visite ou d'atelier local pertinent et vérifiable. L'action principale est un dispositif public local, pas une activité touristique à réserver. Ni séjour hôtelier (Booking.com, Expedia, Agoda, Hotels.com, Abritel/Vrbo), ni transport, ni city pass, ni location, ni consigne ne constituent un besoin naturel de ce sujet. Ne pas ajouter de lien commercial artificiel.
-
-Le **kit du SYDED à 20 €** est une offre **institutionnelle directe, non affiliée**, utile au lecteur : https://shop.syded-lot.fr/20-composteur.html . Le lien officiel est pertinent en l'absence de partenaire correspondant ; il ne faut pas le présenter comme une affiliation.
-
-## Sources de départ
-
-- SYDED du Lot, solutions individuelles, collectives, sans jardin et conseils : https://syded-lot.fr/dechets/moins-jeter/composter
-- SYDED du Lot, conditions d'éligibilité et procédure de commande : https://syded-lot.fr/dechets/moins-jeter/je-commande-mon-composteur
-- Boutique officielle SYDED, fiche du kit, prix et exclusions communales : https://shop.syded-lot.fr/20-composteur.html
-- SYDED du Lot, carte des composteurs partagés : https://syded-lot.fr/compostmap
-- SYDED du Lot, documents et guides, actualisations de décembre 2026 : https://www.syded-lot.fr/documents/dossier/16151
-- Ministère de la Transition écologique, « 6 idées reçues sur le tri des biodéchets » (mise à jour du 24 novembre 2026) : https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "maison"
+title: "Composter dans le Lot: les solutions avec ou sans jardin"
+subtitle: "Kit à prix réduit, composteurs de quartier et conseils pour débuter en famille"
+summary: "Maison ou appartement dans le Lot: découvrez comment choisir votre solution de compostage, obtenir un kit à 20 € et trouver un composteur partagé."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "compostage Lot"
+  - "composteur SYDED Lot"
+  - "compostage sans jardin"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Lot"
+  region: "Occitanie"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "SYDED du Lot - Composter"
+    url: "https://syded-lot.fr/dechets/moins-jeter/composter"
+  - title: "SYDED du Lot - Commander un composteur"
+    url: "https://syded-lot.fr/dechets/moins-jeter/je-commande-mon-composteur"
+  - title: "Boutique SYDED - Composteur"
+    url: "https://shop.syded-lot.fr/20-composteur.html"
+  - title: "Ministère de la Transition écologique - Idées reçues sur le tri des biodéchets"
+    url: "https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Les épluchures du dîner et le marc du café peuvent devenir du compost plutôt que finir dans la poubelle noire. Dans le Lot, le SYDED, syndicat départemental chargé notamment du traitement des déchets, accompagne les habitants qui souhaitent se lancer. Il existe des solutions aussi bien pour une maison à la campagne que pour un appartement à Cahors ou à Figeac.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Depuis janvier 2024, les collectivités doivent proposer une solution de tri des biodéchets. Cela ne signifie pas que chaque famille doit acheter un composteur, comme le rappelle le [ministère de la Transition écologique](https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets).
+
+## Vous avez un jardin: un kit à 20 € pour commencer
+
+Le SYDED propose un ensemble comprenant un bac de 320 litres, un petit seau de cuisine de 10 litres et un outil pour remuer le compost. Un guide accompagne la démarche. Le bac permet de contenir les déchets dans un espace délimité, mais un compost en tas reste possible si vous disposez d'un terrain adapté.
+
+Le tarif subventionné est réservé à un équipement par foyer. Attention, la [fiche de la boutique du SYDED](https://shop.syded-lot.fr/20-composteur.html) exclut les habitants de Promilhanes et de Laramière. Dans ces communes, renseignez-vous auprès de votre mairie sur les dispositifs disponibles.
+
+Pour obtenir le kit, passez par la [commande en ligne du SYDED](https://syded-lot.fr/dechets/moins-jeter/je-commande-mon-composteur), sélectionnez une déchèterie et réglez votre achat. Au 17 décembre 2026, la boutique annonce un délai pouvant atteindre quatre semaines pour le retrait. Vérifiez la disponibilité avant de vous déplacer.
+
+Certaines collectivités organisent aussi des distributions gratuites accompagnées d'une initiation. Avant d'acheter, demandez à votre commune si une prochaine distribution est prévue.
+
+## Sans jardin: cherchez d'abord un composteur partagé
+
+Si vous habitez dans un bourg ou un immeuble, commencez par consulter la carte accessible depuis la [page compostage du SYDED](https://syded-lot.fr/dechets/moins-jeter/composter). Vous pourrez repérer les installations ouvertes au public et choisir celle qui s'intègre le mieux à vos trajets habituels.
+
+À la maison, un petit récipient suffit pour stocker les déchets entre deux dépôts. Sur place, suivez les indications du gestionnaire: certains bacs servent aux apports, d'autres au stockage des matières sèches ou à la maturation. Renseignez-vous sur les modalités d'accès et les éventuelles initiations auprès de la commune.
+
+Cette solution évite de devoir entretenir un compost chez soi. Elle convient particulièrement aux familles qui n'ont pas de plantes ou de potager pour utiliser le compost produit.
+
+## En appartement: le lombricomposteur, une autre possibilité
+
+Si aucun point partagé n'est pratique pour vous, un lombricomposteur peut transformer une partie des déchets de cuisine grâce à des vers adaptés. Il occupe peu de place, mais nécessite une température modérée, une alimentation progressive et un suivi régulier de l'humidité.
+
+Il convient surtout aux foyers prêts à entretenir le dispositif et à utiliser le compost obtenu. Les agrumes, l'ail et les oignons sont notamment à éviter dans ce type de bac. Le SYDED présente également cette solution sur sa page consacrée au compostage. Vérifiez auprès du syndicat si une aide à l'achat est encore disponible avant de choisir votre matériel.
+
+## Les bons gestes pour éviter les odeurs
+
+Dans un composteur de jardin, installez le bac sur la terre, dans un endroit plutôt ombragé. Gardez une réserve de feuilles sèches ou de petits morceaux de carton brun non traité à proximité.
+
+- Commencez par les épluchures, le marc de café et les coquilles d'œufs écrasées.
+- Ajoutez des matières sèches lorsque vous videz votre seau de cuisine.
+- Mélangez régulièrement pour laisser circuler l'air.
+- Si le contenu devient détrempé ou dégage une mauvaise odeur, ajoutez des matières sèches et aérez-le.
+
+Les consignes peuvent différer selon le type de composteur, notamment pour la viande, les os et les restes de repas. Respectez celles de votre installation plutôt que de considérer tous les déchets alimentaires comme automatiquement acceptés.
+
+Les enfants peuvent participer en déposant leurs épluchures dans le seau ou en apportant quelques feuilles mortes avec un adulte. Gardez les outils de brassage hors de leur portée et prévoyez un lavage des mains après manipulation.
+
+Ne vous inquiétez pas si la transformation ralentit pendant l'hiver. Attendez que le compost présente une texture sombre et friable, avec une odeur de terre, avant de l'utiliser au jardin. Le temps nécessaire dépend des apports, de la température et de l'entretien.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -132,4 +171,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
