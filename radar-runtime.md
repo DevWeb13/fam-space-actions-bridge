@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Noël 2026 au château de Goulaine: dates, billets et conseils en famille"
 subtitle: Un spectacle immersif d'environ une heure près de Nantes, avec un retour en car à anticiper
-summary: "Noël 2026 au château de Goulaine: réservation, durée, poussettes, accessibilité et horaires du car Aléop 331 pour préparer le retour vers Nantes."
+summary: "Noël au château de Goulaine jusqu'au 20 décembre 2026: billets dès 15,99 €, spectacle immersif, poussettes et dernier car 331 pendant les vacances."
 category: evenements
 location:
   city: Haute-Goulaine
@@ -87,14 +90,16 @@ sources:
     url: https://www.goulaine-spectacles.com/spectacle-1
   - title: Polaris Spectacles - Informations pratiques
     url: https://www.goulaine-spectacles.com/pratique
-  - title: Polaris Spectacles - Programmation 2026
-    url: https://www.goulaine-spectacles.com/
   - title: Placeminute - Billetterie 2026
-    url: https://polaris-horslesmurs.placeminute.com/event/immersive-experience/polaris-presente-la-merveilleuse-histoire-du-pere-noel-2026-chateau-de-goulaine,47483.html
+    url: https://www.placeminute.com/event/experience-immersive/polaris-presente-la-merveilleuse-histoire-du-pere-noel-2026-chateau-de-goulaine,47483.html
   - title: Aléop - Rechercher un horaire
     url: https://aleop.paysdelaloire.fr/je-recherche-un-horaire-aleop
-  - title: Horaires publiés ligne 331 à Allée du Château
-    url: https://hbus.fr/stop/allee-du-chateau-3-2d9b16dd-6fac-4362-b10c-e4bc195a12b5
+  - title: Aléop - Fiche horaire 331 du 31 août 2026 au 2 juillet 2027
+    url: https://api.aleop.paysdelaloire.fr/uploads/Horaires_Aleop_331_du_31_8_2026_au_2_7_2027_1ff7f07103.pdf
+  - title: Hôtel de la Louée - Présentation
+    url: https://www.hoteldelalouee.fr/
+  - title: Hôtel de la Louée - Adresse
+    url: https://www.hoteldelalouee.fr/page-contact/
 eventEndsAt: 2026-12-20
 topic:
   key: evenements|haute-goulaine|noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille|2026
@@ -113,7 +118,7 @@ affiliate:
   destination: Haute-Goulaine
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/index.md
   targetSha: 75fc39f31b37e9b754b6d70762f6664a07dab872
@@ -140,42 +145,55 @@ radar:
       - billets horaires Noël Haute-Goulaine
 ---
 
-## Mission retenue
+<!-- article-image-credit -->
+*Photo: [Selbymay](https://commons.wikimedia.org/wiki/File:Haute-Goulaine_-_Chateau_08.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-Actualiser le guide familial de **La Merveilleuse Histoire du Père Noël**, spectacle immersif au château de Goulaine (Haute-Goulaine), dont les dernières représentations de l'édition 2026 sont annoncées jusqu'au **20 décembre**.
+Au château de Goulaine, près de Nantes, **La Merveilleuse Histoire du Père Noël** invite les familles à traverser des décors féériques avec des comédiens plutôt qu'à assister à un spectacle assis. Le parcours dure **environ une heure, à l'intérieur du château**. Avant de réserver, retenez deux contraintes importantes: **les poussettes doivent rester à l'accueil** et l'organisateur annonce un parcours **non accessible aux personnes à mobilité réduite**. Si vous venez de Nantes en car, vérifiez également le retour: **les horaires du dernier week-end imposent de choisir une séance en journée le samedi si vous comptez rentrer par la ligne 331**.
 
-## Pourquoi cette mission
+## Dates, séances et billets de Noël 2026
 
-Après les quatre rapidDrop déjà traités, cet article présente un signal GSC `needs_query_check` (451 puis 254 impressions), **sans diagnostic établi de baisse de classement**. Une lacune indépendante et utile est avérée : l'article laisse coexister deux plages contradictoires (13 novembre-20 décembre et 14 novembre-21 décembre) et ne fournit aucun repère de prix. Or la billetterie **2026**, le producteur Polaris et le Département confirment la fin au **20 décembre 2026**, et Placeminute annonce des billets **à partir de 15,99 €**. Les dernières séances sont imminentes : l'information pratique compte davantage que la variation d'impressions.
+L'édition 2026 se déroule **du 13 novembre au 20 décembre**, selon la [billetterie Placeminute](https://www.placeminute.com/event/experience-immersive/polaris-presente-la-merveilleuse-histoire-du-pere-noel-2026-chateau-de-goulaine,47483.html). Pour le dernier week-end, du 18 au 20 décembre, seuls les créneaux encore proposés à la réservation font foi.
 
-## Décision du lecteur
+Les billets sont annoncés **à partir de 15,99 €**. À ce prix unitaire, quatre billets représenteraient 63,96 €, mais le montant réel dépend de la séance, des catégories et des frais éventuels. Aucun tarif enfant ni accès gratuit pour les tout-petits n'est confirmé.
 
-Sélectionner un créneau réellement en vente pour la fin de l'édition, estimer le budget selon l'âge des enfants et éviter une réservation incompatible avec le retour en transport.
+Les plages d'ouverture habituelles annoncées sont le vendredi de 18 h 30 à 23 h, le samedi de 9 h à 23 h et le dimanche de 9 h à 21 h. Ce ne sont pas les heures de départ des séances: vérifiez le créneau exact et les places restantes avant de payer.
 
-## Faits à traiter
+## À quoi s'attendre avec les enfants ?
 
-- Remplacer l'ambiguïté de dates par **13 novembre-20 décembre 2026**, date de fin corroborée par Polaris, Placeminute et le Département; seules les dates/créneaux actuellement ouverts dans la billetterie font foi. Ne pas reprendre les anciennes dates visibles sur certaines pages non actualisées du producteur.
-- Billetterie Placeminute 2026 : **à partir de 15,99 €**, et non un prix unique garanti. Les éventuels tarifs enfants/gratuités, frais, catégories et places doivent être confirmés au choix de la séance; ne pas les inventer.
-- Réexaminer les horaires de séances, distincts des plages d'accueil. Préserver la **durée d'environ une heure**, la circulation de pièce en pièce, les **poussettes à laisser à l'accueil**, les toilettes indiquées en fin de parcours, la restauration légère, le **parcours annoncé non accessible aux personnes à mobilité réduite**, l'absence de confirmation fiable d'un âge minimal et d'un espace de change.
-- Pour le car **Aléop 331, arrêt Allée du Château**, vérifier le **dernier retour réellement compatible** avec la date et la séance sur l'horaire 2026-2027; une desserte régulière de l'arrêt ne prouve pas l'existence d'un retour après une séance du soir. Corriger les derniers passages anciens s'ils diffèrent. Comparer les possibilités le vendredi, samedi et dimanche sans garantir un car non programmé.
-- Conserver les **deux photos et crédits** et l'information stationnement. Maintenir `eventEndsAt` du 20 décembre. Conserver la prudence sur les capacités d'accueil de l'hébergement.
+<!-- article-image-body:01 -->
 
-## Sources de départ
+![Détail d'un plafond Renaissance à l'intérieur du château de Goulaine, hors spectacle de Noël](/images/articles/2026/11/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille-body-01.webp)
 
-- Polaris, programmation 2026 : https://www.polaris-spectaclesimmersifs.com/nos-productions
-- Placeminute, fiche de l'édition **2026**, dates, créneaux et prix plancher : https://www.placeminute.com/event/experience-immersive/polaris-presente-la-merveilleuse-histoire-du-pere-noel-2026-chateau-de-goulaine,47483.html
-- Polaris, conditions pratiques : https://www.goulaine-spectacles.com/pratique
-- Loire-Atlantique, annonce 13 novembre-20 décembre : https://www.loire-atlantique.fr/44/protection-du-littoral-ou-en-sommes-nous/44/education-et-colleges/les-travaux-de-renovation-dans-les-colleges/44/tout-savoir-sur-/trouvez-votre-delegation-vignoble/bienvenue-a-la-delegation-vignoble/44/la-merveilleuse-histoire-du-pere-noel/INFOLOC-8931754?dateIndex=0
-- Aléop, ligne 331 et fiche horaire du 31/08/2026 au 02/07/2027 : https://aleop.paysdelaloire.fr/fr/mes-deplacements/horaires/ligne/331
+*Photo: [Caugris](https://commons.wikimedia.org/wiki/File:Plafond_au_ch%C3%A2teau_de_Goulaine.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Affiliation
+<!-- /article-image-body:01 -->
 
-Aucune fiche partenaire de billet précis trouvée chez Tiqets, GetYourGuide ou Klook pour ce spectacle : **Placeminute reste l'accès utile à la réservation**. L'[Hôtel de la Louée sur Booking.com](https://www.booking.com/hotel/fr/ha-tel-de-la-loua-c-e.fr.html) correspond au même établissement, au **11 rue Jean Mermoz à Haute-Goulaine** : recherche de repli par nom exact, commune et `site:booking.com/hotel/` après affichage d'une vérification automatisée en direct. Des chambres doubles et triples sont répertoriées; **ne pas présumer une capacité pour quatre** sans offre adaptée confirmée au moment de réserver. Prix, disponibilités et annulation non établis pour une date précise. Garder le lien existant avec cette réserve.
+Le spectacle fait découvrir une dizaine de mises en scène autour de l'histoire du Père Noël, notamment des ateliers, des jouets, des lutins et des personnages costumés. C'est une formule à privilégier si vos enfants aiment avancer au fil d'une histoire vivante. Pour ceux qui supportent difficilement un parcours d'une heure, prenez en compte la durée avant d'acheter.
 
-## Continuations internes
+**Avec un bébé**, un porte-bébé peut être utile: Polaris précise que les poussettes ne sont pas admises dans le spectacle et doivent être déposées à l'accueil. Les **toilettes sont annoncées à l'issue du parcours**; anticipez les besoins des enfants avant d'entrer. Aucun espace de change n'est confirmé dans les informations publiées.
 
-- Le [guide de Noël à Nantes](/articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/) suffit pour prolonger les activités de ville sans les répéter.
-- Ne pas créer un second guide de ce même spectacle ni confondre son calendrier avec les autres spectacles Polaris.
+**Accessibilité:** l'organisateur indique expressément que le spectacle n'est pas accessible aux personnes à mobilité réduite. Si un membre de la famille rencontre des difficultés de déplacement, contactez Polaris avant de réserver. Aucun âge minimum n'est confirmé dans les informations officielles consultées.
+
+## Venir de Nantes: attention au dernier car 331
+
+Le château se trouve **allée du Château, 44115 Haute-Goulaine**, à environ quinze minutes de Nantes selon l'organisateur. Un parking est annoncé. Polaris mentionne le **car Aléop 331, arrêt « Allée du Château »**, mais la desserte ne convient pas à toutes les séances.
+
+La [fiche officielle Aléop 331 pour 2026-2027](https://api.aleop.paysdelaloire.fr/uploads/Horaires_Aleop_331_du_31_8_2026_au_2_7_2027_1ff7f07103.pdf) distingue les périodes scolaires et les vacances, qui commencent le 19 décembre:
+
+- Vendredi 18 décembre: dernier car vers Nantes à **17 h 20**, avant le début des spectacles.
+- Samedi 19 décembre: dernier car à **17 h 20**, arrivée à Pirmil à 17 h 50. Le départ de 18 h 50 ne circule pas pendant les vacances scolaires. Choisissez une séance suffisamment tôt pour terminer le parcours et rejoindre l'arrêt avant 17 h 20.
+- Dimanche 20 décembre: aucun service de la ligne 331 annoncé.
+
+Ces horaires peuvent varier selon la date, les vacances et les perturbations. Avant de réserver, contrôlez **l'aller et le retour** sur le [calculateur officiel Aléop](https://aleop.paysdelaloire.fr/je-recherche-un-horaire-aleop). Si aucun retour compatible n'est proposé, choisissez une autre séance ou prévoyez un autre transport.
+
+Une **buvette et de la restauration** sont annoncées sur place. La présence d'un repas complet, d'une offre pour bébé ou de services particuliers n'est toutefois pas confirmée: tenez-en compte pour une sortie à l'heure du dîner.
+
+Si vous passez la journée dans la région, notre [guide de Noël à Nantes 2026](https://www.fam-space.fr/articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/) présente les animations de la ville.
+
+## Dormir près du château
+
+Pour une famille qui vient de plus loin, l'[Hôtel de la Louée à Haute-Goulaine sur Booking.com](https://www.booking.com/hotel/fr/ha-tel-de-la-loua-c-e.fr.html) se trouve au 11 rue Jean Mermoz. La fiche propose des chambres doubles et triples, ces dernières avec un lit double et un lit simple. Un parking privé gratuit est annoncé. Pour quatre personnes, vérifiez une configuration adaptée ou deux chambres; demandez les conditions du lit bébé ou du lit supplémentaire et convenez de votre arrivée avant la sortie, notamment le week-end. Vérifiez le prix, les disponibilités et les conditions d'annulation pour vos dates.
 
 ## Article source exact à préserver et améliorer
 
