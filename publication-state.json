@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261217-0748-titre-de-travail-composter-dans-le-lot-les-solutions-pour-les-familles",
+  "lastProcessedCommit": "c6e0ea28a2d640ca830aceb714383e9e21222701"
 }
