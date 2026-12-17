@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,26 +71,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Noël à Trévarez 2026 en famille: dates, horaires et réservation"
-subtitle: "Illuminations, projection et parcours intérieur de la Petite Sirène: choisir son créneau et ses billets"
-summary: Jusqu'au 10 janvier 2027, Noël à Trévarez invite les familles dans l'univers de la Petite Sirène. Horaires, tarifs, fermetures et réservation du château.
+subtitle: Billets, ateliers, horaires de projection et accès au château avec les enfants
+summary: "Noël à Trévarez 2026 jusqu'au 10 janvier 2027: prix des billets, réservation du parcours intérieur et des ateliers, horaires de projection et conseils en famille."
 slug: noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation
 status: published
 publishedAt: 2026-09-24T05:57:30+02:00
 updatedAt: 2026-11-29T01:34:26.767Z
 eventEndsAt: 2027-01-10
 category: evenements
-readingTime: 4
+readingTime: 6
 location:
   city: Saint-Goazec
   department: Finistère
@@ -102,15 +105,23 @@ sources:
     url: https://www.cdp29.fr/fr/infos-faq/
   - title: Billetterie Noël à Trévarez
     url: https://reservation.cdp29.fr/noel-a-trevarez-2026.html
-  - title: Les murmures de l'eau
+  - title: Les murmures de l'eau - parcours expérience
     url: https://www.cdp29.fr/fr/ma-visite/offer/1993/les-murmures-de-l-eau-parcours-experience-dans-le-chateau
+  - title: Réservation couplée Noël à Trévarez et parcours intérieur
+    url: https://reservation.cdp29.fr/parcours-experience-dans-le-chateau.html
+  - title: Les sirènes se tapent l'affiche - atelier famille
+    url: https://www.cdp29.fr/fr/ma-visite/offer/1987/les-sirenes-se-tapent-l-affiche
+  - title: Réservation Noël à Trévarez et atelier Les sirènes
+    url: https://reservation.cdp29.fr/entree-noel-et-atelier-les-sirenes-se-tapent-l-affiche.html
+  - title: Noël à Trévarez et Terres de Nataé - réduction croisée
+    url: https://www.cdp29.fr/fr/actualites/view/436/noel-a-trevarez-2026-et-les-terres-de-natae-s-associent-pour-illuminer-votre-hiver
 affiliate:
   enabled: true
   type: travel
   destination: Saint-Goazec
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(09)/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/index.md
   targetSha: b58c94b356642b455db55b3cd7528b704ee71e80
@@ -139,46 +150,67 @@ radar:
       - noel a trevarez
 ---
 
-## Mission retenue
+Du **21 novembre 2026 au 10 janvier 2027**, le Domaine départemental de Trévarez, à Saint-Goazec (Finistère), présente **Le rêve de la Petite Sirène**. Ondine, venue du monde sous-marin, y rencontre James de Kerjégu, bâtisseur du château. La visite passe par les anciennes écuries, les allées illuminées et une projection sur la façade. Deux activités supplémentaires, dans le château ou en atelier, se réservent séparément : bien choisir la formule évite d'acheter un billet inutile ou de manquer son créneau.
 
-Actualiser le guide **Noël à Trévarez 2026 en famille** (Domaine départemental de Trévarez, Saint-Goazec, jusqu'au 10 janvier 2027) pour choisir correctement entre trois expériences : parcours illuminé classique, parcours intérieur « Les murmures de l'eau » et atelier créatif familial « Les sirènes se tapent l'affiche ! ».
+## Parcours lumineux, château ou atelier : que choisir ?
 
-## Pourquoi cette mission
+- **La visite classique** comprend les décors des écuries, le parcours lumineux extérieur et la projection sur le château. Elle suffit si les enfants préfèrent se promener et admirer les installations.
+- **« Les murmures de l'eau »** ajoute un parcours d'énigmes **à l'intérieur du château**, d'environ **45 minutes**. Quatre créatures y laissent des indices à retrouver. Il faut réserver cette activité **en plus du billet d'entrée**, avec **2 € de supplément par personne**. Sans ce supplément réservé, l'intérieur du château n'est pas accessible.
+- **« Les sirènes se tapent l'affiche ! »** est un atelier créatif où chacun assemble formes et motifs pour inventer une créature marine. Il dure **45 minutes**, s'adresse aux familles **dès 6 ans** (particulièrement aux 6-12 ans) et coûte **2 € supplémentaires par participant**, en plus du billet d'entrée. **Un adulte doit accompagner les enfants et disposer lui aussi d'une réservation pour l'atelier.** L'activité est annoncée **les mercredis et dimanches**, à **16h30, 17h30 et 18h15**, dans la limite de **20 places par séance**. Les séances réellement ouvertes sont à vérifier sur la [réservation de l'atelier](https://reservation.cdp29.fr/entree-noel-et-atelier-les-sirenes-se-tapent-l-affiche.html).
 
-Sur le snapshot GSC consolidé au 14 décembre, 1 371 impressions sur la semaine haute contre 1 201 sur la semaine récente, signal `uncertain`. Ne pas appeler cela une perte de position : aucune cause SEO démontrée. L'article source sur `master`, déjà rafraîchi le 29 novembre, possède les tarifs et les accès mais omet une troisième formule, le couplage strict des créneaux entrée/intérieur, les 800 m de marche et des bons plans tarifaires utiles. Les deux `rapidDrop` de faible volume ont déjà été actualisés le 16 décembre ; le guide sur les transports parisiens a été rafraîchi le même jour. Le besoin de correction est indépendant du signal GSC.
+L'atelier et le parcours intérieur sont **deux activités différentes** : le billet de l'une ne donne pas accès à l'autre. Avec de jeunes enfants, un seul supplément peut suffire pour garder du temps aux lumières et à la projection.
 
-## Décision du lecteur
+## La réservation du château : deux billets, un même créneau
 
-Savoir quels billets acheter pour chaque adulte et enfant, réserver des créneaux cohérents et décider si la visite supplémentaire ou l'atelier vaut le supplément, sans manquer la projection ni subir un problème d'accès au château.
+Pour **« Les murmures de l'eau »**, la billetterie précise que **les créneaux réservés pour l'entrée à Noël à Trévarez et pour l'activité intérieure doivent être identiques**. Il ne faut donc pas choisir deux horaires différents en pensant disposer librement de toute la soirée pour entrer au château.
 
-## Faits à traiter
+Autre contrainte : **800 mètres séparent la billetterie du château**, soit **environ dix minutes à pied** sans les arrêts des enfants. Le parcours intérieur est notamment annoncé de **16h15 à 17h** et de **17h15 à 18h**. Le domaine ouvrant normalement à 16h, demandez à la billetterie comment rejoindre à temps le premier créneau avant de réserver : ne supposez pas qu'un billet à 16h15 autorise automatiquement une arrivée anticipée au domaine. Consultez la [fiche de réservation du parcours intérieur](https://reservation.cdp29.fr/parcours-experience-dans-le-chateau.html) pour les consignes et places du jour.
 
-- **Trois formules distinctes** : parcours extérieur et écuries avec le billet de base ; château avec « Les murmures de l'eau », supplément de 2 € par personne et réservation distincte ; ateliers familiaux les mercredis et dimanches, notamment « Les sirènes se tapent l'affiche ! » (dès 6 ans, recommandé 6-12 ans, 45 min, supplément annoncé de 2 € par participant, adulte accompagnateur et enfant chacun munis d'un billet). Pour cet atelier, les créneaux annoncés sont 16h30, 17h30 et 18h15, sous réserve de ceux réellement ouverts à la réservation. Distinguer clairement les options sans supposer que le billet du château inclut l'atelier.
-- **Réservation intérieure déterminante** : la billetterie dédiée précise que les créneaux des deux billets, entrée Noël et « Les murmures de l'eau », doivent être **identiques**. De la billetterie au château, 800 m à pied, environ 10 minutes : anticiper la marche, notamment pour le créneau de 16h15, sans recommander d'horaires contradictoires. Le parcours intérieur dure 45 minutes, avec créneaux de référence 16h15-17h et 17h15-18h ; contrôler les disponibilités réelles lors de l'achat. Billets d'entrée obligatoires même pour les enfants gratuits, et atelier réservé aux participants.
-- **Budget et réductions** : préserver adultes 12 €, jeunes 7-17 ans/étudiants 6 €, moins de 7 ans gratuit, tarif réduit 1 €, partenaires 10,50 €, supplément intérieur 2 € ; recalculer l'exemple deux adultes et deux enfants (36 € de base, 44 € avec intérieur pour quatre, sous réserve des conditions de billet). Présenter, sans les confondre, le bon plan « un plein tarif acheté = un tarif réduit dans un autre site des Domaines et Musées départementaux » valable jusqu'en janvier 2027, et la réduction croisée de 1,50 € avec le Festival des Animaux de Lumière des Terres de Nataé, sous conditions de billet plein tarif et de présentation du billet.
-- **Dates et horaires** : 21 novembre 2026 au 10 janvier 2027, visite 16h-21h30, projection à partir de 18h15 ; **fermeture à 20h les 24 et 31 décembre**, ouvert le 25 décembre et le 1er janvier. Les fermetures des 23/30 novembre et 1er/7/14 décembre ainsi que les Mercredis magiques terminés le 16 décembre ne doivent plus être présentés comme « à venir ». Réservation en ligne obligatoire sans vente au guichet; billets non remboursables sauf conditions précisées pour maladie justifiée, modification selon places.
-- **Anti-régression** : conserver le sens du spectacle, le conseil poussette/porte-bébé, les contraintes d'accessibilité et navette PMR, tables à langer, restauration et pique-nique, deux parkings éclairés, vigilance orange pour vents, et l'hébergement Booking existant. Ne pas supprimer d'information familiale encore valable. `eventEndsAt: 2027-01-10` est déjà correct : le préserver.
+## Combien coûte Noël à Trévarez en famille ?
 
-## Sources de départ
+Pour l'entrée classique, les [tarifs officiels](https://www.cdp29.fr/fr/agenda/view/1096/noel-a-trevarez-2026/) sont :
 
-- Événement et prix, horaires, fermetures : https://www.cdp29.fr/fr/agenda/view/1096/noel-a-trevarez-2026/
-- Formules et affluence : https://www.cdp29.fr/fr/actualites/view/429/la-billetterie-est-ouverte-calendrier-previsionnel-d-affluence-de-noel-a-trevarez
-- Entrée + intérieur, accord des créneaux et marche de 800 m : https://reservation.cdp29.fr/parcours-experience-dans-le-chateau.html
-- Parcours intérieur, horaires : https://www.cdp29.fr/fr/ma-visite/offer/1993/les-murmures-de-l-eau-parcours-experience-dans-le-chateau
-- Atelier familial : https://www.cdp29.fr/fr/ma-visite/offer/1987/les-sirenes-se-tapent-l-affiche
-- FAQ billetterie, enfants, accessibilité : https://www.cdp29.fr/fr/infos-faq/
-- Informations pratiques et bon plan intersites : https://www.cdp29.fr/fr/presentation-trevarez-infos-pratiques
-- Réduction croisée de 1,50 € : https://www.cdp29.fr/fr/actualites/view/436/noel-a-trevarez-2026-et-les-terres-de-natae-s-associent-pour-illuminer-votre-hiver
+- **Adultes dès 18 ans : 12 €**.
+- **Jeunes de 7 à 17 ans et étudiants : 6 €**.
+- **Enfants de moins de 7 ans : gratuit**, mais réservation nécessaire.
+- **Tarif partenaires : 10,50 €** ; **tarif réduit : 1 €**, notamment selon les justificatifs pour les demandeurs d'emploi, bénéficiaires des minima sociaux, abonnés et personnes en situation de handicap, avec accompagnant selon les conditions de l'organisateur.
+- **Activité intérieure ou atelier : + 2 € par participant concerné**, en plus de l'entrée.
 
-## Affiliation
+Par exemple, **deux adultes et deux enfants de 8 et 10 ans** paient **36 €** pour le parcours classique ou **44 €** si les quatre participent au parcours intérieur. Avec un enfant de moins de 7 ans, l'entrée de l'enfant reste gratuite, mais le supplément d'une activité réservée peut rester dû.
 
-Pas d'offre de réservation exacte de cet événement identifiée chez les partenaires billetterie examinés : le lien de billetterie officiel est nécessaire pour l'action principale, sans créer de fausse alternative affiliée. Pour un séjour familial, conserver le lien Booking de Châteauneuf-du-Faou ; l'établissement Le Roc'h Mousse a été retrouvé par sa fiche exacte Booking et recoupé avec https://www.gites-de-france.com/fr/bretagne/finistere/le-roch-mousse-29g39750 et https://www.gites.fr/gites_le-roc-h-mousse-gite-de-charme-en-centre-finistere_plonevez-du-faou_h8193635.htm. Proposer une seule adresse utile si la pertinence géographique et la disponibilité sont confirmées, sans renvoyer les lecteurs vers la réservation concurrente.
+Deux réductions méritent un contrôle si vous visitez d'autres sites :
+- Dans les **Domaines et Musées départementaux du Finistère**, l'achat d'un billet plein tarif ouvre un **tarif réduit dans un autre site** de ce réseau, selon les conditions annoncées **jusqu'en janvier 2027**. Consultez les [bons plans de Trévarez](https://www.cdp29.fr/fr/presentation-trevarez-infos-pratiques).
+- Si vous possédez un **billet plein tarif du Festival des Animaux de Lumière des Terres de Nataé**, une **réduction de 1,50 €** est annoncée sur le billet pour Noël à Trévarez, sur présentation du justificatif. Inversement, un billet de Trévarez ouvre **1,50 € de réduction en caisse** sur un billet plein tarif de ce festival, prévu jusqu'au **3 janvier 2027**. Les [conditions du partenariat](https://www.cdp29.fr/fr/actualites/view/436/noel-a-trevarez-2026-et-les-terres-de-natae-s-associent-pour-illuminer-votre-hiver) précisent cette distinction : ne supposez pas que les avantages sont cumulables.
 
-## Continuations internes
+## Quand venir pour voir la projection ?
 
-- Préserver l'URL de l'article et `eventEndsAt`; ne pas créer un second guide Trévarez. Les deux offres principales restent dans cet article.
-- Vérifier le temps réel de visite et les correspondances entre créneaux avant de conseiller un enchaînement atelier/projection ; ne pas supposer que l'atelier est inclus dans la visite intérieure.
-- Ne pas diluer l'article par un guide régional des fêtes ; le parcours famille et ses réservations sont le sujet.
+Le domaine ouvre normalement **de 16h à 21h30**. Les illuminations commencent vers **16h30** et la projection sur le château se déroule **à partir de 18h15**, avec des passages jusqu'à **20h15** en horaire normal. Pour un enfant qui se couche tôt, un créneau d'arrivée permettant de voir les décors avant 18h15 sera plus pratique qu'une arrivée tardive.
+
+**Les 24 et 31 décembre 2026, le domaine ferme à 20h**, plus tôt qu'habituellement. Il est **ouvert les 25 décembre et 1er janvier**. Les fermetures particulières de novembre et du début décembre ainsi que les « Mercredis magiques » terminés le 16 décembre ne sont plus des rendez-vous à venir. En cas de **vigilance orange pour vent violent dans le Finistère**, le domaine et son parc ferment pour raisons de sécurité. Consultez les [informations pratiques](https://www.cdp29.fr/fr/presentation-trevarez-infos-pratiques) avant de partir, notamment en cas de mauvais temps.
+
+## Réserver sans se tromper
+
+Pour les visiteurs individuels, **la réservation en ligne est obligatoire**, même pour les enfants bénéficiant de la gratuité, les invitations ou les abonnements. **Aucun billet n'est vendu sur place.** Sélectionnez le jour, l'heure d'arrivée au domaine et le nombre exact de visiteurs sur la [billetterie officielle](https://reservation.cdp29.fr/noel-a-trevarez-2026.html). L'heure portée sur le billet correspond à **l'arrivée à la billetterie du domaine**; en cas de retard, l'accès n'est pas garanti. Il n'y a pas de coupe-file.
+
+Le règlement en ligne se fait par **carte bancaire ou ANCV Connect**. Pour un autre moyen de paiement, contactez la billetterie au **02 98 95 03 01**. Téléchargez les billets reçus par e-mail avant votre départ, au format papier ou numérique.
+
+En principe, les billets **ne sont pas remboursables**. Un changement de créneau est possible **dans la limite des places disponibles** sur demande au service billetterie. En cas d'empêchement médical justifié, l'organisateur prévoit d'abord un report, puis un remboursement si le report est impossible : consultez sa [FAQ](https://www.cdp29.fr/fr/infos-faq/).
+
+## Poussette, accessibilité et repas
+
+La plupart des allées du parc sont accessibles en poussette, mais **le chemin des Camélias** peut être difficile selon l'état du sol ou la météo. Dans les écuries, les poussettes sont déconseillées ; en période de forte affluence, il peut être demandé de les laisser à l'entrée. Un **porte-bébé** est utile avec un tout-petit. Prévoyez des chaussures adaptées aux chemins humides et des vêtements chauds.
+
+Le domaine annonce **tables à langer, toilettes pour enfants et sanitaires adaptés**. La billetterie, les écuries, le rez-de-chaussée du château, le café et la boutique sont accessibles. Une **navette gratuite**, adaptée à un fauteuil roulant, transporte les personnes à mobilité réduite des écuries vers le château dans la limite des places disponibles. Le parcours intérieur pouvant comporter des espaces à l'étage, renseignez-vous sur les parties accessibles avant d'acheter le supplément.
+
+Pour manger, vous trouverez **des stands salés**, un espace de pâtisseries et **le café de Trévarez**. Les pique-niques sont autorisés et des tables sont installées dans le parc et sous le préau.
+
+## Stationnement et nuit près du domaine
+
+**Deux grands parkings éclairés** sont prévus avec emplacements PMR et dépose-minute près de la billetterie. La circulation peut être aménagée les week-ends et pendant les vacances scolaires.
+
+Si vous voulez éviter une longue route après les illuminations, **Châteauneuf-du-Faou**, à environ **5 km du domaine**, est une base pratique : vous pouvez [comparer les hébergements sur Booking.com](https://www.booking.com/city/fr/chateauneuf-du-faou.fr.html) selon la composition de la famille et les dates souhaitées.
+
+Pour une adresse précise avec cuisine, le [gîte Le Roc'h Mousse, à Plonévez-du-Faou](https://www.booking.com/hotel/fr/le-roc-h-mousse-gite-de-charme-en-centre-finistere.fr.html), est annoncé pour **quatre personnes**, avec **deux chambres** (un lit double et deux lits simples), **une cuisine équipée**, **un parking privé gratuit** et des **équipements bébé** signalés sur une fiche d'hébergement. Cette fiche mentionne aussi **une caution de 200 €** ; confirmez les conditions et le montant applicables à votre réservation. Le gîte n'est pas dans le domaine : prévoyez un déplacement en voiture entre l'hébergement et Trévarez. **Prix, disponibilité, frais et conditions d'annulation varient selon les dates et l'offre réservée** ; ils ne sont pas confirmés ici.
 
 ## Article source exact à préserver et améliorer
 
