@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,96 +14,150 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Aisne
 - Région: Hauts-de-France
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail:** « Cuisiner local dans l'Aisne: où trouver les produits et quoi préparer en famille ? »
-
-**Angle:** faire le lien entre un achat chez un producteur axonais et des repas simples pour la semaine, avec des exemples concrets d'adresses, de produits de saison et de recettes faciles à adapter aux enfants. Éviter un simple inventaire de fermes ou de spécialités.
-
-L'Aisne possède des producteurs en vente directe, des marchés et des spécialités bien identifiées, dont les haricots de Soissons et les produits de Thiérache. Le Département propose un outil de recherche des producteurs et des recettes locales. Le sujet porte sur les courses et la cuisine du quotidien, non sur un circuit touristique.
-
-## Besoin du lecteur
-
-Savoir comment repérer un producteur fiable à proximité, distinguer la vente directe à la ferme, l'AMAP et le marché, vérifier les jours d'ouverture ou le mode de commande et choisir des produits réellement de saison. Repartir avec des idées de repas familiaux accessibles utilisant ces produits, sans supposer que manger local revient toujours moins cher ou que chaque spécialité se trouve toute l'année.
-
-## Valeur éditoriale
-
-- **Parcours concret:** partir de la carte « Consommer local » du Département, utilisable pour chercher par produits et lieux de distribution, puis vérifier les informations directement auprès du producteur avant le déplacement. Le site cartographique est dynamique et ses fiches n'ont pas toutes pu être examinées lors de la recherche: compléter avec l'annuaire professionnel Où Acheter Local, dont les fiches sont datées.
-- **Deux exemples réels, sans transformer l'article en catalogue:** la Ferme de La Genevroye à Rocourt-Saint-Martin annonce une vente directe le vendredi et le samedi et un marché bio à la ferme le deuxième samedi du mois; confirmer les dates avant publication. L'EARL des Bonnevals à Craonne propose des légumes de saison en vente directe, via AMAP ou sur les marchés; sa fiche professionnelle mise à jour le 15 juin 2026 mentionne une vente à la ferme le mercredi de 17 h à 19 h. Ne pas garantir ces horaires pendant les fêtes et les congés.
-- **Cuisiner les produits plutôt que collectionner les adresses:** associer un panier de légumes de saison à des préparations faciles et évolutives (soupe, tarte salée, gratin, légumes rôtis), puis introduire des spécialités axonaises pertinentes, comme la flamiche aux poireaux et les haricots de Soissons. Pour ces derniers, distinguer la préparation longue des haricots secs, avec trempage, des recettes rapides de semaine. Les recettes officielles du Département servent de référence, pas de texte à recopier.
-- **Utilité familiale:** prévoir une commande compatible avec les horaires de l'école et du travail, regarder les quantités, conservation et éventuels paniers imposés, cuisiner deux usages à partir d'un même ingrédient, faire participer les enfants aux gestes adaptés à leur âge. Éviter les promesses non établies de prix, de disponibilité ou de label bio.
-- **Alternatives étudiées:** un article consacré uniquement aux spécialités et recettes de l'Aisne répéterait trop directement les pages « Terre gourmande » du Département. Les ateliers parent-enfant et stages culinaires repérés avaient lieu en septembre-octobre 2026, sans session future confirmée et suffisamment éloignée; sujet ponctuel écarté. La sélection n'est pas un doublon des six publications récentes du runtime (tourisme, garde, rénovation, sortie champignons).
-- **Différence par rapport aux résultats existants:** les sources listent séparément des points de vente et des recettes; Fam Space peut fournir le chemin court « trouver, acheter, cuisiner et conserver » sans refaire l'annuaire entier.
-
-## Affiliation
-
-**Aucune offre partenaire pertinente et vérifiable pour cet angle.** Recherche ciblée effectuée sur les catalogues indexés GetYourGuide, Tiqets, Klook, KKday et les autres prestataires de visites/ateliers cités dans le runtime: pas de cours de cuisine familial ou visite culinaire réservable dans l'Aisne correspondant à cet article. Une expérience de cuisine trouvée sur KKday à Reims (Marne), https://www.kkday.com/en/product/881359, est hors département et ne répond pas au besoin: **ne pas l'intégrer**.
-
-L'action principale consiste à acheter des produits alimentaires du quotidien auprès des producteurs: aucun des partenaires de billetterie, hébergement, location, transfert, vol ou consigne ne vend une prestation pertinente pour cet achat. Aucun hébergement n'est justifié pour cet article pratique sans déplacement touristique. Ne pas fabriquer de lien affilié; utiliser les adresses institutionnelles et les pages des producteurs pour guider le lecteur.
-
-## Sources de départ
-
-- Géodomia, présentation officielle du répertoire « Consommer local » de l'Aisne: https://geodomia.aisne.com/nos-services/consommer-local
-- Répertoire géographique du Département, à utiliser en complément des fiches des producteurs: https://consommer-local.aisne.com/
-- Conseil départemental de l'Aisne, recettes et produits du terroir: https://www.aisne.com/territoire/terre-gourmande
-- Conseil départemental de l'Aisne, six recettes du chef Damien à base de produits axonais: https://www.aisne.com/territoire/retrouvez-vous-dans-laisne/recettes
-- Chambre d'agriculture / Où Acheter Local, fiche de l'EARL des Bonnevals à Craonne (actualisée le 15/06/2026): https://ouacheterlocal.fr/nos-points-de-vente/earl-des-bonnevals/
-- Producteur, Ferme de La Genevroye à Rocourt-Saint-Martin (vente directe et marché à la ferme): https://lagenevroye.com/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "cuisine"
+title: "Cuisiner local dans l'Aisne: des producteurs aux repas de famille"
+subtitle: "Les bonnes adresses et des idées de menus au fil des saisons"
+summary: "Où acheter des produits locaux dans l'Aisne et comment préparer des repas familiaux avec les légumes de saison et les spécialités du terroir."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "producteurs locaux Aisne"
+  - "cuisine familiale Aisne"
+  - "haricots de Soissons"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Aisne"
+  region: "Hauts-de-France"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Géodomia - Consommer local"
+    url: "https://geodomia.aisne.com/nos-services/consommer-local"
+  - title: "Ferme de La Genevroye"
+    url: "https://lagenevroye.com/"
+  - title: "Ferme des Bonnevals - Point de vente"
+    url: "https://ouacheterlocal.fr/nos-points-de-vente/earl-des-bonnevals/"
+  - title: "Ferme des Bonnevals - Productions"
+    url: "https://ouacheterlocal.fr/les-producteurs/earl-des-bonnevals/"
+  - title: "Conseil départemental de l'Aisne - Terre gourmande"
+    url: "https://www.aisne.com/territoire/terre-gourmande"
+  - title: "Conseil départemental de l'Aisne - Flamiche picarde"
+    url: "https://www.aisne.com/territoire/terre-gourmande/flamiche-picarde-aux-poireaux"
+  - title: "Conseil départemental de l'Aisne - Crème aux haricots de Soissons"
+    url: "https://www.aisne.com/territoire/terre-gourmande/creme-aux-haricots-soissons"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Des poireaux pour une flamiche, des œufs pour une omelette ou des haricots de Soissons pour une soupe consistante: dans l'Aisne, les produits du terroir trouvent facilement leur place dans les repas du quotidien. Entre les fermes du sud du département, les cultures du Laonnois et les spécialités de Thiérache, plusieurs solutions permettent de remplir son panier sans multiplier les déplacements.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Trouver des producteurs près de chez soi
+
+Géodomia, le centre de ressources environnementales de l'Aisne, présente la [carte départementale des producteurs et points de vente](https://geodomia.aisne.com/nos-services/consommer-local). Elle permet de rechercher un aliment ou un lieu de distribution et de retrouver les coordonnées des vendeurs.
+
+Trois formules correspondent à des rythmes familiaux différents:
+
+- **La vente à la ferme:** pratique si vous passez régulièrement à proximité. Vérifiez les créneaux et si une commande préalable est nécessaire.
+- **Le marché:** intéressant pour réunir plusieurs achats au même endroit. Demandez l'origine des produits, car tous les commerçants ne sont pas producteurs.
+- **L'AMAP (association pour le maintien d'une agriculture paysanne):** adaptée aux familles qui cuisinent régulièrement et acceptent un panier dont la composition évolue. Renseignez-vous sur l'engagement demandé et les modalités de récupération.
+
+Avant de vous engager pour plusieurs semaines, regardez la taille des paniers et la place dont vous disposez pour conserver les légumes. Comparez aussi les prix au kilo: acheter directement ne garantit pas systématiquement une économie.
+
+## Deux adresses pour commencer
+
+**À Rocourt-Saint-Martin**, au nord de Château-Thierry, la [ferme de La Genevroye](https://lagenevroye.com/) propose notamment des œufs et un magasin de produits locaux. Le magasin annonce une ouverture le vendredi et le samedi, ainsi qu'un marché de producteurs biologiques le deuxième samedi du mois, de 10 h à 14 h.
+
+**À Craonne**, près du Chemin des Dames, la [ferme des Bonnevals](https://ouacheterlocal.fr/nos-points-de-vente/earl-des-bonnevals/) vend ses légumes directement au 3 route de Craonnelle. Sa fiche, actualisée en juin 2026, indique un créneau le mercredi de 17 h à 19 h. Elle distribue également ses produits par des AMAP et des marchés.
+
+Ces horaires sont ceux annoncés au 17 décembre 2026. Contactez les producteurs avant un déplacement pendant les fêtes ou les vacances scolaires.
+
+## Composer son panier selon la saison
+
+La [présentation des cultures de la ferme des Bonnevals](https://ouacheterlocal.fr/les-producteurs/earl-des-bonnevals/) illustre le rythme des récoltes dans le département. Les asperges arrivent au printemps, puis les fraises; les tomates, aubergines et poivrons prennent le relais en été. À l'automne et en hiver, privilégiez notamment les courges, carottes, choux et poireaux selon les disponibilités.
+
+Pour varier les repas sans acheter trop d'ingrédients, choisissez quelques légumes qui se prêtent à plusieurs préparations. En hiver, une courge peut servir à une soupe et à un plat rôti. Les poireaux peuvent garnir une tarte ou accompagner des pommes de terre. En été, une poêlée de légumes peut devenir une garniture de pâtes ou de quiche.
+
+## Trois idées de repas aux saveurs de l'Aisne
+
+### Une flamiche aux poireaux
+
+Cette tarte salée picarde est particulièrement adaptée aux légumes d'hiver. Faites fondre les poireaux émincés à la poêle, puis répartissez-les sur une pâte avec un mélange d'œufs, de lait et de crème. La [recette du Département](https://www.aisne.com/territoire/terre-gourmande/flamiche-picarde-aux-poireaux) donne les proportions et la cuisson. Les enfants peuvent mélanger la garniture froide ou piquer la pâte avant que l'adulte enfourne.
+
+### Une soupe de haricots de Soissons
+
+Ces gros haricots blancs se prêtent aux plats mijotés et aux soupes épaisses. La [crème soissonnaise](https://www.aisne.com/territoire/terre-gourmande/creme-aux-haricots-soissons) associe les légumineuses à des légumes et des aromates, puis les mixe pour obtenir un velouté.
+
+Si vous achetez les haricots secs, prévoyez le trempage dès la veille et une cuisson complète conformément aux indications du paquet. Pour un soir de semaine plus chargé, utilisez des haricots déjà cuits si vous en trouvez, plutôt que de raccourcir la cuisson des haricots secs.
+
+### Un gratin de légumes au maroilles
+
+Le maroilles, fromage de caractère associé notamment à la Thiérache, peut relever un gratin de pommes de terre et de poireaux. Faites cuire les légumes jusqu'à ce qu'ils soient tendres, disposez-les dans un plat et ajoutez un peu de fromage avant de faire gratiner. Pour les enfants peu habitués à sa saveur, commencez par une petite quantité sur une partie du plat.
+
+Le dossier [Terre gourmande du Département](https://www.aisne.com/territoire/terre-gourmande) propose d'autres idées, notamment des recettes associant endives et maroilles ou pommes et poires.
+
+## Faire durer les courses sans gaspiller
+
+Au retour du marché, utilisez d'abord les légumes les plus fragiles et gardez les courges entières ou les pommes de terre pour les repas suivants, en respectant leurs conditions de conservation. Pour les pommes de terre, privilégiez un endroit frais, sec et à l'abri de la lumière.
+
+Si vous préparez davantage de soupe ou de légumes cuits que nécessaire, répartissez rapidement les portions dans de petits contenants et réfrigérez-les ou congelez-les sans les laisser longtemps à température ambiante. Vous aurez ainsi une base prête pour un prochain repas, même lorsque le créneau de vente à la ferme ne coïncide pas avec votre emploi du temps.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -132,4 +186,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
