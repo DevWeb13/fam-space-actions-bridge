@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,89 +14,147 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Côtes-d'Armor
 - Région: Bretagne
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-« Transport scolaire dans les Côtes-d'Armor: à qui s'adresser et comment inscrire son enfant en cours d'année ? » Guide pratique des réseaux régionaux et intercommunaux, utile avant janvier 2027 pour les déménagements et changements d'établissement. Dinan a repris la compétence scolaire à la rentrée 2026.
-
-## Besoin du lecteur
-
-Identifier le bon réseau selon domicile et établissement, trouver circuit et arrêt, préparer les justificatifs, comprendre les tarifs familiaux, inscriptions tardives et carte de transport.
-
-## Valeur éditoriale
-
-Construire un parcours de décision à partir de la sectorisation BreizhGo, puis distinguer Dinamo, TILT, TUB et Guingamp-Paimpol. Le réseau exploitant le car n'est pas nécessairement celui auprès duquel s'inscrire, notamment à Guingamp-Paimpol. BreizhGo affiche les inscriptions 2026-2027 ouvertes et un tarif annuel de 140 € pour chacun des deux premiers enfants transportés, 55 € pour le troisième et gratuité dès le quatrième. Lannion-Trégor applique un barème selon le quotient familial, avec une colonne spécifique au 1er janvier 2027 (16 à 101,30 € selon la tranche); Guingamp-Paimpol affiche 87 € pour une inscription en janvier. Vérifier conditions, majorations et garde alternée. Expliquer recherche d'arrêt, duplicata et différence entre Scolaire+ et droits inclus dans un abonnement local. Ne pas promettre de place ni inventer les dates 2027-2028. Pour le primaire, consulter la mairie selon le territoire. Autres pistes examinées: France services (annuaire préfectoral déjà détaillé); ressourceries (risque de recoupement partiel avec les ludothèques et vérifications supplémentaires nécessaires). Aucun doublon avec les douze articles récents.
-
-## Affiliation
-
-Aucune offre pertinente identifiée. L'inscription relève d'un service public scolaire. Recherches ciblées sur BikesBooking, Kayak, Localrent, GetYourGuide et Tiqets sans offre correspondant à cet abonnement. Les locations touristiques ne répondent pas au besoin quotidien; hébergement, vols, transferts, consigne et pass touristiques sont hors sujet. Conserver les liens institutionnels.
-
-## Sources de départ
-
-- https://www.breizhgo.bzh/transport-scolaire/cotes-d-armor
-- https://www.breizhgo.bzh/transport-scolaire/sectorisation
-- https://www.breizhgo.bzh/faq/question/mon-enfant-peut-il-beneficier-du-transport-scolaire-breizhgo
-- https://www.dinan-agglomeration.fr/au-quotidien/transports-et-mobilites/le-reseau-dinamo/dinamo-scolaire/
-- https://www.lannion-tregor.com/vos-services/transports/transport-scolaire/
-- https://www.guingamp-paimpol-agglo.bzh/mobilites/transport-scolaire/
-- https://www.guingamp-paimpol.mobi/se-deplacer/scolaire
-- https://www.saintbrieuc-armor-agglo.bzh/vivre-et-habiter/mes-deplacements/je-prends-les-transports-en-commun/le-reseau-tub
-
-Sources consultées le 17 décembre 2026.
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "vie-pratique"
+title: "Transport scolaire dans les Côtes-d'Armor: inscriptions, réseaux et tarifs"
+subtitle: "Les démarches à effectuer même après la rentrée"
+summary: "BreizhGo, Dinamo, TILT ou Scolibus: trouvez le réseau scolaire de votre enfant, les tarifs 2026-2027 et les démarches pour une inscription en cours d'année."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "transport scolaire Côtes-d'Armor"
+  - "inscription car scolaire 2026-2027"
+  - "BreizhGo transport scolaire"
+  - "tarifs transport scolaire"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Côtes-d'Armor"
+  region: "Bretagne"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "BreizhGo - Côtes-d'Armor"
+    url: "https://www.breizhgo.bzh/transport-scolaire/cotes-d-armor"
+  - title: "Sectorisation régionale"
+    url: "https://www.breizhgo.bzh/transport-scolaire/sectorisation"
+  - title: "Majoration régionale"
+    url: "https://www.breizhgo.bzh/information-sur-la-majoration-pour-inscription-tardive-au-transport-scolaire"
+  - title: "DINAMO scolaire"
+    url: "https://www.dinan-agglomeration.fr/au-quotidien/transports-et-mobilites/le-reseau-dinamo/dinamo-scolaire/"
+  - title: "Lannion-Trégor - transport scolaire"
+    url: "https://www.lannion-tregor.com/vos-services/transports/transport-scolaire/"
+  - title: "Guingamp-Paimpol Mobilité"
+    url: "https://www.guingamp-paimpol.mobi/se-deplacer/scolaire"
+  - title: "Lamballe Terre & Mer - rentrée 2026"
+    url: "https://www.lamballe-terre-mer.bzh/actualites/transport-scolaire-rentree-2026-2027/"
+  - title: "Lamballe Terre & Mer - inscriptions"
+    url: "https://www.lamballe-terre-mer.bzh/actualites/transport-scolaire-2026-2027-il-est-temps-de-vous-inscrire/"
+  - title: "Contacts TUB"
+    url: "https://tub.bzh/contacts/nous-contacter"
+  - title: "BreizhGo - contacts"
+    url: "https://www.breizhgo.bzh/reseau-breizhgo/nous-contacter"
+  - title: "BreizhGo - offre Scolaire+"
+    url: "https://www.breizhgo.bzh/transport-scolaire"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Un déménagement pendant les vacances de Noël ou un changement de collège peut obliger à revoir les trajets scolaires de toute la famille. Dans les Côtes-d'Armor, la Région Bretagne et plusieurs agglomérations organisent ces déplacements. Le réseau auquel inscrire son enfant dépend donc du domicile et de l'établissement fréquenté, pas simplement du nom inscrit sur le car.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Les informations et tarifs ci-dessous concernent l'année scolaire 2026-2027 et ont été vérifiés le 17 décembre 2026.
+
+## Trouver le bon service de transport
+
+Pour un collégien ou un lycéen, commencez par [l'outil de sectorisation de BreizhGo](https://www.breizhgo.bzh/transport-scolaire/sectorisation). Sélectionnez votre commune de résidence et l'année scolaire. Si le résultat désigne une commune de scolarisation, le service relève de la Région. S'il désigne une collectivité organisatrice, adressez-vous à celle-ci. Lorsque plusieurs établissements apparaissent, comparez les circuits disponibles avant de déposer le dossier.
+
+Un établissement hors secteur peut être desservi, mais l'accès dépend notamment de la dérogation et des places restantes. Pour un enfant en primaire, renseignez-vous aussi auprès de la mairie: les modalités peuvent être différentes de celles des collèges et lycées.
+
+## Quel réseau contacter et quel budget prévoir ?
+
+**BreizhGo.** Les [inscriptions départementales](https://www.breizhgo.bzh/transport-scolaire/cotes-d-armor) restent ouvertes pour 2026-2027. Le barème annuel est de 140 € pour chacun des deux premiers enfants transportés, 55 € pour le troisième, puis gratuit à partir du quatrième. Pour les internes, le tarif est de 100 € en car ou bateau et de 140 € en train. Point important pour les familles arrivant en cours d'année: la Région a annoncé [la suppression exceptionnelle de la majoration de retard](https://www.breizhgo.bzh/information-sur-la-majoration-pour-inscription-tardive-au-transport-scolaire) pour cette année scolaire. Demandez le montant applicable à votre date de début de transport avant de payer.
+
+**Dinan.** Depuis septembre 2026, Dinan Agglomération organise la majorité des circuits scolaires de son territoire. Sur [DINAMO scolaire](https://www.dinan-agglomeration.fr/au-quotidien/transports-et-mobilites/le-reseau-dinamo/dinamo-scolaire/), recherchez d'abord le trajet correspondant à votre enfant. Le barème annuel reprend les montants de 140 €, 55 € et la gratuité à partir du quatrième enfant, mais une majoration de 40 € est annoncée pour les dossiers tardifs après le 31 juillet. La collectivité prévoit aussi un supplément de 140 € pour les élèves résidant hors de son territoire. En cas de déménagement, faites préciser le montant réellement dû au 02 30 100 300.
+
+**Lannion et le Trégor.** Le [service scolaire de Lannion-Trégor Communauté](https://www.lannion-tregor.com/vos-services/transports/transport-scolaire/) applique une tarification liée aux ressources. Pour une inscription à compter du 1er janvier 2027, le montant va de 16 € pour un quotient familial inférieur ou égal à 561 € à 101,30 € au-delà de 2 703 €. Les tranches intermédiaires figurent sur le site. Sans attestation de quotient familial, la tranche la plus élevée s'applique. Une réduction existe dans certaines situations de garde alternée, ainsi que la gratuité dès le quatrième enfant inscrit. Le paiement peut être fractionné.
+
+**Guingamp et Paimpol.** Pour un trajet scolaire du secondaire dont le point de montée et l'établissement se trouvent dans l'agglomération, utilisez [le portail Guingamp-Paimpol Mobilité](https://www.guingamp-paimpol.mobi/se-deplacer/scolaire). Si l'un des deux est hors territoire, adressez-vous à BreizhGo. Le réseau local annonce 130 € pour l'année, 87 € pour une inscription en janvier et 43 € en avril. Il prévoit également une majoration de retard de 40 €: faites confirmer son application à votre situation. En garde alternée, si l'un des circuits dépend de BreizhGo, une inscription auprès de la Région est aussi nécessaire.
+
+**Lamballe Terre & Mer.** Si l'enfant réside et étudie dans l'agglomération, [la collectivité oriente vers Scolibus, via Distribus](https://www.lamballe-terre-mer.bzh/actualites/transport-scolaire-2026-2027-il-est-temps-de-vous-inscrire/). Si l'un des deux lieux est extérieur au territoire, la demande relève de BreizhGo. Le [bilan de rentrée de septembre 2026](https://www.lamballe-terre-mer.bzh/actualites/transport-scolaire-rentree-2026-2027/) indique un abonnement annuel de 130 € et une majoration de 40 € pour les inscriptions tardives encore possibles.
+
+**Saint-Brieuc et les autres communes.** Pour les trajets relevant de Saint-Brieuc Armor Agglomération, [AlloTUB](https://tub.bzh/contacts/nous-contacter) peut identifier la ligne et l'abonnement adaptés au 02 96 01 08 08. Pour les autres territoires, notamment autour de Carhaix, suivez le résultat de la sectorisation plutôt que de présumer que tous les trajets relèvent de BreizhGo.
+
+## Préparer une inscription en cours d'année
+
+Avant de remplir le formulaire, vérifiez l'arrêt de montée, les horaires du matin et du retour, y compris le mercredi, et la date à laquelle le service pourra accueillir votre enfant. L'inscription dans un établissement scolaire ne suffit pas à obtenir un abonnement de transport.
+
+Préparez les renseignements sur le domicile et l'établissement, un justificatif de domicile, une photo récente et la carte KorriGo si votre enfant en possède une. Selon le réseau et votre situation, une attestation de quotient familial, des documents relatifs à la garde alternée ou des justificatifs de scolarité peuvent être nécessaires. Ne commandez pas automatiquement une nouvelle carte: l'abonnement peut parfois être chargé sur celle déjà détenue.
+
+Attendez la confirmation du circuit et de la prise en charge avant d'envoyer votre enfant à l'arrêt. En cas de perte de carte, demandez au réseau les modalités de remplacement et le titre provisoire éventuellement utilisable. Si aucun arrêt existant ne convient sur le réseau régional, la page départementale BreizhGo permet de rechercher les arrêts; une demande de création se dépose auprès de la mairie concernée et ne garantit pas une mise en service immédiate.
+
+Pour un dossier régional déjà envoyé, [le service de renseignements BreizhGo](https://www.breizhgo.bzh/reseau-breizhgo/nous-contacter) est joignable au 02 99 300 300. La Région signale des délais de traitement allongés et demande de ne pas déposer plusieurs formulaires pour la même demande.
+
+## Des déplacements aussi en dehors de l'école ?
+
+Si votre adolescent utilise régulièrement les cars ou les trains pour ses loisirs, regardez ce que couvre déjà son abonnement avant d'acheter un titre supplémentaire. Les abonnés scolaires BreizhGo peuvent notamment examiner [l'offre Scolaire+](https://www.breizhgo.bzh/transport-scolaire), annoncée à 80 € pour des déplacements sur le réseau régional de cars et TER. Les abonnements des réseaux locaux ont leurs propres conditions: une carte scolaire n'ouvre pas automatiquement les mêmes droits partout.
+
+Les dates et tarifs de la rentrée 2027-2028 devront être vérifiés lors de leur publication par chaque organisateur.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -125,4 +183,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
