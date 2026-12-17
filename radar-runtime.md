@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille"
+title: "Lumières d’Afrique 2026-2027 à Sigean: tarifs, Pack Famille et horaires"
 subtitle: Une promenade nocturne à découvrir seule ou après la visite du parc animalier
-summary: Jusqu’au 17 janvier 2027, les lanternes illuminent la Réserve Africaine de Sigean les week-ends et pendant les vacances scolaires. Tarifs, horaires et conseils pour préparer la sortie.
+summary: "Lanternes seules ou safari et illuminations jusqu’au 17 janvier 2027: comparez les billets, le Pack Famille, les horaires et les conditions de visite."
 slug: lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille
 status: published
 publishedAt: 2026-11-20T17:26:32+01:00
@@ -106,13 +109,19 @@ sources:
     url: https://www.reserveafricainesigean.fr/infos-pratiques/horaires/
   - title: Restauration et pique-nique
     url: https://www.reserveafricainesigean.fr/infos-pratiques/restauration-pique-nique/
+  - title: "Réserve Africaine de Sigean: annonce de la troisième édition"
+    url: https://www.reserveafricainesigean.fr/la-magie-des-lumieres-d-afrique-s-apprete-a-reilluminer-la-reserve-de-sigean/
+  - title: "La Barbacane: présentation et équipements du gîte"
+    url: https://labarbacanesigean.lodgify.com/fr/vue-densemble
+  - title: "La Barbacane: informations pratiques"
+    url: https://labarbacanesigean.lodgify.com/
 affiliate:
   enabled: true
   type: travel
   destination: Sigean
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/index.md
   targetSha: bc7920b2b70cada71317b9d57ebd8ee5e03af948
@@ -139,42 +148,64 @@ radar:
       - festival de lanternes Aude
 ---
 
-## Mission retenue
+À Sigean, dans l’Aude, les paysages africains se découvrent aussi à la lumière des lanternes. À la nuit tombée, la Réserve Africaine accueille une promenade musicale parmi des animaux et des végétaux lumineux. Le festival [Lumières d’Afrique](https://www.reserveafricainesigean.fr/visitez-la-reserve/lumieres-d-afrique/) se tient du 25 octobre 2026 au **17 janvier 2027, les week-ends et chaque jour des vacances scolaires**.
 
-Améliorer l'article existant « Lumières d’Afrique 2026-2027 à Sigean : les lanternes en famille » (Réserve Africaine de Sigean, Aude, 25 octobre 2026 au 17 janvier 2027), sans créer de doublon avec le guide général du safari.
+Sur plus d’un kilomètre, douze scènes animalières évoquent la savane, les forêts équatoriales, les déserts et les côtes océaniques. Avec les enfants, les changements de décor donnent un fil conducteur à la balade: repérer les animaux, comparer les paysages et prendre le temps de regarder les installations.
 
-## Pourquoi cette mission
+## Quel billet choisir pour les lanternes?
 
-Les quatre articles à `rapidDrop` du snapshot ont déjà été traités. Parmi les autres candidats, cette page a enregistré 317 puis 148 impressions sur les fenêtres comparées, signal `needs_query_check` : **la cause de cette baisse et tout recul de position restent indéterminés**. Une lacune indépendante et vérifiée justifie pourtant le refresh : le Pack Famille applicable à la journée avec lanternes n'est pas expliqué, empêchant de comparer correctement les budgets.
+**Les animaux vivants ne sont pas visibles pendant la soirée.** Pour les observer, il faut visiter la réserve en journée.
 
-## Décision du lecteur
+La [billetterie officielle](https://www.reserveafricainesigean.fr/billetterie/achat-de-billet/) propose deux formules:
 
-Savoir si acheter la soirée seule ou passer une journée au parc avant les illuminations, quel montant prévoir selon la composition familiale et quelles conditions vérifier avant de réserver.
+- **Les lanternes seules**: 17,90 € par adulte et 14,50 € par enfant de 4 à 14 ans inclus. Ce billet donne uniquement accès au festival.
+- **Le parc animalier en journée avec les lanternes**: 34 € par adulte et 24 € par enfant de 4 à 14 ans inclus. L’accès au festival est compris sans supplément les jours où il a lieu.
 
-## Faits à traiter
+Pour deux adultes et deux enfants de 4 à 14 ans, comptez **64,80 € pour la soirée seule ou 116 € pour la journée complète**. Dès trois enfants de cette tranche d’âge avec deux adultes, le Pack Famille réduit le billet journée à 31 € par adulte et 21 € par enfant. Avec trois enfants, cela donne **125 € au lieu de 140 €**, soit 15 € d’économie. La soirée seule revient à 79,30 € pour ces cinq personnes, sans Pack Famille.
 
-- **Tarifs officiels 2026-2027 :** lanternes seules 17,90 € adulte et 14,50 € enfant de 4 à 14 ans ; journée parc animalier avec lanternes 34 € adulte et 24 € enfant. **Pack Famille du billet journée : 31 € par adulte et 21 € par enfant, pour deux adultes et à partir de trois enfants de 4 à 14 ans.** Exemple avec exactement trois enfants : **125 €** contre **140 €** hors pack (gain **15 €**). Pour la soirée seule, la même famille paierait **79,30 €** à l'unité. Ne pas attribuer le Pack Famille à la soirée seule.
-- Tarif « personne en situation de handicap » de **14,50 €** sur présentation de la **carte mobilité inclusion**, annoncé pour les deux formules ; ne pas déduire d'autres droits ou aménagements non précisés. Gratuité avant quatre ans à recouper avec la FAQ officielle.
-- Le festival ouvre les **week-ends et tous les jours pendant les vacances scolaires**, jusqu'au **17 janvier 2027** ; vérifier le créneau exact et les éventuelles exceptions avant achat. Billets datés à réserver en ligne, nombre limité. Accès soirée 17 h-18 h 30, lanternes 17 h 30-20 h ; en formule journée, **toute sortie est définitive** et les animaux ne sont pas visibles pendant la soirée.
-- Préserver toutes les informations encore utiles : promenade de plus d'un kilomètre, poussettes, interdiction vélo/trottinette/draisienne, durée des deux circuits du safari, horaires d'hiver, restauration (plats chauds jusqu'à 17 h), repas/piquenique, photo, crédit et `eventEndsAt` au 17 janvier 2027.
-- Prendre garde au chevauchement avec l'article « Réserve Africaine de Sigean : combien de temps prévoir entre safari et visite à pied ? » ; le conserver comme continuation plutôt que redévelopper les deux circuits.
+Les deux formules proposent également un tarif de 14,50 € pour les personnes en situation de handicap sur présentation de la carte mobilité inclusion.
 
-## Sources de départ
+La réserve indique dans sa [FAQ](https://www.reserveafricainesigean.fr/infos-pratiques/faq/) que l’entrée est gratuite pour les moins de 4 ans, avec un justificatif d’âge susceptible d’être demandé.
 
-- Réserve, présentation et calendrier du festival : https://www.reserveafricainesigean.fr/visitez-la-reserve/lumieres-d-afrique/
-- Réserve, billetterie officielle avec Pack Famille et tarif handicap : https://www.reserveafricainesigean.fr/billetterie/achat-de-billet/
-- Réserve, annonce de la troisième édition et ouverture quotidienne pendant les vacances : https://www.reserveafricainesigean.fr/la-magie-des-lumieres-d-afrique-s-apprete-a-reilluminer-la-reserve-de-sigean/
-- Réserve, FAQ : https://www.reserveafricainesigean.fr/infos-pratiques/faq/
-- La Barbacane, site de l'hébergement (faits matériels, non réservation) : https://labarbacanesigean.lodgify.com/
+L’achat des entrées en ligne est obligatoire et leur nombre est limité. Sélectionnez votre date et votre créneau d’arrivée avant de vous déplacer: hors vacances scolaires, le festival n’ouvre que le week-end. Le billet peut être présenté sur téléphone, sans impression.
 
-## Affiliation
+## Venir seulement pour la soirée avec les plus jeunes
 
-La billetterie de l'événement est celle de la Réserve : aucune offre spécifique concurrente clairement identifiée dans les catalogues partenaires consultés. Conserver **La Barbacane sur Booking.com** : https://www.booking.com/hotel/fr/la-barbacane-sigean.fr.html . L'accès direct renvoie une vérification automatique, mais la recherche par nom exact, commune et `site:booking.com/hotel/` retrouve la fiche **27 rue de la Barbacane, 11130 Sigean**, appartement/gîte de **trois chambres et deux salles de bains**. Le site du gîte confirme cuisine, piscine extérieure **seulement en saison**, possibilité de stationnement gratuit devant, capacité annoncée **jusqu'à huit personnes dont six adultes maximum** et **inaccessibilité aux PMR**. Attention : la capacité visible sur certaines fiches Booking est de sept ; **vérifier le nombre exact de voyageurs et les couchages de la catégorie réservée**, sans promettre huit occupants. Prix et disponibilités par dates, caution, annulation et attribution de commission non vérifiés. Ne pas ajouter de lien de réservation directe concurrent.
+La visite nocturne seule évite d’ajouter plusieurs heures au parc animalier avant la promenade.
 
-## Continuations internes
+L’accès au festival est possible de 17h à **18h30, heure de la dernière admission**. Les lanternes s’allument à 17h30 et s’éteignent à 20h, à la fermeture. Une arrivée proche de l’allumage permet de profiter des décors sans prolonger l’attente avec les enfants.
 
-- Préserver le lien vers le guide Fam Space « Réserve Africaine de Sigean : combien de temps prévoir entre safari et visite à pied ? » pour les détails du circuit safari.
-- Aucun doublon avec les nouvelles publications/Destinations en cours décrites dans le runtime.
+Pour ceux qui marchent encore peu, les poussettes sont autorisées sur les chemins du circuit pédestre, goudronnés et en pente douce selon la FAQ. Les vélos, trottinettes et draisiennes sont interdits. Prévoyez des vêtements chauds pour cette promenade extérieure en soirée.
+
+## Associer le parc animalier et les illuminations
+
+<!-- article-image-body:01 -->
+
+![Girafes photographiées dans la Réserve africaine de Sigean en journée, hors festival des lanternes](/images/articles/2026/11/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille-body-01.webp)
+
+*Photo: [Sacamol](https://commons.wikimedia.org/wiki/File:Girafes_Sigean.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+La réserve ouvre à 10h. Pour profiter des deux visites sans trop presser les enfants, gardez du temps pour le déjeuner et les pauses: le safari en voiture dure environ une heure, puis le parcours animalier à pied demande entre deux heures trente et trois heures, selon les [repères de durée de la réserve](https://www.reserveafricainesigean.fr/infos-pratiques/faq/).
+
+Les [horaires d’hiver](https://www.reserveafricainesigean.fr/infos-pratiques/horaires/) imposent deux limites: le circuit en voiture ferme à 16h et le parc animalier à pied à 17h les jours du festival. Visez plutôt une arrivée vers 10 h pour garder suffisamment de temps pour les deux circuits et les pauses.
+
+**Toute sortie est définitive.** Pour voir les lanternes avec votre billet de journée, vous devez rester dans l’enceinte de la réserve. Une pause à l’hébergement entre les deux visites n’est donc pas possible avec le même billet.
+
+Notre guide de la [Réserve Africaine de Sigean entre safari et visite à pied](/articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/) détaille l’organisation des deux circuits.
+
+## Anticiper le repas du soir
+
+Le snack-bar Le Serengeti reste ouvert jusqu’à 19h pendant le festival, mais **les plats chauds sont annoncés seulement jusqu’à 17h** sur la [page restauration](https://www.reserveafricainesigean.fr/infos-pratiques/restauration-pique-nique/). Son ouverture en soirée ne garantit donc pas un dîner chaud après les lanternes. Un kiosque propose aussi des boissons et des gourmandises de 16 h à 19 h les jours du festival.
+
+Pour une journée complète, vous pouvez aussi apporter votre repas et utiliser les aires de pique-nique. Prévoyez le dîner avant la visite ou au retour, selon l’heure à laquelle vous souhaitez repartir.
+
+## Passer la nuit à Sigean
+
+Si vous transformez la sortie en week-end, un hébergement à Sigean permet de limiter le trajet après les illuminations. [La Barbacane sur Booking.com](https://www.booking.com/hotel/fr/la-barbacane-sigean.fr.html) propose un logement de trois chambres avec cuisine, utile pour préparer le repas du retour. Le gîte indique deux salles de bains, une chaise haute et la possibilité de stationner gratuitement devant la maison. La piscine est saisonnière et le logement n’est pas accessible en fauteuil roulant. Vérifiez la capacité et les couchages de l’offre choisie: les indications de capacité diffèrent selon les fiches. Le linge de lit et les serviettes peuvent être facturés en supplément.
+
+Renseignez vos dates et l’âge des enfants pour vérifier les disponibilités, le prix total et les conditions d’annulation. Convenez de l’heure d’arrivée avec l’hébergement avant de partir à la réserve.
 
 ## Article source exact à préserver et améliorer
 
@@ -282,13 +313,13 @@ Renseignez vos dates et l’âge des enfants pour vérifier les disponibilités,
 ### Articles proches préparés mécaniquement
 
 - /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | Réserve Africaine de Sigean: combien de temps prévoir entre safari et visite à pied ? | sorties | Sigean, Aude, Occitanie
-- /articles/evenements/chambly-kids-festival-2027-quatre-spectacles-pour-les-enfants-dates-et-ages/ | Chambly Kids Festival 2027: quatre spectacles pour les enfants, dates et âges | evenements | Chambly, Oise, Hauts-de-France
-- /articles/evenements/festival-tete-de-mioche-2027-a-l-horme-quels-spectacles-choisir-avec-les-enfants/ | Festival Tête de mioche 2027 à L'Horme: quels spectacles choisir avec les enfants ? | evenements | L'Horme, Loire, Auvergne-Rhône-Alpes
-- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/evenements/les-rendez-vous-de-l-aventure-2027-a-lons-le-saunier-le-festival-en-famille/ | Les Rendez-Vous de l'Aventure 2027 à Lons-le-Saunier: le festival en famille | evenements | Lons-le-Saunier, Jura, Bourgogne-Franche-Comté
 - /articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/ | Luminescences 2026-2027 au zoo d'Amnéville: billets, pass annuel et horaires | evenements | Amnéville, Moselle, Grand Est
-- /articles/evenements/les-expressifs-2026-a-poitiers-trois-jours-de-spectacles-gratuits/ | Les Expressifs 2026 à Poitiers: trois jours de spectacles gratuits | evenements | Poitiers, Vienne, Nouvelle-Aquitaine
 - /articles/evenements/nuits-indiennes-2026-2027-au-jardin-d-acclimatation-en-famille/ | Nuits Indiennes 2026-2027 au Jardin d’Acclimatation: billets et horaires en famille | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/festival-du-cirque-du-val-d-oise-2026-en-famille-tarifs-horaires-et-conseils/ | Festival du Cirque du Val d'Oise 2026 en famille: tarifs, horaires et conseils | evenements | Domont, Val-d'Oise, Île-de-France
+- /articles/evenements/alfest-2026-a-annecy-en-famille-horaires-jeux-et-braderie/ | ALFest 2026 à Annecy en famille: horaires, jeux et braderie | evenements | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/evenements/festival-du-livre-de-colmar-2026-en-famille-dates-ateliers-et-acces/ | Festival du Livre de Colmar 2026 en famille: dates, horaires et animations jeunesse | evenements | Colmar, Haut-Rhin, Grand Est
+- /articles/evenements/festival-international-des-jeux-de-cannes-2027-en-famille-quel-jour-et-quel-billet-choisir/ | Festival des Jeux de Cannes 2027 en famille: billets, âges et visite | evenements | Cannes, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
 - /articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/ | Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille | evenements | Sigean, Aude, Occitanie
 - /articles/activites/abbaye-de-fontfroide-en-famille-une-chasse-au-tresor-au-coeur-du-moyen-age/ | Abbaye de Fontfroide en famille: une chasse au trésor au cœur du Moyen Âge | activites | Narbonne, Aude, Occitanie
 - /articles/sorties/chateau-et-remparts-de-carcassonne-en-famille-preparer-la-visite-en-hiver/ | Château et remparts de Carcassonne en famille: préparer la visite en hiver | sorties | Carcassonne, Aude, Occitanie
@@ -300,22 +331,22 @@ Renseignez vos dates et l’âge des enfants pour vérifier les disponibilités,
 - /articles/sorties/petit-archeologue-puilaurens-famille-2026/ | Le petit archéologue à Puilaurens: un jeu de piste en famille | sorties | Puilaurens, Aude, Occitanie
 - /articles/evenements/magie-a-la-cite-des-sciences-decouvrir-les-illusions-en-famille-des-9-ans/ | Magie à la Cité des sciences: découvrir les illusions en famille dès 9 ans | evenements | Paris, Paris, Île-de-France
 - /articles/evenements/carnaval-venitien-de-remiremont-2027-en-famille-preparer-sa-visite/ | Carnaval vénitien de Remiremont 2027 en famille: préparer sa visite | evenements | Remiremont, Vosges, Grand Est
+- /articles/evenements/les-rendez-vous-de-l-aventure-2027-a-lons-le-saunier-le-festival-en-famille/ | Les Rendez-Vous de l'Aventure 2027 à Lons-le-Saunier: le festival en famille | evenements | Lons-le-Saunier, Jura, Bourgogne-Franche-Comté
 - /articles/evenements/grandes-medievales-d-andilly-2027-en-famille/ | Grandes Médiévales d’Andilly 2027 en famille | evenements | Andilly, Haute-Savoie, Auvergne-Rhône-Alpes
 - /articles/evenements/gamers-assembly-2027-a-poitiers-visiter-le-festival-en-famille/ | Gamers Assembly 2027 à Poitiers: visiter le festival en famille | evenements | Poitiers, Vienne, Nouvelle-Aquitaine
-- /articles/evenements/louise-nevelson-a-rodez-une-exposition-a-explorer-en-famille/ | Louise Nevelson à Rodez: une exposition à explorer en famille | evenements | Rodez, Aveyron, Occitanie
 
 ### Historique Radar lié
 
 - refresh | /articles/activites/abbaye-de-fontfroide-en-famille-une-chasse-au-tresor-au-coeur-du-moyen-age/ | 2026-12-16T10:48:39.657Z
-- opportunity | /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | 2026-10-13T05:01:12.150Z
+- opportunity | /articles/evenements/alfest-2026-a-annecy-en-famille-horaires-jeux-et-braderie/ | 2026-10-20T15:29:27.541Z
+- opportunity | /articles/evenements/festival-du-livre-de-colmar-2026-en-famille-dates-ateliers-et-acces/ | 2026-10-20T08:52:25.825Z
+- opportunity | /articles/evenements/festival-international-des-jeux-de-cannes-2027-en-famille-quel-jour-et-quel-billet-choisir/ | 2026-10-28T09:26:08.391Z
+- opportunity | /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | 2026-10-19T19:48:02.164Z
+- refresh | /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | 2026-11-16T00:35:10.814Z
 - opportunity | /articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/ | 2026-10-22T09:37:18.560Z
 - refresh | /articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/ | 2026-11-13T10:29:37.013Z
 - refresh | /articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/ | 2026-11-29T13:36:14.323Z
 - opportunity | /articles/evenements/nuits-indiennes-2026-2027-au-jardin-d-acclimatation-en-famille/ | 2026-10-09T14:37:47.734Z
-- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-10-02T18:25:59.965Z
-- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-11-21T13:54:20.292Z
-- opportunity | /articles/evenements/saint-nicolas-2026-a-carcassonne-marche-aux-flambeaux-ou-campements-medievaux-avec-les-enfants/ | 2026-10-27T00:35:14.931Z
-- refresh | /articles/evenements/saint-nicolas-2026-a-carcassonne-marche-aux-flambeaux-ou-campements-medievaux-avec-les-enfants/ | 2026-11-17T06:29:57.590Z
 
 ### Phases 2 et 3
 
