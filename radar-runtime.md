@@ -712,9 +712,9 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/voyages/refuge-de-l-arche-en-famille-decouvrir-les-animaux-recueillis-et-preparer-sa-visite/ | Refuge de l’Arche en famille: découvrir les animaux recueillis et préparer sa visite | voyages | Château-Gontier-sur-Mayenne, Mayenne, Pays de la Loire
 - /articles/sorties/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee/ | La Cité de la Mer à Cherbourg en famille: préparer sa journée | sorties | Cherbourg-en-Cotentin, Manche, Normandie
 - /articles/voyages/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille/ | Musée de l’Illusion à Lille: une visite à partager en famille | voyages | Lille, Nord, Hauts-de-France
+- /articles/voyages/la-piscine-de-roubaix-en-famille-decouvrir-l-art-dans-une-ancienne-piscine/ | La Piscine de Roubaix en famille: découvrir l’art dans une ancienne piscine | voyages | Roubaix, Nord, Hauts-de-France
 - /articles/vie-pratique/aeroport-de-lille-avec-des-enfants-preparer-le-depart-jusqu-a-l-embarquement/ | Aéroport de Lille avec des enfants: préparer le départ jusqu’à l’embarquement | vie-pratique | Lesquin, Nord, Hauts-de-France
 - /articles/activites/le-vaisseau-a-strasbourg-quel-billet-choisir-pour-une-sortie-avec-des-enfants/ | Le Vaisseau à Strasbourg: quel billet choisir pour une sortie avec des enfants | activites | Strasbourg, Bas-Rhin, Grand Est
-- /articles/sorties/abbaye-de-cluny-avec-des-enfants-retrouver-une-eglise-presque-disparue/ | Abbaye de Cluny avec des enfants: retrouver une église presque disparue | sorties | Cluny, Saône-et-Loire, Bourgogne-Franche-Comté
 - /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
 - /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
 - /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
@@ -751,6 +751,10 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/cuisine/apres-une-cueillette-en-eure-et-loir-5-recettes-faciles-a-faire-avec-les-enfants/ | Après une cueillette en Eure-et-Loir: 5 recettes faciles à faire avec les enfants | cuisine | Chartres, Eure-et-Loir, Centre-Val de Loire
 - /articles/maison/meubles-d-occasion-en-meurthe-et-moselle-ou-acheter-donner-et-reparer/ | Meubles d'occasion en Meurthe-et-Moselle: où acheter, donner et réparer ? | maison | Meurthe-et-Moselle, Grand Est
 - /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/activites/la-cite-de-l-accordeon-a-tulle-en-famille-une-visite-a-ecouter-et-a-explorer/ | La Cité de l'accordéon à Tulle en famille: une visite à écouter et à explorer | activites | Tulle, Corrèze, Nouvelle-Aquitaine
+- /articles/parentalite/laep-dans-la-drome-ou-aller-avec-son-tout-petit-et-quand/ | LAEP dans la Drôme: où aller avec son tout-petit et quand ? | parentalite | Drôme, Auvergne-Rhône-Alpes
+- /articles/sorties/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/ | Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores | sorties | Macouria, Guyane, Guyane
+- /articles/voyages/un-week-end-a-montargis-en-famille-canaux-musee-et-balades-sans-voiture/ | Un week-end à Montargis en famille: canaux, musée et balades sans voiture | voyages | Montargis, Loiret, Centre-Val de Loire
 - /articles/sorties/montclar-en-famille-en-hiver-ski-luge-et-activites-pour-decouvrir-la-neige/ | Montclar en famille en hiver: ski, luge et activités pour découvrir la neige | sorties | Montclar, Alpes-de-Haute-Provence, Provence-Alpes-Côte d’Azur
 - /articles/activites/au-gosier-decouvrir-la-vie-marine-en-famille-a-l-aquarium-de-la-guadeloupe/ | Au Gosier, découvrir la vie marine en famille à l’Aquarium de la Guadeloupe | activites | Le Gosier, Guadeloupe, Guadeloupe
 - /articles/bons-plans/coutances-en-famille-a-petit-prix-jardin-des-plantes-cathedrale-et-balade-gratuite/ | Coutances en famille à petit prix: jardin des plantes, cathédrale et balade gratuite | bons-plans | Coutances, Manche, Normandie
@@ -775,16 +779,9 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
 - /articles/bons-plans/trois-musees-gratuits-a-avignon-en-famille-lequel-choisir-avec-les-enfants/ | Trois musées gratuits à Avignon en famille: lequel choisir avec les enfants? | bons-plans | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
 - /articles/evenements/louise-nevelson-a-rodez-une-exposition-a-explorer-en-famille/ | Louise Nevelson à Rodez: une exposition à explorer en famille | evenements | Rodez, Aveyron, Occitanie
-- /articles/voyages/bar-sur-aube-en-famille-un-week-end-entre-patrimoine-riviere-et-piscine/ | Bar-sur-Aube en famille: un week-end entre patrimoine, rivière et piscine | voyages | Bar-sur-Aube, Aube, Grand Est
-- /articles/maison/compostage-dans-le-morbihan-composteur-gratuit-aide-ou-collecte-selon-votre-logement/ | Compostage dans le Morbihan: composteur gratuit, aide ou collecte selon votre logement | maison | Morbihan, Bretagne
-- /articles/bons-plans/mazamet-en-famille-passerelle-hautpoul-et-chasse-au-tresor-gratuite/ | Mazamet en famille: passerelle, Hautpoul et chasse au trésor gratuite | bons-plans | Mazamet, Tarn, Occitanie
-- /articles/voyages/tours-de-la-rochelle-en-famille-de-la-chaine-a-la-lanterne/ | Tours de La Rochelle en famille: de la Chaîne à la Lanterne | voyages | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
 
 ### Historique Radar lié
 
-- opportunity | /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | 2026-10-19T06:36:34.978Z
-- refresh | /articles/maison/meubles-d-occasion-en-meurthe-et-moselle-ou-acheter-donner-et-reparer/ | 2026-11-12T01:28:37.978Z
 - refresh | /articles/maison/meubles-d-occasion-en-meurthe-et-moselle-ou-acheter-donner-et-reparer/ | 2026-11-27T17:41:58.650Z
 - opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
 - opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
@@ -799,9 +796,11 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-11-17T09:28:43.094Z
 - refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-12-02T12:28:07.855Z
 - refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
+- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-12-17T03:28:44.906Z
 - opportunity | /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | 2026-10-27T07:35:50.437Z
 - refresh | /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | 2026-11-16T12:48:08.556Z
 - opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
+- refresh | /articles/vie-pratique/ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles/ | 2026-12-17T10:26:09.691Z
 - refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
 - refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-10-02T18:25:59.965Z
 - refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-11-21T13:54:20.292Z
@@ -815,80 +814,6 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-12-16T13:46:25.456Z
 
 ## Travaux éditoriaux en cours
-
-### Publication en cours
-
-- Branche: automation/publication-20261217-0748-titre-de-travail-composter-dans-le-lot-les-solutions-pour-les-familles
-- HEAD: publication: phase 3 20261217-0748-titre-de-travail-composter-dans-le-lot-les-solutions-pour-les-familles
-
----
-category: "maison"
-title: "Composter dans le Lot: les solutions avec ou sans jardin"
-subtitle: "Kit à prix réduit, composteurs de quartier et conseils pour débuter en famille"
-summary: "Maison ou appartement dans le Lot: découvrez comment choisir votre solution de compostage, obtenir un kit à 20 € et trouver un composteur partagé."
-keywords:
-  - "compostage Lot"
-  - "composteur SYDED Lot"
-  - "compostage sans jardin"
-location:
-  department: "Lot"
-  region: "Occitanie"
-sources:
-  - title: "SYDED du Lot - Composter"
-    url: "https://syded-lot.fr/dechets/moins-jeter/composter"
-  - title: "SYDED du Lot - Commander un composteur"
-    url: "https://syded-lot.fr/dechets/moins-jeter/je-commande-mon-composteur"
-  - title: "Boutique SYDED - Composteur"
-    url: "https://shop.syded-lot.fr/20-composteur.html"
-  - title: "SYDED du Lot - Carte des composteurs partagés"
-    url: "https://syded-lot.fr/compostmap"
-  - title: "Ministère de la Transition écologique - Idées reçues sur le tri des biodéchets"
-    url: "https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets"
----
-
-Les épluchures du dîner et le marc du café peuvent devenir du compost plutôt que finir dans la poubelle noire. Dans le Lot, le SYDED, syndicat départemental chargé notamment du traitement des déchets, accompagne les habitants qui souhaitent se lancer. Il existe des solutions aussi bien pour une maison à la campagne que pour un appartement à Cahors ou à Figeac.
-
-Depuis janvier 2024, les collectivités doivent proposer une solution de tri des biodéchets. Cela ne signifie pas que chaque famille doit acheter un composteur, comme le rappelle le [ministère de la Transition écologique](https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets).
-
-## Vous avez un jardin: un kit à 20 € pour commencer
-
-Le SYDED propose, pour 20 €, un ensemble comprenant un bac de 320 litres, un petit seau de cuisine de 10 litres et un outil pour remuer le compost. Un guide accompagne la démarche. Le bac permet de contenir les déchets dans un espace délimité, mais un compost en tas reste possible si vous disposez d'un terrain adapté.
-
-Le tarif subventionné est réservé à un équipement par foyer. Attention, la [fiche de la boutique du SYDED](https://shop.syded-lot.fr/20-composteur.html) exclut les habitants de Promilhanes et de Laramière. Dans ces communes, renseignez-vous auprès de votre mairie sur les dispositifs disponibles.
-
-Pour obtenir le kit, passez par la [commande en ligne du SYDED](https://syded-lot.fr/dechets/moins-jeter/je-commande-mon-composteur), sélectionnez une déchèterie et réglez votre achat. Au 17 décembre 2026, la boutique annonce un délai pouvant atteindre quatre semaines pour le retrait. Vérifiez la disponibilité avant de vous déplacer.
-
-Certaines collectivités organisent aussi des distributions gratuites accompagnées d'une initiation. Avant d'acheter, demandez à votre commune si une prochaine distribution est prévue.
-
-## Sans jardin: cherchez d'abord un composteur partagé
-
-Si vous habitez dans un bourg ou un immeuble, commencez par consulter la [carte des composteurs partagés du SYDED](https://syded-lot.fr/compostmap). Vous pourrez repérer les installations ouvertes au public et choisir celle qui s'intègre le mieux à vos trajets habituels.
-
-À la maison, un petit récipient suffit pour stocker les déchets entre deux dépôts. Sur place, suivez les indications du gestionnaire: certains bacs servent aux apports, d'autres au stockage des matières sèches ou à la maturation. Renseignez-vous sur les modalités d'accès et les éventuelles initiations auprès de la commune.
-
-Cette solution évite de devoir entretenir un compost chez soi. Elle convient particulièrement aux familles qui n'ont pas de plantes ou de potager pour utiliser le compost produit.
-
-## En appartement: le lombricomposteur, une autre possibilité
-
-Si aucun point partagé n'est pratique pour vous, un lombricomposteur peut transformer une partie des déchets de cuisine grâce à des vers adaptés. Il occupe peu de place, mais nécessite une température modérée, une alimentation progressive et un suivi régulier de l'humidité.
-
-Il convient surtout aux foyers prêts à entretenir le dispositif et à utiliser le compost obtenu. Les agrumes, l'ail et les oignons sont notamment à éviter dans ce type de bac. Le SYDED présente également cette solution sur sa page consacrée au compostage. Vérifiez auprès du syndicat si une aide à l'achat est encore disponible avant de choisir votre matériel.
-
-## Les bons gestes pour éviter les odeurs
-
-Dans un composteur de jardin, installez le bac sur la terre, dans un endroit plutôt ombragé. Gardez une réserve de feuilles sèches ou de petits morceaux de carton brun non traité à proximité.
-
-- Commencez par les épluchures, le marc de café et les coquilles d'œufs écrasées.
-- Ajoutez des matières sèches lorsque vous videz votre seau de cuisine.
-- Mélangez régulièrement pour laisser circuler l'air.
-- Si le contenu devient détrempé ou dégage une mauvaise odeur, ajoutez des matières sèches et aérez-le.
-
-Les consignes peuvent différer selon le type de composteur, notamment pour la viande, les os et les restes de repas. Respectez celles de votre installation plutôt que de considérer tous les déchets alimentaires comme automatiquement acceptés.
-
-Les enfants peuvent participer en déposant leurs épluchures dans le seau ou en apportant quelques feuilles mortes avec un adulte. Gardez les outils de brassage hors de leur portée et prévoyez un lavage des mains après manipulation.
-
-Ne vous inquiétez pas si la transformation ralentit pendant l'hiver. Attendez que le compost présente une texture sombre et friable, avec une odeur de terre, avant de l'utiliser au jardin. Le temps nécessaire dépend des apports, de la température et de l'entretien.
-
 
 ### Destination en cours
 
