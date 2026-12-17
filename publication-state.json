@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261217-1648-titre-de-travail-planetarium-de-nantes-en-famille-decouvrir-les-etoile",
+  "lastProcessedCommit": "e08eff1cef1b6551ba065fa4ae4320bc69e28b97"
 }
