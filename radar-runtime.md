@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,13 +71,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
@@ -100,7 +103,7 @@ sources:
     url: https://lot.fr/sites/lot.fr/files/75598.pdf
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(11)/ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles/index.md
   targetSha: 413f5e34b6314ec8bbe0ad67567d84a102bf934b
@@ -124,29 +127,91 @@ radar:
     focusQueries:
       - ordilot
       - ordi lot
+reviewAt: 2026-12-31
 ---
 
-## Mission retenue
-Actualiser Ordi'Lot 2026-2027, après le refresh Caf du passage précédent.
+Dans le Lot, **Ordi'Lot** permet aux familles éligibles d'obtenir un ordinateur portable destiné à accompagner leur enfant pendant ses années de collège. Le Département finance une partie de l'équipement: selon le quotient familial, la participation à payer varie de **20 à 380 €**, et certaines situations ouvrent droit à une prise en charge intégrale.
 
-## Pourquoi cette mission
-Candidat rapidDrop suivant, cause SEO non établie. Le règlement officiel précise des conditions absentes ou imprécises dans l'article : éligibilité une seule année même sans attribution, ASE du Lot sans démarche et ASE d'un autre département à 20 €, report de livraison si stock insuffisant. Échéance des troisièmes imminente.
+Les distributions prévues les 3, 5, 10 et 12 novembre 2026 sont passées. Les familles dont le dossier est déjà engagé peuvent encore être concernées par une remise différée. Pour une nouvelle demande, en revanche, les dates limites dépendent de la situation de l'élève.
 
-## Décision du lecteur
-Identifier son éligibilité, sa participation et les démarches encore possibles selon sa situation.
+## Qui peut bénéficier d'Ordi'Lot ?
 
-## Faits à traiter
-Préserver le barème intégral, dates de septembre/octobre et distributions, distinction remise différée et nouvelle demande, délai avant le 31 décembre pour les troisièmes, 28 février et 14 mars 2027 pour les arrivées en cours d'année, modèle, garantie, propriété, contacts. Préciser les règles ASE, justificatifs instruction en famille et structures spécialisées, moyens de paiement (carte, chèque, virement avec justificatif), clôture si pièces manquantes, report à la première livraison suivante si stock insuffisant et rattachement possible des nouveaux arrivants tardifs. Ne pas promettre une réouverture générale. Ajouter si utile les coordonnées mobiles des conseillers et le manuel 2026-2027. Vérifier la temporalité de reviewAt selon les échéances.
+L'aide concerne principalement les enfants entrant en **6e dans un collège public ou privé sous contrat du Lot**. Elle peut également bénéficier aux élèves de 5e, 4e ou 3e scolarisés **pour la première fois** dans un collège du département.
 
-## Sources de départ
-- https://lot.fr/ordilot
-- https://lot.fr/sites/lot.fr/files/75598.pdf (articles 2, 4, 5, 6, 7 et 10)
+Le [règlement Ordi'Lot 2026-2027](https://lot.fr/sites/lot.fr/files/75598.pdf) prévoit aussi l'instruction en famille, avec un avis favorable des services départementaux de l'Éducation nationale du Lot, et les enfants accueillis en structure spécialisée (IME, ITEP notamment), sur justificatif. La page départementale mentionne également les élèves de 6e domiciliés dans le Lot et en classe d'intégration.
 
-## Affiliation
-Aucune, dispositif public avec prestataire imposé.
+**Une seule aide est attribuée par enfant.** L'éligibilité ne se renouvelle pas automatiquement : même si la famille n'a pas demandé l'ordinateur pendant l'année où l'enfant était éligible, elle ne peut pas compter sur une nouvelle demande l'année suivante.
 
-## Continuations internes
-Aucun nouveau contenu nécessaire ; ne pas développer le compostage du Lot en cours de Publication.
+## Quel prix pour les familles ?
+
+La participation dépend du **quotient familial mensuel CAF ou MSA**, et non du seul revenu du foyer. Voici le barème officiel 2026-2027:
+
+- Jusqu'à 650 € de quotient familial: **20 €**.
+- De 651 à 750 €: **50 €**.
+- De 751 à 870 €: **90 €**.
+- De 871 à 1 010 €: **130 €**.
+- De 1 011 à 1 170 €: **170 €**.
+- De 1 171 à 1 350 €: **240 €**.
+- De 1 351 à 1 550 €: **310 €**.
+- À partir de 1 551 €: **380 €**.
+
+Les demandeurs d'asile, réfugiés et bénéficiaires de la protection subsidiaire ou temporaire peuvent bénéficier d'une **prise en charge intégrale**, sur justificatif. Pour les enfants éligibles placés sous l'autorité du président du Département du Lot, l'équipement est intégralement financé et aucune démarche familiale n'est nécessaire. Pour un enfant relevant de l'aide sociale à l'enfance (ASE) d'un autre département, la participation est de **20 €**, sur justificatif.
+
+Un [simulateur est disponible sur la page officielle Ordi'Lot](https://www.lot.fr/ordilot). Il faut fournir une attestation CAF ou MSA datant de moins de trois mois et indiquant le quotient familial mensuel. Sans attestation valide, le foyer est classé dans la tranche la plus élevée. **Après validation et paiement, le montant ne peut plus être réexaminé.**
+
+## Comment faire la demande ?
+
+Les familles concernées reçoivent normalement un message du Département avec un **code personnel Ordi'Lot**. Un courrier est prévu pour celles qui ne disposent pas d'adresse électronique.
+
+La procédure se déroule depuis la [page officielle Ordi'Lot](https://www.lot.fr/ordilot), qui renvoie vers la plateforme demarches.lot.fr:
+
+1. Créer un compte et renseigner le code personnel.
+2. Compléter le dossier et transmettre l'attestation CAF ou MSA, ainsi que les justificatifs particuliers éventuels.
+3. Attendre la validation et la communication du montant à payer.
+4. Régler la participation par carte bancaire en ligne, chèque à l'ordre du prestataire ou virement avec justificatif.
+5. Attendre le bon de retrait indiquant où et quand récupérer l'ordinateur.
+
+Si le code n'est pas arrivé ou si une pièce manque, contactez le service Ordi'Lot avant de déposer une nouvelle demande ou de procéder au paiement.
+
+## Peut-on encore demander Ordi'Lot après novembre 2026 ?
+
+Pour les élèves ayant fait leur rentrée en septembre 2026, **le dépôt devait intervenir au plus tard le 27 septembre et le paiement au plus tard le 6 octobre 2026**. Le règlement précise que les dossiers incomplets ou impayés dans ces délais ne peuvent pas être pris en compte.
+
+La page du Département mentionne une **remise différée** pour les demandes complètes transmises tardivement. Cette possibilité ne constitue pas une réouverture générale des inscriptions. Si votre dossier est concerné, demandez confirmation directement au service Ordi'Lot.
+
+Pour les **élèves arrivés en cours d'année scolaire**, le règlement prévoit un dépôt jusqu'au **28 février 2027 inclus**, puis un paiement au plus tard le **14 mars 2027**, dans la limite des stocks disponibles. Les pièces manquantes doivent être remises dans les délais, sinon le dossier est clôturé. Si le stock est insuffisant, le Département propose aux familles ayant un dossier complet une remise lors de la première distribution de la campagne suivante. Les nouveaux élèves éligibles arrivant après la date limite peuvent être rattachés à cette prochaine campagne. Des dérogations restent possibles sur décision du Département.
+
+**Attention pour les élèves de 3e** scolarisés pour la première fois dans un collège du Lot: le dossier, paiement compris, doit être complet **avant le 31 décembre 2026**. Passé ce délai, il ne sera plus instruit.
+
+Si vous avez manqué une distribution, consultez les consignes figurant sur votre bon de retrait ou contactez le Département pour connaître la suite prévue pour votre dossier.
+
+## Quel ordinateur est fourni ?
+
+Pour l'année 2026-2027, le Département annonce un **ASUS ExpertBook B1 B1403CVA** avec écran 14 pouces Full HD, 8 Go de mémoire vive, SSD de 128 Go et Windows 11 Education. Une souris et une sacoche sont fournies.
+
+L'équipement donne accès aux ressources pédagogiques et à l'espace numérique de travail du collège. Le manuel utilisateur 2026-2027 est accessible depuis la page officielle Ordi'Lot. Il bénéficie d'une **garantie de deux ans**.
+
+La famille devient propriétaire de l'ordinateur à sa remise, mais s'engage à le conserver au bénéfice de l'enfant durant sa scolarité au collège. Le Département ne prévoit ni assurance ni remplacement automatique en cas de perte ou de vol. Une revente anticipée peut entraîner une demande de remboursement de l'aide, conformément au [règlement départemental](https://lot.fr/sites/lot.fr/files/75598.pdf).
+
+## Qui contacter en cas de difficulté ?
+
+Pour l'éligibilité, le code personnel, le paiement ou le suivi du dossier, contactez **le service Ordi'Lot**:
+
+- Téléphone: **0800 00 00 46**, de 9 h à 12 h et de 14 h à 17 h.
+- Courriel: **ordilot@lot.fr**.
+
+Pour un problème technique avec l'ordinateur, contactez le **service après-vente**:
+
+- Téléphone: **0800 979 970**.
+- Courriel: **assistance.ordilot@spie.com**.
+
+Si vous avez besoin d'aide pour remplir le dossier en ligne, les conseillers numériques du Département peuvent vous accompagner:
+
+- Figeac: **05 65 53 46 55** ou 06 58 23 71 75.
+- Gramat: **05 65 53 47 69** ou 06 64 18 89 96.
+- Saint-Géry: **05 65 53 47 73** ou 07 65 18 35 30.
+
+Les coordonnées et modalités d'accompagnement figurent sur la [page officielle Ordi'Lot](https://www.lot.fr/ordilot). Contactez le conseiller avant de vous déplacer.
 
 ## Article source exact à préserver et améliorer
 
