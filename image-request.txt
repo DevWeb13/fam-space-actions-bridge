@@ -616,3 +616,4 @@ automation/image-20261217-hero-tulle-drome-roubaix-ed35126a-r01|25bd26b7054570a5
 automation/image-20261217-hero-tulle-drome-roubaix-ed35126a-r01|750e6e5496282772012b03f55f1be5a2efa73e2d
 automation/image-20261217-hero-magie-compost-lot-1ddeb9ff-r01|5c61278bbff554f0ca16e69e37216b8699294864
 automation/image-20261217-hero-magie-compost-lot-1ddeb9ff-r01|9cca75f566ac97343f4933d1dbb67ac36ba3618c
+automation/image-20261217-hero-catamaran-aisne-833db36b-r01|8d8a3669b802a230cf0562fa873fb3abb0cac851
