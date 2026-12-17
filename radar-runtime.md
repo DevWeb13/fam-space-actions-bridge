@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Aides Caf en Charente-Maritime: financer meubles, électroménager et ordinateur"
-subtitle: Deux dispositifs locaux, des plafonds différents et des démarches à faire avant tout achat
-summary: "Réfrigérateur, lit ou ordinateur: découvrez les aides de la Caf de Charente-Maritime, leurs conditions, les montants possibles et comment déposer une demande."
+subtitle: Prêts sans intérêt, forfaits Envie 17, mensualités et dossiers à déposer avant l'achat
+summary: En Charente-Maritime, la Caf peut financer électroménager, mobilier ou informatique. Plafonds, forfaits selon le foyer, remboursements et démarches 2026.
 slug: aides-caf-en-charente-maritime-financer-meubles-electromenager-et-ordinateur
 status: published
 publishedAt: 2026-11-22T06:03:42+01:00
 updatedAt: null
 category: vie-pratique
-readingTime: 5
+readingTime: 7
 location:
   city: ""
   department: Charente-Maritime
@@ -94,13 +97,21 @@ image:
   src: /images/articles/2026/11/aides-caf-en-charente-maritime-financer-meubles-electromenager-et-ordinateur.webp
   alt: Entrée du Vieux-Port de La Rochelle et ses deux tours, en Charente-Maritime
 sources:
-  - title: "Caf de Charente-Maritime: aide à l'équipement ménager ou mobilier de première nécessité"
+  - title: Caf de Charente-Maritime - aide à l'équipement ménager ou mobilier
     url: https://www.caf.fr/allocataires/caf-de-la-charente-maritime/offre-de-service/logement/l-aide-l-equipement-menager-ou-mobilier-de-1ere-necessite
-  - title: "Caf de Charente-Maritime: aide à l'équipement informatique"
+    accessedAt: 2026-12-17
+  - title: Caf de Charente-Maritime - demande ménager et mobilier 2026, annexes et forfaits
+    url: https://www.caf.fr/sites/default/files/medias/171/Documents/Offre%20de%20service/Logement/2026_AFI_EQUIP_1NECESSITE_formulaire_1.pdf
+    accessedAt: 2026-12-17
+  - title: Caf de Charente-Maritime - aide à l'équipement informatique
     url: https://www.caf.fr/allocataires/caf-de-la-charente-maritime/offre-de-service/vie-personnelle/l-aide-l-equipement-informatique
+    accessedAt: 2026-12-17
+  - title: Caf de Charente-Maritime - demande informatique 2026, prix plafonds et pièces
+    url: https://www.caf.fr/sites/default/files/medias/171/Documents/Offre%20de%20service/Mat%C3%A9riel%20informatique/2026_AFI_EQUIP_INFORMATIQUE_formulaire_0.pdf
+    accessedAt: 2026-12-17
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(11)/aides-caf-en-charente-maritime-financer-meubles-electromenager-et-ordinateur/index.md
   targetSha: cfa035a63e7ff0a1e5c06d2e2d0e033bd3f67b94
@@ -125,28 +136,97 @@ radar:
       - pret caf charente maritime
 ---
 
-## Mission retenue
-Actualiser le guide des aides locales à l'équipement de la Caf de Charente-Maritime.
+Un réfrigérateur à remplacer, un lit à acheter ou un ordinateur nécessaire pour les démarches et la scolarité : la **Caf de la Charente-Maritime** propose deux aides locales distinctes. Elles peuvent financer une partie des équipements essentiels, mais **il faut déposer sa demande et obtenir l'accord avant d'acheter**. Ce ne sont pas des chèques automatiques : la prise en charge dépend de la situation familiale et prend généralement la forme d'un prêt sans intérêt à rembourser.
 
-## Pourquoi cette mission
-Premier candidat rapidDrop du snapshot. Cause SEO non établie. La lecture intégrale sur master révèle une lacune indépendante : le formulaire officiel 2026 précise les forfaits électroménagers selon la taille du foyer, le remboursement minimal de 15 euros par mois sur 48 mois maximum et les modalités d'envoi, absents du guide.
+## Électroménager et mobilier : jusqu'à 1 000 € d'aide, parfois 2 000 €
 
-## Décision du lecteur
-Identifier le dispositif adapté, estimer le coût et le remboursement, puis envoyer le bon dossier sans achat prématuré.
+<!-- article-image-body:01 -->
 
-## Faits à traiter
-Vérifier le formulaire actuellement lié par la Caf et ses annexes : exemples de forfaits réfrigérateur et lave-linge selon trois tailles de foyer, matériel rénové Envie 17 et choix limité à la gamme disponible, consentement à la transmission de l'accord, mensualité et durée maximale du prêt mobilier/ménager, dépôt via Mon Compte ou courrier. Vérifier séparément les plafonds et modalités du formulaire informatique, sans transposer les règles du mobilier. Préserver les plafonds globaux, quotient familial, secours, exceptions, délais de renouvellement, devis, surendettement, paiement fournisseur, facture et images existantes. Ne pas anticiper des règles 2027 non publiées.
+![Réfrigérateur domestique dans une cuisine, exemple d'équipement ménager](/images/articles/2026/11/aides-caf-en-charente-maritime-financer-meubles-electromenager-et-ordinateur-body-01.webp)
 
-## Sources de départ
-- https://caf.fr/allocataires/caf-de-la-charente-maritime/offre-de-service/logement/l-aide-l-equipement-menager-ou-mobilier-de-1ere-necessite
-- https://caf.fr/allocataires/caf-de-la-charente-maritime/offre-de-service/vie-personnelle/l-aide-l-equipement-informatique
-- https://www.caf.fr/sites/default/files/medias/171/Documents/Offre%20de%20service/Logement/2026_AFI_EQUIP_1NECESSITE_formulaire_1.pdf (annexe et remboursement, vérifier la version liée actuellement)
+*Photo: [Infrogmation of New Orleans](https://commons.wikimedia.org/wiki/File:US_Domestic_Refrigerator_-_Frigidaire.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Affiliation
-Aucune : démarche sociale, fournisseurs encadrés par la Caf.
+<!-- /article-image-body:01 -->
 
-## Continuations internes
-Aucun nouveau contenu nécessaire. Ne pas redévelopper l'aide au maintien du lien parents-enfants, déjà traitée séparément.
+L'[aide à l'équipement ménager ou mobilier de première nécessité](https://www.caf.fr/allocataires/caf-de-la-charente-maritime/offre-de-service/logement/l-aide-l-equipement-menager-ou-mobilier-de-1ere-necessite) concerne l'acquisition, le remplacement ou la réparation d'équipements essentiels du logement. Elle s'adresse aux familles dont le **quotient familial est inférieur ou égal à 800 €**, apprécié à la réception de la demande.
+
+Le montant maximal est de **1 000 €**, sous forme de prêt remboursable, avec une éventuelle **part de secours non remboursable de 600 € au maximum**. L'enveloppe peut être portée à **2 000 €**, dont toujours au maximum 600 € de secours, dans quatre situations : première installation en logement autonome, séparation nécessitant de partager les équipements, départ d'un logement meublé ou sortie d'un hébergement temporaire. Ces plafonds ne garantissent pas le montant effectivement accordé.
+
+### Chez Envie 17, quel forfait pour un appareil électroménager ?
+
+Pour l'électroménager, la Caf a conclu un partenariat avec **Envie 17**, qui propose du matériel rénové à des prix forfaitaires. Les montants **dépendent du nombre de personnes dans la famille** : ils ne correspondent pas aux prix habituels affichés en magasin.
+
+- **Réfrigérateur ou combiné : 219 €** pour **1 à 2 personnes**, **319 €** pour **3 à 4 personnes**, **409 €** pour **5 personnes ou plus**.
+- **Lave-linge à hublot : 180 €, 245 € ou 279 €**, selon les mêmes tranches.
+- **Lave-vaisselle : 209 €, 289 € ou 319 €**.
+- **Four à micro-ondes : 45 €, 79 € ou 94 €**.
+
+Ce sont des **forfaits d'équipement prévus par le dispositif**, pas une somme remise directement à la famille. Les tarifs des autres appareils (congélateur, cuisinière, aspirateur, etc.) se trouvent dans [l'annexe du formulaire 2026, page 4](https://www.caf.fr/sites/default/files/medias/171/Documents/Offre%20de%20service/Logement/2026_AFI_EQUIP_1NECESSITE_formulaire_1.pdf).
+
+**Aucun devis n'est demandé pour l'électroménager.** Il faut d'abord envoyer le dossier à la Caf. Après accord, la notification indique comment contacter Envie 17 pour la livraison. Le formulaire précise que l'on peut **choisir parmi les modèles disponibles**, mais pas exiger une référence précise ; il demande également de **consentir à la transmission de la notification d'accord à Envie 17**, indispensable au traitement de cette partie de la demande.
+
+### Pour les meubles, des plafonds à respecter
+
+Le mobilier suit une procédure différente : il faut fournir un **devis établi par une enseigne, hors promotion**, dans les limites prévues par la Caf. Exemples de prix plafonds :
+
+- **Bureau : 100 € ; lit bébé : 100 € ; matelas de 90 cm : 200 €**.
+- **Cadre ou sommier de 90 cm : 250 € ; table : 350 € ; ensemble de rangements : 400 €**.
+- **Chaise : 70 € l'unité ; canapé : 500 €**.
+- **Lit superposé : 300 € ; lit mezzanine : 350 €**, uniquement pour un enfant de **plus de 6 ans**.
+- **Canapé convertible : 550 €** si la configuration du logement ne permet pas l'achat d'un lit.
+
+Une participation aux frais de **livraison jusqu'à 50 €** est possible. La liste intégrale est fournie dans le [formulaire officiel ménager et mobilier](https://www.caf.fr/sites/default/files/medias/171/Documents/Offre%20de%20service/Logement/2026_AFI_EQUIP_1NECESSITE_formulaire_1.pdf).
+
+**Les achats entre particuliers et sur Internet ne sont pas pris en compte** pour ce dispositif. Après accord, la Caf verse l'aide **directement au fournisseur** indiqué, une fois le contrat signé en cas de prêt, ou immédiatement en cas de secours. La famille ne peut pas faire un achat de son côté et réclamer ensuite le remboursement.
+
+### Combien rembourser et sous combien de temps ?
+
+Le formulaire 2026 demande de proposer une mensualité, avec **15 € minimum par mois et 48 mois maximum** pour le prêt ménager ou mobilier. Ce sont des limites de remboursement, et non une mensualité ou une durée identique pour tout le monde : elles dépendent notamment du montant réellement prêté et du contrat accepté.
+
+L'aide est limitée à **une attribution par famille et par article sur cinq ans**. Si la famille a déposé un dossier de surendettement ou en a un en cours, **aucun prêt ménager ou mobilier** ne peut être accordé ; la Caf peut toutefois étudier un **secours non remboursable, dans la limite de 600 €**, sans garantie d'acceptation.
+
+## Informatique : un dispositif différent, limité à 500 €
+
+<!-- article-image-body:02 -->
+
+![Trois ordinateurs, un ordinateur fixe et deux portables, posés sur une table](/images/articles/2026/11/aides-caf-en-charente-maritime-financer-meubles-electromenager-et-ordinateur-body-02.webp)
+
+*Photo: [Gzen92](https://commons.wikimedia.org/wiki/File:Ordinateurs.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+L'[aide à l'équipement informatique](https://www.caf.fr/allocataires/caf-de-la-charente-maritime/offre-de-service/vie-personnelle/l-aide-l-equipement-informatique) permet de financer du matériel nécessaire aux démarches en ligne ou à la scolarité d'un enfant. Le **quotient familial maximal est également de 800 €**, mais elle obéit à ses propres règles.
+
+L'aide peut atteindre **500 € au total, en principe sous forme de prêt sans intérêt**, récupéré sur les prestations Caf. Le [formulaire informatique 2026](https://www.caf.fr/sites/default/files/medias/171/Documents/Offre%20de%20service/Mat%C3%A9riel%20informatique/2026_AFI_EQUIP_INFORMATIQUE_formulaire_0.pdf) fixe aussi un plafond **par type de besoin** :
+
+- **Ordinateur fixe ou portable : 500 € maximum**.
+- **Tablette : 300 € maximum**.
+- **Imprimante : 100 € maximum**.
+- **Réparation de matériel : 250 € maximum**.
+
+Ces plafonds par article ne s'ajoutent pas pour dépasser le plafond global de l'aide. Le formulaire demande un **devis**, la motivation de la demande et une proposition de remboursement : **mensualité minimale de 15 €, sur 48 mois maximum**. Il faut aussi confirmer que la famille n'a pas déjà obtenu cette aide informatique pendant les **trois années précédentes**.
+
+Un **secours non remboursable** peut être étudié, notamment en cas d'accompagnement par une travailleuse sociale de la Caf, pour des bénéficiaires de la prime d'activité ayant à charge un enfant de **plus de 6 ans**, ou en cas de surendettement reconnu par la Banque de France. Il s'agit d'une possibilité examinée individuellement, pas d'un droit automatique.
+
+Après acceptation, la Caf verse directement l'aide **au magasin figurant sur le devis** : au retour du contrat signé pour un prêt ou immédiatement en cas de secours. Une facture doit parvenir à la Caf **dans le mois suivant le versement**.
+
+## Quelles familles peuvent demander ces aides ?
+
+Les deux aides s'adressent aux familles **résidant en Charente-Maritime** et respectant les conditions locales, notamment le **quotient familial de 800 € maximum**. Elles concernent les allocataires ayant une prestation familiale liée à un enfant au foyer et les parents accueillant leurs enfants en **garde alternée ou ponctuelle**, selon les critères de la Caf.
+
+Une famille **non allocataire** peut également déposer une demande, avec des documents complémentaires. Pour **l'informatique**, la Caf précise qu'un enfant à charge de **moins de 18 ans** est nécessaire dans cette situation. La famille doit alors joindre une **déclaration de situation remplie et signée, un RIB et le dernier avis d'imposition**. Ne pas avoir de dossier Caf actif n'exclut donc pas systématiquement une demande.
+
+Le quotient familial se consulte dans l'espace **Mon Compte** de [caf.fr](https://www.caf.fr/). Il ne correspond pas au salaire mensuel : c'est un indicateur établi par la Caf pour examiner les droits.
+
+## Comment envoyer le dossier et éviter un refus ?
+
+1. **Choisir le formulaire adapté** sur la page officielle : [ménager ou mobilier](https://www.caf.fr/allocataires/caf-de-la-charente-maritime/offre-de-service/logement/l-aide-l-equipement-menager-ou-mobilier-de-1ere-necessite), ou [informatique](https://www.caf.fr/allocataires/caf-de-la-charente-maritime/offre-de-service/vie-personnelle/l-aide-l-equipement-informatique). Vérifier que la version proposée est bien celle actuellement applicable.
+2. **Compléter le formulaire 2026** : composition familiale, ressources des **trois derniers mois** hors prestations Caf, charges, motif et montant demandé. Ajouter les devis pour le **mobilier et l'informatique**, mais **pas pour l'électroménager Envie 17**.
+3. **Joindre les justificatifs particuliers** si concernés : dernière décision de la Banque de France ou inscription au fichier des incidents de paiement, accord du tuteur ou curateur, rapport du travailleur social, ou documents des non-allocataires. Un dossier incomplet est déclaré non recevable et doit être refait.
+4. **Envoyer le dossier signé avant d'acheter**, soit depuis **Mon Compte** sur caf.fr ou l'application Caf, soit par courrier à **Caf de la Charente-Maritime, CS 90000, 17073 La Rochelle Cedex 9**.
+5. **Attendre la notification écrite** et suivre ses indications pour le contrat de prêt, le fournisseur et la commande. Après le versement au magasin, **transmettre la facture dans le mois**.
+
+Ces aides sont **facultatives**, accordées sur décision de la commission d'action sociale **dans la limite du budget disponible**. La décision est notifiée par courrier et ne peut normalement être réexaminée qu'en présence d'éléments nouveaux. Les montants détaillés ici sont ceux des **formulaires 2026 actuellement liés par la Caf de la Charente-Maritime** ; les modalités d'une éventuelle campagne 2027 ne sont pas présumées.
 
 ## Article source exact à préserver et améliorer
 
