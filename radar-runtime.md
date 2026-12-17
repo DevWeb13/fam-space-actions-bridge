@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - Phase 1/3
 
 ## Mission
 
@@ -8,34 +8,25 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
+# Radar - Phase 1/3
 
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
+Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
 
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
+Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
 
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
+Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
 
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
+Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
+- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
+- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
+- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
+- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
 
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
+**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
 
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
 
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
+Applique directement les règles partenaires ci-dessous.
 
 ### Partenaires disponibles
 
@@ -71,305 +62,987 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-## Candidat validé de la phase précédente
-
----
-title: "Ordi'Lot 2026-2027: prix, démarches et délais pour les familles"
-subtitle: Qui peut bénéficier de l'ordinateur du collège dans le Lot et quelles démarches restent possibles après novembre ?
-summary: Conditions, participation de 0 à 380 €, justificatifs, dates limites et contacts pour obtenir Ordi'Lot dans le Lot.
-slug: ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles
-status: published
-publishedAt: 2026-11-20T00:04:40+01:00
-updatedAt: null
-category: vie-pratique
-readingTime: 5
-location:
-  city: ""
-  department: Lot
-  region: Occitanie
-topic:
-  key: vie-pratique|lot|ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles|2026
-  keywords:
-    - Ordi'Lot 2026-2027
-    - ordinateur collège Lot
-    - aide ordinateur collégien
-image:
-  src: /images/articles/2026/11/ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles.webp
-  alt: Élèves utilisant un ordinateur portable dans un établissement scolaire, photographie illustrative sans lien avec Ordi'Lot
-sources:
-  - title: Département du Lot - Tout savoir sur Ordi'Lot
-    url: https://www.lot.fr/ordilot
-  - title: Département du Lot - Règlement Ordi'Lot 2026-2027
-    url: https://lot.fr/sites/lot.fr/files/75598.pdf
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/vie-pratique/(2026)/(11)/ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles/index.md
-  targetSha: 413f5e34b6314ec8bbe0ad67567d84a102bf934b
-  targetUrl: /articles/vie-pratique/ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles/
-  decision: Savoir si son enfant reste éligible, notamment avant la date limite des élèves de troisième, quel montant payer et que faire si le stock est épuisé.
-  affiliationPotential: "Aucune affiliation naturelle : équipement attribué via le prestataire départemental."
-  gsc:
-    retrievedAt: 2026-12-17T04:52:00.000Z
-    dataThrough: 2026-12-15
-    signal: uncertain
-    basis: "Visibilité récente : 38 impressions sur trois jours, puis 12 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
-    peakStart: 2026-11-30
-    peakEnd: 2026-12-02
-    recentStart: 2026-12-13
-    recentEnd: 2026-12-15
-    peakImpressions: 38
-    recentImpressions: 12
-    commonQueries: 0
-    positionDelta: null
-    impressionRatio: 0.286
-    focusQueries:
-      - ordilot
-      - ordi lot
-reviewAt: 2026-12-31
----
-
-Dans le Lot, **Ordi'Lot** permet aux familles éligibles d'obtenir un ordinateur portable destiné à accompagner leur enfant pendant ses années de collège. Le Département finance une partie de l'équipement: selon le quotient familial, la participation à payer varie de **20 à 380 €**, et certaines situations ouvrent droit à une prise en charge intégrale.
-
-Les distributions prévues les 3, 5, 10 et 12 novembre 2026 sont passées. Les familles dont le dossier est déjà engagé peuvent encore être concernées par une remise différée. Pour une nouvelle demande, en revanche, les dates limites dépendent de la situation de l'élève.
-
-## Qui peut bénéficier d'Ordi'Lot ?
-
-L'aide concerne principalement les enfants entrant en **6e dans un collège public ou privé sous contrat du Lot**. Elle peut également bénéficier aux élèves de 5e, 4e ou 3e scolarisés **pour la première fois** dans un collège du département.
-
-Le [règlement Ordi'Lot 2026-2027](https://lot.fr/sites/lot.fr/files/75598.pdf) prévoit aussi l'instruction en famille, avec un avis favorable des services départementaux de l'Éducation nationale du Lot, et les enfants accueillis en structure spécialisée (IME, ITEP notamment), sur justificatif. La page départementale mentionne également les élèves de 6e domiciliés dans le Lot et en classe d'intégration.
-
-**Une seule aide est attribuée par enfant.** L'éligibilité ne se renouvelle pas automatiquement : même si la famille n'a pas demandé l'ordinateur pendant l'année où l'enfant était éligible, elle ne peut pas compter sur une nouvelle demande l'année suivante.
-
-## Quel prix pour les familles ?
-
-La participation dépend du **quotient familial mensuel CAF ou MSA**, et non du seul revenu du foyer. Voici le barème officiel 2026-2027:
-
-- Jusqu'à 650 € de quotient familial: **20 €**.
-- De 651 à 750 €: **50 €**.
-- De 751 à 870 €: **90 €**.
-- De 871 à 1 010 €: **130 €**.
-- De 1 011 à 1 170 €: **170 €**.
-- De 1 171 à 1 350 €: **240 €**.
-- De 1 351 à 1 550 €: **310 €**.
-- À partir de 1 551 €: **380 €**.
-
-Les demandeurs d'asile, réfugiés et bénéficiaires de la protection subsidiaire ou temporaire peuvent bénéficier d'une **prise en charge intégrale**, sur justificatif. Pour les enfants éligibles placés sous l'autorité du président du Département du Lot, l'équipement est intégralement financé et aucune démarche familiale n'est nécessaire. Pour un enfant relevant de l'aide sociale à l'enfance (ASE) d'un autre département, la participation est de **20 €**, sur justificatif.
-
-Un [simulateur est disponible sur la page officielle Ordi'Lot](https://www.lot.fr/ordilot). Il faut fournir une attestation CAF ou MSA datant de moins de trois mois et indiquant le quotient familial mensuel. Sans attestation valide, le foyer est classé dans la tranche la plus élevée. **Après validation et paiement, le montant ne peut plus être réexaminé.**
-
-## Comment faire la demande ?
-
-Les familles concernées reçoivent normalement un message du Département avec un **code personnel Ordi'Lot**. Un courrier est prévu pour celles qui ne disposent pas d'adresse électronique.
-
-La procédure se déroule depuis la [page officielle Ordi'Lot](https://www.lot.fr/ordilot), qui renvoie vers la plateforme demarches.lot.fr:
-
-1. Créer un compte et renseigner le code personnel.
-2. Compléter le dossier et transmettre l'attestation CAF ou MSA, ainsi que les justificatifs particuliers éventuels.
-3. Attendre la validation et la communication du montant à payer.
-4. Régler la participation par carte bancaire en ligne, chèque à l'ordre du prestataire ou virement avec justificatif.
-5. Attendre le bon de retrait indiquant où et quand récupérer l'ordinateur.
-
-Si le code n'est pas arrivé ou si une pièce manque, contactez le service Ordi'Lot avant de déposer une nouvelle demande ou de procéder au paiement.
 
-## Peut-on encore demander Ordi'Lot après novembre 2026 ?
-
-Pour les élèves ayant fait leur rentrée en septembre 2026, **le dépôt devait intervenir au plus tard le 27 septembre et le paiement au plus tard le 6 octobre 2026**. Le règlement précise que les dossiers incomplets ou impayés dans ces délais ne peuvent pas être pris en compte.
-
-La page du Département mentionne une **remise différée** pour les demandes complètes transmises tardivement. Cette possibilité ne constitue pas une réouverture générale des inscriptions. Si votre dossier est concerné, demandez confirmation directement au service Ordi'Lot.
-
-Pour les **élèves arrivés en cours d'année scolaire**, le règlement prévoit un dépôt jusqu'au **28 février 2027 inclus**, puis un paiement au plus tard le **14 mars 2027**, dans la limite des stocks disponibles. Les pièces manquantes doivent être remises dans les délais, sinon le dossier est clôturé. Si le stock est insuffisant, le Département propose aux familles ayant un dossier complet une remise lors de la première distribution de la campagne suivante. Les nouveaux élèves éligibles arrivant après la date limite peuvent être rattachés à cette prochaine campagne. Des dérogations restent possibles sur décision du Département.
-
-**Attention pour les élèves de 3e** scolarisés pour la première fois dans un collège du Lot: le dossier, paiement compris, doit être complet **avant le 31 décembre 2026**. Passé ce délai, il ne sera plus instruit.
-
-Si vous avez manqué une distribution, consultez les consignes figurant sur votre bon de retrait ou contactez le Département pour connaître la suite prévue pour votre dossier.
-
-## Quel ordinateur est fourni ?
-
-Pour l'année 2026-2027, le Département annonce un **ASUS ExpertBook B1 B1403CVA** avec écran 14 pouces Full HD, 8 Go de mémoire vive, SSD de 128 Go et Windows 11 Education. Une souris et une sacoche sont fournies.
-
-L'équipement donne accès aux ressources pédagogiques et à l'espace numérique de travail du collège. Le manuel utilisateur 2026-2027 est accessible depuis la page officielle Ordi'Lot. Il bénéficie d'une **garantie de deux ans**.
-
-La famille devient propriétaire de l'ordinateur à sa remise, mais s'engage à le conserver au bénéfice de l'enfant durant sa scolarité au collège. Le Département ne prévoit ni assurance ni remplacement automatique en cas de perte ou de vol. Une revente anticipée peut entraîner une demande de remboursement de l'aide, conformément au [règlement départemental](https://lot.fr/sites/lot.fr/files/75598.pdf).
-
-## Qui contacter en cas de difficulté ?
-
-Pour l'éligibilité, le code personnel, le paiement ou le suivi du dossier, contactez **le service Ordi'Lot**:
-
-- Téléphone: **0800 00 00 46**, de 9 h à 12 h et de 14 h à 17 h.
-- Courriel: **ordilot@lot.fr**.
-
-Pour un problème technique avec l'ordinateur, contactez le **service après-vente**:
-
-- Téléphone: **0800 979 970**.
-- Courriel: **assistance.ordilot@spie.com**.
-
-Si vous avez besoin d'aide pour remplir le dossier en ligne, les conseillers numériques du Département peuvent vous accompagner:
-
-- Figeac: **05 65 53 46 55** ou 06 58 23 71 75.
-- Gramat: **05 65 53 47 69** ou 06 64 18 89 96.
-- Saint-Géry: **05 65 53 47 73** ou 07 65 18 35 30.
-
-Les coordonnées et modalités d'accompagnement figurent sur la [page officielle Ordi'Lot](https://www.lot.fr/ordilot). Contactez le conseiller avant de vous déplacer.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/vie-pratique/(2026)/(11)/ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles/index.md
-
----
-title: "Ordi'Lot 2026-2027: prix, démarches et délais pour les familles"
-subtitle: Qui peut bénéficier de l'ordinateur du collège dans le Lot et quelles démarches restent possibles après novembre ?
-summary: Conditions, participation de 0 à 380 €, justificatifs, dates limites et contacts pour obtenir Ordi'Lot dans le Lot.
-slug: ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles
-status: published
-publishedAt: 2026-11-20T00:04:40+01:00
-updatedAt: null
-category: vie-pratique
-readingTime: 5
-location:
-  city: ""
-  department: Lot
-  region: Occitanie
-topic:
-  key: vie-pratique|lot|ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles|2026
-  keywords:
-    - Ordi'Lot 2026-2027
-    - ordinateur collège Lot
-    - aide ordinateur collégien
-image:
-  src: "/images/articles/2026/11/ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles.webp"
-  alt: "Élèves utilisant un ordinateur portable dans un établissement scolaire, photographie illustrative sans lien avec Ordi'Lot"
-sources:
-  - title: Département du Lot - Tout savoir sur Ordi'Lot
-    url: https://www.lot.fr/ordilot
-  - title: Département du Lot - Règlement Ordi'Lot 2026-2027
-    url: https://lot.fr/sites/lot.fr/files/75598.pdf
----
-
-Dans le Lot, **Ordi'Lot** permet aux familles éligibles d'obtenir un ordinateur portable destiné à accompagner leur enfant pendant ses années de collège. Le Département finance une partie de l'équipement: selon le quotient familial, la participation à payer varie de **20 à 380 €**, et certaines situations ouvrent droit à une prise en charge intégrale.
-
-Les distributions prévues les 3, 5, 10 et 12 novembre 2026 sont passées. Les familles dont le dossier est déjà engagé peuvent encore être concernées par une remise différée. Pour une nouvelle demande, en revanche, les dates limites dépendent de la situation de l'élève.
-
-## Qui peut bénéficier d'Ordi'Lot ?
-
-L'aide concerne principalement les enfants entrant en **6e dans un collège public ou privé sous contrat du Lot**. Elle peut également bénéficier aux élèves de 5e, 4e ou 3e scolarisés **pour la première fois** dans un collège du département.
-
-Des dispositions particulières concernent notamment l'instruction en famille, certaines structures spécialisées et les enfants relevant de l'aide sociale à l'enfance. Le [règlement Ordi'Lot 2026-2027](https://lot.fr/sites/lot.fr/files/75598.pdf) détaille les justificatifs et les conditions propres à chaque situation.
-
-**Une seule aide est attribuée par enfant.** Un collégien ayant déjà bénéficié d'Ordi'Lot ne peut pas obtenir un nouvel équipement au titre de ce dispositif l'année suivante.
-
-## Quel prix pour les familles ?
-
-La participation dépend du **quotient familial mensuel CAF ou MSA**, et non du seul revenu du foyer. Voici le barème officiel 2026-2027:
-
-- Jusqu'à 650 € de quotient familial: **20 €**.
-- De 651 à 750 €: **50 €**.
-- De 751 à 870 €: **90 €**.
-- De 871 à 1 010 €: **130 €**.
-- De 1 011 à 1 170 €: **170 €**.
-- De 1 171 à 1 350 €: **240 €**.
-- De 1 351 à 1 550 €: **310 €**.
-- À partir de 1 551 €: **380 €**.
-
-Les demandeurs d'asile, réfugiés et bénéficiaires de la protection subsidiaire ou temporaire peuvent bénéficier d'une **prise en charge intégrale**, sur justificatif. Les enfants concernés par certaines mesures de protection de l'enfance disposent également de règles spécifiques.
-
-Un [simulateur est disponible sur la page officielle Ordi'Lot](https://www.lot.fr/ordilot). Il faut fournir une attestation CAF ou MSA datant de moins de trois mois et indiquant le quotient familial mensuel. Sans attestation valide, le foyer est classé dans la tranche la plus élevée. **Après validation et paiement, le montant ne peut plus être réexaminé.**
-
-## Comment faire la demande ?
-
-Les familles concernées reçoivent normalement un message du Département avec un **code personnel Ordi'Lot**. Un courrier est prévu pour celles qui ne disposent pas d'adresse électronique.
-
-La procédure se déroule depuis la [page officielle Ordi'Lot](https://www.lot.fr/ordilot), qui renvoie vers la plateforme demarches.lot.fr:
-
-1. Créer un compte et renseigner le code personnel.
-2. Compléter le dossier et transmettre l'attestation CAF ou MSA, ainsi que les justificatifs particuliers éventuels.
-3. Attendre la validation et la communication du montant à payer.
-4. Régler la participation selon les modalités proposées.
-5. Attendre le bon de retrait indiquant où et quand récupérer l'ordinateur.
-
-Si le code n'est pas arrivé ou si une pièce manque, contactez le service Ordi'Lot avant de déposer une nouvelle demande ou de procéder au paiement.
-
-## Peut-on encore demander Ordi'Lot après novembre 2026 ?
-
-Pour les élèves ayant fait leur rentrée en septembre 2026, **le dépôt devait intervenir au plus tard le 27 septembre et le paiement au plus tard le 6 octobre 2026**. Le règlement précise que les dossiers incomplets ou impayés dans ces délais ne peuvent pas être pris en compte.
-
-La page du Département mentionne une **remise différée** pour les demandes complètes transmises tardivement. Cette possibilité ne constitue pas une réouverture générale des inscriptions. Si votre dossier est concerné, demandez confirmation directement au service Ordi'Lot.
-
-Pour les **élèves arrivés en cours d'année scolaire**, le règlement prévoit un dépôt jusqu'au **28 février 2027 inclus**, puis un paiement au plus tard le **14 mars 2027**, dans la limite des stocks disponibles. Le Département peut aussi examiner des situations particulières au titre des dérogations prévues au règlement.
-
-**Attention pour les élèves de 3e** scolarisés pour la première fois dans un collège du Lot: le dossier, paiement compris, doit être complet **avant le 31 décembre 2026**. Passé ce délai, il ne sera plus instruit.
-
-Si vous avez manqué une distribution, consultez les consignes figurant sur votre bon de retrait ou contactez le Département pour connaître la suite prévue pour votre dossier.
-
-## Quel ordinateur est fourni ?
-
-Pour l'année 2026-2027, le Département annonce un **ASUS ExpertBook B1 B1403CVA** avec écran 14 pouces Full HD, 8 Go de mémoire vive, SSD de 128 Go et Windows 11 Education. Une souris et une sacoche sont fournies.
-
-L'équipement donne accès aux ressources pédagogiques et à l'espace numérique de travail du collège. Il bénéficie d'une **garantie de deux ans**.
-
-La famille devient propriétaire de l'ordinateur à sa remise, mais s'engage à le conserver au bénéfice de l'enfant durant sa scolarité au collège. Le Département ne prévoit ni assurance ni remplacement automatique en cas de perte ou de vol. Une revente anticipée peut entraîner une demande de remboursement de l'aide, conformément au [règlement départemental](https://lot.fr/sites/lot.fr/files/75598.pdf).
-
-## Qui contacter en cas de difficulté ?
-
-Pour l'éligibilité, le code personnel, le paiement ou le suivi du dossier, contactez **le service Ordi'Lot**:
-
-- Téléphone: **0800 00 00 46**, de 9 h à 12 h et de 14 h à 17 h.
-- Courriel: **ordilot@lot.fr**.
-
-Pour un problème technique avec l'ordinateur, contactez le **service après-vente**:
-
-- Téléphone: **0800 979 970**.
-- Courriel: **assistance.ordilot@spie.com**.
-
-Si vous avez besoin d'aide pour remplir le dossier en ligne, les conseillers numériques du Département peuvent vous accompagner:
-
-- Figeac: **05 65 53 46 55**.
-- Gramat: **05 65 53 47 69**.
-- Saint-Géry: **05 65 53 47 73**.
-
-Les coordonnées et modalités d'accompagnement figurent sur la [page officielle Ordi'Lot](https://www.lot.fr/ordilot). Contactez le conseiller avant de vous déplacer.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
+Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+
+## Mission retenue
+Le sujet et ce que c'est réellement.
+
+## Pourquoi cette mission
+Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+
+## Décision du lecteur
+Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+
+## Faits à traiter
+Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+
+## Sources de départ
+Les meilleures sources officielles ou directement responsables.
+
+## Affiliation
+Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+
+## Continuations internes
+Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+
+Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+
+## Catégories éditoriales autorisées
+
+- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
+- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
+- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
+- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
+- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
+- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
+- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
+- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
+- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+
+## Snapshot GSC préparé
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17T04:52:00.000Z",
+  "dataThrough": "2026-12-15",
+  "from": "2026-11-18",
+  "refresh": [
+    {
+      "url": "/articles/vie-pratique/aides-caf-en-charente-maritime-financer-meubles-electromenager-et-ordinateur/",
+      "title": "Aides Caf en Charente-Maritime: financer meubles, électroménager et ordinateur",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-22T06:03:42+01:00",
+      "location": {
+        "city": "",
+        "department": "Charente-Maritime",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 25,
+      "rapidDrop": true,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-12-13",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 46,
+      "recentImpressions": 16,
+      "score": 90,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 46 impressions sur trois jours, puis 16 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "pret caf charente maritime"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles/",
+      "title": "Ordi'Lot 2026-2027: prix, démarches et délais pour les familles",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-20T00:04:40+01:00",
+      "location": {
+        "city": "",
+        "department": "Lot",
+        "region": "Occitanie"
+      },
+      "ageDays": 27,
+      "rapidDrop": true,
+      "peakStart": "2026-11-30",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-13",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 38,
+      "recentImpressions": 12,
+      "score": 78,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 38 impressions sur trois jours, puis 12 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.286,
+      "focusQueries": [
+        "ordilot",
+        "ordi lot"
+      ]
+    },
+    {
+      "url": "/articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/",
+      "title": "Repair Cafés en Touraine: où faire réparer ses objets en famille ?",
+      "category": "maison",
+      "publishedAt": "2026-11-29T14:59:59+01:00",
+      "location": {
+        "city": "",
+        "department": "Indre-et-Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 18,
+      "rapidDrop": true,
+      "peakStart": "2026-12-01",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-13",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 29,
+      "recentImpressions": 10,
+      "score": 57,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 29 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.25,
+      "focusQueries": [
+        "repair café tours",
+        "association réparation électroménager tours",
+        "repair café joué les tours",
+        "repair cafe tours",
+        "repairs"
+      ]
+    },
+    {
+      "url": "/articles/voyages/musee-de-la-romanite-en-famille-que-decouvrir-avec-les-enfants-a-nimes/",
+      "title": "Musée de la Romanité en famille: que découvrir avec les enfants à Nîmes?",
+      "category": "voyages",
+      "publishedAt": "2026-12-08T12:23:47+01:00",
+      "location": {
+        "city": "Nîmes",
+        "department": "Gard",
+        "region": "Occitanie"
+      },
+      "ageDays": 9,
+      "rapidDrop": true,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-11",
+      "recentStart": "2026-12-13",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 22,
+      "recentImpressions": 7,
+      "score": 45,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "musée de la romanité"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "publishedAt": "2026-09-24T05:57:30+02:00",
+      "location": {
+        "city": "Saint-Goazec",
+        "department": "Finistère",
+        "region": "Bretagne"
+      },
+      "ageDays": 84,
+      "rapidDrop": false,
+      "peakStart": "2026-11-19",
+      "peakEnd": "2026-11-25",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 1371,
+      "recentImpressions": 1148,
+      "score": 223,
+      "signal": "uncertain",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Diagnostic sur 1 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 1,
+      "positionDelta": -0.496,
+      "impressionRatio": 0.611,
+      "focusQueries": [
+        "noël à trévarez tarif",
+        "noel à trevarez 2026 reservation",
+        "château de trévarez horaire d'ouverture 2026",
+        "noel a trevarez 2026 billetterie",
+        "noel a trevarez"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/",
+      "title": "Noël 2026 au château de Goulaine: dates, billets et conseils en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-03T15:35:55.581Z",
+      "location": {
+        "city": "Haute-Goulaine",
+        "department": "Loire-Atlantique",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 44,
+      "rapidDrop": false,
+      "peakStart": "2026-11-23",
+      "peakEnd": "2026-11-29",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 451,
+      "recentImpressions": 254,
+      "score": 197,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Merveilleuse Histoire du Père Noël Goulaine 2026",
+        "spectacle Noël château de Goulaine enfants",
+        "billets horaires Noël Haute-Goulaine"
+      ]
+    },
+    {
+      "url": "/articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/",
+      "title": "Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-20T17:26:32+01:00",
+      "location": {
+        "city": "Sigean",
+        "department": "Aude",
+        "region": "Occitanie"
+      },
+      "ageDays": 27,
+      "rapidDrop": false,
+      "peakStart": "2026-11-22",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 317,
+      "recentImpressions": 148,
+      "score": 169,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Lumières d’Afrique 2026-2027",
+        "Sigean en famille",
+        "festival de lanternes Aude"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/",
+      "title": "ÉduConnect parents: activer son compte et retrouver ses enfants",
+      "category": "parentalite",
+      "publishedAt": "2026-09-12T20:02:41+02:00",
+      "ageDays": 96,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 170,
+      "recentImpressions": 51,
+      "score": 119,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "EduConnect parents",
+        "Scolarité Services"
+      ]
+    },
+    {
+      "url": "/articles/evenements/carnaval-de-guyane-2027-en-famille-preparer-ses-premieres-sorties/",
+      "title": "Carnaval de Guyane 2027 en famille: préparer ses premières sorties",
+      "category": "evenements",
+      "publishedAt": "2026-11-11T19:58:56+01:00",
+      "location": {
+        "city": "",
+        "department": "",
+        "region": "Guyane"
+      },
+      "ageDays": 36,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 322,
+      "recentImpressions": 206,
+      "score": 116,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "carnaval de Guyane 2027",
+        "carnaval en famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel/",
+      "title": "Saint-Nicolas 2026 à Épinal: cortège du 5 décembre et marché de Noël en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T21:31:28.086Z",
+      "location": {
+        "city": "Épinal",
+        "department": "Vosges",
+        "region": "Grand Est"
+      },
+      "ageDays": 46,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 125,
+      "recentImpressions": 11,
+      "score": 114,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Saint-Nicolas Épinal 2026",
+        "cortège Saint-Nicolas Épinal 5 décembre",
+        "marché de Noël Épinal 2026"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/carte-familles-nombreuses-reductions-demarches/",
+      "title": "Carte Familles Nombreuses: réductions, conditions et demande en ligne",
+      "category": "bons-plans",
+      "publishedAt": "2026-07-18T07:38:55+02:00",
+      "ageDays": 152,
+      "rapidDrop": false,
+      "peakStart": "2026-12-02",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 291,
+      "recentImpressions": 194,
+      "score": 97,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Carte Familles Nombreuses",
+        "réduction train famille",
+        "demande carte en ligne",
+        "famille trois enfants",
+        "tarif SNCF famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/",
+      "title": "Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T18:37:08.909Z",
+      "location": {
+        "city": "Saint-Étienne",
+        "department": "Loire",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 50,
+      "rapidDrop": false,
+      "peakStart": "2026-11-18",
+      "peakEnd": "2026-11-24",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 93,
+      "recentImpressions": 31,
+      "score": 97,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Saint-Étienne 2026",
+        "marché de Noël Saint-Étienne horaires",
+        "Noël à Sainté avec enfants"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/fort-de-france-trois-ilets-en-famille-quelle-navette-prendre-sans-voiture/",
+      "title": "Fort-de-France - Trois-Îlets en famille: quelle navette prendre sans voiture ?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-09T10:14:17+01:00",
+      "location": {
+        "city": "",
+        "department": "Martinique",
+        "region": "Martinique"
+      },
+      "ageDays": 38,
+      "rapidDrop": false,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 275,
+      "recentImpressions": 185,
+      "score": 90,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "navette Fort-de-France Trois-Îlets famille",
+        "Blue Lines Pointe du Bout Anse-à-l'Âne",
+        "Trois-Îlets sans voiture"
+      ]
+    },
+    {
+      "url": "/articles/voyages/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite/",
+      "title": "Alligator Bay en famille: découvrir les reptiles et préparer sa visite",
+      "category": "voyages",
+      "publishedAt": "2026-11-27T10:51:21+01:00",
+      "location": {
+        "city": "Beauvoir",
+        "department": "Manche",
+        "region": "Normandie"
+      },
+      "ageDays": 20,
+      "rapidDrop": false,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 197,
+      "recentImpressions": 113,
+      "score": 84,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Alligator Bay en famille",
+        "visite reptiles Normandie",
+        "Alligator Bay Beauvoir"
+      ]
+    },
+    {
+      "url": "/articles/voyages/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille/",
+      "title": "Musée de l’Illusion à Lille: une visite à partager en famille",
+      "category": "voyages",
+      "publishedAt": "2026-11-25T04:18:30+01:00",
+      "location": {
+        "city": "Lille",
+        "department": "Nord",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 22,
+      "rapidDrop": false,
+      "peakStart": "2026-11-26",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-09",
+      "recentEnd": "2026-12-15",
+      "peakImpressions": 172,
+      "recentImpressions": 93,
+      "score": 79,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Musée de l’Illusion Lille en famille",
+        "visiter Lille avec des enfants"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 664,
+      "recentClicks": 49,
+      "recentPosition": 4.875,
+      "retention": 3.208
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 366,
+      "recentClicks": 26,
+      "recentPosition": 2.719,
+      "retention": 1.099
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 897,
+      "recentClicks": 16,
+      "recentPosition": 8.592,
+      "retention": 2.096
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 1148,
+      "recentClicks": 10,
+      "recentPosition": 8.074,
+      "retention": 0.837
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 2577,
+      "recentClicks": 7,
+      "recentPosition": 7.618,
+      "retention": 1.464
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 435,
+      "recentClicks": 6,
+      "recentPosition": 7.444,
+      "retention": 0.882
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "recentImpressions": 335,
+      "recentClicks": 6,
+      "recentPosition": 7.958,
+      "retention": 3.807
+    },
+    {
+      "url": "/articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/",
+      "title": "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates",
+      "category": "vie-pratique",
+      "recentImpressions": 268,
+      "recentClicks": 6,
+      "recentPosition": 5.72,
+      "retention": 0.921
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/",
+      "title": "Noël 2026 à Chantilly: Le Noël oublié, billets et séances en famille",
+      "category": "evenements",
+      "recentImpressions": 179,
+      "recentClicks": 6,
+      "recentPosition": 7.894,
+      "retention": 2.183
+    },
+    {
+      "url": "/articles/maison/recycleries-autour-de-chartres-ou-donner-et-acheter-d-occasion/",
+      "title": "Recycleries autour de Chartres: où donner et acheter d'occasion ?",
+      "category": "maison",
+      "recentImpressions": 176,
+      "recentClicks": 6,
+      "recentPosition": 7.062,
+      "retention": 0.8
+    }
+  ],
+  "excluded": {
+    "expired": 234,
+    "cooling": 64
+  },
+  "warnings": [
+    "Fenêtre sans requêtes visibles pour /articles/vie-pratique/aides-caf-en-charente-maritime-financer-meubles-electromenager-et-ordinateur/.",
+    "Fenêtre sans requêtes visibles pour /articles/voyages/musee-de-la-romanite-en-famille-que-decouvrir-avec-les-enfants-a-nimes/.",
+    "Données Windsor.ai en cache lors du relevé (âge maximal: 106 s).",
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Catalogue ciblé (doublons et publications récentes)
+
+### Articles comparables et publications récentes
+
+- /articles/vie-pratique/aides-caf-en-charente-maritime-financer-meubles-electromenager-et-ordinateur/ | Aides Caf en Charente-Maritime: financer meubles, électroménager et ordinateur | vie-pratique | Charente-Maritime, Nouvelle-Aquitaine
+- /articles/parentalite/parents-separes-en-charente-maritime-une-aide-caf-pour-les-visites-a-distance/ | Parents séparés en Charente-Maritime: une aide Caf pour les visites à distance | parentalite | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
+- /articles/activites/corderie-royale-de-rochefort-en-famille-visite-tarifs-et-ateliers/ | Corderie Royale de Rochefort en famille: visite, tarifs et ateliers | activites | Rochefort, Charente-Maritime, Nouvelle-Aquitaine
+- /articles/sorties/chateau-des-enigmes-de-pons-en-famille-preparer-la-visite-en-2026/ | Château des Énigmes de Pons en famille: préparer la visite en 2026 | sorties | Pons, Charente-Maritime, Nouvelle-Aquitaine
+- /articles/vie-pratique/ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles/ | Ordi'Lot 2026-2027: prix, démarches et délais pour les familles | vie-pratique | Lot, Occitanie
 - /articles/bons-plans/carte-tattoo-isere-2026-2027-comment-obtenir-60-a-120-pour-les-activites-d-un-collegien/ | Carte Tattoo Isère 2026-2027: comment obtenir 60 à 120 € pour les activités d'un collégien | bons-plans | Grenoble, Isère, Auvergne-Rhône-Alpes
 - /articles/bons-plans/carte-top-dep-art-comment-utiliser-les-45-et-les-4-sorties-offertes-dans-la-drome/ | Carte Top Dép'Art: comment utiliser les 45 € et les 4 sorties offertes dans la Drôme | bons-plans | Valence, Drôme, Auvergne-Rhône-Alpes
 - /articles/bons-plans/aide-caf-bafa-2026-200-euros-demarches/ | Aide Caf au Bafa 2026: 200 € et les démarches à ne pas rater | bons-plans
-- /articles/bons-plans/bourses-college-lycee-2026-2027-montants-demarches/ | Bourses de collège et de lycée 2026-2027: montants et démarches avant le 15 octobre | bons-plans
-- /articles/vie-pratique/cantine-et-periscolaire-a-roanne-les-demarches-avant-la-rentree-2026/ | Cantine et périscolaire à Roanne: les démarches avant la rentrée 2026 | vie-pratique | Roanne, Loire, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/carte-okay-savoie-2026-2027-comment-obtenir-et-utiliser-les-80-du-collegien/ | Carte OKAY Savoie 2026-2027: comment obtenir et utiliser les 80 € du collégien | vie-pratique | Chambéry, Savoie, Auvergne-Rhône-Alpes
+- /articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/ | Repair Cafés en Touraine: où faire réparer ses objets en famille ? | maison | Indre-et-Loire, Centre-Val de Loire
+- /articles/maison/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation/ | Réparer ses objets dans l’Hérault: Repair Cafés et bonus réparation | maison | Hérault, Occitanie
+- /articles/parentalite/aide-a-domicile-en-indre-et-loire-quel-soutien-pour-les-parents/ | Aide à domicile en Indre-et-Loire: quel soutien pour les parents ? | parentalite | Indre-et-Loire, Centre-Val de Loire
+- /articles/activites/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/ | Aquarium de Touraine en famille: que voir avec les enfants ? | activites | Lussault-sur-Loire, Indre-et-Loire, Centre-Val de Loire
+- /articles/voyages/musee-de-la-romanite-en-famille-que-decouvrir-avec-les-enfants-a-nimes/ | Musée de la Romanité en famille: que découvrir avec les enfants à Nîmes? | voyages | Nîmes, Gard, Occitanie
+- /articles/parentalite/premier-week-end-a-nimes-avec-un-bebe-ou-dormir-et-quoi-faire/ | Nîmes avec un bébé: Romanité, Jardins de la Fontaine et où dormir | parentalite | Nîmes, Gard, Occitanie
+- /articles/sorties/tous-en-vadrouille-nimes-2026-famille/ | Tous en vadrouille à Nîmes: une visite-jeu en famille jusqu’au 23 août 2026 | sorties | Nîmes, Gard, Occitanie
+- /articles/vie-pratique/visiter-le-gard-sans-voiture-avec-des-enfants-les-trajets-qui-fonctionnent/ | Visiter le Gard sans voiture avec des enfants: les trajets qui fonctionnent | vie-pratique | Gard, Occitanie
+- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
+- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
+- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
+- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
+- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
+- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | Noël des Siècles 2026 à Champs-sur-Marne: billets, budget et horaires en famille | evenements | Champs-sur-Marne, Seine-et-Marne, Île-de-France
+- /articles/evenements/lumieres-d-afrique-2026-2027-a-sigean-les-lanternes-en-famille/ | Lumières d’Afrique 2026-2027 à Sigean: les lanternes en famille | evenements | Sigean, Aude, Occitanie
+- /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | Réserve Africaine de Sigean: combien de temps prévoir entre safari et visite à pied ? | sorties | Sigean, Aude, Occitanie
+- /articles/evenements/chambly-kids-festival-2027-quatre-spectacles-pour-les-enfants-dates-et-ages/ | Chambly Kids Festival 2027: quatre spectacles pour les enfants, dates et âges | evenements | Chambly, Oise, Hauts-de-France
+- /articles/evenements/festival-tete-de-mioche-2027-a-l-horme-quels-spectacles-choisir-avec-les-enfants/ | Festival Tête de mioche 2027 à L'Horme: quels spectacles choisir avec les enfants ? | evenements | L'Horme, Loire, Auvergne-Rhône-Alpes
+- /articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/ | ÉduConnect parents: activer son compte et retrouver ses enfants | parentalite
+- /articles/parentalite/laep-dans-le-tarn-ou-aller-avec-son-enfant/ | LAEP dans le Tarn: où aller avec son enfant ? | parentalite | Tarn, Occitanie
+- /articles/vie-pratique/france-services-en-charente-ou-obtenir-de-l-aide-pour-ses-demarches-administratives/ | France services en Charente: où obtenir de l'aide pour ses démarches administratives ? | vie-pratique | Charente, Nouvelle-Aquitaine
+- /articles/parentalite/a-pamandzi-decouvrir-le-laep-avec-son-jeune-enfant/ | À Pamandzi, découvrir le LAEP avec son jeune enfant | parentalite | Pamandzi, Mayotte, Mayotte
+- /articles/evenements/carnaval-de-guyane-2027-en-famille-preparer-ses-premieres-sorties/ | Carnaval de Guyane 2027 en famille: préparer ses premières sorties | evenements | Guyane
+- /articles/evenements/carnaval-venitien-de-remiremont-2027-en-famille-preparer-sa-visite/ | Carnaval vénitien de Remiremont 2027 en famille: préparer sa visite | evenements | Remiremont, Vosges, Grand Est
+- /articles/evenements/carnaval-de-guadeloupe-2027-preparer-une-premiere-sortie-avec-ses-enfants/ | Carnaval de Guadeloupe 2027: préparer une première sortie avec ses enfants | evenements | Guadeloupe
+- /articles/parentalite/zoo-refuge-de-guyane-a-macouria-preparer-une-visite-en-famille/ | Zoo-refuge de Guyane à Macouria: préparer une visite en famille | parentalite | Macouria, Guyane, Guyane
+- /articles/evenements/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel/ | Saint-Nicolas 2026 à Épinal: cortège du 5 décembre et marché de Noël en famille | evenements | Épinal, Vosges, Grand Est
+- /articles/evenements/saint-nicolas-2026-a-carcassonne-marche-aux-flambeaux-ou-campements-medievaux-avec-les-enfants/ | Saint-Nicolas 2026 à Carcassonne: campements médiévaux et marche aux flambeaux en famille | evenements | Carcassonne, Aude, Occitanie
+- /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | Noël à Caen 2026 en famille: marché de Noël et visite illuminée | evenements | Caen, Calvados, Normandie
+- /articles/evenements/mer-en-vue-a-epinal-en-famille-preparer-la-visite/ | Mer en vue ! à Épinal en famille: préparer la visite | evenements | Épinal, Vosges, Grand Est
+- /articles/bons-plans/carte-familles-nombreuses-reductions-demarches/ | Carte Familles Nombreuses: réductions, conditions et demande en ligne | bons-plans
+- /articles/bons-plans/carte-avantage-adulte-sncf-quand-est-elle-interessante-avec-des-enfants/ | Carte Avantage Adulte SNCF: quand est-elle intéressante avec des enfants? | bons-plans
+- /articles/bons-plans/billet-conge-annuel-sncf-famille-reduction/ | Billet congé annuel SNCF: comment obtenir 25 % de réduction pour un voyage en famille | bons-plans
+- /articles/vie-pratique/train-mobigo-en-famille-quels-billets-choisir-et-comment-preparer-le-trajet/ | TRAIN Mobigo en famille: quels billets choisir et comment préparer le trajet | vie-pratique | Bourgogne-Franche-Comté
+- /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès | evenements | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
+- /articles/bons-plans/pass-4-musees-a-saint-etienne-est-il-interessant-pour-une-famille/ | Pass 4 musées à Saint-Étienne: est-il intéressant pour une famille? | bons-plans | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
+- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
+- /articles/activites/planetarium-de-saint-etienne-en-famille-quelles-seances-choisir-selon-l-age-des-enfants/ | Planétarium de Saint-Étienne en famille: quelles séances choisir selon l'âge des enfants? | activites | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
+- /articles/vie-pratique/fort-de-france-trois-ilets-en-famille-quelle-navette-prendre-sans-voiture/ | Fort-de-France - Trois-Îlets en famille: quelle navette prendre sans voiture ? | vie-pratique | Martinique, Martinique
+- /articles/evenements/carnaval-2027-a-fort-de-france-preparer-une-premiere-sortie-en-famille/ | Carnaval 2027 à Fort-de-France: préparer une première sortie en famille | evenements | Fort-de-France, Martinique, Martinique
+- /articles/voyages/ou-loger-en-martinique-avec-des-enfants-sainte-luce-trois-ilets-ou-le-diamant/ | Où loger en Martinique avec des enfants: Sainte-Luce, Trois-Ilets ou Le Diamant? | voyages | Sainte-Luce, Martinique, Martinique
+- /articles/activites/jardin-de-balata-en-famille-colibris-plantes-etonnantes-et-passerelles/ | Jardin de Balata en famille: colibris, plantes étonnantes et passerelles | activites | Fort-de-France, Martinique, Martinique
+- /articles/voyages/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite/ | Alligator Bay en famille: découvrir les reptiles et préparer sa visite | voyages | Beauvoir, Manche, Normandie
+- /articles/maison/renover-une-maison-dans-la-manche-dans-quel-ordre-demander-les-aides-en-2026/ | Rénover une maison dans la Manche: dans quel ordre demander les aides en 2026 ? | maison | Saint-Lô, Manche, Normandie
+- /articles/voyages/refuge-de-l-arche-en-famille-decouvrir-les-animaux-recueillis-et-preparer-sa-visite/ | Refuge de l’Arche en famille: découvrir les animaux recueillis et préparer sa visite | voyages | Château-Gontier-sur-Mayenne, Mayenne, Pays de la Loire
+- /articles/sorties/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee/ | La Cité de la Mer à Cherbourg en famille: préparer sa journée | sorties | Cherbourg-en-Cotentin, Manche, Normandie
+- /articles/voyages/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille/ | Musée de l’Illusion à Lille: une visite à partager en famille | voyages | Lille, Nord, Hauts-de-France
+- /articles/vie-pratique/aeroport-de-lille-avec-des-enfants-preparer-le-depart-jusqu-a-l-embarquement/ | Aéroport de Lille avec des enfants: préparer le départ jusqu’à l’embarquement | vie-pratique | Lesquin, Nord, Hauts-de-France
+- /articles/activites/le-vaisseau-a-strasbourg-quel-billet-choisir-pour-une-sortie-avec-des-enfants/ | Le Vaisseau à Strasbourg: quel billet choisir pour une sortie avec des enfants | activites | Strasbourg, Bas-Rhin, Grand Est
+- /articles/sorties/abbaye-de-cluny-avec-des-enfants-retrouver-une-eglise-presque-disparue/ | Abbaye de Cluny avec des enfants: retrouver une église presque disparue | sorties | Cluny, Saône-et-Loire, Bourgogne-Franche-Comté
+- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
+- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
+- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
+- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
+- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
+- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
+- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
+- /articles/bons-plans/musverre-en-famille-gratuites-et-contes-a-sars-poteries/ | MusVerre en famille: gratuités et contes à Sars-Poteries | bons-plans | Sars-Poteries, Nord, Hauts-de-France
+- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
+- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
+- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
+- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
+- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
+- /articles/voyages/zoo-de-thoiry-en-famille-safari-parc-a-pied-et-conseils-de-visite/ | Zoo de Thoiry en famille: safari, parc à pied et conseils de visite | voyages | Thoiry, Yvelines, Île-de-France
+- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
+- /articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/ | Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates | vie-pratique | Toulouse, Haute-Garonne, Occitanie
 - /articles/bons-plans/cantine-au-college-dans-l-herault-jusqu-a-3-60-d-aide-par-repas/ | Cantine au collège dans l'Hérault: jusqu'à 3,60 € d'aide par repas | bons-plans | Montpellier, Hérault, Occitanie
-- /articles/maison/renover-sa-maison-dans-l-aisne-en-2026-2027-les-demarches-et-les-aides/ | Rénover sa maison dans l’Aisne en 2026-2027: les démarches et les aides | maison | Aisne, Hauts-de-France
-- /articles/vie-pratique/ordi-lot-2026-2027-prix-demarches-et-delais-pour-les-familles/ | Ordi'Lot 2026-2027: prix, démarches et délais pour les familles | vie-pratique | Lot, Occitanie
-- /articles/activites/parc-animalier-de-gramat-en-famille-animaux-duree-et-conseils-de-visite/ | Parc animalier de Gramat en famille: billets, Noël et conseils de visite | activites | Gramat, Lot, Occitanie
-- /articles/evenements/hop-hop-hop-festival-2026-en-famille-quel-jour-choisir/ | Hop Hop Hop Festival 2026 en famille: quel jour choisir? | evenements | Saint-Cirgues, Lot, Occitanie
-- /articles/voyages/ou-dormir-a-rocamadour-avec-des-enfants-cite-plateau-ou-campagne/ | Où dormir à Rocamadour avec des enfants: cité, plateau ou campagne? | voyages | Rocamadour, Lot, Occitanie
-- /articles/sorties/gouffre-de-padirac-en-famille-tarifs-poussette-et-conseils-pour-la-visite/ | Gouffre de Padirac avec des enfants: à partir de quel âge et tarifs 2026 | sorties | Padirac, Lot, Occitanie
-- /articles/evenements/rue-enfants-montcuq-2026-famille/ | La Rue des Enfants 2026 à Montcuq: deux jours d’arts de rue en famille | evenements | Montcuq-en-Quercy-Blanc, Lot, Occitanie
+- /articles/maison/moustique-tigre-en-haute-garonne-proteger-la-maison-et-le-jardin/ | Moustique tigre en Haute-Garonne: protéger la maison et le jardin | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
+- /articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/ | Noël 2026 à Chantilly: Le Noël oublié, billets et séances en famille | evenements | Chantilly, Oise, Hauts-de-France
+- /articles/sorties/halloween-2026-au-chateau-de-chantilly-quelle-activite-choisir-avec-des-enfants/ | Halloween 2026 au Château de Chantilly avec des enfants: ateliers, nocturnes et spectacle | sorties | Chantilly, Oise, Hauts-de-France
+- /articles/cuisine/atelier-de-creme-chantilly-avec-des-enfants-a-partir-de-quel-age-et-comment-reserver/ | Atelier de crème Chantilly avec des enfants: à partir de quel âge et comment réserver | cuisine | Chantilly, Oise, Hauts-de-France
+- /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | Noël de Casse-Noisette 2026 à Pierrefonds: visites, dates et tarifs en famille | evenements | Pierrefonds, Oise, Hauts-de-France
+- /articles/maison/recycleries-autour-de-chartres-ou-donner-et-acheter-d-occasion/ | Recycleries autour de Chartres: où donner et acheter d'occasion ? | maison | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/cuisine/apres-une-cueillette-en-eure-et-loir-5-recettes-faciles-a-faire-avec-les-enfants/ | Après une cueillette en Eure-et-Loir: 5 recettes faciles à faire avec les enfants | cuisine | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/maison/meubles-d-occasion-en-meurthe-et-moselle-ou-acheter-donner-et-reparer/ | Meubles d'occasion en Meurthe-et-Moselle: où acheter, donner et réparer ? | maison | Meurthe-et-Moselle, Grand Est
+- /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/sorties/montclar-en-famille-en-hiver-ski-luge-et-activites-pour-decouvrir-la-neige/ | Montclar en famille en hiver: ski, luge et activités pour découvrir la neige | sorties | Montclar, Alpes-de-Haute-Provence, Provence-Alpes-Côte d’Azur
+- /articles/activites/au-gosier-decouvrir-la-vie-marine-en-famille-a-l-aquarium-de-la-guadeloupe/ | Au Gosier, découvrir la vie marine en famille à l’Aquarium de la Guadeloupe | activites | Le Gosier, Guadeloupe, Guadeloupe
+- /articles/bons-plans/coutances-en-famille-a-petit-prix-jardin-des-plantes-cathedrale-et-balade-gratuite/ | Coutances en famille à petit prix: jardin des plantes, cathédrale et balade gratuite | bons-plans | Coutances, Manche, Normandie
+- /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | LAEP dans le Val-d'Oise: où jouer avec son enfant et rencontrer d'autres parents gratuitement | parentalite | Val-d'Oise, Île-de-France
+- /articles/cuisine/croustade-gasconne-aux-pommes-une-recette-familiale-sans-alcool/ | Croustade gasconne aux pommes: une recette familiale sans alcool | cuisine | Gers, Occitanie
+- /articles/maison/composteur-en-charente-comment-s-equiper-gratuitement-et-composter-a-la-maison/ | Composteur en Charente: comment s'équiper gratuitement et composter à la maison | maison | Charente, Nouvelle-Aquitaine
+- /articles/voyages/etang-de-biguglia-en-famille-observer-les-oiseaux-en-hiver/ | Étang de Biguglia en famille: observer les oiseaux en hiver | voyages | Haute-Corse, Corse
+- /articles/sorties/ardelaine-a-saint-pierreville-decouvrir-la-laine-en-famille/ | Ardelaine à Saint-Pierreville: découvrir la laine en famille | sorties | Saint-Pierreville, Ardèche, Auvergne-Rhône-Alpes
+- /articles/sorties/clos-luce-en-famille-decouvrir-les-idees-de-leonard-de-vinci-a-amboise/ | Clos Lucé en famille: découvrir les idées de Léonard de Vinci à Amboise | sorties | Amboise, Indre-et-Loire, Centre-Val de Loire
+- /articles/activites/les-alignements-de-carnac-en-famille-comprendre-les-menhirs-et-choisir-sa-visite/ | Les alignements de Carnac en famille: comprendre les menhirs et choisir sa visite | activites | Carnac, Morbihan, Bretagne
+- /articles/evenements/les-rendez-vous-de-l-aventure-2027-a-lons-le-saunier-le-festival-en-famille/ | Les Rendez-Vous de l'Aventure 2027 à Lons-le-Saunier: le festival en famille | evenements | Lons-le-Saunier, Jura, Bourgogne-Franche-Comté
+- /articles/cuisine/poires-tapees-de-rivarennes-deux-recettes-familiales-sans-alcool/ | Poires tapées de Rivarennes: deux recettes familiales sans alcool | cuisine | Rivarennes, Indre-et-Loire, Centre-Val de Loire
+- /articles/activites/chateau-de-savigny-les-beaune-en-famille-avions-voitures-et-pompiers/ | Château de Savigny-lès-Beaune en famille: avions, voitures et pompiers | activites | Savigny-lès-Beaune, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/sorties/saint-dizier-en-famille-quand-il-pleut-trois-sorties-a-l-abri/ | Saint-Dizier en famille quand il pleut: trois sorties à l'abri | sorties | Saint-Dizier, Haute-Marne, Grand Est
+- /articles/evenements/grandes-medievales-d-andilly-2027-en-famille/ | Grandes Médiévales d’Andilly 2027 en famille | evenements | Andilly, Haute-Savoie, Auvergne-Rhône-Alpes
 - /articles/vie-pratique/aides-aux-loisirs-dans-les-yvelines-caf-et-pass-yvelines-en-2026-2027/ | Aides aux loisirs dans les Yvelines: Caf et Pass Yvelines + en 2026-2027 | vie-pratique | Yvelines, Île-de-France
+- /articles/parentalite/laep-en-aveyron-ou-aller-avec-son-bebe-ou-son-jeune-enfant/ | LAEP en Aveyron: où aller avec son bébé ou son jeune enfant? | parentalite | Aveyron, Occitanie
+- /articles/evenements/gamers-assembly-2027-a-poitiers-visiter-le-festival-en-famille/ | Gamers Assembly 2027 à Poitiers: visiter le festival en famille | evenements | Poitiers, Vienne, Nouvelle-Aquitaine
+- /articles/sorties/visiter-la-villa-ephrussi-de-rothschild-en-famille/ | Visiter la Villa Ephrussi de Rothschild en famille | sorties | Saint-Jean-Cap-Ferrat, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
+- /articles/maison/composter-en-haute-loire-quelles-solutions-avec-ou-sans-jardin/ | Composter en Haute-Loire: quelles solutions avec ou sans jardin? | maison | Haute-Loire, Auvergne-Rhône-Alpes
+- /articles/activites/marais-salants-de-guerande-en-famille-quelle-visite-choisir/ | Marais salants de Guérande en famille: quelle visite choisir? | activites | Guérande, Loire-Atlantique, Pays de la Loire
 - /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
-- /articles/vie-pratique/ludotheques-de-la-nievre-ou-emprunter-des-jeux-en-famille/ | Ludothèques de la Nièvre: où emprunter des jeux en famille | vie-pratique | Nièvre, Bourgogne-Franche-Comté
-- /articles/vie-pratique/arriver-a-lyon-en-train-avec-des-enfants-part-dieu-perrache-et-transports/ | Arriver à Lyon en train avec des enfants: Part-Dieu, Perrache et transports | vie-pratique | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/transport-scolaire-dans-le-puy-de-dome-voyager-aussi-pendant-les-vacances-avec-scolaire/ | Transport scolaire dans le Puy-de-Dôme: voyager aussi pendant les vacances avec Scolaire+ | vie-pratique | Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison/ | Médiathèques de l'Oise: livres, films et activités numériques à la maison | vie-pratique | Oise, Hauts-de-France
-- /articles/vie-pratique/aller-a-la-neige-sans-voiture-depuis-nice-en-famille-les-bus-de-l-hiver-2026-2027/ | Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027 | vie-pratique | Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/vie-pratique/arriver-a-ajaccio-en-famille-sans-voiture-navette-taxi-et-bagages/ | Arriver à Ajaccio en famille sans voiture: navette, taxi et bagages | vie-pratique | Ajaccio, Corse-du-Sud, Corse
+- /articles/bons-plans/trois-musees-gratuits-a-avignon-en-famille-lequel-choisir-avec-les-enfants/ | Trois musées gratuits à Avignon en famille: lequel choisir avec les enfants? | bons-plans | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/evenements/louise-nevelson-a-rodez-une-exposition-a-explorer-en-famille/ | Louise Nevelson à Rodez: une exposition à explorer en famille | evenements | Rodez, Aveyron, Occitanie
+- /articles/voyages/bar-sur-aube-en-famille-un-week-end-entre-patrimoine-riviere-et-piscine/ | Bar-sur-Aube en famille: un week-end entre patrimoine, rivière et piscine | voyages | Bar-sur-Aube, Aube, Grand Est
+- /articles/maison/compostage-dans-le-morbihan-composteur-gratuit-aide-ou-collecte-selon-votre-logement/ | Compostage dans le Morbihan: composteur gratuit, aide ou collecte selon votre logement | maison | Morbihan, Bretagne
+- /articles/bons-plans/mazamet-en-famille-passerelle-hautpoul-et-chasse-au-tresor-gratuite/ | Mazamet en famille: passerelle, Hautpoul et chasse au trésor gratuite | bons-plans | Mazamet, Tarn, Occitanie
+- /articles/voyages/tours-de-la-rochelle-en-famille-de-la-chaine-a-la-lanterne/ | Tours de La Rochelle en famille: de la Chaîne à la Lanterne | voyages | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
+- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
 
 ### Historique Radar lié
 
-- refresh | /articles/vie-pratique/carte-okay-savoie-2026-2027-comment-obtenir-et-utiliser-les-80-du-collegien/ | 2026-10-06T08:50:37.159Z
-- refresh | /articles/activites/parc-animalier-de-gramat-en-famille-animaux-duree-et-conseils-de-visite/ | 2026-11-08T19:34:02.934Z
-- refresh | /articles/activites/parc-animalier-de-gramat-en-famille-animaux-duree-et-conseils-de-visite/ | 2026-11-23T22:33:54.938Z
+- opportunity | /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | 2026-10-19T06:36:34.978Z
+- refresh | /articles/maison/meubles-d-occasion-en-meurthe-et-moselle-ou-acheter-donner-et-reparer/ | 2026-11-12T01:28:37.978Z
+- refresh | /articles/maison/meubles-d-occasion-en-meurthe-et-moselle-ou-acheter-donner-et-reparer/ | 2026-11-27T17:41:58.650Z
+- opportunity | /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | 2026-10-06T19:20:39.093Z
+- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
+- opportunity | /articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/ | 2026-10-26T21:31:06.119Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/ | 2026-11-12T18:32:15.897Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/ | 2026-11-28T11:29:58.641Z
+- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
+- opportunity | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-10-30T21:26:32.584Z
+- refresh | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-11-23T07:35:53.457Z
+- opportunity | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-10-30T18:26:56.039Z
+- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-11-17T09:28:43.094Z
+- refresh | /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | 2026-12-02T12:28:07.855Z
+- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
+- opportunity | /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | 2026-10-27T07:35:50.437Z
+- refresh | /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | 2026-11-16T12:48:08.556Z
+- opportunity | /articles/evenements/noel-des-siecles-2026-au-chateau-de-champs-sur-marne-billets-et-horaires-en-famille/ | 2026-10-26T18:32:56.730Z
+- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
+- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-10-02T18:25:59.965Z
+- refresh | /articles/sorties/reserve-africaine-de-sigean-combien-de-temps-prevoir-entre-safari-et-visite-a-pied/ | 2026-11-21T13:54:20.292Z
+- opportunity | /articles/evenements/saint-nicolas-2026-a-carcassonne-marche-aux-flambeaux-ou-campements-medievaux-avec-les-enfants/ | 2026-10-27T00:35:14.931Z
+- refresh | /articles/evenements/saint-nicolas-2026-a-carcassonne-marche-aux-flambeaux-ou-campements-medievaux-avec-les-enfants/ | 2026-11-17T06:29:57.590Z
+- opportunity | /articles/evenements/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel/ | 2026-11-01T21:31:28.158Z
+- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-06T21:35:30.246Z
+- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
+- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-12-16T13:46:25.456Z
 
-### Phases 2 et 3
+## Travaux éditoriaux en cours
 
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
+### Publication en cours
 
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
+- Branche: automation/publication-20261217-0748-titre-de-travail-composter-dans-le-lot-les-solutions-pour-les-familles
+- HEAD: publication: phase 3 20261217-0748-titre-de-travail-composter-dans-le-lot-les-solutions-pour-les-familles
 
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
+---
+category: "maison"
+title: "Composter dans le Lot: les solutions avec ou sans jardin"
+subtitle: "Kit à prix réduit, composteurs de quartier et conseils pour débuter en famille"
+summary: "Maison ou appartement dans le Lot: découvrez comment choisir votre solution de compostage, obtenir un kit à 20 € et trouver un composteur partagé."
+keywords:
+  - "compostage Lot"
+  - "composteur SYDED Lot"
+  - "compostage sans jardin"
+location:
+  department: "Lot"
+  region: "Occitanie"
+sources:
+  - title: "SYDED du Lot - Composter"
+    url: "https://syded-lot.fr/dechets/moins-jeter/composter"
+  - title: "SYDED du Lot - Commander un composteur"
+    url: "https://syded-lot.fr/dechets/moins-jeter/je-commande-mon-composteur"
+  - title: "Boutique SYDED - Composteur"
+    url: "https://shop.syded-lot.fr/20-composteur.html"
+  - title: "SYDED du Lot - Carte des composteurs partagés"
+    url: "https://syded-lot.fr/compostmap"
+  - title: "Ministère de la Transition écologique - Idées reçues sur le tri des biodéchets"
+    url: "https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets"
+---
+
+Les épluchures du dîner et le marc du café peuvent devenir du compost plutôt que finir dans la poubelle noire. Dans le Lot, le SYDED, syndicat départemental chargé notamment du traitement des déchets, accompagne les habitants qui souhaitent se lancer. Il existe des solutions aussi bien pour une maison à la campagne que pour un appartement à Cahors ou à Figeac.
+
+Depuis janvier 2024, les collectivités doivent proposer une solution de tri des biodéchets. Cela ne signifie pas que chaque famille doit acheter un composteur, comme le rappelle le [ministère de la Transition écologique](https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets).
+
+## Vous avez un jardin: un kit à 20 € pour commencer
+
+Le SYDED propose, pour 20 €, un ensemble comprenant un bac de 320 litres, un petit seau de cuisine de 10 litres et un outil pour remuer le compost. Un guide accompagne la démarche. Le bac permet de contenir les déchets dans un espace délimité, mais un compost en tas reste possible si vous disposez d'un terrain adapté.
+
+Le tarif subventionné est réservé à un équipement par foyer. Attention, la [fiche de la boutique du SYDED](https://shop.syded-lot.fr/20-composteur.html) exclut les habitants de Promilhanes et de Laramière. Dans ces communes, renseignez-vous auprès de votre mairie sur les dispositifs disponibles.
+
+Pour obtenir le kit, passez par la [commande en ligne du SYDED](https://syded-lot.fr/dechets/moins-jeter/je-commande-mon-composteur), sélectionnez une déchèterie et réglez votre achat. Au 17 décembre 2026, la boutique annonce un délai pouvant atteindre quatre semaines pour le retrait. Vérifiez la disponibilité avant de vous déplacer.
+
+Certaines collectivités organisent aussi des distributions gratuites accompagnées d'une initiation. Avant d'acheter, demandez à votre commune si une prochaine distribution est prévue.
+
+## Sans jardin: cherchez d'abord un composteur partagé
+
+Si vous habitez dans un bourg ou un immeuble, commencez par consulter la [carte des composteurs partagés du SYDED](https://syded-lot.fr/compostmap). Vous pourrez repérer les installations ouvertes au public et choisir celle qui s'intègre le mieux à vos trajets habituels.
+
+À la maison, un petit récipient suffit pour stocker les déchets entre deux dépôts. Sur place, suivez les indications du gestionnaire: certains bacs servent aux apports, d'autres au stockage des matières sèches ou à la maturation. Renseignez-vous sur les modalités d'accès et les éventuelles initiations auprès de la commune.
+
+Cette solution évite de devoir entretenir un compost chez soi. Elle convient particulièrement aux familles qui n'ont pas de plantes ou de potager pour utiliser le compost produit.
+
+## En appartement: le lombricomposteur, une autre possibilité
+
+Si aucun point partagé n'est pratique pour vous, un lombricomposteur peut transformer une partie des déchets de cuisine grâce à des vers adaptés. Il occupe peu de place, mais nécessite une température modérée, une alimentation progressive et un suivi régulier de l'humidité.
+
+Il convient surtout aux foyers prêts à entretenir le dispositif et à utiliser le compost obtenu. Les agrumes, l'ail et les oignons sont notamment à éviter dans ce type de bac. Le SYDED présente également cette solution sur sa page consacrée au compostage. Vérifiez auprès du syndicat si une aide à l'achat est encore disponible avant de choisir votre matériel.
+
+## Les bons gestes pour éviter les odeurs
+
+Dans un composteur de jardin, installez le bac sur la terre, dans un endroit plutôt ombragé. Gardez une réserve de feuilles sèches ou de petits morceaux de carton brun non traité à proximité.
+
+- Commencez par les épluchures, le marc de café et les coquilles d'œufs écrasées.
+- Ajoutez des matières sèches lorsque vous videz votre seau de cuisine.
+- Mélangez régulièrement pour laisser circuler l'air.
+- Si le contenu devient détrempé ou dégage une mauvaise odeur, ajoutez des matières sèches et aérez-le.
+
+Les consignes peuvent différer selon le type de composteur, notamment pour la viande, les os et les restes de repas. Respectez celles de votre installation plutôt que de considérer tous les déchets alimentaires comme automatiquement acceptés.
+
+Les enfants peuvent participer en déposant leurs épluchures dans le seau ou en apportant quelques feuilles mortes avec un adulte. Gardez les outils de brassage hors de leur portée et prévoyez un lavage des mains après manipulation.
+
+Ne vous inquiétez pas si la transformation ralentit pendant l'hiver. Attendez que le compost présente une texture sombre et friable, avec une odeur de terre, avant de l'utiliser au jardin. Le temps nécessaire dépend des apports, de la température et de l'entretien.
+
+
+### Destination en cours
+
+- Branche: automation/destination-20261010-0720-vincennes
+- HEAD: content: destination candidate Vincennes
+
+---
+result: enriched
+kind: city
+name: "Vincennes"
+url: "/destinations/ile-de-france/val-de-marne/vincennes/"
+intro:
+  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
+sections:
+  - title: "Une journée sur place : associer le château au Parc floral"
+    paragraphs:
+      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
+      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
+  - title: "Sur deux jours, garder le zoo pour une autre sortie"
+    paragraphs:
+      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
+      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
+  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
+    paragraphs:
+      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
+accommodation:
+  title: "Où dormir selon les sorties prévues ?"
+  paragraphs:
+    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
+sources:
+  - title: "Fam Space - Destination Vincennes et ses deux articles"
+    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Château de Vincennes en famille"
+    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
+    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
+    accessedAt: "2026-10-10"
+  - title: "Ville de Paris - Parc floral de Paris"
+    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Informations pratiques"
+    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
+    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
+    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Services et conseils de visite"
+    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
+    accessedAt: "2026-10-10"
+---
+
+### Destination en cours
+
+- Branche: automation/destination-20261013-0112-haut-rhin
+- HEAD: content: destination Haut-Rhin enrichment candidate
+
+---
+result: enriched
+kind: department
+name: "Haut-Rhin"
+url: "/destinations/grand-est/haut-rhin/"
+intro:
+  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
+sections:
+  - title: "Colmar pour les villages, Mulhouse pour les musées"
+    paragraphs:
+      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
+      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
+  - title: "Deux parcs à Ungersheim : prévoir deux journées"
+    paragraphs:
+      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
+      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
+  - title: "Ne pas confondre train et bus touristique"
+    paragraphs:
+      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
+accommodation:
+  title: "Où se baser dans le Haut-Rhin ?"
+  paragraphs:
+    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
+sources:
+  - title: "Fam Space - Haut-Rhin"
+    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
+    accessedAt: "2026-10-13"
+  - title: "Mulhouse Tourisme - Transports en commun"
+    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
+    accessedAt: "2026-10-13"
+  - title: "Parc du Petit Prince - Informations pratiques"
+    url: "https://parcdupetitprince.com/infos-pratiques"
+    accessedAt: "2026-10-13"
+  - title: "Écomusée d'Alsace - Accès"
+    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
+    accessedAt: "2026-10-13"
+  - title: "Ville de Turckheim - Accès"
+    url: "https://www.turckheim.fr/acces-et-plan/"
+    accessedAt: "2026-10-13"
+  - title: "Office de tourisme de Colmar - Kut'zig"
+    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
+    accessedAt: "2026-10-13"
+---
+
+### Phase 1 - refresh
+
+Écris `radar-request.md` avec seulement la décision éditoriale:
+
+```yaml
+---
+action: start
+mode: refresh
+targetUrl: "/articles/categorie/slug/"
+decision: "Décision précise du lecteur à mieux servir"
+affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
+
+### Phase 1 - opportunity
+
+Écris le minimum éditorial nécessaire au futur article:
+
+```yaml
+---
+action: start
+mode: opportunity
+title: "Titre de travail"
+subtitle: "Sous-titre utile"
+summary: "Résumé"
+category: sorties
+location:
+  city: "Ville"
+  department: "Département"
+  region: "Région"
+keywords:
+  - "mot-clé utile"
+sources:
+  - title: "Source officielle"
+    url: "https://..."
+gscSignal: strong_page
+gscSourceUrl: "/articles/categorie/page-forte/"
+decision: "Décision précise du lecteur"
+affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
 
 ## Écriture autorisée
 
