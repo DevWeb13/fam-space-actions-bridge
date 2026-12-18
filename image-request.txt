@@ -618,3 +618,4 @@ automation/image-20261217-hero-magie-compost-lot-1ddeb9ff-r01|5c61278bbff554f0ca
 automation/image-20261217-hero-magie-compost-lot-1ddeb9ff-r01|9cca75f566ac97343f4933d1dbb67ac36ba3618c
 automation/image-20261217-hero-catamaran-aisne-833db36b-r01|8d8a3669b802a230cf0562fa873fb3abb0cac851
 automation/image-20261217-hero-catamaran-aisne-833db36b-r01|8d2f9be900bd0299f3c880b3004f473e11e7d55e
+automation/image-20261218-hero-nantes-martinique-cotesarmor-f3235bc8-r01|5979458cd34b73574a72c060fa6378cfef590158
