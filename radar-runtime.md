@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Meubles d’occasion en Île-de-France: où acheter et comment les transporter"
-subtitle: Des adresses à Paris et dans l’ouest francilien, avec les points à vérifier avant de payer
-summary: Où chercher du mobilier à Paris et dans l’ouest francilien, quels défauts repérer et comment choisir entre livraison et retrait en utilitaire.
+subtitle: Des adresses à Paris et en banlieue, avec les points à vérifier avant de payer
+summary: Où acheter des meubles d’occasion en Île-de-France, de Paris à Pantin, Charenton et Ballainvilliers, et comment choisir entre livraison et retrait en utilitaire.
 slug: meubles-d-occasion-en-ile-de-france-ou-acheter-et-comment-les-transporter
 status: published
 publishedAt: 2026-11-18T05:48:34+01:00
@@ -107,13 +110,31 @@ sources:
     url: https://www.ameli.fr/assure/sante/themes/punaises-lit/eviter-contamination-infestation
   - title: "Commission de la sécurité des consommateurs: sécurité des commodes pour enfants"
     url: https://www.economie.gouv.fr/files/files/directions_services/dgccrf/boccrf/04_06/a0060017.htm
+  - title: "Emmaüs France: boutique de Pantin"
+    url: https://emmaus-france.org/boutique/boutique-solidaire-pantin-emmaus-coup-de-main/
+    accessedAt: 2026-12-18
+  - title: "Emmaüs France: boutique de Charenton"
+    url: https://emmaus-france.org/boutique/emmaus-charenton-communaute-emmaus-liberte/
+    accessedAt: 2026-12-18
+  - title: "Label Emmaüs: horaires de Charenton"
+    url: https://www.label-emmaus.co/fr/nos-boutiques/emmaus-liberte-charenton/
+    accessedAt: 2026-12-18
+  - title: "Emmaüs Longjumeau: achats à Ballainvilliers"
+    url: https://prod.emmaus-91.org/achat-v2/
+    accessedAt: 2026-12-18
+  - title: "Emmaüs Longjumeau: accès"
+    url: https://prod.emmaus-91.org/noustrouver-v2/
+    accessedAt: 2026-12-18
+  - title: "Emmaüs Bougival: informations pratiques"
+    url: https://emmaus-bougival.fr/informations-pratiques/
+    accessedAt: 2026-12-18
 affiliate:
   enabled: true
   type: travel
   destination: Île-de-France
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/maison/(2026)/(11)/meubles-d-occasion-en-ile-de-france-ou-acheter-et-comment-les-transporter/index.md
   targetSha: fbc8f2d7adb6199f87c26dd205be31d9fb734822
@@ -142,36 +163,103 @@ radar:
       - depot vente meuble ile de france
 ---
 
-## Mission retenue
-Actualiser le guide d'achat de meubles d'occasion en Île-de-France, actuellement concentré sur Paris et les Yvelines/Hauts-de-Seine, en ajoutant quelques alternatives vérifiées dans l'est et le sud franciliens, sans transformer la page en annuaire.
+Une table pour les repas, un bureau pour les devoirs, une commode pour une chambre: les ressourceries et magasins Emmaüs permettent de chercher des meubles d’occasion tout en soutenant des activités solidaires. Voici plusieurs adresses à Paris, dans l’ouest francilien, en Seine-Saint-Denis, dans le Val-de-Marne et dans l’Essonne, avec leurs solutions de transport.
 
-## Pourquoi cette mission
-L'article du 18 novembre n'a pas encore reçu de refresh et son angle régional laisse de côté des points de vente utiles. Le snapshot GSC signale une baisse de 54 à 15 impressions entre deux périodes de trois jours, mais le diagnostic est `uncertain`, sans requête comparable : ne pas attribuer cette baisse à un recul de classement. La lacune indépendante est réelle : une famille du Val-de-Marne, de Seine-Saint-Denis ou de l'Essonne n'a actuellement aucune adresse locale dans ce guide.
+Le choix dépend des arrivages. Partez avec vos dimensions et un budget qui comprend le retour du meuble à la maison: une bonne affaire perd de son intérêt si elle impose un transport compliqué ou une réparation importante.
 
-## Décision du lecteur
-Choisir une boutique pertinente selon sa zone, puis savoir s'il faut organiser un retrait, vérifier les possibilités de livraison ou préférer une autre boutique.
+## Où acheter des meubles d’occasion selon votre secteur
 
-## Faits à traiter
-- Conserver les adresses, jours d'ouverture, informations d'enlèvement et de livraison d'Emmaüs Défi Riquet, Bougival/Nanterre et Ressources&Vous, ainsi que les conseils concrets sur dimensions, manutention, solidité, punaises de lit, fixation des commodes et coût total.
-- Compléter sobrement le choix géographique avec **Emmaüs Coup de Main à Pantin, 31 avenue Édouard-Vaillant** : boutique meubles ouverte les mercredi à vendredi 14 h 30-19 h et samedi 10 h-13 h puis 14 h-19 h ; livraison possible avec tarif selon distance et manutention, à faire chiffrer avant paiement.
-- Autre solution de l'est : **Emmaüs Liberté à Charenton-le-Pont, 2 bis avenue de la Liberté**, métro 8 Liberté, boutique mardi-vendredi 13 h 30-17 h 30 et samedi 10 h-12 h puis 13 h 30-17 h 30. Vérifier la disponibilité de meubles précis avant un déplacement.
-- Dans l'Essonne : **Emmaüs Longjumeau à Ballainvilliers**, ZAC Les Berges du Rouillon, plusieurs boutiques de brocante/bric-à-brac ; mardi-vendredi 14 h-18 h et samedi 10 h-18 h ; derniers accès à 17 h 45 ; paiement espèces ou CB, chèques exclus. Vérifier les stocks et les conditions de retrait, non établies pour les achats volumineux.
-- Les horaires peuvent subir des fermetures exceptionnelles, surtout pendant les fêtes. Ne promettre ni stock de commodes, ni livraison gratuite sans preuve. Vérifier les pages officielles au moment de la rédaction; maintenir la portée Île-de-France sans fausse exhaustivité.
+### À Paris, Emmaüs Défi Riquet
 
-## Sources de départ
-- Emmaüs France, vente de meubles à Pantin : https://emmaus-france.org/boutique/boutique-solidaire-pantin-emmaus-coup-de-main/
-- Emmaüs France, boutique Charenton : https://emmaus-france.org/boutique/emmaus-charenton-communaute-emmaus-liberte/
-- Emmaüs France, communauté de Ballainvilliers : https://emmaus-france.org/boutique/le-bel-emmaus-communaute-emmaus-longjumeau-boutique-ballainvilliers/
-- Emmaüs Défi, magasins et transport : https://emmaus-defi.org/acheter-des-produits-de-seconde-main-2/
-- Emmaüs Bougival, vente et retrait : https://emmaus-bougival.fr/acheter/
-- Ressources&Vous, FAQ : https://www.ressourcesetvous.org/nous-contacter
+Au **40 rue Riquet, dans le 19e arrondissement**, Emmaüs Défi vend du petit mobilier comme des pièces encombrantes: tabourets, étagères, buffets ou canapés.
 
-## Affiliation
-Conserver les deux liens KAYAK pour la comparaison des utilitaires déjà intégrés au bon endroit, sans les multiplier. La livraison des boutiques peut rester préférable à une location : comparer le vrai coût, incluant la manutention et l'accès au domicile.
+Les ventes se tiennent **le mercredi de 11 h à 17 h 45 et le samedi de 10 h à 17 h 45**, sauf les jours fériés. Le métro Riquet, sur la ligne 7, permet un premier repérage sans véhicule. La [page d’Emmaüs Défi](https://emmaus-defi.org/acheter-des-produits-de-seconde-main-2/) rassemble les informations pratiques et renvoie vers ses réseaux sociaux pour les fermetures exceptionnelles.
 
-## Continuations internes
-- Préserver le lien vers le guide Fam Space pour donner ou faire enlever ses meubles à Paris, sans reproduire ses démarches.
-- Ne pas recopier le guide consacré à l'Eure ni les autres guides régionaux de meubles d'occasion : traiter les adresses et contraintes réellement franciliennes.
+### À Bougival et Nanterre, deux espaces Emmaüs
+
+À **Bougival, au 7 lieu-dit île de la Loge**, l’espace de vente dispose d’un parking gratuit. Il accueille les acheteurs:
+
+- les lundi, mardi, jeudi et vendredi de 14 h à 17 h 30;
+- le mercredi de 10 h à 12 h, puis de 14 h à 17 h 30;
+- le samedi de 10 h à 17 h 30.
+
+À **Nanterre, au 124 avenue Pablo Picasso**, le magasin ouvre les mardi, mercredi, vendredi et samedi de 10 h à 17 h. Comptez environ dix minutes à pied depuis le RER A Nanterre-Préfecture. Le stationnement dans la rue est payant.
+
+Consultez les [informations des deux magasins](https://emmaus-bougival.fr/acheter/) avant votre visite.
+
+### Dans les Yvelines, les boutiques Ressources&Vous
+
+Le réseau **Ressources&Vous** compte notamment quatre boutiques dans les Yvelines, toutes ouvertes **le mercredi et le samedi de 10 h à 18 h**:
+
+- Rambouillet, au 3 rue Pierre Métairie;
+- Guyancourt, au 43 rue de Dampierre;
+- Le Perray-en-Yvelines, au 7 rue de l’Église;
+- Saint-Arnoult-en-Yvelines, au 10 rue Laguesse Charron.
+
+Commencez par l’adresse la plus proche et consultez les [coordonnées et horaires du réseau](https://www.ressourcesetvous.org/) avant de partir. Pour un besoin précis, demandez à la boutique si elle dispose du type de meuble recherché, sans compter sur la présence d’un modèle particulier.
+
+### En Seine-Saint-Denis, Emmaüs Coup de Main à Pantin
+
+Le rayon mobilier du **31 avenue Édouard-Vaillant à Pantin** accueille les acheteurs du mercredi au vendredi de 14 h 30 à 19 h et le samedi de 10 h à 13 h puis de 14 h à 19 h. La [fiche Emmaüs France](https://emmaus-france.org/boutique/boutique-solidaire-pantin-emmaus-coup-de-main/) confirme la possibilité de livraison payante.
+
+### Dans le Val-de-Marne, Emmaüs Liberté à Charenton
+
+Au **2 bis avenue de la Liberté**, près du métro Liberté (ligne 8), la boutique constitue une piste pour chercher du petit mobilier. La [fiche Emmaüs France](https://emmaus-france.org/boutique/emmaus-charenton-communaute-emmaus-liberte/) indique du mardi au vendredi de 13 h 30 à 17 h 30 et le samedi de 10 h à 12 h puis de 13 h 30 à 17 h 30. D'autres fiches du réseau affichent des horaires différents : appelez le 01 43 90 14 75 avant de vous déplacer, notamment pour un meuble précis.
+
+### Dans l’Essonne, Emmaüs Longjumeau à Ballainvilliers
+
+Les magasins se trouvent dans la **ZAC Les Berges du Rouillon**, rue de la Tuilerie pour le GPS, à Ballainvilliers. Les boutiques de bric-à-brac proposent notamment du mobilier. Selon la [communauté Emmaüs Longjumeau](https://prod.emmaus-91.org/achat-v2/), les ventes ont lieu du mardi au vendredi de 14 h à 18 h et le samedi de 10 h à 18 h, hors jours fériés, avec dernier accès à 17 h 45. Espèces et cartes bancaires sont acceptées, mais pas les chèques. Les bus 151 et 153 desservent l'arrêt Les Berges du Rouillon. Confirmez les modalités de retrait avant d'acheter un meuble volumineux.
+
+Pour toutes ces adresses, vérifiez les fermetures exceptionnelles, particulièrement pendant les fêtes.
+
+## Mesurer la pièce, mais aussi le chemin pour y arriver
+
+Notez les dimensions maximales du meuble recherché, en gardant la place nécessaire pour ouvrir ses portes, tirer ses tiroirs ou reculer une chaise. Pour un bureau, vérifiez aussi l’espace disponible pour les jambes.
+
+Relevez ensuite les passages contraignants: porte d’entrée, ouverture et cabine de l’ascenseur, escalier, palier où il faudra tourner. Une armoire peut tenir dans la chambre sans pouvoir franchir le dernier virage.
+
+Emportez un mètre et vos mesures. Sur place, vérifiez ce qui se démonte réellement: enlever les étagères ne réduit pas l’encombrement d’un caisson assemblé d’un seul bloc.
+
+## Examiner le meuble avant de décider
+
+Une rayure peut être acceptable; un assemblage fragilisé demande davantage de travail. Concentrez l’inspection sur les éléments utiles au quotidien.
+
+- **Table ou bureau:** vérifiez la stabilité, les assemblages sous le plateau et le fonctionnement des rallonges.
+- **Commode ou placard:** essayez les tiroirs un par un, puis les portes. Examinez les charnières, le fond et les supports d’étagères.
+- **Tous les meubles:** regardez le dessous et l’arrière. Un panneau gonflé, une fixation arrachée ou une odeur persistante doivent entrer dans votre décision.
+
+Demandez quels éléments manquent et quelles réparations ont déjà été faites. Évaluez ce que vous saurez réaliser avant l’installation: nettoyage, remplacement de vis ou reprise d’une finition. Emmaüs Défi indique dans sa [FAQ](https://emmaus-defi.org/acheter-des-produits-de-seconde-main-2/) ne pas traiter les meubles reçus.
+
+Pour les fauteuils, canapés et sommiers notamment, l’inspection concerne aussi le risque de punaises de lit. L’[Assurance Maladie](https://www.ameli.fr/assure/sante/themes/punaises-lit/eviter-contamination-infestation) recommande d’examiner et de nettoyer minutieusement les meubles d’occasion avant leur installation, avec si possible un traitement à l’aide d’un appareil spécialisé à vapeur chaude.
+
+Dans une maison avec des enfants, prévoyez également la fixation au mur des meubles de rangement susceptibles de basculer. **Une commode basse mérite elle aussi cette attention**, comme le rappelle l’[avis sur la sécurité des commodes pour enfants](https://www.economie.gouv.fr/files/files/directions_services/dgccrf/boccrf/04_06/a0060017.htm). Vérifiez les points de fixation du meuble et prévoyez des attaches adaptées au support.
+
+## Confirmer le retrait avant le paiement
+
+**Ressources&Vous ne réserve pas les objets à distance**, y compris ceux aperçus sur les réseaux sociaux, selon ses [questions fréquentes](https://www.ressourcesetvous.org/nous-contacter). Une photo ne garantit donc pas que le meuble sera encore disponible à votre arrivée.
+
+Emmaüs Bougival permet de récupérer ultérieurement un meuble acheté, sans indiquer de durée de dépôt sur sa [page d’achat](https://emmaus-bougival.fr/acheter/). Faites préciser l’échéance.
+
+Dans tous les cas, confirmez le créneau de retrait et l’aide disponible au chargement. Demandez que la référence du meuble, les éléments inclus et les modalités convenues figurent sur le justificatif. Avant un démontage, photographiez les assemblages et regroupez la visserie pour faciliter le remontage.
+
+## Livraison ou utilitaire: comparer le coût et la manutention
+
+Plusieurs structures proposent une livraison, avec des conditions différentes:
+
+- **Emmaüs Défi** affiche un tarif de **40 à 60 € selon la zone**, pour Paris et certaines communes proches. Sans possibilité d’utiliser l’ascenseur, la desserte s’arrête au cinquième étage. L’équipe peut démonter les gros meubles pour les livrer: demandez si le remontage est compris. Les [conditions publiées](https://emmaus-defi.org/acheter-des-produits-de-seconde-main-2/) renvoient au magasin pour le détail des zones.
+- **Emmaüs Bougival et Nanterre** livrent les achats volumineux à un prix dépendant de la distance. Faites chiffrer votre adresse et préciser la manutention, peu détaillée sur le [site de l’association](https://emmaus-bougival.fr/acheter/).
+- **Ressources&Vous** annonce une livraison gratuite des achats volumineux, à organiser en boutique. Sa [FAQ](https://www.ressourcesetvous.org/nous-contacter) ne précise ni la zone desservie ni les conditions d’accès aux étages: confirmez-les avec le délai proposé.
+
+- **Emmaüs Coup de Main à Pantin** facture la livraison selon la distance et la manutention nécessaire. Demandez un devis pour votre adresse et votre étage.
+- À Charenton et Ballainvilliers, faites confirmer la possibilité de livraison des achats : la collecte gratuite des dons ne signifie pas que les meubles achetés sont livrés gratuitement.
+
+Pour comparer avec un utilitaire, additionnez la location, le carburant, les kilomètres supplémentaires éventuels, le stationnement et les options retenues. Vous pouvez chercher un véhicule près du retrait parmi les [locations d’utilitaires à Paris sur KAYAK](https://www.kayak.fr/Paris-Locations-de-Fourgonnette.36014.cvn.ksp) ou les [offres à Nanterre](https://www.kayak.fr/Nanterre-Locations-de-Fourgonnette.16829.cvn.ksp), selon le magasin choisi.
+
+Avant de réserver, faites confirmer les dimensions intérieures et l’ouverture des portes du véhicule. Le volume annoncé en mètres cubes ne permet pas, à lui seul, de savoir si un buffet entrera. Vérifiez aussi les horaires de l’agence pour pouvoir retirer le meuble et rendre le véhicule dans les temps.
+
+Le retrait suppose enfin de prévoir le portage au magasin et au domicile, ainsi que les protections et sangles nécessaires. Pour une pièce lourde, demandez surtout si la livraison comprend la montée jusqu’à la pièce souhaitée: le prix seul ne décrit pas toute la prestation.
+
+Si vous remplacez un ancien meuble, notre guide pour [donner ou faire enlever ses meubles à Paris](/articles/maison/a-paris-ou-donner-ou-deposer-meubles-jouets-et-electromenager/) peut vous aider à libérer la place avant l’arrivée du nouveau.
 
 ## Article source exact à préserver et améliorer
 
