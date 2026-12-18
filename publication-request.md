@@ -1,5 +1,5 @@
 ---
-action: advance
+action: start
 ---
 
 ## Sujet retenu
