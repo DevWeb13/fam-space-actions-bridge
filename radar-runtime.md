@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Carte Familles Nombreuses: réductions, conditions et demande en ligne"
-subtitle: La FAQ officielle précise les taux ferroviaires, les frais de 19 €, la validité et l’usage des cartes physiques ou dématérialisées
-summary: "Conditions, réductions SNCF, frais, délais et remplacement: les règles actuelles de la Carte Familles Nombreuses."
+subtitle: Qui peut demander la carte, quelles réductions utiliser dans le train et en Île-de-France, et quand comparer la Carte Avantage Adulte
+summary: "Carte Familles Nombreuses: conditions dès trois enfants dont un mineur, réductions SNCF de 30 à 75 %, titres franciliens à moitié prix, demande à 19 € et comparaison des cartes."
 slug: carte-familles-nombreuses-reductions-demarches
 status: published
 publishedAt: 2026-07-18T07:38:55+02:00
 updatedAt: 2026-08-25T22:32:29+02:00
 category: bons-plans
-readingTime: 3
+readingTime: 5
 topic:
   key: bons-plans|france|carte-familles-nombreuses|2026
   keywords:
@@ -92,18 +95,33 @@ image:
   src: /images/articles/2026/07/carte-familles-nombreuses-reductions-demarches.webp
   alt: Deux parents et leurs trois enfants avancent avec leurs bagages sur le quai d'une gare
 sources:
-  - title: FAQ de la Carte Familles Nombreuses
+  - title: "Carte Familles Nombreuses : FAQ officielle"
     url: https://www.carte-familles-nombreuses.gouv.fr/faq
     accessedAt: 2026-08-25
-  - title: Demander la Carte Familles Nombreuses
+  - title: Portail officiel de demande de Carte Familles Nombreuses
     url: https://www.carte-familles-nombreuses.gouv.fr/services/what-is-large-family-card
     accessedAt: 2026-08-25
-  - title: Familles nombreuses
+  - title: "Service-Public : Carte familles nombreuses"
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F15292
+    accessedAt: 2026-12-18
+  - title: "SNCF Voyageurs : Familles nombreuses"
     url: https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/en-france/tarifs-grandes-lignes/familles-nombreuses/
-    accessedAt: 2026-08-25
+    accessedAt: 2026-12-18
+  - title: "SNCF Connect : Les tarifs spéciaux SNCF"
+    url: https://www.sncf-connect.com/aide/tarifs-speciaux-militaire-carte-famille-nombreuse-groupe-conge-annuel
+    accessedAt: 2026-12-18
+  - title: "Île-de-France Mobilités : Tarifs réduits familles nombreuses"
+    url: https://www.iledefrance-mobilites.fr/tarifs-reduits-familles-nombreuses
+    accessedAt: 2026-12-18
+  - title: "SNCF Connect : Carte Avantage Adulte"
+    url: https://www.sncf-connect.com/catalogue/description/carte-avantage-adulte
+    accessedAt: 2026-12-18
+  - title: "SNCF Connect : Ancienne Carte Avantage Famille et Carte Avantage Adulte"
+    url: https://www.sncf-connect.com/fr-be/article/quelle-formule-choisir-pour-votre-famille-80780
+    accessedAt: 2026-12-18
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/bons-plans/(2026)/(07)/carte-familles-nombreuses-reductions-demarches/index.md
   targetSha: 3a72f07a83db1182ab59d872b3d437c7090dc98b
@@ -126,35 +144,63 @@ radar:
     impressionRatio: 0.213
     focusQueries:
       - carte avantage famille
+reviewAt: 2027-03-18
 ---
 
-## Mission retenue
-Améliorer l'article existant sur la Carte Familles Nombreuses pour lever la confusion entre ce dispositif public, l'ancienne appellation « Carte Avantage Famille » et la Carte Avantage Adulte SNCF actuellement commercialisée. Conserver son rôle de guide pratique pour demander et utiliser la carte.
+La **Carte Familles Nombreuses** est un dispositif public destiné aux familles d'au moins trois enfants, dont un mineur, sans condition de ressources. Elle permet des réductions sur certains billets de train, les transports franciliens et auprès d'enseignes partenaires. **Ce n'est pas la Carte Avantage Adulte SNCF** : les conditions et le calcul des économies sont différents.
 
-## Pourquoi cette mission
-Refresh prioritaire signalé en perte de classement sur une recherche ambiguë concernant les avantages familiaux. La cause de la baisse de visibilité n'est pas prouvée, mais l'article ne répond pas directement à la question « quelle carte pour ma famille ? ». Il manque aussi deux précisions utiles indépendamment du SEO: le taux lorsqu'il ne reste qu'un ou deux enfants mineurs et la réduction francilienne sous conditions.
+## Qui y a droit, même si des enfants sont déjà majeurs ?
 
-## Décision du lecteur
-Comprendre son éligibilité selon la composition actuelle du foyer, choisir le bon tarif pour un trajet concret, estimer l'intérêt réel face aux autres billets et accéder à la démarche officielle sans confondre les cartes.
+Pour une demande familiale classique, il faut compter **au moins trois enfants à charge fiscalement, dont un mineur**. Les parents et les enfants mineurs éligibles disposent chacun de leur carte nominative. Les enfants devenus majeurs peuvent encore être pris en compte pour l'éligibilité lorsqu'ils sont à charge, mais ils ne reçoivent pas de carte.
 
-## Faits à traiter
-- Clarifier trois enfants au minimum dont au moins un mineur; distinguer trois, quatre, cinq ou six enfants mineurs (30/40/50/75 %), le maintien à 30 % avec un ou deux mineurs parmi au moins trois enfants, et le cas des parents ayant élevé au moins cinq enfants désormais majeurs.
-- Expliquer brièvement que les taux SNCF portent sur un tarif de référence, pas nécessairement sur le billet le moins cher. Vérifier la réduction de 50 % sur le réseau francilien/RATP et ses conditions; indiquer comment sélectionner le tarif « Famille » lors de la réservation.
-- Distinguer l'ancienne « Carte Avantage Famille » de la Carte Avantage Adulte (27-59 ans, 49 € hors promotions, avantages des enfants accompagnants de 4 à 11 ans sous conditions); comparer le prix total des mêmes trains sans prétendre au cumul de réductions. Renvoyer au guide Avantage existant pour le détail.
-- Préserver les données utiles déjà présentes: 19 € par commande familiale, justificatifs et photos, cartes individuelles, formats physique/dématérialisé, contrôle, délai non garanti, validité et expiration à la majorité d'un enfant, renouvellement et perte. Rendre visible l'accès au portail officiel sans inventer de délai ni de tarif promotionnel.
+Les familles recomposées peuvent également en bénéficier selon la garde des enfants et la composition du foyer. Des conditions de nationalité et de résidence ou d'activité régulière en France s'appliquent : consultez les cas prévus par [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F15292), notamment si un parent est étranger.
 
-## Sources de départ
-- Service-Public, Carte familles nombreuses: https://www.service-public.gouv.fr/particuliers/vosdroits/F15292
-- Portail officiel, FAQ et demande: https://www.carte-familles-nombreuses.gouv.fr/faq
-- SNCF Voyageurs, Familles nombreuses: https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/en-france/tarifs-grandes-lignes/familles-nombreuses/
-- SNCF Connect, Carte Avantage Adulte: https://www.sncf-connect.com/catalogue/description/carte-avantage-adulte
+Il existe un cas distinct pour les **parents ayant élevé au moins cinq enfants, désormais tous majeurs et plus à charge** : chaque parent éligible peut obtenir une carte valable six ans, donnant notamment droit à une réduction ferroviaire de 30 %.
 
-## Affiliation
-Aucune offre partenaire naturelle vérifiée pour cette démarche ou le choix du tarif ferroviaire; ne pas ajouter d'hébergement ni de lien commercial artificiel.
+## Train : quel taux de réduction pour votre famille ?
 
-## Continuations internes
-- Lier le guide existant « Carte Avantage Adulte SNCF » pour le calcul de rentabilité, les voyageurs accompagnants et les conditions de trajet, sans reproduire tout son contenu.
-- Conserver le renvoi au guide « Billet congé annuel SNCF » comme option distincte pour un aller-retour éligible.
+Sur les trains TGV INOUI, TER et INTERCITÉS concernés, les taux habituels pour les parents et enfants mineurs titulaires d'une carte sont les suivants :
+
+- **3 enfants mineurs** : 30 % ;
+- **4 enfants mineurs** : 40 % ;
+- **5 enfants mineurs** : 50 % ;
+- **6 enfants mineurs ou plus** : 75 %.
+
+**Si la famille a toujours au moins trois enfants à charge, mais seulement un ou deux encore mineurs, le taux est de 30 %.** Il ne faut donc pas conclure automatiquement à la perte de tous les droits au 18e anniversaire du troisième enfant.
+
+La réduction se calcule sur un **tarif ferroviaire de référence** (plein tarif Loisir ou base de seconde classe selon le train), et non nécessairement sur le billet promotionnel le moins cher. La carte peut être utilisée en première ou seconde classe, selon les conditions du transporteur. Avant de payer, comparez le montant final pour les mêmes voyageurs, le même train et la même date. Les règles sur les bagages et les poussettes sont détaillées dans notre guide pour [voyager en train avec des enfants](/articles/voyages/voyager-train-enfants-ete-2026-conseils/).
+
+Pour renseigner la carte sur SNCF Connect, ouvrez **« Qui voyage ? »**, puis **« Cartes et abonnements »**, choisissez **« Famille »** et le taux indiqué sur votre carte, avant de valider le profil. Faites-le pour **chaque voyageur qui dispose de sa propre carte** ; [SNCF Connect détaille cette manipulation](https://www.sncf-connect.com/aide/tarifs-speciaux-militaire-carte-famille-nombreuse-groupe-conge-annuel).
+
+## En Île-de-France : 50 % sur des titres éligibles
+
+La Carte Familles Nombreuses peut également donner droit à des **tickets à moitié prix** sur les réseaux franciliens qui acceptent cette réduction, notamment certains titres Métro-Train-RER et Bus-Tram. Les **dessertes aéroportuaires sont exclues** de cette réduction, et tous les forfaits ne sont pas automatiquement concernés. Vérifiez le titre avant de l'acheter sur la page d'[Île-de-France Mobilités consacrée aux familles nombreuses](https://www.iledefrance-mobilites.fr/tarifs-reduits-familles-nombreuses).
+
+Les réductions des enseignes partenaires sont distinctes : chaque enseigne fixe ses offres et ses conditions. Le taux ferroviaire de votre carte n'est donc pas le pourcentage accordé partout.
+
+## Carte Avantage Famille, Carte Avantage Adulte : quelle différence ?
+
+L'expression **« Carte Avantage Famille »** peut désigner une ancienne offre commerciale de la SNCF, évoquée dans ses [anciennes informations sur les voyages en famille](https://www.sncf-connect.com/fr-be/article/quelle-formule-choisir-pour-votre-famille-80780). Elle ne désigne pas la Carte Familles Nombreuses délivrée via le portail public. Pour les voyages actuels, SNCF Connect présente notamment la **Carte Avantage Adulte**.
+
+La [Carte Avantage Adulte](https://www.sncf-connect.com/catalogue/description/carte-avantage-adulte) coûte **49 € pour un an hors promotion** et s'adresse aux 27-59 ans. Sur les trains éligibles, elle prévoit 30 % pour le titulaire et un accompagnant de plus de 12 ans, ainsi que 60 % pour **jusqu'à trois enfants accompagnants de 4 à 11 ans**, selon les conditions de voyage et de réservation. Les trajets en semaine sans enfant, les allers simples et les TER ne suivent pas tous les mêmes règles.
+
+**Avec un ou deux enfants**, la Carte Familles Nombreuses n'est en principe pas accessible dans le régime familial classique : il faut comparer les billets ordinaires et les éventuelles offres commerciales. **Avec trois enfants ou plus**, n'additionnez pas les taux des deux cartes sur un même billet : calculez le prix total avec chaque formule séparément, en tenant compte des 49 € éventuels de la Carte Avantage Adulte. Notre guide [Carte Avantage Adulte SNCF en famille](/articles/bons-plans/carte-avantage-adulte-sncf-quand-est-elle-interessante-avec-des-enfants/) détaille ses conditions et sa rentabilité. Pour un aller-retour éligible, le [billet congé annuel SNCF](/articles/bons-plans/billet-conge-annuel-sncf-famille-reduction/) est une autre formule à comparer, sans cumul de réductions.
+
+## Comment demander la carte pour 19 € ?
+
+La démarche commence sur le [portail officiel de la Carte Familles Nombreuses](https://www.carte-familles-nombreuses.gouv.fr/home) : testez l'éligibilité avec « Commander vos cartes », créez votre espace et renseignez tous les bénéficiaires. **Les frais de dossier sont de 19 € TTC pour l'ensemble des cartes d'une même commande**, et non par personne.
+
+Si vous êtes allocataire de la Caf ou de la MSA, la récupération sécurisée de vos données via FranceConnect peut éviter une partie des justificatifs ; les photographies d'identité restent nécessaires. Sinon, le portail demande les justificatifs d'identité et de situation familiale adaptés à votre dossier. Relisez soigneusement les noms, dates de naissance et la composition du foyer avant le paiement : certaines erreurs peuvent nécessiter d'annuler puis de recommencer la commande, avec de nouveaux frais.
+
+## Réception, validité et remplacement : ce qu'il faut prévoir
+
+**Après validation du dossier**, les cartes dématérialisées des commandes réalisées sur le portail actuel sont accessibles dans **« Mon compte » puis « Mes cartes »** et utilisables pour les trajets ferroviaires concernés. Les cartes physiques sont ensuite envoyées au domicile ; Service-Public indique un délai de réception pouvant aller jusqu'à **trois semaines après validation**. L'instruction du dossier elle-même peut durer plus longtemps si une pièce manque : ne comptez pas sur une date d'obtention garantie pour un départ imminent.
+
+La carte familiale est normalement **valable trois ans**. Si un enfant déclaré atteint 18 ans pendant cette période, **les cartes de la commande expirent à cette date** : la situation doit être réexaminée et les cartes renouvelées si les droits subsistent. Le renouvellement est une nouvelle commande à **19 €**.
+
+Chaque voyageur doit pouvoir présenter **sa propre carte valide** lors d'un contrôle avec un billet au tarif correspondant, sous peine de régularisation. Une carte dématérialisée peut être conservée accessible hors connexion, mais certains partenaires commerciaux demandent encore la carte physique.
+
+En cas de perte ou de vol, les cartes dématérialisées restent récupérables depuis l'espace personnel. Pour faire remplacer des cartes physiques, signalez la situation via la rubrique « Contact » du compte et prévoyez une **nouvelle commande payante de 19 €**.
 
 ## Article source exact à préserver et améliorer
 
