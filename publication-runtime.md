@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,78 +14,127 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Lozère
 - Région: Occitanie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Le Parc des Loups du Gévaudan, à Sainte-Lucie (Saint-Léger-de-Peyre, Lozère), en famille. Titre de travail : « Parc des Loups du Gévaudan en famille : observer les meutes sans confondre légende et vrai loup ». Angle : une sortie nature d'environ 3 heures, visite commentée incluse, qui aide les enfants à passer du mythe de la Bête du Gévaudan à l'observation réelle du comportement des loups, avec les points de vigilance pratiques (calendrier d'ouverture discontinu, froid d'altitude, accès partiel en fauteuil). Le parc, présenté par son exploitant comme le plus grand parc à loups d'Europe, fait vivre une centaine de loups en semi-liberté dans un espace boisé de Margeride, à plus de 1 000 m d'altitude, près de Marvejols.
-
-## Besoin du lecteur
-Savoir si la visite vaut le déplacement avec des enfants et comment la réussir : ce qu'on y voit réellement (plusieurs sous-espèces, points de vision, animations des soigneurs), le rôle de la visite guidée incluse dans le billet pour repérer des animaux qui se reposent une partie de la journée, la durée à prévoir (environ 3 heures selon la billetterie officielle), les périodes d'ouverture à vérifier avant de partir (le parc ferme une partie de l'hiver : l'office de tourisme de Mende annonce une réouverture du 19 décembre 2026 au 3 janvier 2027, puis du 6 février au 7 novembre 2027 ; revérifier les jours exacts, notamment 25 décembre et 1er janvier, sur le calendrier officiel avant publication), les tarifs relevés (16 € adulte dès 12 ans, 13 € enfant de 3 à 11 ans, gratuit avant 3 ans), l'équipement à prévoir en altitude, et l'accessibilité seulement partielle du parcours en fauteuil roulant, avec accompagnement recommandé.
-
-## Valeur éditoriale
-Distinguer clairement légende et animal réel sans sensationnalisme, ce que les pages officielles font peu pour un public familial. Expliquer pourquoi la visite commentée change l'expérience (les loups peuvent dormir à l'ombre ; le guide connaît leurs habitudes), comment préparer les enfants à une observation patiente plutôt qu'à un spectacle garanti, et comment articuler la sortie avec un week-end en Margeride (Marvejols à proximité, billet jumelé web Loups + Bisons d'Europe existant, à mentionner sans en faire le sujet). Éviter de recopier les horaires et tarifs sans date de vérification : ce sont des faits datés, à reconfirmer auprès du parc au moment de la rédaction.
-
-## Affiliation
-Aucune offre billet vérifiée chez les partenaires attractions : les recherches ciblées GetYourGuide, Tiqets et Klook n'ont retourné aucune fiche exacte pour ce parc ; ne pas inventer de lien billet, la billetterie officielle reste la référence. Hébergement secondaire vérifié : Expedia.fr, Brit Hotel Confort Marvejols (3 étoiles, 27-bis avenue Théophile Roussel, 48100 Marvejols, à environ 10 minutes de route du parc), fiche exacte : https://www.expedia.fr/Marvejols-Hotel-Brit-Hotel-De-Marvejols-Mende.h3769223.Description-Hotel — parking gratuit, aire de jeux, petit déjeuner en supplément, piscine extérieure (saisonnière, ne pas la vendre en hiver). Limites relevées sur la fiche Expedia au 18 décembre 2026 : chambres affichées jusqu'à 3 personnes, pas de lit d'appoint ni de lit bébé ; le présenter comme une étape pratique pour une petite famille et inviter à vérifier capacité, tarifs et conditions aux dates choisies, sans affirmer de prix.
-
-## Sources de départ
-- Site officiel du parc (présentation, hébergements, accès aux pages horaires et tarifs) : https://www.loupsdugevaudan.com/
-- Billetterie officielle (tarifs, visite guidée incluse, durée conseillée de 3 heures) : https://selo.qweekle.shop/loupsdugevaudan/billetterie
-- Office de tourisme Mende Cœur de Lozère, fiche du parc (périodes d'ouverture 2026-2027, tarifs, cinq sous-espèces) : https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/sites-touristiques-incontournables/parc-des-loups-du-gevaudan-sainte-lucie-saint-leger-de-peyre-fr-266667/
-- Pass'Lozère (accès, gare de Marvejols, accessibilité partielle ; ses dates d'ouverture y sont anciennes, ne pas les reprendre sans recoupement officiel) : https://pass.lozere.fr/en/207-selo
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Parc des Loups du Gévaudan en famille: observer les meutes sans confondre légende et vrai loup"
+subtitle: "À Sainte-Lucie, en Margeride, une visite guidée incluse aide les enfants à regarder l'animal réel plutôt qu'à attendre un spectacle"
+summary: "En Lozère, le Parc des Loups du Gévaudan se visite en famille avec un guide: meutes, horaires discontinus, tarifs et conseils pour bien préparer la sortie."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Parc des Loups du Gévaudan"
+  - "sortie famille Lozère"
+  - "loups Margeride"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Saint-Léger-de-Peyre"
+  department: "Lozère"
+  region: "Occitanie"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Parc des Loups du Gévaudan, présentation officielle"
+    url: "https://www.loupsdugevaudan.com/"
+  - title: "Parc des Loups du Gévaudan, horaires et calendriers d'ouverture officiels"
+    url: "https://www.loupsdugevaudan.com/horaires/"
+  - title: "Parc des Loups du Gévaudan, tarifs et billetterie officiels"
+    url: "https://www.loupsdugevaudan.com/tarifs-billeterie/"
+  - title: "Parc des Loups du Gévaudan, visites et animations officielles"
+    url: "https://www.loupsdugevaudan.com/visites/"
+  - title: "Office de tourisme Mende Cœur de Lozère, fiche du Parc des Loups du Gévaudan"
+    url: "https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/sites-touristiques-incontournables/parc-des-loups-du-gevaudan-sainte-lucie-saint-leger-de-peyre-fr-266667/"
+  - title: "Pass'Lozère, Parc des Loups du Gévaudan"
+    url: "https://pass.lozere.fr/en/207-selo"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Le Parc des Loups du Gévaudan se trouve à Sainte-Lucie, hameau de Saint-Léger-de-Peyre, dans les bois de la Margeride, à plus de 1 000 mètres d'altitude et à proximité de Marvejols. Présenté par son exploitant comme [le plus grand parc à loups d'Europe](https://www.loupsdugevaudan.com/), il fait vivre plus d'une centaine de loups en semi-liberté. Pour une famille, l'intérêt n'est pas seulement de « voir un loup »: c'est de comprendre comment vivent les meutes, et de remettre à sa place la Bête du Gévaudan, cette créature mystérieuse qui a terrorisé la région au XVIIIe siècle et nourri durablement l'imaginaire local.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Cinq sous-espèces, un parcours en pente
+
+L'[office de tourisme de Mende](https://www.mende-coeur-lozere.fr/a-voir-et-a-faire/sites-touristiques-incontournables/parc-des-loups-du-gevaudan-sainte-lucie-saint-leger-de-peyre-fr-266667/) recense cinq sous-espèces de *Canis lupus* dans le parc: loups du Canada, de Sibérie, de Mongolie, arctiques et de Pologne. On les observe depuis des points de vue aménagés - baies vitrées, promontoires - le long d'un [chemin naturel et pentu](https://www.loupsdugevaudan.com/visites/). Ce n'est donc pas une promenade plate de zoo: prévoyez des chaussures de randonnée ou de sport, et adaptez les vêtements à l'altitude, où le froid peut surprendre même lorsque la plaine est douce.
+
+Comptez environ trois heures pour la visite, visite guidée comprise, selon les [informations pratiques de Pass'Lozère](https://pass.lozere.fr/en/207-selo). C'est un bon format avec des enfants: assez long pour s'immerger, sans occuper toute la journée.
+
+## La visite guidée change tout
+
+Le billet inclut une visite commentée d'une heure, animée par les soigneurs, proposée à 10 h 30, 14 h et 15 h 30, avec un départ supplémentaire à 17 h en juillet et août, d'après la [page officielle des visites](https://www.loupsdugevaudan.com/visites/). Elle vaut vraiment le détour, et pas seulement pour les explications sur la vie des meutes.
+
+Les loups sont des animaux craintifs qui dorment une partie de la journée, souvent à l'ombre. Pendant la visite guidée, ils sont sollicités avec des friandises, donc plus visibles et plus actifs. Le guide sait aussi où regarder. Préparez tout de même les enfants à une observation patiente: le parc le dit lui-même, il n'est pas toujours possible de voir tous les loups lors d'une visite. Ceux qui arrivent en espérant un spectacle garanti risquent d'être déçus; ceux qui viennent observer un animal sauvage dans son rythme, beaucoup moins.
+
+Des points rencontre de vingt minutes, inclus dans l'entrée, permettent en plus d'échanger avec les spécialistes dans l'espace « loup imaginaire », un bon moment pour les questions des enfants sur la légende. Les nourrissages ont lieu les lundis, mercredis et vendredis après-midi, à des horaires variables selon la saison.
+
+## Vérifiez le calendrier avant de partir
+
+C'est le point de vigilance principal: le parc ne suit pas un calendrier simple. Il ferme une partie de l'hiver et certains jours en basse saison. Les [calendriers officiels d'ouverture](https://www.loupsdugevaudan.com/horaires/) montrent par exemple, pour la fin 2026, une ouverture du 19 au 24 décembre puis du 26 au 31 décembre, de 10 h à 17 h, mais une fermeture le 25 décembre. Début 2027, le parc est fermé le 1er janvier, ouvert les 2 et 3 janvier, puis fermé jusqu'à la réouverture du 6 février. Les horaires varient ensuite selon la saison, jusqu'à 19 h en plein été.
+
+Autrement dit, ne partez pas sur la seule foi d'une période d'ouverture annoncée par un annuaire: consultez le calendrier officiel du jour exact de votre visite, surtout autour des fêtes et en dehors des vacances scolaires.
+
+## Tarifs et accès
+
+Au 18 décembre 2026, la [billetterie officielle](https://www.loupsdugevaudan.com/tarifs-billeterie/) affiche le billet journée, visite commentée et animations incluses, à 16 € pour les adultes et les enfants dès 12 ans, 13 € pour les enfants de 3 à 11 ans, et gratuit avant 3 ans. Des tarifs réduits existent pour les visiteurs en situation de handicap. Un billet combiné vendu uniquement en ligne associe le parc à la Réserve des bisons d'Europe, à une quarantaine de minutes de route: une idée pour un week-end en Margeride, à utiliser le même jour ou à des jours différents dans les douze mois suivant l'achat.
+
+En voiture, on rejoint le parc par l'A75, sortie 37, puis la D809, ou depuis Marvejols en suivant la direction d'Aumont-Aubrac. La gare la plus proche est celle de Marvejols, mais il faut ensuite un taxi ou un véhicule pour terminer le trajet; une navette estivale liO dessert le parc certains jours en été. Le détail des accès figure sur la [fiche Pass'Lozère](https://pass.lozere.fr/en/207-selo).
+
+Dernier point à connaître avant de venir: seule une partie du parcours est accessible en fauteuil roulant, et l'accompagnement y est indispensable. Le parc invite à le contacter avant la visite pour préparer au mieux l'accès, plutôt que de découvrir les limites du terrain sur place.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,4 +163,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
