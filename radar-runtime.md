@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Musée de l’Illusion à Lille: une visite à partager en famille"
-subtitle: Perspectives, reflets et sensations, le temps d’une étape près des gares
-summary: Trois expériences à partager, les tarifs familiaux et les repères pratiques pour intégrer le Musée de l’Illusion dans une journée à Lille.
+subtitle: Illusions à essayer avec les enfants, tarifs et horaires des fêtes de Noël 2026-2027, près des gares de Lille
+summary: "Musée de l'Illusion à Lille en famille : parcours interactif, billets adulte et enfant, pack famille à 49 €, animations de Noël et horaires exceptionnels jusqu'au 3 janvier 2027."
 slug: musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille
 status: published
 publishedAt: 2026-11-25T04:18:30+01:00
 updatedAt: null
 category: voyages
-readingTime: 5
+readingTime: 6
 publicationOrigin: region
 location:
   city: Lille
@@ -94,27 +97,35 @@ image:
   src: /images/articles/2026/11/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille.webp
   alt: La Grand-Place de Lille, dans le centre historique
 sources:
-  - title: "Musée de l’Illusion Lille: les installations"
+  - title: "Musée de l'Illusion Lille : les expériences"
     url: https://www.museumofillusions.com/fr/lille/exhibits/
-  - title: "Museum of Illusions Madrid: comprendre la Chaise Beuchet"
+    accessedAt: 2026-12-18
+  - title: "Museum of Illusions : le principe de la Chaise Beuchet"
     url: https://museumofillusions.es/en/b-beuchet-chair-optical-illusion/
-  - title: "Musée de l’Illusion Lille: FAQ"
+  - title: "Musée de l'Illusion Lille : FAQ, durée et conditions de visite"
     url: https://www.museumofillusions.com/fr/lille/faq/
-  - title: "Musée de l’Illusion Lille: adresse, horaires et tarifs"
-    url: https://museedelillusion.fr/contact/lille/
-  - title: "Musée de l’Illusion Lille: offre temporaire pour les enfants"
-    url: https://museedelillusion.fr/current-event/1-billet-adulte-achete-1-billet-enfant-offert-lille/
-  - title: "Office de tourisme de Lille: musées et sites touristiques"
+    accessedAt: 2026-12-18
+  - title: "Musée de l'Illusion Lille : tarifs, horaires et accès"
+    url: https://www.museumofillusions.com/fr/lille/contact/
+    accessedAt: 2026-12-18
+  - title: "Musée de l'Illusion Lille : la Saison des Surprises, du 1er décembre 2026 au 3 janvier 2027"
+    url: https://www.museumofillusions.com/fr/lille/events/the-season-of-surprises-christmas-2026-museum-of-illusions-lille/
+    accessedAt: 2026-12-18
+  - title: "Musée de l'Illusion Lille : conditions de la promotion enfant KIDSFREE"
+    url: https://www.museumofillusions.com/fr/lille/events/buy-1-adult-ticket-get-1-kids-ticket-free/
+    accessedAt: 2026-12-18
+  - title: "Office de tourisme de Lille : musées et sites touristiques"
     url: https://www.lilletourism.com/explorer/lille-et-ses-environs/musees-et-sites-touristiques/
-  - title: "Accor: suites et équipements du Novotel Suites Gare Lille Europe"
+  - title: "Accor : suites et équipements du Novotel Suites Gare Lille Europe"
     url: https://all.accor.com/hotel/5240/index.fr.shtml
+    accessedAt: 2026-12-18
 affiliate:
   enabled: true
   type: travel
   destination: Lille
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/voyages/(2026)/(11)/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille/index.md
   targetSha: bc166d5ba4a99122a5f96d06918e652d68035e30
@@ -141,38 +152,93 @@ radar:
       - musee de l'illusion lille
       - museum illusies lille
       - musée de l illusion lille
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
-Actualiser utilement l'article existant sur le Musée de l'Illusion à Lille, visite interactive près des gares, pour préparer une sortie en famille avec les horaires et activités spéciales de Noël 2026-2027. Conserver l'approche concrète des trois illusions (Chaise Beuchet, Salle de l'Infini, Tunnel Vortex).
+À deux pas des gares de Lille-Flandres et Lille-Europe, le **Musée de l'Illusion de Lille** fait jouer les familles avec la perspective, les miroirs et les sensations de mouvement. On peut y passer **45 à 90 minutes** en prenant le temps de refaire une photo ou de comprendre une illusion. Pendant les vacances de Noël 2026, des animations saisonnières s'ajoutent au parcours habituel, mais les horaires changent certains jours.
 
-## Pourquoi cette mission
-Le snapshot signale 98 impressions lors du pic puis 34 sur la période récente, mais aucune requête comparable ne permet d'établir la cause : ne pas attribuer la baisse à une perte de classement. Lacune indépendante confirmée : l'article présente les horaires habituels comme référence malgré les horaires modifiés des fêtes et ne mentionne pas la « Saison des Surprises » en cours jusqu'au 3 janvier 2027. Son code KIDSFREE arrive à échéance : le visuel de l'événement indique le 18 décembre, bien que ses conditions évoquent le 19 décembre (un samedi non éligible puisque l'offre s'applique du lundi au vendredi).
+## Trois illusions à tester ensemble
 
-## Décision du lecteur
-Déterminer si la visite convient à ses enfants, calculer le coût et sélectionner le créneau réellement ouvert, avec ou sans activité de Noël, puis réserver sans confondre prix permanents et offres limitées.
+<!-- article-image-body:01 -->
 
-## Faits à traiter
-- Préserver les tarifs stables constatés : adulte dès 16 ans 19 €, enfant 4-15 ans 13 €, moins de 4 ans gratuit, pack 2 adultes + 2 enfants 49 € ; enfants de moins de 12 ans accompagnés ; durée indicative 45 à 90 min, réservation prioritaire, accès PMR et contraintes de nourriture.
-- Mettre en avant les horaires spéciaux vérifiés : 18 décembre 10 h-21 h ; samedis 19 et 26 décembre et 2 janvier 10 h-21 h ; 24 et 31 décembre 10 h-18 h ; 25 décembre et 1er janvier 11 h-20 h. Reprendre les horaires ordinaires en dehors des exceptions, inviter à confirmer le créneau avant achat.
-- Présenter brièvement « Saison des Surprises » du 1er décembre au 3 janvier : décors/illusions de Noël, lutin les après-midis de week-end, courrier au lutin jusqu'au 24 décembre, pull de Noël du 19 décembre au 3 janvier, photo numérique offerte ; avantage spécifique le 25 décembre réservé aux visiteurs prénommés Noël/Noëlle sous conditions. Éviter la liste promotionnelle exhaustive et les affirmations sans vérification.
-- Corriger/retirer dès expiration la promotion KIDSFREE : du lundi au vendredi, 1 enfant de 4 à 12 ans gratuit par adulte, code web, non cumulable ; page d'événement datée jusqu'au 18 décembre 2026 (conditions mentionnant le 19 sans samedi admissible). Ne pas la présenter comme valable pendant les vacances scolaires.
-- Préserver le repérage 101 avenue Le Corbusier, gares Lille-Flandres et Lille-Europe, parking Euralille Gare A, proposition de promenade Grand'Place et maillage existant. Ne pas supprimer les photos/crédits existants.
+![Exemple du principe de la chaise de Beuchet sur le parcours optique de Wetzlar, en Allemagne](/images/articles/2026/11/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille-body-01.webp)
 
-## Sources de départ
-- Musée de l'Illusion Lille, horaires, tarifs, accessibilité : https://www.museumofillusions.com/fr/lille/contact/
-- Musée de l'Illusion Lille, Noël 2026-2027 : https://museedelillusion.fr/current-event/du-1er-decembre-au-3-janvier-cest-la-saison-des-surprises-5/
-- Musée de l'Illusion Lille, promotion enfants et conditions : https://www.museumofillusions.com/fr/lille/events/buy-1-adult-ticket-get-1-kids-ticket-free/
-- Musée de l'Illusion Lille, FAQ : https://www.museumofillusions.com/fr/lille/faq/
-- Accor, Novotel Suites Gare Lille Europe : https://all.accor.com/hotel/5240/index.fr.shtml
+<!-- /article-image-body:01 -->
 
-## Affiliation
-- Billetterie principale : conserver et revérifier le lien GetYourGuide vers la fiche exacte de l'entrée au Musée de l'Illusion Lille (https://www.getyourguide.com/fr-fr/lille-l643/lille-admission-ticket-to-the-museum-of-illusion-t957830/). La fiche était accessible et proposait le billet d'entrée ; les tarifs et conditions se vérifient au choix des participants/dates. Ne pas renvoyer en parallèle vers une billetterie officielle concurrente.
-- Week-end : conserver la fiche existante du Novotel Suites Gare Lille Europe sur Booking.com (https://www.booking.com/hotel/fr/suitehotel-lille-europe.fr.html). Repli web obtenu après l'accès direct partiel : identité, boulevard de Turin, hôtel proche de Lille-Europe, suites 30 m², configurations 3 ou 4 voyageurs, micro-ondes confirmés par Accor. Capacité exacte, équipements enfants, tarif, caution éventuelle, disponibilité et annulation à vérifier pour la formule retenue ; aucun test de tracking réalisé.
+### La Chaise Beuchet : devenir minuscule sur une photo
 
-## Continuations internes
-- Préserver le lien vers le guide Fam Space « week-end gourmand à Lille » pour les pauses et la restauration sans le redévelopper.
-- Prévoir un `reviewAt` après le 3 janvier 2027 pour retirer l'offre saisonnière tout en conservant la page evergreen, plutôt qu'une actualisation cosmétique.
+Une personne assise paraît beaucoup plus petite qu'une autre restée debout. La chaise est constituée d'éléments placés à différentes distances : vus depuis un point précis, ils semblent réunis en un seul meuble. Le réseau des musées explique ce [jeu de perspective de la Chaise Beuchet](https://museumofillusions.es/en/b-beuchet-chair-optical-illusion/).
+
+Prenez une photo, puis décalez-vous pour que l'alignement disparaisse. Les enfants peuvent ensuite choisir le cadrage pendant qu'un adulte devient le personnage miniature.
+
+### La Salle de l'Infini : retrouver la vraie silhouette
+
+Les miroirs multiplient les reflets et donnent l'impression que la pièce se prolonge sans fin. Avec un jeune enfant, le jeu consiste à retrouver la personne réelle ; avec un plus grand, à identifier les limites de la salle derrière les répétitions d'images.
+
+### Le Tunnel Vortex : un passage fixe dans un décor qui tourne
+
+Le décor en rotation peut donner le sentiment de perdre l'équilibre alors que le chemin ne bouge pas. L'effet surprend parfois davantage que les jeux de miroirs : un enfant qui ne souhaite pas traverser peut simplement observer.
+
+## Quel âge pour en profiter ?
+
+Les plus jeunes apprécient souvent de voir leurs parents changer de taille ou se multiplier dans les miroirs, sans chercher à comprendre comment cela fonctionne. Les enfants plus âgés peuvent décrypter les perspectives et inventer leurs propres mises en scène ; les adolescents s'amusent volontiers avec les photos.
+
+Le musée convient surtout aux familles qui aiment observer et essayer. Pour des enfants ayant besoin de courir, complétez plutôt la visite par une promenade en extérieur.
+
+## Quel billet choisir pour la famille ?
+
+Les tarifs de référence annoncés par le musée sont de **19 € par adulte dès 16 ans**, **13 € par enfant de 4 à 15 ans**, et **gratuit jusqu'à 3 ans inclus**. Le **pack famille à 49 €** réunit deux adultes et deux enfants de 4 à 15 ans, au lieu de **64 €** en billets individuels. Il existe aussi des tarifs réduits sur justificatif pour certaines catégories de visiteurs.
+
+Pour une entrée simple, vous pouvez [réserver le Musée de l'Illusion de Lille sur GetYourGuide](https://www.getyourguide.com/fr-fr/lille-l643/lille-admission-ticket-to-the-museum-of-illusion-t957830/). Vérifiez la disponibilité et le montant total pour les âges de vos enfants et votre date de visite : le pack famille et les promotions du musée ne sont pas nécessairement proposés par les revendeurs. Une réservation à l'avance est préférable, les visiteurs ayant réservé étant prioritaires sur les achats à l'accueil.
+
+**La promotion KIDSFREE**, qui offrait un billet pour un enfant de 4 à 12 ans par billet adulte du lundi au vendredi sous conditions, **ne couvre pas les visites à partir du samedi 19 décembre 2026**. Ne calculez donc pas le prix des vacances de Noël en supposant cette remise disponible.
+
+## Noël 2026 : quelles animations jusqu'au 3 janvier ?
+
+La **Saison des Surprises** se déroule du **1er décembre 2026 au 3 janvier 2027**. Le musée annonce des décors de fête et une ambiance musicale autour de ses illusions, ainsi que plusieurs rendez-vous pour les enfants :
+
+- **Les après-midi des week-ends de décembre et des 2-3 janvier**, le lutin farceur circule dans les salles et propose notamment des photos et des tatouages éphémères.
+- **Jusqu'au 24 décembre**, les enfants peuvent écrire au lutin et participer aux surprises du calendrier de l'Avent.
+- **Du 19 décembre au 3 janvier**, les visiteurs portant un pull de Noël peuvent recevoir une douceur en chocolat à l'accueil. Un photobooth permet aussi d'obtenir gratuitement une photo numérique, l'impression étant facultative et payante.
+- **Le 25 décembre**, une personne prénommée Noël ou Noëlle peut bénéficier d'une entrée offerte en présentant une pièce d'identité, à condition d'être accompagnée d'au moins une personne ayant acheté son billet.
+
+Ces animations complètent la visite habituelle : elles ne garantissent pas la présence du lutin à chaque créneau.
+
+### Quels horaires pendant les fêtes ?
+
+En temps normal, le musée annonce **10 h à 20 h du dimanche au mercredi** et **10 h à 22 h du jeudi au samedi**. Plusieurs jours de décembre et de début janvier font exception :
+
+- **Vendredi 18 décembre** : 10 h à 21 h.
+- **Samedis 19 et 26 décembre et 2 janvier** : 10 h à 21 h.
+- **Jeudis 24 et 31 décembre** : 10 h à 18 h.
+- **Vendredi 25 décembre** : 11 h à 20 h.
+- **Vendredi 1er janvier 2027** : la page officielle des horaires annonce **11 h à 20 h**, tandis que la page de l'événement de Noël indique **10 h à 20 h**. Pour cette date, vérifiez l'heure réellement proposée par la billetterie avant de partir.
+
+Les horaires spéciaux priment sur les horaires habituels. Si vous avez un train à prendre, ne choisissez pas la dernière entrée de la journée sans marge de retour.
+
+## Accès, durée et confort avec les enfants
+
+<!-- article-image-body:02 -->
+
+![La gare de Lille-Europe, à proximité du musée de l’Illusion](/images/articles/2026/11/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille-body-02.webp)
+
+*Photo: [Marc Ryckaert ( MJJR )](https://commons.wikimedia.org/wiki/File:Gare_Lille_Europe_R01.jpg) - [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Le musée se trouve au **101 avenue Le Corbusier, à Lille**, près des gares Lille-Flandres et Lille-Europe. En voiture, le parking signalé par le musée est **Euralille Gare A**. Prévoyez le temps de traverser le quartier des gares si vous venez avec une poussette ou des bagages.
+
+Le parcours est **accessible aux fauteuils roulants** ; certains dispositifs comportent toutefois des sols inclinés ou des effets lumineux, à éviter si nécessaire. **Les enfants de moins de 12 ans doivent être accompagnés d'un adulte**. La nourriture et les boissons sont interdites dans les salles : prévoyez le goûter après la visite.
+
+## Prolonger la sortie dans Lille
+
+La Grand'Place et la Vieille Bourse permettent de prolonger la journée dans le centre, sans multiplier les visites payantes. Pour organiser une pause et trouver des spécialités locales, notre guide des [gaufres et estaminets en famille à Lille](/articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/) propose quelques idées.
+
+## Où dormir près de Lille-Europe ?
+
+Pour transformer la sortie en week-end, le [Novotel Suites Lille Europe sur Booking.com](https://www.booking.com/hotel/fr/suitehotel-lille-europe.fr.html) se trouve **boulevard de Turin**, juste à côté de la gare Lille-Europe. La fiche de cet hôtel a été retrouvée sur Booking.com et recoupée avec les informations d'Accor : il propose des **suites d'au moins 30 m² avec micro-ondes**, dont certaines peuvent accueillir **quatre personnes**, avec un lit double et des couchages supplémentaires. Des lits bébé peuvent être demandés selon les disponibilités.
+
+La capacité exacte dépend de la suite sélectionnée. Saisissez l'âge de tous les enfants et vérifiez les lits, le petit-déjeuner, le stationnement, toute caution éventuelle, les prix et les conditions d'annulation **pour vos dates précises** avant de confirmer la réservation.
 
 ## Article source exact à préserver et améliorer
 
