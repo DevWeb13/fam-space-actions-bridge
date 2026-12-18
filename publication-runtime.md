@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,91 +14,158 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Isère
 - Région: Auvergne-Rhône-Alpes
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Titre de travail: « Ravioles du Dauphiné en Isère: bien les choisir et les cuisiner en famille ». Guide de cuisine domestique centré sur les petites pâtes farcies au fromage et au persil, spécialité du Dauphiné, notamment du Royans et du secteur de Saint-Marcellin. Distinguer les ravioles IGP des autres ravioles artisanales, sans confondre Isère et Drôme.
-
-## Besoin du lecteur
-
-Savoir choisir entre plaques fraîches et ravioles surgelées, prévoir les portions, réussir une cuisson sans déchirer les pâtes et préparer un repas familial rapide ou un gratin d'hiver. Identifier les producteurs isérois et comprendre les différences entre les produits.
-
-## Valeur éditoriale
-
-- Expliquer le lien avec le territoire et les signes de qualité, sans prétendre que toute raviole artisanale est IGP. L'office de tourisme distingue notamment Maison Rambert à Chatte et La Raviole des Gorges de la Bourne à Izeron des producteurs IGP qu'il recense.
-- Comparer les usages des plaques fraîches et des unités surgelées. Saint Jean indique une minute à frémissement pour ses fraîches et deux minutes pour ses surgelées; suivre les instructions propres au produit. Prélever à l'écumoire plutôt qu'à la passoire, éviter les gros bouillons, servir immédiatement.
-- Donner des repères de portions (le fabricant indique deux à trois plaques en plat principal, une à deux en accompagnement), à adapter au poids des plaques et à l'appétit.
-- Proposer deux préparations réellement distinctes: repas rapide avec fondue de poireaux et gratin au Bleu du Vercors-Sassenage. Vérifier les quantités, températures et temps auprès des recettes responsables; distinguer cuisson directe au four et pochage. Adapter aux familles sans imposer des ingrédients coûteux; signaler les allergènes et vérifier les recommandations officielles concernant les fromages au lait cru pour les jeunes enfants.
-- Les résultats publics proposent surtout des recettes isolées ou des tutoriels de cuisson: la valeur ajoutée est le parcours complet achat, choix du format, cuisson, repas. Produit disponible toute l'année, particulièrement adapté aux repas d'hiver.
-- Autres candidats examinés: Saint-Marcellin sec ou moelleux et Vercouline (raclette au bleu local). Le premier présente un angle plus étroit et des précautions liées au lait cru; le second est essentiellement une recette déjà proposée par les offices de tourisme. Écarter un nouveau panorama de recettes iséroises et un article sur les noix, déjà traités les 13 et 30 août 2026. Vérifier le contenu du panorama existant lors de la rédaction pour éviter de reproduire une éventuelle recette de ravioles.
-
-## Affiliation
-
-Aucune offre pertinente vérifiée. Recherche des catalogues indexés GetYourGuide, Tiqets, Klook, KKday et WeGoTrip sur les ravioles, Saint-Marcellin et la cuisine iséroise: aucune prestation adaptée à la préparation domestique identifiée. Les partenaires disponibles ne vendent pas les ingrédients de ce repas. Les hébergements, transports, city pass et autres services touristiques ne répondent pas au besoin du lecteur; ne pas transformer le guide de cuisine en séjour ou en visite artificielle. Conserver les liens utiles vers les producteurs et sources responsables.
-
-## Sources de départ
-
-- Office de tourisme Saint-Marcellin Vercors Isère, terroir, producteurs et recette: https://tourisme.saintmarcellin-vercors-isere.fr/sejourner/gastronomie/nos-specialites-locales/ravioles-dauphine/
-- Saint Jean, formats et cuisson: https://www.saint-jean.fr/les-ravioles-du-dauphine-igp
-- Saint Jean, préparation traditionnelle et portions: https://www.saint-jean.fr/les-recettes-creatives/fiche-produit/ravioles-du-dauphine-traditionnelles
-- Saint Jean, fondue de poireaux: https://www.saint-jean.fr/les-recettes-creatives/fiche-produit/raviole-comte-aop-12-mois-et-fondue-de-poireaux
-- Saint Jean, gratin au bleu: https://www.saint-jean.fr/les-recettes-creatives/fiche-produit/gratin-de-ravioles-au-bleu-de-sassenage
-- Département de l'Isère, produits du terroir: https://www.isere.fr/gastronomie/saveurs-d-isere-les-produits-phare
-- Office de tourisme, Bleu du Vercors-Sassenage: https://tourisme.saintmarcellin-vercors-isere.fr/sejourner/gastronomie/nos-specialites-locales/bleu-du-vercors/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "cuisine"
+title: "Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson"
+subtitle: "Plaques fraîches ou surgelées, portions et deux idées de repas aux saveurs du Vercors."
+summary: "Choisissez vos ravioles du Dauphiné, maîtrisez leur cuisson minute et préparez deux repas familiaux aux poireaux ou au bleu du Vercors."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "ravioles du Dauphiné"
+  - "cuisson ravioles"
+  - "ravioles Isère"
+  - "gratin de ravioles"
+  - "ravioles aux poireaux"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Isère"
+  region: "Auvergne-Rhône-Alpes"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Office de tourisme Saint-Marcellin Vercors Isère - Ravioles du Dauphiné"
+    url: "https://tourisme.saintmarcellin-vercors-isere.fr/sejourner/gastronomie/nos-specialites-locales/ravioles-dauphine/"
+  - title: "Saint Jean - Formats et cuisson"
+    url: "https://www.saint-jean.fr/les-ravioles-du-dauphine-igp"
+  - title: "Saint Jean - Préparation traditionnelle"
+    url: "https://www.saint-jean.fr/les-recettes-creatives/fiche-produit/ravioles-du-dauphine-traditionnelles"
+  - title: "Saint Jean - Fondue de poireaux"
+    url: "https://www.saint-jean.fr/les-recettes-creatives/fiche-produit/raviole-comte-aop-12-mois-et-fondue-de-poireaux"
+  - title: "Saint Jean - Gratin au bleu"
+    url: "https://www.saint-jean.fr/les-recettes-creatives/fiche-produit/gratin-de-ravioles-au-bleu-de-sassenage"
+  - title: "Ministère de l'Agriculture - Précautions relatives au lait cru"
+    url: "https://agriculture.gouv.fr/consommation-de-fromages-base-de-lait-cru-rappel-des-precautions-prendre"
+  - title: "Office de tourisme - Bleu du Vercors-Sassenage"
+    url: "https://tourisme.saintmarcellin-vercors-isere.fr/sejourner/gastronomie/nos-specialites-locales/bleu-du-vercors/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Les ravioles du Dauphiné sont de minuscules carrés de pâte farcis de fromage et de persil. Cette spécialité du Royans et du Dauphiné, à cheval entre l'Isère et la Drôme, a un avantage appréciable pour les repas familiaux: sa cuisson à l'eau ne prend que quelques minutes. Encore faut-il choisir le bon format et ne pas traiter ces pâtes délicates comme des raviolis ordinaires.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Reconnaître les ravioles du Dauphiné et les acheter en Isère
+
+L'indication géographique protégée (IGP) distingue les ravioles produites selon un cahier des charges contrôlé. La finesse de leur enveloppe et leur garniture fromagère les différencient des gros raviolis. Le Label Rouge est un signe de qualité distinct: vérifiez les logos sur le paquet plutôt que de vous fier à la seule mention « artisanales ».
+
+Dans le secteur de Saint-Marcellin, l'[office de tourisme recense les fabricants locaux](https://tourisme.saintmarcellin-vercors-isere.fr/sejourner/gastronomie/nos-specialites-locales/ravioles-dauphine/), dont la Maison Rambert à Chatte et La Raviole des Gorges de la Bourne à Izeron. Ces deux adresses figurent dans sa rubrique consacrée aux autres producteurs de ravioles, distincte de celle des producteurs IGP. Demandez les modalités de vente et la composition avant de vous déplacer. Les ravioles de Saint-Jean-en-Royans, autre localité de ce terroir, sont quant à elles fabriquées dans la Drôme.
+
+## Plaques fraîches ou ravioles surgelées ?
+
+Les plaques fraîches conviennent particulièrement à un repas préparé le jour même. Les petits carrés sont encore attachés les uns aux autres et se séparent pendant la cuisson. Gardez les plaques au réfrigérateur jusqu'au dernier moment.
+
+Les ravioles surgelées sont généralement déjà séparées. On peut prélever la quantité nécessaire et remettre immédiatement le reste du sachet au congélateur. Elles sont particulièrement pratiques pour un gratin ou un dîner improvisé.
+
+Le fabricant [Saint Jean propose les deux formats](https://www.saint-jean.fr/les-ravioles-du-dauphine-igp) et indique une cuisson à l'eau frémissante d'une minute pour ses ravioles fraîches, contre deux minutes pour les surgelées. Ces durées ne sont pas universelles: suivez celles du produit acheté.
+
+Pour prévoir les courses, la [préparation traditionnelle du fabricant](https://www.saint-jean.fr/les-recettes-creatives/fiche-produit/ravioles-du-dauphine-traditionnelles) conseille deux à trois plaques par personne en plat principal, une à deux en garniture. Adaptez ce repère au poids indiqué sur le paquet, à l'âge des enfants et à la présence de légumes ou d'autres accompagnements.
+
+## Réussir la cuisson sans déchirer les ravioles
+
+Préparez la sauce et les assiettes avant de mettre les pâtes dans l'eau.
+
+1. Chauffez une grande casserole d'eau, puis baissez le feu pour maintenir un léger frémissement.
+2. Retirez délicatement le papier séparant les plaques fraîches. Plongez-les par petites quantités, sans essayer de détacher chaque carré à la main. Pour les surgelées, suivez les indications du sachet.
+3. Séparez doucement les ravioles dans l'eau avec une écumoire et respectez le temps de cuisson indiqué.
+4. Sortez-les avec l'écumoire, laissez l'eau s'écouler au-dessus de la casserole et répartissez-les directement dans les assiettes.
+
+Évitez les gros bouillons, les mélanges vigoureux et le passage dans une passoire: la pâte risque de se rompre et de libérer sa farce. Servez aussitôt.
+
+## Ravioles sur fondue de poireaux: un dîner sans four
+
+Pour deux portions généreuses, prévoyez six plaques fraîches, deux poireaux, 30 g de beurre et 15 cl de crème. Cette version simplifiée s'inspire de la [recette de ravioles au Comté et poireaux de Saint Jean](https://www.saint-jean.fr/les-recettes-creatives/fiche-produit/raviole-comte-aop-12-mois-et-fondue-de-poireaux), sans garniture supplémentaire de fromage ni noix. Comptez environ 35 à 40 minutes au total, dont l'essentiel consacré aux légumes.
+
+- Fendez les poireaux, rincez-les soigneusement et coupez-les en fines rondelles.
+- Faites-les revenir dans le beurre, puis couvrez et poursuivez la cuisson à feu modéré pendant 25 à 30 minutes. Ajoutez un peu d'eau si nécessaire.
+- Incorporez la crème et assaisonnez légèrement.
+- Pochez les ravioles séparément, puis déposez-les sur les légumes chauds.
+
+Pour gagner du temps un soir de semaine, préparez la fondue à l'avance et réchauffez-la pendant que l'eau des ravioles chauffe.
+
+## Gratin de ravioles au Bleu du Vercors-Sassenage
+
+Le [Bleu du Vercors-Sassenage AOP](https://tourisme.saintmarcellin-vercors-isere.fr/sejourner/gastronomie/nos-specialites-locales/bleu-du-vercors/) est un fromage persillé du massif du Vercors, dont le goût relativement doux convient bien aux plats gratinés.
+
+Pour quatre personnes, la [recette de gratin du fabricant](https://www.saint-jean.fr/les-recettes-creatives/fiche-produit/gratin-de-ravioles-au-bleu-de-sassenage) prévoit 400 g de ravioles surgelées, 200 g de bleu, 200 g de lardons, un oignon, 50 cl de crème épaisse et du fromage râpé.
+
+Préchauffez le four à 180 °C. Répartissez les ravioles encore surgelées dans un plat avec l'oignon émincé, les lardons et le bleu coupé en dés. Ajoutez la crème, puis une fine couche de fromage râpé. Faites cuire environ 25 minutes, en vérifiant que le centre est bien chaud et les lardons entièrement cuits. Prolongez si nécessaire selon votre four et l'épaisseur du plat.
+
+**Il n'est pas nécessaire de pocher les ravioles avant ce gratin:** elles cuisent dans la crème. Une salade ou des légumes cuits accompagnent bien ce plat riche. Pour une version sans viande, vous pouvez omettre les lardons.
+
+## Les précautions pour les jeunes enfants
+
+Les ravioles traditionnelles contiennent généralement du blé, des œufs et du lait. Vérifiez l'étiquette, notamment en cas d'allergie. Les recettes comportant des noix ajoutent un allergène supplémentaire.
+
+Le [ministère de l'Agriculture rappelle les précautions concernant le lait cru](https://agriculture.gouv.fr/consommation-de-fromages-base-de-lait-cru-rappel-des-precautions-prendre): les enfants de moins de cinq ans doivent éviter les fromages au lait cru, sauf ceux à pâte pressée cuite comme le Comté ou l'Emmental. Ces recommandations concernent aussi les femmes enceintes et les personnes immunodéprimées.
+
+Pour leur portion de gratin, remplacez le bleu au lait cru par un fromage pasteurisé ou du Comté, et vérifiez également la composition de la farce des ravioles. Ne supposez pas qu'un fromage simplement fondu est nécessairement suffisamment chauffé. Les enfants peuvent participer à la préparation des légumes ou répartir le fromage dans le plat froid; un adulte s'occupe de l'eau chaude et du four.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -127,4 +194,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
