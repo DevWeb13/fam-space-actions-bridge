@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -60,13 +70,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -111,13 +114,15 @@ sources:
     url: https://www.alligator-bay.com/le-parc/infos-pratiques/
   - title: "Alligator Bay: venir au parc"
     url: https://www.alligator-bay.com/le-parc/venir-au-parc/
+  - title: "Alligator Bay: calendrier d'ouverture 2026"
+    url: https://www.alligator-bay.com/wp-content/uploads/2026/02/Ouverture-alligator-bay-fond-blanc.jpg
 affiliate:
   enabled: true
   type: travel
   destination: Beauvoir
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/voyages/(2026)/(11)/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite/index.md
   targetSha: f4bef9a8b6dc852ebbf7c13dd17fce026cc4c823
@@ -144,38 +149,86 @@ radar:
       - alligator baie
       - alligator bay photos
       - reptile mont saint michel
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
-Actualiser le guide d'Alligator Bay à Beauvoir, parc de reptiles à trois espaces près du Mont-Saint-Michel, afin qu'une famille prépare concrètement sa visite en hiver, sans sacrifier les informations permanentes et les bonnes observations de l'article.
+<!-- article-image-credit -->
+*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Alligator_Bay_de_Beauvoir_12.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article est marqué rapidDrop (89 puis 29 impressions sur deux périodes de trois jours), avec signal GSC `uncertain` et aucune requête comparable : la cause de la baisse de visibilité n'est pas établie. La lacune éditoriale indépendante est vérifiée : l'article dit de consulter les horaires d'hiver sans donner le calendrier utile des prochaines vacances, omet les créneaux des nourrissages d'hiver et les tarifs individuels réduits pour handicap. Ce sont des informations directement décisionnelles.
+À Beauvoir, près du Mont-Saint-Michel, Alligator Bay permet de découvrir crocodiles, serpents, lézards et tortues dans trois espaces. La majeure partie du parcours est couverte, un avantage pour une sortie d'hiver. Mais avant de partir, il faut distinguer les jours d'ouverture, les horaires des nourrissages et la catégorie de billet adaptée aux enfants.
 
-## Décision du lecteur
-Savoir quelle date de visite est possible, quoi regarder et à quelle heure avec des enfants, quel billet acheter selon l'âge ou le handicap, puis comment organiser une éventuelle nuit à Beauvoir.
+## Trois espaces pour observer les reptiles
 
-## Faits à traiter
-- Selon le calendrier graphique **2026 du parc**, ouverture les 19-24 puis 26-31 décembre de **10 h à 18 h**, fermeture **le 25 décembre**. Pour janvier 2027, plusieurs sources spécialisées concordent sur les **2 et 3 janvier, 10 h-18 h**, fermeture le 1er ; confirmer au calendrier officiel actualisé avant d'affirmer les dates de janvier. La billetterie ferme **une heure avant** le parc ; ne pas assimiler horaires d'entrée et durée de visite.
-- Les horaires de nourrissage annoncés par Alligator Bay de novembre à mars : **iguanes 11 h 30, tortues 14 h 30, lézards et serpents 15 h 30**. **Pas de nourrissage de crocodiliens l'hiver**. Les programmes peuvent changer ; avertir sans promettre de spectacle à chaque date. Conserver les horaires des autres saisons encore utiles.
-- Tarifs individuels **2026** : adulte dès **12 ans : 16 €** ; enfant **3-11 ans : 11 €** ; moins de 3 ans gratuit. Sur justificatif, tarifs individuels en situation de handicap : **14 € dès 12 ans**, **10 € entre 3 et 11 ans**, gratuit moins de 3 ans. Klook indique 13 ans pour sa catégorie adulte et demande d'acheter **sur place** pour bénéficier du tarif handicap ; ne pas laisser penser que ces prix réduits s'appliquent via Klook.
-- Maintenir les trois espaces, les 2 heures de visite indicatives, la serre tropicale à 25-30 °C, le parcours aux deux tiers couvert, la visibilité variable des tortues en basse saison, les adaptations poussette/PMR (tunnels et jeux exclus), tables à langer, micro-ondes, pique-nique extérieur, snack, tampon de sortie, accès au 62 route du Mont-Saint-Michel et parking gratuit. Conserver les images, légendes, crédits/licences existants.
-- Ne pas créer de nouvel article sur Noël : ajout saisonnier raisonnable dans l'evergreen, avec un `reviewAt` au début de janvier 2027 pour retirer ce qui sera périmé.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Parc, calendrier graphique 2026 : https://www.alligator-bay.com/wp-content/uploads/2026/02/Ouverture-alligator-bay-fond-blanc.jpg
-- Parc, tarifs et horaires : https://www.alligator-bay.com/le-parc/infos-pratiques/
-- Parc, nourrissages selon la saison : https://www.alligator-bay.com/decouvrez-nos-animations/
-- Parc, FAQ, accessibilité et services : https://www.alligator-bay.com/le-parc/questions-frequentes/
-- Dates hivernales recoupées hors image officielle (à vérifier pour janvier) : https://www.parcs-animaliers.com/zoos-parcs-animaliers/alligator-bay-presente-plus-de-700-reptiles-dans-trois-espaces-pres-du-mont-saint-michel-90
+![Tortue terrestre photographiée au parc Alligator Bay de Beauvoir](/images/articles/2026/11/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite-body-01.webp)
 
-## Affiliation
-- Garder le lien existant vers la **fiche exacte du billet Alligator Bay sur Klook** : https://www.klook.com/fr/activity/139148-alligator-bay-ticket-in-mont-saint-michel/ . Vérification obtenue : billet valable à la date sélectionnée, admission au parc, avertissement âge adulte dès 13 ans et billet handicap à acheter sur place. Ne pas ajouter de lien de réservation officiel concurrent.
-- Garder les gîtes **Résidence Beauvoir le Mont-Saint-Michel** : https://www.booking.com/hotel/fr/residence-beauvoir-le-mont-saint-michel.fr.html . Consultation Booking directe soumise à contrôle automatisé, mais **repli web concluant** : même nom et adresse **7 Les Brèches, 50170 Beauvoir** ; gîtes autonomes avec cuisine, dont configurations 2 adultes + 2 enfants, piscine intérieure, espace extérieur, pas de petit-déjeuner, ménage demandé avant départ, caution **150 € en espèces**. La capacité exacte, le logement, les disponibilités, les conditions d'annulation et le prix sont variables : vérifier à la réservation. Tracking non testé.
+*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Alligator_Bay_de_Beauvoir_tortue_3.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-- Préserver le lien existant vers le guide Fam Space « Mont-Saint-Michel en famille à petit prix en automne et en hiver » ; ne pas en recopier les conseils de stationnement et d'accès.
-- Séparer dans le futur article informations permanentes et horaires de Noël ; prévoir le retrait après le 3 janvier 2027 sans réécriture du guide entier.
+<!-- /article-image-body:01 -->
+
+La [serre aux alligators](https://www.alligator-bay.com/serre-aux-alligators/) abrite aussi des crocodiles et des caïmans, dans un décor de cascades, de végétation et de pontons. On peut notamment y observer des crocodiles du Nil et des alligators du Mississippi, dont des individus albinos. Les crocodiliens restent parfois immobiles longtemps pour digérer ou réguler leur température : il ne faut pas attendre qu'ils soient tous actifs.
+
+Dans le [labyrinthe des dragons](https://www.alligator-bay.com/labyrinthe-des-dragons/), les terrariums présentent boas, pythons, iguanes, varans et caméléons dans des milieux reconstitués. Tunnels et pyramides d'observation offrent d'autres points de vue. Pour un enfant qui appréhende les serpents, mieux vaut expliquer ce qu'il verra avant d'entrer.
+
+La [ferme des tortues](https://www.alligator-bay.com/ferme-des-tortues/) réunit des espèces terrestres et aquatiques, notamment des tortues géantes d'Afrique et des Seychelles. Située dans un parc arboré, elle se découvre en partie à l'extérieur. En basse saison, toutes les tortues ne sont pas nécessairement visibles : si elles sont le motif principal de la visite, demandez au parc ce qui est observable à votre date.
+
+## Vacances de Noël 2026 : quels jours peut-on visiter ?
+
+D'après le [calendrier officiel d'ouverture 2026](https://www.alligator-bay.com/wp-content/uploads/2026/02/Ouverture-alligator-bay-fond-blanc.jpg), Alligator Bay est ouvert **de 10 h à 18 h du 19 au 24 décembre inclus, puis du 26 au 31 décembre inclus**. Le parc est **fermé le 25 décembre**.
+
+Ce calendrier concerne **2026 uniquement**. Il ne confirme pas les jours d'ouverture des **1er, 2 et 3 janvier 2027** : vérifiez la [page des horaires actualisés](https://www.alligator-bay.com/le-parc/infos-pratiques/) avant de prévoir une visite à ces dates ou plus tard dans l'hiver. Le parc connaît des fermetures hors vacances scolaires pendant la saison froide.
+
+**La billetterie ferme une heure avant le parc** : les jours où la fermeture est à 18 h, la dernière entrée est donc à 17 h. Comme la visite prend en moyenne deux heures, mieux vaut arriver nettement plus tôt pour profiter des trois espaces.
+
+## Nourrissages d'hiver : les bons horaires avec des enfants
+
+<!-- article-image-body:02 -->
+
+![Iguane rhinocéros photographié au parc Alligator Bay de Beauvoir](/images/articles/2026/11/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite-body-02.webp)
+
+*Photo: [Chatsam](https://commons.wikimedia.org/wiki/File:Alligator_Bay_de_Beauvoir_iguane_rhinoceros_4.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Dans son [programme des animations](https://www.alligator-bay.com/decouvrez-nos-animations/), le parc indique pour la période de **novembre à mars** :
+
+- **11 h 30** : nourrissage des iguanes ;
+- **14 h 30** : nourrissage des tortues ;
+- **15 h 30** : nourrissage des lézards et des serpents.
+
+**Aucun nourrissage de crocodiliens n'est annoncé en hiver.** Le parc observe une période de jeûne adaptée à ces animaux. Les horaires d'animation peuvent changer : confirmez le programme du jour à l'accueil plutôt que de promettre aux enfants un repas précis.
+
+Le reste de l'année, les rendez-vous ne sont pas identiques. Dans le programme 2026, les nourrissages d'alligators et de crocodiles ont lieu quotidiennement en **juillet et août** ; le nourrissage des crocodiles est prévu **le week-end** en avril, mai, juin, septembre et octobre. Les horaires détaillés de chaque saison figurent sur la page du parc.
+
+## Combien coûte l'entrée en famille ?
+
+Les [tarifs individuels officiels 2026](https://www.alligator-bay.com/le-parc/infos-pratiques/) sont de **16 € à partir de 12 ans**, **11 € de 3 à 11 ans inclus**, et **gratuit avant 3 ans**. Pour deux adultes et deux enfants de 3 à 11 ans, cela représente **54 € d'entrées**.
+
+Sur présentation d'un justificatif à l'entrée, les **tarifs individuels pour les personnes en situation de handicap** sont de **14 € à partir de 12 ans**, **10 € entre 3 et 11 ans**, et gratuits avant 3 ans. Pour ces billets à tarif réduit, l'achat se fait **sur place**, conformément aux indications du distributeur Klook.
+
+Il n'est pas obligatoire de réserver. Pour acheter à l'avance, vous pouvez [choisir un billet Alligator Bay sur Klook](https://www.klook.com/fr/activity/139148-alligator-bay-ticket-in-mont-saint-michel/), valable à la date sélectionnée. **Attention aux enfants de 12 ans** : Klook indique sa catégorie adulte dès **13 ans**, alors que le parc applique le tarif adulte dès **12 ans**. Faites confirmer à Klook la catégorie à sélectionner avant de payer. Les tarifs et conditions peuvent évoluer après 2026.
+
+## Deux heures de visite : météo, poussette et repas
+
+Le parc annonce **environ deux heures de visite**, mais le parcours reste libre. La serre et le labyrinthe sont entièrement couverts, soit **environ les deux tiers de la visite**. La ferme des tortues et les aires de jeux sont à l'extérieur.
+
+La serre tropicale est chauffée entre **25 et 30 °C**. En hiver, des vêtements faciles à retirer et de l'eau permettent de passer plus confortablement du froid extérieur à la chaleur intérieure.
+
+D'après les [questions fréquentes du parc](https://www.alligator-bay.com/le-parc/questions-frequentes/), les allées sont praticables en poussette et en fauteuil roulant, **à l'exception des tunnels, structures d'observation et aires de jeux**. Le parc dispose de places PMR près de l'entrée, de sanitaires adaptés aux plus jeunes, de tables à langer et de micro-ondes dans ses espaces détente.
+
+Le [pique-nique est autorisé](https://www.alligator-bay.com/preparer-votre-visite/) sur des tables **en extérieur**, dont certaines sont couvertes et abritées du vent : ce n'est pas une salle chauffée pour déjeuner. Vous pouvez laisser le repas dans la voiture puis revenir le chercher, à condition de demander un **tampon de sortie** à l'accueil. Le snack **Le Caïman** est annoncé ouvert les jours d'ouverture du parc.
+
+Alligator Bay se trouve au **62 route du Mont-Saint-Michel, 50170 Beauvoir** ; le [plan d'accès du parc](https://www.alligator-bay.com/le-parc/venir-au-parc/) permet de préparer le trajet. Le parking visiteurs est gratuit.
+
+## Dormir à Beauvoir pour visiter aussi le Mont-Saint-Michel
+
+Pour répartir les deux sorties sur un week-end, les [gîtes de la Résidence Beauvoir le Mont-Saint-Michel sur Booking.com](https://www.booking.com/hotel/fr/residence-beauvoir-le-mont-saint-michel.fr.html), au **7 Les Brèches à Beauvoir**, proposent des logements autonomes avec cuisine équipée. La fiche présente notamment une formule pour **deux adultes et deux enfants**, avec un lit double et des lits superposés, ainsi qu'une piscine intérieure.
+
+Il ne s'agit pas d'un hébergement avec service de petit-déjeuner, et le ménage est demandé avant le départ. La fiche consultée mentionne également une **caution remboursable de 150 € en espèces à l'arrivée**. Vérifiez à la réservation le gîte précis, les couchages, la capacité selon l'âge des enfants, les équipements, la caution, les disponibilités, le prix total et les conditions d'annulation : ces éléments peuvent varier ou être actualisés.
+
+Pour l'autre journée, notre guide du [Mont-Saint-Michel en famille à petit prix en automne et en hiver](/articles/bons-plans/le-mont-saint-michel-en-famille-a-petit-prix-en-automne-et-en-hiver/) détaille les gratuités, le stationnement et les contraintes avec de jeunes enfants.
 
 ## Article source exact à préserver et améliorer
 
