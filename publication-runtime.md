@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,102 +14,181 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Alpes-Maritimes
 - Région: Provence-Alpes-Côte d’Azur
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail:** « Compostage dans les Alpes-Maritimes: où obtenir un composteur gratuit et que faire sans jardin ? »
-
-**Angle:** guider les familles selon leur **commune et leur type de logement**, depuis la demande d'un kit pour jardin jusqu'au compostage de quartier, en copropriété ou en appartement. Ne pas promettre une distribution gratuite identique sur tout le département.
-
-Le compostage permet de valoriser à domicile ou collectivement une partie des déchets de cuisine et de jardin. Dans les Alpes-Maritimes, les dispositifs sont organisés par **plusieurs collectivités et syndicats**, avec des conditions distinctes à Cannes Lérins, Sophia Antipolis, Pays de Grasse et Nice Côte d'Azur. Ce sujet pratique et pérenne relève de la catégorie maison.
-
-## Besoin du lecteur
-
-Identifier **qui contacter selon sa commune**, comprendre ce qui est réellement gratuit et sous quelles conditions, trouver un composteur individuel ou un point de dépôt, préparer une demande sans déplacement inutile et choisir une solution réaliste quand on n'a ni jardin ni temps pour entretenir un bac. Distinguer le **tri des biodéchets**, pour lequel des solutions doivent être proposées, de l'idée erronée selon laquelle chaque ménage serait obligé d'acheter un composteur.
-
-## Valeur éditoriale
-
-- **Comparer des dispositifs réellement différents, pas une liste de slogans:** chez **UNIVALOM** (notamment Sophia Antipolis), le composteur individuel gratuit de **400 litres** s'obtient sur réservation, avec **badge de déchèterie**, limitation à **un par foyer**, renouvellement possible après **cinq ans minimum** et **formation d'une heure** avant retrait. Le module de commande indique un délai de **dix jours ouvrés après l'obtention d'un nouveau badge** avant de pouvoir réserver. Les habitants doivent d'abord vérifier qu'ils relèvent du territoire d'UNIVALOM, qui n'inclut **pas la ville de Cannes**.
-- **Cannes Lérins:** l'agglomération annonce des composteurs de jardin **400 litres + bioseau**, remis gratuitement après sensibilisation; pour les copropriétés, un accompagnement gratuit au compostage collectif; pour les appartements sans solution collective possible, une **dotation en lombricomposteur après diagnostic et formation, sur demande**. Contact officiel: **04 89 82 20 22** et **collecte@cannespaysdelerins.fr**. Les quartiers du centre de Cannes, du Petit Juas et de Gallieni disposent de bornes à biodéchets avec badge ou application; la page 2026 recense aussi **12 composteurs de quartier**. Les installations réservées à des résidences ne doivent pas être présentées comme des équipements publics accessibles à tous. Deux nouveaux sites résidentiels à Cannes-la-Bocca ont été signalés en décembre 2026, mais la page officielle correspondante n'a pas pu être ouverte: vérifier leur statut et l'accès avant toute mention ferme.
-- **Sophia Antipolis:** la CASA renvoie vers UNIVALOM pour les demandes individuelles **et collectives**, avec une carte des composteurs partagés. Distinguer un équipement personnel d'une installation de copropriété qui exige l'accord du gestionnaire et un référent, et le composteur public qui peut avoir des consignes propres.
-- **Pays de Grasse:** l'agglomération décrit des composteurs partagés et une **mise à disposition gratuite de lombricomposteurs lors d'opérations réservées aux habitants concernés**, ainsi que des composteurs collectifs gratuits sous conditions. **Ne pas présenter la distribution du 17 décembre 2026 pour 12 foyers comme un rendez-vous à venir**; demander les prochaines dates et conditions au **04 97 05 22 58** ou à **edd@paysdegrasse.fr**.
-- **Nice Côte d'Azur:** le baromètre métropolitain parle d'**aides à l'acquisition** et d'un développement du compostage collectif, pas d'un kit individuel systématiquement gratuit pour toutes les communes. Ne pas étendre le dispositif d'UNIVALOM à Nice. Renvoi vers le service déchets de la Métropole (**3906**, **prevention.dechets@nicecotedazur.org**) pour vérifier les modalités actuelles.
-- **Rendre l'article utile après le choix du matériel:** précautions d'installation, apport de matières sèches, aération, gestes que les enfants peuvent accomplir avec un adulte, consignes variables sur les restes de repas, éviter les odeurs, distinguer compost collectif et lombricompostage. Ne pas transformer le texte en long tutoriel générique; privilégier le parcours « repérer son territoire, demander, choisir, démarrer ».
-- **Choix éditorial:** débroussaillement obligatoire (arrêtés préfectoraux du 25 septembre 2025 et du 5 février 2026) et Repair Cafés ont été étudiés. Le premier réclame un traitement juridique précis et un ciblage des parcelles concernées; les seconds ont surtout des agendas 2026 ou des rendez-vous ponctuels, avec insuffisamment de programmation 2027 confirmée. Le compostage offre davantage d'utilité immédiate, de sources responsables et de situations familiales comparables. Pas de doublon avec les 18 articles récents des Alpes-Maritimes fournis dans le runtime, dont la rénovation énergétique traite un autre besoin.
-
-## Affiliation
-
-**Aucune offre partenaire pertinente et vérifiable.** Recherches ciblées des catalogues indexés **GetYourGuide, Tiqets, Klook, KKday et WeGoTrip** sur le compostage, les ateliers de compost et les visites dans les Alpes-Maritimes: aucune prestation adaptée à cet article pratique n'a été identifiée. L'action du lecteur consiste à utiliser une aide ou un service public local, pas à réserver une attraction payante. Les partenaires d'hébergement (**Booking.com, Expedia, Agoda, Hotels.com, Abritel/Vrbo**), de city pass, location, transfert, consigne et vols ne répondent à aucun besoin secondaire naturel; il ne faut donc pas créer de séjour artificiel ni choisir un lien commercial hors sujet.
-
-Les formulaires de demande et cartes publiques sont les liens utiles à privilégier. Aucune commission ni attribution n'est revendiquée.
-
-## Sources de départ
-
-- Agglomération Cannes Lérins, modalités 2026 par type de logement, points de dépôt et contact: https://cannespaysdelerins.fr/index.php/2026/06/04/en-2026-je-trie-mes-dechets-alimentaires/
-- Cannes Lérins Info Tri, compostage et carte des sites: https://www.canneslerins-infotri.fr/le-compostage/
-- UNIVALOM, procédure et critères du kit individuel gratuit: https://univalom.fr/le-compostage/je-commande-mon-composteur/
-- UNIVALOM, formulaire officiel et condition de badge: https://compostage.univalom.fr/
-- UNIVALOM, solution de compostage collectif en appartement: https://univalom.fr/le-compostage/en-appartement/
-- UNIVALOM, limites du territoire, notamment exclusion de la commune de Cannes: https://univalom.fr/qui-sommes-nous/le-syndicat-mixte/
-- CASA, demandes de composteurs gratuits, contacts et carte des sites: https://www.agglo-sophiaantipolis.fr/vivre-et-habiter/gerer-ses-dechets/reutiliser/compostage-et-broyage
-- Pays de Grasse, compostage, lombricompostage, gestion collective et coordonnées: https://www.paysdegrasse.fr/index.php/compostage-lombricompostage
-- Métropole Nice Côte d'Azur, aides à l'acquisition et compostage collectif: https://transitionecologique.nicecotedazur.org/agir/les-ecogestes-au-quotidien/
-- Métropole Nice Côte d'Azur, contact du service déchets: https://www.nicecotedazur.org/services/dechets/prevention-des-dechets/les-dechets-verts/
-- Ministère de la Transition écologique, idées reçues sur le tri des biodéchets: https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "maison"
+title: "Compostage dans les Alpes-Maritimes: où obtenir un composteur gratuit ou une aide ?"
+subtitle: "Les démarches et les solutions sans jardin, de Nice à Cannes, Grasse, Menton et l'arrière-pays."
+summary: "Composteur gratuit, participation financière ou point de quartier: trouvez la bonne démarche dans les Alpes-Maritimes, même en appartement."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "composteur gratuit Alpes-Maritimes"
+  - "compostage Alpes-Maritimes"
+  - "compostage sans jardin"
+  - "composteur Nice"
+  - "composteur Cannes"
+  - "lombricomposteur appartement"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Alpes-Maritimes"
+  region: "Provence-Alpes-Côte d’Azur"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ministère de la Transition écologique - Six idées reçues sur le tri des biodéchets"
+    url: "https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets"
+  - title: "Cannes Pays de Lérins - En 2026, je trie mes déchets alimentaires"
+    url: "https://cannespaysdelerins.fr/index.php/2026/06/04/en-2026-je-trie-mes-dechets-alimentaires/"
+  - title: "Info Tri Cannes Lérins - Compostage et contacts selon les communes"
+    url: "https://www.canneslerins-infotri.fr/le-compostage/"
+  - title: "UNIVALOM - Module de commande de composteur individuel"
+    url: "https://compostage.univalom.fr/"
+  - title: "Agglomération Sophia Antipolis - Compostage et broyage"
+    url: "https://www.agglo-sophiaantipolis.fr/vivre-et-habiter/gerer-ses-dechets/reutiliser/compostage-et-broyage"
+  - title: "Pays de Grasse - Compostage et lombricompostage"
+    url: "https://www.paysdegrasse.fr/index.php/compostage-lombricompostage"
+  - title: "Métropole Nice Côte d'Azur - Le compostage"
+    url: "https://www.nicecotedazur.org/services/dechets/prevention-des-dechets/le-compostage/"
+  - title: "Communauté de communes du Pays des Paillons - Déchets végétaux"
+    url: "https://ccpp06.fr/dechets-vegetaux/"
+  - title: "Communauté de communes Alpes d'Azur - Compostage et broyage"
+    url: "https://www.alpesdazur.fr/compostage.html"
+  - title: "Communauté de la Riviera française - Biodéchets et compostage"
+    url: "https://www.riviera-francaise.fr/biodechets-compostage/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Un composteur pour le jardin, un bac partagé dans la résidence ou un point de dépôt dans le quartier: plusieurs solutions permettent de valoriser les épluchures et autres déchets alimentaires dans les Alpes-Maritimes. Mais **le matériel n'est pas gratuit partout** et les démarches changent selon la commune. À Nice, une participation financière est annoncée; dans d'autres territoires, des composteurs sont remis gratuitement, parfois après une formation.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Depuis le 1er janvier 2024, les collectivités doivent proposer une solution de tri à la source des biodéchets. Cela ne signifie **ni que chaque famille doit acheter un composteur, ni qu'elle risque automatiquement une amende faute d'en avoir un**, comme le rappelle le [ministère de la Transition écologique](https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets). La première étape est donc de choisir une solution compatible avec son logement, puis de contacter le bon service.
+
+## Jardin, copropriété ou appartement: quelle solution choisir ?
+
+**Vous avez un jardin avec de la terre accessible ?** Le composteur individuel est souvent le plus simple. Attention: certains dispositifs exigent qu'il repose directement sur le sol, pas sur une terrasse carrelée. Avant d'acheter, vérifiez si votre intercommunalité en remet un gratuitement ou à tarif aidé.
+
+**Vous vivez en copropriété avec un espace vert ?** Un composteur partagé peut être installé avec l'accord et la participation de la résidence. Les collectivités proposent parfois une étude de faisabilité, le matériel et la formation d'un référent. Il ne suffit pas de poser un bac sans organiser son entretien.
+
+**Vous n'avez ni jardin ni espace commun adapté ?** Cherchez d'abord une borne à biodéchets ou un composteur de quartier. Le lombricomposteur, où des vers transforment certains déchets alimentaires dans un petit bac, est une autre possibilité, mais il demande un suivi régulier et n'accepte pas nécessairement les mêmes déchets qu'une borne publique.
+
+## Cannes, Le Cannet, Mougins, Mandelieu et Théoule: plusieurs parcours
+
+Dans l'agglomération Cannes Pays de Lérins, les ménages avec jardin peuvent obtenir **un composteur de 400 litres et un bioseau gratuitement après un temps de sensibilisation**. Les démarches ne sont toutefois pas tout à fait les mêmes selon l'adresse.
+
+À **Cannes**, contactez la direction de la collecte au **04 89 82 20 22** ou à **collecte@cannespaysdelerins.fr**. Au **Cannet, à Mandelieu-la-Napoule, à Mougins et à Théoule-sur-Mer**, la [page Info Tri de l'agglomération](https://www.canneslerins-infotri.fr/le-compostage/) oriente les demandes de composteurs individuels ou collectifs vers UNIVALOM. Ne réservez donc pas un retrait sans avoir vérifié la procédure propre à votre commune.
+
+Pour les appartements, la collectivité propose deux pistes concrètes:
+
+- **Un équipement collectif de copropriété**, avec diagnostic, installation, formation et accompagnement gratuits sur demande.
+- **Un lombricomposteur individuel**, si un composteur collectif ne peut pas être installé, après diagnostic et formation auprès de l'agglomération.
+
+Il existe également des solutions sans équipement personnel. L'agglomération [recense 12 composteurs de quartier](https://cannespaysdelerins.fr/index.php/2026/06/04/en-2026-je-trie-mes-dechets-alimentaires/) à Cannes et Cannes-la-Bocca, au Cannet, à Mandelieu-la-Napoule et à Mougins. On trouve notamment des sites à la gare de La Bocca ou au square de la Ferme Giaume. Dans le centre de Cannes et les quartiers du Petit Juas et de Gallieni, des **bornes à biodéchets nécessitent un badge ou une application**. Consultez la carte et les modalités avant de vous déplacer: un composteur réservé aux habitants d'une résidence n'est pas forcément ouvert au quartier.
+
+## Sophia Antipolis et UNIVALOM: un composteur gratuit, mais avec badge et formation
+
+Pour les habitants du territoire concerné, notamment dans l'agglomération Sophia Antipolis autour d'Antibes et de Valbonne, UNIVALOM propose **un composteur individuel de 400 litres gratuitement**. La [commande officielle](https://compostage.univalom.fr/) exige un **numéro de badge de déchèterie et un code postal**. C'est le service qui vérifie votre éligibilité: le dispositif ne s'applique pas à toute commune des Alpes-Maritimes et ne doit pas être confondu avec la procédure propre à Cannes.
+
+Une fois la demande acceptée, il faut réserver un créneau, suivre **une formation d'une heure** et retirer le matériel. L'offre est limitée à **un composteur par foyer**, avec un renouvellement possible après **cinq ans minimum**. Si vous venez d'obtenir votre badge de déchèterie, le module précise qu'il faut attendre **dix jours ouvrés** avant de pouvoir commander. Mieux vaut anticiper plutôt que de se présenter directement à un point de distribution.
+
+Pour installer un composteur dans une résidence, la [Communauté d'agglomération Sophia Antipolis](https://www.agglo-sophiaantipolis.fr/vivre-et-habiter/gerer-ses-dechets/reutiliser/compostage-et-broyage) renvoie aussi à UNIVALOM, au **0 800 229 217** ou à **contact@univalom.fr**. Elle donne accès à une carte des sites partagés: vérifiez leurs conditions d'utilisation avant de commencer.
+
+## Pays de Grasse: gratuité par sessions et solutions pour les appartements
+
+Dans le Pays de Grasse, un ménage disposant d'un jardin peut **s'inscrire à une session de distribution pour recevoir un composteur individuel gratuit**. Les places et les dates dépendent des opérations organisées par la collectivité: la gratuité ne signifie pas un retrait libre, à toute heure.
+
+Sans jardin, le Pays de Grasse annonce également des **mises à disposition gratuites de lombricomposteurs**, organisées périodiquement, ainsi que des composteurs collectifs et bioseaux gratuits **après étude de la demande** pour les immeubles disposant d'espaces verts. Un référent doit être formé. Des composteurs partagés existent notamment à Grasse, Peymeinade, Saint-Cézaire-sur-Siagne et Saint-Vallier-de-Thiey, sans que cela garantisse un accès libre à chaque installation.
+
+Consultez les [dispositifs du Pays de Grasse](https://www.paysdegrasse.fr/index.php/compostage-lombricompostage) et renseignez-vous sur **la prochaine session réellement ouverte** au **04 97 05 22 58** ou à **edd@paysdegrasse.fr**. Une ancienne date de distribution n'est pas une inscription valable pour la suivante.
+
+## Nice Côte d'Azur: une participation de 17,50 €, pas un composteur gratuit
+
+La Métropole Nice Côte d'Azur décrit une procédure différente. Pour le **composteur individuel d'environ 450 litres**, à installer obligatoirement **à même la terre**, la [page officielle du compostage](https://www.nicecotedazur.org/services/dechets/prevention-des-dechets/le-compostage/) annonce **une contribution de 17,50 €**.
+
+Après la demande en ligne et l'acceptation du dossier, une **formation de 20 minutes** précède la remise du composteur. La Métropole demande une pièce d'identité valide et un justificatif de domicile de moins de trois mois parmi les types de documents acceptés; les justificatifs doivent être transmis dans le délai indiqué avant la remise. Préparez-les plutôt que de supposer que le seul formulaire suffit.
+
+En immeuble, le syndic peut demander **une étude de faisabilité** pour un compostage collectif. Si le site est retenu, des composteurs et accessoires sont fournis, avec formation d'un référent. La même page propose une **carte évolutive des composteurs de proximité** dans les parcs et jardins publics. Pour clarifier votre situation ou les modalités de demande, la Métropole est joignable au **3906**.
+
+## Menton et Riviera française: aides à l'achat et sites partagés
+
+Sur le territoire de la Communauté de la Riviera française, autour de Menton, le dispositif repose notamment sur des **aides financières à l'acquisition** d'un composteur individuel, collectif ou d'un lombricomposteur: ce n'est pas une promesse de matériel gratuit pour tous.
+
+La [page Biodéchets et compostage de la Riviera française](https://www.riviera-francaise.fr/biodechets-compostage/) renvoie aux demandes d'aide et à une carte des sites partagés. Pour une résidence, il faut distinguer l'achat aidé d'un équipement collectif de l'utilisation d'un composteur public déjà installé. Le service biodéchets de la communauté peut préciser les conditions d'éligibilité et accompagner un projet de copropriété.
+
+## Pays des Paillons et Alpes d'Azur: des distributions gratuites à vérifier
+
+Dans le **Pays des Paillons**, notamment autour de Contes, la communauté de communes annonce la **mise à disposition gratuite de composteurs** pour les habitants de son territoire. La [page Déchets végétaux](https://ccpp06.fr/dechets-vegetaux/) indique une demande auprès de la collectivité, par exemple à **info@ccpp06.fr**. Prenez contact pour confirmer la disponibilité, les modalités et le point de retrait avant tout déplacement.
+
+Dans les **34 communes d'Alpes d'Azur**, au nord-ouest du département, les habitants disposant d'un jardin peuvent recevoir **un composteur gratuit après une session de formation**. Les dates sont organisées au fil de l'année. La [communauté de communes Alpes d'Azur](https://www.alpesdazur.fr/compostage.html) indique le contact **developpementdurable@alpesdazur.fr** pour connaître les prochaines sessions. Des sites collectifs sont également déployés dans les communes, notamment pour les habitants sans jardin.
+
+## Une fois la solution trouvée, comment éviter les mauvaises surprises ?
+
+Avant de réserver un kit ou de remplir votre bioseau, quatre gestes font la différence:
+
+- **Au jardin**, choisissez un emplacement conforme aux consignes locales, généralement en contact avec la terre. Alternez épluchures et matières sèches, comme des feuilles mortes ou du carton non imprimé, puis aérez régulièrement.
+- **En appartement**, ne confondez pas lombricomposteur et simple poubelle fermée: les vers ont besoin de conditions adaptées et d'apports compatibles. Un point de collecte peut être plus réaliste pour une famille qui ne souhaite pas entretenir de bac.
+- **Dans un composteur partagé ou une borne**, suivez la liste des déchets acceptés sur place. Les restes cuisinés, produits animaux et emballages ne sont pas gérés partout de la même façon.
+- **Avec les enfants**, confiez-leur le tri des épluchures et l'ajout de matières sèches avec un adulte; lavez-vous les mains après manipulation du bac.
+
+Une odeur persistante ou des moucherons signalent souvent un excès de matières humides ou un manque d'aération. Le [ministère de la Transition écologique](https://www.ecologie.gouv.fr/actualites/6-idees-recues-tri-biodechets) recommande de couvrir les apports avec des matières sèches et de vider régulièrement le bioseau.
+
+**Le réflexe avant toute demande:** vérifiez la commune de résidence, puis l'organisme responsable, et enfin les conditions de gratuité, la nécessité d'un badge, d'une formation ou d'une autorisation du syndic. C'est ce qui évite de payer un équipement déjà proposé localement, ou de demander un composteur de jardin lorsqu'une borne de quartier répondrait mieux à votre besoin.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -138,4 +217,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
