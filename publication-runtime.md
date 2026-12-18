@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,93 +14,142 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Creuse
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-**Titre de travail :** « L’Enjambée Creusoise 2027 à Bourganeuf : quelle randonnée choisir en famille et comment préparer la journée ? »
-
-**Angle :** aider une famille à choisir parmi quatre circuits, notamment le parcours ludique de 5 km, puis à anticiper inscription, rythme des enfants, équipement et déroulement sur place. L’Enjambée Creusoise est une journée annuelle de randonnée pédestre sur des itinéraires balisés autour de Bourganeuf, petite cité médiévale de la Creuse, à proximité du parc naturel régional de Millevaches. **La 24e édition est confirmée le dimanche 16 mai 2027**, suffisamment loin pour permettre d’organiser sa venue.
-
-## Besoin du lecteur
-
-Comprendre la différence entre les parcours **5, 12, 20 et 30 km**, choisir raisonnablement selon l’endurance et l’âge des marcheurs (sans inventer d’âge minimal ni promettre une accessibilité poussette), connaître le point de départ, les heures, les conditions d’inscription et de participation des mineurs, les ravitaillements, et décider s’il vaut mieux venir pour l’après-midi ou organiser un week-end. Distinguer une marche familiale d’une randonnée sportive plus longue.
-
-## Valeur éditoriale
-
-- **Informations 2027 recoupées auprès de l’organisateur et de l’office de tourisme :** dimanche **16 mai 2027**, départ dans le centre de **Bourganeuf**, près de l’hôtel de ville et de la tour Zizim ; quatre distances **5, 12, 20, 30 km**. Pour le 5 km, **départ à 14 h**, chasse au trésor facultative : le choix le plus abordable à envisager avec des enfants habitués à marcher. Autres départs annoncés à **10 h 30 (12 km), 9 h 30 (20 km), 8 h 30 (30 km)** ; les parcours longs ne doivent pas être présentés comme adaptés automatiquement à toute famille.
-- **Inscription :** la page officielle annonce une **date limite au 8 mai 2027** et propose un lien d’inscription en ligne ainsi qu’un bulletin papier. Tarifs publiés : **5 km gratuit pour les moins de 12 ans, 5 € pour les adultes** ; **12, 20 et 30 km : 5 € pour les moins de 12 ans, 10 € pour les adultes**. Revérifier les modalités en phase rédaction et ne pas convertir cette date limite en promesse d’inscription sur place.
-- **Contraintes utiles :** mineurs accompagnés d’un adulte responsable et autorisation parentale indiquée ; **animaux non admis** ; ravitaillements annoncés, mais **gobelet ou tasse à apporter**. Vérifier avant publication l’accès en poussette, le stationnement, le dénivelé et la météo sans inventer des garanties absentes des sources.
-- **Valeur au-delà d’une fiche agenda :** organiser le trajet et la durée selon le circuit, conseiller eau, chaussures et vêtements adaptés, distinguer la chasse au trésor des autres distances, situer la cité médiévale et les paysages traversés. Les animations ou le marché de producteurs mentionnés sur d’anciennes pages ne doivent être présentés comme acquis pour 2027 que si l’organisateur les reconfirme.
-- **Comparaison des autres candidats :** le **Ludi’Creuse Festival à Aubusson** est annoncé pour les **10-11 avril 2027**, mais la fiche disponible réutilise le programme 2026 et ne documente pas encore assez les activités 2027 ; la **Grande Boucle du Pays Dunois (30 mai 2027)** propose six randonnées de **9 à 32 km**, avec une distance minimale moins favorable aux jeunes marcheurs ; **Brodière 1647 (25-27 juin 2027)** est confirmé, mais sa programmation de spectacles et sa billetterie au-delà des moins de 12 ans restent en cours de finalisation. L’Enjambée est mieux documentée pour une décision familiale immédiate. Aucun doublon avec les cinq récents articles creusois indiqués dans l’affectation (Crozant, Aubusson, Chabrières, garde à Guéret, gastronomie de Felletin).
-
-## Affiliation
-
-- **Action principale :** l’inscription à l’Enjambée se fait auprès de l’organisateur. Recherches ciblées chez les partenaires de visites/attractions **GetYourGuide, Tiqets et Klook** : aucune offre vérifiable correspondant à cette randonnée précise à Bourganeuf ; **conserver l’inscription officielle** plutôt que créer une prestation payante hors sujet. Aucun pass, transfert, location de vélo ou autre offre partenaire justifiable identifiée.
-- **Besoin secondaire naturel, si séjour en famille : Booking.com, « Gîte Bois Tordu - 3 chambres - proche Bourganeuf », à Montboucher.** Fiche exacte : https://www.booking.com/hotel/fr/gite-bois-tordu-3-chambres-proche-bourganeuf.fr.html . Recherche web de repli après blocage de l’affichage direct Booking : même nom et **adresse Les Brutisses, 23400 Montboucher**, confirmés par la fiche indexée et le **site du propriétaire** https://legiteleboistordu.ellohaweb.com/ . Capacité **6 personnes**, **3 chambres**, **5 lits**, cuisine équipée, stationnement gratuit et lit bébé sur demande : vérifiés sur les deux sources. Localisation en dehors de Bourganeuf : prévoir un trajet en voiture pour rejoindre le départ. Les informations sur les animaux divergent entre Booking (non admis) et le site du propriétaire (acceptés) : **ne pas affirmer cette politique sans confirmation**. Les disponibilités pour les 15-16 mai 2027, tarifs et conditions d’annulation ne sont **pas vérifiés** ; inviter à les contrôler à la réservation. L'URL est la fiche Booking précise, sans paramètres parasites ; **aucun suivi de commission prétendu vérifié**.
-- **Option étudiée mais écartée :** « Gîte La Cahute » apparaît dans les résultats Booking à Bourganeuf, mais sa **fiche exacte** n’a pas pu être identifiée avec assez de certitude ; ne pas l’utiliser comme offre précise tant que le lien et les caractéristiques ne sont pas confirmés. Ne conserver qu'un hébergement principal, inséré seulement si la rédaction justifie le week-end.
-
-## Sources de départ
-
-- Organisateur, présentation et confirmation de la 24e édition du 16 mai 2027 : https://lenjambeecreusoise.fr/
-- Organisateur, distances, départs, tarifs, formulaire, clôture au 8 mai 2027 et règlement : https://lenjambeecreusoise.fr/inscriptions/
-- Office de tourisme Creuse Sud Ouest, annonce 2027 et organisation des parcours : https://www.tourisme-creuse.com/creuse-sud-ouest/agenda/lenjambee-creusoise-2026/
-- Office de tourisme, présentation de l’expérience de randonnée en famille (attention aux détails historiques non actualisés) : https://www.tourisme-creuse.com/creuse-sud-ouest/decouvrir/100-authentique/jai-teste-pour-vous/jai-teste-pour-vous-lenjambee-creusoise/
-- Hébergement partenaire, fiche exacte Booking (pour la réservation uniquement) : https://www.booking.com/hotel/fr/gite-bois-tordu-3-chambres-proche-bourganeuf.fr.html
-- Hébergement, site du propriétaire (pour recouper les équipements et l'identité, pas comme lien de réservation concurrent dans l'article) : https://legiteleboistordu.ellohaweb.com/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "L’Enjambée Creusoise 2027 à Bourganeuf: quelle randonnée choisir en famille ?"
+subtitle: "Quatre parcours de 5 à 30 km, une chasse au trésor et les démarches à prévoir avant le 16 mai."
+summary: "Le 16 mai 2027, L’Enjambée Creusoise propose quatre randonnées à Bourganeuf. Parcours, tarifs, inscriptions et conseils pour les familles."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Enjambée Creusoise 2027"
+  - "randonnée Bourganeuf famille"
+  - "randonnée Creuse mai 2027"
+  - "Enjambée Creusoise inscription"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Bourganeuf"
+  department: "Creuse"
+  region: "Nouvelle-Aquitaine"
+eventEndsAt: "2027-05-16"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "L’Enjambée Creusoise - Site officiel, édition 2027 et programme"
+    url: "https://lenjambeecreusoise.fr/"
+  - title: "L’Enjambée Creusoise - Inscriptions, horaires, tarifs et règlement"
+    url: "https://lenjambeecreusoise.fr/inscriptions/"
+  - title: "Office de tourisme Creuse Sud Ouest - L’Enjambée Creusoise 2027"
+    url: "https://www.tourisme-creuse.com/creuse-sud-ouest/agenda/lenjambee-creusoise-2026/"
+  - title: "Office de tourisme Creuse Sud Ouest - Découvrir Bourganeuf"
+    url: "https://www.tourisme-creuse.com/creuse-sud-ouest/decouvrir/notre-patrimoine/bourganeuf/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Le dimanche **16 mai 2027**, Bourganeuf, petite cité médiévale de la Creuse, accueille la 24e édition de **L’Enjambée Creusoise**. Cette journée de randonnée permet de découvrir les sentiers et les forêts des environs à son rythme, sur quatre circuits balisés pour l'occasion. Pour une famille, le vrai choix n'est pas seulement la distance: c'est aussi l'heure de départ, la capacité des enfants à marcher et l'envie de profiter des animations après la balade.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Le rendez-vous est donné dans le **centre de Bourganeuf, près de l'hôtel de ville et de la tour Zizim**. L'[organisateur confirme l'édition du 16 mai 2027](https://lenjambeecreusoise.fr/) et l'[office de tourisme](https://www.tourisme-creuse.com/creuse-sud-ouest/agenda/lenjambee-creusoise-2026/) présente les quatre randonnées, de 5 à 30 km.
+
+## Quatre circuits, mais pas le même programme pour toutes les familles
+
+**5 km: départ à 14 h.** C'est le parcours à examiner en premier avec de jeunes marcheurs déjà capables de tenir une balade de plusieurs kilomètres. Une **chasse au trésor facultative** apporte un objectif ludique à la promenade. Ce n'est pas pour autant une garantie d'accessibilité aux poussettes: la nature des sentiers et leur dénivelé ne sont pas suffisamment précisés pour le promettre.
+
+**12 km: départ à 10 h 30.** Une option pour des familles habituées à marcher plusieurs heures, avec **un ravitaillement et un point d'eau** annoncés. Une précédente expérience relatée par l'office de tourisme décrivait ce circuit comme accessible à des enfants marcheurs, mais chaque famille doit tenir compte de son entraînement et des conditions du jour.
+
+**20 km: départ à 9 h 30.** Avec **un ravitaillement et deux points d'eau**, ce parcours demande davantage d'endurance. Il convient mieux aux adolescents et adultes ayant l'habitude des longues sorties qu'à une première randonnée avec de petits enfants.
+
+**30 km: départ à 8 h 30.** C'est le choix sportif, avec **deux ravitaillements et trois points d'eau** annoncés. La durée de marche et l'obligation de terminer dans les temps imposent une réelle préparation.
+
+Ces horaires et ravitaillements figurent dans les [modalités officielles d'inscription](https://lenjambeecreusoise.fr/inscriptions/). La **limite des arrivées est fixée à 17 h**: après cette heure, les circuits sont débalisés. Pour les parcours les plus longs, ne partez pas en supposant que vous pourrez marcher jusqu'en soirée. Le temps disponible compte autant que la distance.
+
+## Combien coûte l'Enjambée Creusoise 2027 ?
+
+Les tarifs affichés par l'organisateur dépendent du circuit et de l'âge:
+
+- **5 km: gratuit pour les moins de 12 ans; 5 € pour les adultes.**
+- **12, 20 ou 30 km: 5 € pour les moins de 12 ans; 10 € pour les adultes.**
+
+Pour un jeune de 12 ans ou plus, vérifiez directement la catégorie tarifaire au moment de l'inscription plutôt que de présumer qu'il bénéficie du tarif enfant.
+
+La date à retenir est le **8 mai 2027**, échéance annoncée pour envoyer les inscriptions. Le [site de l'organisateur](https://lenjambeecreusoise.fr/inscriptions/) donne accès à l'inscription en ligne et au bulletin à transmettre par courrier. N'attendez pas le matin de l'événement en comptant sur une inscription sur place: cette possibilité n'est pas annoncée dans les règles consultées.
+
+**Les mineurs doivent être accompagnés d'un adulte responsable et disposer d'une autorisation parentale.** L'inscription donne droit à l'accès aux ravitaillements avec le bracelet remis par l'organisation. Le règlement précise également que **les animaux ne sont pas admis**.
+
+## Préparer la journée sans surcharger les sacs
+
+L'Enjambée traverse les paysages ruraux autour de Bourganeuf: chemins, sous-bois et secteurs de campagne. Les ravitaillements annoncés comprennent notamment de l'eau, des fruits et des spécialités locales, mais cela ne dispense pas de prévoir de quoi boire entre deux étapes. L'organisateur demande à chaque participant **d'apporter son propre gobelet ou sa tasse** pour les points d'eau.
+
+Pour des enfants, privilégiez des chaussures déjà portées, une couche imperméable en cas de pluie et une petite collation adaptée à leur rythme. Sur le 5 km, prenez le temps de profiter de la chasse au trésor plutôt que de transformer la promenade en course. Sur les parcours longs, estimez votre allure avec des pauses réalistes et la fermeture de 17 h en tête.
+
+Si vous venez avec une poussette, si vous avez besoin d'un parcours accessible ou si le stationnement à proximité du départ est déterminant, **contactez l'organisateur avant de vous inscrire**. Les pages 2027 consultées ne donnent pas de garantie suffisamment précise sur ces points. Consultez également les prévisions météorologiques peu avant le départ, les conditions d'un chemin pouvant changer après la pluie.
+
+## Après la marche: marché, animations et repas du soir
+
+La journée ne se limite pas aux sentiers. Pour le **16 mai 2027**, l'[organisateur annonce des animations musicales et culturelles ainsi qu'un marché de producteurs et d'artisans locaux](https://lenjambeecreusoise.fr/), porté par le comité des fêtes Bourg'Anim. Des stands de restauration rapide sont également évoqués. Les horaires détaillés des animations restent à confirmer.
+
+Un **repas de clôture à 20 h**, au hall polyvalent, est annoncé par l'association Tout sur Zizim. Il doit être **réservé**; les modalités complémentaires n'étaient pas encore publiées lors de la vérification. Pour une famille avec de jeunes enfants, mieux vaut donc envisager ce repas comme une possibilité à organiser séparément, et non comme une prestation comprise dans l'inscription à la randonnée.
+
+Si vous souhaitez prolonger la sortie, le cœur historique de Bourganeuf mérite un détour. La [présentation de Bourganeuf par l'office de tourisme](https://www.tourisme-creuse.com/creuse-sud-ouest/decouvrir/notre-patrimoine/bourganeuf/) raconte notamment l'histoire de la tour Zizim et de cette cité médiévale fondée par les Hospitaliers. Une autre façon de découvrir le lieu sans ajouter des kilomètres de randonnée aux jambes des enfants.
+
+Pour organiser un déplacement depuis une autre partie de la région, gardez les renseignements pratiques à jour sur le site officiel: l'événement a lieu **le dimanche 16 mai 2027**, mais les éventuels ajustements d'organisation, les dernières consignes et le détail des animations peuvent encore évoluer d'ici là.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -129,4 +178,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
