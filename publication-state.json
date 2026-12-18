@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261218-2127-le-parc-des-loups-du-gevaudan-a-sainte-lucie-saint-leger-de-peyre-loze",
+  "lastProcessedCommit": "e149d5f42d4c405d0b00351160247537a0b03450"
 }
