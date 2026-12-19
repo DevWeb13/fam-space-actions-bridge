@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,79 +14,124 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Charente-Maritime
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Cours de cuisine parent-enfant à La Rochelle et Aytré, en Charente-Maritime. Titre de travail : « Cours de cuisine parent-enfant à La Rochelle : Classe des Gourmets ou Atelier Gourmand ? ». Angle : aider une famille à choisir entre deux formules locales très différentes — l'école de cuisine de Grégory Coutanceau face au Vieux-Port, avec son Duo Parent-Enfant, et L'atelier Gourmand à Aytré, aux thèmes saisonniers renouvelés (macarons, cupcakes de Noël, lettre au Père Noël, cuisine japonaise) et au fonctionnement en binôme adulte + enfant de moins de 12 ans compté pour un participant. Sujet durable, utile en hiver comme en séjour, et naturellement offert en bon cadeau.
-
-## Besoin du lecteur
-Comprendre ce que chaque atelier propose réellement aux enfants et aux parents : âges acceptés, durée, prix du binôme (et pas seulement prix par personne), thèmes sucrés ou salés, ce que l'on rapporte ou déguste, réservation et bons cadeaux, allergies et régimes, adresse et accès (Vieux-Port contre Aytré). Le lecteur doit pouvoir trancher selon l'âge de l'enfant, le budget et l'envie : expérience gastronomique encadrée par un chef ou atelier convivial et ludique aux recettes refaisables à la maison.
-
-## Valeur éditoriale
-La comparaison fait la valeur : les pages officielles décrivent chacune leur offre, mais aucune ne dit comment choisir. Points de distinction à établir précisément : à L'atelier Gourmand, programme officiel actuel de cours de 2 h affichés 59 €/pers. avec règle explicite « 1 binôme = 1 adulte + 1 enfant de moins de 12 ans » compté pour 1 participant (vérifier le prix total du binôme sur la fiche de réservation avant affirmation), thèmes datés de saison et adaptation allergies sur demande préalable ; à La Classe des Gourmets, école de Grégory Coutanceau quai Sénac de Meilhan, 8 postes de travail professionnels, cours ouverts aux adultes comme aux enfants animés par Ludovic Roy et les équipes, formule Duo Parent-Enfant (6 à 15 ans, 2 h, sucré ou salé, tarif à revérifier sur le site officiel de l'école car les sources secondaires divergent). Ajouter les critères pratiques que les familles cherchent : enfant de moins de 6 ans ou adolescent, deuxième enfant, accompagnant non participant, stationnement, durée réelle sur place. Ne pas présenter les cours d'œnologie ni les soirées mets et vins comme des activités familiales.
-
-## Affiliation
-Aucune offre partenaire ne vend directement ces deux cours : la réservation se fait chez les prestataires, ne pas inventer de lien partenaire pour l'activité principale. Pistes secondaires réellement vérifiées : GetYourGuide, « Visite gastronomique de La Rochelle - Découvrez La Rochelle », 3 h en petit groupe, 7 arrêts de dégustation dont le marché couvert, à partir de 120 € selon les résultats consultés le 19 décembre 2026 — à réserver plutôt aux adultes et grands adolescents car des dégustations d'alcool (Pineau des Charentes) sont incluses ; URL : https://www.getyourguide.com/en-au/la-rochelle-l4603/la-rochelle-food-tour-discover-la-rochelle-t977885/ . Hébergement pour transformer l'atelier en week-end au Vieux-Port : Expedia.fr, ibis La Rochelle Vieux-Port, Place du Commandant de la Motte Rouge, prix constaté 77 € taxes comprises pour la nuit du 19 au 20 décembre 2026 dans les résultats consultés (tarif daté, à formuler au conditionnel et revérifier) ; URL : https://www.expedia.fr/La-Rochelle-Hotel-Ibis-La-Rochelle-Vieux-Port.h6120.Description-Hotel . La fiche Booking.com du même hôtel n'a pas été retrouvée par la recherche web de repli ; ne pas affirmer de lien Booking.com sans URL exacte vérifiée.
-
-## Sources de départ
-- L'atelier Gourmand, page officielle La Rochelle/Aytré (cours adultes, enfants, famille, bon cadeau) : https://www.atelier-gourmand.fr/nos-ateliers/cours-cuisine-la-rochelle/accueil
-- L'atelier Gourmand, programme officiel Adulte ou Adulte/Enfant (thèmes, 2 h, 59 €/pers., règle du binôme moins de 12 ans, allergies) : https://www.atelier-gourmand.fr/nos-ateliers/cours-cuisine-la-rochelle/programme/adulte-ou-adulte/enfant-303
-- Office de tourisme de La Rochelle, fiche cours de cuisine enfant L'atelier Gourmand, 9 rue Lavoisier, 17440 Aytré, matériel fourni, boîtes hermétiques à prévoir : https://www.nous-larochelle.fr/fr/information-touristique/activite/cours-de-cuisine-enfant-latelier-gourmand
-- Maison Grégory Coutanceau, page officielle présentant La Classe des Gourmets (quai Sénac de Meilhan, 8 postes, Ludovic Roy, cours adultes et enfants) : http://gregorycoutanceau.com/les-restaurants/
-- À ouvrir ensuite depuis cette page officielle : le site propre de La Classe des Gourmets pour le programme, les âges et le tarif exacts du Duo Parent-Enfant, les sources secondaires étant contradictoires sur les prix.
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "cuisine"
+title: "Cours de cuisine parent-enfant à La Rochelle: Classe des Gourmets ou Atelier Gourmand ?"
+subtitle: "Deux formules, deux ambiances: l'école de chef face au Vieux-Port ou l'atelier convivial d'Aytré"
+summary: "À La Rochelle et Aytré, deux ateliers font cuisiner parents et enfants en binôme: âges, prix du duo, thèmes et critères pour choisir le bon."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "cours de cuisine parent-enfant La Rochelle"
+  - "atelier cuisine enfant Charente-Maritime"
+  - "La Classe des Gourmets"
+  - "L'atelier Gourmand Aytré"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "La Rochelle"
+  department: "Charente-Maritime"
+  region: "Nouvelle-Aquitaine"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "L'atelier Gourmand, programme Adulte ou Adulte/Enfant à La Rochelle"
+    url: "https://www.atelier-gourmand.fr/nos-ateliers/cours-cuisine-la-rochelle/programme/adulte-ou-adulte/enfant-303"
+  - title: "L'atelier Gourmand, cours de cuisine à La Rochelle"
+    url: "https://www.atelier-gourmand.fr/nos-ateliers/cours-cuisine-la-rochelle/accueil"
+  - title: "Office de tourisme de La Rochelle, cours de cuisine enfant L'atelier Gourmand"
+    url: "https://www.nous-larochelle.fr/fr/information-touristique/activite/cours-de-cuisine-enfant-latelier-gourmand"
+  - title: "La Classe des Gourmets, programme des cours"
+    url: "https://laclassedesgourmets.com/programme/"
+  - title: "Maison Grégory Coutanceau, La Classe des Gourmets"
+    url: "http://gregorycoutanceau.com/les-restaurants/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Cuisiner à quatre mains avec son enfant, sans transformer sa propre cuisine en champ de bataille: à La Rochelle, deux adresses proposent exactement cela, mais dans des registres très différents. D'un côté, [La Classe des Gourmets](https://laclassedesgourmets.com/programme/), l'école de cuisine du chef Grégory Coutanceau, à deux pas du Vieux-Port. De l'autre, [L'atelier Gourmand](https://www.atelier-gourmand.fr/nos-ateliers/cours-cuisine-la-rochelle/accueil), installé à Aytré, juste au sud de La Rochelle, avec des thèmes qui changent au fil des saisons. Le bon choix dépend surtout de l'âge de l'enfant, du budget et de l'expérience recherchée.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## L'atelier Gourmand à Aytré: le binôme malin pour les moins de 12 ans
+
+L'atelier se trouve au 9 rue Lavoisier, à Aytré, comme l'indique la [fiche de l'office de tourisme de La Rochelle](https://www.nous-larochelle.fr/fr/information-touristique/activite/cours-de-cuisine-enfant-latelier-gourmand). Le matériel est fourni; en revanche, il faut prévoir ses propres boîtes hermétiques pour rapporter les préparations et les déguster à la maison.
+
+Le point fort de la formule tient à sa tarification. Les cours du [programme Adulte ou Adulte/Enfant](https://www.atelier-gourmand.fr/nos-ateliers/cours-cuisine-la-rochelle/programme/adulte-ou-adulte/enfant-303) durent 2 heures et sont affichés à 59 € par personne, mais l'atelier précise qu'un binôme composé d'un adulte et d'un enfant de moins de 12 ans compte pour un seul participant: à la réservation, on indique « 1 » dans le nombre de participants. Le duo parent-enfant revient donc à 59 € au total, ce qui en fait l'option la plus douce pour le budget tant que l'enfant n'a pas passé ses 12 ans. Au-delà, l'adolescent est compté comme un participant à part entière.
+
+Côté contenu, les thèmes ouverts aux duos adulte-enfant sont très concrets et pensés pour être refaits à la maison: macarons, cupcakes de Noël, sablé « lettre au Père Noël » avec chocolat chaud, ou encore cuisine japonaise avec karaage, curry de légumes et dorayaki. Le programme tourne selon la saison, donc mieux vaut choisir la date en fonction du thème qui fera envie à l'enfant plutôt que l'inverse. Attention à bien repérer les cours étiquetés « Adulte/Enfant »: une partie du programme, notamment les menus gastronomiques et les soirées mets et vins, s'adresse uniquement aux adultes.
+
+Pour les allergies, intolérances ou régimes particuliers, l'atelier demande d'être contacté avant de réserver, afin d'adapter le cours dans la mesure du possible. C'est un vrai plus pour les familles concernées, à condition de s'y prendre à l'avance et de ne pas découvrir le problème le jour même. Les bons cadeaux existent aussi: le bénéficiaire choisit ensuite sa séance parmi celles proposées.
+
+## La Classe des Gourmets: cuisiner comme dans une vraie école de chef
+
+Changement d'ambiance rue Sénac de Meilhan, face au bassin des Grands Yachts: La Classe des Gourmets est l'école de cuisine et de pâtisserie de Grégory Coutanceau, figure bien connue de la gastronomie rochelaise. La [présentation de la maison](http://gregorycoutanceau.com/les-restaurants/) décrit une cuisine ouverte équipée de 8 postes de travail professionnels, où les cours sont animés par le chef Ludovic Roy et les équipes des restaurants du groupe. Pour un enfant qui rêve de « vrai » matériel de chef, l'effet est garanti.
+
+La formule Duo Parent-Enfant, au [programme de l'école](https://laclassedesgourmets.com/programme/), réunit un adulte et un enfant de 6 à 15 ans pour 2 heures de cuisine sucrée ou salée - une session récente associait par exemple une gaufre de pommes de terre au saumon fumé et un biscuit roulé à la confiture. Le tarif affiché est de 76 €, et la fiche précise que ce prix comprend le cours pour les deux personnes, même si la mention « par personne » accolée au prix peut prêter à confusion: vérifiez le total au moment de réserver. Une surprise est remise à l'enfant, et il est demandé d'arriver un quart d'heure en avance en apportant une glacière, signe que l'on repart avec ses préparations.
+
+Deux limites à connaître: les sessions Duo sont ponctuelles, bien moins fréquentes qu'un programme hebdomadaire, donc il faut guetter le calendrier et réserver dès qu'une date convient; et la fiche ne dit rien des allergies ou régimes particuliers, contrairement à L'atelier Gourmand. Si c'est un sujet pour votre famille, un appel à l'école avant de réserver s'impose. Les cours peuvent aussi s'offrir en bon cadeau, valable un an à compter de l'achat.
+
+## Comment choisir selon votre enfant
+
+Si votre enfant a moins de 12 ans et que vous cherchez une activité régulière, abordable et facile à caser un mercredi ou pendant les vacances, L'atelier Gourmand coche le plus de cases: 59 € le binôme, des thèmes ludiques renouvelés et une adaptation possible aux allergies si on prévient. C'est aussi le choix le plus simple pour un premier cours, avec des recettes pensées pour être refaites à la maison.
+
+Si votre enfant a entre 6 et 15 ans - et tout particulièrement s'il est adolescent, donc trop âgé pour le tarif binôme d'Aytré - La Classe des Gourmets offre une expérience plus marquante: un cadre de chef, du matériel professionnel et le Vieux-Port au sortir du cours, parfait pour prolonger la journée en famille. Le revers: des dates rares, qu'il faut saisir quand elles se présentent.
+
+Dans les deux cas, quelques questions méritent d'être posées avant de réserver si votre situation sort du duo classique: un deuxième enfant peut-il se joindre au binôme, un accompagnant peut-il assister sans participer, et à partir de quel âge un tout-petit est-il accepté ? Aucune des deux fiches ne tranche ces cas, et la réponse peut changer le prix comme l'organisation de la sortie. Mieux vaut un coup de fil de deux minutes qu'une mauvaise surprise à l'arrivée.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,4 +160,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
