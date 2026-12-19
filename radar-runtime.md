@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -60,13 +70,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -122,7 +125,7 @@ affiliate:
   destination: Loches
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(12)/noel-2026-a-loches-en-famille-la-belle-et-la-bete-au-logis-royal/index.md
   targetSha: 91912458e59b8b6c130916acffd63862a48f7441
@@ -149,35 +152,79 @@ radar:
       - Cité royale de Loches en famille
 ---
 
-## Mission retenue
-Refresh factuel et pratique de l'article « Noël 2026 à Loches en famille: La Belle et la Bête au Logis royal », consacré aux décors du 28 novembre 2026 au 3 janvier 2027, aux lectures de contes et à la nocturne du 29 décembre.
+<!-- article-image-credit -->
+*Photo: [Christophe.Finot](https://commons.wikimedia.org/wiki/File:Logis_royal_Loches.jpg) - [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le snapshot GSC montre 152 puis 49 impressions sur deux fenêtres de trois jours, mais son signal « needs_query_check » ne permet aucune conclusion de perte de classement. Il existe en revanche une erreur décisionnelle indépendante et vérifiée dans l'article de master: la nocturne est annoncée de 9 h 30 à 20 h, tandis que sa fiche officielle dédiée affiche une ouverture du Logis royal de 10 h à 20 h. Un autre affichage de l'agenda a mentionné 9 h 30: ne pas présenter cette contradiction comme une certitude résolue pour tout le site; privilégier la fiche événement spécifique et inviter à vérifier le créneau avant le départ. Ce décalage d'une demi-heure est concret pour les familles planifiant leur arrivée le mardi 29 décembre.
+Du **28 novembre 2026 au 3 janvier 2027**, *La Belle et la Bête* s’installe au Logis royal de Loches, en Indre-et-Loire. Les salles de cette ancienne résidence royale accueillent des décors qui suivent les étapes du conte. On les découvre librement, au rythme des enfants, avec la possibilité d’ajouter une lecture sur réservation ou d’explorer le donjon, l’autre monument de la Cité royale.
 
-## Décision du lecteur
-Savoir quelle formule choisir à la date retenue et à quelle heure arriver, sans acheter deux fois l'entrée comprise dans la lecture ni compter sur l'ouverture du donjon pendant toute la nocturne.
+## Découvrir le conte de salle en salle
 
-## Faits à traiter
-- Corriger ou nuancer l'heure « 9 h 30 » du 29 décembre: la fiche officielle spécifique affiche 10 h à 20 h pour le Logis; confirmer auprès de l'organisateur si nécessaire et ne pas en déduire que le donjon reste ouvert jusqu'à 20 h. Vérifier la dernière admission applicable à cette soirée plutôt que l'inférer des horaires ordinaires.
-- Préserver les données utiles déjà présentes: période de l'événement jusqu'au 3 janvier 2027; fermeture les 25 décembre et 1er janvier; visites libres, Logis et donjon, HistoPad et durées; lectures pour les 4-11 ans à 11 h et 14 h 15 du 19 décembre au 3 janvier, suppression de la séance de 14 h 15 le 29 décembre; obligation de réserver, présence d'un adulte, arrivée dix minutes avant; tarifs 15/13/7 euros entrée incluse; visite libre à 12,50/10,50 euros et gratuité avant 7 ans, HistoPad à 5 euros pour les visiteurs exonérés; animations du 29 décembre incluses et foodtruck annoncé dès 11 h; escaliers, poussettes, accessibilité et stationnements.
-- Bien distinguer les billets de visite libre vendus sur Tiqets (et leur règle de non-remboursement/non-modification) de la réservation distincte des lectures; ne pas transformer les horaires génériques Tiqets en preuve des horaires de décembre. Vérifier le lien exact existant.
-- Hébergement Booking existant: Pierre & Vacances Le Moulin des Cordeliers, 1 rue des Ponts, Loches, offre des appartements pour 4 à 6 personnes et kitchenettes; repli web sur la fiche exacte et variantes de langue effectué. Ne pas prétendre avoir vérifié tarifs, disponibilité ou conditions d'annulation pour les dates de Noël.
-- Conserver les crédits des images et le lien interne vers Noël à Chenonceau si la route existe. Maintenir le cycle de vie de l'événement au 3 janvier 2027; éviter les ajouts sans utilité.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Programme officiel: https://citeroyaleloches.fr/agenda/npdc_2026
-- Nocturne du 29 décembre, fiche spécifique: https://citeroyaleloches.fr/agenda/nocturne_2026
-- Lectures de Noël: https://citeroyaleloches.fr/agenda/lectures_noel
-- Horaires et tarifs du monument: https://citeroyaleloches.fr/visite-chateau/horaires-tarifs
-- Accessibilité: https://citeroyaleloches.fr/visite-chateau/accessibilite
-- FAQ sur le billet de visite et le stationnement: https://citeroyaleloches.fr/faq
+![Vue intérieure en pierre du donjon médiéval de la Cité royale de Loches](/images/articles/2026/12/noel-2026-a-loches-en-famille-la-belle-et-la-bete-au-logis-royal-body-01.webp)
 
-## Affiliation
-L'offre Tiqets de visite libre avec HistoPad et l'appart'hôtel Booking existants correspondent au besoin; pas de billetterie partenaire vérifiée pour les lectures elles-mêmes.
+*Photo: [ManuD](https://commons.wikimedia.org/wiki/File:Donjon-loches-interieur.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-L'article sur Noël 2026 à Chenonceau traite une autre visite de château: conserver un renvoi discret plutôt que dupliquer son programme. Ne pas détourner l'article vers le Noël au château d'Amboise, également traité séparément.
+<!-- /article-image-body:01 -->
+
+Ambiances hivernales, salles décorées et installations scénographiques composent le parcours de Noël dans le Logis. L’histoire sert de fil conducteur à la découverte du monument, sans imposer de suivre une animation à heure fixe.
+
+Avec les enfants qui connaissent déjà le conte, on peut chercher les épisodes représentés et s’attarder devant les scènes qui les intriguent. Pour préparer la sortie, la Cité royale propose aussi un [enregistrement de *La Belle et la Bête*](https://citeroyaleloches.fr/wp-content/uploads/2022/09/cecile_conte.mp3).
+
+Le billet donne accès au **Logis royal et au donjon**, deux monuments distincts. Les décors de Noël se trouvent au Logis. Au donjon, la visite prend une autre tournure, avec la découverte de la forteresse médiévale et les reconstitutions en réalité augmentée de l’HistoPad.
+
+Le monument indique environ **deux heures pour la visite libre de l’ensemble**, dont un parcours d’environ une heure au donjon avec la tablette. Avec de jeunes enfants, commencer par les décors permet de décider ensuite s’il reste assez d’énergie pour poursuivre. Si vous ajoutez une lecture et des pauses, prévoyez plutôt une demi-journée.
+
+## Les lectures: trente minutes sur réservation
+
+Les lectures de *La Belle et la Bête* s’adressent aux **enfants de 4 à 11 ans accompagnés**. Elles durent environ trente minutes et sont annoncées à **11 h et à 14 h 15**:
+
+- Les dimanches **6 et 13 décembre 2026**.
+- Du **19 décembre 2026 au 3 janvier 2027**, sauf les 25 décembre et 1er janvier.
+- Le **29 décembre**, seule la séance de 11 h est maintenue.
+
+**Un seul adulte accompagne le ou les enfants pendant l’activité.** La réservation est obligatoire sur la billetterie en ligne du monument, pour l’activité « Lectures contes de Noël ». Il faut se présenter à la billetterie du Logis dix minutes avant la séance.
+
+La billetterie affiche **15 € pour l’adulte au plein tarif**, **13 € pour les enfants de 7 à 11 ans** et **7 € pour les 4 à 6 ans**. Ces billets comprennent déjà l’entrée à la Cité royale: inutile d’acheter une entrée ordinaire pour les mêmes participants.
+
+Un second adulte ou un enfant ne participant pas à la lecture peut prendre un billet de visite libre pour découvrir les monuments. La gratuité des moins de 7 ans pour la visite ordinaire ne s’applique pas à cette activité.
+
+## Quel budget pour voir les décors librement?
+
+Les tarifs d’entrée annoncés par le monument sont de **12,50 € au plein tarif**, **10,50 € au tarif réduit** et **gratuit avant 7 ans**.
+
+Les [conditions officielles de réduction](https://citeroyaleloches.fr/wp-content/uploads/2025/09/conditions_reducs_gratuit.pdf) incluent notamment les enfants de 7 à 18 ans et les détenteurs de la carte famille nombreuse, sur justificatif.
+
+L’HistoPad du donjon est inclus avec une entrée payante. Pour un visiteur bénéficiant de la gratuité, la mise à disposition d’une tablette coûte 5 €.
+
+Pour cette formule, vous pouvez [réserver l’entrée à la Cité royale de Loches avec HistoPad sur Tiqets](https://www.tiqets.com/fr/activites-attractions-loches-c96637/billets-pour-cite-royale-de-loches-billet-d-entree-tablette-ar-p980019/). L’offre comprend l’accès aux expositions en cours, dont les décors de *La Belle et la Bête*, mais ne remplace pas la réservation d’une lecture. Vérifiez les catégories d’âge et le prix final pour votre famille: ce billet est annoncé **non remboursable et non modifiable**.
+
+## Le 29 décembre, des contes et de la musique jusqu’au soir
+
+Le **mardi 29 décembre 2026**, le Logis royal bénéficie d’une ouverture exceptionnelle de **10 h à 20 h**, selon la [fiche officielle de la nocturne](https://citeroyaleloches.fr/agenda/nocturne_2026). Certains affichages annoncent encore 9 h 30: prévoyez une arrivée à partir de 10 h et confirmez l’heure de dernière admission auprès du monument si vous venez en soirée. Six séquences théâtrales et musicales d’environ vingt minutes sont jouées régulièrement dans les salles décorées, dès le début de l’après-midi et jusqu’en soirée.
+
+Ces animations sont annoncées **incluses dans le droit d’entrée du monument**. Elles offrent une autre manière de découvrir le conte, avec des artistes qui investissent les décors. L’ouverture prolongée concerne le Logis: ne comptez pas sur une visite du donjon jusqu’à 20 h.
+
+Un foodtruck est également annoncé dans le parc du Logis dès 11 h ce jour-là.
+
+## Horaires et accès avec des enfants
+
+En dehors de cette journée particulière, les horaires sont de **10 h à 17 h**, avec fermeture les **25 décembre et 1er janvier**. Le dernier billet est vendu trente minutes avant la fermeture. Le Logis royal se trouve au **5, place Charles-VII, à Loches**.
+
+Les escaliers sont le principal point d’attention: le monument recense une cinquantaine de marches au Logis et environ 500 sur l’ensemble de la forteresse. Le rez-de-chaussée du Logis est accessible aux personnes à mobilité réduite, mais cela ne garantit pas l’accès à toutes les salles des décors ni à la salle des lectures. Pour vérifier un parcours adapté à vos besoins, contactez le monument au **02 47 19 18 08**.
+
+Une aire de stationnement pour poussettes est prévue. Avec un tout-petit, un porte-bébé peut faciliter les déplacements dans les escaliers.
+
+Pour garer la voiture, la FAQ du monument indique le **mail Droulin et la place de Verdun** comme emplacements gratuits. Les autres aires signalées en zone bleue sont limitées à une heure trente avec disque, une durée courte pour découvrir les deux monuments.
+
+Hors offre exceptionnelle du 29 décembre, il n’y a pas de restauration dans les sites. Le pique-nique est autorisé dans leurs parcs, si la météo s’y prête. Pour déjeuner en ville pendant les vacances de Noël, vérifiez l’ouverture du restaurant choisi.
+
+## Dormir à Loches après la nocturne
+
+Pour éviter le trajet du retour après la soirée du 29 décembre, ou intégrer la sortie à un séjour en Touraine, les [appartements Pierre & Vacances Le Moulin des Cordeliers sur Booking.com](https://www.booking.com/hotel/fr/moulindescordeliers.fr.html) offrent une possibilité d’hébergement à Loches. L’établissement propose notamment des appartements avec kitchenette pour quatre à six personnes, pratiques pour préparer un repas. Vérifiez les disponibilités, la répartition des couchages et les conditions de réservation à vos dates.
+
+Pour poursuivre le séjour autour des décors de fête, notre article sur [Noël 2026 à Chenonceau en famille](/articles/evenements/noel-2026-a-chenonceau-quel-jour-decouvrir-les-decors-en-famille/) présente les visites en journée et les soirées particulières du château.
 
 ## Article source exact à préserver et améliorer
 
