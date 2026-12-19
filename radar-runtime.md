@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -60,13 +70,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -121,13 +124,16 @@ sources:
     url: https://www.citedelamer.com/informations-pratiques/plan-acces/
   - title: "Appart’City: hébergements et équipements de Cherbourg Centre Port"
     url: https://www.appartcity.com/fr/destinations/france/normandie/cherbourg/cherbourg-centre-port
+  - title: "La Cité de la Mer: offre de Noël Cherbourg Transatlantique"
+    url: https://www.citedelamer.com/offre-vr-2026/
+    accessedAt: 2026-12-19
 affiliate:
   enabled: true
   type: travel
   destination: Cherbourg-en-Cotentin
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(11)/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee/index.md
   targetSha: e1227619d272dcd66c985681824b5f6380fb0d2d
@@ -154,38 +160,101 @@ radar:
       - cite de la mer horaire
       - cité de la mer cherbourg horaires
       - cité de la mer cherbourg tarif
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
-Actualiser utilement le guide de sortie « La Cité de la Mer à Cherbourg en famille » pour une visite de fin décembre 2026 ou tout début janvier 2027, sans réécrire les descriptions déjà complètes des aquariums, du Titanic et du Redoutable.
+À Cherbourg-en-Cotentin, dans la Manche, La Cité de la Mer réunit des aquariums, un parcours d’écoute sous-marine, une exposition consacrée au Titanic et un véritable sous-marin à explorer. Installée dans l’ancienne gare maritime transatlantique, elle permet de passer de l’observation des animaux à l’histoire des voyageurs et au quotidien d’un équipage.
 
-## Pourquoi cette mission
-L'article actuellement sur master (sans actualisation depuis sa publication) couvre déjà les parcours, durées, limitations d'âge et tarifs standard, mais omet une **nouvelle offre datée publiée par l'exploitant** et les tarifs individuels réduits qui peuvent changer la décision de réservation. Son diagnostic GSC est `uncertain`: 45 puis 10 impressions sur deux périodes de trois jours, **aucune requête comparable**, donc aucune cause de la baisse de visibilité n'est établie. La lacune éditoriale indépendante est vérifiée : la promotion Cherbourg Transatlantique annoncée du 19 décembre 2026 au 3 janvier 2027 n'est pas traitée, alors que le guide affiche seulement les 11 € habituels; il manque aussi les tarifs PSH. Les quatre articles à plus haut score ont déjà fait l'objet de refreshs le 18 décembre sur master, à ne pas répéter.
+Cette variété fait son intérêt en famille. Les enfants peuvent regarder, écouter, manipuler ou suivre un récit. Prévoyez **4 à 5 heures de visite**, avec une pause déjeuner en plus, et choisissez vos priorités selon leurs envies. Une restriction compte dès la préparation: **le Redoutable est interdit aux enfants de moins de 5 ans**.
 
-## Décision du lecteur
-Déterminer s'il faut un billet classique, un supplément Cherbourg Transatlantique seul ou un combiné, et calculer le budget familial avec les réductions éventuellement applicables avant de choisir la date.
+## Quatre parcours, quatre façons de découvrir la mer
 
-## Faits à traiter
-- Offre officielle nouvelle : du **19 décembre 2026 au 3 janvier 2027 inclus**, **Cherbourg Transatlantique acheté seul à 9 € au lieu de 11 €**, **hors billet combiné**, **non cumulable avec d'autres promotions**. Le billet de base reste distinct; 9 € n'est ni le tarif d'entrée à La Cité de la Mer, ni une réduction automatique sur le combiné. Bien distinguer 21 € adulte / 15 € enfant (5-17 ans) pour la visite classique et 30 € / 24 € pour le combiné habituel; les créneaux de réalité mixte possèdent leur propre calendrier, expérience recommandée à partir de 8 ans. Ne pas induire une économie fictive en additionnant des formules équivalentes.
-- Tarifs individuels actuellement indiqués sur le site de La Cité de la Mer : **16 € pour les étudiants et adultes en situation de handicap**, **12,50 € pour les enfants en situation de handicap** sur présentation d'un justificatif en cours de validité. Ne pas les confondre avec les tarifs de groupe handicap et vérifier comment obtenir le bon billet avant de prépayer sur Tiqets.
-- Les **balades contées d'Alphonsine Gaillard** sont proposées notamment **les 21 et 22 décembre 2026** selon le calendrier officiel : durée 1 h 15, conseillée dès 8 ans, arrivée 15 min à l'avance, formule avec visite classique à 28 € adulte / 19 € enfant ou balade seule à 8,50 € adulte / 6,50 € enfant. Ne les mentionner brièvement que si cela sert réellement un choix familial et si les places sont confirmées; ne pas présenter cette activité comme incluse dans l'entrée standard.
-- Conserver les horaires standard 10-18 h et fermetures particulières du calendrier, fermeture avancée les 24 et 31 décembre à 17 h, caisses fermant 1 h 30 avant, fermeture annuelle annoncée du **4 janvier au 5 février 2027 inclus**. Vérifier les jours précis avant d'affirmer un calendrier complet à partir de cases non lisibles.
-- Préserver toutes les informations familiales encore utiles : 4 à 5 h de parcours, moins de 5 ans exclus du Redoutable, espaces Titanic/Océan sur écoute, aquariums, 35 minutes de sous-marin, Poisson-pilote à 5 €, forfait bas carbone 18,90/13,50 €, ressortie possible le même jour, restauration/pique-nique, accessibilité et film de remplacement du sous-marin, transport, parking gratuit, images/crédits et liens existants.
-- Pour cette information temporaire dans un guide evergreen, poser `reviewAt: 2027-01-04` afin de retirer la promotion périmée sans supprimer le reste.
+<!-- article-image-body:03 -->
 
-## Sources de départ
-- Offre de Noël officielle Cherbourg Transatlantique : https://www.citedelamer.com/offre-vr-2026/
-- Horaires, tarifs individuels réduits et visites contées : https://www.citedelamer.com/informations-pratiques/tarifs-horaires/
-- Programme de visites guidées : https://www.citedelamer.com/experience/nos-visites-guidees/
-- Programme Cherbourg Transatlantique : https://www.citedelamer.com/espaces/cherbourg-transatlantique/
-- Site de l'hébergement pour recoupement des logements : https://www.appartcity.com/fr/destinations/france/normandie/cherbourg/cherbourg-centre-port
+![Photographie historique du Titanic à son arrivée à Cherbourg le 10 avril 1912](/images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee-body-03.webp)
 
-## Affiliation
-Le billet partenaire Tiqets pour la visite classique est pertinent et conservé; sa fiche inclut aussi l'option « Transatlantique Cherbourg VR », à vérifier avant toute recommandation de prix. Pour l'offre officielle temporaire à 9 €, informer loyalement sans insérer de lien de paiement officiel concurrent du lien partenaire. Hébergement Booking.com existant pertinent pour une nuit près de la gare, fiche exacte retrouvée : 65 avenue Carnot, appartement deux pièces pour quatre avec cuisine, lit double et canapé-lit, parking privé payant. Ne pas affirmer disponibilité ni annulation sans consultation à dates fixées.
+<!-- /article-image-body:03 -->
 
-## Continuations internes
-- L'article plus ancien « La Cité de la Mer à Cherbourg en famille: tarifs, visite et billets 2026 » (/articles/activites/la-cite-de-la-mer-a-cherbourg-en-famille-tarifs-duree-et-conseils-de-visite/) couvre déjà les formules comparées, le bas carbone et les tarifs handicap : éviter de doubler son contenu ; le garder comme lecture complémentaire seulement si utile, en sachant que son passage sur les anciennes visites guidées peut nécessiter un contrôle.
-- Réserver à cette page l'angle pratique par âge et déroulement d'une journée, sans créer un autre article sur l'offre de Noël de quelques jours.
+<!-- article-image-body:02 -->
+
+![Vue de l'intérieur du sous-marin Le Redoutable, près du compartiment des torpilles](/images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee-body-02.webp)
+
+*Photo: [Absinthologue](https://commons.wikimedia.org/wiki/File:Cit%C3%A9_de_la_Mer_-_Le_Redoutable_-_Int%C3%A9rieur_-_Lance-Torpille.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+<!-- article-image-body:01 -->
+
+![Méduses photographiées dans un aquarium de la Cité de la Mer à Cherbourg](/images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee-body-01.webp)
+
+*Photo: [Jean Pascal Hamida](https://commons.wikimedia.org/wiki/File:Jellyfish_Cit%C3%A9_De_La_Mer_Cherbourg_(108948513).jpeg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+**Les aquariums, pour observer le vivant.** L’Océan du Futur associe 17 aquariums à des espaces multimédias sur trois étages. Son Aquarium Abyssal forme une colonne d’eau de 10,70 mètres de profondeur. Méduses, hippocampes et poissons-clowns se découvrent dans les bassins, tandis que baleines et cachalots apparaissent sur de grandes projections. L’exploitant indique environ 1 h 30 pour cet ensemble.
+
+**Océan sur écoute, pour expérimenter.** On y découvre les sons sous-marins, on exerce son oreille et on joue à des quiz sonores, seul ou à deux. Le « club des bidous », du surnom donné au plus jeune membre d’un équipage, propose des manipulations aux petits. Cet espace peut offrir un changement de rythme aux enfants qui préfèrent participer plutôt que lire des panneaux.
+
+**Le Redoutable, pour découvrir la vie à bord.** La visite traverse les machines, le poste de commandement et les espaces de vie de cet ancien sous-marin nucléaire. Comptez environ 35 minutes, hors attente. Demandez l’audioguide famille: son commentaire prend la forme d’un dialogue entre un ancien sous-marinier et son petit-fils. L’exiguïté des lieux mérite d’être expliquée aux enfants peu à l’aise dans les espaces confinés.
+
+**Le Titanic, pour suivre des destins de voyageurs.** Le paquebot a fait escale à Cherbourg le 10 avril 1912. Le parcours Titanic, retour à Cherbourg raconte son histoire jusqu’au naufrage, à travers des décors, des témoignages, des films et des sons. Le drame fait partie du propos: prévenez un enfant sensible avant d’entrer. Lors des escales de paquebots, la salle des Bagages, qui participe au parcours, n’est pas accessible.
+
+## Organiser la journée selon l’âge des enfants
+
+Le billet permet de sortir déjeuner puis de revenir **le même jour**. Deux aires de pique-nique sont disponibles, dont une abritée dans la nef d’accueil. Un restaurant fonctionne sur place, tandis que le snack ouvre pendant les périodes de forte affluence.
+
+### Avec un enfant de moins de 5 ans
+
+Commencez par les aquariums, puis gardez Océan sur écoute pour reprendre après une pause. Le Titanic peut compléter la visite selon l’intérêt et l’énergie du moment.
+
+Si deux adultes souhaitent découvrir le Redoutable, l’exploitant conseille d’alterner pendant que l’un reste avec le plus jeune. Prévoyez le temps nécessaire à ces deux passages. Avec un seul adulte accompagnant un enfant trop jeune, la sortie se construit autour des autres espaces.
+
+### Avec des enfants de 5 ans et plus
+
+Si le sous-marin motive leur venue, placez-le en début de journée, puis poursuivez avec Océan sur écoute. Après le déjeuner, consacrez davantage de temps aux aquariums ou au Titanic selon leurs préférences.
+
+Cet ordre est une proposition, à adapter à l’attente sur place. Évitez surtout de réserver le parcours qui leur tient le plus à cœur aux dernières minutes avant la fermeture.
+
+## Billets et suppléments: prévoir le budget
+
+Les tarifs individuels officiels affichés pour 2026 sont de **21 € par adulte et 15 € par enfant de 5 à 17 ans inclus**. L’entrée est gratuite avant 5 ans avec un adulte payant. Le billet principal comprend les aquariums, le Redoutable, Titanic et Océan sur écoute.
+
+Les étudiants et les adultes en situation de handicap bénéficient d’un tarif individuel de **16 €**, et les enfants en situation de handicap de **12,50 €**, sur présentation de leur carte valide. Vérifiez les modalités d’obtention de ces réductions avant tout achat.
+
+Pour une visite classique, vous pouvez [réserver votre billet d’entrée à La Cité de la Mer sur Tiqets](https://www.tiqets.com/fr/activites-attractions-cherbourg-en-cotentin-c67038/billets-pour-la-cite-de-la-mer-billet-d-entree-p985564/). Vérifiez le montant final et les options sélectionnées. La fiche consultée indique que le billet est **non remboursable et ne peut pas être reporté**: choisissez votre date avant l’achat.
+
+Deux suppléments peuvent compléter la visite:
+
+- **Poisson-pilote, 5 € en supplément.** Ce guide numérique facultatif, sur tablette avec casque, propose des contenus, des jeux et des quiz, avec un niveau famille. Une pièce d’identité est demandée en caution. Il se distingue de l’audioguide inclus pour le Redoutable.
+- **Cherbourg Transatlantique, une expérience avec casque de réalité mixte.** Pendant environ 35 minutes, trains, voyageurs et porteurs réapparaissent dans le hall historique, à l’époque des grandes traversées vers l’Amérique. Recommandée à partir de 8 ans, cette expérience possède son propre calendrier d’ouverture.
+
+Pour Cherbourg Transatlantique, les tarifs officiels 2026 sont de 11 € pour l’expérience seule, ou de 30 € par adulte et 24 € par enfant de 5 à 17 ans pour le billet combiné avec La Cité de la Mer. Sur Tiqets, l’expérience figure parmi les options: vérifiez qu’elle est bien sélectionnée si vous souhaitez la faire.
+
+**Pendant les vacances de Noël, du 19 décembre 2026 au 3 janvier 2027 inclus**, l’exploitant propose l’expérience seule à **9 € au lieu de 11 €**. Cette promotion exclut les billets combinés et ne se cumule pas avec d’autres promotions. Au plein tarif, l’entrée classique et l’expérience à 9 € reviennent ensemble au même prix que le combiné: 30 € pour un adulte ou 24 € pour un enfant de 5 à 17 ans. L’intérêt est surtout de pouvoir choisir l’expérience seule ou de comparer les formules selon les réductions auxquelles vous avez droit, sans supposer qu’elles sont cumulables.
+
+**Vous arrivez en train, en bus ou à vélo?** Le tarif bas carbone peut être plus intéressant: 18,90 € par adulte et 13,50 € pour les 5-17 ans. L’exploitant demande un titre de bus du jour d’arrivée à Cherbourg, un billet de train datant de moins de sept jours avec arrivée à Cherbourg ou Valognes, ou une photo du cycliste avec son vélo devant La Cité de la Mer. Vérifiez votre éligibilité avant d’acheter un billet standard.
+
+## Horaires de fin d’automne et fermeture hivernale
+
+Pendant les vacances de Noël, l’horaire habituel des jours ouverts est de **10 h à 18 h**, avec des jours de fermeture au calendrier. Vérifiez le calendrier correspondant à votre date avant de réserver, particulièrement pendant les fêtes.
+
+Les 24 et 31 décembre 2026, la fermeture est avancée à 17 h. Les caisses ferment 1 h 30 avant le site: cette dernière admission laisse peu de temps pour une visite familiale complète.
+
+La brochure officielle 2026 annonce une **fermeture annuelle du 4 janvier au 5 février 2027 inclus**.
+
+## Accès et déplacements sur place
+
+En voiture, recherchez l’allée du Président Menut à Cherbourg-en-Cotentin. Le parking du site est gratuit.
+
+En train, la brochure situe la gare SNCF à 1,6 km de La Cité de la Mer. Avec de jeunes marcheurs, ajoutez ce trajet au temps passé dans les expositions, à l’aller comme au retour.
+
+Pour les visiteurs en fauteuil roulant, des rampes et des ascenseurs desservent les parcours, mais **l’intérieur du Redoutable reste inaccessible**. Un film de la visite est proposé dans un espace accessible.
+
+## Dormir à Cherbourg pour éviter un retour précipité
+
+Une nuit sur place peut permettre d’arriver la veille pour entrer dès le matin, ou de se reposer après les expositions avant de reprendre la route. Le billet de visite reste valable pour une seule journée.
+
+Pour préparer un repas simple le soir, les [hébergements avec cuisine de l’Appart’City Confort Cherbourg sur Booking.com](https://www.booking.com/hotel/fr/appart-city-cherbourg.fr.html), près de la gare, constituent une piste pratique. Au 65 avenue Carnot, l’établissement propose notamment des appartements deux pièces pour quatre personnes, avec un lit double et un canapé-lit. Le parking privé est payant. Renseignez le nombre d’adultes et l’âge des enfants pour vérifier le logement proposé, puis comparez le prix total et les conditions d’annulation pour vos dates.
 
 ## Article source exact à préserver et améliorer
 
