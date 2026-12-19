@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261219-0516-les-halles-de-laval-et-leurs-primeurs-faire-son-marche-en-famille-puis",
+  "lastProcessedCommit": "d41d44e1ff2f2b00b8525f1d9d1704e18b61b51c"
 }
