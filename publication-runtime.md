@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,79 +14,135 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Orne
 - Région: Normandie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-L'aide de la Caf de l'Orne pour l'activité artistique, culturelle ou sportive d'un enfant, replacée dans le paysage complet des aides mobilisables par une famille ornaise pour la saison 2026-2027. Titre de travail : « Activité sport ou culture dans l'Orne : jusqu'à 80 € d'aide Caf par enfant, et les autres coups de pouce à combiner ». Angle principal : ce n'est pas une simple fiche d'aide, mais un guide de décision par âge et quotient familial — aide Caf de l'Orne (3-18 ans), pass Sport national (6-17 ans, échéance imminente au 31 décembre 2026) et Atouts Culture et Sport de la Région Normandie (15-25 ans) — avec l'ordre dans lequel les demander et les pièges qui font perdre l'aide. Le sujet est actuel : la fenêtre de demande Caf est ouverte du 1er septembre 2026 au 30 juin 2027, dans la limite des fonds disponibles, et le pass Sport 2026-2027 (50 €, et non plus 70 €) ne peut être utilisé que pour une inscription effectuée au plus tard le 31 décembre 2026.
-
-## Besoin du lecteur
-Une famille de l'Orne qui paie une licence, une adhésion ou des cours (sport, musique, danse, théâtre, arts plastiques…) doit pouvoir déterminer, sans lire trois sites institutionnels : à quelles aides son enfant a droit selon son âge et le quotient familial du foyer ; combien elle peut réellement récupérer, exemples chiffrés à l'appui ; dans quel ordre faire les démarches pour ne pas perdre une aide en route ; quelles dépenses sont exclues ; et quelles échéances ne pas manquer, à commencer par le 31 décembre 2026 pour le pass Sport et la limite des fonds disponibles pour l'aide Caf. Le lecteur doit aussi comprendre qu'on ne cumule pas aveuglément les montants affichés : l'aide Caf est calculée déduction faite des autres aides et dans la limite du reste à charge réel.
-
-## Valeur éditoriale
-Trois distinctions font la valeur de l'article par rapport aux pages officielles prises isolément. Premièrement, les seuils ne se recouvrent pas : Caf de l'Orne jusqu'à 80 € par enfant de 3 à 18 ans révolus si le quotient familial est inférieur ou égal à 900 € le mois de démarrage de l'activité ; pass Sport de 50 € pour les 6-17 ans d'un foyer au quotient familial inférieur ou égal à 699 € (avec des publics spécifiques en situation de handicap et étudiants boursiers) ; Atouts Culture et Sport pour les 15-25 ans résidant ou scolarisés en Normandie, sans condition de statut, moyennant une adhésion de 10 € donnant notamment 30 € pour un club de sport ou une pratique artistique, 30 € de spectacles, 20 € de cinéma et 10 € en monnaie locale Rollon. Deuxièmement, les mécanismes diffèrent : réduction immédiate au club via un code reçu par courriel pour le pass Sport ; attestation à faire compléter par la structure puis à adresser à la Caf de l'Orne (courriel ou courrier à Alençon) pour l'aide départementale, versée à la famille ou à la structure ; adhésion préalable sur la plateforme régionale pour Atouts. Troisièmement, les exclusions et limites comptent autant que les montants : une seule demande Caf par enfant, cartes d'abonnement et entrées individuelles (cinéma, spectacles, piscine, parcs d'attraction) exclues de l'aide Caf, fonds Caf limités, pass Sport utilisable uniquement dans une structure éligible et avant le 31 décembre 2026. Fam Space apporte la synthèse locale, des exemples de reste à charge selon le prix de la licence, et un calendrier d'action clair. Ne pas affirmer un cumul Atouts + Caf sans le vérifier auprès des sources ; rappeler que la Caf déduit les autres aides. Éviter tout doublon avec l'article BAFA dans l'Orne de septembre 2026 : ne pas centrer le propos sur la formation à l'engagement d'Atouts Normandie.
-
-## Affiliation
-Aucune offre partenaire pertinente n'a été trouvée après vérification, et il ne faut pas en forcer une. Le sujet est une aide à l'inscription à un club ou à des cours près du domicile : il n'y a aucune logique de déplacement ou d'hébergement, donc pas de lien Booking.com, Expedia, Agoda, Abritel ou Vrbo. Côté billets et visites, les recherches sur GetYourGuide et Tiqets pour l'Orne et Alençon n'ont fait ressortir aucune offre locale en rapport avec l'inscription à une activité d'enfant ; de plus, les entrées spectacles, cinéma, piscine et parcs sont précisément exclues de l'aide Caf, ce qui rendrait un lien billetterie incohérent avec le propos. City pass, location de voiture ou de vélo, transferts, consigne et vols sont également sans rapport. L'article reste publiable sans affiliation grâce à sa forte utilité locale et à son actualité (échéance du 31 décembre 2026) ; le journaliste ne doit ajouter aucun lien partenaire artificiel.
-
-## Sources de départ
-- Caf de l'Orne, page officielle de l'aide à l'activité artistique, culturelle ou sportive (montant, quotient familial, âges, exclusions, attestation, adresses d'envoi, fenêtre 1er septembre 2026 – 30 juin 2027, fonds limités) : https://www.caf.fr/allocataires/caf-de-l-orne/offre-de-service/vie-personnelle/l-aide-l-activite-artistique-culturelle-ou-sportive
-- Ministère des Sports, portail officiel du pass Sport 2026-2027 (50 €, éligibilité, code, structures partenaires, échéance du 31 décembre 2026) : https://www.pass.sports.gouv.fr/
-- Éducation nationale, présentation du pass Sport pour la saison 2026-2027 : https://www.education.gouv.fr/le-pass-sport-458742
-- Région Normandie, page officielle Atouts Culture et Sport, mise à jour le 10 septembre 2026 (15-25 ans, adhésion de 10 €, montants par avantage) : https://www.normandie.fr/atouts-culture-et-sport
-- Plateforme Atouts Normandie, présentation des dispositifs regroupés depuis le 1er juillet 2025 : https://atouts.normandie.fr/a-propos
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "bons-plans"
+title: "Activité sport ou culture dans l'Orne: jusqu'à 80 € d'aide Caf par enfant"
+subtitle: "Pass Sport avant le 31 décembre 2026, aide Caf de l'Orne et Atouts Normandie dès 15 ans: les seuils et l'ordre des démarches"
+summary: "Dans l'Orne, l'aide Caf atteint 80 € par enfant de 3 à 18 ans. Pass Sport et Atouts Normandie peuvent compléter selon l'âge et le quotient familial."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "aide Caf activité enfant Orne"
+  - "pass Sport 2026-2027"
+  - "Atouts Culture et Sport Normandie"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Orne"
+  region: "Normandie"
+eventEndsAt: "2027-06-30"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Caf de l'Orne - L'aide à l'activité artistique, culturelle ou sportive"
+    url: "https://www.caf.fr/allocataires/caf-de-l-orne/offre-de-service/vie-personnelle/l-aide-l-activite-artistique-culturelle-ou-sportive"
+  - title: "Ministère chargé des Sports - pass Sport"
+    url: "https://www.pass.sports.gouv.fr/"
+  - title: "Région Normandie - Atouts Culture et Sport"
+    url: "https://www.normandie.fr/atouts-culture-et-sport"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Une licence de football, des cours de musique ou une année de danse peuvent vite peser dans le budget familial. Pour la saison 2026-2027, les familles de l'Orne peuvent mobiliser plusieurs aides, mais elles ne visent ni les mêmes âges ni les mêmes quotients familiaux. L'essentiel est de commencer par celle qui expire le plus tôt: le pass Sport, utilisable jusqu'au 31 décembre 2026, avant de déposer la demande auprès de la Caf de l'Orne.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## L'aide Caf de l'Orne: jusqu'à 80 € par enfant de 3 à 18 ans
+
+La [Caf de l'Orne](https://www.caf.fr/allocataires/caf-de-l-orne/offre-de-service/vie-personnelle/l-aide-l-activite-artistique-culturelle-ou-sportive) aide à financer les frais d'adhésion, de licence ou de cours d'une activité artistique, culturelle ou sportive. Elle concerne les enfants à charge âgés de 3 à 18 ans révolus le mois où l'activité démarre, dans les foyers dont le quotient familial est inférieur ou égal à 900 € ce même mois.
+
+Le montant atteint 80 € maximum par enfant, avec une seule demande par enfant. Ce n'est pas un forfait automatiquement versé: l'aide est calculée déduction faite des autres aides et dans la limite du reste à charge réel. Si une autre aide a déjà réduit la facture, la Caf ne rembourse donc pas au-delà de ce qu'il reste effectivement à payer.
+
+Les cartes d'abonnement et les entrées individuelles sont exclues, notamment pour le cinéma, les spectacles, la piscine ou les parcs d'attraction. L'aide vise bien l'inscription à une activité encadrée, pas une sortie ponctuelle.
+
+La démarche repose sur une attestation par enfant, à télécharger sur la page de la Caf, à faire compléter par la structure qui organise l'activité, puis à signer. Elle doit parvenir à la Caf entre le 1er septembre 2026 et le 30 juin 2027, par courriel à caf61-bp-afi61@caf61.caf.fr ou par courrier à Caf de l'Orne - Pôle DSTPF - 14 rue du 14ème Hussards, 61021 Alençon Cedex. L'aide est ensuite versée à la famille ou directement à la structure.
+
+Ne remettez pas l'envoi à la fin de l'année scolaire: la Caf précise que l'aide est accordée dans la limite des fonds disponibles. Une demande déposée tôt, dès que la structure a complété l'attestation, évite de découvrir trop tard que l'enveloppe est épuisée.
+
+## Le pass Sport: 50 € de réduction immédiate, mais seulement jusqu'au 31 décembre 2026
+
+Pour une activité sportive, le [pass Sport](https://www.pass.sports.gouv.fr/) peut réduire la facture avant même la demande Caf. Pour la saison 2026-2027, il s'élève à 50 €, sous forme de réduction immédiate lors de l'inscription dans un club, une association sportive ou une salle de sport partenaire.
+
+Il concerne principalement les jeunes de 6 à 17 ans révolus d'un foyer allocataire dont le quotient familial Caf ou MSA est inférieur ou égal à 699 €. Des publics spécifiques sont aussi éligibles: les jeunes en situation de handicap bénéficiaires de l'AEEH de 6 à 19 ans révolus ou de l'AAH de 16 à 30 ans révolus, ainsi que les étudiants boursiers jusqu'à 28 ans révolus dont la bourse a été attribuée avant le 15 octobre 2026.
+
+Les codes ont été envoyés par courriel entre le 9 et le 13 septembre 2026 aux personnes éligibles. Si vous ne l'avez pas reçu ou retrouvé, le test d'éligibilité sur le site officiel permet d'en demander un; en cas d'éligibilité confirmée, l'envoi peut prendre jusqu'à 72 heures. Mieux vaut donc ne pas attendre les derniers jours de décembre.
+
+Présentez ensuite le code au club au moment de l'inscription: s'il l'accepte, les 50 € sont déduits de la licence ou de l'abonnement. Si le club n'apparaît pas dans la cartographie indicative des établissements, demandez-lui directement s'il est partenaire, car la liste peut ne pas le référencer. Le pass Sport est valable du 1er septembre au 31 décembre 2026: une inscription réglée après cette date ne pourra plus en profiter pour cette saison.
+
+## Dès 15 ans, Atouts Culture et Sport en Normandie
+
+Les adolescents et jeunes adultes ont une troisième possibilité avec [Atouts Culture et Sport](https://www.normandie.fr/atouts-culture-et-sport), le dispositif de la Région Normandie pour les 15 à 25 ans qui résident ou sont scolarisés en Normandie, quel que soit leur statut. Moyennant une adhésion de 10 €, il donne notamment 30 € pour l'inscription dans un club de sport ou des séances de pratique artistique, 30 € pour des concerts et spectacles, 20 € pour le cinéma et 10 € en monnaie locale Rollon auprès de partenaires locaux.
+
+L'intérêt dépend donc de l'usage réel: pour un jeune qui n'utiliserait que l'avantage sport ou artistique, le gain net est de 20 € après l'adhésion. Avant de payer l'inscription, vérifiez auprès de la structure comment l'avantage Atouts s'applique chez elle, et signalez-le dans le dossier Caf: puisque la Caf déduit les autres aides, il ne faut pas additionner les montants affichés sans tenir compte de cette règle.
+
+## Combien reste-t-il vraiment à payer ?
+
+Prenons une licence sportive de 150 € pour un enfant de 10 ans, dans un foyer au quotient familial inférieur ou égal à 699 €. Le pass Sport retire d'abord 50 € à l'inscription, ce qui laisse 100 €. L'aide Caf peut ensuite atteindre 80 €, dans la limite du reste à charge: il resterait alors 20 € à la famille, si le dossier est accepté et les fonds encore disponibles.
+
+Si la licence ne coûte que 100 €, le calcul change: après les 50 € du pass Sport, le reste à charge est de 50 €, et l'aide Caf ne peut pas dépasser ce montant. Le total des aides ne dépasse donc jamais le prix réel de l'activité.
+
+Pour un enfant de 5 ans, ou un foyer au quotient familial compris entre 700 et 900 €, le pass Sport ne s'applique en principe pas, mais l'aide Caf reste possible dans la limite de 80 €. À l'inverse, un quotient familial supérieur à 900 € ferme l'accès à l'aide Caf de l'Orne, alors qu'un jeune de 15 ans ou plus peut encore regarder du côté d'Atouts Normandie, sans condition de quotient familial indiquée par la Région.
+
+## L'ordre qui évite de perdre une aide
+
+Commencez par vérifier l'éligibilité au pass Sport et récupérer le code si l'activité est sportive, puis inscrivez l'enfant avant le 31 décembre 2026 dans une structure qui l'accepte. Faites ensuite compléter l'attestation Caf par la structure, en y faisant apparaître le prix et les aides déjà obtenues, et envoyez-la sans tarder à la Caf de l'Orne. Pour un jeune de 15 ans ou plus, comparez enfin l'intérêt d'Atouts Normandie en tenant compte des 10 € d'adhésion et de la déduction des autres aides par la Caf.
+
+Le point de vigilance principal tient en une phrase: les montants ne s'additionnent pas mécaniquement. C'est le reste à charge réel, après chaque aide, qui détermine ce que la Caf peut encore prendre en charge.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,4 +171,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
