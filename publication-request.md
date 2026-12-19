@@ -20,3 +20,4 @@ Aucune offre partenaire pertinente n'a été trouvée après vérification, et i
 - Éducation nationale, présentation du pass Sport pour la saison 2026-2027 : https://www.education.gouv.fr/le-pass-sport-458742
 - Région Normandie, page officielle Atouts Culture et Sport, mise à jour le 10 septembre 2026 (15-25 ans, adhésion de 10 €, montants par avantage) : https://www.normandie.fr/atouts-culture-et-sport
 - Plateforme Atouts Normandie, présentation des dispositifs regroupés depuis le 1er juillet 2025 : https://atouts.normandie.fr/a-propos
+
