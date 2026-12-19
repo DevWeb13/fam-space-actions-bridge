@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,109 +14,83 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Département: Meurthe-et-Moselle
 - Région: Grand Est
 
-### Articles publiés récemment
-
-- 2026-11-21: Cuisiner local en Meurthe-et-Moselle: producteurs, paniers et idées de repas
-- 2026-11-02: Saint-Nicolas-de-Port 2026 en famille: horaires du défilé et de la procession
-- 2026-10-31: Ludothèques du Grand Nancy: où jouer en famille et emprunter des jeux
-- 2026-10-29: Meubles d'occasion en Meurthe-et-Moselle: où acheter, donner et réparer ?
-- 2026-10-19: Fêtes de Saint-Nicolas 2026 à Nancy en famille: défilé, villages et animations
-- 2026-09-23: Se déplacer à Nancy en famille: gratuités, bus et parkings relais
-- 2026-09-05: Patrimoine en partage à Lunéville: faut-il inscrire son enfant pour toute la semaine?
-- 2026-08-20: Nancy Jazz Pulsations 2026 en famille: spectacles enfants, tarifs et conseils
-
-Ne reproduis pas les mêmes sujets.
-
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour une affectation locale, choisis un sujet concernant tout le département ou une commune ou un lieu de ce département.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Cherche plusieurs sujets avant de choisir. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Penser aussi au potentiel d'affiliation
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-À qualité éditoriale comparable, privilégie clairement le sujet qui possède une piste d'affiliation naturelle et vérifiée. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Si un excellent sujet n'a réellement aucune offre partenaire pertinente après vérification, il peut rester publiable. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+La Maison des Adolescents de Meurthe-et-Moselle (MDA 54), présentée du point de vue des parents. Titre de travail : « Maison des Adolescents en Meurthe-et-Moselle : un lieu gratuit où parents et jeunes de 11 à 25 ans peuvent être écoutés ». Angle : quand un adolescent se replie, que les conflits s'installent ou qu'un parent ne sait plus vers qui se tourner, il existe dans le département un accueil libre, gratuit et anonyme, qui reçoit aussi les parents — et pas seulement à Nancy : la CAF de Meurthe-et-Moselle liste des permanences à Nancy (14 rue François de Neufchâteau), Vandœuvre-lès-Nancy (MJC Lorraine), Lunéville, Toul, Pont-à-Mousson, Chaligny, Val de Briey et Longwy, avec adresses et horaires par lieu. La MDA est un dispositif d'accueil, d'écoute, d'information et d'orientation de courte durée, assuré par une équipe pluridisciplinaire (psychologues, infirmière, médiatrice sociale…), adossé à l'OHS de Lorraine ; ce n'est ni un service d'urgence ni un suivi médical au long cours.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+Comprendre concrètement ce qu'est la MDA et ce qu'elle n'est pas, qui peut y aller (jeunes de 11 à 25 ans, parents et proches, seuls ou accompagnés), pour quelles situations du quotidien (conflits familiaux, mal-être, scolarité, questions de santé ou de vie affective, inquiétude d'un parent), comment se passe un premier contact (accueil libre, gratuit et anonyme selon la CAF ; pas d'autorisation parentale nécessaire pour le jeune), où trouver la permanence la plus proche de chez soi dans le département avec ses jours et horaires, et comment la MDA se distingue des autres portes d'entrée (médecin traitant, infirmière scolaire, psychologue libéral et dispositif Mon soutien psy, CMPP, CMP, Fil santé jeunes). Le lecteur doit repartir en sachant quel premier pas faire, sans dramatiser ni minimiser.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+- Une carte départementale lisible des huit lieux d'accueil (Nancy, Vandœuvre-lès-Nancy, Lunéville, Toul, Pont-à-Mousson, Chaligny, Val de Briey, Longwy) avec adresses et horaires issus de la page CAF de Meurthe-et-Moselle, plutôt qu'une simple reprise de la page officielle : regrouper, hiérarchiser et signaler que certaines permanences sont hebdomadaires et d'autres ponctuelles (par exemple deux demi-journées par mois à Chaligny), donc à confirmer avant de se déplacer.
+- Le point de vue parents, souvent absent : les parents sont explicitement reçus, y compris sans leur adolescent ; en 2024, la MDA 54 a accueilli 1 117 jeunes et réalisé 5 263 entretiens individuels (chiffres du Département, novembre 2025), ce qui montre un service réel et fréquenté, pas un dispositif théorique.
+- Des distinctions utiles et rassurantes : anonymat et confidentialité, gratuité, absence de formalité administrative, orientation possible vers d'autres professionnels, et limites du dispositif (accompagnement généralement de courte durée ; en cas de danger immédiat, ce sont les services d'urgence qu'il faut contacter, pas la MDA).
+- Garde-fous rédactionnels : article d'orientation et d'information uniquement, aucun conseil médical ou psychologique personnalisé, aucun diagnostic, pas de sujet centré sur une maladie ou une urgence psychiatrique ; ton bienveillant et non stigmatisant, sans promettre de résultats.
+- Sujet durable et actuel : permanences renforcées à Vandœuvre-lès-Nancy depuis novembre 2025 (mercredi et vendredi, MJC Lorraine), soutien départemental confirmé en novembre 2025 ; aucun doublon avec les articles récents de l'affectation (ludothèques, Saint-Nicolas, déplacements à Nancy…).
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+Aucune offre partenaire pertinente après vérification. Le sujet est un service de soutien à la parentalité sans logique de déplacement ni d'achat : hébergement (booking.com, expedia.fr, agoda.com, abritel.fr, vrbo.com), billets et visites (getyourguide.com — des visites guidées de Nancy existent mais sont sans rapport avec une démarche d'écoute —, tiqets.com, klook.com), city pass, location de voiture ou de vélo, transferts, consigne et vols n'ont aucun lien naturel avec le besoin du lecteur. N'insérer aucun lien partenaire dans cet article ; l'absence d'affiliation est assumée pour ce sujet.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
+- CAF de Meurthe-et-Moselle, « Les maisons des adolescents » : missions, accueil libre, gratuit et anonyme, liste complète des permanences du département avec adresses et horaires, téléphone 03 83 26 08 90 et courriel du secrétariat : https://caf.fr/allocataires/caf-de-meurthe-et-moselle/offre-de-service/vie-personnelle/les-maisons-des-adolescents
+- Département de Meurthe-et-Moselle, décisions de la commission permanente de novembre 2025 : présentation de la MDA 54, équipe de 12 professionnels, activité 2024 (1 117 jeunes accueillis, 5 263 entretiens), soutien départemental de 25 000 € : https://meurthe-et-moselle.fr/actualites/les-decisions-de-la-commission-permanente-de-novembre-2025
+- Santé.fr, fiche de la Maison des Adolescents de Meurthe-et-Moselle à Nancy (adresse, horaires, accueil « Eldorado » libre, gratuit et anonyme) : https://www.sante.fr/mda-maison-des-adolescents-de-meurthe-et-moselle-2
+- Ameli, « Des lieux d'écoute et d'accompagnement des adolescents » (17 juin 2024) : rôle des MDA, accueil anonyme et gratuit sans formalité, distinctions avec PAEJ, CMPP, CMP et Mon soutien psy : https://www.ameli.fr/assure/sante/themes/puberte/lieux-ecoute-accompagnement
+- Magazine de Vandœuvre-lès-Nancy, janvier 2026 : renforcement des permanences MDA à la MJC Lorraine depuis le 3 novembre 2025 (mercredi 10 h-18 h, vendredi 9 h 30-17 h 30), consultations gratuites, anonymes et sans autorisation parentale : https://www.vandoeuvre.fr/wp-content/uploads/2026/01/54500_124_WEB.pdf
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département assigné"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -129,30 +103,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.

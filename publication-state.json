@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261219-0915-la-maison-des-adolescents-de-meurthe-et-moselle-mda-54-presentee-du-po",
+  "lastProcessedCommit": "389f72ecceb9d2c3e5718f8e15bdedda9763adf4"
 }
