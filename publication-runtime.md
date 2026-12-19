@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,79 +14,121 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Mayenne
 - Région: Pays de la Loire
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Les Halles de Laval et leurs primeurs : faire son marché en famille, puis cuisiner simplement avec des produits mayennais de saison. Titre de travail : « Halles de Laval en famille : le marché qui donne des idées de repas pour la semaine ». Les Halles, place du 11-Novembre, sont une halle alimentaire couverte ouverte six jours sur sept (fermée le lundi), complétée depuis la mi-novembre 2025 par des primeurs et producteurs mayennais installés devant l'entrée plusieurs jours par semaine, sans concurrencer les marchés du mardi et du samedi. L'angle n'est pas un simple annuaire d'horaires : c'est un parcours famille, du choix des produits avec les enfants jusqu'à quelques repas simples à la maison.
-
-## Besoin du lecteur
-Savoir quand venir selon son rythme (marché du mardi ou du samedi, primeurs en semaine, dimanche matin), ce qu'on trouve réellement sur place (primeurs, boulanger, fromager, charcutier, produits fermiers, traiteurs), comment impliquer les enfants dans les choix sans transformer la sortie en corvée, et comment transformer un panier de saison en deux ou trois repas familiaux faciles, avec des repères anti-gaspillage et de conservation. Le lecteur doit aussi comprendre la différence entre la halle couverte, les étals de primeurs devant l'entrée et les marchés de plein air lavallois, pour ne pas se déplacer le mauvais jour.
-
-## Valeur éditoriale
-Le sujet est durable, local et peu couvert sous l'angle famille : les sources officielles donnent les horaires et le planning des producteurs, mais pas de méthode pour cuisiner à partir du panier. Fam Space peut apporter le triptyque marché / enfants / repas de semaine, des exemples de paniers de saison mayennais (légumes d'hiver, fromages locaux, pain, volaille), et les pièges à éviter (lundi fermé, horaires différents selon stands traditionnels et traiteurs, planning des primeurs à revérifier avant publication car documenté début 2026). Aucun doublon avec les articles récents : ni le composteur, ni le lait, ni les Lumières de Laval ne traitent des courses et de la cuisine du quotidien aux Halles.
-
-## Affiliation
-Piste vérifiée, naturelle pour les familles en week-end à Laval qui veulent cuisiner les produits du marché : Abritel, « Le Bellevue - Centre ville - Wifi », appartement de 130 m² au centre de Laval, jusqu'à 7 personnes, 3 chambres, cuisine entièrement équipée, chaise haute et vaisselle enfants, vue sur la Mayenne et le château. Limite à signaler honnêtement : 3e étage sans ascenseur. URL exacte : https://www.abritel.fr/location-vacances/p2729223?containsVideo=false
-Aucune offre billets/visites pertinente n'a été trouvée chez GetYourGuide ou Tiqets pour ce sujet ; ne pas en inventer. Tarifs et disponibilités de l'hébergement à formuler au conditionnel, à vérifier à la réservation.
-
-## Sources de départ
-- Site officiel des Halles de Laval (présentation, adresse place du 11-Novembre) : https://www.hallesdelaval.fr/
-- Ville de Laval, magazine municipal de janvier-février 2026, section « Des fruits et des légumes au pied des Halles » (planning des primeurs et producteurs, à revérifier pour fin 2026 avant publication) : https://www.laval.fr/fileadmin/Accessibilite-RGAA/LLV136-accessibilite.html
-- Ville de Laval, règlement de la halle alimentaire adopté le 19 mai 2025 (jours et horaires d'ouverture, activités autorisées) : https://www.laval.fr/fileadmin/documents/Documents_Ville/Actes_decisionnels/Délibérations/2025/3-Conseil_municipal_du_19_mai_2025/LAV53DA25DCM04_TUEC1_B_HALLES_GOURMANDES_APPROBATION_REGLEMENT_ET_DROITS_DE_PLACE.pdf
-- Office de tourisme Laval Agglomération, marché du Bourny (complément pour situer les autres marchés lavallois) : https://www.laval-tourisme.com/en/touristic_sheet/marche-du-bourny-laval-en-4936306/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "cuisine"
+title: "Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine"
+subtitle: "Primeurs devant l'entrée, stands couverts et panier de saison à transformer en repas simples"
+summary: "À Laval, les Halles et leurs primeurs permettent de faire les courses en famille et de repartir avec de quoi cuisiner plusieurs repas de saison."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Halles de Laval"
+  - "marché Laval famille"
+  - "cuisine de saison Mayenne"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Laval"
+  department: "Mayenne"
+  region: "Pays de la Loire"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Les Halles de Laval, site officiel"
+    url: "https://www.hallesdelaval.fr/"
+  - title: "Ville de Laval, magazine municipal de janvier-février 2026"
+    url: "https://www.laval.fr/fileadmin/Accessibilite-RGAA/LLV136-accessibilite.html"
+  - title: "Ville de Laval, règlement de la halle alimentaire adopté le 19 mai 2025"
+    url: "https://www.laval.fr/fileadmin/documents/Documents_Ville/Actes_decisionnels/Délibérations/2025/3-Conseil_municipal_du_19_mai_2025/LAV53DA25DCM04_TUEC1_B_HALLES_GOURMANDES_APPROBATION_REGLEMENT_ET_DROITS_DE_PLACE.pdf"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Au centre de Laval, place du 11-Novembre, les Halles réunissent sous un même toit des stands de produits frais et des traiteurs, avec la possibilité de s'attabler sur place. Pour une famille, l'intérêt n'est pas seulement de cocher une liste de courses: c'est de regarder ce que la saison propose, de laisser les enfants choisir un légume ou un fromage, puis de construire les repas de la semaine à partir du panier, plutôt que l'inverse. Le [site officiel des Halles de Laval](https://www.hallesdelaval.fr/) présente le lieu comme un espace où l'on fait ses courses, où l'on déguste et où l'on se retrouve, au cœur du centre-ville.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Choisir son jour sans se tromper
+
+La halle alimentaire est ouverte six jours sur sept, toute l'année, sauf le 1er janvier, le 1er mai et le 25 décembre; elle est fermée le lundi. Les horaires ne sont pas les mêmes pour tous les stands: les activités traditionnelles (boulanger, fromager, charcutier, produits fermiers…) sont présentes le mardi et le mercredi de 9 h à 14 h, puis du jeudi au samedi de 9 h à 19 h, avec une ouverture possible le dimanche de 9 h à 13 h. Les traiteurs, eux, servent du mardi au samedi de 11 h à 22 h et le dimanche de 11 h à 15 h. C'est ce que prévoit le [règlement de la halle alimentaire adopté par la Ville de Laval le 19 mai 2025](https://www.laval.fr/fileadmin/documents/Documents_Ville/Actes_decisionnels/Délibérations/2025/3-Conseil_municipal_du_19_mai_2025/LAV53DA25DCM04_TUEC1_B_HALLES_GOURMANDES_APPROBATION_REGLEMENT_ET_DROITS_DE_PLACE.pdf). En pratique, un mardi ou un mercredi après-midi, vous trouverez plus facilement de quoi déjeuner ou goûter que l'ensemble des stands de courses; pour remplir le panier, mieux vaut viser le matin ces jours-là, ou le jeudi, le vendredi et le samedi.
+
+Depuis la mi-novembre 2025, des primeurs et producteurs mayennais installent en plus leurs étals devant l'entrée du bâtiment, au pied de l'escalier extérieur du bar-restaurant. Le planning mis en place à leur arrivée, détaillé par la [Ville de Laval dans son magazine de janvier-février 2026](https://www.laval.fr/fileadmin/Accessibilite-RGAA/LLV136-accessibilite.html), les répartissait ainsi: le mercredi matin, une maraîchère bio du Bourgneuf-la-Forêt avec ses légumes et ceux de fermes voisines certifiées bio; le mercredi après-midi et le vendredi, un primeur de La Baconnière; le jeudi en fin de journée, un groupement agricole de Montflours; et le dimanche matin, deux stands, dont un légumier d'Argentré. Ce dispositif a été pensé pour compléter l'offre des Halles sans concurrencer les marchés de plein air du mardi et du samedi. Comme un planning de producteurs peut évoluer au fil des saisons, vérifiez les jours de présence avant un déplacement qui ne viserait que les étals extérieurs.
+
+## Faire les courses avec les enfants, sans y passer la matinée
+
+Le format s'y prête bien: un parcours court, à l'abri, où chaque stand donne une occasion de goûter, sentir ou poser une question. Plutôt qu'une liste fermée, partez avec une trame - un légume à rôtir, un légume à soupe, un fromage, du pain, une protéine - et laissez chaque enfant choisir un élément dans la trame. Le choix reste guidé, mais c'est le leur, et un légume choisi se mange généralement plus volontiers qu'un légume imposé.
+
+Deux repères évitent les déceptions. D'abord, acheter les produits fragiles en dernier et garder le pain pour la fin, pour ne pas l'écraser sous les légumes racines. Ensuite, demander au maraîcher ou au primeur ce qui se conserve le mieux: en hiver, poireaux, pommes de terre, navets ou courges - les fameux « melons d'hiver » proposés par la maraîchère du mercredi - tiennent plusieurs jours et pardonnent un menu décalé, là où une salade impose d'être mangée vite.
+
+## Trois repas à partir d'un même panier
+
+Un panier d'hiver mayennais - poireaux, pommes de terre, navets, courge, fromage local, pain, et une volaille ou des œufs fermiers - peut donner, sans recettes compliquées:
+
+- **Le soir même:** une soupe poireaux-pommes de terre, tartines de fromage fondu au four. Les enfants peuvent laver les poireaux et tartiner.
+- **Le lendemain:** légumes racines et courge rôtis au four avec la volaille, ou en version végétarienne avec des œufs au plat. Une seule plaque, peu de vaisselle.
+- **En fin de semaine:** les restes de légumes rôtis écrasés en galettes ou glissés dans une omelette, et le pain rassis en croûtons pour une dernière soupe.
+
+L'astuce anti-gaspillage tient en une phrase: cuisinez dans l'ordre de fragilité, pas dans l'ordre d'envie. Les produits qui se gardent (racines, courges, fromages à pâte dure) ferment la marche; ce qui fane passe en premier. Et si le panier déborde, une soupe mixée se congèle très bien en portions, ce qui transforme un trop-plein de légumes en repas d'avance plutôt qu'en déchet.
+
+## Le bon rythme pour votre famille
+
+Si vous aimez l'ambiance du grand marché, le mardi et le samedi combinent les Halles et les étals de plein air: c'est le jour du plein de courses, mais aussi le plus fréquenté. Si vous préférez le calme, un jeudi ou un vendredi permet de faire le tour des stands couverts, et le vendredi d'y ajouter le primeur devant l'entrée. Le dimanche matin, enfin, convient à une sortie plus courte: primeurs dehors, stands traditionnels ouverts jusqu'à 13 h selon les commerçants, et de quoi rapporter le repas du dimanche sans courir.
+
+Dans tous les cas, gardez le lundi hors de vos plans: les Halles sont fermées, et il n'y a pas de primeurs devant l'entrée ce jour-là.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,4 +157,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
