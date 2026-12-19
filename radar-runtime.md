@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -60,13 +70,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -112,13 +115,19 @@ sources:
     url: https://chateaudecompiegne.fr/accessibilite
   - title: Château de Compiègne - Foire aux questions
     url: https://chateaudecompiegne.fr/foire-aux-questions
+  - title: Château de Compiègne - Spectacle Noël du Théâtre du Petit Jardin
+    url: https://chateaudecompiegne.fr/agenda/evenement/le-noel-du-theatre-du-petit-jardin
+  - title: Château de Compiègne - Visites des véhicules exceptionnels
+    url: https://chateaudecompiegne.fr/agenda/evenement/les-vehicules-exceptionnels
+  - title: Château de Compiègne - Agenda des animations
+    url: https://chateaudecompiegne.fr/agenda
 affiliate:
   enabled: true
   type: travel
   destination: Compiègne
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(10)/chateau-de-compiegne-en-famille-que-visiter-et-comment-organiser-la-journee/index.md
   targetSha: 14ab63270ab02710c037570d68c13eb3737adb9a
@@ -143,37 +152,109 @@ radar:
       - château de Compiègne en famille
       - musée de la Voiture Compiègne horaires
       - château de Compiègne avec des enfants
+reviewAt: 2027-01-02
 ---
 
-## Mission retenue
-Actualiser le guide « Château de Compiègne en famille » pour les visites de fin décembre 2026, en distinguant visites libres des collections, rendez-vous guidés et spectacles ponctuels. Conserver son usage de guide durable au-delà des fêtes.
+À Compiègne, dans l'Oise, le château réunit les appartements d'une ancienne résidence royale et impériale, un musée de véhicules anciens et un grand parc gratuit. Les familles peuvent passer des salons de Napoléon III aux carrosses, puis prendre l'air dans les jardins. Mais les musées n'ouvrent pas tous aux mêmes heures: le jour choisi change le programme.
 
-## Pourquoi cette mission
-L'article source explique bien les appartements, le musée de la Voiture et les gratuités, mais omet des exceptions officielles qui changent directement l'organisation familiale : horaires raccourcis les 24 et 31 décembre, spectacle jeune public du 21 décembre et visites autour des véhicules exceptionnels à des créneaux différents de la visite libre habituelle. Le snapshot GSC signale 25 impressions puis 6 sur des fenêtres de trois jours, avec cause non établie : cette baisse ne prouve aucune perte de classement. D'autres pages en rapidDrop (Cherbourg, SEA LIFE, Muséum de Toulouse) ont déjà été actualisées récemment ; Compiègne présente ici une lacune vérifiable et non cosmétique.
+## Que découvre-t-on dans les appartements impériaux?
 
-## Décision du lecteur
-Savoir si l'on peut réellement voir les voitures et les appartements le jour envisagé, choisir une animation adaptée aux enfants et son éventuel supplément, et éviter un déplacement trop tardif les 24 et 31 décembre.
+<!-- article-image-body:01 -->
 
-## Faits à traiter
-- Le château confirme **fermeture à 17 h et dernier accès à 16 h 15 les 24 et 31 décembre 2026** ; le **parc ferme à 16 h** ces deux jours. Préserver les horaires ordinaires et les fermetures du mardi, 25 décembre et 1er janvier ; distinguer explicitement jours exceptionnels et jours normaux.
-- **Lundi 21 décembre** : « Le Noël du Théâtre du Petit Jardin », théâtre/Guignol à partir de **6 ans**, séances annoncées **à 14 h et 15 h 30**, durée d'**une heure**, **sans réservation**, adulte accompagnateur obligatoire ; page officielle : **13 € plein tarif, gratuit pour les moins de 26 ans**. Ne pas supposer que cette entrée couvre automatiquement les autres espaces sans confirmation.
-- Visites guidées « Les véhicules exceptionnels » et rover lunaire Venturi : **19, 20, 23, 26, 27, 28, 30 décembre**, annoncées à **11 h, 14 h 30 et 16 h** ; **5 € en supplément du billet réduit**, ou **4 € pour les moins de 26 ans**, sous réserve des conditions d'accès ; vérifier disponibilité et réservation. Leur créneau à 11 h ne contredit pas l'ouverture *en visite libre* du musée de la Voiture uniquement mercredi, jeudi, samedi et dimanche de 14 h à 18 h : expliquer précisément la différence.
-- Préserver les essentiels déjà corrects : audioguide 6-12 ans, livret 8-12 ans sous réserve d'accès individuel, musée et appartements ouverts à des horaires différents, parc gratuit, pique-nique dans les espaces autorisés, moins de 26 ans gratuit, premier dimanche, accessibilité et consigne des poussettes, durée d'accès et trajet depuis la gare.
-- Les documents officiels présentent **8 €** et **9 €** pour le tarif réduit suivant la page : conserver l'incertitude utile au lieu de déclarer un prix unique, et prévenir des suppléments d'animations.
+![Grand salon de réception de l'impératrice au château de Compiègne avec un buste de Napoléon Ier](/images/articles/2026/10/chateau-de-compiegne-en-famille-que-visiter-et-comment-organiser-la-journee-body-01.webp)
 
-## Sources de départ
-- Château de Compiègne, page d'accueil et alerte fêtes : https://chateaudecompiegne.fr/
-- Château, informations pratiques et horaires des musées : https://chateaudecompiegne.fr/informations-pratiques
-- Théâtre du Petit Jardin, séance du 21 décembre : https://chateaudecompiegne.fr/agenda/evenement/le-noel-du-theatre-du-petit-jardin
-- Les véhicules exceptionnels, horaires et tarif : https://chateaudecompiegne.fr/agenda/evenement/les-vehicules-exceptionnels
-- Agenda officiel (pour confirmer les séances encore ouvertes) : https://chateaudecompiegne.fr/agenda
+*Photo: [Andreas Praefcke (buste d'après Antoine-Denis Chaudet)](https://commons.wikimedia.org/wiki/File:Compi%C3%A8gne_Ch%C3%A2teau_21.jpg) - [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Affiliation
-Conserver les liens Booking.com en place, sans les dégrader sur simple blocage antirobot : l'« Appartement entier en plein coeur du centre ville » au **7 rue Saint-Nicolas** est confirmé par sa fiche indexée, avec **deux chambres, une cuisine** et **parking privé gratuit** ; l'« Hôtel de Flandre Compiègne Centre-Ville » au **16 quai de la République** est identifié avec **chambres triples**, **lit bébé sur demande** et **parking sécurisé payant**, à environ dix minutes à pied du château. Les fiches retrouvées correspondent aux deux URL existantes. Vérifier la capacité et la répartition des couchages choisies pour la famille, tarifs, disponibilités et annulation au moment de réserver : ces points n'ont pas été vérifiés pour des dates précises. Ne pas inventer de billetterie partenaire pour les animations.
+<!-- /article-image-body:01 -->
 
-## Continuations internes
-- Éviter de transformer le guide en catalogue complet d'animations ponctuelles : ne retenir que celles qui changent réellement un choix familial et renvoyer au calendrier officiel pour les places et créneaux à jour.
-- Conserver les parties solides sur les collections et les horaires de visite libre, pour que l'article reste utile après les fêtes. Prévoir un contrôle éditorial à l'issue de la période saisonnière pour retirer les séances révolues.
+Salons, chambres et pièces de cérémonie donnent un aperçu de la vie à la cour, dans une résidence fréquentée par Napoléon Ier, puis par Napoléon III et l'impératrice Eugénie. Mobilier, étoffes et lustres permettent d'imaginer les usages du palais au-delà des portraits de souverains.
+
+La [présentation officielle des appartements royaux et impériaux](https://chateaudecompiegne.fr/les-appartements-royaux-et-imperiaux) explique que certaines pièces ont été reconstituées pour restituer différentes époques. Avec les enfants, chercher à quoi servaient les différentes pièces donne un fil conducteur à la visite, sans devoir commenter chaque œuvre.
+
+## Le musée de la Voiture: des carrosses aux premières automobiles
+
+<!-- article-image-body:02 -->
+
+![Coupé de poste du début du XIXe siècle exposé au musée national de la Voiture de Compiègne](/images/articles/2026/10/chateau-de-compiegne-en-famille-que-visiter-et-comment-organiser-la-journee-body-02.webp)
+
+*Photo: [Pline](https://commons.wikimedia.org/wiki/File:Coup%C3%A9-de-poste-de-la-princesse-Tyszkiewitz-d%C3%A9but-XIX-siecle-mus%C3%A9e-de-la-voiture-de-Compiegne-DSC_0340.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Le Musée national de la Voiture retrace l'évolution des transports, des véhicules tirés par des chevaux aux premières automobiles. Carrosses, traîneaux et cycles racontent comment on voyageait avant les voitures d'aujourd'hui.
+
+Le [musée présente sa collection](https://chateaudecompiegne.fr/le-musee-national-de-la-voiture), qui comprend notamment une centaine de véhicules hippomobiles et une trentaine d'automobiles. Les enfants qui aiment les véhicules pourront comparer les formes, les roues et les moyens de propulsion. Le parcours porte avant tout sur l'histoire des transports, pas sur les modèles automobiles récents.
+
+<!-- article-image-body:03 -->
+
+![La Mancelle, voiture à vapeur d'Amédée Bollée datant de 1878, exposée au musée de Compiègne](/images/articles/2026/10/chateau-de-compiegne-en-famille-que-visiter-et-comment-organiser-la-journee-body-03.webp)
+
+*Photo: [P.poschadel](https://commons.wikimedia.org/wiki/File:Compi%C3%A8gne_(60),_mus%C3%A9e_de_la_Voiture,_la_Mancelle_(1878)_3.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+## Audioguide et livrets-jeux: pour quel âge?
+
+Le château propose un **audioguide pour les 6-12 ans**, d'environ **45 minutes**, qui fait découvrir les appartements en compagnie d'un jeune personnage, Léo, et du Prince impérial. Selon les [modalités officielles des audioguides](https://chateaudecompiegne.fr/application-audioguides-et-livrets-de-visite), il est compris dans le billet d'entrée; pour les visiteurs bénéficiant de la gratuité, il coûte **1 €**.
+
+Un **livret-jeux pour les 8-12 ans** sur les grands appartements figure aussi parmi les [outils pédagogiques du château](https://chateaudecompiegne.fr/outils-pedagogiques). Cette rubrique s'adresse notamment aux enseignants: pour une visite individuelle, renseignez-vous sur la possibilité de l'utiliser sur place.
+
+Pour le parc, un **livret gratuit à retirer à l'entrée** guide l'observation des statues et des arbres. Avec de jeunes enfants, une visite courte des appartements suivie d'une promenade peut suffire.
+
+## Quel jour et dans quel ordre visiter?
+
+D'après les [horaires officiels](https://chateaudecompiegne.fr/informations-pratiques), les **appartements de l'Empereur et de l'Impératrice** ouvrent habituellement **de 10h à 18h**, tous les jours sauf le mardi. Le **Musée national de la Voiture** n'est accessible en visite libre que **les mercredis, jeudis, samedis et dimanches de 14h à 18h**. Les musées du Second Empire et de l'Impératrice ouvrent ces mêmes jours, mais **de 10h à 12h**.
+
+Pour découvrir les appartements et les voitures anciennes le même jour, privilégiez donc un mercredi, jeudi, samedi ou dimanche: les appartements le matin, puis le musée de la Voiture après 14h. Les familles qui souhaitent voir également les deux autres musées devront réserver leur matinée à ces collections, ouvertes seulement jusqu'à midi.
+
+La [fiche horaire publiée pour septembre 2026](https://chateaudecompiegne.fr/media/document/infos-pratiques) confirme ces créneaux et précise un **dernier accès au château à 17h15** (à 11h30 pour les musées ouverts seulement le matin). Les éventuelles fermetures exceptionnelles sont à contrôler avant le départ sur le site du château.
+
+## Noël 2026: spectacles, véhicules exceptionnels et horaires adaptés
+
+**Lundi 21 décembre**, le spectacle [« Le Noël du Théâtre du Petit Jardin »](https://chateaudecompiegne.fr/agenda/evenement/le-noel-du-theatre-du-petit-jardin) mêle conte et Guignol. Il s'adresse aux enfants **dès 6 ans**, avec un adulte accompagnateur obligatoire. Deux séances sont annoncées, **à 14 h et 15 h 30**, d'environ **une heure**, **sans réservation**. Le plein tarif est de **13 €** et l'entrée est annoncée **gratuite pour les moins de 26 ans**. Il s'agit du tarif de cet événement: ne supposez pas qu'il donne accès à toutes les autres activités du château.
+
+Les visites guidées [« Les véhicules exceptionnels »](https://chateaudecompiegne.fr/agenda/evenement/les-vehicules-exceptionnels) présentent notamment les innovations du Musée national de la Voiture et le rover lunaire Venturi. Elles sont programmées les **19, 20, 23, 26, 27, 28 et 30 décembre**, à **11 h, 14 h 30 et 16 h**. Le château annonce **5 € en supplément d'un billet d'entrée au tarif réduit**, ou **4 € pour les moins de 26 ans**. Une réservation est proposée depuis la page de l'activité; vérifiez les places disponibles et le coût complet selon votre situation. La séance guidée de 11 h ne signifie **pas** que le musée de la Voiture ouvre en visite libre le matin.
+
+**Les 24 et 31 décembre 2026**, le château ferme exceptionnellement **à 17 h** avec un **dernier accès à 16 h 15**, tandis que le **parc ferme à 16 h**. Le château est fermé le **25 décembre** et le **1er janvier**. Ces horaires remplacent les horaires habituels pour ces deux journées; vérifiez l'[agenda officiel](https://chateaudecompiegne.fr/agenda) pour votre date.
+
+## Et le parc?
+
+<!-- article-image-body:04 -->
+
+![Allées et végétation du parc du château de Compiègne en septembre 2012](/images/articles/2026/10/chateau-de-compiegne-en-famille-que-visiter-et-comment-organiser-la-journee-body-04.webp)
+
+*Photo: [Marie Thérèse Hébert et Jean Robert Thibault (retouche par Sir Gawain)](https://commons.wikimedia.org/wiki/File:Compi%C3%A8gne,_parc_du_ch%C3%A2teau.jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:04 -->
+
+Même sans entrer au château, on peut parcourir ses allées, découvrir des statues et suivre la perspective vers les Beaux-Monts. **Le parc est gratuit.**
+
+Les heures de fermeture évoluent avec la saison: **17h en hiver**, **18h du 16 septembre au 31 octobre et du 1er mars au 15 avril**, puis **19h du 16 avril au 15 septembre**. Le dernier accès a lieu quinze minutes avant la fermeture. Les [horaires du parc](https://chateaudecompiegne.fr/informations-pratiques) permettent d'ajuster l'ordre des visites, notamment en automne lorsque la nuit arrive plus tôt.
+
+Un pique-nique est possible **dans les espaces prévus à cet effet**, mais le domaine ne fournit pas de tables: la [foire aux questions du château](https://chateaudecompiegne.fr/foire-aux-questions) apporte ces précisions. C'est aussi une possibilité de pause entre deux musées.
+
+## Billets et gratuités: ce qu'il faut savoir
+
+La [page d'accueil officielle](https://chateaudecompiegne.fr/) annonce **10 € au tarif adulte** et la **gratuité pour les moins de 26 ans**, ainsi que **pour tous le premier dimanche du mois**. Elle mentionne aussi des majorations possibles en période d'exposition.
+
+**Le tarif réduit diffère entre deux documents officiels:** **8 €** sur la page d'accueil, mais **9 €** sur la [fiche tarifaire applicable à partir de septembre 2026](https://chateaudecompiegne.fr/media/document/infos-pratiques). Cette dernière est datée plus précisément; confirmez néanmoins le prix au moment de réserver. Le billet donne accès aux musées et expositions **ouverts le jour de la visite**, pas à des salles fermées ce jour-là. Les visites accompagnées et les ateliers peuvent entraîner un supplément.
+
+## Venir avec une poussette ou des besoins d'accessibilité
+
+Le château se trouve **place du Général-de-Gaulle, 60200 Compiègne**, à environ **dix minutes à pied de la gare**. Des bus urbains gratuits desservent aussi le secteur du lundi au samedi, selon la [page d'accès officielle](https://chateaudecompiegne.fr/informations-pratiques). Pour ceux qui viennent en voiture, des parkings gratuits sont signalés autour du domaine, mais ils sont souvent fréquentés.
+
+À l'entrée du palais, les **valises et grands sacs sont interdits**. Les poussettes pliables doivent être **déposées à la consigne** après le contrôle de sécurité. Le château indique cependant disposer de quelques poussettes-cannes de prêt, selon les disponibilités et sans réservation préalable. Pour les familles qui ont besoin d'un équipement particulier, il est préférable de se renseigner avant la visite.
+
+La [page d'accessibilité](https://chateaudecompiegne.fr/accessibilite) mentionne un ascenseur desservant les appartements et plusieurs musées ainsi que des aides à la mobilité. Le musée de la Voiture n'est pas cité parmi les espaces desservis par cet ascenseur: si vous avez besoin d'un parcours accessible, demandez confirmation avant de venir. Les enfants de moins de **12 ans** doivent être accompagnés d'un adulte.
+
+## Rester à Compiègne pour prolonger la visite
+
+Pour prolonger la visite sur un week-end, deux adresses en centre-ville permettent de loger près du château:
+
+- L'[Appartement entier en plein coeur du centre ville](https://www.booking.com/hotel/fr/appartement-entier-en-plein-coeur-du-centre-ville.fr.html), au **7 rue Saint-Nicolas**, peut accueillir **quatre personnes** : deux chambres, **un lit double et deux lits simples**, une cuisine équipée et un parking privé gratuit. Il permet de préparer les repas sur place.
+- L'[Hôtel de Flandre Compiègne Centre-Ville](https://www.booking.com/hotel/fr/ha-tel-de-flandres.fr.html), au **16 quai de la République**, propose notamment une **chambre triple** avec un grand lit double et un lit simple, ainsi qu'un **lit bébé sur demande**. Le parking sécurisé est payant; l'hôtel se situe à environ dix minutes à pied du château.
+
+Vérifiez les capacités, tarifs, disponibilités et conditions d'annulation pour vos dates.
 
 ## Article source exact à préserver et améliorer
 
