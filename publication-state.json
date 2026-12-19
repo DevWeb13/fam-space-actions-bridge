@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261219-2214-cours-de-cuisine-parent-enfant-a-la-rochelle-et-aytre-en-charente-mari",
+  "lastProcessedCommit": "091e4204f116f59c9fe7127c249f897fbdf49a49"
 }
