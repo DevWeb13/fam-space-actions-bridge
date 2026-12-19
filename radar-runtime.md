@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,13 +71,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
@@ -100,9 +103,13 @@ sources:
     url: https://www.lehavreseinemetropole.fr/amonservice/trier-mes-dechets
   - title: Guide du tri des déchets alimentaires
     url: https://www.lehavreseinemetropole.fr/sites/default/files/media/downloads/Guide%20des%20d%C3%A9chets%20alimentaires%202024.pdf
+  - title: "Le Havre Seine Métropole: déploiement à Perret et Notre-Dame"
+    url: https://www.lehavreseinemetropole.fr/actualites/le-deploiement-du-tri-des-dechets-alimentaires-se-poursuit-avec-les-quartiers-perret-et
+  - title: "Le Havre Seine Métropole: déploiement à Saint-Vincent"
+    url: https://www.lehavreseinemetropole.fr/actualites/les-points-de-collecte-des-dechets-alimentaires-arrivent-dans-le-quartier-saint-vincent
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/maison/(2026)/(11)/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin/index.md
   targetSha: 2a484fc8eb9239d396520861841af8d5aaf1b2bc
@@ -125,35 +132,74 @@ radar:
     impressionRatio: 0
     focusQueries:
       - bioseau le havre
+reviewAt: 2027-06-01
 ---
 
-## Mission retenue
-Refresh ciblé du guide de compostage et de tri des déchets alimentaires au Havre Seine Métropole, pour aider les habitants en pavillon et en appartement à choisir le service réellement accessible près de chez eux.
+Les épluchures du dîner et le marc du café peuvent quitter la poubelle ordinaire, même lorsqu'on vit en appartement. Au Havre et dans les communes environnantes, plusieurs solutions permettent de trier les déchets alimentaires en famille, selon la place disponible chez soi et les équipements du quartier.
 
-## Pourquoi cette mission
-Le snapshot GSC signale une baisse rapide de 24 à 4 impressions entre deux fenêtres de trois jours, mais son signal « uncertain » ne prouve aucune perte de classement. La lecture intégrale de l'article sur master révèle deux améliorations indépendantes et vérifiables : « un composteur individuel à disposition de chaque foyer » généralise abusivement une offre que la Métropole distingue entre pavillons et immeubles; et la section « sans jardin » ne donne aucun repère sur les derniers quartiers équipés, bien que le déploiement récent soit documenté officiellement. La requête « bioseau le havre » mérite aussi un parcours de retrait explicite.
+## Vous avez un jardin: demander un composteur gratuit
 
-## Décision du lecteur
-Identifier la bonne solution en fonction du type de logement et de son adresse, savoir comment la demander ou repérer le point disponible, puis trier sans confondre consignes de compostage et collecte alimentaire.
+Si vous habitez un pavillon avec jardin, vous pouvez demander gratuitement un composteur individuel à Le Havre Seine Métropole, à raison d'un par foyer. Le formulaire de demande est accessible depuis la [page consacrée au compostage](https://www.lehavreseinemetropole.fr/amonservice/composter-en-pavillon-ou-en-habitat-collectif).
 
-## Faits à traiter
-- Corriger la promesse trop générale « un composteur individuel ... à chaque foyer » : la collectivité propose un formulaire pour le compostage en pavillon, un autre pour les équipements au pied des immeubles; toute implantation sur domaine public est étudiée au préalable. Ne promettre ni livraison immédiate ni acceptation automatique d'une demande.
-- Conserver les démarches et liens utiles déjà présents : formulaires individuels/collectifs, maître-composteur, carte de collecte, TriPratik, bioseau mis à disposition, ateliers Jardin au Naturel, exemple de routine familiale et crédits des trois images. Expliquer concrètement comment trouver un point de retrait du bioseau avec le filtre de la carte officielle, sans publier d'adresse de retrait non confirmée.
-- Actualiser les repères géographiques avec prudence : la Métropole annonce 47 points d'apport volontaire mis en service à partir du 16 novembre 2026 à Perret et Notre-Dame et 26 à partir du 14 décembre 2026 à Saint-Vincent. Rappeler que ce sont des mises en service progressives, non la preuve qu'une borne existe déjà à chaque adresse; consulter la carte actualisée pour le point exact. Ne pas recopier des dates de réunions de quartier déjà passées.
-- Préserver les consignes distinctes pour le composteur domestique, le compostage collectif selon les indications affichées, la borne pour déchets alimentaires et le bac marron collecté à domicile : restes carnés et coquillages admis en collecte alimentaire selon dispositif, sacs plastiques même biodégradables exclus; ne pas étendre ces consignes au composteur domestique.
-- Rester bref et utile, sans modifier l'article pour la seule date ni attribuer la chute d'impressions à un défaut SEO établi.
+Choisissez un emplacement accessible toute l'année, sur la terre et près d'une réserve de feuilles mortes. Le compost mûr pourra enrichir le sol du potager ou des massifs.
 
-## Sources de départ
-- Le Havre Seine Métropole, composter en pavillon ou habitat collectif : https://www.lehavreseinemetropole.fr/amonservice/composter-en-pavillon-ou-en-habitat-collectif
-- Le Havre Seine Métropole, trier mes déchets et carte des points de retrait : https://www.lehavreseinemetropole.fr/amonservice/trier-mes-dechets
-- Saint-Vincent, annonce officielle du 30 novembre 2026 : https://www.lehavreseinemetropole.fr/actualites/les-points-de-collecte-des-dechets-alimentaires-arrivent-dans-le-quartier-saint-vincent
-- Perret et Notre-Dame, annonce officielle du 30 octobre 2026 : https://www.lehavreseinemetropole.fr/actualites/le-deploiement-du-tri-des-dechets-alimentaires-se-poursuit-avec-les-quartiers-perret-et
+## Vous vivez en immeuble: envisager un équipement partagé
 
-## Affiliation
-Aucun partenaire pertinent pour cette démarche locale de tri; les équipements gratuits et les sources de la collectivité suffisent.
+<!-- article-image-body:01 -->
 
-## Continuations internes
-Le guide général de conservation des restes de repas déjà lié reste pertinent, mais ne pas dupliquer ses conseils alimentaires. Les guides de compostage du Grand Reims, du Lot et de Charente-Maritime concernent d'autres territoires et ne doivent pas être présentés comme applicables au Havre.
+![Composteurs collectifs au pied des immeubles du quartier de la Bellangerais à Rennes](/images/articles/2026/11/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin-body-01.webp)
+
+*Photo: [Jacques Le Letty](https://commons.wikimedia.org/wiki/File:Composteur_collectif_%C3%A0_Rennes.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Si votre résidence possède un espace extérieur commun, discutez avec les voisins et le gestionnaire de l'immeuble de la possibilité d'installer un composteur collectif. Prévoyez ensemble l'entretien du bac et l'approvisionnement en matière sèche.
+
+La collectivité propose un formulaire pour les résidences sur sa page consacrée au compostage. Pour installer un équipement dans un quartier sur le domaine public, contactez le maître composteur de la métropole: une étude de faisabilité précède toute installation.
+
+## Sans jardin: repérer la collecte des déchets alimentaires
+
+<!-- article-image-body:02 -->
+
+![Bioseau destiné à la collecte des déchets de cuisine](/images/articles/2026/11/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin-body-02.webp)
+
+<!-- /article-image-body:02 -->
+
+Certains foyers bénéficient d'un ramassage hebdomadaire des biodéchets dans un bac marron. Des bornes alimentaires sont aussi déployées progressivement sur le territoire. La Métropole prévoit d'équiper les 54 communes d'ici fin 2027. Au Havre, elle a annoncé la mise en service de [47 points à Perret et Notre-Dame](https://www.lehavreseinemetropole.fr/actualites/le-deploiement-du-tri-des-dechets-alimentaires-se-poursuit-avec-les-quartiers-perret-et) à partir du 16 novembre 2026, puis de [26 points à Saint-Vincent](https://www.lehavreseinemetropole.fr/actualites/les-points-de-collecte-des-dechets-alimentaires-arrivent-dans-le-quartier-saint-vincent) à partir du 14 décembre 2026.
+
+Consultez la [carte officielle des points de collecte](https://www.lehavreseinemetropole.fr/amonservice/trier-mes-dechets) ou l'outil [TriPratik](https://tripratik.lehavreseinemetropole.fr/) pour trouver les équipements et les jours de collecte correspondant à votre adresse.
+
+## Où récupérer un bioseau gratuit?
+
+Sur la page officielle de tri indiquée ci-dessus, descendez jusqu'à la carte, cliquez sur « Filtrer » et sélectionnez les points de retrait des bioseaux. Repérez le lieu le plus proche avant de vous déplacer. Ce récipient gratuit sert à transporter les déchets de cuisine vers une borne, un composteur ou un bac marron.
+
+## Quels déchets mettre de côté?
+
+<!-- article-image-body:03 -->
+
+![Déchets de légumes déposés pour former du compost dans un jardin en Bretagne](/images/articles/2026/11/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin-body-03.webp)
+
+*Photo: [Tsaag Valren](https://commons.wikimedia.org/wiki/File:D%C3%A9chets_de_cuisine_pour_compost.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+Les consignes varient selon l'équipement utilisé.
+
+- Composteur domestique: privilégiez les épluchures, le marc de café et les matières végétales sèches. La collectivité déconseille les restes de viande et les coquillages, notamment pour éviter d'attirer des nuisibles.
+- Bornes alimentaires: les restes de repas, y compris viande, poisson et coquillages, sont acceptés. Retirez les emballages des produits périmés. N'ajoutez ni déchets verts ni sacs plastiques, même biodégradables.
+- Bac marron collecté à domicile: les consignes élargies autorisent également les restes carnés et les coquilles de fruits de mer, en plus des petits déchets verts. Les sacs plastiques, même biodégradables, restent interdits.
+
+Pour un composteur partagé, respectez les consignes affichées sur place. Le [guide officiel des déchets alimentaires](https://www.lehavreseinemetropole.fr/sites/default/files/media/downloads/Guide%20des%20d%C3%A9chets%20alimentaires%202024.pdf) détaille les différentes solutions.
+
+## Installer une routine familiale, même en hiver
+
+Placez le bioseau près du plan de travail et videz-le régulièrement. Une feuille de journal au fond facilite son nettoyage. Si vous utilisez une borne publique, profitez d'un trajet habituel pour y déposer vos déchets.
+
+Avant de jeter un reste de repas encore consommable, consultez nos conseils pour [conserver les plats maison au réfrigérateur](https://www.fam-space.fr/articles/cuisine/restes-de-repas-maison-combien-de-temps-les-garder-au-refrigerateur/).
+
+Au jardin, gardez des feuilles mortes à l'abri pour les mélanger aux apports humides de cuisine. Brassez le mélange à chaque apport. En hiver, la décomposition ralentit naturellement.
+
+Les enfants peuvent participer en mettant les épluchures de côté ou en ajoutant des feuilles sèches avec un adulte. Pour apprendre à mieux utiliser les ressources du jardin, la métropole propose également des ateliers Jardin au Naturel animés par ses maîtres composteurs, accessibles depuis sa page consacrée au compostage.
 
 ## Article source exact à préserver et améliorer
 
