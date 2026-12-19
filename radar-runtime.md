@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -60,13 +70,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -105,13 +108,23 @@ sources:
     url: https://museum.toulouse-metropole.fr/infos-pratiques/
   - title: "Muséum de Toulouse: foire aux questions"
     url: https://museum.toulouse-metropole.fr/infos-pratiques/foire-aux-questions/
+  - title: "Muséum: Atelier des p'tits cailloux"
+    url: https://museum.toulouse-metropole.fr/latelier-des-ptits-cailloux/
+  - title: "Muséum: Tout ce qui brille"
+    url: https://museum.toulouse-metropole.fr/visite-de-la-reserve-du-museum-pour-les-tout-petits-tout-ce-qui-brille/
+  - title: "Muséum: visite guidée Minéraux"
+    url: https://museum.toulouse-metropole.fr/visite-guidee-de-lexposition-mineraux-bien-plus-que-des-cailloux/
+  - title: "Muséum: agenda Minéraux"
+    url: https://museum.toulouse-metropole.fr/agenda/mot-cle/expo-mineraux/
+  - title: "Lagrange: appartements Toulouse Saint-Michel"
+    url: https://www.lagrange-aparthotel.com/toulouse/
 affiliate:
   enabled: true
   type: travel
   destination: Toulouse
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(12)/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/index.md
   targetSha: 4262c142391a7b766653c372af9753e2a82cd063
@@ -134,37 +147,78 @@ radar:
     impressionRatio: null
     focusQueries:
       - d'autres encore
+reviewAt: 2027-02-01
 ---
 
-## Mission retenue
-Refresh ciblé du guide « Muséum de Toulouse en famille: des cristaux aux squelettes ». Ajouter les activités familiales autour de l'exposition « Minéraux, bien plus que des cailloux » pendant les vacances de Noël 2026-2027, sans transformer le guide en agenda exhaustif.
+<!-- article-image-credit -->
+*Photo: [Didier Descouens](https://commons.wikimedia.org/wiki/File:MHNT_Mur_des_squelettes.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article présente déjà les collections, l'exposition, les durées, les tarifs et les accès, mais omet des ateliers et visites guidées officiels qui changent réellement le choix des parents selon l'âge. Le Muséum annonce des activités pendant les vacances du 18 décembre 2026 au 3 janvier 2027. Le snapshot GSC signale 28 puis 8 impressions sur deux fenêtres de trois jours, avec cause « uncertain » : ne pas prétendre avoir prouvé une perte de classement. Les articles prioritaires du Puy-de-Dôme et du compostage au Havre répondent déjà à leurs démarches principales, et La Cité de la Mer vient d'être actualisée.
+Près du Jardin des Plantes, le Muséum d'histoire naturelle de Toulouse propose aux familles un voyage entre les profondeurs de la Terre et la diversité du vivant. Jusqu'au **4 juillet 2027**, l'exposition « Minéraux, bien plus que des cailloux » invite à observer cristaux et roches. Les collections permanentes, avec leurs fossiles et leurs squelettes d'animaux, offrent une autre découverte, accessible toute l'année hors fermetures annoncées.
 
-## Décision du lecteur
-Identifier une activité pertinente pour son enfant et savoir si elle exige une inscription à l'arrivée, combien de temps consacrer au musée et quand venir pour ne pas manquer la séance.
+## Des cristaux aux objets du quotidien
 
-## Faits à traiter
-- Pour les **3-6 ans**, l'« Atelier des p'tits cailloux » est annoncé jusqu'au 31 janvier 2027 : séances à 10 h 40, 11 h 30, 14 h 20, 15 h 10 et 16 h, plus 16 h 50 certains jours des vacances de Noël ; les 24 et 31 décembre, seulement les trois premières. L'inscription se fait **uniquement sur place le jour même** ; atelier inclus dans le billet. Vérifier les dates précises sur le calendrier officiel avant de conseiller un déplacement.
-- « Tout ce qui brille ! » : visite de la Réserve réservée aux **3-6 ans**, annoncée du 12 décembre 2026 au 31 janvier 2027, certains jours à 11 h (40 min), incluse dans l'entrée, inscription sur place le jour même. Ne pas promettre une séance quotidienne.
-- Dès **7 ans**, visite guidée de l'exposition « Minéraux » en cinq arrêts, du 1er novembre 2026 au 31 janvier 2027 selon calendrier, incluse dans le billet, inscription le jour même sur place. Ne pas la présenter comme une activité pour les 3-6 ans.
-- Préserver la distinction entre collections permanentes et exposition temporaire, la date de fin de l'exposition (4 juillet 2027), la durée d'une heure pour les minéraux et d'environ deux heures pour le permanent, les restrictions de poussettes au sous-sol, les tarifs/gratuités et la différence du premier dimanche (collection permanente gratuite, exposition temporaire payante sauf droit spécifique). Confirmer sur le calendrier les fermetures du 25 décembre et du 1er janvier et les fermetures anticipées du 24 et du 31 décembre.
-- Éviter les affirmations de places disponibles, de réservation anticipée en ligne pour ces animations ou de tarif supplémentaire non prévu.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Muséum, agenda des vacances : https://museum.toulouse-metropole.fr/agenda/?date-end=03%2F01%2F2027&date-start=19%2F12%2F2026&period=interval
-- Muséum, Atelier des p'tits cailloux : https://museum.toulouse-metropole.fr/latelier-des-ptits-cailloux/
-- Muséum, Tout ce qui brille : https://museum.toulouse-metropole.fr/visite-de-la-reserve-du-museum-pour-les-tout-petits-tout-ce-qui-brille/
-- Muséum, visite guidée de Minéraux : https://museum.toulouse-metropole.fr/visite-guidee-de-lexposition-mineraux-bien-plus-que-des-cailloux/
-- Muséum, exposition et tarifs : https://museum.toulouse-metropole.fr/mineraux/ ; https://museum.toulouse-metropole.fr/horaires-tarifs-acces/
+![Quartz hyalin provenant de Chine, conservé dans les collections du Muséum de Toulouse](/images/articles/2026/12/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes-body-01.webp)
 
-## Affiliation
-Conserver le lien Tiqets vers le Toulouse City Pass pour une famille qui programme plusieurs visites, mais expliquer qu'un billet individuel est plus simple pour le seul Muséum. Le lien Booking.com existant mène bien au Lagrange Aparthotel Toulouse Saint-Michel, 36 Grande Rue Saint-Michel, à environ dix minutes à pied du Muséum. Vérification par repli web Booking.com et recoupement auprès de Lagrange et Toulouse Tourisme : appartement pour quatre avec lit double et canapé-lit, kitchenette, parking privé payant. Ne pas garantir prix, disponibilité, caution ni annulation aux dates futures. Source complémentaire : https://www.lagrange-aparthotel.com/toulouse
+*Photo: [Pymouss](https://commons.wikimedia.org/wiki/File:Mus%C3%A9um_Toulouse_-_quartz_hyalin.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-- Laisser la page Destination Toulouse prendre le relais pour les autres activités d'un séjour, sans recréer un itinéraire de la ville.
-- Conserver les sections existantes et insérer un repère compact « selon l'âge et la date », pas une copie de tout le calendrier; un contrôle du programme officiel doit précéder les horaires annoncés.
+<!-- /article-image-body:01 -->
+
+Dans l'[exposition Minéraux](https://museum.toulouse-metropole.fr/mineraux/), les enfants découvrent notamment le quartz, la malachite et l'azurite. Leurs couleurs et leurs formes permettent de comparer des spécimens avant de s'intéresser à leur composition.
+
+Le parcours raconte ensuite comment les humains ont exploité les minéraux, des outils préhistoriques aux composants de téléphones et de batteries. Avec les plus grands, c'est l'occasion de discuter de leur utilité et des conséquences environnementales de leur extraction.
+
+L'exposition temporaire demande environ **une heure**. Elle est accessible aux personnes à mobilité réduite. **Attention aux poussettes:** le musée demande de les laisser dans l'espace prévu à cet effet avant d'accéder à l'exposition située au sous-sol. Des porte-bébés peuvent être prêtés à l'accueil, sur demande et contre une pièce d'identité.
+
+## Des fossiles et un mur de squelettes
+
+Le [parcours permanent](https://museum.toulouse-metropole.fr/nos-expositions/exposition-permanente/) permet de comparer des animaux grâce à leurs squelettes. Pourquoi certains os sont-ils allongés, d'autres massifs? Observer la structure des corps donne aux enfants une autre manière de reconnaître les espèces.
+
+Les fossiles racontent des environnements disparus. D'autres espaces abordent la biodiversité et les relations entre les organismes vivants. Avec de jeunes enfants, mieux vaut choisir quelques salles selon leurs centres d'intérêt que chercher à tout voir.
+
+## Quels ateliers choisir selon l'âge des enfants?
+
+Jusqu'au **31 janvier 2027**, plusieurs animations accompagnent l'exposition. Elles sont comprises dans le billet d'entrée, mais l'inscription se fait sur place le jour même, selon les places disponibles. Acheter son entrée en ligne ne réserve donc pas une animation.
+
+- **De 3 à 6 ans :** [l'Atelier des p'tits cailloux](https://museum.toulouse-metropole.fr/latelier-des-ptits-cailloux/) propose une découverte des minéraux adaptée aux petits. Les séances commencent dès 10h40 les jours programmés pendant les vacances.
+- **De 3 à 6 ans :** [Tout ce qui brille !](https://museum.toulouse-metropole.fr/visite-de-la-reserve-du-museum-pour-les-tout-petits-tout-ce-qui-brille/) permet de découvrir la Réserve du Muséum pendant 40 minutes, à 11h. Des séances sont notamment annoncées les 19, 20, 22, 23, 24, 26, 27, 29, 30 et 31 décembre ainsi que le 2 janvier.
+- **À partir de 7 ans :** la [visite guidée de l'exposition Minéraux](https://museum.toulouse-metropole.fr/visite-guidee-de-lexposition-mineraux-bien-plus-que-des-cailloux/) aborde en cinq étapes la formation des minéraux, leurs propriétés et leurs usages. Présentez-vous cinq minutes avant le départ.
+
+Choisissez une animation en priorité et renseignez-vous dès votre arrivée. Consultez le [programme des animations liées aux minéraux](https://museum.toulouse-metropole.fr/agenda/mot-cle/expo-mineraux/) pour les séances correspondant à votre date, notamment les 24 et 31 décembre où le musée ferme plus tôt.
+
+## Combien de temps prévoir?
+
+Le Muséum estime à **environ deux heures** la visite des collections permanentes; l'exposition sur les minéraux nécessite environ une heure supplémentaire. Selon l'âge des enfants et les salles choisies, prévoyez donc une visite plus courte et ciblée, ou une bonne partie de la demi-journée pour parcourir les deux ensembles.
+
+Le musée signale une affluence souvent plus forte autour de 15h les week-ends et pendant les vacances scolaires. Les matinées sont une option plus calme. Selon ses [informations pratiques](https://museum.toulouse-metropole.fr/infos-pratiques/), le billet est valable toute la journée: vous pouvez quitter le musée pour déjeuner, puis y revenir.
+
+## Tarifs et gratuités: quel billet choisir?
+
+Pendant une exposition temporaire, les [tarifs officiels](https://museum.toulouse-metropole.fr/horaires-tarifs-acces/) affichés en décembre 2026 sont de **12 € au plein tarif** et **8 € au tarif réduit**, notamment pour les 6-17 ans. L'entrée est gratuite pour les moins de 6 ans. Ces billets donnent accès aux collections permanentes et à l'exposition temporaire. Hors période d'exposition temporaire, les tarifs annoncés sont de **9 € et 5 €**.
+
+Le **premier dimanche du mois**, la collection permanente est gratuite avec un billet à retirer sur place le jour même. L'exposition temporaire reste payante au **tarif réduit de 8 €**, sauf autre motif de gratuité. Une famille peut ainsi choisir de découvrir uniquement les salles permanentes sans payer d'entrée ce jour-là.
+
+Le musée accepte aussi le **Pass Tourisme** et le **Pass Explorateurs** parmi ses dispositifs de gratuité. Pour un séjour comprenant plusieurs visites, le [Toulouse City Pass vendu sur Tiqets](https://www.tiqets.com/fr/activites-attractions-toulouse-c66619/billets-pour-toulouse-city-pass-p1006751/) inclut l'accès au Muséum, d'autres lieux et un carnet de dix trajets en transports publics. Il est valable 72 heures après activation. Comparez les visites réellement prévues: pour le Muséum seul, le billet individuel reste généralement le choix le plus simple.
+
+## Horaires et accès au Muséum
+
+<!-- article-image-body:02 -->
+
+![Entrée du Jardin des Plantes et du Muséum de Toulouse, allées Jules-Guesde](/images/articles/2026/12/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes-body-02.webp)
+
+*Photo: [Traumrune](https://commons.wikimedia.org/wiki/File:Jardin-Plantes-entree_02.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Le Muséum se trouve au **35 allées Jules-Guesde, 31000 Toulouse**, près des stations **Carmes** et **Palais-de-Justice** (ligne B du métro). Les salles d'exposition sont ouvertes **du mardi au dimanche, de 10h à 18h**.
+
+Elles sont fermées les lundis, le **1er janvier**, le **1er mai**, le **25 décembre** et **du 1er au 14 septembre**. Les **24 et 31 décembre**, la fermeture est avancée à **16h**. La réservation en ligne est conseillée, en particulier pendant les vacances. Vérifiez les éventuelles modifications d'horaires avant votre visite.
+
+Après le musée, le Jardin des Plantes voisin permet de prolonger la sortie dehors si le temps le permet.
+
+Pour un week-end à Toulouse, le [Lagrange Aparthotel Toulouse Saint-Michel](https://www.booking.com/hotel/fr/privila-ge-appart-guillaumet.fr.html) propose notamment des appartements équipés d'une kitchenette, dont certaines configurations peuvent accueillir quatre personnes, à proximité du Muséum. Les appartements pour quatre personnes disposent d'un lit double et d'un canapé-lit; le parking est payant. Une caution pouvant atteindre 500 € est annoncée: vérifiez son montant et ses modalités, ainsi que les couchages, les équipements bébé et les conditions de réservation pour vos dates. Vous trouverez d'autres propositions sur notre page [Toulouse en famille](https://www.fam-space.fr/destinations/occitanie/haute-garonne/toulouse/).
 
 ## Article source exact à préserver et améliorer
 
