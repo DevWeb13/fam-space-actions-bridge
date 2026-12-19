@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,79 +14,124 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Puy-de-Dôme
 - Région: Auvergne-Rhône-Alpes
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Rénov'actions63 et France Rénov' dans le Puy-de-Dôme. Titre de travail : « Rénover sa maison dans le Puy-de-Dôme : le conseil gratuit à appeler avant de signer un devis ». Angle principal : par où commencer concrètement une rénovation (isolation, chauffage, adaptation du logement) sans se laisser guider par un vendeur de travaux, en utilisant le service public local. Il s'agit du service public de la rénovation de l'habitat, déployé dans tout le département depuis les pactes territoriaux France Rénov' signés le 20 mars 2025 pour cinq ans : Clermont Auvergne Métropole pour ses 21 communes, Riom Limagne et Volcans pour ses 31 communes, et le Conseil départemental avec les 12 autres intercommunalités pour les 411 autres communes sous la marque Rénov'actions63. Le conseil et l'accompagnement sont gratuits et neutres.
-
-## Besoin du lecteur
-Savoir qui appeler selon sa commune (numéro unique Rénov'actions63 : 04 73 42 30 72 ; espace conseil de Riom : 04 63 63 21 43 ; numéro national France Rénov' : 0 808 800 700), ce que le conseiller fait réellement à chaque étape (premier conseil, diagnostic et visite du logement, priorisation des travaux, analyse des devis, recherche d'artisans, montage du dossier de subventions via un Accompagnateur Rénov'), quels projets sont concernés au-delà de l'énergie (adaptation au vieillissement ou au handicap, lutte contre le mal logement), quels documents préparer pour le premier échange (notamment le dernier avis d'imposition pour les aides), et comment distinguer ce service public gratuit d'un démarchage commercial qui promet des aides. L'article ne doit promettre aucun montant d'aide : les règles des aides évoluent (par exemple MaPrimeRénov' par geste pour le chauffage au bois a changé en 2026) et doivent être revérifiées auprès des sources officielles au moment de la rédaction, avec une formulation prudente invitant à faire confirmer l'éligibilité par le conseiller avant de signer.
-
-## Valeur éditoriale
-Le sujet couvre tout le département et répond à une question très concrète des familles propriétaires en plein hiver, au moment où les factures de chauffage rendent la rénovation tangible. La valeur ajoutée Fam Space : expliquer simplement la carte des trois pactes territoriaux (le lecteur ne sait pas spontanément si sa commune relève de la métropole, de Riom ou de Rénov'actions63), décrire le parcours réel étape par étape plutôt que recopier une page institutionnelle, et donner les réflexes anti-démarchage (ne rien signer avant l'avis du conseiller, vérifier qui paie quoi sur un devis). Distinct des articles récents du département : le radon à Clermont-Ferrand (août 2026) traitait d'un risque sanitaire précis, les encombrants d'un service de collecte ; ici il s'agit du parcours complet de rénovation et de son guichet public local.
-
-## Affiliation
-Aucune offre partenaire pertinente après vérification des catégories disponibles (hébergement, location de vacances, billets et visites, city pass, location de voiture ou de vélo, transferts, consigne, vols) : le sujet est une démarche de service public local sans logique de déplacement ni d'achat réservable chez ces partenaires. Ajouter un hébergement ou une location de voiture serait artificiel. Le brief assume donc clairement l'absence d'affiliation pour cet article.
-
-## Sources de départ
-- Préfecture du Puy-de-Dôme, pactes territoriaux France Rénov' (20 mars 2025, couverture des 463 communes, gratuité, Accompagnateur Rénov', numéro Rénov'actions63) : https://www.puy-de-dome.gouv.fr/Actualites/Actualites-2025/Mars-2025/Nouvelles-conventions-pour-le-service-public-de-la-renovation-de-l-habitat-France-Renov
-- Rénov'actions63, actualité sur la signature des pactes et contact : https://www.renovactions63.fr/actualites/nouvelles-conventions-pour-le-service-public-de-la-renovation-de-lhabitat-renovactions63-signature-des-pactes-territoriaux-france-renov/
-- Convention de pacte territorial France Rénov' 2025-2029 du Conseil départemental (périmètres, numéro unique, site) : https://www.ambertlivradoisforez.fr/wp-content/uploads/2024/12/27b_Convention-de-pacte-territorial.pdf
-- Riom Limagne et Volcans, accompagnement à la rénovation énergétique : https://www.rlv.eu/vivre/se-loger-1/aides-a-lamelioration-de-lhabitat-prive/laccompagnement-a-la-renovationenergetique-renovactions-63-rlv
-- France Rénov', trouver un conseiller : https://france-renov.gouv.fr/preparer-projet/trouver-conseiller
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "maison"
+title: "Rénover sa maison dans le Puy-de-Dôme: le conseil gratuit à appeler avant de signer un devis"
+subtitle: "Rénov'actions63 et France Rénov': qui contacter selon votre commune, et ce que le conseiller fait vraiment"
+summary: "Dans le Puy-de-Dôme, un service public gratuit et neutre aide les familles à préparer leur rénovation avant tout devis: contacts, étapes et réflexes."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "rénovation maison Puy-de-Dôme"
+  - "Rénov'actions63"
+  - "France Rénov' conseil gratuit"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Puy-de-Dôme"
+  region: "Auvergne-Rhône-Alpes"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Préfecture du Puy-de-Dôme - pactes territoriaux France Rénov' signés le 20 mars 2025"
+    url: "https://www.puy-de-dome.gouv.fr/Actualites/Actualites-2025/Mars-2025/Nouvelles-conventions-pour-le-service-public-de-la-renovation-de-l-habitat-France-Renov"
+  - title: "Rénov'actions63 - signature des pactes territoriaux France Rénov'"
+    url: "https://www.renovactions63.fr/actualites/nouvelles-conventions-pour-le-service-public-de-la-renovation-de-lhabitat-renovactions63-signature-des-pactes-territoriaux-france-renov/"
+  - title: "Riom Limagne et Volcans - accompagnement à la rénovation énergétique"
+    url: "https://www.rlv.eu/vivre/se-loger-1/aides-a-lamelioration-de-lhabitat-prive/laccompagnement-a-la-renovation-energetique-renovactions-63-rlv"
+  - title: "France Rénov' - trouver un conseiller"
+    url: "https://france-renov.gouv.fr/preparer-projet/trouver-conseiller"
+  - title: "France Rénov' - qui sommes-nous, conseil gratuit et numéro national"
+    url: "https://france-renov.gouv.fr/francerenov/qui-somme-nous"
+  - title: "France Rénov' - absence de démarchage par l'Anah et ses prestataires"
+    url: "https://france-renov.gouv.fr/donnees-personnelles"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Isolation des combles, chauffage qui fatigue, salle de bain à adapter pour un parent qui vieillit: le plus difficile, au départ, n'est souvent pas de trouver une entreprise, mais de savoir par quoi commencer - et à qui faire confiance. Dans le Puy-de-Dôme, il existe pour cela un guichet public, gratuit et neutre: le service France Rénov', décliné localement sous le nom Rénov'actions63. Son rôle n'est pas de vendre des travaux, mais d'aider les familles à préparer leur projet avant de signer quoi que ce soit.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Depuis les pactes territoriaux signés le 20 mars 2025 pour cinq ans, [tout le département est couvert](https://www.puy-de-dome.gouv.fr/Actualites/Actualites-2025/Mars-2025/Nouvelles-conventions-pour-le-service-public-de-la-renovation-de-l-habitat-France-Renov): Clermont Auvergne Métropole pour ses 21 communes, Riom Limagne et Volcans pour ses 31 communes, et le Conseil départemental avec les 12 autres intercommunalités pour les 411 autres communes, sous la marque Rénov'actions63. Au total, 463 communes, et donc une réponse possible quelle que soit votre adresse dans le département.
+
+## Qui appeler, concrètement
+
+Le numéro à retenir pour la plupart des communes est celui de [Rénov'actions63: 04 73 42 30 72](https://www.renovactions63.fr/actualites/nouvelles-conventions-pour-le-service-public-de-la-renovation-de-lhabitat-renovactions63-signature-des-pactes-territoriaux-france-renov/). C'est aussi le contact de l'espace conseil de Clermont-Ferrand. Si vous habitez l'une des communes de Riom Limagne et Volcans, le service habitat de l'agglomération, à Riom, répond au [04 63 63 21 43](https://www.rlv.eu/vivre/se-loger-1/aides-a-lamelioration-de-lhabitat-prive/laccompagnement-a-la-renovation-energetique-renovactions-63-rlv) et assure un accompagnement neutre et gratuit, pour les propriétaires occupants comme pour les bailleurs.
+
+En cas de doute sur votre territoire, deux portes d'entrée nationales évitent de se tromper: la page [« Trouver un conseiller » de France Rénov'](https://france-renov.gouv.fr/preparer-projet/trouver-conseiller), qui localise l'espace conseil le plus proche, et le numéro national [0 808 800 700](https://france-renov.gouv.fr/francerenov/qui-somme-nous) (service gratuit + prix de l'appel), qui met en relation avec un conseiller. Pour ce premier échange, gardez sous la main votre dernier avis d'imposition: les aides dépendent des revenus du ménage, et le conseiller s'en sert pour situer votre situation.
+
+## Ce que le conseiller fait vraiment
+
+Le premier rendez-vous sert à trier. Le conseiller écoute le projet, regarde l'état du logement et aide à prioriser: faut-il d'abord isoler avant de changer le chauffage ? Le poste envisagé est-il le plus efficace pour le confort et les factures ? C'est précisément l'intérêt d'un avis qui ne vend rien: [France Rénov' présente ses conseillers comme des experts chargés d'identifier les travaux les plus adaptés et de donner un avis neutre tout au long du projet](https://france-renov.gouv.fr/preparer-projet/trouver-conseiller).
+
+Si le projet se précise, vous pouvez ensuite être orienté vers un Accompagnateur Rénov', qui suit le dossier étape par étape: [visite et diagnostic du logement, préconisation des travaux, recherche d'artisans, analyse des devis et élaboration du dossier de demande de subventions](https://www.puy-de-dome.gouv.fr/Actualites/Actualites-2025/Mars-2025/Nouvelles-conventions-pour-le-service-public-de-la-renovation-de-l-habitat-France-Renov). L'analyse des devis est un moment clé pour les familles: elle permet de vérifier que les prestations sont cohérentes, comparables d'une entreprise à l'autre, et que rien d'essentiel ne manque avant de s'engager.
+
+Deux règles pratiques méritent d'être connues dès le départ. D'abord, pour les aides, [les travaux ne doivent pas être commencés et le devis ne doit pas être signé avant le dépôt des dossiers de subventions](https://www.rlv.eu/vivre/se-loger-1/aides-a-lamelioration-de-lhabitat-prive/laccompagnement-a-la-renovation-energetique-renovactions-63-rlv): signer trop tôt peut fermer la porte à une aide. Ensuite, les travaux concernés doivent être réalisés, fourniture et pose, par des artisans RGE (Reconnu Garant de l'Environnement). Le conseiller peut aussi vous aider sur les certificats d'économies d'énergie (CEE) et les dossiers MaPrimeRénov', dont les règles évoluent: plutôt que de retenir un montant vu sur un prospectus, faites confirmer votre éligibilité par le conseiller avant tout engagement.
+
+## Pas seulement la rénovation énergétique
+
+Le service ne se limite pas à l'isolation et au chauffage. [Il concerne aussi l'adaptation du logement pour le maintien à domicile des personnes âgées ou en situation de handicap, ainsi que la lutte contre le mal logement](https://www.puy-de-dome.gouv.fr/Actualites/Actualites-2025/Mars-2025/Nouvelles-conventions-pour-le-service-public-de-la-renovation-de-l-habitat-France-Renov). Pour une famille qui prépare l'arrivée d'un parent âgé, ou qui s'inquiète d'un logement humide et difficile à chauffer, c'est donc le même premier appel qui peut orienter vers le bon accompagnement.
+
+## Le réflexe anti-démarchage
+
+C'est le point qui distingue ce service public d'un vendeur de travaux: France Rénov' ne démarche pas. [Ni l'Anah, qui pilote le service, ni ses prestataires n'effectuent de prospection commerciale ou de démarchage téléphonique](https://france-renov.gouv.fr/donnees-personnelles), et aucune entreprise ne peut se revendiquer d'un organisme public pour vous démarcher. Si un interlocuteur vous appelle en promettant des aides, vous presse de signer ou vous demande vos identifiants fiscaux, le bon réflexe est de raccrocher et d'appeler vous-même le numéro officiel de Rénov'actions63 ou le 0 808 800 700 pour vérifier ce qui est réellement possible dans votre situation.
+
+En résumé, avant le premier devis, un appel gratuit suffit pour savoir qui vous accompagne dans votre commune, quels travaux prioriser et quelles aides demander - dans le bon ordre, sans pression commerciale. C'est souvent ce premier tri qui évite les dépenses mal ciblées.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,4 +160,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
