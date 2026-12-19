@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,83 +14,138 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Meurthe-et-Moselle
 - Région: Grand Est
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-La Maison des Adolescents de Meurthe-et-Moselle (MDA 54), présentée du point de vue des parents. Titre de travail : « Maison des Adolescents en Meurthe-et-Moselle : un lieu gratuit où parents et jeunes de 11 à 25 ans peuvent être écoutés ». Angle : quand un adolescent se replie, que les conflits s'installent ou qu'un parent ne sait plus vers qui se tourner, il existe dans le département un accueil libre, gratuit et anonyme, qui reçoit aussi les parents — et pas seulement à Nancy : la CAF de Meurthe-et-Moselle liste des permanences à Nancy (14 rue François de Neufchâteau), Vandœuvre-lès-Nancy (MJC Lorraine), Lunéville, Toul, Pont-à-Mousson, Chaligny, Val de Briey et Longwy, avec adresses et horaires par lieu. La MDA est un dispositif d'accueil, d'écoute, d'information et d'orientation de courte durée, assuré par une équipe pluridisciplinaire (psychologues, infirmière, médiatrice sociale…), adossé à l'OHS de Lorraine ; ce n'est ni un service d'urgence ni un suivi médical au long cours.
-
-## Besoin du lecteur
-Comprendre concrètement ce qu'est la MDA et ce qu'elle n'est pas, qui peut y aller (jeunes de 11 à 25 ans, parents et proches, seuls ou accompagnés), pour quelles situations du quotidien (conflits familiaux, mal-être, scolarité, questions de santé ou de vie affective, inquiétude d'un parent), comment se passe un premier contact (accueil libre, gratuit et anonyme selon la CAF ; pas d'autorisation parentale nécessaire pour le jeune), où trouver la permanence la plus proche de chez soi dans le département avec ses jours et horaires, et comment la MDA se distingue des autres portes d'entrée (médecin traitant, infirmière scolaire, psychologue libéral et dispositif Mon soutien psy, CMPP, CMP, Fil santé jeunes). Le lecteur doit repartir en sachant quel premier pas faire, sans dramatiser ni minimiser.
-
-## Valeur éditoriale
-- Une carte départementale lisible des huit lieux d'accueil (Nancy, Vandœuvre-lès-Nancy, Lunéville, Toul, Pont-à-Mousson, Chaligny, Val de Briey, Longwy) avec adresses et horaires issus de la page CAF de Meurthe-et-Moselle, plutôt qu'une simple reprise de la page officielle : regrouper, hiérarchiser et signaler que certaines permanences sont hebdomadaires et d'autres ponctuelles (par exemple deux demi-journées par mois à Chaligny), donc à confirmer avant de se déplacer.
-- Le point de vue parents, souvent absent : les parents sont explicitement reçus, y compris sans leur adolescent ; en 2024, la MDA 54 a accueilli 1 117 jeunes et réalisé 5 263 entretiens individuels (chiffres du Département, novembre 2025), ce qui montre un service réel et fréquenté, pas un dispositif théorique.
-- Des distinctions utiles et rassurantes : anonymat et confidentialité, gratuité, absence de formalité administrative, orientation possible vers d'autres professionnels, et limites du dispositif (accompagnement généralement de courte durée ; en cas de danger immédiat, ce sont les services d'urgence qu'il faut contacter, pas la MDA).
-- Garde-fous rédactionnels : article d'orientation et d'information uniquement, aucun conseil médical ou psychologique personnalisé, aucun diagnostic, pas de sujet centré sur une maladie ou une urgence psychiatrique ; ton bienveillant et non stigmatisant, sans promettre de résultats.
-- Sujet durable et actuel : permanences renforcées à Vandœuvre-lès-Nancy depuis novembre 2025 (mercredi et vendredi, MJC Lorraine), soutien départemental confirmé en novembre 2025 ; aucun doublon avec les articles récents de l'affectation (ludothèques, Saint-Nicolas, déplacements à Nancy…).
-
-## Affiliation
-Aucune offre partenaire pertinente après vérification. Le sujet est un service de soutien à la parentalité sans logique de déplacement ni d'achat : hébergement (booking.com, expedia.fr, agoda.com, abritel.fr, vrbo.com), billets et visites (getyourguide.com — des visites guidées de Nancy existent mais sont sans rapport avec une démarche d'écoute —, tiqets.com, klook.com), city pass, location de voiture ou de vélo, transferts, consigne et vols n'ont aucun lien naturel avec le besoin du lecteur. N'insérer aucun lien partenaire dans cet article ; l'absence d'affiliation est assumée pour ce sujet.
-
-## Sources de départ
-- CAF de Meurthe-et-Moselle, « Les maisons des adolescents » : missions, accueil libre, gratuit et anonyme, liste complète des permanences du département avec adresses et horaires, téléphone 03 83 26 08 90 et courriel du secrétariat : https://caf.fr/allocataires/caf-de-meurthe-et-moselle/offre-de-service/vie-personnelle/les-maisons-des-adolescents
-- Département de Meurthe-et-Moselle, décisions de la commission permanente de novembre 2025 : présentation de la MDA 54, équipe de 12 professionnels, activité 2024 (1 117 jeunes accueillis, 5 263 entretiens), soutien départemental de 25 000 € : https://meurthe-et-moselle.fr/actualites/les-decisions-de-la-commission-permanente-de-novembre-2025
-- Santé.fr, fiche de la Maison des Adolescents de Meurthe-et-Moselle à Nancy (adresse, horaires, accueil « Eldorado » libre, gratuit et anonyme) : https://www.sante.fr/mda-maison-des-adolescents-de-meurthe-et-moselle-2
-- Ameli, « Des lieux d'écoute et d'accompagnement des adolescents » (17 juin 2024) : rôle des MDA, accueil anonyme et gratuit sans formalité, distinctions avec PAEJ, CMPP, CMP et Mon soutien psy : https://www.ameli.fr/assure/sante/themes/puberte/lieux-ecoute-accompagnement
-- Magazine de Vandœuvre-lès-Nancy, janvier 2026 : renforcement des permanences MDA à la MJC Lorraine depuis le 3 novembre 2025 (mercredi 10 h-18 h, vendredi 9 h 30-17 h 30), consultations gratuites, anonymes et sans autorisation parentale : https://www.vandoeuvre.fr/wp-content/uploads/2026/01/54500_124_WEB.pdf
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "parentalite"
+title: "Maison des Adolescents en Meurthe-et-Moselle: un lieu gratuit où parents et jeunes de 11 à 25 ans peuvent être écoutés"
+subtitle: "Huit lieux d'accueil dans le département, de Nancy à Longwy, pour un premier pas sans formalité"
+summary: "La Maison des Adolescents de Meurthe-et-Moselle reçoit gratuitement et anonymement les jeunes de 11 à 25 ans et leurs parents, à Nancy et dans sept autres villes."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Maison des Adolescents Meurthe-et-Moselle"
+  - "MDA 54"
+  - "écoute adolescents parents"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Meurthe-et-Moselle"
+  region: "Grand Est"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "CAF de Meurthe-et-Moselle - Les maisons des adolescents"
+    url: "https://caf.fr/allocataires/caf-de-meurthe-et-moselle/offre-de-service/vie-personnelle/les-maisons-des-adolescents"
+  - title: "Département de Meurthe-et-Moselle - Les décisions de la commission permanente de novembre 2025"
+    url: "https://meurthe-et-moselle.fr/actualites/les-decisions-de-la-commission-permanente-de-novembre-2025"
+  - title: "Santé.fr - MDA-Maison des Adolescents de Meurthe et Moselle"
+    url: "https://www.sante.fr/mda-maison-des-adolescents-de-meurthe-et-moselle-2"
+  - title: "Ameli - Des lieux d'écoute et d'accompagnement des adolescents"
+    url: "https://www.ameli.fr/assure/sante/themes/puberte/lieux-ecoute-accompagnement"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Quand un adolescent se replie, que les discussions tournent systématiquement au conflit ou qu'un parent ne sait plus vers qui se tourner, il existe en Meurthe-et-Moselle un lieu fait précisément pour ce moment-là: la Maison des Adolescents, ou MDA 54. Ce n'est ni un service d'urgence, ni un cabinet de suivi au long cours. C'est un accueil d'écoute, d'information et d'orientation, pensé pour un premier pas - y compris quand on ne sait pas encore très bien formuler ce qui ne va pas.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Point important pour les parents: ils y sont explicitement reçus, eux aussi. La [CAF de Meurthe-et-Moselle](https://caf.fr/allocataires/caf-de-meurthe-et-moselle/offre-de-service/vie-personnelle/les-maisons-des-adolescents) présente la MDA comme un dispositif d'accueil, d'information, de prévention et d'accompagnement multidisciplinaire, généralement de courte durée, pour les jeunes de 11 à 25 ans, leurs familles et les professionnels qui les entourent. L'accueil y est libre, gratuit et anonyme.
+
+## Qui peut y aller, et pour quoi ?
+
+Un jeune de 11 à 25 ans peut s'y présenter seul ou accompagné de proches, comme le précise la [fiche Santé.fr de la MDA de Nancy](https://www.sante.fr/mda-maison-des-adolescents-de-meurthe-et-moselle-2). Un parent peut aussi y aller sans son adolescent, simplement pour être écouté et orienté. [Ameli](https://www.ameli.fr/assure/sante/themes/puberte/lieux-ecoute-accompagnement) rappelle que, dans ce type de structure, l'accueil est anonyme, gratuit, immédiat et sans formalité administrative, et que tous les sujets qui préoccupent peuvent y être abordés.
+
+Concrètement, cela peut concerner des conflits familiaux qui s'installent, un mal-être, des difficultés à l'école, des questions de santé ou de vie affective, ou l'inquiétude d'un parent qui sent que quelque chose a changé sans réussir à en parler à la maison. Il n'est pas nécessaire d'attendre que la situation devienne grave: la MDA est justement une porte d'entrée, avant d'éventuelles orientations vers d'autres professionnels si c'est utile.
+
+L'équipe compte 12 professionnels - psychologues, infirmière, coordinatrice, secrétaire et médiatrice sociale - selon le [Département de Meurthe-et-Moselle](https://meurthe-et-moselle.fr/actualites/les-decisions-de-la-commission-permanente-de-novembre-2025). Ce n'est pas un dispositif théorique: en 2024, la MDA 54 a accueilli 1 117 jeunes, dont 827 nouveaux adolescents, et réalisé 5 263 entretiens individuels.
+
+## Comment se passe un premier contact ?
+
+À Nancy, l'accueil libre porte un nom, « Eldorado »: on peut venir seul ou avec des proches et être reçu par un professionnel, à l'écoute pour conseiller, orienter et accompagner, indique [Santé.fr](https://www.sante.fr/mda-maison-des-adolescents-de-meurthe-et-moselle-2). L'accompagnement est généralement de courte durée: l'idée est d'aider à y voir plus clair et, si besoin, de passer le relais vers le bon interlocuteur, plutôt que d'installer un suivi long.
+
+Pour un premier contact ou pour vérifier une permanence, le secrétariat de la MDA 54 est joignable au 03 83 26 08 90 et à l'adresse secretariat.mda@ohs.asso.fr, coordonnées publiées par la [CAF de Meurthe-et-Moselle](https://caf.fr/allocataires/caf-de-meurthe-et-moselle/offre-de-service/vie-personnelle/les-maisons-des-adolescents). Un appel avant de se déplacer est particulièrement utile pour les permanences les moins fréquentes.
+
+## Où trouver une permanence près de chez soi ?
+
+La MDA ne se limite pas à Nancy. La [CAF de Meurthe-et-Moselle](https://caf.fr/allocataires/caf-de-meurthe-et-moselle/offre-de-service/vie-personnelle/les-maisons-des-adolescents) liste huit lieux d'accueil dans le département. Certaines permanences sont ouvertes plusieurs jours par semaine, d'autres sont beaucoup plus ponctuelles: les horaires ci-dessous sont ceux publiés par la CAF, à confirmer avant de se déplacer, surtout pour Chaligny.
+
+**Nancy** - 14 rue François de Neufchâteau. Lundi de 9 h 30 à 17 h 30, mardi, mercredi et vendredi de 9 h 30 à 18 h, jeudi de 13 h à 18 h.
+
+**Vandœuvre-lès-Nancy** - 1 rue de Lorraine, à la MJC Lorraine. Mercredi de 10 h à 18 h et vendredi de 9 h 30 à 17 h 30.
+
+**Lunéville** - 46 rue Ernest-Bichat (mairie annexe) et 1 rue Maurice-Cosson (MJC Jacques-Prévert). Lundi de 9 h 30 à 17 h 30.
+
+**Toul** - 9 rue de Hamm. Lundi de 10 h à 12 h et de 13 h 30 à 18 h, mardi de 9 h à 12 h et de 13 h 30 à 17 h.
+
+**Pont-à-Mousson** - 53 chemin des 19-Arches (Impulsion 54). Mercredi de 10 h à 17 h et jeudi de 14 h à 17 h.
+
+**Chaligny** - 2 place des Tricoteries (CIAS). Deux demi-journées par mois seulement: c'est la permanence à confirmer en priorité par téléphone avant tout déplacement.
+
+**Val de Briey** - 1B rue Raymond-Mondon. Mardi de 13 h 30 à 18 h, mercredi et vendredi de 9 h à 18 h, et un jeudi sur deux de 9 h à 17 h 30.
+
+**Longwy** - 4 rue de la Manutention (cour du musée, Point Jeune) et centre social Blanche-Haye, 16 avenue André-Malraux. Du lundi au vendredi de 10 h à 18 h.
+
+## Ce que la MDA n'est pas
+
+La MDA ne remplace ni le médecin traitant, qui reste un interlocuteur de proximité pour faire le point et orienter, ni l'infirmière scolaire, ni un suivi psychologique régulier. [Ameli](https://www.ameli.fr/assure/sante/themes/puberte/lieux-ecoute-accompagnement) distingue ces portes d'entrée: le dispositif Mon soutien psy permet des séances d'accompagnement psychologique prises en charge par l'Assurance Maladie, les CMPP accueillent les enfants et jeunes ayant des problèmes psychiques et/ou scolaires, et les CMP proposent un suivi plus régulier pour les troubles psychiques. Fil santé jeunes, destiné aux 12-25 ans, offre de son côté une écoute à distance.
+
+La valeur de la MDA est ailleurs: un lieu neutre, gratuit et anonyme, où un parent comme un adolescent peut pousser la porte sans dossier à constituer ni parcours à justifier, et repartir en sachant quel premier pas faire ensuite.
+
+En cas de danger immédiat ou d'urgence vitale, ce n'est pas la MDA qu'il faut contacter, mais les services d'urgence: [Santé.fr](https://www.sante.fr/mda-maison-des-adolescents-de-meurthe-et-moselle-2) rappelle d'appeler le 15.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -119,4 +174,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
