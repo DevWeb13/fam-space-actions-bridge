@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,449 +8,1103 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-## Candidat validé de la phase précédente
-
----
-title: "La Cité de la Mer à Cherbourg en famille: préparer sa journée"
-subtitle: Aquariums, Titanic et sous-marin, des parcours à choisir selon l’âge et les envies des enfants
-summary: Que voir à La Cité de la Mer avec des enfants? Parcours, restrictions d’âge, budget et pauses pour organiser une journée à Cherbourg.
-slug: la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee
-status: published
-publishedAt: 2026-11-19T23:53:34+01:00
-updatedAt: null
-category: sorties
-readingTime: 6
-publicationOrigin: region
-location:
-  city: Cherbourg-en-Cotentin
-  department: Manche
-  region: Normandie
-topic:
-  key: sorties|cherbourg-en-cotentin|la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee|2026
-  keywords:
-    - Cité de la Mer en famille
-    - Cherbourg avec des enfants
-    - visite du Redoutable
-image:
-  src: /images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee.webp
-  alt: Vue de La Cité de la Mer à Cherbourg, photographiée en 2008
-sources:
-  - title: "Office de tourisme du Cotentin: La Cité de la Mer"
-    url: https://www.encotentin.fr/cherbourg/musees/la-cite-de-la-mer/
-  - title: "La Cité de la Mer: L’Océan du Futur"
-    url: https://www.citedelamer.com/espaces/locean-du-futur/
-  - title: "La Cité de la Mer: Océan sur écoute"
-    url: https://www.citedelamer.com/espaces/ocean-sur-ecoute/
-  - title: "La Cité de la Mer: Le Redoutable"
-    url: https://www.citedelamer.com/espaces/redoutable/
-  - title: "La Cité de la Mer: Titanic, retour à Cherbourg"
-    url: https://www.citedelamer.com/espaces/titanic-retour-a-cherbourg/
-  - title: "La Cité de la Mer: Cherbourg Transatlantique"
-    url: https://www.citedelamer.com/espaces/cherbourg-transatlantique/
-  - title: "La Cité de la Mer: Poisson-pilote, le guide numérique"
-    url: https://www.citedelamer.com/experience/poisson-pilote-audioguide/
-  - title: "La Cité de la Mer: foire aux questions"
-    url: https://www.citedelamer.com/foire-questions/
-  - title: "La Cité de la Mer: préparer sa visite et accessibilité"
-    url: https://www.citedelamer.com/informations-pratiques/preparer-ma-visite-brochure/
-  - title: "La Cité de la Mer: horaires et tarifs"
-    url: https://www.citedelamer.com/informations-pratiques/tarifs-horaires/
-  - title: "La Cité de la Mer: brochure grand public 2026"
-    url: https://www.citedelamer.com/wp-content/uploads/2026/01/BROCHURE-GRAND-PUBLIC-2026.pdf
-  - title: "La Cité de la Mer: accès et tarif bas carbone"
-    url: https://www.citedelamer.com/informations-pratiques/plan-acces/
-  - title: "Appart’City: hébergements et équipements de Cherbourg Centre Port"
-    url: https://www.appartcity.com/fr/destinations/france/normandie/cherbourg/cherbourg-centre-port
-  - title: "La Cité de la Mer: offre de Noël Cherbourg Transatlantique"
-    url: https://www.citedelamer.com/offre-vr-2026/
-    accessedAt: 2026-12-19
-affiliate:
-  enabled: true
-  type: travel
-  destination: Cherbourg-en-Cotentin
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/sorties/(2026)/(11)/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee/index.md
-  targetSha: e1227619d272dcd66c985681824b5f6380fb0d2d
-  targetUrl: /articles/sorties/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee/
-  decision: Choisir les billets et les éventuelles expériences complémentaires réellement avantageux pour une visite familiale de La Cité de la Mer pendant les vacances de Noël 2026, en tenant compte des âges, des tarifs réduits et des jours d'ouverture, sans payer une option incompatible ou inutile.
-  affiliationPotential: "Conserver le billet exact La Cité de la Mer sur Tiqets (https://www.tiqets.com/fr/activites-attractions-cherbourg-en-cotentin-c67038/billets-pour-la-cite-de-la-mer-billet-d-entree-p985564/) ; vérifier la catégorie et les options VR à la date voulue. Préserver l'Appart'City Confort Cherbourg sur Booking.com (https://www.booking.com/hotel/fr/appart-city-cherbourg.fr.html), même établissement identifié au 65 avenue Carnot : appartement T2 jusqu'à quatre personnes avec kitchenette, 1 lit double et 1 canapé-lit, gare à proximité, parking privé payant. Tarifs par dates, disponibilités et annulation non établis; ne pas prétendre avoir vérifié le tracking."
-  gsc:
-    retrievedAt: 2026-12-18T09:05:00.000Z
-    dataThrough: 2026-12-16
-    signal: uncertain
-    basis: "Visibilité récente : 45 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
-    peakStart: 2026-12-06
-    peakEnd: 2026-12-08
-    recentStart: 2026-12-14
-    recentEnd: 2026-12-16
-    peakImpressions: 45
-    recentImpressions: 10
-    commonQueries: 0
-    positionDelta: null
-    impressionRatio: 0.042
-    focusQueries:
-      - citedelamer
-      - temps de visite cité de la mer
-      - cite de la mer horaire
-      - cité de la mer cherbourg horaires
-      - cité de la mer cherbourg tarif
-reviewAt: 2027-01-04
----
-
-À Cherbourg-en-Cotentin, dans la Manche, La Cité de la Mer réunit des aquariums, un parcours d’écoute sous-marine, une exposition consacrée au Titanic et un véritable sous-marin à explorer. Installée dans l’ancienne gare maritime transatlantique, elle permet de passer de l’observation des animaux à l’histoire des voyageurs et au quotidien d’un équipage.
-
-Cette variété fait son intérêt en famille. Les enfants peuvent regarder, écouter, manipuler ou suivre un récit. Prévoyez **4 à 5 heures de visite**, avec une pause déjeuner en plus, et choisissez vos priorités selon leurs envies. Une restriction compte dès la préparation: **le Redoutable est interdit aux enfants de moins de 5 ans**.
-
-## Quatre parcours, quatre façons de découvrir la mer
-
-<!-- article-image-body:03 -->
-
-![Photographie historique du Titanic à son arrivée à Cherbourg le 10 avril 1912](/images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee-body-03.webp)
-
-<!-- /article-image-body:03 -->
-
-<!-- article-image-body:02 -->
-
-![Vue de l'intérieur du sous-marin Le Redoutable, près du compartiment des torpilles](/images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee-body-02.webp)
-
-*Photo: [Absinthologue](https://commons.wikimedia.org/wiki/File:Cit%C3%A9_de_la_Mer_-_Le_Redoutable_-_Int%C3%A9rieur_-_Lance-Torpille.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-<!-- article-image-body:01 -->
-
-![Méduses photographiées dans un aquarium de la Cité de la Mer à Cherbourg](/images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee-body-01.webp)
-
-*Photo: [Jean Pascal Hamida](https://commons.wikimedia.org/wiki/File:Jellyfish_Cit%C3%A9_De_La_Mer_Cherbourg_(108948513).jpeg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-**Les aquariums, pour observer le vivant.** L’Océan du Futur associe 17 aquariums à des espaces multimédias sur trois étages. Son Aquarium Abyssal forme une colonne d’eau de 10,70 mètres de profondeur. Méduses, hippocampes et poissons-clowns se découvrent dans les bassins, tandis que baleines et cachalots apparaissent sur de grandes projections. L’exploitant indique environ 1 h 30 pour cet ensemble.
-
-**Océan sur écoute, pour expérimenter.** On y découvre les sons sous-marins, on exerce son oreille et on joue à des quiz sonores, seul ou à deux. Le « club des bidous », du surnom donné au plus jeune membre d’un équipage, propose des manipulations aux petits. Cet espace peut offrir un changement de rythme aux enfants qui préfèrent participer plutôt que lire des panneaux.
-
-**Le Redoutable, pour découvrir la vie à bord.** La visite traverse les machines, le poste de commandement et les espaces de vie de cet ancien sous-marin nucléaire. Comptez environ 35 minutes, hors attente. Demandez l’audioguide famille: son commentaire prend la forme d’un dialogue entre un ancien sous-marinier et son petit-fils. L’exiguïté des lieux mérite d’être expliquée aux enfants peu à l’aise dans les espaces confinés.
-
-**Le Titanic, pour suivre des destins de voyageurs.** Le paquebot a fait escale à Cherbourg le 10 avril 1912. Le parcours Titanic, retour à Cherbourg raconte son histoire jusqu’au naufrage, à travers des décors, des témoignages, des films et des sons. Le drame fait partie du propos: prévenez un enfant sensible avant d’entrer. Lors des escales de paquebots, la salle des Bagages, qui participe au parcours, n’est pas accessible.
-
-## Organiser la journée selon l’âge des enfants
-
-Le billet permet de sortir déjeuner puis de revenir **le même jour**. Deux aires de pique-nique sont disponibles, dont une abritée dans la nef d’accueil. Un restaurant fonctionne sur place, tandis que le snack ouvre pendant les périodes de forte affluence.
-
-### Avec un enfant de moins de 5 ans
-
-Commencez par les aquariums, puis gardez Océan sur écoute pour reprendre après une pause. Le Titanic peut compléter la visite selon l’intérêt et l’énergie du moment.
-
-Si deux adultes souhaitent découvrir le Redoutable, l’exploitant conseille d’alterner pendant que l’un reste avec le plus jeune. Prévoyez le temps nécessaire à ces deux passages. Avec un seul adulte accompagnant un enfant trop jeune, la sortie se construit autour des autres espaces.
-
-### Avec des enfants de 5 ans et plus
-
-Si le sous-marin motive leur venue, placez-le en début de journée, puis poursuivez avec Océan sur écoute. Après le déjeuner, consacrez davantage de temps aux aquariums ou au Titanic selon leurs préférences.
-
-Cet ordre est une proposition, à adapter à l’attente sur place. Évitez surtout de réserver le parcours qui leur tient le plus à cœur aux dernières minutes avant la fermeture.
-
-## Billets et suppléments: prévoir le budget
-
-Les tarifs individuels officiels affichés pour 2026 sont de **21 € par adulte et 15 € par enfant de 5 à 17 ans inclus**. L’entrée est gratuite avant 5 ans avec un adulte payant. Le billet principal comprend les aquariums, le Redoutable, Titanic et Océan sur écoute.
-
-Les étudiants et les adultes en situation de handicap bénéficient d’un tarif individuel de **16 €**, et les enfants en situation de handicap de **12,50 €**, sur présentation de leur carte valide. Vérifiez les modalités d’obtention de ces réductions avant tout achat.
-
-Pour une visite classique, vous pouvez [réserver votre billet d’entrée à La Cité de la Mer sur Tiqets](https://www.tiqets.com/fr/activites-attractions-cherbourg-en-cotentin-c67038/billets-pour-la-cite-de-la-mer-billet-d-entree-p985564/). Vérifiez le montant final et les options sélectionnées. La fiche consultée indique que le billet est **non remboursable et ne peut pas être reporté**: choisissez votre date avant l’achat.
-
-Deux suppléments peuvent compléter la visite:
-
-- **Poisson-pilote, 5 € en supplément.** Ce guide numérique facultatif, sur tablette avec casque, propose des contenus, des jeux et des quiz, avec un niveau famille. Une pièce d’identité est demandée en caution. Il se distingue de l’audioguide inclus pour le Redoutable.
-- **Cherbourg Transatlantique, une expérience avec casque de réalité mixte.** Pendant environ 35 minutes, trains, voyageurs et porteurs réapparaissent dans le hall historique, à l’époque des grandes traversées vers l’Amérique. Recommandée à partir de 8 ans, cette expérience possède son propre calendrier d’ouverture.
-
-Pour Cherbourg Transatlantique, les tarifs officiels 2026 sont de 11 € pour l’expérience seule, ou de 30 € par adulte et 24 € par enfant de 5 à 17 ans pour le billet combiné avec La Cité de la Mer. Sur Tiqets, l’expérience figure parmi les options: vérifiez qu’elle est bien sélectionnée si vous souhaitez la faire.
-
-**Pendant les vacances de Noël, du 19 décembre 2026 au 3 janvier 2027 inclus**, l’exploitant propose l’expérience seule à **9 € au lieu de 11 €**. Cette promotion exclut les billets combinés et ne se cumule pas avec d’autres promotions. Au plein tarif, l’entrée classique et l’expérience à 9 € reviennent ensemble au même prix que le combiné: 30 € pour un adulte ou 24 € pour un enfant de 5 à 17 ans. L’intérêt est surtout de pouvoir choisir l’expérience seule ou de comparer les formules selon les réductions auxquelles vous avez droit, sans supposer qu’elles sont cumulables.
-
-**Vous arrivez en train, en bus ou à vélo?** Le tarif bas carbone peut être plus intéressant: 18,90 € par adulte et 13,50 € pour les 5-17 ans. L’exploitant demande un titre de bus du jour d’arrivée à Cherbourg, un billet de train datant de moins de sept jours avec arrivée à Cherbourg ou Valognes, ou une photo du cycliste avec son vélo devant La Cité de la Mer. Vérifiez votre éligibilité avant d’acheter un billet standard.
-
-## Horaires de fin d’automne et fermeture hivernale
-
-Pendant les vacances de Noël, l’horaire habituel des jours ouverts est de **10 h à 18 h**, avec des jours de fermeture au calendrier. Vérifiez le calendrier correspondant à votre date avant de réserver, particulièrement pendant les fêtes.
-
-Les 24 et 31 décembre 2026, la fermeture est avancée à 17 h. Les caisses ferment 1 h 30 avant le site: cette dernière admission laisse peu de temps pour une visite familiale complète.
-
-La brochure officielle 2026 annonce une **fermeture annuelle du 4 janvier au 5 février 2027 inclus**.
-
-## Accès et déplacements sur place
-
-En voiture, recherchez l’allée du Président Menut à Cherbourg-en-Cotentin. Le parking du site est gratuit.
-
-En train, la brochure situe la gare SNCF à 1,6 km de La Cité de la Mer. Avec de jeunes marcheurs, ajoutez ce trajet au temps passé dans les expositions, à l’aller comme au retour.
-
-Pour les visiteurs en fauteuil roulant, des rampes et des ascenseurs desservent les parcours, mais **l’intérieur du Redoutable reste inaccessible**. Un film de la visite est proposé dans un espace accessible.
-
-## Dormir à Cherbourg pour éviter un retour précipité
-
-Une nuit sur place peut permettre d’arriver la veille pour entrer dès le matin, ou de se reposer après les expositions avant de reprendre la route. Le billet de visite reste valable pour une seule journée.
-
-Pour préparer un repas simple le soir, les [hébergements avec cuisine de l’Appart’City Confort Cherbourg sur Booking.com](https://www.booking.com/hotel/fr/appart-city-cherbourg.fr.html), près de la gare, constituent une piste pratique. Au 65 avenue Carnot, l’établissement propose notamment des appartements deux pièces pour quatre personnes, avec un lit double et un canapé-lit. Le parking privé est payant. Renseignez le nombre d’adultes et l’âge des enfants pour vérifier le logement proposé, puis comparez le prix total et les conditions d’annulation pour vos dates.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/sorties/(2026)/(11)/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee/index.md
-
----
-title: "La Cité de la Mer à Cherbourg en famille: préparer sa journée"
-subtitle: Aquariums, Titanic et sous-marin, des parcours à choisir selon l’âge et les envies des enfants
-summary: Que voir à La Cité de la Mer avec des enfants? Parcours, restrictions d’âge, budget et pauses pour organiser une journée à Cherbourg.
-slug: la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee
-status: published
-publishedAt: 2026-11-19T23:53:34+01:00
-updatedAt: null
-category: sorties
-readingTime: 6
-publicationOrigin: region
-location:
-  city: Cherbourg-en-Cotentin
-  department: Manche
-  region: Normandie
-topic:
-  key: sorties|cherbourg-en-cotentin|la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee|2026
-  keywords:
-    - Cité de la Mer en famille
-    - Cherbourg avec des enfants
-    - visite du Redoutable
-image:
-  src: "/images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee.webp"
-  alt: "Vue de La Cité de la Mer à Cherbourg, photographiée en 2008"
-sources:
-  - title: "Office de tourisme du Cotentin: La Cité de la Mer"
-    url: https://www.encotentin.fr/cherbourg/musees/la-cite-de-la-mer/
-  - title: "La Cité de la Mer: L’Océan du Futur"
-    url: https://www.citedelamer.com/espaces/locean-du-futur/
-  - title: "La Cité de la Mer: Océan sur écoute"
-    url: https://www.citedelamer.com/espaces/ocean-sur-ecoute/
-  - title: "La Cité de la Mer: Le Redoutable"
-    url: https://www.citedelamer.com/espaces/redoutable/
-  - title: "La Cité de la Mer: Titanic, retour à Cherbourg"
-    url: https://www.citedelamer.com/espaces/titanic-retour-a-cherbourg/
-  - title: "La Cité de la Mer: Cherbourg Transatlantique"
-    url: https://www.citedelamer.com/espaces/cherbourg-transatlantique/
-  - title: "La Cité de la Mer: Poisson-pilote, le guide numérique"
-    url: https://www.citedelamer.com/experience/poisson-pilote-audioguide/
-  - title: "La Cité de la Mer: foire aux questions"
-    url: https://www.citedelamer.com/foire-questions/
-  - title: "La Cité de la Mer: préparer sa visite et accessibilité"
-    url: https://www.citedelamer.com/informations-pratiques/preparer-ma-visite-brochure/
-  - title: "La Cité de la Mer: horaires et tarifs"
-    url: https://www.citedelamer.com/informations-pratiques/tarifs-horaires/
-  - title: "La Cité de la Mer: brochure grand public 2026"
-    url: https://www.citedelamer.com/wp-content/uploads/2026/01/BROCHURE-GRAND-PUBLIC-2026.pdf
-  - title: "La Cité de la Mer: accès et tarif bas carbone"
-    url: https://www.citedelamer.com/informations-pratiques/plan-acces/
-  - title: "Appart’City: hébergements et équipements de Cherbourg Centre Port"
-    url: https://www.appartcity.com/fr/destinations/france/normandie/cherbourg/cherbourg-centre-port
-affiliate:
-  enabled: true
-  type: travel
-  destination: Cherbourg-en-Cotentin
----
-
-À Cherbourg-en-Cotentin, dans la Manche, La Cité de la Mer réunit des aquariums, un parcours d’écoute sous-marine, une exposition consacrée au Titanic et un véritable sous-marin à explorer. Installée dans l’ancienne gare maritime transatlantique, elle permet de passer de l’observation des animaux à l’histoire des voyageurs et au quotidien d’un équipage.
-
-Cette variété fait son intérêt en famille. Les enfants peuvent regarder, écouter, manipuler ou suivre un récit. Prévoyez **4 à 5 heures de visite**, avec une pause déjeuner en plus, et choisissez vos priorités selon leurs envies. Une restriction compte dès la préparation: **le Redoutable est interdit aux enfants de moins de 5 ans**.
-
-## Quatre parcours, quatre façons de découvrir la mer
-
-<!-- article-image-body:03 -->
-
-![Photographie historique du Titanic à son arrivée à Cherbourg le 10 avril 1912](/images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee-body-03.webp)
-
-<!-- /article-image-body:03 -->
-
-<!-- article-image-body:02 -->
-
-![Vue de l'intérieur du sous-marin Le Redoutable, près du compartiment des torpilles](/images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee-body-02.webp)
-
-*Photo: [Absinthologue](https://commons.wikimedia.org/wiki/File:Cit%C3%A9_de_la_Mer_-_Le_Redoutable_-_Int%C3%A9rieur_-_Lance-Torpille.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-<!-- article-image-body:01 -->
-
-![Méduses photographiées dans un aquarium de la Cité de la Mer à Cherbourg](/images/articles/2026/11/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee-body-01.webp)
-
-*Photo: [Jean Pascal Hamida](https://commons.wikimedia.org/wiki/File:Jellyfish_Cit%C3%A9_De_La_Mer_Cherbourg_(108948513).jpeg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-**Les aquariums, pour observer le vivant.** L’Océan du Futur associe 17 aquariums à des espaces multimédias sur trois étages. Son Aquarium Abyssal forme une colonne d’eau de 10,70 mètres de profondeur. Méduses, hippocampes et poissons-clowns se découvrent dans les bassins, tandis que baleines et cachalots apparaissent sur de grandes projections. L’exploitant indique environ 1 h 30 pour cet ensemble.
-
-**Océan sur écoute, pour expérimenter.** On y découvre les sons sous-marins, on exerce son oreille et on joue à des quiz sonores, seul ou à deux. Le « club des bidous », du surnom donné au plus jeune membre d’un équipage, propose des manipulations aux petits. Cet espace peut offrir un changement de rythme aux enfants qui préfèrent participer plutôt que lire des panneaux.
-
-**Le Redoutable, pour découvrir la vie à bord.** La visite traverse les machines, le poste de commandement et les espaces de vie de cet ancien sous-marin nucléaire. Comptez environ 35 minutes, hors attente. Demandez l’audioguide famille: son commentaire prend la forme d’un dialogue entre un ancien sous-marinier et son petit-fils. L’exiguïté des lieux mérite d’être expliquée aux enfants peu à l’aise dans les espaces confinés.
-
-**Le Titanic, pour suivre des destins de voyageurs.** Le paquebot a fait escale à Cherbourg le 10 avril 1912. Le parcours Titanic, retour à Cherbourg raconte son histoire jusqu’au naufrage, à travers des décors, des témoignages, des films et des sons. Le drame fait partie du propos: prévenez un enfant sensible avant d’entrer. Lors des escales de paquebots, la salle des Bagages, qui participe au parcours, n’est pas accessible.
-
-## Organiser la journée selon l’âge des enfants
-
-Le billet permet de sortir déjeuner puis de revenir **le même jour**. Deux aires de pique-nique sont disponibles, dont une abritée dans la nef d’accueil. Un restaurant fonctionne sur place, tandis que le snack ouvre pendant les périodes de forte affluence.
-
-### Avec un enfant de moins de 5 ans
-
-Commencez par les aquariums, puis gardez Océan sur écoute pour reprendre après une pause. Le Titanic peut compléter la visite selon l’intérêt et l’énergie du moment.
-
-Si deux adultes souhaitent découvrir le Redoutable, l’exploitant conseille d’alterner pendant que l’un reste avec le plus jeune. Prévoyez le temps nécessaire à ces deux passages. Avec un seul adulte accompagnant un enfant trop jeune, la sortie se construit autour des autres espaces.
-
-### Avec des enfants de 5 ans et plus
-
-Si le sous-marin motive leur venue, placez-le en début de journée, puis poursuivez avec Océan sur écoute. Après le déjeuner, consacrez davantage de temps aux aquariums ou au Titanic selon leurs préférences.
-
-Cet ordre est une proposition, à adapter à l’attente sur place. Évitez surtout de réserver le parcours qui leur tient le plus à cœur aux dernières minutes avant la fermeture.
-
-## Billets et suppléments: prévoir le budget
-
-Les tarifs individuels officiels affichés pour 2026 sont de **21 € par adulte et 15 € par enfant de 5 à 17 ans inclus**. L’entrée est gratuite avant 5 ans avec un adulte payant. Le billet principal comprend les aquariums, le Redoutable, Titanic et Océan sur écoute.
-
-Pour une visite classique, vous pouvez [réserver votre billet d’entrée à La Cité de la Mer sur Tiqets](https://www.tiqets.com/fr/activites-attractions-cherbourg-en-cotentin-c67038/billets-pour-la-cite-de-la-mer-billet-d-entree-p985564/). Vérifiez le montant final et les options sélectionnées. La fiche consultée indique que le billet est **non remboursable et ne peut pas être reporté**: choisissez votre date avant l’achat.
-
-Deux suppléments peuvent compléter la visite:
-
-- **Poisson-pilote, 5 € en supplément.** Ce guide numérique facultatif, sur tablette avec casque, propose des contenus, des jeux et des quiz, avec un niveau famille. Une pièce d’identité est demandée en caution. Il se distingue de l’audioguide inclus pour le Redoutable.
-- **Cherbourg Transatlantique, une expérience avec casque de réalité mixte.** Pendant environ 35 minutes, trains, voyageurs et porteurs réapparaissent dans le hall historique, à l’époque des grandes traversées vers l’Amérique. Recommandée à partir de 8 ans, cette expérience possède son propre calendrier d’ouverture.
-
-Pour Cherbourg Transatlantique, les tarifs officiels 2026 sont de 11 € pour l’expérience seule, ou de 30 € par adulte et 24 € par enfant de 5 à 17 ans pour le billet combiné avec La Cité de la Mer. Sur Tiqets, l’expérience figure parmi les options: vérifiez qu’elle est bien sélectionnée si vous souhaitez la faire.
-
-**Vous arrivez en train, en bus ou à vélo?** Le tarif bas carbone peut être plus intéressant: 18,90 € par adulte et 13,50 € pour les 5-17 ans. L’exploitant demande un titre de bus du jour d’arrivée à Cherbourg, un billet de train datant de moins de sept jours avec arrivée à Cherbourg ou Valognes, ou une photo du cycliste avec son vélo devant La Cité de la Mer. Vérifiez votre éligibilité avant d’acheter un billet standard.
-
-## Horaires de fin d’automne et fermeture hivernale
-
-En fin d’automne et pendant les vacances de Noël, l’horaire habituel est de **10 h à 18 h**, avec des jours de fermeture, notamment certains lundis de novembre et décembre. Vérifiez le calendrier correspondant à votre date avant de réserver, particulièrement pendant les fêtes.
-
-Les 24 et 31 décembre 2026, la fermeture est avancée à 17 h. Les caisses ferment 1 h 30 avant le site: cette dernière admission laisse peu de temps pour une visite familiale complète.
-
-La brochure officielle 2026 annonce une **fermeture annuelle du 4 janvier au 5 février 2027 inclus**.
-
-## Accès et déplacements sur place
-
-En voiture, recherchez l’allée du Président Menut à Cherbourg-en-Cotentin. Le parking du site est gratuit.
-
-En train, la brochure situe la gare SNCF à 1,6 km de La Cité de la Mer. Avec de jeunes marcheurs, ajoutez ce trajet au temps passé dans les expositions, à l’aller comme au retour.
-
-Pour les visiteurs en fauteuil roulant, des rampes et des ascenseurs desservent les parcours, mais **l’intérieur du Redoutable reste inaccessible**. Un film de la visite est proposé dans un espace accessible.
-
-## Dormir à Cherbourg pour éviter un retour précipité
-
-Une nuit sur place peut permettre d’arriver la veille pour entrer dès le matin, ou de se reposer après les expositions avant de reprendre la route. Le billet de visite reste valable pour une seule journée.
-
-Pour préparer un repas simple le soir, les [hébergements avec cuisine de l’Appart’City Confort Cherbourg sur Booking.com](https://www.booking.com/hotel/fr/appart-city-cherbourg.fr.html), près de la gare, constituent une piste pratique. L’établissement propose notamment des appartements deux pièces pour quatre personnes. Renseignez le nombre d’adultes et l’âge des enfants pour vérifier le logement proposé, puis comparez le prix total et les conditions d’annulation pour vos dates.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/activites/la-cite-de-la-mer-a-cherbourg-en-famille-tarifs-duree-et-conseils-de-visite/ | La Cité de la Mer à Cherbourg en famille: tarifs, visite et billets 2026 | activites | Cherbourg-en-Cotentin, Manche, Normandie
-- /articles/voyages/visiter-guedelon-avec-des-enfants-preparer-la-journee-en-2026/ | Visiter Guédelon avec des enfants: préparer la journée en 2026 | voyages | Treigny-Perreuse-Sainte-Colombe, Yonne, Bourgogne-Franche-Comté
-- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
-- /articles/sorties/cite-des-climats-a-beaune-en-famille-tarifs-parcours-enfants-et-billets/ | Cité des Climats à Beaune en famille: tarifs, parcours enfants et billets | sorties | Beaune, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/grottes-de-thouzon-avec-des-enfants-preparer-la-visite-sous-terre/ | Grottes de Thouzon avec des enfants: préparer la visite sous terre | activites | Le Thor, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/evenements/mer-en-vue-a-epinal-en-famille-preparer-la-visite/ | Mer en vue ! à Épinal en famille: préparer la visite | evenements | Épinal, Vosges, Grand Est
-- /articles/voyages/perouges-avec-des-enfants-dormir-dans-la-cite-ou-pres-de-la-gare/ | Pérouges avec des enfants: dormir dans la cité ou près de la gare? | voyages | Pérouges, Ain, Auvergne-Rhône-Alpes
-- /articles/sorties/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee/ | La Cité de la Mer à Cherbourg en famille: préparer sa journée | sorties | Cherbourg-en-Cotentin, Manche, Normandie
-- /articles/bons-plans/coutances-en-famille-a-petit-prix-jardin-des-plantes-cathedrale-et-balade-gratuite/ | Coutances en famille à petit prix: jardin des plantes, cathédrale et balade gratuite | bons-plans | Coutances, Manche, Normandie
-- /articles/voyages/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite/ | Alligator Bay en famille: découvrir les reptiles et préparer sa visite | voyages | Beauvoir, Manche, Normandie
-- /articles/parentalite/laep-dans-la-manche-ou-aller-avec-son-enfant-de-moins-de-6-ans/ | LAEP dans la Manche: où aller avec son enfant de moins de 6 ans ? | parentalite | Manche, Normandie
-- /articles/bons-plans/le-mont-saint-michel-en-famille-a-petit-prix-en-automne-et-en-hiver/ | Le Mont-Saint-Michel en famille à petit prix en automne et en hiver | bons-plans | Le Mont-Saint-Michel, Manche, Normandie
-- /articles/parentalite/rejouets-a-cerences-donner-completer-et-acheter-des-jouets-d-occasion/ | Rejouets à Cérences: donner, compléter et acheter des jouets d’occasion | parentalite | Cérences, Manche, Normandie
-- /articles/maison/a-villedieu-les-poeles-choisir-ou-faire-restaurer-ses-casseroles-en-cuivre/ | À Villedieu-les-Poêles, choisir ou faire restaurer ses casseroles en cuivre | maison | Villedieu-les-Poêles-Rouffigny, Manche, Normandie
-- /articles/cuisine/a-granville-cuisiner-saint-jacques-bulots-et-moules-en-famille/ | À Granville, cuisiner Saint-Jacques, bulots et moules en famille | cuisine | Granville, Manche, Normandie
-- /articles/maison/renover-une-maison-dans-la-manche-dans-quel-ordre-demander-les-aides-en-2026/ | Rénover une maison dans la Manche: dans quel ordre demander les aides en 2026 ? | maison | Saint-Lô, Manche, Normandie
-- /articles/vie-pratique/spot50-2026-2027-dans-la-manche-75-d-activites-pour-5/ | SPOT50 2026/2027 dans la Manche: 75 € d'activités pour 5 € | vie-pratique | Saint-Lô, Manche, Normandie
-- /articles/sorties/tsingoni-en-famille-decouvrir-mayotte-au-temps-des-sultans/ | Tsingoni en famille: découvrir Mayotte au temps des sultans | sorties | Tsingoni, Mayotte, Mayotte
-- /articles/sorties/observer-les-dauphins-en-famille-en-martinique/ | Observer les dauphins en famille en Martinique | sorties | Martinique
-- /articles/sorties/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/ | Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores | sorties | Macouria, Guyane, Guyane
-- /articles/sorties/montclar-en-famille-en-hiver-ski-luge-et-activites-pour-decouvrir-la-neige/ | Montclar en famille en hiver: ski, luge et activités pour découvrir la neige | sorties | Montclar, Alpes-de-Haute-Provence, Provence-Alpes-Côte d’Azur
-
-### Historique Radar lié
-
-- refresh | /articles/voyages/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite/ | 2026-12-18T17:55:31.946Z
-- refresh | /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | 2026-11-29T17:03:40.115Z
-- refresh | /articles/activites/grottes-de-thouzon-avec-des-enfants-preparer-la-visite-sous-terre/ | 2026-11-10T09:32:01.095Z
-- refresh | /articles/activites/la-cite-de-la-mer-a-cherbourg-en-famille-tarifs-duree-et-conseils-de-visite/ | 2026-10-17T06:36:14.977Z
-- refresh | /articles/activites/la-cite-de-la-mer-a-cherbourg-en-famille-tarifs-duree-et-conseils-de-visite/ | 2026-11-19T09:34:35.084Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T09:05:00.000Z",
+  "dataThrough": "2026-12-16",
+  "from": "2026-11-19",
+  "refresh": [
+    {
+      "url": "/articles/bons-plans/carte-familles-nombreuses-reductions-demarches/",
+      "title": "Carte Familles Nombreuses: réductions, conditions et demande en ligne",
+      "category": "bons-plans",
+      "publishedAt": "2026-07-18T07:38:55+02:00",
+      "ageDays": 153,
+      "rapidDrop": true,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-14",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 186,
+      "recentImpressions": 56,
+      "score": 390,
+      "signal": "rank_loss",
+      "basis": "Visibilité récente : 186 impressions sur trois jours, puis 56 sur les trois derniers jours consolidés; cause non établie. Recul moyen de 18.333 positions sur 1 requête(s) comparable(s).",
+      "commonQueries": 1,
+      "positionDelta": 18.333,
+      "impressionRatio": 0.213,
+      "focusQueries": [
+        "carte avantage famille"
+      ]
+    },
+    {
+      "url": "/articles/voyages/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille/",
+      "title": "Musée de l’Illusion à Lille: une visite à partager en famille",
+      "category": "voyages",
+      "publishedAt": "2026-11-25T04:18:30+01:00",
+      "location": {
+        "city": "Lille",
+        "department": "Nord",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 23,
+      "rapidDrop": true,
+      "peakStart": "2026-11-26",
+      "peakEnd": "2026-11-28",
+      "recentStart": "2026-12-14",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 98,
+      "recentImpressions": 34,
+      "score": 192,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 98 impressions sur trois jours, puis 34 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.125,
+      "focusQueries": [
+        "musee de l'illusion lille horaire",
+        "musée de l illusion lille tarifs",
+        "musee de l'illusion lille",
+        "museum illusies lille",
+        "musée de l illusion lille"
+      ]
+    },
+    {
+      "url": "/articles/voyages/alligator-bay-en-famille-decouvrir-les-reptiles-et-preparer-sa-visite/",
+      "title": "Alligator Bay en famille: découvrir les reptiles et préparer sa visite",
+      "category": "voyages",
+      "publishedAt": "2026-11-27T10:51:21+01:00",
+      "location": {
+        "city": "Beauvoir",
+        "department": "Manche",
+        "region": "Normandie"
+      },
+      "ageDays": 21,
+      "rapidDrop": true,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-11-30",
+      "recentStart": "2026-12-14",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 89,
+      "recentImpressions": 29,
+      "score": 180,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 89 impressions sur trois jours, puis 29 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.143,
+      "focusQueries": [
+        "alligator bay",
+        "photos de alligator bay",
+        "alligator baie",
+        "alligator bay photos",
+        "reptile mont saint michel"
+      ]
+    },
+    {
+      "url": "/articles/maison/meubles-d-occasion-en-ile-de-france-ou-acheter-et-comment-les-transporter/",
+      "title": "Meubles d’occasion en Île-de-France: où acheter et comment les transporter",
+      "category": "maison",
+      "publishedAt": "2026-11-18T05:48:34+01:00",
+      "location": {
+        "city": "",
+        "department": "",
+        "region": "Île-de-France"
+      },
+      "ageDays": 30,
+      "rapidDrop": true,
+      "peakStart": "2026-12-07",
+      "peakEnd": "2026-12-09",
+      "recentStart": "2026-12-14",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 54,
+      "recentImpressions": 15,
+      "score": 117,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 54 impressions sur trois jours, puis 15 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.208,
+      "focusQueries": [
+        "emmaus meubles ile de france",
+        "commode occasion emmaüs",
+        "emmaus meuble ile de france",
+        "emmaüs meuble ile de france",
+        "depot vente meuble ile de france"
+      ]
+    },
+    {
+      "url": "/articles/sorties/la-cite-de-la-mer-a-cherbourg-en-famille-preparer-sa-journee/",
+      "title": "La Cité de la Mer à Cherbourg en famille: préparer sa journée",
+      "category": "sorties",
+      "publishedAt": "2026-11-19T23:53:34+01:00",
+      "location": {
+        "city": "Cherbourg-en-Cotentin",
+        "department": "Manche",
+        "region": "Normandie"
+      },
+      "ageDays": 29,
+      "rapidDrop": true,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-14",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 45,
+      "recentImpressions": 10,
+      "score": 105,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 45 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.042,
+      "focusQueries": [
+        "citedelamer",
+        "temps de visite cité de la mer",
+        "cite de la mer horaire",
+        "cité de la mer cherbourg horaires",
+        "cité de la mer cherbourg tarif"
+      ]
+    },
+    {
+      "url": "/articles/sorties/sea-life-val-d-europe-en-famille-que-voir-et-comment-preparer-la-visite/",
+      "title": "SEA LIFE Val d’Europe en famille: que voir et comment préparer la visite",
+      "category": "sorties",
+      "publishedAt": "2026-12-06T10:14:33+01:00",
+      "location": {
+        "city": "Serris",
+        "department": "Seine-et-Marne",
+        "region": "Île-de-France"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-07",
+      "peakEnd": "2026-12-09",
+      "recentStart": "2026-12-14",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 37,
+      "recentImpressions": 10,
+      "score": 81,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 37 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "SEA LIFE Val d’Europe en famille",
+        "aquarium Seine-et-Marne",
+        "sortie enfants Île-de-France"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/",
+      "title": "Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-30T11:01:44+01:00",
+      "location": {
+        "city": "Vannes",
+        "department": "Morbihan",
+        "region": "Bretagne"
+      },
+      "ageDays": 18,
+      "rapidDrop": true,
+      "peakStart": "2026-12-02",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-14",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 32,
+      "recentImpressions": 10,
+      "score": 66,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "gare de Vannes centre-ville",
+        "gare de Vannes bus Kicéo",
+        "pôle multimodal Vannes",
+        "consigne bagages Vannes"
+      ]
+    },
+    {
+      "url": "/articles/activites/beauval-en-hiver-en-famille-animaux-serres-et-parcours-adaptes-aux-enfants/",
+      "title": "Beauval en hiver en famille: animaux, serres et parcours adaptés aux enfants",
+      "category": "activites",
+      "publishedAt": "2026-12-10T00:50:02+01:00",
+      "location": {
+        "city": "Saint-Aignan",
+        "department": "Loir-et-Cher",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 8,
+      "rapidDrop": true,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-14",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 25,
+      "recentImpressions": 5,
+      "score": 60,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Beauval en hiver en famille",
+        "ZooParc de Beauval avec des enfants",
+        "sortie familiale Centre-Val de Loire"
+      ]
+    },
+    {
+      "url": "/articles/sorties/chateau-de-compiegne-en-famille-que-visiter-et-comment-organiser-la-journee/",
+      "title": "Château de Compiègne en famille: que visiter et comment organiser la journée?",
+      "category": "sorties",
+      "publishedAt": "2026-10-14T10:06:50+02:00",
+      "location": {
+        "city": "Compiègne",
+        "department": "Oise",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 65,
+      "rapidDrop": true,
+      "peakStart": "2026-12-10",
+      "peakEnd": "2026-12-12",
+      "recentStart": "2026-12-14",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 25,
+      "recentImpressions": 8,
+      "score": 51,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "château de Compiègne en famille",
+        "musée de la Voiture Compiègne horaires",
+        "château de Compiègne avec des enfants"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/",
+      "title": "ÉduConnect parents: activer son compte et retrouver ses enfants",
+      "category": "parentalite",
+      "publishedAt": "2026-09-12T20:02:41+02:00",
+      "ageDays": 97,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-10",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 170,
+      "recentImpressions": 32,
+      "score": 138,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "EduConnect parents",
+        "Scolarité Services"
+      ]
+    },
+    {
+      "url": "/articles/evenements/carnaval-de-guyane-2027-en-famille-preparer-ses-premieres-sorties/",
+      "title": "Carnaval de Guyane 2027 en famille: préparer ses premières sorties",
+      "category": "evenements",
+      "publishedAt": "2026-11-11T19:58:56+01:00",
+      "location": {
+        "city": "",
+        "department": "",
+        "region": "Guyane"
+      },
+      "ageDays": 37,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-10",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 322,
+      "recentImpressions": 189,
+      "score": 133,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "carnaval de Guyane 2027",
+        "carnaval en famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel/",
+      "title": "Saint-Nicolas 2026 à Épinal: cortège du 5 décembre et marché de Noël en famille",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T21:31:28.086Z",
+      "location": {
+        "city": "Épinal",
+        "department": "Vosges",
+        "region": "Grand Est"
+      },
+      "ageDays": 47,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-10",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 125,
+      "recentImpressions": 8,
+      "score": 117,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Saint-Nicolas Épinal 2026",
+        "cortège Saint-Nicolas Épinal 5 décembre",
+        "marché de Noël Épinal 2026"
+      ]
+    },
+    {
+      "url": "/articles/evenements/monstrozoo-2026-2027-a-beauval-enquete-libre-ou-visite-guidee-en-famille/",
+      "title": "MonstroZoo 2026-2027 à Beauval: parcours inclus, visite guidée et tarifs",
+      "category": "evenements",
+      "publishedAt": "2026-10-22T15:49:20.710Z",
+      "location": {
+        "city": "Saint-Aignan",
+        "department": "Loir-et-Cher",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 57,
+      "rapidDrop": false,
+      "peakStart": "2026-11-26",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-10",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 107,
+      "recentImpressions": 49,
+      "score": 93,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "MonstroZoo Beauval 2026 2027",
+        "MonstroZoo visite guidée enfants",
+        "MonstroZoo carnet enquête gratuit",
+        "MonstroZoo tarifs durée réservation"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/fort-de-france-trois-ilets-en-famille-quelle-navette-prendre-sans-voiture/",
+      "title": "Fort-de-France - Trois-Îlets en famille: quelle navette prendre sans voiture ?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-09T10:14:17+01:00",
+      "location": {
+        "city": "",
+        "department": "Martinique",
+        "region": "Martinique"
+      },
+      "ageDays": 39,
+      "rapidDrop": false,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-10",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 275,
+      "recentImpressions": 187,
+      "score": 88,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "navette Fort-de-France Trois-Îlets famille",
+        "Blue Lines Pointe du Bout Anse-à-l'Âne",
+        "Trois-Îlets sans voiture"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/",
+      "title": "Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T08:29:37.657Z",
+      "location": {
+        "city": "Montpellier",
+        "department": "Hérault",
+        "region": "Occitanie"
+      },
+      "ageDays": 50,
+      "rapidDrop": false,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-10",
+      "recentEnd": "2026-12-16",
+      "peakImpressions": 93,
+      "recentImpressions": 61,
+      "score": 67,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Montpellier 2026",
+        "marché de Noël Peyrou enfants",
+        "horaires marché Noël Montpellier",
+        "marché Noël Montpellier jours fermés"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 768,
+      "recentClicks": 63,
+      "recentPosition": 4.831,
+      "retention": 3.606
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 349,
+      "recentClicks": 23,
+      "recentPosition": 2.716,
+      "retention": 0.938
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 931,
+      "recentClicks": 13,
+      "recentPosition": 8.512,
+      "retention": 1.76
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 1085,
+      "recentClicks": 11,
+      "recentPosition": 7.993,
+      "retention": 0.791
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 2504,
+      "recentClicks": 7,
+      "recentPosition": 7.646,
+      "retention": 1.328
+    },
+    {
+      "url": "/articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/",
+      "title": "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates",
+      "category": "vie-pratique",
+      "recentImpressions": 261,
+      "recentClicks": 6,
+      "recentPosition": 5.996,
+      "retention": 0.897
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/",
+      "title": "Noël 2026 à Chantilly: Le Noël oublié, billets et séances en famille",
+      "category": "evenements",
+      "recentImpressions": 184,
+      "recentClicks": 6,
+      "recentPosition": 6.978,
+      "retention": 1.859
+    },
+    {
+      "url": "/articles/maison/recycleries-autour-de-chartres-ou-donner-et-acheter-d-occasion/",
+      "title": "Recycleries autour de Chartres: où donner et acheter d'occasion ?",
+      "category": "maison",
+      "recentImpressions": 171,
+      "recentClicks": 6,
+      "recentPosition": 7.304,
+      "retention": 0.777
+    },
+    {
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
+      "category": "evenements",
+      "recentImpressions": 125,
+      "recentClicks": 6,
+      "recentPosition": 6.136,
+      "retention": 5.435
+    },
+    {
+      "url": "/articles/cuisine/ateliers-patisserie-en-essonne-ou-cuisiner-avec-ses-enfants/",
+      "title": "Ateliers pâtisserie en Essonne: où cuisiner avec ses enfants?",
+      "category": "cuisine",
+      "recentImpressions": 122,
+      "recentClicks": 6,
+      "recentPosition": 6.82,
+      "retention": 1.419
+    }
+  ],
+  "excluded": {
+    "expired": 234,
+    "cooling": 66
+  },
+  "warnings": [
+    "Données Windsor.ai en cache lors du relevé (âge maximal: 174 s).",
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const lastRefresh = history
+      .filter((item) => item.url === page && item.mode === "refresh")
+      .map((item) => item.publishedAt)
+      .sort()
+      .at(-1);
+    const cooling = Boolean(
+      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+    );
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || cooling
+        ? 0
+        : Math.max(rapidScore, weeklyDecline, clickPotentialScore) +
+          (reviewDue ? 35 : 0);
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
