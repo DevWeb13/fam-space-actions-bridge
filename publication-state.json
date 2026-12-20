@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261220-2215-la-prime-air-bois-de-la-communaute-de-communes-de-l-est-lyonnais-ccel-",
+  "lastProcessedCommit": "9cc3cf3028fb3296520f612140691de7dec0a79e"
 }
