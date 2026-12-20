@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "MonstroZoo 2026-2027 à Beauval: parcours inclus, visite guidée et tarifs"
-subtitle: Du 17 octobre 2026 au 8 mars 2027, les informations utiles pour une visite avec les enfants
-summary: À Beauval, MonstroZoo propose une enquête libre comprise dans l'entrée du zoo et une visite guidée de 1 h 30 en supplément, dès 6 ans. Dates, tarifs et réservation.
+subtitle: Enquête incluse, visite guidée dès 6 ans et soirées de Noël 2026 à composer selon l'âge des enfants
+summary: À Beauval, MonstroZoo se vit en enquête libre comprise dans l'entrée ou en visite guidée de 1 h 30 en supplément. Pendant les fêtes, les dates, horaires et tarifs des Nocturnes et du dîner au Yasuni permettent de composer la soirée en famille.
 category: evenements
 location:
   city: Saint-Aignan
@@ -85,16 +88,24 @@ image:
 sources:
   - title: ZooParc de Beauval - Découvrez MonstroZoo 2026-2027
     url: https://www.zoobeauval.com/spectacles-et-activites/decouvrir-monstrozoo
+    accessedAt: 2026-12-20
   - title: ZooParc de Beauval - Visite guidée MonstroZoo et conditions de réservation
     url: https://reservations.zoobeauval.com/visite-guidee-monstrozoo
+    accessedAt: 2026-12-20
   - title: ZooParc de Beauval - Prix des activités et visites guidées
     url: https://www.zoobeauval.com/billetterie/activites
+    accessedAt: 2026-12-20
+  - title: ZooParc de Beauval - Noël 2026, Nocturnes et dîner au Yasuni
+    url: https://www.zoobeauval.com/noel-a-beauval
+    accessedAt: 2026-12-20
   - title: ZooParc de Beauval - Horaires et accès hivernal
     url: https://www.zoobeauval.com/preparez-votre-visite/horaires
-  - title: ZooParc de Beauval - Noël 2026 et séances MonstroZoo
-    url: https://www.zoobeauval.com/noel-a-beauval
+    accessedAt: 2026-12-20
+  - title: ZooParc de Beauval - Les Pagodes de Beauval, chambres familiales
+    url: https://www.zoobeauval.com/dormir-a-beauval/hotel-les-pagodes-de-beauval
+    accessedAt: 2026-12-20
 eventEndsAt: 2027-03-08
-reviewAt: 2026-12-18
+reviewAt: 2027-01-03
 topic:
   key: evenements|saint-aignan|monstrozoo-2026-2027-a-beauval-enquete-libre-ou-visite-guidee-en-famille|2026
   keywords:
@@ -113,7 +124,7 @@ affiliate:
   destination: Saint-Aignan
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/monstrozoo-2026-2027-a-beauval-enquete-libre-ou-visite-guidee-en-famille/index.md
   targetSha: 60aa972f53bf5e87a060de76bfad65e44f9eb323
@@ -141,41 +152,76 @@ radar:
       - MonstroZoo tarifs durée réservation
 ---
 
-## Mission retenue
-Refresh de l'article « MonstroZoo 2026-2027 à Beauval : parcours inclus, visite guidée et tarifs », publié le 22 octobre 2026 et mis à jour le 15 novembre 2026. L'article explique bien l'enquête libre incluse, la visite guidée payante et l'entrée Nord en hiver, mais sa section Noël reste au niveau de l'annonce : elle ne donne ni les modalités concrètes des Nocturnes, ni le programme familial des vacances désormais commencé.
+Du **17 octobre 2026 au 8 mars 2027**, six créatures fantastiques, **Bloop, Pyrak, Vrix, Grundo, Böm et Octavia**, s'installent dans différents territoires du **ZooParc de Beauval**, à Saint-Aignan. Sculptures géantes, indices, effets sonores et jeux interactifs accompagnent la découverte des animaux.
 
-## Pourquoi cette mission
-Le signal Search Console est une baisse d'impressions non diagnostiquée (107 impressions sur la semaine pic contre 36 sur la semaine récente consolidée au 18 décembre), qui ne justifie rien à elle seule. La justification est indépendante : la date de révision de l'article (18 décembre 2026) est passée, les séances guidées de Noël ont commencé le 19 décembre, et Beauval publie maintenant le détail des soirées de fêtes, absent de l'article. Les candidats en chute rapide placés devant ont été écartés : Saint-Malo, La Barben, le planétarium de Saint-Étienne, Crozant et le carnaval de Guyane ont déjà été rafraîchis aujourd'hui, Noël à Loches et les dinosaures de Marseille l'ont été hier, et le musée automobile de Reims n'offre qu'une amélioration marginale.
+Deux façons d'en profiter : **une enquête libre comprise dans le billet d'entrée au zoo** et **une visite guidée de 1 h 30 payante, dès 6 ans**. Pendant les vacances de Noël, une troisième question se pose pour les familles : faut-il enchaîner la visite guidée du soir avec les Nocturnes et le dîner de fêtes, ou garder une soirée plus simple dans les illuminations ?
 
-## Décision du lecteur
-Choisir, pour une date précise des vacances de Noël, comment composer la soirée : visite guidée MonstroZoo seule, illuminations en visite libre, ou enchaînement avec le dîner des Nocturnes, en sachant jusqu'à quelle heure on peut entrer, dîner et rester dans le Dôme, et ce que chaque option coûte à la famille.
+## Le parcours libre et son carnet d'enquête
 
-## Faits à traiter
-À ajouter, d'après la page officielle « Noël à Beauval » consultée le 20 décembre 2026 :
-- Nocturnes les 19-23 décembre, 26-30 décembre 2026 et le 2 janvier 2027 : dernier accès au ZooParc à 19 h 30, Dôme Équatorial ouvert jusqu'à 21 h 45, télécabine Le Nuage et boutique du Dôme jusqu'à 20 h, restaurant Le Yasuni et bar jusqu'à 22 h.
-- Dîner-buffet de fêtes au Yasuni : trois services (19 h, 19 h 45, 20 h 30), 35 € adulte et 24 € enfant de 3 à 10 ans ; entrée possible sans billet d'entrée au ZooParc à partir de 17 h sur présentation de la réservation. Articuler ce point avec la visite guidée qui se termine à 19 h : le service de 19 h est incompatible, viser 19 h 45 ou 20 h 30.
-- Programme des vacances : mascotte panda tous les jours du 19 décembre au 3 janvier (Allée Historique en fin de matinée, Entrée Nord en fin de journée), goûter de Noël au Cahuita de 14 h à 17 h 30 tous les jours des vacances, jeu de piste des lutins et atelier carte de vœux de la Maison Beauval Nature, télécabine ouverte jusqu'à 20 h pendant les vacances.
-- Le parc est ouvert tous les jours de l'année, y compris les 24 et 25 décembre, avec des horaires et animations pouvant être adaptés ces jours-là.
+<!-- article-image-body:01 -->
 
-À préserver et revérifier :
-- Enquête libre et carnet gratuits, inclus dans l'entrée ; visite guidée de 1 h 30 dès 6 ans, 12 € pour les 6-10 ans et 14 € dès 11 ans, tarifs confirmés le 20 décembre 2026 sur la page activités officielle ; réservation obligatoire, activité non remboursable, rendez-vous 17 h 30.
-- Séances guidées de Noël de 17 h 30 à 19 h aux dates ci-dessus, confirmées sur la page officielle.
-- Illuminations du 14 novembre 2026 au 4 janvier 2027 dès 16 h jusqu'à la fermeture, incluses dans le billet ; distinguer clairement illuminations incluses, visite guidée payante et dîner payant.
-- Entrée Sud fermée du 16 novembre 2026 au 5 février 2027, accès par l'entrée Nord ; parkings gratuits, services bébé.
-- Ne pas transformer les dates annoncées en garantie de places : la réservation reste nécessaire pour la visite guidée et les Nocturnes.
+![Lion d'Afrique photographié au ZooParc de Beauval en 2019, secteur animalier sans installation MonstroZoo.](/images/articles/2026/10/monstrozoo-2026-2027-a-beauval-enquete-libre-ou-visite-guidee-en-famille-body-01.webp)
 
-## Sources de départ
-- ZooParc de Beauval, Noël à Beauval : https://www.zoobeauval.com/noel-a-beauval
-- ZooParc de Beauval, Découvrez MonstroZoo : https://www.zoobeauval.com/spectacles-et-activites/decouvrir-monstrozoo
-- ZooParc de Beauval, activités et prix des visites guidées : https://www.zoobeauval.com/billetterie/activites
-- ZooParc de Beauval, horaires et accès hivernal : https://www.zoobeauval.com/preparez-votre-visite/horaires
+*Photo: [Gzen92](https://commons.wikimedia.org/wiki/File:Lion_d%27Afrique_(Panthera_leo).jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Affiliation
-Conserver les deux liens existants : le billet d'entrée Tiqets pour l'enquête libre (préciser qu'il ne comprend ni la visite guidée ni le dîner des Nocturnes, et son caractère non remboursable et non reprogrammable) et Les Pagodes de Beauval sur Booking.com pour le séjour, avec les couchages familiaux revérifiés ci-dessus et une formulation conditionnelle sur prix et disponibilités. Ne pas ajouter de lien officiel de réservation concurrent dans le corps ; la page Noël officielle sert de source éditoriale, pas de billetterie.
+<!-- /article-image-body:01 -->
 
-## Continuations internes
-- Le guide « ZooParc de Beauval en famille : billets, hôtel et budget » garde le choix une ou deux journées et le budget global ; ne pas le redévelopper ici.
-- L'article « Beauval en hiver en famille » garde le parcours hivernal général ; ici, rester centré sur MonstroZoo et la soirée de fêtes.
+Le **carnet d'enquête MonstroZoo est gratuit** et se récupère à l'arrivée. Les familles suivent les indices pour retrouver les six monstres et leurs proches dans plusieurs secteurs, notamment vers le **Dôme Équatorial**, la **Terre des Lions** et l'espace des **singes dorés**.
+
+Le parcours est **inclus dans l'entrée ordinaire du ZooParc** : aucun supplément MonstroZoo n'est nécessaire pour avancer à son rythme, et aucun âge minimum spécifique n'est annoncé pour l'enquête libre. **L'entrée au zoo reste payante** selon les conditions habituelles.
+
+Pour préparer l'accès, [Tiqets propose un billet d'entrée au ZooParc de Beauval](https://www.tiqets.com/fr/activites-attractions-saint-aignan-c178194/billets-pour-zooparc-de-beauval-billet-d-entree-p974727/). Ce billet permet de parcourir l'enquête libre, **mais ne comprend ni la visite guidée ni le dîner des Nocturnes**. Vérifiez le tarif final, les âges et les conditions avant de payer : la fiche annonce un billet non remboursable et non reprogrammable.
+
+## La visite guidée « Sur la piste des monstres »
+
+Un instructeur accompagne les enquêteurs pendant **1 h 30**, en groupe de **15 participants maximum**. L'activité est proposée dès **6 ans** ; la billetterie la déconseille aux moins de 6 ans, sans formuler une interdiction générale. **Tout mineur doit être accompagné d'un adulte.** La visite se déroule en français.
+
+Le supplément affiché est de **12 € pour les enfants de 6 à 10 ans** et de **14 € dès 11 ans, adultes compris**, soit **26 € pour un adulte et un enfant de 6 à 10 ans**, ou **52 € pour deux adultes et deux enfants de cet âge**. Il faut ajouter les billets d'entrée au zoo, sauf si un ZooPass valide couvre déjà l'accès ; celui-ci n'inclut pas automatiquement la visite guidée.
+
+**La réservation est obligatoire**, y compris le jour même, sous réserve de places restantes. L'activité est annoncée **non remboursable**. Le rendez-vous est fixé à **17 h 30 au Campement d'Alva, kiosque Grand Koudou, près du Dôme Équatorial**. Beauval annonce habituellement des séances tous les jours pendant les vacances scolaires et les samedis hors vacances : choisissez une date sur la billetterie pour connaître les créneaux réellement proposés.
+
+## Noël 2026 : composer la soirée en famille
+
+Pour les fêtes, [Beauval annonce des visites guidées MonstroZoo](https://www.zoobeauval.com/noel-a-beauval) **de 17 h 30 à 19 h**, du **19 au 23 décembre 2026**, du **26 au 30 décembre 2026** et le **2 janvier 2027**. Ces dates constituent le programme annoncé, pas une garantie de places : réservez le créneau souhaité.
+
+Les illuminations de Noël sont annoncées **du 14 novembre 2026 au 4 janvier 2027**, **dès 16 h jusqu'à la fermeture du ZooParc**, et elles sont **incluses dans le billet d'entrée**, comme les animations de Noël du parc. La visite guidée MonstroZoo et le dîner de fêtes sont en revanche des suppléments, avec leurs propres réservations.
+
+### Les Nocturnes et le dîner au Yasuni
+
+Les mêmes dates que les visites guidées de Noël, les **Nocturnes de Beauval** prolongent la soirée autour du Dôme Équatorial :
+
+- **dernier accès au ZooParc à 19 h 30** ;
+- **Dôme Équatorial ouvert jusqu'à 21 h 45**, à découvrir de nuit avant ou après le repas ;
+- **télécabine Le Nuage et boutique du Dôme jusqu'à 20 h** ;
+- **restaurant Le Yasuni et bar El Tuparro jusqu'à 22 h**.
+
+Le dîner-buffet de fêtes au Yasuni est proposé en **trois services, à 19 h, 19 h 45 et 20 h 30**, au tarif de **35 € par adulte et 24 € par enfant de 3 à 10 ans**. Point utile pour les familles qui ne visitent pas le zoo dans la journée : l'entrée est possible **sans billet d'entrée au ZooParc à partir de 17 h**, sur présentation de la réservation du dîner.
+
+L'articulation avec la visite guidée demande un peu d'attention : elle se termine à 19 h, donc **le service de 19 h est incompatible** avec l'enchaînement des deux. Pour cumuler visite guidée et dîner, visez le service de **19 h 45**, qui laisse le temps de rejoindre le Yasuni, ou celui de **20 h 30** si les enfants tiennent bien en soirée et que vous voulez d'abord profiter du Dôme de nuit.
+
+Côté budget, pour deux adultes et deux enfants de 6 à 10 ans, comptez **118 € pour le dîner** et **52 € pour la visite guidée**, soit **170 € de suppléments**, hors billets d'entrée au parc. C'est ce qui rend l'arbitrage réel : la soirée illuminations seule ne coûte rien de plus que l'entrée, la visite guidée ajoute l'enquête encadrée, et l'enchaînement complet transforme la sortie en vraie soirée de fêtes, tardive pour les plus jeunes.
+
+### Le programme des vacances dans la journée
+
+Pendant les vacances scolaires, du **19 décembre 2026 au 3 janvier 2027**, la **mascotte panda** donne rendez-vous tous les jours, du côté de l'Allée Historique en fin de matinée puis près de l'Entrée Nord en fin de journée. Le **goûter de Noël au Cahuita** est proposé tous les jours des vacances de **14 h à 17 h 30**. La Maison Beauval Nature ajoute un **jeu de piste sur les traces des lutins** et un **atelier carte de vœux** à partager en famille. La télécabine Le Nuage reste ouverte **jusqu'à 20 h pendant les vacances**.
+
+Le parc est **ouvert tous les jours de l'année, y compris les 24 et 25 décembre**, avec des horaires et des animations pouvant être adaptés ces jours-là : consultez les [horaires du jour](https://www.zoobeauval.com/preparez-votre-visite/horaires) avant de partir.
+
+MonstroZoo comporte des **sculptures imposantes, sons, éclairages et projections**. Pour un enfant sensible aux bruits soudains ou aux décors impressionnants, l'enquête libre permet de s'éloigner ou de faire une pause sans suivre un groupe, là où la visite guidée du soir demande de tenir jusqu'à 19 h, et plus tard encore si vous enchaînez avec le dîner.
+
+## Attention à l'entrée du zoo en hiver
+
+**Du 16 novembre 2026 au 5 février 2027 inclus**, Beauval annonce la **fermeture de l'entrée Sud, sauf exceptions**. Les visiteurs doivent passer par **l'entrée Nord, près du Dôme Équatorial**. Le parc recommande fortement la voiture aux familles qui séjournent dans ses hôtels pendant cette période. Vérifiez les consignes d'accès avant de partir, notamment si vous avez prévu un itinéraire vers l'entrée Sud.
+
+Les parkings du ZooParc sont gratuits. Pour les familles avec de jeunes enfants, Beauval regroupe les informations sur les **change-bébés** et la **location de poussettes** à l'entrée du parc, pour les enfants jusqu'à 15 kg, à 9 € la journée avec une caution demandée.
+
+Pour le parcours hivernal général, animaux et serres compris, notre article [Beauval en hiver en famille](/articles/activites/beauval-en-hiver-en-famille-animaux-serres-et-parcours-adaptes-aux-enfants/) complète celui-ci.
+
+## Billets du parc et séjour à Saint-Aignan
+
+Pour choisir **une ou deux journées au ZooParc**, estimer le budget des billets et organiser les repas ou les déplacements avec des enfants, consultez notre guide [ZooParc de Beauval en famille : billets, hôtel et budget](/articles/voyages/zooparc-de-beauval-en-famille-en-2026-un-ou-deux-jours-quel-hotel-et-quel-budget-prevoir/).
+
+Si la soirée se prolonge en week-end, [Les Pagodes de Beauval à Saint-Aignan sur Booking.com](https://www.booking.com/hotel/fr/les-pagodes-de-beauval-st-aignan.fr.html) proposent des **chambres de 1 à 5 personnes** près du zoo, avec, pour les chambres familiales, une antichambre à lits superposés dont le lit du haut est réservé aux enfants de plus de 6 ans, et un lit bébé possible sur demande selon disponibilité. Vérifiez les couchages, le prix total, les disponibilités et l'annulation avant de réserver, ainsi que le trajet vers **l'entrée Nord** pendant la fermeture hivernale de l'entrée Sud, la voiture étant fortement conseillée par Beauval pour ses clients d'hôtels sur cette période.
 
 ## Article source exact à préserver et améliorer
 
