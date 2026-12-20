@@ -834,25 +834,64 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 ### Publication en cours
 
 - Branche: automation/publication-20261220-1014-le-zoo-des-sables-d-olonne-vendee-en-famille-titre-de-travail-zoo-des-
-- HEAD: publication: phase 1 le-zoo-des-sables-d-olonne-vendee-en-famille-titre-de-travail-zoo-des-
+- HEAD: publication: phase 2 20261220-1014-le-zoo-des-sables-d-olonne-vendee-en-famille-titre-de-travail-zoo-des-
 
-## Sujet retenu
-Le Zoo des Sables d'Olonne (Vendée) en famille. Titre de travail : « Zoo des Sables en famille : la visite d'hiver et de printemps, animaux, horaires et budget ». Angle principal : un écozoo à taille familiale à deux pas des plages, qui rouvre spécialement pendant les vacances de Noël puis pour la saison 2027 — comment organiser la visite selon la période (après-midi d'hiver courte ou journée de printemps/été), ce qu'on y voit vraiment et combien ça coûte pour une famille. Le zoo présente environ 500 animaux exotiques (lions, girafes, panthères de l'Amour, singes, pandas roux, fourmiliers géants) dans un écrin verdoyant, route du Tour de France aux Sables-d'Olonne ; visite d'environ 1 h 30 à 2 h. Faits vérifiés le 20 décembre 2026 sur le site officiel : réouverture annoncée pour les vacances de Noël du 19 décembre 2026 au 3 janvier 2027, de 13 h à 17 h, fermé les 25 décembre et 1er janvier, billetterie fermée 1 h 30 avant la fermeture (donc 15 h 30) ; un message officiel signalait un report de l'ouverture de Noël au dimanche en raison d'une tempête, point à revérifier à la rédaction avant d'affirmer les dates exactes d'ouverture. Saison 2027 annoncée par l'office de tourisme : tous les jours du 6 février au 14 novembre 2027, février-mars 13 h 30-18 h, avril-juin et septembre 9 h-18 h 30, juillet-août 9 h-19 h, octobre-novembre 13 h 30-18 h 30 (17 h 30 en heure d'hiver) — à recouper avec la page horaires officielle 2027. Tarifs 2026 officiels : 20 € adulte et enfant de 11 ans et +, 16 € enfant de 3 à 10 ans ; gratuité des moins de 3 ans signalée par des sources secondaires, à confirmer sur la billetterie officielle ; tarifs 2027 à vérifier, ne pas extrapoler.
+---
+category: "sorties"
+title: "Zoo des Sables en famille: la visite d'hiver et de printemps, animaux, horaires et budget"
+subtitle: "Un écozoo à taille familiale près des plages des Sables-d'Olonne, à organiser selon la saison"
+summary: "Lions, girafes et pandas roux près de l'océan: horaires de Noël et de la saison 2027, durée de visite et budget famille au Zoo des Sables."
+keywords:
+  - "Zoo des Sables"
+  - "zoo Les Sables-d'Olonne en famille"
+  - "sortie famille Vendée"
+location:
+  city: "Les Sables-d'Olonne"
+  department: "Vendée"
+  region: "Pays de la Loire"
+sources:
+  - title: "Site officiel du Zoo des Sables"
+    url: "https://www.zoodessables.fr"
+  - title: "Dossier commercial officiel 2026 du Zoo des Sables"
+    url: "https://www.zoodessables.fr/wp-content/uploads/2025/11/ZDS_2026_Dossier_CSE_ASSIMILES.pdf"
+  - title: "Destination Vendée Grand Littoral, fiche Zoo des Sables"
+    url: "https://www.destination-vendeegrandlittoral.com/sit/activites/sites-touristiques/zoo-des-sables/"
+---
 
-## Besoin du lecteur
-Savoir si le zoo vaut la sortie en hiver et au printemps avec des enfants, ce qu'on y voit (espèces phares, volière océanienne en immersion, rendez-vous avec les animateurs pendant les vacances scolaires), combien de temps prévoir, quand arriver selon la saison (fenêtre d'après-midi réduite en hiver, dernière entrée 1 h 30 avant fermeture), le budget réel pour une famille selon l'âge des enfants, et les services pratiques : parking ombragé gratuit à proximité, aire de pique-nique, restauration rapide en terrasse, boutique. Le lecteur doit aussi comprendre la fermeture hivernale entre mi-novembre et les vacances de Noël, puis entre début janvier et début février, pour ne pas se présenter devant un parc fermé.
+À deux pas des plages des Sables-d'Olonne, le [Zoo des Sables](https://www.zoodessables.fr) réunit environ 500 animaux exotiques dans un écrin verdoyant, route du Tour de France. C'est un zoo à taille familiale: on y croise lions, girafes, panthères de l'Amour, singes, pandas roux et fourmiliers géants, sans y passer la journée entière. La [fiche de Destination Vendée Grand Littoral](https://www.destination-vendeegrandlittoral.com/sit/activites/sites-touristiques/zoo-des-sables/) annonce une visite d'environ 1 h 30; comptez plutôt 2 heures avec des enfants qui s'attardent, surtout si vous tombez sur un rendez-vous avec les animateurs, proposés chaque jour pendant les vacances scolaires et la période estivale.
 
-## Valeur éditoriale
-Aucun article récent ne traite du Zoo des Sables (l'Aquarium de Vendée, le Puy du Fou et O'Fun Park sont déjà couverts, sujets distincts). L'article apporte un calendrier de visite saison par saison, honnête sur la courte fenêtre hivernale, un budget familial chiffré par tranche d'âge, et la distinction entre ce qui se visite en 1 h 30 et ce qui justifie de rester plus longtemps (animations, nourrissage des loriquets dans la volière océanienne). Il peut aussi situer le zoo dans une journée ou un week-end aux Sables-d'Olonne sans refaire un guide de la ville. Ne pas recopier la page officielle : trier les espèces et moments qui comptent pour des enfants, et signaler les points à revérifier (dates de Noël exactes après le report météo, tarifs 2027, gratuité des moins de 3 ans).
+## Ce qui vaut le détour avec des enfants
 
-## Affiliation
-Aucune billetterie partenaire du zoo n'a été trouvée après recherche chez getyourguide.com, tiqets.com et klook.com le 20 décembre 2026 : ne pas inventer de lien billet, renvoyer à la billetterie officielle du zoo pour les entrées. Hébergement vérifié pour les familles qui transforment la sortie en week-end aux Sables-d'Olonne : expedia.fr, Hôtel & Spa Les Roches Noires, 12 Promenade Clemenceau, 85100 Les Sables-d'Olonne, chambre familiale 33 m² pour 4 personnes (1 grand lit et 1 lit superposé) et chambres communicantes pour 4 personnes, service de garde d'enfants signalé — https://www.Expedia.fr/Les-Sables-DOlonne-Hotel-Les-Roches-Noires.h18807.Description-Hotel — tarifs et disponibilités à présenter de façon conditionnelle, à vérifier à la réservation. Une location de vacances familiale aux Sables-d'Olonne via vrbo.com existe aussi (appartement 4 personnes, 2 chambres, parking privé, à 1,5 km de la grande plage) : https://www.vrbo.com/el-gr/%CE%B5%CE%BD%CE%BF%CE%B9%CE%BA%CE%B9%CE%AC%CF%83%CE%B5%CE%B9%CF%82-%CE%B5%CF%BE%CE%BF%CF%87%CE%B9%CE%BA%CF%8E%CE%BD-%CE%BA%CE%B1%CF%84%CE%BF%CE%B9%CE%BA%CE%B9%CF%8E%CE%BD/p2667942a — n'en retenir qu'une des deux offres dans l'article, la plus cohérente avec l'angle week-end en famille.
+L'attrait du parc tient autant à ses espèces phares qu'à son ambiance d'oasis en bord de mer, loin des très grands zoos où l'on marche des kilomètres. Les enfants retiennent en général les lions et les girafes, les pandas roux et les singes, mais le moment le plus différent reste la grande volière d'Océanie: on y entre en immersion au milieu d'oiseaux d'Asie du Sud-Est et d'Australie, et l'on peut nourrir soi-même les loriquets multicolores avec des bols de nectar vendus à l'accueil. C'est le genre d'expérience qui justifie de ralentir plutôt que d'enchaîner les enclos au pas de course.
 
-## Sources de départ
-- Site officiel du Zoo des Sables (horaires, actualités, réouverture de Noël) : https://www.zoodessables.fr
-- Actualités officielles du zoo (ouverture vacances de Noël 19 décembre-3 janvier, pause hivernale) : https://www.zoodessables.fr/en/category/events/
-- Dossier commercial officiel 2026 (calendrier, horaires, tarifs grand public 20 € / 16 €) : https://www.zoodessables.fr/wp-content/uploads/2025/11/ZDS_2026_Dossier_CSE_ASSIMILES.pdf
-- Destination Vendée Grand Littoral, fiche Zoo des Sables (saison 2027, durée, services, tarifs) : https://www.destination-vendeegrandlittoral.com/sit/activites/sites-touristiques/zoo-des-sables/
+Sur place, le parking ombragé à proximité est gratuit, une aire de pique-nique réservée aux visiteurs individuels se trouve près de l'espace des chèvres, et une restauration rapide en terrasse ombragée permet de déjeuner sans quitter le parc. La boutique d'objets du monde complète la sortie, comme le signale la [fiche de l'office de tourisme](https://www.destination-vendeegrandlittoral.com/sit/activites/sites-touristiques/zoo-des-sables/).
+
+## Noël 2026: une fenêtre courte, à ne pas manquer
+
+Le zoo ferme pour la pause hivernale après la mi-novembre, puis rouvre spécialement pendant les vacances de Noël. Cette année, le [site officiel](https://www.zoodessables.fr) annonçait une réouverture dès le samedi 19 décembre, mais un message officiel a ensuite signalé le report de l'ouverture au dimanche 20 décembre en raison du passage d'une tempête, la boutique restant seule ouverte le samedi après-midi. La visite de Noël se fait donc du 20 décembre 2026 au 3 janvier 2027 inclus, de 13 h à 17 h, avec une fermeture les 25 décembre et 1er janvier.
+
+La fenêtre est réduite: la billetterie ferme 1 h 30 avant la fermeture du parc, soit dernières entrées à 15 h 30. Pour une visite d'1 h 30 à 2 heures sans courir, visez une arrivée entre 13 h et 14 h 30. C'est une sortie d'après-midi d'hiver, agréable si le temps s'y prête, mais qui ne se décide pas à 16 h. Avant de partir, jetez un œil aux actualités du [site officiel](https://www.zoodessables.fr), les conditions météo pouvant encore décaler les choses en cette saison.
+
+## La saison 2027, du 6 février au 14 novembre
+
+Après les vacances de Noël, le parc referme quelques semaines, puis rouvre tous les jours du 6 février au 14 novembre 2027, selon la [fiche de Destination Vendée Grand Littoral](https://www.destination-vendeegrandlittoral.com/sit/activites/sites-touristiques/zoo-des-sables/). Les horaires varient fortement selon la période, et c'est là que se joue l'organisation de la journée:
+
+- Février et mars: 13 h 30 à 18 h, une visite d'après-midi, comme en hiver mais avec un peu plus de marge.
+- D'avril à juin et en septembre: 9 h à 18 h 30, le format le plus confortable pour combiner le zoo avec la plage ou le port dans la même journée.
+- Juillet et août: 9 h à 19 h, avec les rendez-vous quotidiens des animateurs.
+- Octobre et novembre: 13 h 30 à 18 h 30, puis 17 h 30 au passage à l'heure d'hiver.
+
+Dans tous les cas, la billetterie ferme 1 h 30 avant la fermeture du parc: en février-mars, par exemple, n'arrivez pas après 16 h 30. Au printemps, en revanche, une arrivée en matinée laisse le temps de profiter des animations et de pique-niquer sur place avant de filer vers la grande plage.
+
+## Le budget pour une famille
+
+Les tarifs grand public 2026 publiés dans le [dossier officiel du zoo](https://www.zoodessables.fr/wp-content/uploads/2025/11/ZDS_2026_Dossier_CSE_ASSIMILES.pdf) sont de 20 € pour un adulte ou un enfant de 11 ans et plus, et de 16 € pour un enfant de 3 à 10 ans. À ces tarifs, une famille de deux adultes et deux enfants de 3 à 10 ans paie 72 € l'entrée; avec un seul enfant dans cette tranche d'âge, comptez 56 €. La gratuité des moins de 3 ans est signalée par des sources secondaires mais ne figure pas explicitement dans la grille officielle 2026, qui fait commencer le billet enfant à 3 ans: vérifiez ce point sur la billetterie du zoo avant votre visite si vous venez avec un tout-petit.
+
+Les tarifs individuels 2027 n'étaient pas encore publiés au moment de l'écriture de cet article: ne partez pas du principe que les prix 2026 seront reconduits, et contrôlez la grille en vigueur sur le [site officiel](https://www.zoodessables.fr) avant de réserver vos entrées. Aucune billetterie partenaire n'ayant été repérée pour ce zoo, c'est de toute façon vers sa billetterie officielle qu'il faut se tourner.
+
+## Bien placer la visite dans un week-end aux Sables
+
+Avec 1 h 30 à 2 heures de visite, le Zoo des Sables s'insère facilement dans une journée aux Sables-d'Olonne: matinée au zoo au printemps ou en été, puis plage et port l'après-midi; ou l'inverse en hiver, quand l'ouverture de 13 h laisse la matinée libre pour une balade sur le remblai. C'est aussi une bonne carte à jouer un jour de ciel incertain pendant les vacances, à condition de respecter la dernière entrée. Les familles qui viennent de plus loin peuvent en faire l'un des temps forts d'un week-end vendéen, sans que la visite épuise les enfants comme le ferait un très grand parc animalier.
 
 
 ### Destination en cours
