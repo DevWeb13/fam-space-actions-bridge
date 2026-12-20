@@ -1,7 +1,5 @@
 ---
 action: advance
----
----
 radarReview:
   summary: "Anti-régression source/candidat, relecture complète, revérification des faits décisifs ajoutés en phase 2 (Rouge Courroux, °Up, GorfouTORNADE, séance de 9 h 45 des Mamans de la Lune, tarif unique 6 €, hébergement Brit Hotel) et correction de la durée de GorfouTORNADE: 45 minutes annoncées par le Grand Pré, avec maintien de la prudence sur le créneau public. Lien Expedia existant conservé, aucun lien officiel de réservation d'hébergement dans le corps, lien interne pâtisserie conservé, eventEndsAt 2027-02-26 cohérent."
   sources:
