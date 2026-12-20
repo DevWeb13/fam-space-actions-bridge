@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Planétarium de Saint-Étienne en famille: quelles séances choisir selon l'âge des enfants?"
 subtitle: Des premiers voyages en fusée aux mystères des trous noirs
-summary: Choisissez une séance du planétarium de Saint-Étienne adaptée à vos enfants, dès 5 ans, et préparez votre sortie avec les tarifs et conseils de réservation.
+summary: Choisissez une séance du planétarium de Saint-Étienne adaptée à vos enfants, dès 5 ans, avec le programme des vacances de Noël 2026, les tarifs et les conseils de réservation.
 slug: planetarium-de-saint-etienne-en-famille-quelles-seances-choisir-selon-l-age-des-enfants
 status: published
 publishedAt: 2026-12-06T16:56:42+01:00
 updatedAt: null
 category: activites
-readingTime: 4
+readingTime: 5
 location:
   city: Saint-Étienne
   department: Loire
@@ -95,21 +98,24 @@ image:
   src: /images/articles/2026/12/planetarium-de-saint-etienne-en-famille-quelles-seances-choisir-selon-l-age-des-enfants.webp
   alt: Vue extérieure du planétarium de Saint-Étienne en 2019
 sources:
+  - title: "Planétarium de Saint-Étienne: programme de Noël"
+    url: https://planetarium.saint-etienne.fr/seances/seances-publiques/programme-noel/
+    accessedAt: 2026-12-20
   - title: "Planétarium de Saint-Étienne: séances publiques"
     url: https://planetarium.saint-etienne.fr/seances/seances-publiques/
+    accessedAt: 2026-12-20
   - title: "Planétarium de Saint-Étienne: tarifs"
     url: https://planetarium.saint-etienne.fr/seances/seances-publiques/tarifs/
+    accessedAt: 2026-12-20
   - title: "Planétarium de Saint-Étienne: accès et horaires"
     url: https://planetarium.saint-etienne.fr/chns/
-  - title: "Planétarium de Saint-Étienne: nouveautés 2026"
-    url: https://planetarium.saint-etienne.fr/2026-nf/
 affiliate:
   enabled: true
   type: travel
   destination: Saint-Étienne
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/activites/(2026)/(12)/planetarium-de-saint-etienne-en-famille-quelles-seances-choisir-selon-l-age-des-enfants/index.md
   targetSha: dd47bbe8cc7c4a8387967b3a6f95144b15cf6231
@@ -136,36 +142,89 @@ radar:
       - planetarium saint etienne
       - tarif planetarium
       - planétarium saint etienne programme
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
-Refresh de l'article « Planétarium de Saint-Étienne en famille : quelles séances choisir selon l'âge des enfants ? », publié le 6 décembre 2026. L'article explique bien le choix par âge, les tarifs et l'accès, mais il ne donne pas le programme concret des vacances de Noël, déjà commencées, et il ignore plusieurs films effectivement programmés pendant ces vacances.
+<!-- article-image-credit -->
+*Photo: [AlSepPhoenix](https://commons.wikimedia.org/wiki/File:Planetarium_Saint-Etienne.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le snapshot du jour signale une chute rapide de visibilité (25 impressions du 13 au 15 décembre, puis 7 du 16 au 18 ; cause non établie, aucune requête comparable). Ce signal seul ne justifie rien, mais l'examen de l'article montre une lacune indépendante et datée : les familles qui cherchent le programme de Noël tombent sur un renvoi vague au calendrier, alors que le programme officiel jour par jour est publié. Les candidats examinés avant lui n'offraient pas d'amélioration aussi nette : Saint-Malo, La Barben, Moufl'et Compagnie et Loches ont été rafraîchis les 19 et 20 décembre, l'article Dinosaures de Marseille a été mis à jour le 19 décembre au soir avec les animations de Noël, et les tarifs du musée automobile de Reims sont inchangés sur la page officielle.
+Observer les anneaux de Saturne, comprendre comment une fusée décolle ou découvrir ce qui se cache derrière une étoile filante: au planétarium de Saint-Étienne, dans la Loire, les enfants explorent l'espace sous un écran en forme de dôme. Pendant les vacances de Noël 2026, le programme change chaque jour: le bon choix dépend donc à la fois de l'âge du plus jeune et du jour de votre visite.
 
-## Décision du lecteur
-Permettre à une famille de repérer, selon l'âge de son plus jeune enfant, les séances des vacances de Noël 2026 qui lui conviennent, les jours où elles ont lieu, et ce qu'elles coûteront, sans devoir ouvrir le tableau officiel complet.
+## Une séance qui va au-delà du cinéma
 
-## Faits à traiter
-- Ajouter le programme de Noël officiel (19 décembre 2026 au 3 janvier 2027) sous une forme utile, sans recopier tout le tableau : en semaine quatre séances par jour (11 h, 14 h, 15 h 30, 17 h), le week-end deux séances (14 h 30 et 16 h 15), pas de séance de 17 h les 24 et 31 décembre, fermeture les 25 décembre et 1er janvier. Donner des repères par âge plutôt qu'une liste exhaustive, par exemple les jours des films dès 5 ans et ceux des films dès 9 ans, et lier la page officielle du programme de Noël.
-- Compléter le choix par âge avec les films programmés à Noël mais absents de l'article : « Voyage d'étoiles, rencontre de deux mondes » (dès 5 ans, fonds marins et Terre-Lune-Soleil), et dès 7 ans « Au-delà du Soleil », « Voyager, à la découverte des planètes géantes 3D », « Lucia, le secret des étoiles filantes 3D » et « Polaris, le mystère de la nuit polaire 3D ». Ne pas transformer l'article en catalogue : une phrase utile par film suffit.
-- Préserver ce qui fonctionne : le déroulement film puis médiation (environ 1 h 10), le seuil de 5 ans, le conseil pour les fratries, les tarifs revérifiés inchangés le 20 décembre 2026 (classique 8,40 € / 7,60 € résident / 6,40 € réduit ; 3D 11 € / 9,90 € / 8,80 €), l'exemple de budget famille, l'arrivée 15 minutes avant, les billets en ligne ni échangeables ni remboursables, l'adresse, les bus M6 et M2, l'ascenseur et les deux emplacements fauteuil.
-- Actualiser la date de vérification des tarifs et mentionner, si la rédaction le juge utile, les moyens de paiement acceptés sur la page tarifs officielle (chèques-vacances déjà cité, Pass Culture, Pass Région, Laboge), sans affirmer de condition d'éligibilité non lue.
-- Le lien direct vers le programme de Noël doit remplacer le renvoi indirect via la page des nouveautés 2026.
+Le film occupe environ la première demi-heure. Un médiateur prend ensuite le relais pour explorer le ciel et répondre aux questions du public. Comptez environ 1 h 10 pour la séance, hors accueil.
 
-## Sources de départ
-- Programme Noël officiel : https://planetarium.saint-etienne.fr/seances/seances-publiques/programme-noel/
-- Séances publiques et âges des films : https://planetarium.saint-etienne.fr/seances/seances-publiques/
-- Fiche « Voyage d'étoiles » (dès 5 ans) : https://planetarium.saint-etienne.fr/films/voyet/
-- Tarifs officiels : https://planetarium.saint-etienne.fr/seances/seances-publiques/tarifs/
+Les images enveloppent le spectateur, ce qui rend la découverte particulièrement immersive. Pour une première visite avec un enfant sensible à l'obscurité ou aux impressions de mouvement, une projection classique peut être préférable à la 3D.
 
-## Affiliation
-Conserver l'hébergement existant, l'appartement Fauriel Aimé sur Booking.com, dans le quartier du planétarium. Identité et caractéristiques revérifiées par recherche web le 20 décembre 2026 (fiche retrouvée hors accès direct) : cours Fauriel, 4 personnes, chambre avec lit king size, canapé-lit double, cuisine équipée séparée, ascenseur. La rédaction peut préciser ces couchages au lieu de la formule vague actuelle, en gardant disponibilités, équipements enfants et conditions au conditionnel. Aucune autre affiliation naturelle : la billetterie est celle du planétarium.
+Le planétarium indique que ses séances ne conviennent pas aux moins de 5 ans. Au-delà, les âges recommandés correspondent principalement à la difficulté des sujets abordés.
 
-## Continuations internes
-- Le marché de Noël de Saint-Étienne 2026 peut prendre le relais pour compléter la journée pendant les vacances, sans redévelopper ses horaires dans cet article.
-- Le Pass 4 musées à Saint-Étienne reste la page de référence sur ce pass ; ne pas le recalculer ici.
+## Quel film choisir avec les enfants?
+
+<!-- article-image-body:01 -->
+
+![Décollage de la fusée Saturn V de la mission Apollo 11 le 16 juillet 1969, photographie historique de la NASA](/images/articles/2026/12/planetarium-de-saint-etienne-en-famille-quelles-seances-choisir-selon-l-age-des-enfants-body-01.webp)
+
+<!-- /article-image-body:01 -->
+
+### Dès 5 ans: les fusées, les dinosaures et les océans
+
+**3-2-1 Décollage !** constitue une bonne introduction pour les petits passionnés de machines et d'expériences. Une aventure animée sert de point de départ pour comprendre la propulsion des fusées.
+
+**Dinosaures, une histoire de survie** intéressera davantage les enfants attirés par les animaux préhistoriques. Le film permet notamment de faire le lien entre l'évolution des espèces et les oiseaux actuels.
+
+**Voyage d'étoiles, rencontre de deux mondes** suit une petite étoile de mer et une étoile filante, des fonds marins jusqu'aux liens entre la Terre, la Lune et le Soleil: une entrée douce pour les plus jeunes.
+
+### Dès 7 ans: les planètes et les constellations
+
+**La Grande Aventure du système solaire**, proposée en 3D depuis le 20 octobre 2026, invite à comparer les mondes qui entourent notre Soleil. C'est un choix intéressant pour les enfants qui commencent à connaître le nom des planètes.
+
+**One Sky, légendes du ciel** offre une approche différente, mêlant astronomie et récits issus de plusieurs cultures. À privilégier si votre enfant aime les histoires autant que les sciences.
+
+Plusieurs autres films dès 7 ans tournent pendant les vacances: **Au-delà du Soleil, à la recherche d'une nouvelle Terre** part sur la piste des exoplanètes, **Voyager, à la découverte des planètes géantes 3D** suit les sondes lancées en 1977 vers Jupiter, Saturne, Uranus et Neptune, **Lucia, le secret des étoiles filantes 3D** explique d'où viennent les étoiles filantes et les météorites, et **Polaris, le mystère de la nuit polaire 3D** fait voyager un manchot et un ours polaire autour du jour, de la nuit et des saisons.
+
+### Dès 9 ans: les grandes questions de l'espace
+
+**Des étoiles aux trous noirs, l'univers invisible dévoilé** s'adresse aux jeunes curieux qui veulent comprendre comment les scientifiques étudient des phénomènes impossibles à observer directement à l'œil nu.
+
+**L'Aventure Apollo 3D** conviendra plutôt aux passionnés de conquête spatiale et d'histoire des missions lunaires.
+
+Pour une fratrie d'âges différents, choisissez d'abord un sujet accessible au plus jeune. La médiation qui accompagne le film permet aussi aux aînés d'approfondir leurs connaissances.
+
+## Le programme des vacances de Noël 2026
+
+Le [programme officiel de Noël](https://planetarium.saint-etienne.fr/seances/seances-publiques/programme-noel/) couvre la période du 19 décembre 2026 au 3 janvier 2027. En semaine, quatre séances sont proposées chaque jour, à 11 h, 14 h, 15 h 30 et 17 h; le week-end, deux séances ont lieu à 14 h 30 et 16 h 15. Il n'y a pas de séance de 17 h les 24 et 31 décembre, et le planétarium ferme les 25 décembre et 1er janvier. Tous les films ne passent pas chaque jour, d'où l'intérêt de repérer d'abord les jours adaptés à l'âge de vos enfants.
+
+Avec un enfant de 5 ou 6 ans, **Voyage d'étoiles** est programmé le lundi 21 décembre à 11 h, le mercredi 23 à 14 h, le dimanche 27 à 16 h 15 et le mardi 29 à 15 h 30. **Dinosaures, une histoire de survie** passe notamment le dimanche 20 décembre à 14 h 30, le mercredi 23 à 15 h 30, le jeudi 24 à 14 h, le lundi 28 à 11 h et le samedi 2 janvier à 14 h 30, tandis que **3-2-1 Décollage !** est à l'affiche le mardi 22 décembre à 14 h et le mercredi 30 à 15 h 30.
+
+Pour les 9 ans et plus, **Des étoiles aux trous noirs** est proposé les mardis 22 et 29 décembre à 17 h et le dimanche 3 janvier à 16 h 15, et **L'Aventure Apollo 3D** les mercredis 23 et 30 décembre à 17 h. Entre les deux, les films dès 7 ans occupent une grande partie des créneaux restants: vérifiez le jour exact sur le programme avant de réserver, car l'ordre change d'une journée à l'autre.
+
+## Quel budget prévoir?
+
+Voici les [tarifs officiels](https://planetarium.saint-etienne.fr/seances/seances-publiques/tarifs/), revérifiés le 20 décembre 2026, pour une séance:
+
+- Projection classique: 8,40 € au plein tarif non-résident, 7,60 € au plein tarif résident et 6,40 € au tarif réduit.
+- Projection 3D: respectivement 11 €, 9,90 € et 8,80 €.
+
+Les moins de 25 ans bénéficient du tarif réduit sur justificatif. Le tarif résident concerne Saint-Étienne, Saint-Victor, Rochetaillée et Terrenoire, également sur justificatif.
+
+Pour deux adultes non-résidents et deux enfants au tarif réduit, comptez **29,60 € en classique ou 39,60 € en 3D**. Le supplément de 10 € pour la famille peut aider à choisir entre les deux formats.
+
+Les chèques-vacances, le Pass Culture, le Pass Région et Laboge sont acceptés selon la page tarifs, le Pass Culture demandant de réserver d'abord la séance sur son site. Vérifiez la grille tarifaire avant de réserver, notamment pour une visite en 2027.
+
+## Réserver et rejoindre le planétarium
+
+La salle dispose de 82 places, dont deux emplacements pour fauteuils roulants. Un ascenseur est disponible. Réservez de préférence avant votre déplacement, particulièrement pendant les vacances scolaires, et arrivez 15 minutes en avance: une fois la projection commencée, l'entrée n'est plus possible. Les billets achetés en ligne ne sont ni échangeables ni remboursables.
+
+Le planétarium se trouve à l'Espace Fauriel, au 28 rue Pierre et Dominique Ponchardier, à Saint-Étienne. En bus, les arrêts les plus proches sont Centre de Congrès (M6) et Résidence Guinard (M2). Retrouvez les [informations d'accès et les horaires](https://planetarium.saint-etienne.fr/chns/) ou contactez l'accueil au 04 77 33 43 01 pour préparer une visite nécessitant un aménagement particulier.
+
+Pendant les vacances, le [marché de Noël de Saint-Étienne](https://www.fam-space.fr/articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/) peut compléter la journée avant ou après la séance.
+
+## Prolonger la sortie le temps d'un week-end
+
+Si vous venez de plus loin, [l'appartement Fauriel Aimé](https://www.booking.com/hotel/fr/fauriel-saint-etienne.fr.html), cours Fauriel, est une piste d'hébergement dans le quartier du planétarium: il accueille 4 personnes, avec une chambre avec lit king size, un canapé-lit double dans le séjour et une cuisine équipée séparée. Vérifiez les disponibilités, les équipements pour les enfants et les conditions avant de réserver.
+
+Pour compléter votre programme, découvrez aussi nos [idées de sorties en famille dans la Loire](https://www.fam-space.fr/destinations/auvergne-rhone-alpes/loire/).
 
 ## Article source exact à préserver et améliorer
 
