@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Saint-Malo avec des ados: le jeu de piste Dans le sillage du Corsaire"
-subtitle: Une enquête sur smartphone pour explorer la ville fortifiée en famille
-summary: "Âge conseillé, téléphones, budget et durée: les repères utiles pour découvrir Saint-Malo avec des ados grâce à ce jeu de piste autonome."
+subtitle: Âge conseillé, accessibilité, téléphones et réservation pour jouer dans Intra-Muros
+summary: "De la porte Saint-Vincent au bastion de la Hollande: les repères pour choisir la formule, vérifier l'accessibilité et préparer ce jeu de piste à Saint-Malo avec des ados."
 slug: saint-malo-avec-des-ados-le-jeu-de-piste-dans-le-sillage-du-corsaire
 status: published
 publishedAt: 2026-12-04T08:31:07+01:00
@@ -99,19 +102,19 @@ sources:
     url: https://escapethecity.fr/escape-game-exterieur/saint-malo/dans-le-sillage-du-corsaire/
   - title: "Escape the City: questions fréquentes"
     url: https://escapethecity.fr/faq/
-  - title: "Ille-et-Vilaine Tourisme: Dans le Sillage du Corsaire"
-    url: https://www.ille-et-vilaine-tourisme.bzh/a-voir-a-faire/activites/toutes-les-activites/dans-le-sillage-du-corsaire-escape-the-city-saint-malo-saint-malo-fr-5522032/
-  - title: "Hôtel France et Chateaubriand: présentation des chambres"
-    url: https://www.hotel-chateaubriand-st-malo.com/hotel/
-  - title: "Hôtel France et Chateaubriand: situation dans Saint-Malo"
-    url: https://www.hotel-chateaubriand-st-malo.com/
+  - title: "Escape the City: FAQ des escape games extérieurs"
+    url: https://escapethecity.fr/actualites/escape-the-city/faq-escape-game-exterieur/
+  - title: "Hôtel France et Chateaubriand: les chambres"
+    url: https://www.hotel-chateaubriand-st-malo.com/hotel/nos-chambres/
+  - title: "Hôtel France et Chateaubriand: contact et accès"
+    url: https://www.hotel-chateaubriand-st-malo.com/contact-acces/
 affiliate:
   enabled: true
   type: travel
   destination: Saint-Malo
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/voyages/(2026)/(12)/saint-malo-avec-des-ados-le-jeu-de-piste-dans-le-sillage-du-corsaire/index.md
   targetSha: 1e4c7b80a326a7e02bcbe4de1ff1bbeceb9ab374
@@ -138,36 +141,59 @@ radar:
       - escape game saint-malo
 ---
 
-## Mission retenue
-Améliorer l'article existant consacré à « Dans le sillage du Corsaire », jeu de piste autonome sur smartphone à Saint-Malo. Rafraîchissement ciblé, sans nouveau sujet ni modification des autres articles.
+À Saint-Malo, « Dans le sillage du Corsaire » transforme une promenade dans la ville fortifiée en jeu de piste familial. L'aventure d'Escape the City se déroule dehors, à pied, avec des énigmes guidées sur smartphone. Pour des ados qui aiment chercher ensemble, elle donne un objectif à la découverte d'Intra-Muros, sans imposer le rythme d'une visite guidée.
 
-## Pourquoi cette mission
-Le signal GSC « uncertain » (27 impressions puis 1) ne prouve aucune perte de classement. Le texte couvre déjà histoire, âge approximatif, mode duo/équipe, durée, équipement et réservation, mais omet des critères familiaux décisifs vérifiés directement : parcours officiellement indiqué accessible aux personnes à mobilité réduite, point d'arrivée, démarrage libre et recommandation de l'organisateur pour les moins de 12 ans.
+## De la porte Saint-Vincent au bastion de la Hollande
 
-## Décision du lecteur
-Permettre à une famille d'estimer si l'expérience convient à ses enfants et à ses besoins de mobilité, de choisir le bon nombre de joueurs et de téléphones, puis d'organiser le départ et le retour sans mauvaise surprise.
+<!-- article-image-body:01 -->
 
-## Faits à traiter
-- Selon la fiche précise du scénario, départ **porte Saint-Vincent** et arrivée **bastion de la Hollande**, avec passage par les remparts ; accessibilité PMR déclarée « oui ». Rester prudent sur l'état réel des pavés, marches, poussettes et détours : l'accessibilité individuelle nécessite une confirmation avec l'organisateur.
-- La FAQ officielle dit que les parties sont autonomes, sans créneau imposé sauf exception et que l'accès est transmis par courriel. Mais la plateforme GetYourGuide demande une date et présente des heures de début : distinguer règles de l'organisateur et conditions du billet acheté, au lieu de garantir toute heure pour toutes les plateformes.
-- La FAQ de l'organisateur conseille de ne pas compter les **moins de 12 ans comme joueurs à part entière**, même s'ils aident ; c'est un conseil général, **pas** une interdiction ou une exemption tarifaire garantie. Vérifier le nombre facturé dans le panier partenaire.
-- Un code correspond à une seule partie. Compatibilité mobile indiquée dans la FAQ : iOS 12 minimum / Android 8 minimum, navigateur compatible et accès à Internet ; conserver la durée 1 h 45 et la possibilité de pause, les astuces d'équipe, le tutoriel, la météo et la distinction fiction/histoire.
-- Préserver l'explication des modes duo (2 personnes, un téléphone) et équipe (3 à 6, indices répartis à partir de trois appareils), les prix indicatifs 30/60 € de l'organisateur et le lien GetYourGuide vers la prestation exacte ; ne pas confondre prix officiel et prix au moment de la réservation.
-- Pour l'hôtel, la fiche Booking correspond à l'Hôtel France et Chateaubriand, **12 place Chateaubriand, Intra-Muros**. Les chambres familiales comprennent plusieurs configurations dont 1 grand lit + canapé-lit, capacité à contrôler pour les âges réels. La recherche Booking confirme des chambres familiales et un parking privé disponible ; le site de l'hôtel conseille le parking Duguay-Trouin. Ne pas promettre parking inclus, prix, lits ou annulation sans vérifier l'option réservée.
+![Place du Marché aux Légumes dans les rues de la ville fortifiée de Saint-Malo](/images/articles/2026/12/saint-malo-avec-des-ados-le-jeu-de-piste-dans-le-sillage-du-corsaire-body-01.webp)
 
-## Sources de départ
-- Escape the City, page précise du jeu : https://escapethecity.fr/escape-game-exterieur/saint-malo/dans-le-sillage-du-corsaire/
-- Escape the City, FAQ : https://escapethecity.fr/faq/
-- Escape the City, FAQ des escape games extérieurs : https://escapethecity.fr/actualites/escape-the-city/faq-escape-game-exterieur/
-- Hôtel France et Chateaubriand, accès : https://www.hotel-chateaubriand-st-malo.com/contact-acces/
-- Hôtel France et Chateaubriand, chambres : https://www.hotel-chateaubriand-st-malo.com/hotel/nos-chambres/
+*Photo: [IgorCalzone1](https://commons.wikimedia.org/wiki/File:Saint-Malo_Place_du_march%C3%A9_aux_l%C3%A9gumes.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Affiliation
-Le produit [GetYourGuide](https://www.getyourguide.com/fr-fr/saint-malo-l35279/saint-malo-escape-game-en-exterieur-dans-le-sillage-du-corsaire-t783725/) est bien la même aventure, depuis la porte Saint-Vincent ; il affiche réservation datée et conditions propres, à vérifier avant paiement. Préserver le lien partenaire sans ajouter de bouton d'achat concurrent sur le site de l'organisateur. [Booking](https://www.booking.com/hotel/fr/de-france-et-chateaubriand.fr.html) identifie bien le même hôtel et plusieurs chambres familiales ; contrôler capacité, couchages, éventuel parking et conditions pour les dates voulues. Pas de nouveau partenaire nécessaire.
+<!-- /article-image-body:01 -->
 
-## Continuations internes
-- Garder le lien existant vers le guide Fam Space « où dormir à Saint-Malo en famille » : il traite déjà les quartiers Intra-Muros/Sillon et le stationnement ; ne pas dupliquer ces conseils.
-- Ne pas créer un deuxième guide du jeu ou un nouveau sujet sur les autres jeux de piste ; la cible est l'article existant.
+Le départ est fixé **porte Saint-Vincent**. Le jeu mène notamment vers la place du Marché aux légumes et les remparts, avant de se terminer au **bastion de la Hollande**. Connaître ce point d'arrivée aide à prévoir le trajet du retour, surtout avec des enfants fatigués.
+
+Dans le scénario, Surcouf doit faire face à une menace de pirates. Les décisions de l'équipe influencent la fin de l'aventure: c'est une fiction inspirée de l'univers corsaire, pas une reconstitution historique. Prenez aussi le temps de regarder les lieux avant de revenir aux réponses sur l'écran.
+
+**Accessibilité:** l'organisateur indique ce parcours comme accessible aux personnes à mobilité réduite. Cela ne garantit pas pour autant que chaque pavé, pente, accès aux remparts ou détour conviendra à tous les fauteuils ou poussettes. Pour un besoin précis, faites confirmer l'itinéraire praticable avec Escape the City avant l'achat.
+
+## Quel âge et quelle formule pour la famille?
+
+La FAQ générale de l'organisateur indique que la plupart de ses jeux extérieurs conviennent dès **12 ans avec un adulte**, ou vers **16 ans en autonomie**. Ce sont des repères généraux, pas un âge minimum certifié pour ce scénario. Un enfant plus jeune peut aider à observer et chercher, à condition d'être accompagné dans les énigmes.
+
+L'organisateur conseille de ne pas compter les moins de 12 ans comme des joueurs à part entière dans la dynamique d'équipe. **Ce conseil n'est pas une garantie de gratuité**: vérifiez la façon dont les enfants sont comptabilisés dans la formule réellement réservée.
+
+Deux façons de jouer sont proposées:
+- **Duo:** deux joueurs, avec un seul téléphone connecté.
+- **Équipe:** trois à six joueurs, avec au moins un téléphone. Dès trois appareils connectés, certains indices peuvent être distribués entre les participants.
+
+Avec un seul écran, alternez lecture des consignes, observation des lieux et saisie des réponses pour que chacun participe. Le code donne accès à **une seule partie**: il ne permet pas de rejouer le scénario une deuxième fois.
+
+La FAQ d'Escape the City mentionne **30 € pour le duo et 60 € pour l'équipe de trois à six joueurs** en réservation directe. Ces montants ne sont pas les prix garantis sur les plateformes partenaires. Pour [réserver « Dans le sillage du Corsaire » sur GetYourGuide](https://www.getyourguide.com/fr-fr/saint-malo-l35279/saint-malo-escape-game-en-exterieur-dans-le-sillage-du-corsaire-t783725/), contrôlez le nombre de participants facturés, le total et les conditions du billet avant de payer.
+
+## Peut-on commencer quand on veut?
+
+Pour les achats directs, Escape the City explique que ses missions sont autonomes, sans horaire imposé sauf exception: les accès sont envoyés par courriel après la commande. **Sur GetYourGuide, la fiche demande de choisir une date et présente des heures de début.** Ne partez donc pas du principe que les conditions de l'organisateur s'appliquent automatiquement à un billet acheté sur cette plateforme.
+
+Un point mérite une vérification supplémentaire si vous réservez longtemps à l'avance: la FAQ principale de l'organisateur mentionne **deux mois** pour utiliser le code, tandis que sa FAQ consacrée aux jeux extérieurs annonce **un an**. Ces indications officielles se contredisent. Faites confirmer la validité applicable à votre réservation, en particulier si vous comptez reporter la sortie.
+
+## Durée, météo et téléphone: préparer le départ
+
+Le scénario annonce une durée moyenne de **1 h 45**. Prévoyez environ deux heures, davantage si vous faites une pause goûter ou si les plus jeunes participent. Une partie commencée peut être mise en pause puis reprise.
+
+Emportez un téléphone chargé avec accès à Internet, un carnet et un crayon. D'après la FAQ de l'organisateur, le jeu fonctionne à partir d'**iOS 12 ou Android 8**, dans un navigateur compatible; vérifiez aussi la connexion avant de partir. Le tutoriel peut être fait à l'avance et une batterie externe évite de devoir choisir entre les énigmes, les photos et le trajet du retour.
+
+Le parcours se joue dehors toute l'année. En hiver, partez suffisamment tôt pour finir de jour; en cas de pluie ou de vent, prévoyez chaussures adaptées et veste imperméable. Une météo défavorable peut justifier de décaler la sortie, sous réserve de la durée de validité de votre accès.
+
+## Dormir à Saint-Malo après le jeu
+
+Pour prolonger l'enquête par une nuit dans la vieille ville, l'[Hôtel France et Chateaubriand](https://www.booking.com/hotel/fr/de-france-et-chateaubriand.fr.html) est situé **12 place Chateaubriand, Intra-Muros**, au pied des remparts. L'établissement présente plusieurs catégories familiales, notamment des chambres avec grand lit et canapé-lit, ou des couchages séparés. La fiche Booking retrouvée confirme l'établissement et ses chambres familiales: vérifiez toutefois la capacité exacte selon l'âge des enfants et la configuration proposée pour vos dates.
+
+Booking mentionne un parking privé, mais cela ne signifie pas qu'une place soit incluse ou disponible pour toute réservation. L'hôtel recommande également le parking Duguay-Trouin et indique qu'un dépôt des bagages en voiture est possible. Vérifiez le stationnement, le tarif total et les conditions d'annulation avant de réserver.
+
+Pour comparer les quartiers sans multiplier les trajets, le guide [où dormir à Saint-Malo en famille](/articles/voyages/saint-malo-en-famille-ou-dormir-pour-profiter-de-la-plage-et-d-intra-muros-a-pied/) présente les avantages d'Intra-Muros et du Sillon, ainsi que les contraintes de stationnement.
 
 ## Article source exact à préserver et améliorer
 
