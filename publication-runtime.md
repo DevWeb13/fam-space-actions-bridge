@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,77 +14,125 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Somme
 - Région: Hauts-de-France
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-La Maison des premiers liens à Amiens, lieu gratuit d'écoute, d'information et d'ateliers pour les futurs et jeunes parents, ouvert fin 2025 au 17 rue de la Délivrance et première structure d'un futur réseau des 1 000 premiers jours dans la Somme. Titre de travail : « Maison des premiers liens à Amiens : un lieu gratuit pour les futurs et jeunes parents ». Angle : expliquer concrètement ce qu'on y trouve (accueil libre, permanences de professionnels, ateliers sommeil, alimentation, allaitement, écrans, préparation à la parentalité, activités parents-enfants, espace de jeu), pour qui, et comment s'y rendre, plutôt qu'une simple reprise du communiqué d'ouverture.
-
-## Besoin du lecteur
-Un futur ou jeune parent de la Somme doit comprendre à quoi sert ce lieu, s'il peut y aller sans rendez-vous et sans condition, ce qu'il peut y demander (écoute, orientation, ateliers, rencontre d'autres parents), les horaires d'accueil libre à jour, l'adresse et les contacts, et la différence avec les autres ressources locales comme la PMI et les lieux d'accueil enfants-parents (Laep).
-
-## Valeur éditoriale
-Le lieu est récent (ouvert le 10 décembre 2025) et peu connu, alors qu'il répond à un besoin réel : rompre l'isolement des jeunes parents et rendre lisible une offre éclatée entre maternités, PMI, relais petite enfance et crèches. Fam Space peut apporter le mode d'emploi pratique que les pages officielles dispersent : gratuité et accès libre, horaires, thèmes d'ateliers, contacts, et articulation avec les Laep de la Somme (accueil anonyme et gratuit des moins de 6 ans accompagnés d'un adulte). Point de vigilance pour la rédaction : les horaires du mercredi diffèrent selon les sources (9h-12h sur somme.fr, page mise à jour le 5 mars 2026 ; 9h-14h sur le site de l'Udaf 80, opérateur du lieu, et dans son calendrier d'ateliers d'août 2026) ; retenir la version de l'opérateur et la revérifier avant publication. Ne pas présenter d'atelier daté passé comme à venir ; renvoyer aux plannings publiés par l'Udaf.
-
-## Affiliation
-Aucune offre partenaire pertinente après vérification : il s'agit d'un service local gratuit de soutien à la parentalité, sans logique de déplacement, de billet ou de séjour. Ajouter un hébergement, un transfert ou une activité payante serait artificiel et contraire à l'esprit du sujet. L'article reste publiable pour sa valeur éditoriale et son utilité locale.
-
-## Sources de départ
-- Département de la Somme, présentation et ouverture du lieu : https://www.somme.fr/ouverture-de-la-maison-des-premiers-liens-a-amiens/
-- Udaf 80, opérateur du lieu, services, horaires et contacts : https://www.udaf80.fr/les-services-aux-familles/maison-des-premiers-liens/
-- Caf de la Somme, liste des lieux d'accueil enfants-parents du département pour situer les alternatives : https://www.caf.fr/professionnels/offres-et-services/caf-de-la-somme/partenaires-locaux/la-parentalite/lieux-d-accueil-enfants-parents-laep
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "parentalite"
+title: "Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents"
+subtitle: "Accueil libre, écoute, ateliers et rencontres entre parents, dès la grossesse"
+summary: "À Amiens, la Maison des premiers liens accueille gratuitement futurs et jeunes parents: écoute, ateliers, espace de jeu et orientation, sans condition."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Maison des premiers liens Amiens"
+  - "jeunes parents Somme"
+  - "1000 premiers jours"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Amiens"
+  department: "Somme"
+  region: "Hauts-de-France"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Udaf 80, Maison des premiers liens"
+    url: "https://www.udaf80.fr/les-services-aux-familles/maison-des-premiers-liens/"
+  - title: "Département de la Somme, ouverture de la Maison des premiers liens à Amiens"
+    url: "https://www.somme.fr/ouverture-de-la-maison-des-premiers-liens-a-amiens/"
+  - title: "Caf de la Somme, lieux d'accueil enfants-parents (Laep)"
+    url: "https://www.caf.fr/professionnels/offres-et-services/caf-de-la-somme/partenaires-locaux/la-parentalite/lieux-d-accueil-enfants-parents-laep"
+  - title: "Commune d'Arrest, Le Bidayen, septembre 2026"
+    url: "https://www.baiedesommeagglo.fr/wp-content/uploads/2026/09/Le-Bidayen-septembre-2026.pdf"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Vous attendez un enfant ou vous venez de devenir parent, et les questions s'accumulent plus vite que les réponses ? À Amiens, la Maison des premiers liens a été pensée exactement pour ce moment-là. Ouverte le 10 décembre 2025 au 17 rue de la Délivrance, c'est la première structure d'un futur réseau des 1 000 premiers jours dans la Somme, cette période qui va de la grossesse aux 2 ans de l'enfant environ. [Le Département de la Somme la présente](https://www.somme.fr/ouverture-de-la-maison-des-premiers-liens-a-amiens/) comme un lieu ressource pour les futurs et jeunes parents, mais aussi comme un point de coordination entre les professionnels de la petite enfance du territoire.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Concrètement, on y pousse la porte sans condition et gratuitement, dès la grossesse. Pas besoin d'être orienté par un service, ni de justifier d'une difficulté particulière: venir parce qu'on se sent un peu seul, parce qu'on hésite sur le sommeil ou l'alimentation, ou simplement pour rencontrer d'autres parents, fait partie des raisons d'y aller.
+
+## Ce qu'on y trouve
+
+[L'Udaf 80, qui anime le lieu](https://www.udaf80.fr/les-services-aux-familles/maison-des-premiers-liens/), décrit un accueil par des professionnels formés à l'écoute, chargés aussi d'orienter les familles dans leurs démarches. C'est utile quand on ne sait pas vers qui se tourner entre la maternité, la PMI, le relais petite enfance ou la crèche: la Maison des premiers liens travaille en lien avec ces acteurs et peut aider à y voir plus clair.
+
+Sur place, plusieurs espaces cohabitent: un espace de convivialité en libre accès pour échanger avec d'autres familles, un espace de jeu parent-enfant, et un centre de ressources pour les parents comme pour les professionnels. Des permanences de professionnels y sont assurées, ainsi que des ateliers collectifs et des activités parents-enfants.
+
+Les thèmes d'ateliers annoncés couvrent les grandes questions des débuts: sommeil, alimentation, allaitement, écrans, préparation à la naissance et à la parentalité. Les dates et horaires changent au fil des mois, donc mieux vaut consulter les plannings publiés par l'Udaf 80 sur son site et ses réseaux sociaux avant de se déplacer pour un atelier précis. Pour l'accueil libre, en revanche, les créneaux sont fixes.
+
+## Horaires et contacts
+
+La Maison des premiers liens, 17 rue de la Délivrance à Amiens, est ouverte en accès libre:
+
+- lundi, jeudi et samedi de 9 h à 12 h;
+- mardi et vendredi de 15 h à 18 h;
+- mercredi de 9 h à 14 h.
+
+Ce sont les horaires publiés par l'Udaf 80, l'opérateur du lieu. Vous pouvez aussi joindre l'équipe au 03 54 53 39 84 ou par courriel à maisondespremiersliens@udaf80.org, par exemple pour vérifier le programme d'ateliers du moment ou poser une question avant une première visite.
+
+Le lieu commence aussi à sortir d'Amiens: une antenne a ouvert à Arrest à l'automne 2026, avec un accueil gratuit annoncé chaque premier mardi matin du mois, de 9 h à 12 h, dans la salle multi-activités de la mairie, [selon le magazine municipal d'Arrest](https://www.baiedesommeagglo.fr/wp-content/uploads/2026/09/Le-Bidayen-septembre-2026.pdf). Un coup de téléphone avant de s'y rendre reste prudent pour confirmer la date du mois en cours.
+
+## Et par rapport à la PMI ou aux Laep ?
+
+La Maison des premiers liens ne remplace ni la PMI, qui assure le suivi médical et préventif des enfants et des femmes enceintes, ni les lieux d'accueil enfants-parents. Sa vocation est différente: écoute, information, orientation et rencontre entre parents, dès avant la naissance.
+
+Les Laep, eux, s'adressent aux enfants de moins de 6 ans accompagnés d'un adulte référent, dans des espaces de jeu et d'échange anonymes et gratuits. [La Caf de la Somme en recense plusieurs dans le département](https://www.caf.fr/professionnels/offres-et-services/caf-de-la-somme/partenaires-locaux/la-parentalite/lieux-d-accueil-enfants-parents-laep), dont deux à Amiens: le Jardin Bleu, 15 rue Pierre-et-Maurice-Garet, ouvert du mardi au vendredi de 14 h à 18 h, et le Cerf-volant, 36 rue du Général-Leclerc, ouvert le lundi et le mercredi de 15 h à 18 h. Pour un parent d'enfant déjà né qui cherche avant tout un temps de jeu partagé et des échanges informels, ce sont de bonnes adresses complémentaires. Pour préparer l'arrivée d'un bébé, poser des questions de fond ou trouver le bon interlocuteur, la Maison des premiers liens est le point d'entrée le plus direct.
+
+Dans les deux cas, l'idée est la même: ne pas rester seul avec ses questions pendant les premiers mois, qui sont aussi ceux où l'on a le moins de temps pour chercher où aller.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -113,4 +161,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
