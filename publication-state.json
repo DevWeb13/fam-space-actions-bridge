@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261220-1415-les-ressourceries-et-recycleries-du-val-de-marne-pour-trier-donner-s-e",
+  "lastProcessedCommit": "ce172308e3d3d02ae9767fb973f87a2fd9ece246"
 }
