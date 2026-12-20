@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,114 +14,78 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Département: Vendée
 - Région: Pays de la Loire
 
-### Articles publiés récemment
-
-- 2026-11-30: La Roche-sur-Yon en famille: une journée gratuite ou à petit prix, même en hiver
-- 2026-11-22: Lieux d'accueil enfants-parents en Vendée: où aller avec un tout-petit ?
-- 2026-11-14: Noël 2026 au Puy du Fou en famille: spectacles et visite en hiver
-- 2026-11-05: Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons
-- 2026-11-03: Aquarium de Vendée en famille: des poissons de nos côtes aux mers tropicales
-- 2026-10-30: Jardin familial en Vendée: que planter et préparer à l’automne ?
-- 2026-10-03: Vendée sans voiture avec des enfants: où est-ce vraiment pratique?
-- 2026-09-24: O'Fun Park en famille en basse saison 2026: activités, tarifs et âges
-- 2026-09-09: Ci t’as la trouille 2026 à Saint-Jean-de-Monts: que faire et que réserver ?
-- 2026-09-06: Noirmoutier avec des enfants: faut-il garder la voiture sur l'île?
-- 2026-08-26: Historial de la Vendée: le nouveau musée des enfants vaut-il la sortie?
-- 2026-08-22: Île d'Yeu en famille: les bons plans 2026 pour payer moins
-- 2026-07-31: Puy du Fou en famille en 2027: 1, 2 ou 3 jours, billets, Cinéscénie et budget
-
-Ne reproduis pas les mêmes sujets.
-
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour une affectation locale, choisis un sujet concernant tout le département ou une commune ou un lieu de ce département.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Cherche plusieurs sujets avant de choisir. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Penser aussi au potentiel d'affiliation
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-À qualité éditoriale comparable, privilégie clairement le sujet qui possède une piste d'affiliation naturelle et vérifiée. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Si un excellent sujet n'a réellement aucune offre partenaire pertinente après vérification, il peut rester publiable. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+Le Zoo des Sables d'Olonne (Vendée) en famille. Titre de travail : « Zoo des Sables en famille : la visite d'hiver et de printemps, animaux, horaires et budget ». Angle principal : un écozoo à taille familiale à deux pas des plages, qui rouvre spécialement pendant les vacances de Noël puis pour la saison 2027 — comment organiser la visite selon la période (après-midi d'hiver courte ou journée de printemps/été), ce qu'on y voit vraiment et combien ça coûte pour une famille. Le zoo présente environ 500 animaux exotiques (lions, girafes, panthères de l'Amour, singes, pandas roux, fourmiliers géants) dans un écrin verdoyant, route du Tour de France aux Sables-d'Olonne ; visite d'environ 1 h 30 à 2 h. Faits vérifiés le 20 décembre 2026 sur le site officiel : réouverture annoncée pour les vacances de Noël du 19 décembre 2026 au 3 janvier 2027, de 13 h à 17 h, fermé les 25 décembre et 1er janvier, billetterie fermée 1 h 30 avant la fermeture (donc 15 h 30) ; un message officiel signalait un report de l'ouverture de Noël au dimanche en raison d'une tempête, point à revérifier à la rédaction avant d'affirmer les dates exactes d'ouverture. Saison 2027 annoncée par l'office de tourisme : tous les jours du 6 février au 14 novembre 2027, février-mars 13 h 30-18 h, avril-juin et septembre 9 h-18 h 30, juillet-août 9 h-19 h, octobre-novembre 13 h 30-18 h 30 (17 h 30 en heure d'hiver) — à recouper avec la page horaires officielle 2027. Tarifs 2026 officiels : 20 € adulte et enfant de 11 ans et +, 16 € enfant de 3 à 10 ans ; gratuité des moins de 3 ans signalée par des sources secondaires, à confirmer sur la billetterie officielle ; tarifs 2027 à vérifier, ne pas extrapoler.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+Savoir si le zoo vaut la sortie en hiver et au printemps avec des enfants, ce qu'on y voit (espèces phares, volière océanienne en immersion, rendez-vous avec les animateurs pendant les vacances scolaires), combien de temps prévoir, quand arriver selon la saison (fenêtre d'après-midi réduite en hiver, dernière entrée 1 h 30 avant fermeture), le budget réel pour une famille selon l'âge des enfants, et les services pratiques : parking ombragé gratuit à proximité, aire de pique-nique, restauration rapide en terrasse, boutique. Le lecteur doit aussi comprendre la fermeture hivernale entre mi-novembre et les vacances de Noël, puis entre début janvier et début février, pour ne pas se présenter devant un parc fermé.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+Aucun article récent ne traite du Zoo des Sables (l'Aquarium de Vendée, le Puy du Fou et O'Fun Park sont déjà couverts, sujets distincts). L'article apporte un calendrier de visite saison par saison, honnête sur la courte fenêtre hivernale, un budget familial chiffré par tranche d'âge, et la distinction entre ce qui se visite en 1 h 30 et ce qui justifie de rester plus longtemps (animations, nourrissage des loriquets dans la volière océanienne). Il peut aussi situer le zoo dans une journée ou un week-end aux Sables-d'Olonne sans refaire un guide de la ville. Ne pas recopier la page officielle : trier les espèces et moments qui comptent pour des enfants, et signaler les points à revérifier (dates de Noël exactes après le report météo, tarifs 2027, gratuité des moins de 3 ans).
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+Aucune billetterie partenaire du zoo n'a été trouvée après recherche chez getyourguide.com, tiqets.com et klook.com le 20 décembre 2026 : ne pas inventer de lien billet, renvoyer à la billetterie officielle du zoo pour les entrées. Hébergement vérifié pour les familles qui transforment la sortie en week-end aux Sables-d'Olonne : expedia.fr, Hôtel & Spa Les Roches Noires, 12 Promenade Clemenceau, 85100 Les Sables-d'Olonne, chambre familiale 33 m² pour 4 personnes (1 grand lit et 1 lit superposé) et chambres communicantes pour 4 personnes, service de garde d'enfants signalé — https://www.Expedia.fr/Les-Sables-DOlonne-Hotel-Les-Roches-Noires.h18807.Description-Hotel — tarifs et disponibilités à présenter de façon conditionnelle, à vérifier à la réservation. Une location de vacances familiale aux Sables-d'Olonne via vrbo.com existe aussi (appartement 4 personnes, 2 chambres, parking privé, à 1,5 km de la grande plage) : https://www.vrbo.com/el-gr/%CE%B5%CE%BD%CE%BF%CE%B9%CE%BA%CE%B9%CE%AC%CF%83%CE%B5%CE%B9%CF%82-%CE%B5%CF%BE%CE%BF%CF%87%CE%B9%CE%BA%CF%8E%CE%BD-%CE%BA%CE%B1%CF%84%CE%BF%CE%B9%CE%BA%CE%B9%CF%8E%CE%BD/p2667942a — n'en retenir qu'une des deux offres dans l'article, la plus cohérente avec l'angle week-end en famille.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
+- Site officiel du Zoo des Sables (horaires, actualités, réouverture de Noël) : https://www.zoodessables.fr
+- Actualités officielles du zoo (ouverture vacances de Noël 19 décembre-3 janvier, pause hivernale) : https://www.zoodessables.fr/en/category/events/
+- Dossier commercial officiel 2026 (calendrier, horaires, tarifs grand public 20 € / 16 €) : https://www.zoodessables.fr/wp-content/uploads/2025/11/ZDS_2026_Dossier_CSE_ASSIMILES.pdf
+- Destination Vendée Grand Littoral, fiche Zoo des Sables (saison 2027, durée, services, tarifs) : https://www.destination-vendeegrandlittoral.com/sit/activites/sites-touristiques/zoo-des-sables/
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département assigné"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -134,30 +98,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.

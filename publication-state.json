@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261220-1014-le-zoo-des-sables-d-olonne-vendee-en-famille-titre-de-travail-zoo-des-",
+  "lastProcessedCommit": "65544c9dfb7a1701fe6c4a9bbc8dd138968a5fde"
 }
