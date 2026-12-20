@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,26 +71,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Carnaval de Guyane 2027 en famille: préparer ses premières sorties"
-subtitle: Défilés de rue, personnages traditionnels et conseils pratiques pour découvrir la fête avec les enfants.
-summary: Quels défilés choisir pour découvrir le carnaval guyanais avec les enfants? Les repères culturels et pratiques pour préparer vos sorties en 2027.
+subtitle: Dates des parades communales, personnages traditionnels et conseils pratiques pour choisir sa première sortie avec les enfants.
+summary: Quelle parade choisir pour découvrir le carnaval guyanais 2027 avec les enfants, selon le week-end et leur âge? Les dates communiquées, les horaires encore à confirmer et les repères pratiques.
 slug: carnaval-de-guyane-2027-en-famille-preparer-ses-premieres-sorties
 status: published
 publishedAt: 2026-11-11T19:58:56+01:00
 updatedAt: null
 eventEndsAt: 2027-02-10
 category: evenements
-readingTime: 4
+readingTime: 5
 publicationOrigin: region
 location:
   city: ""
@@ -97,10 +100,13 @@ image:
 sources:
   - title: Les Ladies de l’EDSS, agenda du carnaval
     url: https://carnavalguyane.fr/agenda
-  - title: Association KOUMAN, actualité du carnaval 2027
+    accessedAt: 2026-12-20
+  - title: Association KOUMAN, calendrier du carnaval 2027
     url: https://kouman973.e-monsite.com/actualite/
+    accessedAt: 2026-12-20
   - title: Académie de Guyane, calendrier scolaire
     url: https://www.ac-guyane.fr/le-calendrier-scolaire-121444
+    accessedAt: 2026-12-20
   - title: Les Ladies de l’EDSS, le carnaval de rue
     url: https://carnavalguyane.fr/comprendre/rue
   - title: Ministère de la Culture, inventaire du carnaval de Guyane avec le Touloulou du bal paré-masqué
@@ -115,7 +121,7 @@ affiliate:
   destination: Guyane
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/carnaval-de-guyane-2027-en-famille-preparer-ses-premieres-sorties/index.md
   targetSha: 2cbf302c4ec4f27d158c801eb4c413eaa96a0fc6
@@ -141,40 +147,80 @@ radar:
       - carnaval en famille
 ---
 
-## Mission retenue
-Refresh de l'article « Carnaval de Guyane 2027 en famille : préparer ses premières sorties », publié le 11 novembre 2026. L'article donne les repères culturels et pratiques, mais il a été écrit quand les programmes de rue 2027 étaient incomplets : il ne donne aucune date de parade communale. Le calendrier des parades est désormais communiqué commune par commune.
+<!-- article-image-credit -->
+*Photo: [G.Mannaerts](https://commons.wikimedia.org/wiki/File:Carnaval_Cayenne_2024_touloulou.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Les candidats en chute rapide du snapshot ont déjà été rafraîchis les 19 et 20 décembre (Saint-Malo, La Barben, Crozant, Planétarium, Loches, Moufl'et Compagnie, Dinosaures de Marseille mis à jour le 19 au soir) ou écartés faute de fait nouveau (Reims, tarifs inchangés ; Deauville, complet). Parmi les autres baisses significatives, le carnaval de Guyane est le seul dont l'information décisive a réellement changé depuis la publication : les dates des parades 2027 sont maintenant connues, à trois semaines du lancement, alors que l'article dit encore que les programmes « restent incomplets ».
+En Guyane, le carnaval se découvre au passage des groupes costumés et des musiciens dans les rues de plusieurs communes. Pour les enfants, c’est l’occasion de regarder les chorégraphies, d’écouter les percussions et de rencontrer des personnages qui racontent l’histoire du territoire. En 2027, la saison est courte : cinq week-ends seulement, avec des parades communales désormais datées. Reste à choisir celle qui convient à l’âge de vos enfants, en distinguant les horaires communiqués de ceux encore probables ou à confirmer.
 
-## Décision du lecteur
-Permettre à une famille de choisir son week-end et sa parade : une cavalcade de commune en journée pour une première sortie avec de jeunes enfants, ou une grande parade communale datée, en sachant quels horaires sont communiqués et lesquels restent à confirmer avant de prendre la route.
+## Cinq week-ends, du 9 janvier au 10 février 2027
 
-## Faits à traiter
-À intégrer, d'après le calendrier 2027 publié par l'association KOUMAN (source déjà citée par l'article, relue le 20 décembre 2026) :
-- Saison du samedi 9 janvier (arrivée du Roi Vaval, élection de la Reine) au mercredi des Cendres 10 février 2027 ; cinq week-ends seulement.
-- Premières cavalcades de rue en communes le dimanche 10 janvier, généralement à partir de 15 h/16 h, puis le dimanche 17 janvier.
-- Samedi 23 janvier : carnaval d'Armire An Tan Lontan à Rémire-Montjoly, parade de 17 h (départ du gymnase du collège A. Dédé) à 22 h via la mairie, selon le communiqué du 8 septembre 2026.
-- Dimanche 24 janvier : cavalcades et parade de Saint-Laurent-du-Maroni.
-- Samedi 30 janvier : parade de Mana, 15 h à 22 h.
-- Dimanche 31 janvier : parade de Kourou, thème « L'éternelle Kourou en Guyane » (rouge, blanc et or), départ probable à 15 h au front de mer : horaire à présenter comme probable, pas comme confirmé.
-- Samedi 6 février : parade de Macouria, quartier de Soula, thème « Voyage au coeur de l'Amazonie », départ 15 h à confirmer.
-- Dimanche 7 février : parade de Cayenne ; jours gras les 8, 9 et 10 février.
-- Avertissement de la source à conserver : les modifications de calendrier sont fréquentes et la communication tardive, vérifier avant de prendre la route.
-À préserver : les repères sur les personnages (Bobi, Jé farin, coupeurs de cannes), la distinction bals parés-masqués nocturnes / sorties familiales, les conseils bruit et pauses, les vacances scolaires de l'académie de Guyane à partir du 6 février, et le lien interne vers le zoo-refuge de Macouria. Retirer la mention datée « Au 11 novembre 2026, les programmes de rue consultés restent incomplets » devenue fausse.
+La saison s’ouvre le **samedi 9 janvier 2027** avec l’arrivée du Roi Vaval et l’élection de la Reine, et se termine le **mercredi des Cendres 10 février**, après les jours gras des 8, 9 et 10 février. L’[association KOUMAN](https://kouman973.e-monsite.com/actualite/), qui suit le calendrier carnavalesque guyanais, a publié les dates des principales parades communales, et l’[agenda du carnaval des Ladies de l’EDSS](https://carnavalguyane.fr/agenda) recense les rendez-vous de la saison.
 
-## Sources de départ
-- Association KOUMAN, calendrier du carnaval 2027 : https://kouman973.e-monsite.com/actualite/
-- Les Ladies de l'EDSS, agenda du carnaval : https://carnavalguyane.fr/agenda
-- Académie de Guyane, calendrier scolaire : https://www.ac-guyane.fr/le-calendrier-scolaire-121444
-- Ministère de la Culture, fiche inventaire du carnaval de Cayenne (déjà citée dans l'article).
+KOUMAN prévient toutefois que les modifications de calendrier sont fréquentes et la communication souvent tardive : avant de prendre la route pour une parade, vérifiez l’annonce de la commune ou de l’organisateur. C’est particulièrement vrai pour les horaires signalés ci-dessous comme probables ou à confirmer.
 
-## Affiliation
-Conserver l'hébergement Booking.com existant à Cayenne (Eclipse Belle Etoile Appart'hôtel), pertinent pour les familles qui prolongent la parade de Cayenne ou enchaînent plusieurs week-ends. Revérifié par repli web le 20 décembre 2026 : le site officiel de l'établissement confirme des suites et appartements jusqu'à 4 personnes avec lit king size, canapé-lit double et cuisine équipée, lit bébé sur demande. Ne pas affirmer de tarif ni de disponibilité ; rappeler de vérifier l'accès au logement pendant les fermetures de rues. Aucune offre de billets partenaire naturelle pour des parades de rue.
+Pour les familles scolarisées sur le territoire, les [vacances de carnaval de l’académie de Guyane](https://www.ac-guyane.fr/le-calendrier-scolaire-121444) commencent le **samedi 6 février 2027 après la classe**, avec une reprise le jeudi 18 février au matin. Elles recouvrent le dernier week-end et les jours gras, mais pas les premières semaines de festivités.
 
-## Continuations internes
-- L'article zoo-refuge de Guyane à Macouria, déjà lié, prend le relais pour une journée nature en complément, sans le redévelopper.
-- L'article Carnaval de Guadeloupe 2027 reste le pendant antillais ; ne pas mélanger les deux calendriers.
+## Quelle parade choisir selon le week-end
+
+Les dates communiquées pour les sorties de rue sont les suivantes :
+
+- **Dimanche 10 janvier** : premières cavalcades de rue en communes, généralement à partir de 15 h ou 16 h. Un format adapté à une première découverte avec de jeunes enfants, à condition de choisir une commune proche de chez vous.
+- **Dimanche 17 janvier** : nouvelles cavalcades de rue en communes.
+- **Samedi 23 janvier** : carnaval d’Armire An Tan Lontan à Rémire-Montjoly, avec une parade annoncée de 17 h à 22 h, au départ du gymnase du collège A. Dédé, via la mairie. Un horaire de fin de journée, plutôt pour des enfants qui tiennent la soirée.
+- **Dimanche 24 janvier** : cavalcades de rue et parade de Saint-Laurent-du-Maroni.
+- **Samedi 30 janvier** : parade de Mana, annoncée de 15 h à 22 h.
+- **Dimanche 31 janvier** : cavalcades de rue et parade de Kourou, sur le thème « L’éternelle Kourou en Guyane » (rouge, blanc et or). Le départ est annoncé comme probable à 15 h au front de mer : horaire à confirmer avant de vous déplacer.
+- **Samedi 6 février** : parade de Macouria, dans le quartier de Soula, sur le thème « Voyage au coeur de l’Amazonie ». Le départ à 15 h reste à confirmer.
+- **Dimanche 7 février** : cavalcades de rue et parade de Cayenne, le rendez-vous du dernier week-end, pendant les vacances scolaires.
+
+Avec de jeunes enfants, une cavalcade de commune en journée, proche de votre point de départ, est souvent un meilleur premier choix qu’une grande parade : moins d’attente, un retour plus court, et la possibilité de repartir après quelques passages. Les grandes parades communales conviennent davantage si vos enfants peuvent patienter debout et profiter d’un défilé plus long.
+
+## Pour commencer, choisir un défilé de rue
+
+<!-- article-image-body:01 -->
+
+![Participants costumés de la Grande Parade du carnaval de Kourou en Guyane](/images/articles/2026/11/carnaval-de-guyane-2027-en-famille-preparer-ses-premieres-sorties-body-01.webp)
+
+*Photo: [Lebrouillard](https://commons.wikimedia.org/wiki/File:Grande_Parade_de_Kourou_-_Guyane.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le [carnaval de rue](https://carnavalguyane.fr/comprendre/rue) réunit des groupes qui préparent leurs costumes, leurs musiques et leurs chorégraphies pendant plusieurs mois. Percussions, cuivres et instruments à cordes accompagnent leur passage. On peut venir les regarder sans intégrer un groupe. Pour défiler avec l’un d’eux, prenez contact avec ses responsables.
+
+Les **bals parés-masqués** offrent une autre expérience. La [fiche patrimoniale du ministère de la Culture](https://www.culture.gouv.fr/fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/Le-carnaval-de-Cayenne-avec-le-touloulou-du-bal-pare-masque) décrit ces rendez-vous nocturnes en dancing, où le Touloulou, femme costumée et masquée, préserve son anonymat et invite les cavaliers à danser. Une annonce de bal ne désigne donc pas nécessairement une animation familiale. Vérifiez les conditions d’admission auprès de l’établissement concerné.
+
+## Trois personnages à reconnaître avec les enfants
+
+Le carnaval guyanais s’enracine dans l’histoire créole du territoire, marquée par l’esclavage et nourrie de traditions diverses. Ses personnages offrent une façon d’aborder cette mémoire avec les enfants.
+
+Quelques silhouettes à repérer, sans garantie de les croiser à chaque sortie :
+
+- **Bobi** est couvert de toile de jute et traditionnellement accompagné d’un dompteur.
+- **Jé farin** se reconnaît à son costume blanc, à son long cornet et à son tablier. Son nom signifie « jet de farine ».
+- **Les coupeurs et coupeuses de cannes** rappellent l’esclavage et la coupe manuelle de la canne à sucre, comme l’explique la présentation des [personnages traditionnels des Ladies de l’EDSS](https://carnavalguyane.fr/comprendre/personnages).
+
+Ces repères peuvent amorcer une conversation pendant le défilé. Si un masque impressionne votre enfant, laissez-le observer à distance, sans l’obliger à s’approcher.
+
+## Trouver une place pour regarder et faire une pause
+
+Avant de partir, consultez le programme communal ou contactez l’organisateur pour connaître **l’horaire prévu dans le secteur choisi**, plutôt que la seule heure de départ. Repérez également les restrictions de circulation, les toilettes et un endroit où vous pourrez vous éloigner du passage des groupes.
+
+Avec une poussette ou un besoin d’accès sans marche, demandez quel point d’observation convient réellement. Les sources consultées ne confirment pas les aménagements d’accessibilité des défilés de 2027.
+
+Le bruit mérite aussi d’être anticipé. Pour les sorties musicales bruyantes, l’[Assurance Maladie recommande un casque antibruit adapté à l’âge de l’enfant](https://www.ameli.fr/assure/sante/themes/bruit-sante/proteger-du-bruit-son-bebe-et-son-enfant). Évitez de vous installer près des enceintes et prévoyez des pauses au calme.
+
+Emportez de quoi boire, une collation et une protection contre une averse. Gardez la possibilité de repartir après quelques passages : une première découverte peut rester courte.
+
+## Dormir à Cayenne si la sortie prolonge la journée
+
+Une nuit sur place peut être utile si le retour est long, si vous visez la parade de Cayenne du 7 février ou si vous souhaitez enchaîner plusieurs manifestations pendant le week-end.
+
+Pour une étape dans le centre de Cayenne, l’[Eclipse Belle Etoile Appart’hôtel](https://www.booking.com/hotel/gf/eclipse-apartment.fr.html) propose des suites et appartements pouvant accueillir jusqu’à quatre personnes selon la catégorie, avec lit king size, canapé-lit double et cuisine équipée ; un lit bébé peut être demandé. Renseignez le nombre d’enfants et leur âge pour vérifier que le logement proposé convient à votre famille, puis consultez les disponibilités et les conditions d’annulation aux dates retenues.
+
+Vérifiez aussi **l’accès au logement pendant les fermetures de rues**. Une adresse centrale peut faciliter les pauses à pied tout en compliquant l’arrivée en voiture. Demandez où stationner et comment rejoindre l’hébergement avec vos bagages.
+
+Si vous prolongez le séjour avec une sortie consacrée à la faune guyanaise, nos conseils pour [visiter le zoo-refuge de Guyane à Macouria en famille](/articles/parentalite/zoo-refuge-de-guyane-a-macouria-preparer-une-visite-en-famille/) vous aideront à préparer cette autre journée.
 
 ## Article source exact à préserver et améliorer
 
