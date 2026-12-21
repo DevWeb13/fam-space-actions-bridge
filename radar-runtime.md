@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,26 +71,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Festival du court métrage de Clermont-Ferrand 2027 en famille: quelles séances choisir?"
-subtitle: Du 29 janvier au 6 février, comment repérer une projection adaptée aux enfants et préparer sa sortie.
-summary: Dates du festival 2027, séances jeune public, billetterie et conseils pour une sortie cinéma en famille à Clermont-Ferrand.
+subtitle: "Séances Famille gratuites sur réservation, programmes par âge et billet à 4,50 € : comment choisir la bonne projection avec vos enfants."
+summary: "Festival du court métrage de Clermont-Ferrand 2027 en famille : dates des séances Famille gratuites, programmes jeunes publics par âge, tarifs et réservation."
 slug: festival-du-court-metrage-de-clermont-ferrand-2027-en-famille-quelles-seances-choisir
 status: published
 publishedAt: 2026-11-12T18:02:09+01:00
 updatedAt: null
 eventEndsAt: 2027-02-06
 category: evenements
-readingTime: 3
+readingTime: 4
 location:
   city: Clermont-Ferrand
   department: Puy-de-Dôme
@@ -95,21 +98,22 @@ image:
   src: /images/articles/2026/11/festival-du-court-metrage-de-clermont-ferrand-2027-en-famille-quelles-seances-choisir.webp
   alt: Public dans une salle lors de la séance d'ouverture du Festival du court métrage de Clermont-Ferrand en 2026
 sources:
-  - title: Billetterie officielle du Festival du court métrage de Clermont-Ferrand
-    url: https://billetterie.clermont-filmfest.org/
-  - title: Site officiel du Festival du court métrage de Clermont-Ferrand
-    url: https://clermont-filmfest.org/
+  - title: Billetterie et tarifs officiels du Festival du court métrage de Clermont-Ferrand
+    url: https://www.lecourt-clermont.org/outils/billetterie/
+    accessedAt: 2026-12-21
+  - title: Programmation jeunes publics du festival
+    url: https://www.lecourt-clermont.org/scolaires/programmation-jeunes-publics/
+    accessedAt: 2026-12-21
   - title: Billetterie jeune public pour les établissements
     url: https://ecole.clermont-filmfest.org/
-  - title: Dossier de presse 2024 du festival, repères historiques sur les séances familiales
-    url: https://clermont-filmfest.org/wp-content/uploads/2024/01/ISFF-2024-DP_l.pdf
+    accessedAt: 2026-12-21
 affiliate:
   enabled: true
   type: travel
   destination: Clermont-Ferrand
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/festival-du-court-metrage-de-clermont-ferrand-2027-en-famille-quelles-seances-choisir/index.md
   targetSha: 624a7ca43a933a353927ce4bd6ec377b37a799e5
@@ -136,33 +140,68 @@ radar:
       - festival Clermont-Ferrand enfants
 ---
 
-## Mission retenue
-Refresh de l'article sur le Festival international du court métrage de Clermont-Ferrand 2027 (29 janvier au 6 février 2027), publié le 12 novembre 2026, avant la publication du programme et des tarifs.
+<!-- article-image-credit -->
+*Photo: [Pierre Tribhou](https://commons.wikimedia.org/wiki/File:Clermont_International_Short_Film_Festival_2026.jpg) - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article dit encore que le programme détaillé des séances familiales, leurs horaires et les tarifs 2027 « restent à vérifier » et que la billetterie « ne permet pas encore d'établir ici les prix, les horaires des séances familiales ou leur ouverture à la réservation ». La billetterie officielle publie désormais ces informations : c'est exactement l'amélioration attendue par le lecteur, pas une simple mise à jour de date. Les candidats en chute rapide classés devant ont déjà été traités aujourd'hui (Bourges, Essonne, Folle Journée de Nantes) ou relèvent d'une baisse saisonnière sans lacune vérifiée.
+Du **29 janvier au 6 février 2027**, le Festival international du court métrage revient à Clermont-Ferrand, dans le Puy-de-Dôme. Pour les familles, le rendez-vous le plus simple est la séance **Famille** : un même programme de films, diffusé quatre fois, **gratuit sur réservation** dans la limite des places disponibles, d'après la [billetterie officielle du festival](https://www.lecourt-clermont.org/outils/billetterie/).
 
-## Décision du lecteur
-Savoir quelle séance choisir selon l'âge de ses enfants, à quel prix, et comment réserver avant que les places partent.
+## La séance Famille gratuite, à réserver
 
-## Faits à traiter
-À ajouter ou corriger, d'après la billetterie officielle consultée le 21 décembre 2026 :
-- Séances Famille : programme unique diffusé quatre fois, gratuit sur réservation dans la limite des places : mercredi 27 janvier 14 h 30 à Cocteau (priorité aux centres de loisirs), dimanche 31 janvier 14 h, mercredi 3 février 14 h, samedi 6 février 14 h, toutes à Cocteau.
-- Tarifs grand public : billet unité 4,50 € non nominatif, carnets 10 séances 35 € et 20 séances 60 € ; ces billets ne valent pas pour Ouverture, Clôture et Famille, qui ont leur billet spécifique (ouverture 4,50 € sur réservation, clôture 10 € sur réservation).
-- Âge : hors séances jeune public, les séances sont ouvertes à partir de 12 ans, sauf avertissements sur les films sensibles ; chaque enfant doit avoir son billet, quel que soit son âge, seule la séance Famille est gratuite.
-- Pas de réservation de siège : premier arrivé, premier servi, arriver en avance pour les séances demandées.
-- Vérifier si le détail des séances jeunes publics par tranche d'âge est publié sur le site officiel au moment de la rédaction ; ne rien affirmer sans la page officielle.
-À préserver : la distinction billetterie scolaire (3 € par élève, gratuité accompagnateurs) et billetterie familles, l'avertissement « court métrage ne signifie pas film pour enfants », les conseils de préparation et le lien vers le guide de Clermont-Ferrand en famille. Supprimer les passages devenus faux sur l'absence de programme, d'horaires et de tarifs.
+Le programme Famille est unique : c'est le même programme qui est projeté à chaque diffusion, à la salle Cocteau.
 
-## Sources de départ
-- Billetterie officielle du festival : https://www.lecourt-clermont.org/outils/billetterie/ (tarifs, séances Famille, FAQ âge et enfants)
-- Site officiel du festival : lecourt-clermont.org, pour le programme jeune public détaillé s'il est publié
+- **Mercredi 27 janvier à 14 h 30** : séance réservée en priorité aux centres de loisirs.
+- **Dimanche 31 janvier à 14 h**.
+- **Mercredi 3 février à 14 h**.
+- **Samedi 6 février à 14 h**.
 
-## Affiliation
-Hébergement Booking.com à Clermont-Ferrand déjà présent dans l'article : le conserver et le revérifier selon les règles hébergement du runtime, sans affirmer prix ni disponibilité non vérifiés. Aucun billet partenaire : la réservation se fait en direct auprès du festival.
+Pour une sortie en famille, visez plutôt l'une des trois dernières dates. La gratuité ne dispense pas de billet : il faut retirer un billet spécifique Famille, en ligne sur la [billetterie du festival](https://billetterie.clermont-filmfest.org/) ou sur place. Réservez dès que votre date est choisie, car les places sont limitées.
 
-## Continuations internes
-- Guide Clermont-Ferrand en famille déjà lié dans l'article : lui laisser les idées de sorties hors festival, ne pas les redévelopper ici.
+## Choisir selon l'âge de vos enfants
+
+**Court métrage ne signifie pas film pour enfants.** Les sélections du festival comprennent aussi des œuvres pour adultes. Le festival annonce des [programmes jeunes publics par tranche d'âge](https://www.lecourt-clermont.org/scolaires/programmation-jeunes-publics/) :
+
+- **KIDS 3+** (à partir de 3 ans) et **KIDS 5+** (à partir de 5 ans) : programmes de 45 minutes.
+- **KIDS 7+** (à partir de 7 ans) et **KIDS 9+** (à partir de 9 ans) : programmes de 60 minutes.
+- **KIDS 11+** (à partir de 11 ans) et **KIDS 13+** (à partir de 13 ans) : programmes de 90 minutes, le KIDS 13+ étant en séances publiques uniquement.
+
+Vérifiez dans le programme quelles séances sont ouvertes au public et à quels horaires, ainsi que les thèmes des films : une projection réunit plusieurs courts métrages. Pour un enfant sensible au bruit ou aux images impressionnantes, privilégiez un programme dont les contenus sont bien décrits.
+
+Hors séances jeunes publics, les séances sont ouvertes **à partir de 12 ans**, sauf avertissements signalés sur les films ou programmes sensibles. Le festival annonce une liste de ces avertissements, actualisée quelques jours avant le lancement : consultez-la avant d'emmener un adolescent à une séance tout public.
+
+## Tarifs et réservation
+
+Le billet à l'unité coûte **4,50 €**. Il est non nominatif et valable pour toutes les séances, sauf Ouverture, Clôture et Famille, qui demandent un billet spécifique. Les carnets reviennent moins cher si vous enchaînez les projections : **35 € pour 10 séances** et **60 € pour 20 séances**, eux aussi non nominatifs et partageables au sein de la famille. Il n'y a pas de tarif réduit, le festival appliquant un prix unique.
+
+Quelques repères avant de réserver :
+
+- **Chaque enfant doit avoir son billet, quel que soit son âge.** Seule la séance Famille est gratuite.
+- Les séances d'ouverture sont à 4,50 € sur réservation et celles de clôture à 10 € sur réservation.
+- **Il n'y a pas de réservation de siège** : premier arrivé, premier servi. Arrivez en avance pour les séances demandées, surtout avec des enfants.
+
+Ne confondez pas avec la [billetterie jeune public des établissements](https://ecole.clermont-filmfest.org/), à **3 € par élève et gratuité pour les accompagnateurs** : ce tarif concerne les réservations scolaires, pas les billets individuels des familles.
+
+## Préparer une sortie agréable
+
+<!-- article-image-body:01 -->
+
+![Entrée de la Maison de la Culture de Clermont-Ferrand, lieu du festival photographié en 2025](/images/articles/2026/11/festival-du-court-metrage-de-clermont-ferrand-2027-en-famille-quelles-seances-choisir-body-01.webp)
+
+*Photo: [Pierre Tribhou](https://commons.wikimedia.org/wiki/File:Clermont-Ferrand_International_Short_Film_Festival_20250101_Maison_de_la-culture.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le festival se déroule dans plusieurs salles de Clermont-Ferrand. Avant de partir, notez l'adresse exacte de votre salle et la durée de la séance. Avec de jeunes enfants, une seule séance bien choisie suffit souvent ; avec des plus grands, vous pouvez envisager deux programmes en ménageant une pause.
+
+Si vous venez avec une poussette ou avez besoin d'un accès adapté, renseignez-vous directement auprès de la salle concernée : les équipements et modalités d'accueil peuvent varier.
+
+Profitez aussi du temps après la projection pour parler des films préférés des enfants. Si vous restez en ville, notre [guide de Clermont-Ferrand en famille](https://www.fam-space.fr/destinations/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/) propose d'autres idées de sorties.
+
+## Où dormir si vous venez de loin ?
+
+Pour un séjour pendant le festival, vous pouvez [comparer les hébergements à Clermont-Ferrand sur Booking.com](https://www.booking.com/city/fr/clermont-ferrand.fr.html). Si vous préférez préparer les repas des enfants, regardez également les [appartements disponibles dans la ville](https://www.booking.com/apartments/city/fr/clermont-ferrand.fr.html) et vérifiez qu'ils disposent bien d'une cuisine.
+
+Choisissez votre quartier après avoir repéré les salles de vos séances. Vérifiez les conditions d'accueil des enfants, les trajets et les tarifs correspondant à vos dates : aucun prix ni aucune disponibilité pour le festival 2027 ne sont garantis ici.
 
 ## Article source exact à préserver et améliorer
 
