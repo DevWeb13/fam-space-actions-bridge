@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,80 +16,142 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Petite-Terre en famille, à Mayotte : une journée entre le lac Dziani Dzaha, les plages de Moya et le rocher de Dzaoudzi. Titre de travail : « Petite-Terre en famille : le lac Dziani, Moya et Dzaoudzi en une journée ». Angle : bien ordonner la journée et trier ce qui se visite vraiment fin 2026, car deux étapes souvent promises sont fermées. Petite-Terre est la petite île de Mayotte qui accueille l'aéroport de Dzaoudzi-Pamandzi ; on y arrive par la barge depuis Mamoudzou, sur Grande-Terre. Le lac Dziani occupe un ancien cratère volcanique, les plages de Moya sont un grand site de ponte des tortues marines et Dzaoudzi garde les bâtiments de l'ancienne capitale.
-
-## Besoin du lecteur
-Savoir comment enchaîner barge, tour du cratère, plage et rocher de Dzaoudzi avec des enfants, à quelle heure partir pour éviter la chaleur sur le sentier, et ce qu'il faut préparer : eau, ombre rare, baignade impossible dans le lac, retour en barge. Le lecteur doit aussi comprendre ce qu'il ne faut pas promettre aux enfants : la plage de Petit-Moya est fermée depuis novembre 2026 pour risque d'éboulement, le bâtiment du musée de Mayotte (MuMa) n'accueille pas de public pendant sa restauration, et l'observation nocturne de la ponte n'est pas une sortie libre.
-
-## Valeur éditoriale
-Fam Space a déjà publié la page destination Mayotte, la journée en bateau sur le lagon, N'Gouja et Tsingoni ; cet article ne les répète pas, il traite la journée terrestre de Petite-Terre. Sa valeur est le tri actuel : distinguer Moya I, plage de ponte surveillée, de Petit-Moya fermée et de Papani intégralement protégée ; distinguer le rocher de Dzaoudzi, qui se parcourt à pied, du musée fermé ; expliquer simplement le cratère, les maars, les tortues vertes et imbriquées et la vasière des Badamiers. Ne pas affirmer un tarif de barge, un horaire ou une réouverture sans le document officiel du moment : les sources consultées divergent sur le prix piéton de la barge.
-
-## Affiliation
-Aucune offre de billets partenaire pertinente n'a été trouvée pour Petite-Terre après recherche chez GetYourGuide, Tiqets, Klook, Wegotrip et KKday : la seule offre GetYourGuide repérée à Mayotte est une croisière lagon et snorkeling, déjà traitée par l'article Fam Space sur la journée en bateau, donc écartée. Hébergement secondaire vérifié pour une nuit d'arrivée ou de départ : Agoda, ibis Styles Mayotte Aéroport à Pamandzi, fiche exacte https://www.agoda.com/ibis-styles-mayotte-aeroport/hotel/chirongui-yt.html (la localité affichée par Agoda est fausse ; l'identité est recoupée par la fiche Accor : 5 rue Gnoumakouni, 97615 Pamandzi, chambres pouvant accueillir jusqu'à quatre personnes, piscine ; tarifs et disponibilités à vérifier à la réservation, ne pas les affirmer). Page Expedia.fr Mayotte qui cite le même hôtel : https://www.expedia.fr/Destinations-En-Mayotte.d116.Destinations-hotels
-
-## Sources de départ
-- Conservatoire du littoral, fiche du site Cratère de Petite Terre (plage de Moya, tortues, Papani protégée depuis 2005, sentier d'interprétation du Dziani et belvédère de Moya) : https://www.conservatoire-du-littoral.fr/siteLittoral/574/28-cratere-de-petite-terre-976_mayotte.htm
-- Fondation du patrimoine, ancienne caserne de Dzaoudzi (MuMa fermé au public depuis les travaux, activités hors les murs, toits perdus après le cyclone Chido, page mise à jour le 1er octobre 2026) : http://www.fondation-patrimoine.org/les-projets/ancienne-caserne-de-dzaoudzi/60301
-- France.fr, que faire à Mayotte (centre historique de Dzaoudzi, Dziani Dzaha) : https://www.France.fr/fr/article/mayotte-que-voir-que-faire/
-- Fermeture de Petit-Moya en novembre 2026, à confirmer par l'arrêté de la mairie de Pamandzi avant rédaction : https://www.chef-be.fr/articles/read/à-petit-moya-la-falaise-se-décroche-et-la-plage-ferme-sans-date-de-réouverture_356.html
-- M'safara, plan et tarifs bus et barge 2026 : https://www.msafara.yt/assets/media/Msafara_PlanPoche.pdf
-- Mayotte Tourisme, offres résidents en cours, pour l'état actuel des hébergements de Petite-Terre : https://www.mayotte-tourisme.com/nari-safiri-hatru/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Petite-Terre en famille: le lac Dziani, Moya et Dzaoudzi en une journée"
+subtitle: "À Mayotte, l'ordre simple pour enchaîner cratère, plage de ponte et rocher historique, sans promettre les étapes fermées"
+summary: "À Petite-Terre, lac de cratère le matin, plage de Moya ensuite, rocher de Dzaoudzi pour finir: l'ordre simple, et les fermetures à connaître."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Petite-Terre Mayotte en famille"
+  - "lac Dziani Dzaha"
+  - "plage de Moya tortues"
+  - "Dzaoudzi visite"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  department: "Mayotte"
+  region: "Mayotte"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Conservatoire du littoral, cratère de Petite Terre"
+    url: "https://www.conservatoire-du-littoral.fr/siteLittoral/574/28-cratere-de-petite-terre-976_mayotte.htm"
+  - title: "Conservatoire du littoral, vasière des Badamiers"
+    url: "https://www.conservatoire-du-littoral.fr/siteLittoral/577/28-vasiere-des-badamiers-976_mayotte.htm"
+  - title: "Fondation du patrimoine, ancienne caserne de Dzaoudzi"
+    url: "http://www.fondation-patrimoine.org/les-projets/ancienne-caserne-de-dzaoudzi/60301"
+  - title: "France.fr, que faire à Mayotte"
+    url: "https://www.France.fr/fr/article/mayotte-que-voir-que-faire/"
+  - title: "Département-Région de Mayotte, réseau M'safara"
+    url: "https://www.mayotte.fr/amenagement/transports-et-mobilite/transport-interurbain"
+  - title: "Chef Bé, fermeture de la plage de Petit-Moya"
+    url: "https://www.chef-be.fr/articles/read/à-petit-moya-la-falaise-se-décroche-et-la-plage-ferme-sans-date-de-réouverture_356.html"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Petite-Terre est la petite île de Mayotte, dans l'océan Indien. Elle accueille l'aéroport, à Pamandzi. Depuis Mamoudzou, sur Grande-Terre, on y arrive par la barge, le bac qui transporte piétons et véhicules. En une journée, une famille peut y enchaîner trois lieux très différents: un lac au fond d'un cratère volcanique, une plage où les tortues marines viennent pondre, et le rocher de Dzaoudzi, ancienne capitale de l'île.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+L'ordre compte. Commencez tôt par le lac, quand il fait encore supportable sur le sentier. Gardez la plage pour la fin de matinée. Terminez par Dzaoudzi, qui se parcourt à pied et ne demande pas d'horaire précis. Deux étapes souvent citées dans les guides ne se visitent pas en ce moment: la plage de Petit-Moya et l'intérieur du musée de Mayotte. Mieux vaut le savoir avant de les promettre aux enfants.
+
+## Arriver et se déplacer sans voiture
+
+La barge et les bus forment un même réseau, M'safara. Sur Petite-Terre, les lignes M20 et M21 relient Dzaoudzi à Pamandzi toutes les 15 à 30 minutes, du lundi au samedi. D'après les fiches horaires, elles ne circulent pas le dimanche. Le ticket unitaire coûte 2 euros et vaut 3 heures, correspondances comprises. Les tarifs de la barge seule sont détaillés sur le site de l'exploitant. Vérifiez les horaires du jour avant de partir, car ils évoluent. Toutes ces informations figurent sur la [page M'safara du Département-Région de Mayotte](https://www.mayotte.fr/amenagement/transports-et-mobilite/transport-interurbain), mise à jour le 28 octobre 2026.
+
+Dans les bus, la poussette doit être pliée et l'enfant voyage dans les bras de l'adulte qui l'accompagne. Pour le sentier du cratère, un porte-bébé sera de toute façon plus simple qu'une poussette.
+
+## Le matin: le tour du lac Dziani Dzaha
+
+Le lac Dziani, aussi appelé Dziani Dzaha, occupe le nord de Petite-Terre. Son eau vert émeraude remplit un ancien cratère volcanique. Le [Conservatoire du littoral](https://www.conservatoire-du-littoral.fr/siteLittoral/574/28-cratere-de-petite-terre-976_mayotte.htm) rappelle que les cratères de Petite-Terre sont le fruit d'une activité volcanique vieille d'environ 500 000 ans, récente à l'échelle de l'archipel.
+
+Un sentier balisé fait le tour du cratère en environ une heure de marche. Les points de vue portent sur le rocher de Dzaoudzi, Grande-Terre et le lagon, comme le décrit aussi [France.fr](https://www.France.fr/fr/article/mayotte-que-voir-que-faire/). Le belvédère de Moya, à environ 30 minutes de marche du lac par un parcours fléché, permet d'observer les maars, des cratères à fond plat formés par des explosions volcaniques, et la presqu'île de Moya.
+
+Prévenez les enfants dès le départ: ce lac se regarde, on ne s'y baigne pas. Son eau alcaline ne permet pas la baignade. La baignade, ce sera pour la plage, plus tard.
+
+Partez tôt, avec de l'eau en quantité, des chapeaux et des chaussures adaptées à la marche. L'ombre est rare sur les crêtes. Avec de jeunes enfants, vous pouvez aussi faire une partie du tour seulement, jusqu'à un point de vue, puis revenir sur vos pas.
+
+## La fin de matinée: la plage de Moya et ses tortues
+
+La plage de Moya, au pied des falaises de l'est de l'île, est la seule plage naturelle de Petite-Terre, selon le [Conservatoire du littoral](https://www.conservatoire-du-littoral.fr/siteLittoral/574/28-cratere-de-petite-terre-976_mayotte.htm). C'est aussi l'un des grands sites de ponte des tortues marines de Mayotte. Deux espèces la fréquentent: la tortue verte, qui représente 95 % des visites, et la tortue imbriquée. Sur la plage de Moya I, on compte en moyenne 1 800 montées de tortues par an. À la nuit tombée et à marée haute, les femelles pondent de 100 à 150 œufs dans le sable. Ils éclosent après environ deux mois.
+
+Le site est surveillé en permanence, toute l'année, depuis 1992. Les gardes suivent les tortues et accueillent aussi les visiteurs qui veulent découvrir la ponte. Ce n'est donc pas une sortie libre à improviser la nuit avec une lampe. [France.fr](https://www.France.fr/fr/article/mayotte-que-voir-que-faire/) situe les meilleures chances d'observation de mars à juin, avec un pic en mai, et conseille une sortie encadrée par un guide local, à distance et sans lumière.
+
+De jour, Moya est le moment baignade de la journée. Renseignez-vous sur place sur l'état de la mer et gardez les enfants près de vous. Ne confondez pas les plages voisines. Papani est intégralement protégée depuis 2005 par un arrêté préfectoral de protection de biotope: on ne s'y installe pas. Et Petit-Moya, à Pamandzi, est fermée au public depuis novembre 2026. Après un nouvel éboulement de la falaise, la mairie a barré les accès à la plage et au pied de la paroi, sans date de réouverture annoncée, comme le rapporte [Chef Bé](https://www.chef-be.fr/articles/read/à-petit-moya-la-falaise-se-décroche-et-la-plage-ferme-sans-date-de-réouverture_356.html) à partir des informations du Journal de Mayotte. Respectez les barrières et la signalisation, même si le chemin semble praticable.
+
+## L'après-midi: le rocher de Dzaoudzi à pied
+
+Dzaoudzi, installée sur son rocher, a été le chef-lieu de Mayotte. Son centre historique se parcourt à pied. [France.fr](https://www.France.fr/fr/article/mayotte-que-voir-que-faire/) y signale l'ancienne poste de 1845, la maison du patrimoine installée dans l'ancien pensionnat, et le palais du gouverneur, surnommé « palais Eiffel ». C'est une promenade courte, qui convient bien après la plage, à condition de garder de l'eau et de chercher l'ombre des ruelles.
+
+Ne comptez pas, en revanche, sur une visite intérieure du musée de Mayotte, le MuMa. Il est installé dans l'ancienne caserne de 1845, le plus ancien édifice maçonné de Mayotte. Fragilisée par les séismes de 2019, la caserne a fermé pour travaux en février 2020. Le cyclone Chido, en décembre 2024, a ensuite emporté les toits de la caserne et de la résidence des Gouverneurs voisine. Le musée continue ses activités hors les murs, dans le parc de la résidence, dans le quartier historique et auprès des écoles. C'est ce qu'indique la [Fondation du patrimoine](http://www.fondation-patrimoine.org/les-projets/ancienne-caserne-de-dzaoudzi/60301), page mise à jour le 1er octobre 2026. Avant de vous déplacer pour une animation, renseignez-vous sur ce qui est proposé pendant votre séjour. La façade et le quartier, eux, se découvrent librement depuis la rue.
+
+## S'il reste du temps: la vasière des Badamiers
+
+Entre Labattoir et le port, la vasière des Badamiers est une lagune littorale unique à Mayotte. Elle est labellisée site Ramsar depuis 2011 pour son importance comme zone humide d'intérêt international, et elle accueille de nombreux oiseaux d'eau. Un sentier de découverte longe le boulevard des Crabes, en face du siège de la société de transport maritime. Le [Conservatoire du littoral](https://www.conservatoire-du-littoral.fr/siteLittoral/577/28-vasiere-des-badamiers-976_mayotte.htm) y décrit un paysage qui change avec les marées et les saisons. C'est un détour facile à caser avant de reprendre la barge, surtout pour les enfants qui aiment observer les oiseaux.
+
+## Ce qu'il faut préparer
+
+- De l'eau en quantité pour toute la journée, des chapeaux et de la crème solaire: l'ombre est rare sur le sentier du cratère.
+- Des chaussures de marche pour le tour du lac, et un porte-bébé plutôt qu'une poussette.
+- Les horaires du jour de la barge et des bus M20 et M21, surtout le dimanche, où les bus ne circulent pas d'après les fiches horaires.
+- Une explication claire pour les enfants: pas de baignade dans le lac, pas d'accès à Petit-Moya ni à Papani, pas de visite intérieure du musée pour le moment, et des tortues qui se regardent de nuit seulement en sortie encadrée.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,8 +176,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
