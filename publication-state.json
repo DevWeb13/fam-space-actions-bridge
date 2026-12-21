@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261221-1414-le-manoir-de-l-automobile-et-des-vieux-metiers-a-loheac-en-ille-et-vil",
+  "lastProcessedCommit": "2d6f86871a9002b79d18b518de58080cdbec2002"
 }
