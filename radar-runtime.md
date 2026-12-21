@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Carte famille de Bourges: qui peut l'obtenir et à quoi sert-elle?"
-subtitle: Une carte municipale gratuite pour réduire certains tarifs de loisirs, avec des conditions qui vont au-delà des seules familles nombreuses
-summary: La carte famille de Bourges est gratuite et ouvre droit à des tarifs réduits dans certaines structures municipales. Voici qui peut la demander et comment l'utiliser.
+subtitle: Une carte municipale gratuite pour réduire certains tarifs de loisirs, à ne pas confondre avec l'Espace Familles en ligne de la Ville
+summary: À Bourges, la carte famille donne des tarifs réduits dans certaines structures municipales, tandis que l'Espace Familles sert aux démarches en ligne liées aux enfants. Voici qui peut demander la carte, avec quelles pièces, et ce que permet chaque service.
 slug: carte-famille-de-bourges-qui-peut-l-obtenir-et-a-quoi-sert-elle
 status: published
 publishedAt: 2026-08-28T14:01:50+02:00
 updatedAt: 2026-08-31T13:41:38+02:00
 category: vie-pratique
-readingTime: 4
+readingTime: 5
 location:
   city: Bourges
   department: Cher
@@ -94,7 +97,7 @@ image:
   alt: Hôtel de Ville de Bourges où les familles peuvent effectuer leurs démarches municipales
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(08)/carte-famille-de-bourges-qui-peut-l-obtenir-et-a-quoi-sert-elle/index.md
   targetSha: 5d458a693690e6cdcdf9027d1a276fd87a94cab7
@@ -121,38 +124,96 @@ radar:
       - espace famille mairie
       - mairie espace famille
       - mairie de bourges espace famille
+sources:
+  - title: Ville de Bourges, carte famille
+    url: https://www.ville-bourges.fr/site/carte-famille
+    accessedAt: 2026-12-21
+  - title: Ville de Bourges, pièces à fournir pour la carte famille
+    url: https://www.ville-bourges.fr/site/a-tout-age_pieces-carte-famille
+    accessedAt: 2026-12-21
+  - title: Ville de Bourges, Espace familles
+    url: https://www.ville-bourges.fr/site/espace-familles
+    accessedAt: 2026-12-21
+  - title: Ville de Bourges, la caisse des écoles
+    url: https://www.ville-bourges.fr/site/intergeneration_caisse-ecoles
+    accessedAt: 2026-12-21
 ---
 
-## Mission retenue
-Refresh de l'article carte famille de Bourges. L'article répond bien à l'éligibilité, mais il ne traite qu'en deux lignes, en fin de texte, l'Espace Familles de la Ville, alors que les recherches qui mènent à cette page portent d'abord sur « espace famille » et « portail famille » à Bourges. Il renvoie aussi la liste des pièces à fournir à la page officielle sans la résumer.
+<!-- article-image-credit -->
+*Photo: [Jgm18](https://commons.wikimedia.org/wiki/File:Bourges_mairie_de_la_ville_de_Bourges_18000_france_01.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-C'est le candidat en chute rapide le plus fort du snapshot du jour, avec un signal de perte de couverture: l'exposition baisse sur les requêtes visibles sans recul de classement comparable établi. La lacune est indépendante du signal et vérifiée sur les pages officielles de la Ville le 21 décembre 2026: l'Espace Familles est un guichet en ligne distinct de la carte, et l'article ne permet pas au lecteur arrivé avec cette intention de comprendre quoi y faire ni comment y accéder.
+À Bourges, deux services municipaux portent des noms proches, mais ils ne servent pas à la même chose. La **carte famille** donne accès à des tarifs réduits dans certaines structures de la ville. L'**Espace Familles** est le guichet en ligne pour suivre les démarches liées à vos enfants.
 
-## Décision du lecteur
-Le parent berruyer doit repartir en sachant: pour des tarifs réduits aux piscines ou au Muséum, c'est la carte famille, demandée à l'Accueil Famille ou en mairie annexe; pour les inscriptions, réservations, factures et attestations liées aux enfants, c'est l'Espace Familles en ligne, avec un compte personnel. Il doit aussi savoir quelles pièces préparer avant de se déplacer pour la carte.
+Si vous cherchez une réduction aux piscines ou au Muséum, c'est la carte qu'il vous faut. Si vous voulez consulter une facture, une présence ou demander une attestation, c'est l'Espace Familles.
 
-## Faits à traiter
-- Ajouter tôt dans l'article une distinction claire carte famille / Espace Familles, sans transformer l'article en doublon d'un guide complet du portail.
-- Espace Familles, d'après la page actuelle de la Ville: guichet en ligne, partie publique et partie privée avec identifiant et mot de passe; consultation des présences et absences des enfants, consultation et paiement des factures, dématérialisation des factures, demandes d'attestation fiscale ou de présence, modification des coordonnées, demande de réinscription à une activité déjà fréquentée, actualités publiques et privées.
-- La FAQ officielle du portail, actualisée le 26 août 2022, décrit en plus la création du compte avec une clé citoyen délivrée par le service accueil famille, la gestion des inscriptions et réservations cantine, périscolaire et centres de loisirs, la consultation du quotient familial et la simulation de tarifs. Document ancien: revérifier chaque point retenu sur une source municipale actuelle avant de l'affirmer, en particulier la clé citoyen, les délais de réservation et les numéros de téléphone; écarter ce qui ne peut pas être confirmé.
-- Résumer la liste officielle des pièces à fournir pour la carte: photo d'identité récente par carte demandée, justificatif de nationalité des parents selon la situation, justificatif de domicile récent, livret de famille ou extraits d'acte de naissance de tous les membres; pièces complémentaires selon la situation familiale (attestation de l'organisme versant les allocations familiales de moins de 6 mois, certificat de vie maritale, PACS, jugement de divorce, tutelle ou enfant recueilli); justificatif de revenus pour les familles monoparentales ou modestes de moins de 3 enfants. Rester en résumé utile, sans recopier toute la page.
-- Préserver ce qui est juste et vérifié le 21 décembre 2026 sur la page officielle: résidence à Bourges obligatoire, au moins 3 enfants de moins de 18 ans, familles recomposées au moins 5 enfants mineurs vivant ensemble depuis 3 ans, familles monoparentales ou modestes sous le plafond de l'allocation de rentrée scolaire, carte gratuite valable trois ans jusqu'aux 18 ans des enfants, présentation à l'entrée des structures municipales, réductions notamment piscines et Muséum pour des activités non indexées sur le quotient familial.
-- Préserver la distinction avec la carte Familles nombreuses nationale et le passage sur la Caisse des écoles, toujours utiles.
-- Ne pas affirmer de tarif chiffré piscines ou Muséum sans grille tarifaire municipale actuelle ouverte; sinon garder la formulation conditionnelle existante.
+## Carte famille ou Espace Familles: que choisir?
 
-## Sources de départ
-- Ville de Bourges, carte famille: https://www.ville-bourges.fr/site/carte-famille
-- Ville de Bourges, pièces à fournir pour la carte famille: https://www.ville-bourges.fr/site/a-tout-age_pieces-carte-famille
-- Ville de Bourges, Espace familles: https://www.ville-bourges.fr/site/espace-familles
-- Ville de Bourges, FAQ utilisation du portail famille (actualisée le 26 août 2022, à revérifier): https://www.ville-bourges.fr/__medias__/files/pdfs/FAQ-espace-familles.pdf
+La [carte famille de la Ville de Bourges](https://www.ville-bourges.fr/site/carte-famille) est une carte physique, gratuite, à présenter à l'entrée des structures municipales concernées. Elle vise les activités dont le tarif n'est pas déjà calculé selon le quotient familial.
 
-## Affiliation
-Absence d'affiliation naturelle. Démarche municipale locale sans logique de déplacement: aucun hébergement, aucun billet, aucun lien partenaire à ajouter.
+L'[Espace Familles de Bourges](https://www.ville-bourges.fr/site/espace-familles) ne donne aucune réduction. C'est un compte en ligne, avec une partie publique ouverte à tous et une partie privée accessible avec un identifiant et un mot de passe.
 
-## Continuations internes
-- L'article Bourges en famille à petit budget peut prendre le relais sur les sorties peu chères; ne pas redévelopper ce sujet ici.
-- Garder le maillage existant vers les pages municipales officielles, qui sont les sources responsables des deux démarches.
+Les deux peuvent vous servir en même temps, mais l'un ne remplace pas l'autre.
+
+## Qui peut demander la carte famille?
+
+Il faut d'abord habiter Bourges. La Ville prévoit ensuite plusieurs situations.
+
+La carte peut être délivrée aux familles ayant au moins trois enfants de moins de 18 ans. Pour les familles recomposées, la Ville demande au moins cinq enfants mineurs vivant ensemble depuis trois ans.
+
+Elle est aussi ouverte à certaines familles monoparentales ou modestes, lorsque leurs revenus ne dépassent pas le plafond retenu pour l'attribution de l'allocation de rentrée scolaire. Un parent seul avec un ou deux enfants peut donc avoir intérêt à vérifier son éligibilité.
+
+## Combien coûte la carte et à quoi sert-elle?
+
+La carte est gratuite. Elle est valable trois ans, dans la limite des 18 ans des enfants concernés.
+
+Elle ne s'applique pas à tous les services municipaux. Beaucoup de tarifs berruyers dépendent déjà du quotient familial. La carte vise les autres activités, notamment les **piscines** et le **Muséum**, cités par la Ville.
+
+Pour une activité précise, contrôlez le tarif en vigueur au moment de votre visite. Les grilles tarifaires peuvent évoluer, et la réduction dépend de l'équipement.
+
+## Comment demander la carte, et avec quelles pièces?
+
+La démarche se fait auprès de l'Accueil Famille de l'Hôtel de Ville, au 11 rue Jacques Rimbault à Bourges, ou dans une mairie annexe. En cas de doute sur votre situation, vous pouvez joindre la mairie au [02 48 57 80 00](tel:+33248578000).
+
+Préparez vos pièces avant de vous déplacer. La [liste officielle des pièces à fournir](https://www.ville-bourges.fr/site/a-tout-age_pieces-carte-famille) demande, dans tous les cas:
+
+- une photo d'identité récente pour chaque carte demandée, avec les noms et prénoms écrits au dos;
+- un justificatif de nationalité pour les parents, selon leur situation: carte d'identité ou passeport, ou titre de séjour en cours de validité pour les ressortissants d'un pays hors Union européenne;
+- un justificatif de domicile récent;
+- une photocopie de toutes les pages des livrets de famille, ou les extraits d'acte de naissance de tous les membres de la famille.
+
+Selon votre situation familiale, la Ville demande des pièces en plus: attestation de l'organisme qui verse les allocations familiales datant de moins de six mois, certificat de vie maritale ou attestation de vie commune, contrat de PACS, jugement de divorce précisant l'exercice de l'autorité parentale, jugement de tutelle, ou justificatif pour un enfant recueilli ou en cours d'adoption. Les familles recomposées doivent aussi justifier la composition de la famille pour chaque mariage successif.
+
+Les familles monoparentales ou modestes ayant moins de trois enfants ajoutent un justificatif de revenus: justificatif du versement de l'allocation de rentrée scolaire ou photocopie du dernier avis d'imposition.
+
+Une fois la carte obtenue, chaque membre concerné la présente à l'entrée des structures municipales pour bénéficier du tarif prévu.
+
+## L'Espace Familles: ce que vous pouvez y faire en ligne
+
+Depuis votre espace personnel, la Ville indique que vous pouvez:
+
+- consulter les présences et absences de vos enfants;
+- consulter vos factures émises par les services de la ville, réglées ou non, et les payer en ligne;
+- adhérer à la dématérialisation des factures, par exemple pour l'enfance ou la petite enfance;
+- demander une attestation fiscale ou une attestation de présence;
+- mettre à jour vos coordonnées: adresse e-mail, adresse postale et numéros de téléphone;
+- demander la réinscription d'un enfant à une activité qu'il fréquente déjà.
+
+La page d'accueil publique affiche aussi les actualités destinées à l'ensemble des usagers. Après identification, vous voyez en plus les informations personnalisées pour votre famille.
+
+## Ne la confondez pas avec la carte Familles nombreuses
+
+La carte de Bourges est calquée sur le modèle de la carte Familles nombreuses de la SNCF, mais elle reste un dispositif municipal. Elle ne donne pas droit aux réductions sur les trains ni chez des partenaires privés.
+
+Inversement, ses critères ne sont pas ceux de la carte nationale. C'est le cas pour les foyers monoparentaux ou modestes, prévus dans les conditions de la Ville.
+
+## Et si la carte ne s'applique pas à votre dépense?
+
+Plusieurs services liés aux enfants utilisent déjà le quotient familial ou leurs propres conditions. La carte famille n'est qu'un levier parmi d'autres.
+
+Les familles en difficulté financière peuvent aussi connaître la Caisse des écoles. Elle peut intervenir pour la restauration scolaire, l'accueil périscolaire ou les centres de loisirs des enfants domiciliés à Bourges et scolarisés dans les écoles publiques maternelles et élémentaires. La [Ville explique comment solliciter la Caisse des écoles](https://www.ville-bourges.fr/site/intergeneration_caisse-ecoles), en passant par une assistante sociale de quartier.
+
+Pour les sorties peu chères en famille à Bourges, notre guide [Bourges en famille à petit budget](/articles/bons-plans/bourges-en-famille-a-petit-budget-musees-cathedrale-et-jardins/) prend le relais.
 
 ## Article source exact à préserver et améliorer
 
