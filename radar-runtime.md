@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Lieux d'accueil enfants-parents en Essonne: où rencontrer d'autres familles?"
 subtitle: Des espaces de jeu et de rencontre pour les tout-petits accompagnés d'un proche
-summary: Découvrez les LAEP en Essonne, leurs conditions d'accueil et neuf créneaux hebdomadaires à Massy, Évry-Courcouronnes, dans le centre et le sud du département.
+summary: Découvrez les LAEP en Essonne et leurs conditions d'accueil, avec le nouveau lieu de Massy dès le 4 janvier 2027, celui d'Évry-Courcouronnes, La Ribambelle au centre du département et Le Jardin en bullant dans le sud.
 slug: lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles
 status: published
 publishedAt: 2026-12-09T03:00:50+01:00
@@ -96,25 +99,31 @@ image:
 sources:
   - title: "CAF: les lieux d'accueil enfants-parents"
     url: https://caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep
+    accessedAt: 2026-12-21
   - title: "Ville de Massy: petite enfance et parentalité"
     url: https://www.ville-massy.fr/vivre/grandir/petite-enfance/
     accessedAt: 2026-12-21
   - title: "Ville d'Évry-Courcouronnes: lieu d'accueil enfants-parents"
     url: https://evrycourcouronnes.fr/annuaire/lieu-daccueil-parents-enfants/?taxonomy=directory-thematic&pdf=1
     accessedAt: 2026-12-21
+  - title: "Ville d'Évry-Courcouronnes: règlement des établissements d'accueil de jeunes enfants 2026-2027"
+    url: https://data.evrycourcouronnes.fr/explore/dataset/deliberations0/files/0c9dfd6058e47235d35bf34aac5d3388/download/
+    accessedAt: 2026-12-21
   - title: "Cœur d'Essonne Agglomération: La Ribambelle"
     url: https://www.coeuressonne.fr/vos-services/petite-enfance/lieux-daccueil-enfants-parents-laep/
     accessedAt: 2026-12-21
   - title: "Étampois Sud-Essonne: soutien à la parentalité"
     url: https://www.caese.fr/vos-services/petite-enfance/soutien-a-la-parentalite/
+    accessedAt: 2026-12-21
   - title: "Étampois Sud-Essonne: plaquette du Jardin en bullant"
     url: https://www.caese.fr/wp-content/uploads/2025/03/JardinEnBullant.pdf
+    accessedAt: 2026-12-21
   - title: "CAF: portail monenfant.fr"
     url: https://www.monenfant.fr/
 reviewAt: 2027-01-05
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(12)/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/index.md
   targetSha: f77cde72199f3be439292e772ec97d7e32d858a0
@@ -143,32 +152,67 @@ radar:
       - accueil enfants
 ---
 
-## Mission retenue
-Refresh de l'article LAEP Essonne : ajouter les accueils de Massy et d'Évry-Courcouronnes, que l'article actuel ne couvre pas (il renvoie à monenfant.fr pour Massy, Palaiseau et Évry-Courcouronnes), tout en conservant les cinq adresses existantes (La Ribambelle, Le Jardin en bullant).
+<!-- article-image-credit -->
+*Photo: [Lionel Allorge](https://commons.wikimedia.org/wiki/File:Angerville_(Essonne)_le_9_avril_2015_-_10.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Les requêtes qui font vivre l'article cherchent précisément « laep massy » et « laep evry », deux villes absentes du contenu. Fait nouveau décisif : la Ville de Massy ouvre un LAEP le 4 janvier 2027 dans ses deux Relais Petite Enfance. L'article, publié le 9 décembre 2026, ne peut pas le mentionner. C'est une amélioration factuelle et datée, pas un simple signal Search Console.
+Quand on passe une grande partie de la journée avec un bébé ou un jeune enfant, les occasions de rencontrer d'autres adultes ne sont pas toujours nombreuses. En Essonne, les **lieux d'accueil enfants-parents (LAEP)** permettent aux petits de jouer avec d'autres enfants et à leurs proches de rencontrer des familles ou d'échanger avec des accueillants.
 
-## Décision du lecteur
-Savoir, selon sa commune et l'âge de son enfant, quel LAEP essonnien il peut rejoindre cette semaine ou à la rentrée de janvier, à quel horaire, et si l'accès demande une inscription, un paiement ou une résidence dans la commune.
+## Comment se déroule une première visite?
 
-## Faits à traiter
-- Massy, à partir du 4 janvier 2027, enfants de 0 à 4 ans accompagnés d'un parent, grand-parent ou adulte référent, gratuit, sans inscription, anonyme et confidentiel, deux professionnelles présentes : lundi 14h-16h au RPE de Villaine, 22 allée Albert Thomas, 91300 Massy ; mercredi 9h30-11h30 au RPE de Massy-Opéra, 5 rue de Montpellier, 91300 Massy. Fermés pendant les vacances scolaires et les jours fériés. La page ville parle des « familles massicoises » puis dit « Toutes les familles sont les bienvenues » : ne pas affirmer une ouverture à tout le département sans confirmation ; formuler prudemment et inviter les non-Massicois à vérifier auprès du RPE.
-- Évry-Courcouronnes : LAEP à la Maison des services publics Gisèle Halimi, 3 rue George Sand, 91000 Évry-Courcouronnes, lundi et mercredi 9h-11h30, hors vacances scolaires (règlement municipal 2026-2027). La page ville ne précise ni âge accueilli, ni gratuité, ni inscription, ni condition de résidence : vérifier ces points à la source avant toute affirmation, sinon les présenter comme à confirmer auprès de la ville plutôt que d'appliquer les règles générales CAF par défaut.
-- Préserver l'existant : La Ribambelle (itinérant, moins de 4 ans, transfert du mercredi à Égly jusqu'à nouvel ordre, interruptions de vacances) et Le Jardin en bullant (Angerville lundi, Étampes vendredi, divergence d'âge entre plaquette et page agglo déjà signalée). Revérifier rapidement que ces créneaux tiennent toujours, notamment la fermeture de Noël de La Ribambelle.
-- Ajuster le passage qui renvoie à monenfant.fr : Massy et Évry-Courcouronnes n'y sont plus des exemples d'adresses manquantes ; garder le portail CAF pour les autres communes (dont Palaiseau, non vérifiée ici).
+Contrairement à une crèche, un LAEP ne garde pas votre enfant en votre absence. Vous restez avec lui pendant la visite. Il peut explorer les jeux à son rythme, revenir vers vous ou observer les autres enfants avant de participer.
 
-## Sources de départ
-- Ville de Massy, page Petite Enfance, rubrique Parentalité : https://www.ville-massy.fr/vivre/grandir/petite-enfance/
-- Ville d'Évry-Courcouronnes, fiche annuaire du LAEP : https://evrycourcouronnes.fr/annuaire/lieu-daccueil-parents-enfants/?taxonomy=directory-thematic&pdf=1
-- Sources déjà citées dans l'article pour La Ribambelle, Le Jardin en bullant et la CAF.
+Il n'y a pas de programme imposé ni d'obligation de parler de sa vie personnelle. Les accueillants sont disponibles pour échanger sur les questions du quotidien, comme le sommeil ou l'entrée à l'école, sans remplacer une consultation médicale.
 
-## Affiliation
-Absence d'affiliation naturelle. Contenu de parentalité et de service public, sans logique de déplacement : ne pas ajouter d'hébergement ni de billet.
+Selon la [CAF](https://caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep), ces espaces reçoivent sans inscription les enfants de moins de six ans accompagnés d'un adulte familier, notamment un parent ou un grand-parent. Certains établissements accueillent des enfants plus jeunes uniquement. Les LAEP sont gratuits, avec parfois une petite participation demandée localement.
 
-## Continuations internes
-- Garder le renvoi monenfant.fr pour les communes non couvertes.
-- Ne pas créer d'article séparé Massy ou Évry : ces accueils prennent place dans ce guide départemental.
+Point important avant de vous déplacer: les accueils présentés ci-dessous sont interrompus pendant tout ou partie des vacances scolaires. Ne comptez donc pas sur une ouverture pendant les congés de Noël, et vérifiez les dates de reprise début janvier pour chaque lieu.
+
+## À Massy: un nouveau LAEP dès le 4 janvier 2027
+
+La Ville de Massy ouvre un LAEP **à partir du 4 janvier 2027**. Il ne faut pas s'y présenter avant cette date. L'accueil concerne les enfants de 0 à 4 ans, accompagnés d'un parent, d'un grand-parent ou d'un adulte référent.
+
+L'accueil est gratuit, sans inscription, anonyme et confidentiel. Deux professionnelles sont présentes pour écouter les familles. Deux créneaux hebdomadaires sont prévus, hors vacances scolaires et jours fériés:
+
+- Lundi de **14h à 16h** au Relais Petite Enfance de Villaine, 22 allée Albert Thomas.
+- Mercredi de **9h30 à 11h30** au Relais Petite Enfance de Massy-Opéra, 5 rue de Montpellier.
+
+La page de la Ville présente ce lieu comme destiné aux familles massicoises, tout en indiquant que toutes les familles sont les bienvenues. Si vous habitez une autre commune, mieux vaut vérifier avant de vous déplacer auprès du relais concerné, au 01 60 13 72 97 pour Villaine ou au 01 80 38 03 58 pour Massy-Opéra. Les coordonnées complètes figurent sur la [page petite enfance de la Ville de Massy](https://www.ville-massy.fr/vivre/grandir/petite-enfance/).
+
+## À Évry-Courcouronnes: lundi et mercredi matin
+
+Le LAEP d'Évry-Courcouronnes se trouve à la Maison des services publics Gisèle Halimi, 3 rue George Sand. Il accueille les tout-petits et leurs parents le **lundi et le mercredi de 9h à 11h30**, hors vacances scolaires, comme le confirme le règlement municipal des établissements d'accueil de jeunes enfants pour 2026-2027.
+
+C'est un espace de jeu et d'échange, avec des professionnels disponibles pour écouter et conseiller les familles. La [page de la Ville](https://evrycourcouronnes.fr/annuaire/lieu-daccueil-parents-enfants/?taxonomy=directory-thematic&pdf=1) ne précise ni l'âge maximal accueilli, ni si l'accès est gratuit et sans inscription, ni une éventuelle condition de résidence. Si votre enfant approche de l'entrée à l'école ou si vous habitez hors d'Évry-Courcouronnes, confirmez ces points auprès de la Ville avant votre première visite.
+
+## Au centre de l'Essonne: La Ribambelle
+
+Ce LAEP itinérant de Cœur d'Essonne Agglomération reçoit gratuitement les enfants de moins de quatre ans avec un proche, hors garde professionnelle. Les futurs parents peuvent aussi venir. Deux accueillants assurent les séances dans un cadre confidentiel.
+
+Les créneaux habituels sont de **8h45 à 11h45**:
+
+- Mardi à Ollainville, 5 rue de la Mairie, entrée derrière la Maison pour tous.
+- Mercredi à Égly, à la crèche rue Théophile-Le-Tiec, en remplacement provisoire du site d'Arpajon.
+- Jeudi à Cheptainville, 3 route de Marolles, au premier étage de la crèche collective.
+
+Pour les fêtes de fin d'année, La Ribambelle est fermée **du 22 au 31 décembre 2026**. La réouverture est annoncée le mardi 5 janvier à Ollainville, le mercredi 6 janvier à Égly et le jeudi 7 janvier à Cheptainville: le transfert du mercredi vers Égly vaut donc au moins pour cette reprise. Consultez la [page de La Ribambelle](https://www.coeuressonne.fr/vos-services/petite-enfance/lieux-daccueil-enfants-parents-laep/) avant votre visite. Elle précise également les autres interruptions: la deuxième semaine des vacances d'automne, d'hiver et de printemps, ainsi que la fermeture estivale de début juillet à début septembre.
+
+## Dans le sud du département: Le Jardin en bullant
+
+L'agglomération de l'Étampois Sud-Essonne organise deux matinées de jeu libre et de rencontre, de **9h à 11h30**, mais **une semaine sur deux** seulement:
+
+- Un lundi sur deux à Angerville, espace Simone Veil, 13 avenue du Général Leclerc: prochains rendez-vous les **11 et 25 janvier 2027**.
+- Un vendredi sur deux à Étampes, Maison de la petite enfance Serge Levrez, 21 rue Jean-Baptiste Eynard: prochains rendez-vous les **8 et 22 janvier 2027**.
+
+L'accueil concerne les enfants jusqu'à six ans, accompagnés d'un parent. Selon la [plaquette du Jardin en bullant](https://www.caese.fr/wp-content/uploads/2025/03/JardinEnBullant.pdf), il est gratuit, anonyme, confidentiel et sans inscription. Le calendrier complet des dates 2027 figure sur la [page de l'agglomération](https://www.caese.fr/vos-services/petite-enfance/soutien-a-la-parentalite/); en cas de doute, le service petite enfance répond au **01 64 59 27 27**.
+
+## Trouver un LAEP près de chez soi
+
+Ces accueils ne constituent pas un annuaire exhaustif. Pour trouver d'autres lieux, notamment autour de Palaiseau, utilisez le portail de la CAF [monenfant.fr](https://www.monenfant.fr/). Recherchez les lieux d'accueil enfants-parents à partir de votre commune ou de votre code postal.
+
+Si vous venez avec plusieurs enfants d'âges différents, vérifiez auprès du gestionnaire si les frères et sœurs plus âgés peuvent accompagner le tout-petit. Le service petite enfance de votre mairie peut également vous orienter vers un accueil de proximité.
+
+Pour d'autres activités à partager avec vos enfants, découvrez nos [idées de sorties en famille en Essonne](https://www.fam-space.fr/destinations/ile-de-france/essonne/).
 
 ## Article source exact à préserver et améliorer
 
