@@ -96,10 +96,21 @@ jobs:
           fi
 
           update_publication_ready() {
+            local channel="${1:-departement}"
+            local state_name="publication-state.json"
+            local runtime_name="publication-runtime.md"
+            if [ "$channel" = "region" ]; then
+              state_name="publication-region-state.json"
+              runtime_name="publication-region-runtime.md"
+            fi
             git checkout -B publication-runtime-source origin/master
             git reset --hard origin/master
             git clean -fd
-            node scripts/render-publication-runtime.mjs               --phase 1               --output "$RUNNER_TEMP/publication-runtime.md"
+            if [ "$channel" = "region" ]; then
+              node scripts/render-publication-runtime.mjs --channel region                 --phase 1 --output "$RUNNER_TEMP/$runtime_name"
+            else
+              node scripts/render-publication-runtime.mjs                 --phase 1                 --output "$RUNNER_TEMP/publication-runtime.md"
+            fi
 
             for attempt in 1 2 3; do
               if (
@@ -108,9 +119,9 @@ jobs:
                 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
                 git fetch origin main
                 git checkout -B publication-ready origin/main
-                printf '{\n  "phase": 1\n}\n' > publication-state.json
-                cp "$RUNNER_TEMP/publication-runtime.md" publication-runtime.md
-                git add publication-state.json publication-runtime.md
+                printf '{\n  "phase": 1\n}\n' > "$state_name"
+                cp "$RUNNER_TEMP/$runtime_name" "$runtime_name"
+                git add "$state_name" "$runtime_name"
                 if git diff --cached --quiet; then
                   exit 0
                 fi
@@ -126,12 +137,18 @@ jobs:
           }
 
           if [[ "$branch" =~ ^automation/publication- ]]; then
+            channel="departement"
+            state_name="publication-state.json"
+            if [[ "$branch" =~ ^automation/publication-region- ]]; then
+              channel="region"
+              state_name="publication-region-state.json"
+            fi
             completed_tag="automation-completed/${branch#automation/}"
             git fetch origin "refs/tags/$completed_tag:refs/tags/$completed_tag" 2>/dev/null || true
 
             if [ "$branch_exists" != true ]; then
               if git show-ref --verify --quiet "refs/tags/$completed_tag"; then
-                update_publication_ready
+                update_publication_ready "$channel"
                 echo "Publication déjà finalisée: $branch"
                 exit 0
               fi
@@ -148,7 +165,7 @@ jobs:
               fi
             fi
 
-            state_file="../bridge/publication-state.json"
+            state_file="../bridge/$state_name"
             phase="$(node ../fam-space/scripts/process-publication-request.mjs state-read "$state_file" phase)"
             active_branch="$(node ../fam-space/scripts/process-publication-request.mjs state-read "$state_file" activeBranch)"
             if [ "$phase" != "4" ] || [ "$active_branch" != "$branch" ]; then
@@ -187,16 +204,16 @@ jobs:
 
             if git show-ref --verify --quiet "refs/tags/$completed_tag"; then
               git push origin --delete "$branch" || true
-              update_publication_ready
+              update_publication_ready "$channel"
               echo "Publication déjà finalisée: $branch"
               exit 0
             fi
 
-            bash .github/scripts/process-publication-stage.sh               "$automation_commit" "$stage_file" "$branch"
+            bash .github/scripts/process-publication-stage.sh               "$automation_commit" "$stage_file" "$branch" "$channel"
 
             git push origin --delete "$branch" || true
             git fetch origin master
-            update_publication_ready
+            update_publication_ready "$channel"
             echo "Publication finalisée et branche supprimée: $branch"
             exit 0
           fi

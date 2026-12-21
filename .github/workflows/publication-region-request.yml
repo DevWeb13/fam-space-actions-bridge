@@ -1,0 +1,212 @@
+name: Publication region request
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - publication-region-request.md
+  workflow_dispatch:
+    inputs:
+      bootstrap:
+        description: "Générer l'état et le runtime région de phase 1 (refusé si un cycle est en cours)"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: fam-space-master-write
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  bootstrap:
+    if: github.event_name == 'workflow_dispatch' && inputs.bootstrap
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le bridge
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          path: bridge
+      - name: Récupérer Fam Space
+        uses: actions/checkout@v4
+        with:
+          repository: DevWeb13/fam-space-qwik
+          ref: master
+          token: ${{ secrets.FAM_SPACE_TOKEN }}
+          fetch-depth: 0
+          path: fam-space
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.1"
+          cache: npm
+          cache-dependency-path: fam-space/package-lock.json
+      - name: Installer les dépendances
+        working-directory: fam-space
+        run: npm ci --no-audit --no-fund
+      - name: Générer état et runtime région phase 1
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd bridge
+          if [ -f publication-region-request.md ] && [ "$(tr -d '\r\n' < publication-region-request.md)" != "# Ready" ]; then
+            echo "Demande région non consommée : bootstrap refusé." >&2
+            exit 1
+          fi
+          if [ -f publication-region-state.json ]; then
+            phase="$(node ../fam-space/scripts/process-publication-request.mjs state-read publication-region-state.json phase)"
+            active="$(node ../fam-space/scripts/process-publication-request.mjs state-read publication-region-state.json activeBranch)"
+            if [ "$phase" != "1" ] || [ -n "$active" ]; then
+              echo "Cycle région en cours : bootstrap refusé." >&2
+              exit 1
+            fi
+          fi
+          cd ../fam-space
+          node scripts/render-publication-runtime.mjs --channel region             --phase 1 --output ../bridge/publication-region-runtime.md
+          cd ../bridge
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf '{\n  "phase": 1\n}\n' > publication-region-state.json
+          printf '# Ready\n' > publication-region-request.md
+          git add publication-region-state.json publication-region-runtime.md publication-region-request.md
+          if git diff --cached --quiet; then
+            echo "Bootstrap région déjà à jour."
+            exit 0
+          fi
+          git commit -m "state: Publication region ready"
+          git push origin HEAD:main
+
+  process:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer la requête
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          path: bridge
+
+      - name: Ignorer le marqueur prêt
+        id: ready
+        working-directory: bridge
+        shell: bash
+        run: |
+          if [ "$(tr -d '\r\n' < publication-region-request.md)" = "# Ready" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Récupérer Fam Space
+        if: steps.ready.outputs.skip != 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: DevWeb13/fam-space-qwik
+          ref: master
+          token: ${{ secrets.FAM_SPACE_TOKEN }}
+          fetch-depth: 0
+          path: fam-space
+
+      - name: Préparer Node
+        if: steps.ready.outputs.skip != 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.1"
+          cache: npm
+          cache-dependency-path: fam-space/package-lock.json
+
+      - name: Installer les dépendances
+        if: steps.ready.outputs.skip != 'true'
+        working-directory: fam-space
+        run: npm ci --no-audit --no-fund
+
+      - name: Traiter la requête Publication région
+        if: steps.ready.outputs.skip != 'true'
+        id: process
+        working-directory: fam-space
+        shell: bash
+        run: |
+          set -euo pipefail
+          before="$(sha256sum ../bridge/bridge-request.txt | cut -d' ' -f1)"
+          bash .github/scripts/process-publication-request.sh             ../bridge/publication-region-request.md             ../bridge/publication-region-state.json             ../bridge/publication-region-runtime.md             ../bridge/bridge-request.txt region
+          after="$(sha256sum ../bridge/bridge-request.txt | cut -d' ' -f1)"
+          if [ "$before" = "$after" ]; then
+            echo "bridge_request_changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "bridge_request_changed=true" >> "$GITHUB_OUTPUT"
+          fi
+          cp ../bridge/publication-region-state.json "$RUNNER_TEMP/publication-region-state.json"
+          cp ../bridge/publication-region-runtime.md "$RUNNER_TEMP/publication-region-runtime.md"
+          if [ "$before" != "$after" ]; then
+            cp ../bridge/bridge-request.txt "$RUNNER_TEMP/bridge-request.txt"
+          fi
+
+      - name: Enregistrer l'état région et remettre l'entrée à zéro
+        id: save
+        if: steps.ready.outputs.skip != 'true' && steps.process.outcome == 'success'
+        working-directory: bridge
+        shell: bash
+        env:
+          BRIDGE_REQUEST_CHANGED: ${{ steps.process.outputs.bridge_request_changed }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # La finalisation Publication part directement par workflow_dispatch.
+          # Ne pas écraser bridge-request.txt, partagé avec les Destinations.
+
+          for attempt in 1 2 3; do
+            # Les changements locaux ont été sauvegardés dans RUNNER_TEMP.
+            # Repartir d'un arbre propre avant le changement de branche Git.
+            git reset --hard HEAD
+            git fetch origin main
+            git checkout -B publication-request-state origin/main
+            if [ -f "$RUNNER_TEMP/publication-region-state.json" ]; then
+              cp "$RUNNER_TEMP/publication-region-state.json" publication-region-state.json
+            fi
+            if [ -f "$RUNNER_TEMP/publication-region-runtime.md" ]; then
+              cp "$RUNNER_TEMP/publication-region-runtime.md" publication-region-runtime.md
+            fi
+            printf '# Ready\n' > publication-region-request.md
+
+            git add publication-region-request.md
+            if [ -f "$RUNNER_TEMP/publication-region-state.json" ]; then
+              git add publication-region-state.json
+            fi
+            if [ -f "$RUNNER_TEMP/publication-region-runtime.md" ]; then
+              git add publication-region-runtime.md
+            fi
+            if git diff --cached --quiet; then
+              echo "saved=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git commit -m "state: advance Publication region runtime"
+            if git push origin HEAD:main; then
+              echo "saved=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+
+          echo "Impossible d'enregistrer l'état Publication après 3 tentatives." >&2
+          exit 1
+
+      - name: Déclencher la finalisation Publication région
+        if: steps.save.outputs.saved == 'true' && steps.process.outputs.bridge_request_changed == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          IFS='|' read -r branch commit nonce < "$RUNNER_TEMP/bridge-request.txt"
+          if [[ ! "$branch" =~ ^automation/publication- ]] || [[ ! "$commit" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Signal de finalisation Publication région invalide." >&2
+            exit 1
+          fi
+          gh workflow run fam-space-bridge.yml --repo "$GITHUB_REPOSITORY" --ref main -f "automation_branch=$branch" -f "automation_commit=$commit"
