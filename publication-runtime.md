@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,76 +14,126 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Ille-et-Vilaine
 - Région: Bretagne
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Le Manoir de l'Automobile et des Vieux Métiers à Lohéac, en Ille-et-Vilaine. Titre de travail : « Manoir de l'Automobile à Lohéac en famille : 400 véhicules, vieux métiers et visite gratuite avant 10 ans ». Angle : une grande sortie couverte, utile toute l'année et surtout en hiver, entre Rennes et Redon. Le musée rassemble plus de 400 véhicules de collection sur environ 15 000 m², des voitures anciennes aux Formule 1, avec aussi des motos, des vélos, des véhicules hippomobiles, des miniatures et une vingtaine de boutiques et ateliers de vieux métiers reconstitués. Le site officiel met en avant le parcours « Les incontournables de Michel Hommell », avec audioguide, vidéos et anecdotes du fondateur.
-
-## Besoin du lecteur
-Le lecteur doit savoir si la visite vaut le déplacement avec des enfants d'âges différents, ce qu'on y voit concrètement au-delà des voitures, combien de temps prévoir et comment organiser la demi-journée. Il doit aussi connaître les horaires selon la saison, la fermeture du lundi hors juillet et août, les tarifs par âge, la gratuité avant 10 ans accompagné des parents, l'intérêt de l'audioguide ou de l'application, la restauration dans le village à 800 m, l'accessibilité et l'interdiction des chiens dans le musée.
-
-## Valeur éditoriale
-Le sujet sort des zones déjà très couvertes récemment, Rennes et Saint-Malo, et donne une idée de sortie dans le sud du département. Il ne se réduit pas à un musée de voitures pour passionnés : les vieux métiers, les miniatures, les véhicules hippomobiles et les voitures de film cités par le site officiel peuvent parler aussi aux enfants peu sensibles à la mécanique. Faits décisifs vérifiés sur le site officiel le 21 décembre 2026 : de septembre à juin, ouverture du mardi au dimanche et les jours fériés de 10 h à 13 h et de 14 h à 19 h, fermeture le lundi sauf lundi férié, le 25 décembre et le 1er janvier ; en juillet et août, ouverture tous les jours de 10 h à 19 h ; adulte 15 €, enfant de 10 à 16 ans 11 €, gratuit pour les moins de 10 ans accompagnés des parents ; audioguide 5 €, application smartphone 3 € ; billetterie sur place ; prévoir 2 à 3 heures de visite ; restauration dans le village à 800 m ; chiens non autorisés. L'adresse relevée est 4 rue de la Cour Neuve, 35550 Lohéac. Les chiffres de collection et le détail des espaces sont à recouper à la phase suivante avant rédaction définitive.
-
-## Affiliation
-Aucune offre billet partenaire n'a été trouvée pour ce musée chez Tiqets, GetYourGuide ou Klook après recherche ciblée, et le site officiel indique une billetterie sur place. Ne pas inventer de lien billet. Piste secondaire hébergement vérifiée : Expedia.fr dispose d'une page hôtels à Lohéac, https://www.expedia.fr/Loheac-Hotel.d3000037350.Voyage-Guide-Hotels , qui met notamment en avant des établissements vers Bruz et le sud de Rennes, dont le Brit Hotel Ker Lann Aeroport - Parc Expo présenté comme adapté aux familles. Cette piste ne sert que pour les familles qui transforment la sortie en week-end entre Rennes, Redon et Brocéliande. Aucun tarif, aucune disponibilité et aucune capacité familiale précise ne sont affirmés ici : à revérifier sur la fiche exacte avant tout lien dans l'article. Si la revérification ne donne pas d'offre familiale claire et proche, l'article peut rester sans hébergement forcé.
-
-## Sources de départ
-- Site officiel du Manoir de l'Automobile et des Vieux Métiers, horaires, tarifs, audioguide, durée de visite et règles pratiques : http://www.manoir-automobile.fr/
-- European Route of Industrial Heritage, fiche du musée pour recouper la taille de la collection, les miniatures, les vieux métiers et le circuit : https://www.erih.net/i-want-to-go-there/site/the-manor-of-the-automobile-and-old-trades?tx_erihsites_erihmap%5BgetVars%5D%5Baction%5D=getpage&tx_erihsites_erihmap%5BgetVars%5D%5Bsites%5D=55&cHash=b897712b5236259bcc87e79f8dcc3515
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Manoir de l'Automobile à Lohéac en famille: 400 véhicules, vieux métiers et visite gratuite avant 10 ans"
+subtitle: "Une grande sortie couverte entre Rennes et Redon, qui parle aussi aux enfants peu sensibles à la mécanique"
+summary: "À Lohéac, plus de 400 véhicules, des vieux métiers et des miniatures: horaires, tarifs et conseils pour visiter le Manoir en famille."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Manoir de l'Automobile Lohéac"
+  - "musée automobile Ille-et-Vilaine famille"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Lohéac"
+  department: "Ille-et-Vilaine"
+  region: "Bretagne"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Manoir de l'Automobile et des Vieux Métiers de Lohéac, site officiel"
+    url: "http://www.manoir-automobile.fr/"
+  - title: "European Route of Industrial Heritage, fiche du Manoir de l'Automobile"
+    url: "https://www.erih.net/i-want-to-go-there/site/the-manor-of-the-automobile-and-old-trades?tx_erihsites_erihmap%5BgetVars%5D%5Baction%5D=getpage&tx_erihsites_erihmap%5BgetVars%5D%5Bsites%5D=55&cHash=b897712b5236259bcc87e79f8dcc3515"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Lohéac, dans le sud de l'Ille-et-Vilaine, entre Rennes et Redon, le Manoir de l'Automobile et des Vieux Métiers est une sortie couverte qui fonctionne toute l'année. On y vient pour les voitures, bien sûr, mais les enfants qui ne s'intéressent pas à la mécanique y trouvent aussi des boutiques anciennes reconstituées, des miniatures et des véhicules à cheval. C'est ce mélange qui rend la visite plus facile à partager en famille qu'un musée automobile classique.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Plus de 400 véhicules, mais pas seulement des voitures
+
+La collection rassemble plus de 400 véhicules sur près de 14 000 m², dans d'anciens bâtiments de ferme, selon la [fiche de l'European Route of Industrial Heritage](https://www.erih.net/i-want-to-go-there/site/the-manor-of-the-automobile-and-old-trades?tx_erihsites_erihmap%5BgetVars%5D%5Baction%5D=getpage&tx_erihsites_erihmap%5BgetVars%5D%5Bsites%5D=55&cHash=b897712b5236259bcc87e79f8dcc3515). On y croise des Cadillac, des Rolls-Royce, des Ferrari, des Lamborghini et des Formule 1. La plus ancienne voiture exposée est une De Dion-Bouton de 1899.
+
+À côté des automobiles, le musée présente plus d'une trentaine de véhicules hippomobiles, une cinquantaine de motos et de vélos, ainsi qu'un espace de modèles réduits avec des dioramas et environ 3 000 miniatures. Pour un enfant, ces petites voitures et les scènes miniatures offrent souvent une pause bienvenue entre deux grandes salles.
+
+## Les vieux métiers, l'autre moitié de la visite
+
+Une vingtaine de boutiques et d'ateliers du début du XXe siècle sont reconstitués: coiffeur, chapelier, boucher, dentiste, couturière ou encore taxidermiste. Ces décors donnent des points de repère concrets aux plus jeunes. On peut leur demander de repérer les outils, les enseignes et les objets du quotidien, plutôt que de seulement regarder les carrosseries.
+
+Le musée a été ouvert en 1988 par Michel Hommell, collectionneur depuis ses 18 ans. Le [site officiel du Manoir](http://www.manoir-automobile.fr/) met en avant le parcours « Les incontournables de Michel Hommell », suivi avec un audioguide ou une application smartphone. L'audioguide coûte 5 € et l'application 3 €. Ils comprennent des vidéos et des anecdotes du fondateur. Avec des enfants jeunes, l'application peut suffire pour les parents, pendant que les enfants regardent librement. Avec des adolescents, l'audioguide donne plus de matière sur les modèles les plus marquants.
+
+Le site officiel signale aussi des voitures de film parmi les nouveautés, comme la Peugeot 407 de Taxi 5 et deux voitures du film Michel Vaillant. Ce type de modèle parle souvent plus vite aux enfants que les noms de marques.
+
+## Combien de temps prévoir
+
+Le musée conseille de prévoir 2 à 3 heures de visite. En famille, mieux vaut viser une demi-journée sans chercher à tout lire. La surface est grande et les enfants fatiguent avant d'avoir tout vu. Choisir quelques salles, passer par les miniatures et les vieux métiers, puis revenir vers les voitures préférées est plus agréable qu'un parcours complet au pas de course.
+
+Hors juillet et août, la coupure de midi compte dans l'organisation. Arriver dès 10 h permet de visiter avant le déjeuner. Arriver en début d'après-midi laisse aussi le temps de faire le tour sans courir avant la fermeture à 19 h.
+
+## Horaires et tarifs
+
+De septembre à juin, le Manoir est ouvert du mardi au dimanche et les jours fériés, de 10 h à 13 h puis de 14 h à 19 h. Il est fermé le lundi, sauf les lundis fériés, ainsi que le 25 décembre et le 1er janvier. En juillet et août, il ouvre tous les jours de 10 h à 19 h, sans coupure le midi. Ces informations sont celles du [site officiel](http://www.manoir-automobile.fr/).
+
+L'entrée coûte 15 € pour un adulte et 11 € pour un enfant de 10 à 16 ans. Les enfants de moins de 10 ans accompagnés de leurs parents entrent gratuitement. Pour deux adultes avec deux enfants de moins de 10 ans, la visite revient donc à 30 €, hors audioguide ou application.
+
+La billetterie se fait sur place. Il n'est pas nécessaire de chercher un billet chez un revendeur pour ce musée.
+
+## Ce qu'il faut savoir avant de partir
+
+Le Manoir se trouve au 4 rue de la Cour Neuve, 35550 Lohéac. La restauration se fait dans le village, à environ 800 m. Prévoyez donc le déjeuner ou le goûter en dehors du musée, surtout si vous arrivez en fin de matinée.
+
+Le musée est accessible aux personnes en situation de handicap, avec un tarif réduit annoncé sur le site officiel. Les chiens ne sont pas autorisés dans l'enceinte du musée, hors chiens guides ou d'assistance.
+
+Pour une famille qui séjourne entre Rennes, Redon et Brocéliande, Lohéac peut s'intégrer à un week-end sans y consacrer une journée entière. En hiver ou un jour de pluie, c'est aussi une alternative solide aux sorties extérieures du sud du département, à condition d'éviter le lundi hors été.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -112,4 +162,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
