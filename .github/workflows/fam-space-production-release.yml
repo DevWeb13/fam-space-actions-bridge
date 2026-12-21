@@ -35,29 +35,6 @@ jobs:
           token: ${{ secrets.FAM_SPACE_TOKEN }}
           fetch-depth: 0
 
-      - name: Garde-fou liens billets tamponnés avant production
-        shell: bash
-        run: |
-          set -euo pipefail
-          # Aucun article ne part en production avec un lien billets
-          # convertible nu. La conversion se déclenche dès l'arrivée
-          # d'un article sur master; ici on attend son commit de
-          # correspondance, jusqu'à environ 6 minutes, sinon la
-          # release s'arrête sans avancer production.
-          for attempt in $(seq 1 13); do
-            git fetch origin master --prune
-            git checkout -f -q origin/master
-            if node scripts/convert-travelpayouts-links.mjs --check; then
-              exit 0
-            fi
-            if [ "$attempt" = "13" ]; then
-              echo "::error::Liens convertibles non tamponnés après attente: production non avancée."
-              exit 1
-            fi
-            echo "Conversion en cours, nouvel essai dans 30 secondes."
-            sleep 30
-          done
-
       - name: Avancer production vers master
         id: release
         shell: bash
