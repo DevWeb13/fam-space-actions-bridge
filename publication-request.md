@@ -1,1 +1,35 @@
-# Ready
+---
+action: start
+---
+
+## Sujet retenu
+Équiper ou rééquiper sa maison en Sarthe sans acheter dans la précipitation : aide ménager et mobilier de la Caf de la Sarthe, électroménager reconditionné chez Envie Maine et achat d'occasion solidaire, notamment chez Emmaüs Sarthe.
+
+Titre de travail : « Équiper sa maison en Sarthe : aide Caf jusqu'à 600 €, Envie Maine et occasion solidaire ».
+
+Angle principal : l'ordre des démarches change tout. La Caf de la Sarthe peut aider des parents à acheter ou renouveler un équipement indispensable, dans la limite de 600 €, mais la demande repose sur un devis, passe en commission et l'argent est versé au magasin. Acheter d'abord, surtout entre particuliers ou sur internet, peut donc faire perdre l'aide. L'article doit guider les familles avant l'achat, puis présenter les solutions de réemploi pour celles qui ne remplissent pas les conditions ou qui ont besoin d'un équipement hors liste.
+
+## Besoin du lecteur
+Le lecteur doit savoir s'il peut demander l'aide, pour quels équipements, quel montant il peut espérer et quelle part serait une subvention ou un prêt à rembourser. Il doit comprendre les conditions locales : parent d'au moins un enfant de moins de 20 ans ou à naître après le 7e mois de grossesse, quotient familial inférieur ou égal à 700 €, situations familiales acceptées, devis détaillé à son nom ne dépassant pas 600 € et achats exclus.
+
+Il doit aussi savoir quoi faire concrètement, dans le bon ordre : choisir l'équipement, obtenir le devis, déposer le formulaire, attendre la réponse de la commission, signer les contrats, puis retirer le matériel après notification du paiement au magasin. Enfin, il doit pouvoir comparer avec l'occasion garantie ou solidaire, en distinguant ce qui peut entrer dans le dossier Caf et ce qui relève seulement d'un achat à petit prix sans aide.
+
+## Valeur éditoriale
+La valeur de l'article est locale et pratique, pas une reprise générale des aides Caf. En Sarthe, l'aide ménager et mobilier est plafonnée à 600 € : pour un quotient familial de 0 à 550 €, elle se compose de 50 % de subvention et 50 % de prêt ; entre 551 et 700 €, elle prend la forme d'un prêt à 100 %. La liste couvre notamment lave-linge, réfrigérateur, cuisinière, matelas, cadre de lit, lits superposés, armoire, bureau, table et chaises. Le dépliant Caf mis à jour en janvier 2026 ajoute des plafonds par article, par exemple 200 € pour un matelas de 90 cm, 100 € pour un bureau et 70 € pour une chaise de bureau, ainsi que des exclusions comme le mobilier fantaisie et les solutions tout en un.
+
+Trois distinctions doivent être très claires pour éviter les erreurs coûteuses. Premièrement, les achats entre particuliers, sur internet et par correspondance sont exclus du dispositif. Deuxièmement, l'occasion n'est acceptée que chez une entreprise de vente et réparation enregistrée, avec produits garantis, ou auprès d'une association à vocation sociale comme Emmaüs ou la Croix-Rouge. Troisièmement, le partenariat Caf et Envie Maine prévoit la prise en charge des frais de livraison de l'électroménager, indiqués à 29 € pour la couronne mancelle, et des extensions de garantie à deux ans, indiquées à 20 € par appareil, dans le cadre de la convention.
+
+L'article peut mentionner brièvement deux dispositifs voisins sans les confondre avec l'aide principale : l'aide informatique jusqu'à 550 €, sous conditions, et l'aide au projet personnalisé pour certaines installations ou réaménagements, qui exige une démarche avec un travailleur social. Il doit aussi signaler que les aides sont accordées sous réserve des disponibilités financières de la Caf, selon le dépliant de janvier 2026. Aucun montant ne doit être présenté comme automatique.
+
+Pour le réemploi hors dossier Caf, Envie Maine collecte, répare, nettoie, teste et revend des équipements électriques et électroniques ; le réseau Envie annonce des appareils rénovés avec une garantie nationale de deux ans. Emmaüs Sarthe repose sur le don et la récupération de meubles et d'objets réparés, reconditionnés ou revendus. Les sites et horaires de vente d'Emmaüs Sarthe doivent être revérifiés au moment de la rédaction sur le site officiel, car les pages consultées mélangent d'anciennes informations de sites et des fermetures ou déménagements ; ne pas recopier une adresse ou un horaire sans confirmation actuelle.
+
+Sujets écartés pendant la recherche : rénovation énergétique en Sarthe, utile mais très technique, avec des règles 2026 changeantes et un risque élevé d'imprécision sur les aides ; jardins familiaux et compost au Mans, matière saisonnière et distributions d'automne déjà passées ; repair cafés sarthois, dates trop dispersées pour un guide départemental solide ; location d'une maison de vacances en Sarthe, hors de la description maison familiale de l'affectation et trop proche des articles récents sur l'hébergement au Mans ; ressourceries seules, déjà traitées par Fam Space dans d'autres départements et moins utiles ici sans le volet Caf propre à la Sarthe. Aucun doublon avec les articles sarthois récents fournis dans l'affectation.
+
+## Affiliation
+Aucune offre partenaire pertinente n'a été vérifiée pour ce sujet, et il ne faut pas en forcer une. Les partenaires disponibles relèvent du voyage : hébergement, location de vacances, billets, city pass, location de voiture ou de vélo, transferts, consigne à bagages et vols. Aucun ne répond au besoin d'équiper son logement principal en Sarthe. Une consigne à bagages au Mans, une location de voiture classique ou un hébergement n'aideraient pas le lecteur à acheter un lave-linge, un lit ou une table, et affaibliraient la confiance dans un article d'aide aux familles. Le brief assume donc clairement l'absence d'affiliation pour ce sujet.
+
+## Sources de départ
+- Caf de la Sarthe, « Equipez votre logement » : conditions, quotient familial, montant de 600 €, répartition subvention et prêt, équipements éligibles, devis, exclusions, occasion autorisée, partenariat Envie Maine, aide informatique et aide au projet personnalisé. https://www.caf.fr/allocataires/caf-de-la-sarthe/offre-de-service/logement/equipez-votre-logement
+- Caf de la Sarthe, dépliant « Aides financières », mise à jour janvier 2026 : conditions obligatoires, plafonds par article de literie et mobilier, exclusions, étude en commission, contrats, versement au magasin sous 14 jours, retrait après notification, contact du service accompagnement et aides aux familles. https://www.caf.fr/sites/default/files/medias/721/Allocataires/Documents_Allocataires/Aides_financieres_individuelles/Caf_Sarthe_depliant_literie_mobilier_2026_caf_fr.pdf
+- Réseau Envie, fiche Envie Maine au Mans : collecte, reconditionnement et revente d'équipements électriques et électroniques, appareils réparés, nettoyés et testés, garantie nationale Envie de deux ans sur les appareils électroménagers rénovés. https://www.envie.org/magasin-reseau-envie/envie-maine-erg-le-mans/
+- Emmaüs Le Mans Sarthe, présentation officielle : modèle fondé sur le don et la récupération de meubles et d'objets, réparation, reconditionnement et vente. Revérifier les sites et horaires actuels avant toute mention précise. https://emmaus72.fr/presentation/
