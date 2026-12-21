@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,26 +71,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "La Folle Journée de Nantes 2027 en famille: découvrir Beethoven avec les enfants"
 subtitle: Concerts pour bébés, récits au piano et formats courts pour choisir une première rencontre avec la musique classique.
-summary: "Du 27 au 31 janvier 2027, découvrez Beethoven à Nantes avec les enfants: concerts adaptés, tarifs familiaux, réservations et déplacements."
+summary: "Du 27 au 31 janvier 2027, découvrez Beethoven à Nantes avec les enfants: concerts adaptés, tarif Tribu, bourse de revente, trains du festival et accès aux salles."
 slug: la-folle-journee-de-nantes-2027-en-famille-decouvrir-beethoven-avec-les-enfants
 status: published
 publishedAt: 2026-12-08T17:34:51+01:00
 updatedAt: null
 eventEndsAt: 2027-01-31
 category: evenements
-readingTime: 5
+readingTime: 6
 publicationOrigin: region
 location:
   city: Nantes
@@ -116,6 +119,12 @@ sources:
     url: https://follejournee.fr/fr/page/faq-1
   - title: "La Folle Journée: modifications du programme"
     url: https://follejournee.fr/fr/page/liste-des-erratum
+  - title: "Reelax Tickets: bourse officielle de La Folle Journée de Nantes"
+    url: https://reelax-tickets.com/o/folle-journee/list
+  - title: "TER Pays de la Loire: billet Live La Folle Journée"
+    url: https://www.ter.sncf.com/pays-de-la-loire/tarifs-cartes/petits-prix/billet-live/la-folle-journee
+  - title: "TER BreizhGo: offre festival La Folle Journée"
+    url: https://www.ter.sncf.com/bretagne/decouvrir/festivals/folle-journee
   - title: "Seven Urban Suites Nantes Centre: chambres et capacités d’accueil"
     url: https://www.7urbansuites.fr/rooms
   - title: "Seven Urban Suites Nantes Centre: équipement des appartements deux pièces"
@@ -126,7 +135,7 @@ affiliate:
   destination: Nantes
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(12)/la-folle-journee-de-nantes-2027-en-famille-decouvrir-beethoven-avec-les-enfants/index.md
   targetSha: a495a3557629070d480f87796068b25b7197297b
@@ -153,33 +162,87 @@ radar:
       - concerts pour bébés Nantes
 ---
 
-## Mission retenue
-Refresh de l'article sur la Folle Journée de Nantes 2027 en famille, publié le 8 décembre 2026. Le choix des concerts selon l'âge, le tarif Tribu, la Grande Halle à 2 € et les transports Naolib sont déjà bien traités. Il manque trois informations pratiques apparues ou précisées depuis: la bourse officielle de revente, les offres de train festival et les règles d'accès aux salles satellites.
+Du **27 au 31 janvier 2027**, La Folle Journée invite les familles à écouter de la musique classique en direct, à la Cité des Congrès et dans plusieurs lieux de Nantes. Pour cette édition [« Galaxies Beethoven »](https://metropole.nantes.fr/que-faire-a-nantes/agenda/80296223_la-folle-journee-de-nantes-2027-ouverture-billetterie-le-5-decembre), le festival célèbre les 200 ans de la mort du compositeur et explore ses influences comme son héritage.
 
-## Pourquoi cette mission
-Le snapshot du jour marque cet article en chute rapide d'impressions, cause non établie. Surtout, la FAQ officielle annonce l'ouverture des ventes de la bourse officielle de revente Reelax Tickets le vendredi 18 décembre, après la publication de l'article. Une famille qui trouve son concert complet n'a aujourd'hui aucune réponse dans la page, alors que la billetterie est ouverte depuis le 5 décembre et que les places partent.
+Avec les enfants, plusieurs portes d’entrée sont possibles: un concert conçu pour les bébés, une histoire accompagnée au piano ou un orchestre dont on découvre les instruments. Inutile de connaître les sonates de Beethoven pour apprécier une mélodie, un changement de rythme ou les gestes des musiciens.
 
-## Décision du lecteur
-Savoir, avant de réserver ou de se déplacer, comment obtenir des places si le concert visé est complet, comment venir à Nantes en train à tarif réduit, et à quelle heure arriver selon la salle, pour organiser la journée sans stress avec des enfants.
+## Avec un tout-petit, choisir un concert conçu pour lui
 
-## Faits à traiter
-- Bourse officielle de revente et d'achat Reelax Tickets: ouverture des ventes le vendredi 18 décembre 2026, plateforme officielle liée depuis la FAQ du festival. Point décisif à dire clairement: elle concerne uniquement les billets au tarif plein. Une famille au tarif Tribu ou réduit ne doit pas compter dessus pour compléter ses places à ce tarif.
-- Train: billet Live TER Pays de la Loire à 5 € le trajet sur les trains et cars régionaux utilisés pour se rendre au festival; billet festival SNCF Voyageurs TER BreizhGo à tarif réduit au départ des gares bretonnes, réservations ouvertes depuis le 10 décembre sur le site SNCF BreizhGo. Vérifier les conditions exactes sur les pages officielles avant d'affirmer un prix ou une période.
-- Accès aux salles: lieux satellites (Espace CIC Ouest, Conservatoire, Lieu Unique, Chapelle de l'Immaculée, Musée d'arts, Théâtre Graslin, Planétarium) accessibles uniquement 30 minutes avant le concert; entrée par le parvis de la Grande Halle à la Cité des Congrès pendant les travaux du Grand Auditorium; places numérotées salle Orphée, auditorium du Conservatoire et Théâtre Graslin, placement libre ailleurs; accès pouvant être refusé après le début du concert.
-- Détails famille utiles de la FAQ: vestiaire et dépôt de bagages à la Cité des Congrès à 2 €; nourriture, bouteilles d'eau et gourdes autorisées sur le site mais pas de repas dans les salles; billet de concert au Musée d'arts donnant accès gratuit au musée le jour même.
-- À préserver tel quel: les concerts bébés et leurs réserves (créneau scolaire du 29 janvier à confirmer), le tarif Tribu et ses justificatifs, la Grande Halle à 2 € avec vente le 14 janvier 2027, la gratuité Naolib deux heures avant et après, la navette Cité-Conservatoire du vendredi au dimanche, et l'hébergement existant.
+La [sélection officielle pour les familles](https://follejournee.fr/fr/page/venir-avec-des-enfants) comprend deux propositions pour les bébés: l’Orchestre Lamoureux et le Quatuor Anches Hantées.
 
-## Sources de départ
-- La Folle Journée, FAQ officielle 2027: bourse Reelax et limite tarif plein, TER Live 5 € et BreizhGo, accès satellites 30 minutes avant, places numérotées, vestiaire, nourriture et gourdes. https://www.follejournee.fr/page/faq-1
-- La Folle Journée, page venir en famille et liste des erratums déjà citées dans l'article, à reconsulter pour tout changement de programme. https://follejournee.fr/fr/page/venir-avec-des-enfants
-- TER Pays de la Loire et SNCF BreizhGo, pages officielles des offres festival, à ouvrir pour les conditions exactes avant rédaction.
+**Samedi 30 janvier à 9h45**, le Quatuor Anches Hantées annonce [*Un Orchestre en Poche*, pour les 0-3 ans](https://www.quatuorancheshantees.com/lautre-saison-nantes-44-concert-pour-les-0-3-ans/), à la Cité des Congrès. La fiche des artistes ne précise ni la salle ni la durée: consultez ces indications dans la billetterie avant de réserver. Ce rendez-vous du week-end peut constituer à lui seul la sortie du matin.
 
-## Affiliation
-Conserver l'hébergement existant: Seven Urban Suites Nantes Centre sur Booking.com, 10 rue Konrad Adenauer à Nantes. Identité, adresse, appartement une chambre pour quatre personnes et coin cuisine revérifiés ce jour par repli web (fiche Expedia du même établissement et pages de l'hôtel déjà citées dans l'article). Ne pas affirmer de prix ni de disponibilité pour les dates du festival: formulation conditionnelle invitant à vérifier capacité, prix total, lit bébé et annulation à la réservation. Aucun billet partenaire à ajouter, la billetterie du festival étant directe.
+Le [*Bébé Concerts Beethoven* de l’Orchestre Lamoureux](https://orchestrelamoureux.com/concerts/bebe-concerts-beethoven-2/), dirigé par Adrien Perruchon, propose de chanter, danser et jouer autour de la musique du compositeur, jusqu’à l’*Ode à la joie*. Attention au créneau du vendredi 29 janvier à 9h30, salle Orphée: le [programme scolaire](https://framaforms.org/sites/default/files/forms/files/programmation_scolaire_-_vendredi_29_janvier_2027.pdf) le présente comme réservé aux grandes sections de maternelle. Son ouverture aux familles avec bébés doit donc être confirmée auprès de la billetterie.
 
-## Continuations internes
-- Le guide du musée Dobrée en famille déjà lié en fin d'article reste le relais pour une visite le lendemain, sans le redévelopper.
-- Ne pas créer de nouvel article sur la billetterie ou les transports du festival: tout tient dans ce refresh.
+Pour une première expérience, gardez du temps libre après le concert plutôt que d’enchaîner immédiatement avec une autre séance. Demandez aussi à la salle où laisser la poussette: son entrée dans l’auditorium n’est pas garantie par les informations disponibles.
+
+## Une histoire au piano pour les plus grands
+
+Dans *Sabine et Simon racontent Beethoven*, Sabine Quindou raconte et Simon Zaoui joue du piano. Le récit donne des personnages et des situations auxquels rattacher la musique: une piste intéressante pour un enfant qui aime les histoires et découvre les concerts.
+
+Le pianiste présente [cette série de concerts-contes à partir de 7 ans](https://www.simonzaoui.com/). Ce repère concerne la série dans son ensemble. Pour Nantes, choisissez votre séance dans la billetterie tout public et vérifiez sa durée ainsi que ses indications d’âge.
+
+Avec un enfant déjà à l’aise pendant une écoute suivie, vous pouvez aussi choisir une œuvre instrumentale. Avant la sortie, écouter brièvement le début de la *Cinquième Symphonie* lui donnera, par exemple, un motif à reconnaître si elle figure au programme retenu. Sur place, chercher quel instrument reprend une mélodie ou regarder les archets bouger ensemble peut nourrir son attention.
+
+## La Grande Halle pour écouter un format court
+
+À la Cité des Congrès, le kiosque C. Bechstein propose des **concerts gratuits de 20 minutes**, mais l’accès à la Grande Halle est payant. Le billet spécifique coûte **2 €**, avec une ouverture des ventes annoncée le **14 janvier 2027**, dans la limite des places disponibles. Un billet daté du jour est nécessaire, selon la [FAQ du festival](https://follejournee.fr/fr/page/faq-1).
+
+Cette formule permet d’écouter un concert court et de découvrir les stands sans réserver plusieurs séances en salle. Consultez les horaires du kiosque pour choisir votre moment de venue. Le billet de la Halle ne remplace pas celui d’un concert en auditorium.
+
+## Réserver les billets et comprendre le tarif Tribu
+
+La [billetterie officielle](https://follejournee.fr/fr/infos-pratiques/reservations) est ouverte depuis le **5 décembre 2026**. Les concerts sont annoncés de **2 à 39 €**, avec un prix propre à chaque séance. **Chaque spectateur doit avoir son billet, bébés compris.**
+
+Le tarif **Tribu** accorde une réduction de **50 % du plein tarif** pour **1 ou 2 adultes accompagnés de 2 à 6 enfants de 0 à 18 ans révolus**. Il est proposé sur l’ensemble des concerts, dans la limite des places disponibles, uniquement en ligne et aux guichets du festival.
+
+Avec un seul enfant, cette offre ne s’applique pas. Les moins de 30 ans bénéficient toutefois d’un tarif réduit de 50 %. Pour les billets à tarif réduit ou Tribu, transmettez les justificatifs demandés depuis votre espace client ou à la billetterie afin de recevoir vos billets.
+
+Avant de payer, vérifiez le montant total pour toute la famille et le lieu de chaque concert. Consultez également les [modifications officielles du programme](https://follejournee.fr/fr/page/liste-des-erratum), puis revenez sur cette page à l’approche de la sortie.
+
+Si le concert visé est complet, une [bourse officielle de revente et d’achat Reelax Tickets](https://reelax-tickets.com/o/folle-journee/list) a ouvert ses ventes le **18 décembre 2026**. Point important pour les familles: elle concerne **uniquement les billets au tarif plein**. Elle ne permet donc pas de compléter des places au tarif Tribu ou au tarif réduit à ce prix.
+
+## Repérer les salles et les déplacements
+
+<!-- article-image-body:01 -->
+
+![La Cité des Congrès de Nantes photographiée depuis la rue Valmy](/images/articles/2026/12/la-folle-journee-de-nantes-2027-en-famille-decouvrir-beethoven-avec-les-enfants-body-01.webp)
+
+*Photo: [LisaRlld](https://commons.wikimedia.org/wiki/File:La-cite-nantes.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le grand auditorium de la Cité des Congrès ferme temporairement pour travaux. En 2027, le festival se répartit donc davantage dans Nantes. À la Cité des Congrès, l’entrée et la sortie se font par le parvis de la Grande Halle. La [liste officielle des lieux](https://follejournee.fr/fr/page/constellation-des-lieux) distingue notamment:
+
+- **La Cité des Congrès**, au 5 rue de Valmy.
+- **L’Espace CIC Ouest**, au 2 avenue Jean-Claude Bonduelle.
+- **Le Conservatoire**, au 4 rue Gaëtan Rondeau.
+
+Le Conservatoire est un lieu distinct de la Cité. Si vous retenez deux concerts, l’intervalle doit permettre de sortir de salle, de faire le trajet et de s’installer au rendez-vous suivant.
+
+Pour les lieux satellites, l’accès se fait **uniquement 30 minutes avant le début du concert**. Sont concernés l’Espace CIC Ouest, le Conservatoire, le Lieu Unique, la Chapelle de l’Immaculée, le Musée d’arts, le Théâtre Graslin et le Planétarium. Inutile donc d’arriver très en avance en espérant entrer plus tôt, surtout avec de jeunes enfants.
+
+Les places sont numérotées en salle Orphée, à l’auditorium du Conservatoire et au Théâtre Graslin. Le placement est libre dans les autres salles. En cas de retard, l’accès peut être refusé après le début du concert, selon la salle.
+
+À la Cité des Congrès, un vestiaire et un dépôt de bagages sont proposés à **2 €**. La nourriture, les bouteilles d’eau et les gourdes sont autorisées sur le site, mais pas les repas dans les salles. Si votre concert a lieu au Musée d’arts, votre billet donne aussi accès gratuitement au musée le jour même.
+
+## Venir en train ou en tramway
+
+Deux offres de train concernent le festival. En Pays de la Loire, le [billet Live TER](https://www.ter.sncf.com/pays-de-la-loire/tarifs-cartes/petits-prix/billet-live/la-folle-journee) est annoncé à **5 € le trajet**, au départ ou à destination de Nantes, dans les trains régionaux hors TGV et OUIGO et dans les autocars TER et régionaux. La vente doit ouvrir un mois avant le festival. Le billet est valable un jour pour un trajet, non échangeable et remboursable jusqu’à la veille du départ. Pendant le contrôle, il faut présenter un billet de concert ou sa confirmation d’achat.
+
+Depuis la Bretagne, l’[offre TER BreizhGo](https://www.ter.sncf.com/bretagne/decouvrir/festivals/folle-journee) propose **19 € l’aller-retour** depuis une gare bretonne, pour des voyages du **27 janvier au 1er février 2027 avant 14h**. Les réservations sont ouvertes depuis le 10 décembre. L’offre est 100 % digitale: pas de vente en gare ni à bord.
+
+Sur place, selon la [FAQ 2027](https://follejournee.fr/fr/page/faq-1), un billet de concert daté du jour donne accès gratuitement aux bus, tramways et busways Naolib **deux heures avant et deux heures après le concert**. Cette gratuité exclut la navette aéroport, les TER, les tram-trains et les parkings-relais. Une navette gratuite entre la Cité et le Conservatoire est également annoncée du vendredi au dimanche.
+
+## Rester une nuit pour profiter de Nantes
+
+Pour transformer le festival en petit séjour, choisissez d’abord votre concert, puis cherchez un logement adapté à la composition de votre famille.
+
+Sur l’île de Nantes, au 10 rue Konrad Adenauer, vous pouvez [consulter les appartements pour quatre du Seven Urban Suites Nantes Centre](https://www.booking.com/hotel/fr/urban-suites-cite-des-congres.fr.html). L’appartement deux pièces dispose d’une chambre, d’un séjour avec canapé convertible et d’un coin cuisine équipé: pratique pour préparer un repas entre deux sorties.
+
+Renseignez vos dates et l’âge des enfants pour vérifier la capacité du logement proposé, le prix total et les conditions d’annulation. Avec un bébé, faites confirmer la disponibilité du lit adapté.
+
+Pour une visite le lendemain, notre guide du [musée Dobrée en famille](/articles/activites/musee-dobree-en-famille-a-nantes-jeux-et-parcours-selon-l-age/) présente les jeux et parcours à choisir selon l’âge des enfants.
 
 ## Article source exact à préserver et améliorer
 
