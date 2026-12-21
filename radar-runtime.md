@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Saint-Nicolas 2026 à Épinal: cortège du 5 décembre et marché de Noël en famille"
-subtitle: Horaires annoncés, lieux du défilé, gratuité et accès avec des enfants
-summary: "À Épinal, le cortège de Saint-Nicolas est prévu samedi 5 décembre 2026: spectacle à 17 h 30, départ des chars à 18 h et feu d'artifice annoncé à 20 h. Le marché de Noël se tient du 27 novembre au 1er janvier 2027. Voici les informations utiles pour préparer la sortie en famille."
+title: "Saint-Nicolas et marché de Noël 2026 à Épinal : horaires jusqu'au 3 janvier en famille"
+subtitle: Jours d'ouverture pendant les vacances, fermeture du 25 décembre, Père Noël les 21, 22 et 23 décembre et stationnement
+summary: Le cortège de Saint-Nicolas du 5 décembre est passé, mais le marché de Noël d'Épinal continue autour de la basilique Saint-Maurice et place des Vosges jusqu'au dimanche 3 janvier 2027. Voici les horaires jour par jour, les fermetures des 24, 25 et 31 décembre, les rendez-vous avec le Père Noël et le stationnement à 1 euro du samedi 26 décembre.
 category: evenements
 location:
   city: Épinal
@@ -83,13 +86,25 @@ image:
   src: /images/articles/2026/11/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel.webp
   alt: Basilique Saint-Maurice et centre-ville d’Épinal vus depuis le parc du château, hors festivités de Saint-Nicolas.
 sources:
+  - title: VosgesMag, magazine du Département des Vosges - Marché de Noël d'Épinal jusqu'au 3 janvier 2027, horaires et exceptions
+    url: https://www.vosgesmag.fr/toute-la-feerie-de-la-saint-nicolas-et-de-noel-a-epinal/
+    accessedAt: 2026-12-21
+  - title: Tourisme Vosges - Horaires du marché de Noël d'Épinal et exceptions des vacances
+    url: https://www.tourisme.vosges.fr/en/news/all-the-magic-of-saint-nicholas-and-christmas-in-epinal/
+    accessedAt: 2026-12-21
+  - title: 100% Vosges - Père Noël place des Quatre-Nations les 21, 22 et 23 décembre
+    url: https://www.centpourcent-vosges.fr/lifestyle/de-saint-nicolas-a-noel-epinal-shabille-pour-les-fetes/
+    accessedAt: 2026-12-21
+  - title: Ville d'Épinal - Stationnement à 1 euro les samedis de décembre, parkings Q-Park Saint-Nicolas et Gare
+    url: https://www.epinal.fr/actualites/stationnement-a-1-e-la-ville-soutient-le-commerce-local-pendant-les-fetes/
+    accessedAt: 2026-12-21
   - title: Épinal Tourisme - Cortège de Saint-Nicolas, 5 décembre 2026
     url: https://www.tourisme-epinal.com/sejourner/agenda/cortege-de-saint-nicolas-6217331
-  - title: Ville d'Épinal - Marché de Noël du 27 novembre 2026 au 1er janvier 2027
-    url: https://www.epinal.fr/actualites/marche-de-noel-chalet-disponible-pour-les-commercants/
+    accessedAt: 2026-12-21
   - title: Département des Vosges - Cortège de Saint-Nicolas, gratuit
     url: https://sortir.vosges.fr/fiches/778011790-cortege-de-saint-nicolas/
-eventEndsAt: 2027-01-01
+    accessedAt: 2026-12-21
+eventEndsAt: 2027-01-03
 topic:
   key: evenements|epinal|saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel|2026
   keywords:
@@ -107,7 +122,7 @@ affiliate:
   destination: Épinal
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel/index.md
   targetSha: 455032ac319f87b6e3c9a02aadbb865ffdf90ee5
@@ -134,36 +149,62 @@ radar:
       - marché de Noël Épinal 2026
 ---
 
-## Mission retenue
-Refresh de l'article Saint-Nicolas 2026 à Épinal, recentré sur ce qui reste à vivre : le marché de Noël autour de la basilique Saint-Maurice et place des Vosges, ouvert jusqu'au dimanche 3 janvier 2027.
+Le cortège de Saint-Nicolas du samedi 5 décembre 2026 est passé, mais les fêtes continuent à Épinal : le **marché de Noël reste ouvert jusqu'au dimanche 3 janvier 2027** autour de la **basilique Saint-Maurice et place des Vosges**, avec plus d'une quarantaine de commerçants, selon [VosgesMag, le magazine du Département des Vosges](https://www.vosgesmag.fr/toute-la-feerie-de-la-saint-nicolas-et-de-noel-a-epinal/). Les achats et consommations aux chalets restent à votre charge.
 
-## Pourquoi cette mission
-Le cortège du 5 décembre est passé, mais l'article le présente encore au futur et annonce le marché jusqu'au 1er janvier seulement, sans horaires d'ouverture. Le programme officiel publié depuis donne les horaires par jour, la fermeture du 25 décembre, les lundis 21 et 28 décembre ouverts, les fermetures à 18 h les 24 et 31 décembre, l'ouverture à la convenance des commerçants les 1er, 2 et 3 janvier, et les rencontres avec le Père Noël les 21, 22 et 23 décembre de 14 h à 19 h place des Quatre-Nations. C'est l'information décisive pour les familles pendant les vacances scolaires. Les candidats en chute rapide placés avant ont déjà été rafraîchis les 19 et 20 décembre, ou revérifiés sans fait nouveau (Reims, Deauville) ; ÉduConnect et Mogettes ne présentent aucune lacune datée vérifiée.
+## Quel jour venir au marché pendant les vacances
 
-## Décision du lecteur
-Savoir quel jour venir au marché d'Épinal avec des enfants d'ici au 3 janvier, à quelle heure, quels jours éviter, et quand voir le Père Noël avant le 24 décembre.
+Les horaires publiés par le Département et Tourisme Vosges sont les suivants :
 
-## Faits à traiter
-- Corriger la fin du marché : dimanche 3 janvier 2027, et non 1er janvier ; ouverture les 1er, 2 et 3 janvier à la convenance des commerçants, donc sans garantie.
-- Ajouter les horaires vérifiés : lundi fermé sauf les 21 et 28 décembre de 11 h 30 à 19 h ; mardi, mercredi, jeudi 11 h 30 à 19 h ; vendredi et samedi 11 h à 21 h, jusqu'à 23 h pour les stands alimentaires ; dimanche 11 h à 19 h ; fermeture à 18 h les jeudis 24 et 31 décembre ; marché fermé le vendredi 25 décembre.
-- Ajouter le Père Noël place des Quatre-Nations les 21, 22 et 23 décembre de 14 h à 19 h, en précisant que les dates antérieures sont passées.
-- Passer le cortège du 5 décembre au passé, en résumé bref, sans supprimer les informations encore vraies sur les lieux.
-- Ajouter le stationnement à 1 euro le samedi 26 décembre de 14 h à 19 h aux parkings Q-Park Saint-Nicolas et Gare, selon la Ville.
-- Préserver : plus de quarante commerçants autour de la basilique et place des Vosges, achats et consommations à la charge des visiteurs, lien interne vers les festivités de Nancy, hébergement Mercure existant.
-- Ne pas reprendre les horaires divergents d'annuaires non officiels ; retenir uniquement ceux de VosgesMag et de Tourisme Vosges, concordants.
+- **Lundi : fermé**, sauf les **lundis 21 et 28 décembre, de 11 h 30 à 19 h**, pendant les vacances scolaires.
+- **Mardi, mercredi et jeudi : 11 h 30 à 19 h.**
+- **Vendredi et samedi : 11 h à 21 h**, jusqu'à **23 h pour les stands alimentaires**.
+- **Dimanche : 11 h à 19 h.**
 
-## Sources de départ
-- VosgesMag, magazine du Département des Vosges : https://www.vosgesmag.fr/toute-la-feerie-de-la-saint-nicolas-et-de-noel-a-epinal/
-- Tourisme Vosges, mêmes horaires et exceptions : https://www.tourisme.vosges.fr/en/news/all-the-magic-of-saint-nicholas-and-christmas-in-epinal/
-- Ville d'Épinal, stationnement à 1 euro les samedis de décembre : https://www.epinal.fr/actualites/stationnement-a-1-e-la-ville-soutient-le-commerce-local-pendant-les-fetes/
-- Épinal Tourisme, cortège du 5 décembre, déjà en source de l'article : https://www.tourisme-epinal.com/sejourner/agenda/cortege-de-saint-nicolas-6217331
+Trois exceptions à retenir avant de partir : le marché **ferme à 18 h les jeudis 24 et 31 décembre**, il est **fermé le vendredi 25 décembre**, et les **1er, 2 et 3 janvier**, l'ouverture se fait **à la convenance des commerçants** : tous les chalets ne seront donc pas forcément ouverts ces jours-là.
 
-## Affiliation
-Conserver le lien Expedia.fr existant vers le Mercure Épinal Centre, 13 place Émile-Stein, suite familiale pour quatre personnes avec lit double et deux lits simples, corroborée par la fiche Accor de l'hôtel. Reformuler sans référence au soir du cortège : nuit sur place pendant les vacances. Aucun tarif ni disponibilité affirmés, vérification à la réservation.
+Pour une visite en famille sans veiller tard, un après-midi de semaine ou le dimanche convient bien. Le vendredi et le samedi en soirée offrent l'ambiance la plus animée, avec les stands alimentaires ouverts plus tard.
 
-## Continuations internes
-- Conserver le lien vers les fêtes de Saint-Nicolas 2026 à Nancy pour les familles qui cherchent un autre défilé en Lorraine.
-- L'article Mer en vue à Épinal peut prendre le relais pour une sortie en intérieur pendant les vacances, sans le redévelopper ici.
+## Voir le Père Noël avant le 24 décembre
+
+Le Père Noël reçoit les enfants **place des Quatre-Nations les lundi 21, mardi 22 et mercredi 23 décembre, de 14 h à 19 h**. Les rendez-vous des 12, 13, 19 et 20 décembre sont déjà passés : si vos enfants veulent le rencontrer, ce sont les trois derniers après-midis annoncés avant Noël. Combinez la rencontre avec la promenade entre les chalets, tout proches, plutôt que de faire deux déplacements.
+
+<!-- article-image-body:01 -->
+
+![Arcades et façades historiques de la place des Vosges à Épinal, photographiées en 2011, hors marché de Noël.](/images/articles/2026/11/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel-body-01.webp)
+
+*Photo: [Ji-Elle](https://commons.wikimedia.org/wiki/File:Epinal-Place_des_Vosges_(7).jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+## Avec de jeunes enfants
+
+Sur place, les enfants retrouvent le **carrousel de chevaux de bois** et, nouveauté de cette édition selon le Département, une **cabine photographique** pour une photo dans un décor de Noël. Les allées entre chalets peuvent être très fréquentées les samedis et en fin d'après-midi : une poussette y avance plus facilement en début d'ouverture, à 11 h ou 11 h 30 selon le jour. Le programme consulté ne confirme ni espace de change ni aménagement spécifique pour les poussettes ; avec un bébé, ne comptez pas sur ces équipements sans vérification préalable.
+
+Si le froid ou la pluie écourte la promenade, notre guide de l'exposition [Mer en vue ! à Épinal](https://www.fam-space.fr/articles/evenements/mer-en-vue-a-epinal-en-famille-preparer-la-visite/) peut prendre le relais pour une sortie en intérieur pendant les vacances.
+
+## Stationnement et accès
+
+Le **samedi 26 décembre, de 14 h à 19 h**, la Ville d'Épinal et Q-Park proposent un **stationnement plafonné à 1 euro** dans les parkings **Saint-Nicolas** (accès par le 25, rue de la Chipotte) et **Gare** (accès par le 8, avenue du Général de Gaulle), selon [la Ville d'Épinal](https://www.epinal.fr/actualites/stationnement-a-1-e-la-ville-soutient-le-commerce-local-pendant-les-fetes/). Le tarif bascule automatiquement, sans démarche : si vous entrez avant 14 h ou sortez après 19 h, le stationnement hors de cette plage s'ajoute au forfait.
+
+<!-- article-image-body:02 -->
+
+![Façade de la gare ferroviaire d’Épinal, photographiée en 2007, pour situer l’arrivée en train.](/images/articles/2026/11/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel-body-02.webp)
+
+*Photo: [Tietienne](https://commons.wikimedia.org/wiki/File:Gare_d%27%C3%A9pinal.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Si vous arrivez en train, la gare d'Épinal dessert le centre-ville à pied. Avec des enfants, vérifiez surtout que votre moyen de transport fonctionne encore à l'heure de départ envisagée, en particulier les 24, 25 et 31 décembre.
+
+## Le cortège du 5 décembre, en résumé
+
+Le samedi 5 décembre, la soirée de Saint-Nicolas a suivi le programme annoncé par Épinal Tourisme : spectacle « La légende de Saint-Nicolas » à **17 h 30** devant le beffroi de la basilique Saint-Maurice, départ du cortège à **18 h place des Vieux-Moulins** avec une soixantaine de chars et d'ensembles musicaux, puis disparition de Saint-Nicolas et **feu d'artifice à 20 h au pont Sadi-Carnot**. Le cortège était annoncé **gratuit** dans l'agenda du Département des Vosges. Cette soirée ne se rejoue pas cette année : c'est le marché, jusqu'au 3 janvier, qui reste à vivre.
+
+## Dormir sur place pendant les vacances
+
+Pour transformer la visite du marché en escapade sans reprendre la route le soir, le [Mercure Épinal Centre sur Expedia.fr](https://www.expedia.fr/Epinal-Hotel-Mercure-Epinal-Centre.h11641.Description-Hotel), au **13 place Émile-Stein**, référence une **suite familiale pour quatre personnes** avec un lit double et deux lits simples. Vérifiez le tarif total, les conditions d'annulation et la disponibilité aux dates choisies : la présence de cette catégorie de chambre ne garantit pas qu'elle soit libre pendant les vacances.
+
+Pour une autre fête de Saint-Nicolas en Lorraine, notre guide des [festivités 2026 à Nancy](https://www.fam-space.fr/articles/evenements/fetes-de-saint-nicolas-2026-a-nancy-en-famille-defile-dates-et-visite/) présente le défilé, les villages et les animations de cette ville.
 
 ## Article source exact à préserver et améliorer
 
@@ -264,14 +305,14 @@ Pour une autre fête de Saint-Nicolas en Lorraine, notre guide des [festivités 
 
 ### Articles proches préparés mécaniquement
 
-- /articles/evenements/saint-nicolas-2026-a-carcassonne-marche-aux-flambeaux-ou-campements-medievaux-avec-les-enfants/ | Saint-Nicolas 2026 à Carcassonne: campements médiévaux et marche aux flambeaux en famille | evenements | Carcassonne, Aude, Occitanie
-- /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | Noël à Caen 2026 en famille: marché de Noël et visite illuminée | evenements | Caen, Calvados, Normandie
-- /articles/evenements/mer-en-vue-a-epinal-en-famille-preparer-la-visite/ | Mer en vue ! à Épinal en famille: préparer la visite | evenements | Épinal, Vosges, Grand Est
 - /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
-- /articles/evenements/noel-d-autrefois-2026-au-musee-de-plein-air-quel-jour-venir-en-famille/ | Noël d’autrefois 2026 à Villeneuve-d’Ascq: dates, ateliers et accès en famille | evenements | Villeneuve-d'Ascq, Nord, Hauts-de-France
-- /articles/evenements/fetes-de-saint-nicolas-2026-a-nancy-en-famille-defile-dates-et-visite/ | Fêtes de Saint-Nicolas 2026 à Nancy en famille: défilé, villages et animations | evenements | Nancy, Meurthe-et-Moselle, Grand Est
+- /articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/ | Marché de Noël d’Orléans 2026 en famille: horaires, lieux et manèges | evenements | Orléans, Loiret, Centre-Val de Loire
 - /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès | evenements | Saint-Étienne, Loire, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-a-bayeux-2026-en-famille-marche-ou-galopades/ | Noël à Bayeux 2026 en famille: marché et Galopades | evenements | Bayeux, Calvados, Normandie
+- /articles/evenements/mer-en-vue-a-epinal-en-famille-preparer-la-visite/ | Mer en vue ! à Épinal en famille: préparer la visite | evenements | Épinal, Vosges, Grand Est
+- /articles/evenements/saint-nicolas-2026-a-carcassonne-marche-aux-flambeaux-ou-campements-medievaux-avec-les-enfants/ | Saint-Nicolas 2026 à Carcassonne: campements médiévaux et marche aux flambeaux en famille | evenements | Carcassonne, Aude, Occitanie
+- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/evenements/saint-nicolas-2026-a-saint-nicolas-de-port-village-defile-ou-procession-en-famille/ | Saint-Nicolas-de-Port 2026 en famille: horaires du défilé et de la procession | evenements | Saint-Nicolas-de-Port, Meurthe-et-Moselle, Grand Est
+- /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | Noël à Caen 2026 en famille: marché de Noël et visite illuminée | evenements | Caen, Calvados, Normandie
 - /articles/evenements/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel/ | Saint-Nicolas 2026 à Épinal: cortège du 5 décembre et marché de Noël en famille | evenements | Épinal, Vosges, Grand Est
 - /articles/evenements/carnaval-venitien-de-remiremont-2027-en-famille-preparer-sa-visite/ | Carnaval vénitien de Remiremont 2027 en famille: préparer sa visite | evenements | Remiremont, Vosges, Grand Est
 - /articles/vie-pratique/mediatheques-escales-dans-les-vosges-emprunter-des-livres-et-des-jeux-en-famille/ | Médiathèques Escales dans les Vosges: emprunter des livres et des jeux en famille | vie-pratique | Vosges, Grand Est
@@ -289,16 +330,16 @@ Pour une autre fête de Saint-Nicolas en Lorraine, notre guide des [festivités 
 
 ### Historique Radar lié
 
-- opportunity | /articles/evenements/fetes-de-saint-nicolas-2026-a-nancy-en-famille-defile-dates-et-visite/ | 2026-10-19T16:47:56.278Z
-- refresh | /articles/evenements/fetes-de-saint-nicolas-2026-a-nancy-en-famille-defile-dates-et-visite/ | 2026-11-28T22:28:09.191Z
+- opportunity | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-10-29T00:28:19.695Z
+- refresh | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-11-17T19:34:24.194Z
 - opportunity | /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | 2026-10-28T18:37:09.008Z
 - refresh | /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | 2026-11-14T19:29:50.155Z
 - refresh | /articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/ | 2026-12-01T04:34:37.966Z
 - opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
-- opportunity | /articles/evenements/noel-a-bayeux-2026-en-famille-marche-ou-galopades/ | 2026-10-30T15:36:05.374Z
-- refresh | /articles/evenements/noel-a-bayeux-2026-en-famille-marche-ou-galopades/ | 2026-11-14T12:29:40.480Z
-- refresh | /articles/evenements/noel-a-bayeux-2026-en-famille-marche-ou-galopades/ | 2026-11-29T10:31:17.436Z
 - opportunity | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-10-30T21:26:32.584Z
+- refresh | /articles/evenements/noel-a-caen-2026-en-famille-marche-ou-visite-des-illuminations/ | 2026-11-23T07:35:53.457Z
+- opportunity | /articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/ | 2026-10-25T07:29:47.050Z
+- opportunity | /articles/evenements/saint-nicolas-2026-a-carcassonne-marche-aux-flambeaux-ou-campements-medievaux-avec-les-enfants/ | 2026-10-27T00:35:14.931Z
 
 ### Phases 2 et 3
 
