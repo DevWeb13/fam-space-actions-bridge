@@ -325,6 +325,7 @@ Pour dormir dans le centre, l’[Aparthotel Adagio Lille Centre Grand Place sur 
 ### Historique Radar lié
 
 - refresh | /articles/evenements/carnaval-de-guyane-2027-en-famille-preparer-ses-premieres-sorties/ | 2026-12-20T19:22:49.954Z
+- refresh | /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | 2026-12-22T07:26:22.126Z
 - refresh | /articles/voyages/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille/ | 2026-12-18T14:53:36.242Z
 
 ### Phases 2 et 3
