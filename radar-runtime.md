@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Wow Safari Thoiry en famille: tarifs 2026, billets et durée"
-subtitle: Safari en voiture, zoo à pied, aires de jeux et options utiles pour une journée avec des enfants
-summary: "Billets et tarifs 2026, 1h de safari en voiture, 3h de parc à pied et conseils famille: préparez votre journée au Wow Safari Thoiry."
+subtitle: Billet Futé des vacances de Noël, safari en voiture, parc à pied et budgets famille recalculés
+summary: "Vacances de Noël au Wow Safari Thoiry: Billet Futé à 29 € adulte et 19 € enfant réservé 5 jours avant, budgets famille, horaires des fêtes et durée des deux circuits."
 slug: wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite
 status: published
 publishedAt: 2026-08-17T15:04:07+02:00
@@ -97,12 +100,21 @@ affiliate:
   type: travel
   destination: Thoiry
 sources:
+  - title: Wow Safari Thoiry, tarifs, billets et pass annuels
+    url: https://www.thoiry.net/tarifs/
+    accessedAt: 2026-12-22
+  - title: Wow Safari Thoiry, calendrier et horaires
+    url: https://www.thoiry.net/calendrier-et-horaires/
+    accessedAt: 2026-12-22
+  - title: Wow Safari Thoiry, informations pratiques
+    url: https://www.thoiry.net/informations-pratiques/
+    accessedAt: 2026-12-22
   - title: "Crédit photo: Vassil, Wikimedia Commons, domaine public"
     url: https://commons.wikimedia.org/wiki/File:Zoo_Thoiry_19802.jpg
     accessedAt: 2026-08-24
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/activites/(2026)/(08)/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite/index.md
   targetSha: 9003065ace04a038be622b4102020527386567f7
@@ -126,36 +138,97 @@ radar:
     focusQueries:
       - Wow Safari Thoiry famille
       - activité famille Yvelines
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
-Refresh de l'article Wow Safari Thoiry (safari en voiture, parc à pied, camion brousse), publié en août 2026 avec les tarifs 2026 et non revu depuis fin août.
+Le Wow Safari Thoiry permet d'enchaîner dans la même journée un safari avec son propre véhicule, un parc animalier à pied, des aires de jeux et des animations autour des animaux. Le domaine se trouve à Thoiry, dans les Yvelines, à l'ouest de Paris.
 
-## Pourquoi cette mission
-Les articles en chute rapide examinés d'abord (Cherrueix, Moriani, Travelling 2027, LAEP) sont récents, détaillés et sans fait nouveau vérifié ; Sourou, Clermont-Ferrand et Luminiscence viennent d'être traités par Radar. Ici, la perte d'impressions s'accompagne d'une lacune concrète et datée : la billetterie officielle affiche pour les vacances de Noël un Billet Futé à 29 € adulte et 19 € enfant, réservé en ligne au moins 5 jours à l'avance, alors que l'article annonce 30 € / 21 € et 7 jours. Tous les budgets d'exemple de l'article sont donc faux au moment où les familles préparent les vacances.
+Le parc conseille de compter environ 1h pour le safari en voiture et environ 3h pour le parc à pied. Avec le déjeuner, les pauses et les jeux, prévoyez une vraie journée plutôt qu'une visite rapide.
 
-## Décision du lecteur
-Savoir quel billet acheter pour sa famille pendant les vacances de Noël, combien la journée coûte réellement selon la composition, et à quelle heure arriver pour faire le safari et le parc à pied, Lumières Sauvages comprises quand elles ont lieu.
+## Quel billet choisir pendant les vacances de Noël?
 
-## Faits à traiter
-- Corriger le Billet Futé : offre vacances de Noël, 29 € adulte dès 11 ans, 19 € enfant de 3 à 10 ans, 18 € PSH, réservation en ligne au moins 5 jours à l'avance, valable le jour choisi ou le lendemain selon le calendrier, non remboursable ni échangeable ni modifiable, Lumières Sauvages comprises quand elles ont lieu.
-- Recalculer les budgets d'exemple : 2 adultes + 2 enfants = 96 € en Futé contre 118 € en Liberté ; 2 adultes + 3 enfants = 115 € en Futé, donc moins cher que le Pack Famille à 118 €, ce qui inverse la conclusion actuelle de l'article. Camion brousse en supplément : 40 € pour 4, soit 136 € avec des billets Futé.
-- Préciser les limites du Billet Liberté (34 € / 25 € / 22 € PSH) : valable jusqu'au 31 décembre 2026 seulement, non coupe-fil, ne garantit pas l'entrée en forte affluence ; ne pas projeter ces tarifs sur 2027 sans source officielle.
-- Pack Famille 118 € : achat en ligne au moins un jour avant, daté, non modifiable.
-- Vérifier sur le calendrier officiel rendu les jours et heures d'ouverture des vacances de Noël, dont le 25 décembre et le 1er janvier, et l'heure limite utile sachant qu'une arrivée après 14 h ne permet pas les deux circuits en entier ; ne pas reprendre d'horaires de sites tiers non confirmés.
-- Préserver ce qui reste vrai : durées (environ 1 h de safari, 3 h de parc à pied), camion brousse 10 € avec réservation obligatoire et accès lions, locations poussette/fauteuil/scooter et cautions à revérifier, pique-nique, accès et bus 78, renvoi à l'article Thoiry Lumières Sauvages pour le détail des soirées sans le redévelopper.
+Le billet 1 jour donne accès au safari avec votre véhicule, au parc à pied, aux aires de jeux gratuites et à Thoiry Lumières Sauvages lorsqu'il a lieu le soir de votre visite. L'entrée est gratuite avant 3 ans, sur présentation d'un justificatif. Le tarif enfant s'applique de 3 à 10 ans inclus, le tarif adulte à partir de 11 ans.
 
-## Sources de départ
-- Wow Safari Thoiry, tarifs, billets et pass annuels : https://www.thoiry.net/tarifs/
-- Wow Safari Thoiry, calendrier et horaires : https://www.thoiry.net/calendrier-et-horaires/
-- Wow Safari Thoiry, informations pratiques : https://www.thoiry.net/informations-pratiques/
+Pour les vacances de Noël, le parc propose un Billet Futé à tarif réduit : 29 € par adulte, 19 € par enfant et 18 € pour les personnes en situation de handicap, sur justificatif. Il se réserve en ligne au moins 5 jours à l'avance, sur la [billetterie officielle du parc](https://www.thoiry.net/tarifs/). Il vaut pour une journée de visite, le jour choisi ou le lendemain si le calendrier d'ouverture le permet et s'il n'a pas été utilisé le premier jour. Il est non remboursable, non échangeable et non modifiable, et il ne garantit pas l'entrée en cas de forte affluence.
 
-## Affiliation
-Billet Booking Attractions et excursion privée GetYourGuide depuis Paris déjà dans l'article : les conserver seulement après revérification du prix total et des conditions, en les présentant honnêtement face au Billet Futé direct moins cher. Pas de nouvel hébergement sans offre précise vérifiée près de Thoiry.
+Le billet Liberté coûte 34 € par adulte, 25 € par enfant et 22 € en tarif PSH. Il est valable tous les jours d'ouverture jusqu'au 31 décembre 2026 seulement, sans réservation. Il n'est pas coupe-fil et ne garantit pas non plus l'entrée en forte affluence. Le parc indique un droit de rétractation de 14 jours pour ce billet acheté en ligne, tant qu'il n'a pas été utilisé. Ne projetez pas ces tarifs sur 2027 : le parc ne les a pas annoncés pour l'année suivante.
 
-## Continuations internes
-- L'article Thoiry Lumières Sauvages garde le détail des soirées ; cet article-ci renvoie vers lui au lieu de dupliquer dates et tarifs du festival.
-- L'article Zoo de Thoiry en famille reste la page généraliste ; ne pas fusionner les deux angles.
+Le Pack Famille coûte 118 € pour exactement 2 adultes et 3 enfants de 3 à 10 ans. Il s'achète en ligne au moins un jour avant la visite, il est daté, valable uniquement à la date choisie, non remboursable et non modifiable.
+
+Budget concret : pour 2 adultes et 2 enfants, comptez 96 € en billets Futé contre 118 € en billets Liberté. Pour 2 adultes et 3 enfants, les billets Futé reviennent à 115 €, soit moins que le Pack Famille à 118 € et nettement moins que les 143 € en billets Liberté. Pendant ces vacances, si vous pouvez réserver 5 jours avant, le Futé est donc le billet le moins cher dans les deux cas.
+
+Si vous préférez acheter l'entrée séparément, vous pouvez [réserver le billet Wow Safari Thoiry](https://www.booking.com/attractions/fr/prc3examqonj-ticket-to-the-thoiry-zoosafari-park.en-gb.html). Comparez le prix final affiché pour votre date avec le Billet Futé direct, qui reste l'option la moins chère pendant les vacances de Noël.
+
+Si vous partez de Paris sans voiture, [cette excursion privée au Wow Safari Thoiry avec visite du château](https://www.getyourguide.com/fr-fr/paris-l16/au-depart-de-paris-safari-au-parc-de-thoiry-et-visite-du-chateau-t544704/) inclut la prise en charge à l'hôtel, les billets d'entrée au zoo safari et au château, sur une journée d'environ 8h. Elle coûte nettement plus cher que les billets seuls, mais elle règle le transport et l'organisation depuis Paris.
+
+## Horaires des vacances de Noël : arriver le matin
+
+Selon le [calendrier officiel d'ouverture](https://www.thoiry.net/calendrier-et-horaires/), le parc est ouvert tous les jours du 22 décembre 2026 au 3 janvier 2027, de 11h à 17h, avec fermeture des caisses et des accès au safari et au parc à pied à 16h. Thoiry Lumières Sauvages a lieu ces soirs-là de 17h à 21h, avec fermeture des accès à 20h.
+
+Deux journées sont réduites : le 25 décembre et le 1er janvier, le parc n'ouvre qu'à 14h, toujours jusqu'à 17h, avant les Lumières Sauvages du soir. Le parc prévient qu'une arrivée après 14h ne permet pas de faire les deux circuits dans leur intégralité : ces deux jours-là, choisissez le circuit qui compte le plus pour vos enfants, ou venez un autre jour pour la journée complète.
+
+Les autres jours, visez une arrivée le matin. Cela laisse la marge pour le safari, le déjeuner, les pauses et le parc à pied, puis les Lumières Sauvages en fin de journée si vous restez. Les horaires peuvent évoluer pour des raisons météorologiques ou vétérinaires : revérifiez le calendrier juste avant le départ. Pour le détail des soirées, dates et billets du festival, voyez notre article [Thoiry Lumières Sauvages 2026-2027](/articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/).
+
+## Comment se déroule le safari en voiture?
+
+<!-- article-image-body:01 -->
+
+![Girafes et zèbres sur le parcours safari en voiture de Thoiry](/images/articles/2026/08/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite-body-01.webp)
+
+<!-- /article-image-body:01 -->
+
+Le safari avec votre propre véhicule est compris dans le billet et dure environ 1h. Les camping-cars sont autorisés. Si des vélos ou une roue de secours sont fixés à l'arrière, le parc demande de les retirer pour éviter qu'ils soient abîmés par les animaux ; ils peuvent être déposés près des caisses et récupérés à la sortie.
+
+Pendant le safari, gardez les fenêtres fermées et restez dans le véhicule. Il est interdit de nourrir les animaux. Les animaux domestiques ne sont pas admis sur le domaine.
+
+Le grand parking à l'entrée est gratuit mais non surveillé.
+
+## Camion brousse : utile sans voiture ou pour voir les lions autrement
+
+Le camion brousse est une visite guidée en supplément du billet d'entrée. Il coûte 10 € par personne, dure environ 1h à 1h30 et ajoute un accès exclusif au territoire des lions. Les moins de 3 ans y accèdent gratuitement, avec justificatif.
+
+La réservation est obligatoire, en ligne ou sur place. Les créneaux en ligne ouvrent généralement 10 à 15 jours à l'avance. Le départ se fait dans le parc à pied, à environ 20 minutes de marche depuis l'entrée, et il faut se présenter 10 minutes avant. Les billets du camion sont datés, non modifiables et non remboursables.
+
+Pour 2 adultes et 2 enfants payants, le camion ajoute 40 €. Avec des billets Futé de Noël, la journée revient donc à 136 € avant repas et autres dépenses.
+
+## Prévoir environ 3h pour le parc à pied
+
+<!-- article-image-body:02 -->
+
+![Deux jeunes servals au ZooSafari de Thoiry](/images/articles/2026/08/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite-body-02.webp)
+
+<!-- /article-image-body:02 -->
+
+Après le safari, le parc à pied demande environ 3h selon le rythme de la famille. Les rendez-vous avec les animaux sont compris dans le billet. Les horaires du jour figurent sur la page des [animations et événements du parc](https://www.thoiry.net/animations-et-evenements/).
+
+Les aires de jeux gratuites, notamment Safari Air Park, le labyrinthe géant et l'Île mystérieuse, sont également incluses. Elles permettent de couper la marche avec un vrai temps de jeu. Pour une vue d'ensemble du parc hors période de fêtes, voyez aussi notre guide [Zoo de Thoiry en famille](/articles/voyages/zoo-de-thoiry-en-famille-safari-parc-a-pied-et-conseils-de-visite/).
+
+## Poussette et fauteuil roulant
+
+La [page pratique officielle](https://www.thoiry.net/informations-pratiques/) indique une location de poussettes et de fauteuils roulants à la boutique du parc. Les tarifs, la caution et les disponibilités n'y sont pas précisés : si vous comptez dessus, vérifiez ces points auprès du parc avant votre visite, surtout un jour de vacances.
+
+## Pique-nique, eau et services famille
+
+Le pique-nique est autorisé et plusieurs espaces sont prévus pour manger. Des points d'eau potable permettent de remplir les gourdes dans le parc. Apporter son déjeuner reste une façon simple de maîtriser le budget et de garder un repas adapté aux enfants.
+
+## Accès et contact
+
+Le Wow Safari Thoiry est situé à 78770 Thoiry. En voiture depuis Paris, l'itinéraire principal passe par l'A13, l'A12 puis la N12. Le parc annonce environ 45 minutes depuis Paris et 20 minutes depuis Versailles, hors conditions de circulation.
+
+Sans voiture, le bus 78 dessert la ville de Thoiry depuis notamment Mantes-la-Jolie, Saint-Quentin-en-Yvelines ou Villiers-Neauphle-Pontchartrain. Pour profiter du safari sans véhicule personnel, prévoyez alors le camion brousse, et vérifiez l'horaire du dernier bus si vous restez pour les Lumières Sauvages.
+
+Retrouvez les itinéraires et coordonnées GPS sur la page [Me rendre au parc](https://www.thoiry.net/me-rendre-au-parc/). Pour une question pratique, vous pouvez appeler le [01 34 87 40 67](tel:+33134874067) ou écrire à [info@thoiry.net](mailto:info@thoiry.net).
+
+## Checklist avant de partir
+
+- Vérifier le calendrier et les heures d'ouverture du jour, surtout le 25 décembre et le 1er janvier.
+- Réserver le Billet Futé au moins 5 jours avant pour le tarif de Noël.
+- Comparer Futé, Liberté et Pack Famille selon l'âge et le nombre d'enfants.
+- Réserver le camion brousse si vous en avez besoin.
+- Arriver le matin pour faire les deux circuits, et rester pour les Lumières Sauvages si le soir est programmé.
+- Garder les fenêtres fermées pendant le safari et ne jamais nourrir les animaux.
+- Prévoir environ 1h de safari, 3h de parc à pied, puis les pauses et les jeux.
+- Emporter un pique-nique et des gourdes si vous voulez maîtriser le budget.
 
 ## Article source exact à préserver et améliorer
 
