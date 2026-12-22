@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,80 +16,131 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Titanic en réalité virtuelle chez Eclipso Nantes, en famille dès 8 ans. Titre de travail : « Titanic en VR à Nantes en famille : plonger sur l'épave puis monter à bord en 1912 ». Affectation : voyages, Pays de la Loire, Loire-Atlantique, Nantes. Au Carré Feydeau (19 parvis Neptune, niveau -1, 44000 Nantes), l'expérience « Titanic — Le Rêve Englouti » fait d'abord plonger en sous-marin virtuel à près de 4 000 mètres sur l'épave, guidé par un historien, puis remonter en 1912 à bord du paquebot : cabines de première et troisième classe, salle des machines, grand escalier, pont des embarcations. Ce n'est ni un musée ni une exposition d'objets : c'est une immersion en déambulation libre avec casque VR, reconstituée à partir de sources historiques et d'archives, centrée sur l'exploration plutôt que sur la mise en scène du drame.
-
-## Besoin du lecteur
-Comprendre ce que vivent réellement les enfants et les parents pendant l'immersion, pour qui c'est adapté et pour qui ça ne l'est pas, et décider si la sortie vaut son prix pour une famille. Points à traiter : âge minimum de 8 ans et surveillance d'un adulte pendant toute l'immersion, y compris si l'enfant veut interrompre (un adulte sort avec lui) ; durée réelle (30 minutes d'immersion, 45 minutes à 1 heure sur place avec accueil, briefing et équipement, arrivée 10 à 15 minutes avant) ; contre-indications annoncées (problèmes cardiaques, épilepsie, pacemaker) et incompatibilité avec bébé en porte-bébé ou poussette selon la FAQ ; caractère émotionnellement fort sans reconstitution du naufrage, pour préparer un enfant sensible ; langues proposées (français, anglais, espagnol, mandarin, choix avant l'immersion) ; jours et horaires d'ouverture réels à revérifier sur la billetterie (les horaires de lancement, mercredi à vendredi après-midi et week-end, ne garantissent pas le calendrier actuel) ; accès tramway lignes 1, 2 et 3, arrêts Bouffay ou Commerce, parking Feydeau payant ; budget familial complet selon les catégories de billets réellement vendues, sans confondre tarif officiel et tarif partenaire ; possibilité d'enchaîner le même jour avec « Colisée — L'Arène de Légende » sur créneaux consécutifs, et place de la sortie dans une journée à Nantes.
-
-## Valeur éditoriale
-Aucun article Fam Space sur Eclipso ni sur cette expérience ; les articles nantais récents couvrent le Planétarium, Illusion Nantes, le musée Dobrée et la Folle Journée, sujets différents. La valeur n'est pas de recopier la page de l'exploitant, mais d'aider une famille à trancher : enfant de 8 ans ou adolescent, enfant sensible au sujet du naufrage, fratrie avec un enfant de moins de 8 ans qui ne pourra pas participer, parent sujet au vertige ou porteur de lunettes, budget pour quatre personnes pour une expérience courte. Expliquer aussi ce qui fait la crédibilité historique revendiquée (production Small Creative, documentation et archives) sans la prendre pour argent comptant, et distinguer clairement immersion VR, musée et cinéma. Sortie d'intérieur, utile en hiver et par mauvais temps, dans une affectation voyages régionale.
-
-## Affiliation
-- Billets, offre principale vérifiée le 22 décembre 2026 : GetYourGuide, « Nantes : billet d'entrée pour l'expérience Titanic en réalité virtuelle à Eclipso », affichée à partir de 24 € et disponible : https://www.getyourguide.com/fr-fr/nantes-l296/nantes-billet-d-entree-eclipso-pour-l-experience-titanic-vr-t1118593/ . Vérifier en rédaction les catégories (adulte, réduit, groupe), l'âge minimum appliqué par le billet, les conditions d'annulation et le total pour une famille ; ne pas présenter le prix partenaire comme le tarif officiel, la page officielle consultée n'affichant pas de montant lisible.
-- Hébergement secondaire, pour les familles qui transforment la sortie en week-end à Nantes : ibis Styles Nantes Centre Place Royale, 3 rue Couedic, 44000 Nantes, entre place Royale et place du Commerce, suite familiale standard jusqu'à 4 personnes (lit double et lits jumeaux, 20 m²) vérifiée sur la fiche officielle Accor. L'URL exacte de la fiche Booking.com de cet établissement n'a pas été obtenue lors de cette phase malgré la recherche web de repli ; ne pas inventer d'URL, retrouver la fiche partenaire exacte (booking.com, expedia.fr ou agoda.com) en phase suivante avant tout lien, et ne rien affirmer sur tarifs datés, disponibilités ou annulation sans consultation actuelle.
-- Aucune autre offre secondaire nécessaire : ne pas ajouter de location de voiture ni de transfert sans raison propre au sujet, le centre de Nantes se visitant en tramway et à pied.
-
-## Sources de départ
-- Page officielle de l'expérience, Eclipso Nantes : https://eclipso-entertainment.com/nantes/titanic/
-- FAQ officielle Eclipso (âge, surveillance des enfants, bébé et poussette, durée) : https://eclipso-entertainment.com/faq/
-- Fiche partenaire billets vérifiée : https://www.getyourguide.com/fr-fr/nantes-l296/nantes-billet-d-entree-eclipso-pour-l-experience-titanic-vr-t1118593/
-- Fiche officielle de l'hébergement secondaire envisagé (identité, adresse, capacité familiale) : https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=6855&merchantid=seo-maps-FR-6855&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Titanic en VR à Nantes en famille: plonger sur l'épave puis monter à bord en 1912"
+subtitle: "Chez Eclipso au Carré Feydeau, une immersion de 30 minutes dès 8 ans, entre exploration de l'épave et vie à bord du paquebot"
+summary: "À Nantes, l'expérience VR Titanic d'Eclipso fait plonger les familles sur l'épave puis monter à bord en 1912, dès 8 ans. Durée, prix et conditions à connaître avant de réserver."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Titanic réalité virtuelle Nantes"
+  - "Eclipso Nantes en famille"
+  - "sortie enfants Nantes pluie"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Nantes"
+  department: "Loire-Atlantique"
+  region: "Pays de la Loire"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Eclipso Nantes, page officielle de l'expérience Titanic"
+    url: "https://eclipso-entertainment.com/nantes/titanic/"
+  - title: "Eclipso, FAQ officielle"
+    url: "https://eclipso-entertainment.com/faq/"
+  - title: "Eclipso Nantes, page officielle du centre"
+    url: "https://eclipso-entertainment.com/nantes/"
+  - title: "GetYourGuide, billet d'entrée Titanic VR à Eclipso Nantes"
+    url: "https://www.getyourguide.com/fr-fr/nantes-l296/nantes-billet-d-entree-eclipso-pour-l-experience-titanic-vr-t1118593/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Au niveau -1 du centre commercial Carré Feydeau, en plein centre de Nantes, le centre Eclipso propose « Titanic, le Rêve Englouti », une expérience en réalité virtuelle qui se vit debout, casque sur la tête, en déambulation libre dans une grande salle. Ce n'est ni un musée ni une exposition d'objets: on ne regarde pas des vitrines, on se déplace dans des décors reconstitués en 3D. Pour une famille, c'est une sortie d'intérieur courte et marquante, à condition de bien mesurer à qui elle convient et ce qu'elle coûte.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## D'abord l'épave, ensuite le paquebot de 1912
+
+L'immersion se déroule en deux temps. On commence à bord d'un sous-marin de recherche, en plongée à près de 4 000 mètres sous la surface de l'Atlantique Nord. Guidé par un historien, on explore le champ de débris et l'épave telle qu'elle repose au fond depuis plus d'un siècle, avec ses objets figés dans le temps. Puis le temps s'inverse: on remonte en 1912 et on parcourt le paquebot dans sa splendeur, des cabines de première et de troisième classe à la salle des machines, du grand escalier au pont des embarcations. [La page officielle de l'expérience](https://eclipso-entertainment.com/nantes/titanic/) présente chaque décor comme reconstitué à partir de sources historiques et d'archives, sous la production de Small Creative, un studio spécialisé dans les expéditions culturelles en réalité virtuelle.
+
+Ce travail de documentation fait la crédibilité de l'ensemble, mais il faut le prendre pour ce qu'il est: une reconstitution soignée, pas un documentaire. Les enfants retiendront surtout le contraste entre le silence des abysses et la vie à bord, et la différence très concrète entre une cabine de première classe et une cabine de troisième. C'est souvent là que la visite devient un vrai sujet de conversation en famille.
+
+## Le naufrage n'est pas rejoué
+
+Point important pour préparer un enfant sensible: l'expérience est centrée sur l'exploration et la découverte historique, pas sur la mise en scène du drame. Eclipso la décrit comme émotionnellement forte, mais pensée pour un large public, famille comprise. On ne revit pas la collision ni la panique à bord. Un enfant qui connaît déjà l'histoire du Titanic, ou qui l'a découverte au cinéma, peut donc participer sans être confronté à une reconstitution du naufrage. Si un doute subsiste, l'équipe d'accueil peut conseiller avant l'entrée en salle, et l'immersion peut être interrompue à tout moment: un membre de l'équipe accompagne alors la personne dehors, sans pression, comme l'explique [la FAQ officielle d'Eclipso](https://eclipso-entertainment.com/faq/).
+
+## Dès 8 ans, et pas un jour de moins
+
+L'âge minimum est de 8 ans, sans exception annoncée. C'est le point qui peut coincer dans une fratrie: un enfant de 6 ou 7 ans ne pourra pas participer, même accompagné, et il n'est pas possible d'entrer avec un bébé en porte-bébé ou en poussette, puisque chacun se déplace librement avec son casque. Il faudra donc prévoir qui reste avec le plus jeune pendant que les autres font l'expérience, ou reporter la sortie.
+
+Les enfants admis doivent rester sous la surveillance d'un adulte pendant toute l'immersion. Si un enfant veut arrêter en cours de route, un adulte sort de la salle avec lui, car l'équipe ne peut pas assurer la surveillance à l'extérieur. Pour un parent seul avec deux enfants, cela signifie que si l'un abandonne, l'autre continue sans lui, ou que tout le monde sort. Mieux vaut en parler avant, surtout avec un enfant de 8 ou 9 ans qui découvre la réalité virtuelle.
+
+Côté santé, la page officielle écarte les personnes ayant des problèmes cardiaques, de l'épilepsie ou un pacemaker. Pour le reste, l'expérience se vit debout et en mouvement, avec parfois des accroupissements; elle peut être adaptée en fauteuil roulant, mis à disposition dans les centres. Les lunettes de vue sont compatibles avec le casque, l'équipe aide à trouver le réglage confortable lors de l'équipement. Les sensations de vertige ou de nausée sont annoncées comme très rares avec ce type de déambulation libre, sans mode adouci spécifique pour cette expérience: un parent très sensible au mal des transports doit le savoir avant de payer.
+
+## 30 minutes d'immersion, environ une heure sur place
+
+L'immersion elle-même dure 30 minutes. Avec l'accueil, le dépôt des affaires en casier gratuit, le briefing et l'équipement, il faut prévoir 45 minutes à 1 heure de présence sur place, et arriver 10 à 15 minutes avant l'horaire du billet. Les téléphones et montres connectées restent au casier pendant la session. La langue se choisit juste avant le début: français, anglais, espagnol ou mandarin à Nantes, ce qui peut dépanner une famille dont un membre est plus à l'aise dans une autre langue.
+
+La salle peut accueillir jusqu'à 36 personnes en même temps: on ne sera donc pas forcément seuls, et les créneaux du week-end peuvent être bien remplis. [La page du centre nantais](https://eclipso-entertainment.com/nantes/) décrit un espace immersif de 600 m² climatisé. En temps normal, les sessions ont lieu du mercredi au vendredi l'après-midi et en soirée, le samedi en journée et en soirée, et le dimanche en journée, avec des horaires élargis pendant les vacances scolaires. Les créneaux réellement réservables à votre date font foi: vérifiez-les sur la billetterie avant de vous déplacer, car un billet correspond à un horaire précis et la réservation en ligne est le moyen le plus sûr d'avoir sa place.
+
+## Le budget: le vrai point de décision
+
+C'est là que la sortie se joue pour beaucoup de familles. La billetterie officielle distingue plein tarif adulte, tarif réduit et tarif groupe, sans montant lisible sur la page de l'expérience. [Le billet vendu par GetYourGuide](https://www.getyourguide.com/fr-fr/nantes-l296/nantes-billet-d-entree-eclipso-pour-l-experience-titanic-vr-t1118593/) est affiché à partir de 24 € par personne, ce qui donne un ordre de grandeur: pour deux adultes et deux enfants, on approche vite la centaine d'euros pour 30 minutes d'immersion, selon les catégories réellement appliquées à chacun. Avant de valider, vérifiez sur la billetterie choisie le prix exact de chaque participant, les justificatifs demandés pour un tarif réduit, et les conditions d'annulation ou de report, qui ne sont pas les mêmes partout. Côté Eclipso, les billets achetés ne sont en principe ni annulables ni remboursables hors option dédiée, et un report pour maladie peut être envisagé avec un justificatif médical.
+
+À ce prix, l'expérience vaut surtout pour un enfant ou un adolescent déjà curieux du Titanic, de l'histoire ou des fonds marins, qui en parlera encore après. Pour un enfant de 8 ans tout juste, indifférent au sujet, une sortie plus longue et moins chère fera souvent davantage d'effet. Ce n'est pas une question de qualité, mais de rapport entre une demi-heure d'immersion et le budget d'une journée en famille.
+
+## Enchaîner avec le Colisée, ou intégrer la sortie à une journée nantaise
+
+Eclipso Nantes propose une seconde expédition, « Colisée, l'Arène de Légende », dans la Rome antique. Les deux peuvent s'enchaîner le même jour sur deux créneaux consécutifs, sous réserve de disponibilité. C'est tentant pour un adolescent passionné d'histoire, mais cela double le budget et enchaîne deux immersions debout: pour un enfant de 8 à 10 ans, une seule expérience, bien préparée, suffit généralement.
+
+L'adresse, elle, est très pratique: Carré Feydeau, 19 parvis Neptune, niveau -1, à deux pas de la place du Bouffay. Les lignes 1, 2 et 3 du tramway desservent les arrêts Bouffay et Commerce, le Busway ligne 4 s'arrête à Duchesse Anne à environ 7 minutes à pied, et la gare est à une dizaine de minutes à pied. En voiture, le parking Feydeau, payant, est juste à côté. La sortie s'intègre donc facilement à une journée dans le centre de Nantes, ou à un week-end sur place, sans dépendre de la météo. C'est aussi ce qui en fait une bonne carte à garder pour un jour de pluie pendant les vacances, à condition d'avoir réservé son créneau avant que les autres familles n'aient la même idée.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,8 +165,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
