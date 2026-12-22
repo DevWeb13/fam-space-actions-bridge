@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261222-1054-cite-de-l-espace-a-toulouse-en-famille-avec-l-exposition-temporaire-po",
+  "lastProcessedCommit": "bfdc6825c83c6e84e80cff8b030792b339ac252e"
 }
