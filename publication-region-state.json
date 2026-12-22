@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261222-0655-exposition-planete-prehistorique-dinosaures-aux-bassins-des-lumieres-a",
+  "lastProcessedCommit": "d64c4bffc4d404c065f4f3f1a4cfdcfcfc3ba087"
 }
