@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -63,990 +62,255 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Luminiscence à Lille en famille: préparer sa soirée à la Treille"
+subtitle: Déroulement, placement et budget pour découvrir L’Odyssée Céleste avec des enfants
+summary: À Lille, L’Odyssée Céleste mêle projections et musique dans la cathédrale. Les repères pour choisir sa séance et préparer une sortie avec des enfants.
+slug: luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille
+status: published
+publishedAt: 2026-11-30T02:40:56+01:00
+updatedAt: null
+eventEndsAt: 2027-01-02
+category: evenements
+readingTime: 4
+publicationOrigin: region
+location:
+  city: Lille
+  department: Nord
+  region: Hauts-de-France
+topic:
+  key: evenements|lille|luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille|2026
+  keywords:
+    - Luminiscence Lille en famille
+    - L’Odyssée Céleste
+    - Notre-Dame-de-la-Treille
+image:
+  src: /images/articles/2026/11/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille.webp
+  alt: Nef de la cathédrale Notre-Dame-de-la-Treille à Lille, lieu du spectacle Luminiscence
+sources:
+  - title: "Ville de Lille: Luminiscence Lille, L’Odyssée Céleste, prolongation"
+    url: https://www.lille.fr/Evenements/Luminiscence-Lille-2-L-Odyssee-Celeste-Prolongation
+  - title: "Luminiscence Lille: programme et FAQ de l’organisateur"
+    url: https://luminiscence.com/lille/
+  - title: "Fever: programme, placement et tarifs de L’Odyssée Céleste"
+    url: https://feverup.com/m/665752
+  - title: "Ville de Lille: les toilettes publiques"
+    url: https://www.lille.fr/Vivre-a-Lille/La-proprete/Les-toilettes-publiques
+  - title: "Accor: Aparthotel Adagio Lille Centre Grand Place"
+    url: https://all.accor.com/hotel/A0W9/index.fr.shtml
+affiliate:
+  enabled: true
+  type: travel
+  destination: Lille
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/evenements/(2026)/(11)/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/index.md
+  targetSha: de8e129f685bf93cc7641420c19159a3f98ea557
+  targetUrl: /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/
+  decision: Choisir parmi les dernières séances de L'Odyssée Céleste à Lille celle qui convient à l'âge et à la fatigue de l'enfant, avec la catégorie Or ou Argent et le budget familial réel
+  affiliationPotential: Conserver le lien Tiqets billets déjà présent et le lien Booking.com de l'Aparthotel Adagio Lille Centre Grand Place, dont l'identité, l'appartement pour quatre personnes et la cuisine équipée sont corroborés par la recherche web; revérifier prix, disponibilité et annulation aux dates choisies, sans les affirmer
+  gsc:
+    retrievedAt: 2026-12-22T01:23:07.596Z
+    dataThrough: 2026-12-20
+    signal: needs_query_check
+    basis: "Visibilité récente : 58 impressions sur trois jours, puis 20 sur les trois derniers jours consolidés; cause non établie."
+    peakStart: 2026-12-01
+    peakEnd: 2026-12-03
+    recentStart: 2026-12-18
+    recentEnd: 2026-12-20
+    peakImpressions: 58
+    recentImpressions: 20
+    commonQueries: null
+    positionDelta: null
+    impressionRatio: null
+    focusQueries:
+      - Luminiscence Lille en famille
+      - L’Odyssée Céleste
+      - Notre-Dame-de-la-Treille
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+Refresh de l'article Luminiscence à Lille, L'Odyssée Céleste à la cathédrale Notre-Dame-de-la-Treille, prolongation annoncée jusqu'au 2 janvier 2027.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+Le signal Search Console est une baisse rapide d'impressions, cause non établie: il ne justifie rien à lui seul. La lacune indépendante est datée et immédiate. L'article, publié le 30 novembre 2026, ne liste aucune des séances restantes et se contente d'horaires variables et d'une première séance à privilégier, alors que la fin de la prolongation approche et que les séances du samedi commencent tard. Ses exemples de tarifs datent du 30 novembre et ne distinguent pas les catégories Or et Argent, qui n'ont pas le même prix. Une famille qui décide cette semaine ne peut donc ni choisir sa soirée ni estimer son budget de façon fiable.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+Savoir quelles soirées restent réellement réservables avant le 2 janvier 2027, lesquelles sont compatibles avec un enfant qui se couche tôt, quelle catégorie choisir selon que l'enfant regarde les projections ou les chanteurs, et combien coûtera la sortie pour sa famille.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+- Établir la liste exacte des séances restantes dans le sélecteur de billets Fever de l'organisateur, et la réconcilier avec le calendrier de la Ville de Lille relu le 22 décembre 2026, qui liste le 23 décembre de 19 h 15 à 22 h, le 26 décembre de 20 h 45 à 23 h 30, le 30 décembre de 19 h 15 à 22 h et le 2 janvier de 20 h 45 à 23 h 30. Des reprises de la billetterie mentionnent aussi des séances les 22 et 29 décembre: ne les reprendre que si le sélecteur officiel les confirme, et expliquer l'écart si les deux sources officielles divergent.
+- Donner les heures de début de chaque séance, pas seulement les plages du calendrier municipal, en distinguant les soirées de semaine des samedis tardifs, avec la conséquence concrète pour un jeune enfant.
+- Actualiser les tarifs par catégorie Or et Argent et par âge, avec la date de relevé, et recalculer les exemples familiaux. Ne pas présenter le prix d'appel comme le tarif de chaque participant.
+- Préserver ce qui reste vrai et utile: déambulation d'environ vingt minutes puis spectacle assis de quarante-cinq minutes, Chœur de Chambre Septentrion en direct, aucun âge minimum avec gratuité des 2 ans et moins sur les genoux, cathédrale non chauffée, pas de toilettes sur place, sortie définitive, effets lumineux, accessibilité en fauteuil roulant, et consignes d'arrivée différentes selon le vendeur du billet.
+- Revérifier l'hébergement déjà présent selon la règle du runtime: fiche partenaire exacte d'abord, repli par recherche web si l'accès direct est bloqué, identité et capacité pour quatre personnes avec cuisine, prix et annulation seulement en formulation conditionnelle si non établis pour les dates.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+- Ville de Lille, prolongation et calendrier: https://www.lille.fr/Evenements/Luminiscence-Lille-2-L-Odyssee-Celeste-Prolongation
+- Organisateur, programme et FAQ: https://luminiscence.com/lille/
+- Billetterie Fever, séances et tarifs par catégorie: https://feverup.com/m/665752
+- Ville de Lille, toilettes publiques: https://www.lille.fr/Vivre-a-Lille/La-proprete/Les-toilettes-publiques
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+Conserver le lien Tiqets billets déjà dans l'article, en comparant le total familial, la séance et la catégorie avec la grille Fever actualisée, sans garantir l'égalité des montants. Conserver le lien Booking.com de l'Aparthotel Adagio Lille Centre Grand Place: la recherche web du 22 décembre 2026 corrobore l'établissement, l'appartement pour quatre personnes et la cuisine équipée; prix, disponibilité et conditions d'annulation restent à vérifier aux dates des billets. Ne pas ajouter de lien de réservation officiel concurrent.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+- Le guide existant du titre de transport gratuit pour les moins de 18 ans à Lille, déjà lié dans l'article, prend le relais sur les déplacements: ne pas redévelopper ce sujet.
+- Ne pas créer de nouvel article sur la prolongation: ce refresh couvre la fin de la série.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+## Article source exact à préserver et améliorer
 
-## Catégories éditoriales autorisées
+Chemin: src/routes/articles/evenements/(2026)/(11)/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/index.md
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+---
+title: "Luminiscence à Lille en famille: préparer sa soirée à la Treille"
+subtitle: Déroulement, placement et budget pour découvrir L’Odyssée Céleste avec des enfants
+summary: À Lille, L’Odyssée Céleste mêle projections et musique dans la cathédrale. Les repères pour choisir sa séance et préparer une sortie avec des enfants.
+slug: luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille
+status: published
+publishedAt: 2026-11-30T02:40:56+01:00
+updatedAt: null
+eventEndsAt: 2027-01-02
+category: evenements
+readingTime: 4
+publicationOrigin: region
+location:
+  city: Lille
+  department: Nord
+  region: Hauts-de-France
+topic:
+  key: evenements|lille|luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille|2026
+  keywords:
+    - Luminiscence Lille en famille
+    - L’Odyssée Céleste
+    - Notre-Dame-de-la-Treille
+image:
+  src: "/images/articles/2026/11/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille.webp"
+  alt: "Nef de la cathédrale Notre-Dame-de-la-Treille à Lille, lieu du spectacle Luminiscence"
+sources:
+  - title: "Ville de Lille: Luminiscence Lille, L’Odyssée Céleste, prolongation"
+    url: https://www.lille.fr/Evenements/Luminiscence-Lille-2-L-Odyssee-Celeste-Prolongation
+  - title: "Luminiscence Lille: programme et FAQ de l’organisateur"
+    url: https://luminiscence.com/lille/
+  - title: "Fever: programme, placement et tarifs de L’Odyssée Céleste"
+    url: https://feverup.com/m/665752
+  - title: "Ville de Lille: les toilettes publiques"
+    url: https://www.lille.fr/Vivre-a-Lille/La-proprete/Les-toilettes-publiques
+  - title: "Accor: Aparthotel Adagio Lille Centre Grand Place"
+    url: https://all.accor.com/hotel/A0W9/index.fr.shtml
+affiliate:
+  enabled: true
+  type: travel
+  destination: Lille
+---
+<!-- article-image-credit -->
+*Photo: [Velvet](https://commons.wikimedia.org/wiki/File:Lille_ND_Treille_nef.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Snapshot GSC préparé
+Dans le Vieux-Lille, Luminiscence transforme l’intérieur de la cathédrale Notre-Dame-de-la-Treille en décor de spectacle. Avec L’Odyssée Céleste, les projections à 360°, la narration et la musique invitent à découvrir le monument en regardant ses piliers et ses voûtes s’animer. La Ville de Lille annonce une prolongation **jusqu’au 2 janvier 2027**.
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-22T01:23:07.596Z",
-  "dataThrough": "2026-12-20",
-  "from": "2026-11-23",
-  "refresh": [
-    {
-      "url": "/articles/sorties/le-sourou-a-roura-en-famille-une-journee-entre-pirogue-kayak-et-foret/",
-      "title": "Le Sourou à Roura en famille: une journée entre pirogue, kayak et forêt",
-      "category": "sorties",
-      "publishedAt": "2026-11-24T20:10:02+01:00",
-      "location": {
-        "city": "Roura",
-        "department": "Guyane",
-        "region": "Guyane"
-      },
-      "ageDays": 28,
-      "rapidDrop": true,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-01",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 50,
-      "recentImpressions": 3,
-      "score": 176,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 50 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "le sourou guyane",
-        "le sourou",
-        "sourou guyane",
-        "camp sourou guyane",
-        "carbet le sourou guyane"
-      ]
-    },
-    {
-      "url": "/articles/voyages/cherrueix-en-famille-decouvrir-le-char-a-voile-dans-la-baie-du-mont-saint-michel/",
-      "title": "Cherrueix en famille: découvrir le char à voile dans la baie du Mont-Saint-Michel",
-      "category": "voyages",
-      "publishedAt": "2026-11-23T22:02:40+01:00",
-      "location": {
-        "city": "Cherrueix",
-        "department": "Ille-et-Vilaine",
-        "region": "Bretagne"
-      },
-      "ageDays": 29,
-      "rapidDrop": true,
-      "peakStart": "2026-11-25",
-      "peakEnd": "2026-11-27",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 44,
-      "recentImpressions": 12,
-      "score": 96,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 44 impressions sur trois jours, puis 12 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.054,
-      "focusQueries": [
-        "centre de char à voile char en baie",
-        "char en baie",
-        "char a voile cherrueix",
-        "char à voile cherrueix",
-        "char à voile mont saint michel"
-      ]
-    },
-    {
-      "url": "/articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/",
-      "title": "À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents",
-      "category": "sorties",
-      "publishedAt": "2026-12-10T11:09:00+01:00",
-      "location": {
-        "city": "San-Nicolao",
-        "department": "Haute-Corse",
-        "region": "Corse"
-      },
-      "ageDays": 12,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 32,
-      "recentImpressions": 5,
-      "score": 81,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.077,
-      "focusQueries": [
-        "accrobranche moriani",
-        "accrobranche haute-corse",
-        "parc aventure moriani",
-        "accrobranche haute corse",
-        "parcours filets suspendus en corse"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/",
-      "title": "Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-05T09:03:44+01:00",
-      "location": {
-        "city": "",
-        "department": "Eure-et-Loir",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 17,
-      "rapidDrop": true,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-10",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 32,
-      "recentImpressions": 10,
-      "score": 66,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.417,
-      "focusQueries": [
-        "laep dreux",
-        "laep chartres",
-        "maison des enfants",
-        "lieu d'accueil parent enfant",
-        "lieu parent enfant"
-      ]
-    },
-    {
-      "url": "/articles/voyages/pres-de-saint-florent-decouvrir-la-corse-en-ulm-avec-un-ado/",
-      "title": "Près de Saint-Florent, découvrir la Corse en ULM avec un ado",
-      "category": "voyages",
-      "publishedAt": "2026-11-23T05:03:01+01:00",
-      "location": {
-        "city": "",
-        "department": "Haute-Corse",
-        "region": "Corse"
-      },
-      "ageDays": 29,
-      "rapidDrop": true,
-      "peakStart": "2026-12-03",
-      "peakEnd": "2026-12-05",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 31,
-      "recentImpressions": 9,
-      "score": 66,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 31 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.273,
-      "focusQueries": [
-        "vol touristique ulm corse-du-sud",
-        "corsica ulm saint florent",
-        "vol touristique / ulm corse-du-sud",
-        "vol touristique ulm haute-corse",
-        "vol touristique / ulm haute-corse"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/",
-      "title": "LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ?",
-      "category": "parentalite",
-      "publishedAt": "2026-11-05T22:04:17+01:00",
-      "location": {
-        "city": "",
-        "department": "Loir-et-Cher",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 47,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 27,
-      "recentImpressions": 7,
-      "score": 60,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 27 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "LAEP Loir-et-Cher",
-        "lieu accueil enfants parents Blois Vendôme Romorantin",
-        "rencontrer parents bébé Loir-et-Cher"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
-      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
-      "category": "vie-pratique",
-      "publishedAt": "2026-12-14T12:03:27+01:00",
-      "location": {
-        "city": "",
-        "department": "Yonne",
-        "region": "Bourgogne-Franche-Comté"
-      },
-      "ageDays": 8,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 23,
-      "recentImpressions": 8,
-      "score": 45,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "LAEP Yonne",
-        "lieu accueil enfants parents Yonne",
-        "LAEP Auxerre",
-        "Espaces Parenthèses Yonne Nord"
-      ]
-    },
-    {
-      "url": "/articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/",
-      "title": "Luminiscence à Lille en famille: préparer sa soirée à la Treille",
-      "category": "evenements",
-      "publishedAt": "2026-11-30T02:40:56+01:00",
-      "location": {
-        "city": "Lille",
-        "department": "Nord",
-        "region": "Hauts-de-France"
-      },
-      "ageDays": 22,
-      "rapidDrop": true,
-      "peakStart": "2026-12-01",
-      "peakEnd": "2026-12-03",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 58,
-      "recentImpressions": 20,
-      "score": 114,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 58 impressions sur trois jours, puis 20 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Luminiscence Lille en famille",
-        "L’Odyssée Céleste",
-        "Notre-Dame-de-la-Treille"
-      ]
-    },
-    {
-      "url": "/articles/evenements/festival-travelling-2027-a-rennes-quelles-seances-choisir-avec-des-enfants/",
-      "title": "Festival Travelling 2027 à Rennes: quelles séances choisir avec des enfants?",
-      "category": "evenements",
-      "publishedAt": "2026-12-11T20:03:59+01:00",
-      "location": {
-        "city": "Rennes",
-        "department": "Ille-et-Vilaine",
-        "region": "Bretagne"
-      },
-      "ageDays": 11,
-      "rapidDrop": true,
-      "peakStart": "2026-12-13",
-      "peakEnd": "2026-12-15",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 49,
-      "recentImpressions": 15,
-      "score": 102,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 49 impressions sur trois jours, puis 15 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "festival Travelling 2027 Rennes en famille",
-        "Travelling Junior 2027",
-        "cinéma enfants Rennes février 2027",
-        "Habiter les nuits Antipode"
-      ]
-    },
-    {
-      "url": "/articles/evenements/festival-du-court-metrage-de-clermont-ferrand-2027-en-famille-quelles-seances-choisir/",
-      "title": "Festival du court métrage de Clermont-Ferrand 2027 en famille: quelles séances choisir?",
-      "category": "evenements",
-      "publishedAt": "2026-11-12T18:02:09+01:00",
-      "location": {
-        "city": "Clermont-Ferrand",
-        "department": "Puy-de-Dôme",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 40,
-      "rapidDrop": true,
-      "peakStart": "2026-12-14",
-      "peakEnd": "2026-12-16",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 24,
-      "recentImpressions": 8,
-      "score": 48,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 24 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "festival court métrage Clermont-Ferrand 2027 famille",
-        "séances jeune public Clermont-Ferrand",
-        "festival Clermont-Ferrand enfants"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/carte-avantage-adulte-sncf-quand-est-elle-interessante-avec-des-enfants/",
-      "title": "Carte Avantage Adulte SNCF: quand est-elle intéressante avec des enfants?",
-      "category": "bons-plans",
-      "publishedAt": "2026-08-29T16:41:39+02:00",
-      "ageDays": 115,
-      "rapidDrop": false,
-      "peakStart": "2026-12-07",
-      "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-14",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 920,
-      "recentImpressions": 640,
-      "score": 280,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Carte Avantage Adulte SNCF",
-        "réduction train famille"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/",
-      "title": "Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons",
-      "category": "cuisine",
-      "publishedAt": "2026-11-05T18:00:52+01:00",
-      "location": {
-        "city": "",
-        "department": "Vendée",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 47,
-      "rapidDrop": false,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-11",
-      "recentStart": "2026-12-14",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 348,
-      "recentImpressions": 178,
-      "score": 170,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "mogettes de Vendée en famille",
-        "cuisson mogettes sèches",
-        "recettes mogettes"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/",
-      "title": "ÉduConnect parents: activer son compte et retrouver ses enfants",
-      "category": "parentalite",
-      "publishedAt": "2026-09-12T20:02:41+02:00",
-      "ageDays": 101,
-      "rapidDrop": false,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-05",
-      "recentStart": "2026-12-14",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 170,
-      "recentImpressions": 19,
-      "score": 151,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "EduConnect parents",
-        "Scolarité Services"
-      ]
-    },
-    {
-      "url": "/articles/activites/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite/",
-      "title": "Wow Safari Thoiry en famille: tarifs 2026, billets et durée",
-      "category": "activites",
-      "publishedAt": "2026-08-17T15:04:07+02:00",
-      "location": {
-        "city": "Thoiry",
-        "department": "Yvelines",
-        "region": "Île-de-France"
-      },
-      "ageDays": 127,
-      "rapidDrop": false,
-      "peakStart": "2026-12-07",
-      "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-14",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 227,
-      "recentImpressions": 82,
-      "score": 145,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Wow Safari Thoiry famille",
-        "activité famille Yvelines"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
-      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
-      "category": "cuisine",
-      "publishedAt": "2026-11-09T02:03:08+01:00",
-      "location": {
-        "city": "Sarlat-la-Canéda",
-        "department": "Dordogne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 43,
-      "rapidDrop": false,
-      "peakStart": "2026-12-07",
-      "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-14",
-      "recentEnd": "2026-12-20",
-      "peakImpressions": 287,
-      "recentImpressions": 148,
-      "score": 139,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Fête de la Truffe Sarlat 2027",
-        "Sarlat en famille janvier",
-        "truffe noire du Périgord"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
-      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
-      "category": "maison",
-      "recentImpressions": 893,
-      "recentClicks": 82,
-      "recentPosition": 4.785,
-      "retention": 2.523
-    },
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 342,
-      "recentClicks": 24,
-      "recentPosition": 2.904,
-      "retention": 0.919
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "recentImpressions": 793,
-      "recentClicks": 12,
-      "recentPosition": 8.079,
-      "retention": 0.999
-    },
-    {
-      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
-      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
-      "category": "evenements",
-      "recentImpressions": 1123,
-      "recentClicks": 10,
-      "recentPosition": 6.956,
-      "retention": 8.079
-    },
-    {
-      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
-      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
-      "category": "evenements",
-      "recentImpressions": 1009,
-      "recentClicks": 8,
-      "recentPosition": 7.8,
-      "retention": 0.822
-    },
-    {
-      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
-      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
-      "category": "evenements",
-      "recentImpressions": 125,
-      "recentClicks": 8,
-      "recentPosition": 5.736,
-      "retention": 1.25
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 457,
-      "recentClicks": 7,
-      "recentPosition": 7.379,
-      "retention": 0.927
-    },
-    {
-      "url": "/articles/voyages/marches-de-noel-de-colmar-avec-des-enfants-en-2026-1-ou-2-jours-et-ou-dormir/",
-      "title": "Marchés de Noël de Colmar avec des enfants en 2026: 1 ou 2 jours et où dormir",
-      "category": "voyages",
-      "recentImpressions": 168,
-      "recentClicks": 7,
-      "recentPosition": 5.988,
-      "retention": 3.17
-    },
-    {
-      "url": "/articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/",
-      "title": "Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël",
-      "category": "evenements",
-      "recentImpressions": 324,
-      "recentClicks": 6,
-      "recentPosition": 6.515,
-      "retention": 1.087
-    },
-    {
-      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
-      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
-      "category": "maison",
-      "recentImpressions": 323,
-      "recentClicks": 6,
-      "recentPosition": 9.715,
-      "retention": 1.41
-    }
-  ],
-  "excluded": {
-    "expired": 245,
-    "cooling": 74
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+## Une visite en mouvement, puis un spectacle assis
 
-## Catalogue ciblé (doublons et publications récentes)
+La soirée commence par une déambulation dans les chapelles mises en lumière, accompagnée par un soliste. Le public rejoint ensuite la nef, la grande partie centrale de la cathédrale, pour suivre un récit reliant l’histoire du lieu à celle de Lille, des marais médiévaux jusqu’à l’inauguration de sa façade contemporaine en 1999.
 
-### Articles comparables et publications récentes
+Le programme actuellement présenté sur Fever annonce le **Chœur de Chambre Septentrion en direct**, accompagné d’une bande-son orchestrale enregistrée.
 
-- /articles/sorties/le-sourou-a-roura-en-famille-une-journee-entre-pirogue-kayak-et-foret/ | Le Sourou à Roura en famille: une journée entre pirogue, kayak et forêt | sorties | Roura, Guyane, Guyane
-- /articles/bons-plans/reserve-tresor-a-roura-decouvrir-la-foret-en-famille-en-acces-libre/ | Réserve Trésor à Roura: découvrir la forêt en famille en accès libre | bons-plans | Roura, Guyane, Guyane
-- /articles/activites/un-dimanche-a-cacao-en-famille-marche-hmong-insectes-et-poterie/ | Un dimanche à Cacao en famille: marché hmong, insectes et poterie | activites | Roura, Guyane, Guyane
-- /articles/parentalite/zoo-refuge-de-guyane-a-macouria-preparer-une-visite-en-famille/ | Zoo-refuge de Guyane à Macouria: préparer une visite en famille | parentalite | Macouria, Guyane, Guyane
-- /articles/voyages/cherrueix-en-famille-decouvrir-le-char-a-voile-dans-la-baie-du-mont-saint-michel/ | Cherrueix en famille: découvrir le char à voile dans la baie du Mont-Saint-Michel | voyages | Cherrueix, Ille-et-Vilaine, Bretagne
-- /articles/bons-plans/le-mont-saint-michel-en-famille-a-petit-prix-en-automne-et-en-hiver/ | Le Mont-Saint-Michel en famille à petit prix en automne et en hiver | bons-plans | Le Mont-Saint-Michel, Manche, Normandie
-- /articles/evenements/terra-aletia-saint-malo-famille-2026/ | Terra Aletia 2026 à Saint-Malo: un voyage immersif dans l’univers des corsaires | evenements | Saint-Malo, Ille-et-Vilaine, Bretagne
-- /articles/voyages/mont-saint-michel-en-famille-en-2026-une-journee-ou-un-week-end-ou-dormir-et-quel-budget-prevoir/ | Mont-Saint-Michel en famille en 2026: une journée ou un week-end, où dormir et quel budget prévoir | voyages | Le Mont-Saint-Michel, Manche, Normandie
-- /articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/ | À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents | sorties | San-Nicolao, Haute-Corse, Corse
-- /articles/evenements/festival-film-lama-2026-famille/ | Festival du Film de Lama 2026 en Corse: préparer une soirée cinéma en famille | evenements | Lama, Haute-Corse, Corse
-- /articles/sorties/parc-family-aventure-en-haute-loire-tarifs-parcours-et-conseils-en-famille/ | Parc Family Aventure La Séauve: tarifs 2026 et parcours dès 3 ans | sorties | La Séauve-sur-Semène, Haute-Loire, Auvergne-Rhône-Alpes
-- /articles/sorties/a-cupulatta-en-famille-duree-tarifs-et-conseils-pour-preparer-la-visite/ | A Cupulatta en famille: durée, tarifs et conseils pour préparer la visite | sorties | Vero, Corse-du-Sud, Corse
-- /articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/ | Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit? | parentalite | Eure-et-Loir, Centre-Val de Loire
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ? | parentalite | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-cher-ou-aller-avec-son-tout-petit/ | Lieux d’accueil enfants-parents dans le Cher: où aller avec son tout-petit ? | parentalite | Cher, Centre-Val de Loire
-- /articles/parentalite/laep-dans-la-manche-ou-aller-avec-son-enfant-de-moins-de-6-ans/ | LAEP dans la Manche: où aller avec son enfant de moins de 6 ans ? | parentalite | Manche, Normandie
-- /articles/voyages/pres-de-saint-florent-decouvrir-la-corse-en-ulm-avec-un-ado/ | Près de Saint-Florent, découvrir la Corse en ULM avec un ado | voyages | Haute-Corse, Corse
-- /articles/sorties/a-bastia-decouvrir-les-seismes-en-famille-a-la-casa-di-e-scenze/ | À Bastia, découvrir les séismes en famille à la Casa di e Scenze | sorties | Bastia, Haute-Corse, Corse
-- /articles/parentalite/musee-de-la-corse-a-corte-decouvrir-l-ile-en-famille-par-les-objets-du-quotidien/ | Musée de la Corse à Corte: découvrir l’île en famille par les objets du quotidien | parentalite | Corte, Haute-Corse, Corse
-- /articles/evenements/citatella-in-festa-bastia-2026-famille/ | Citatella in Festa 2026 à Bastia: préparer la fête du 15 août en famille | evenements | Bastia, Haute-Corse, Corse
-- /articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/ | LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ? | parentalite | Loir-et-Cher, Centre-Val de Loire
-- /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents | parentalite | Martinique
-- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
-- /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
-- /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Nantes: où aller avec un enfant de moins de 6 ans ? | parentalite | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/parentalite/laep-a-grenoble-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Grenoble: où aller avec un enfant de moins de 6 ans? | parentalite | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/parentalite/laep-en-indre-et-loire-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP en Indre-et-Loire: où aller avec un enfant de moins de 6 ans | parentalite | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | Luminiscence à Lille en famille: préparer sa soirée à la Treille | evenements | Lille, Nord, Hauts-de-France
+L’organisateur indique environ vingt minutes de première partie, puis quarante-cinq minutes de spectacle assis. Prévoyez donc **un peu plus d’une heure sur place**, à laquelle s’ajoute votre marge d’arrivée.
+
+## Une sortie à choisir selon le confort de l’enfant
+
+Aucun âge minimum n’est imposé. Les enfants de 2 ans et moins entrent gratuitement sur les genoux d’un adulte. Au-delà, un billet est nécessaire.
+
+Un enfant qui aime écouter de la musique et observer des images pourra y trouver son compte sans saisir chaque détail du récit. Pour celui qui a besoin de bouger souvent ou se fatigue vite le soir, les quarante-cinq minutes assises peuvent sembler longues. Présentez-lui le principe avant de réserver: des images autour de lui, des voix et de la musique, tout en restant à sa place pendant le spectacle.
+
+La FAQ de l’organisateur signale des effets lumineux et des variations d’intensité pouvant gêner les personnes sensibles à la lumière. Elle précise aussi que **la cathédrale n’est pas chauffée, qu’il n’y a pas de toilettes sur place et que toute sortie est définitive**. Prévoyez des vêtements chauds et un passage aux toilettes avant l’entrée. La Ville recense notamment des [toilettes publiques rue du Cirque, près de la Treille](https://www.lille.fr/Vivre-a-Lille/La-proprete/Les-toilettes-publiques).
+
+## Or ou Argent: quelle vue et quel budget ?
+
+Les catégories correspondent à deux points de vue:
+
+- **Or**, du milieu au fond de la nef, offre une perspective panoramique sur les projections.
+- **Argent**, du milieu de la nef vers le chœur, rapproche des artistes.
+
+La vue d’ensemble peut guider le choix d’un enfant surtout attiré par les images, tandis que la proximité intéressera davantage celui qui souhaite observer les chanteurs.
+
+Au 30 novembre 2026, la grille affichée sur Fever présente un billet standard à **29 €**, un tarif **3-10 ans à 15 €** et un tarif **étudiant et moins de 25 ans à 20 €**, sur justificatif. Cela représente **88 € pour deux adultes et deux enfants de 3 à 10 ans**, ou **98 € avec deux jeunes bénéficiant du tarif à 20 €**.
+
+Ces exemples restent indicatifs: le prix d’appel à 15 € ne correspond pas au tarif de chaque participant.
+
+Vous pouvez [consulter les billets pour L’Odyssée Céleste à Lille sur Tiqets](https://tp.media/r?campaign_id=89&marker=728434&p=2074&sub_id=fam_space&trs=568297&u=https%3A%2F%2Fwww.tiqets.com%2Ffr%2Factivites-attractions-lille-c66858%2Fbillets-pour-luminiscence-lille-billet-d-entree-p1141135%2F). Comparez le total pour votre famille, votre séance et votre catégorie: les montants relevés sur Fever ne garantissent pas ceux proposés par Tiqets. Vérifiez également les conditions d’annulation du billet choisi.
+
+## Prévoir l’arrivée et le retour
+
+<!-- article-image-body:01 -->
+
+![Façade de la cathédrale Notre-Dame-de-la-Treille à Lille](/images/articles/2026/11/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille-body-01.webp)
+
+*Photo: [Velvet](https://commons.wikimedia.org/wiki/File:Lille_ND_treille_facade.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le calendrier municipal annonce des soirées aux horaires variables, avec des samedis plus tardifs. Retenez l’heure précise proposée lors de la réservation. Avec de jeunes enfants, la première séance disponible et un dîner avant le spectacle permettent de limiter la fatigue.
+
+Les consignes d’arrivée diffèrent selon le vendeur: Tiqets demande trente minutes d’avance, contre dix dans la FAQ de l’organisateur. **Suivez celles du billet acheté** pour profiter de la première partie.
+
+La cathédrale se trouve **place Gilleson**. L’organisateur indique notamment le métro **Rihour, ligne M1**, puis un trajet à pied. Vérifiez aussi les transports disponibles pour le retour avant de choisir une séance tardive. Si vous résidez dans la métropole, notre guide du [titre de transport gratuit pour les moins de 18 ans à Lille](/articles/vie-pratique/transports-gratuits-a-lille-comment-obtenir-le-titre-moins-de-18-ans/) détaille les conditions et les démarches à anticiper.
+
+Pour les personnes en fauteuil roulant, la FAQ annonce un ascenseur permettant d’éviter les marches du parvis et une aide de l’équipe pour l’installation.
+
+## Prolonger la sortie en week-end
+
+Pour dormir dans le centre, l’[Aparthotel Adagio Lille Centre Grand Place sur Booking.com](https://www.booking.com/hotel/fr/aparthotel-adagio-lille-centre-grand-place.fr.html), près de Rihour, propose notamment un appartement pour quatre personnes avec une chambre, un canapé-lit et une cuisine équipée. Cette configuration permet de préparer un repas avant la séance et de retrouver un logement après le spectacle. Vérifiez la disponibilité pour toute la famille et les conditions d’annulation aux mêmes dates que vos billets.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/vie-pratique/aeroport-de-lille-avec-des-enfants-preparer-le-depart-jusqu-a-l-embarquement/ | Aéroport de Lille avec des enfants: préparer le départ jusqu’à l’embarquement | vie-pratique | Lesquin, Nord, Hauts-de-France
 - /articles/sorties/chapelle-de-ronchamp-en-famille-tarifs-2026-et-conseils-de-visite/ | Chapelle de Ronchamp en famille: tarifs 2026 et conseils de visite | sorties | Ronchamp, Haute-Saône, Bourgogne-Franche-Comté
 - /articles/evenements/fete-du-lac-annecy-2026-en-famille/ | Fête du lac d’Annecy 2026: préparer la soirée avec des enfants | evenements | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/festival-travelling-2027-a-rennes-quelles-seances-choisir-avec-des-enfants/ | Festival Travelling 2027 à Rennes: quelles séances choisir avec des enfants? | evenements | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/activites/balade-a-velo-autour-de-rennes-quel-parcours-choisir-avec-des-enfants/ | Balade à vélo autour de Rennes: quel parcours choisir avec des enfants? | activites | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/vie-pratique/rennes-avec-des-enfants-les-transports-sont-gratuits-avant-12-ans-mais-pas-sans-carte/ | Rennes avec des enfants: transports gratuits avant 12 ans, comment ça marche? | vie-pratique | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/ | Luminéales du Thabor 2026 à Rennes: tarifs, horaires et visite en famille | evenements | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/evenements/festival-du-court-metrage-de-clermont-ferrand-2027-en-famille-quelles-seances-choisir/ | Festival du court métrage de Clermont-Ferrand 2027 en famille: quelles séances choisir? | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/activites/l-aventure-michelin-en-famille-a-clermont-ferrand/ | L’Aventure Michelin en famille à Clermont-Ferrand | activites | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/parentalite/creche-a-clermont-ferrand-quand-deposer-la-pre-inscription-et-comment-la-faire/ | Crèche à Clermont-Ferrand: quand déposer la pré-inscription et comment la faire | parentalite | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/maison/encombrants-a-clermont-ferrand-collecte-a-domicile-ou-dechetterie/ | Encombrants à Clermont-Ferrand: collecte à domicile ou déchetterie? | maison | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/bons-plans/carte-avantage-adulte-sncf-quand-est-elle-interessante-avec-des-enfants/ | Carte Avantage Adulte SNCF: quand est-elle intéressante avec des enfants? | bons-plans
-- /articles/bons-plans/carte-familles-nombreuses-reductions-demarches/ | Carte Familles Nombreuses: réductions, conditions et demande en ligne | bons-plans
-- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/voyages/train-de-la-rhune-avec-des-enfants-billets-duree-et-conseils-en-2026/ | Train de la Rhune avec des enfants: billets, durée et conseils en 2026 | voyages | Sare, Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/ | Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons | cuisine | Vendée, Pays de la Loire
-- /articles/sorties/zoo-des-sables-en-famille-la-visite-d-hiver-et-de-printemps-animaux-horaires-et-budget/ | Zoo des Sables en famille: la visite d'hiver et de printemps, animaux, horaires et budget | sorties | Les Sables-d'Olonne, Vendée, Pays de la Loire
-- /articles/cuisine/petit-epeautre-du-ventoux-quatre-idees-pour-le-cuisiner-en-famille/ | Petit épeautre du Ventoux: quatre idées pour le cuisiner en famille | cuisine | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | Ravioles du Dauphiné: trois repas simples en famille | cuisine | Auvergne-Rhône-Alpes
-- /articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/ | ÉduConnect parents: activer son compte et retrouver ses enfants | parentalite
-- /articles/parentalite/laep-dans-le-tarn-ou-aller-avec-son-enfant/ | LAEP dans le Tarn: où aller avec son enfant ? | parentalite | Tarn, Occitanie
-- /articles/vie-pratique/france-services-en-charente-ou-obtenir-de-l-aide-pour-ses-demarches-administratives/ | France services en Charente: où obtenir de l'aide pour ses démarches administratives ? | vie-pratique | Charente, Nouvelle-Aquitaine
-- /articles/parentalite/a-pamandzi-decouvrir-le-laep-avec-son-jeune-enfant/ | À Pamandzi, découvrir le LAEP avec son jeune enfant | parentalite | Pamandzi, Mayotte, Mayotte
-- /articles/activites/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite/ | Wow Safari Thoiry en famille: tarifs 2026, billets et durée | activites | Thoiry, Yvelines, Île-de-France
-- /articles/voyages/zoo-de-thoiry-en-famille-safari-parc-a-pied-et-conseils-de-visite/ | Zoo de Thoiry en famille: safari, parc à pied et conseils de visite | voyages | Thoiry, Yvelines, Île-de-France
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/sorties/chateau-de-breteuil-en-famille-contes-de-perrault-jardins-et-visite-du-chateau/ | Château de Breteuil en famille: contes de Perrault, jardins et visite du château | sorties | Choisel, Yvelines, Île-de-France
-- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
-- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
-- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
-- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
+- /articles/evenements/coeur-de-ville-en-lumieres-2026-avec-des-enfants-comment-preparer-la-soiree-sans-voiture/ | Cœur de Ville en Lumières 2026 avec des enfants: comment préparer la soirée sans voiture? | evenements | Montpellier, Hérault, Occitanie
+- /articles/evenements/festival-film-lama-2026-famille/ | Festival du Film de Lama 2026 en Corse: préparer une soirée cinéma en famille | evenements | Lama, Haute-Corse, Corse
+- /articles/voyages/visiter-guedelon-avec-des-enfants-preparer-la-journee-en-2026/ | Visiter Guédelon avec des enfants: préparer la journée en 2026 | voyages | Treigny-Perreuse-Sainte-Colombe, Yonne, Bourgogne-Franche-Comté
+- /articles/evenements/carnaval-de-guyane-2027-en-famille-preparer-ses-premieres-sorties/ | Carnaval de Guyane 2027 en famille: préparer ses premières sorties | evenements | Guyane
+- /articles/evenements/carnaval-venitien-de-remiremont-2027-en-famille-preparer-sa-visite/ | Carnaval vénitien de Remiremont 2027 en famille: préparer sa visite | evenements | Remiremont, Vosges, Grand Est
+- /articles/evenements/luminiscence-a-lille-en-famille-preparer-sa-soiree-a-la-treille/ | Luminiscence à Lille en famille: préparer sa soirée à la Treille | evenements | Lille, Nord, Hauts-de-France
+- /articles/voyages/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille/ | Musée de l’Illusion à Lille: une visite à partager en famille | voyages | Lille, Nord, Hauts-de-France
+- /articles/evenements/marche-de-noel-de-lille-2026-en-famille-village-grande-roue-et-infos-pratiques/ | Marché de Noël de Lille 2026 en famille: village, Grande Roue et infos pratiques | evenements | Lille, Nord, Hauts-de-France
+- /articles/bons-plans/c-art-tribu-a-lille-quand-l-abonnement-familial-a-65-vaut-le-coup/ | C'ART Tribu à Lille: quand l'abonnement familial à 65 € vaut le coup | bons-plans | Lille, Nord, Hauts-de-France
+- /articles/parentalite/creche-a-lille-comment-faire-la-preinscription-et-prevoir-un-accueil-occasionnel/ | Crèche à Lille: comment faire la préinscription et prévoir un accueil occasionnel | parentalite | Lille, Nord, Hauts-de-France
+- /articles/parentalite/entrer-en-maternelle-avant-3-ans-a-lille-comment-fonctionne-l-action-passerelle/ | Entrer en maternelle avant 3 ans à Lille: comment fonctionne l'action Passerelle | parentalite | Lille, Nord, Hauts-de-France
 - /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
-- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
-- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
-- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
-- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
-- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
-- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
-- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
-- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
-- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
-- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
-- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/voyages/marches-de-noel-de-colmar-avec-des-enfants-en-2026-1-ou-2-jours-et-ou-dormir/ | Marchés de Noël de Colmar avec des enfants en 2026: 1 ou 2 jours et où dormir | voyages | Colmar, Haut-Rhin, Grand Est
-- /articles/evenements/fanabriques-colmar-2026-famille/ | Fana'Briques 2026 à Colmar: un week-end LEGO en famille | evenements | Colmar, Haut-Rhin, Grand Est
-- /articles/voyages/mulhouse-sans-voiture-avec-des-enfants-comment-organiser-2-jours/ | Mulhouse sans voiture avec des enfants: comment organiser 2 jours | voyages | Mulhouse, Haut-Rhin, Grand Est
-- /articles/vie-pratique/colmar-avec-des-enfants-quand-il-pleut-quel-musee-choisir/ | Colmar avec des enfants quand il pleut: quel musée choisir ? | vie-pratique | Colmar, Haut-Rhin, Grand Est
-- /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël | evenements | Angers, Maine-et-Loire, Pays de la Loire
-- /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
-- /articles/vie-pratique/garde-d-enfants-sur-horaires-atypiques-a-angers-qui-peut-demander-l-aide-du-ccas/ | Garde d'enfants sur horaires atypiques à Angers: qui peut demander l'aide du CCAS? | vie-pratique | Angers, Maine-et-Loire, Pays de la Loire
-- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/ | Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026 | maison | Caen, Calvados, Normandie
-- /articles/sorties/dragon-de-calais-en-famille-embarquer-ou-l-observer-depuis-la-plage/ | Dragon de Calais en famille: embarquer ou l’observer depuis la plage | sorties | Calais, Pas-de-Calais, Hauts-de-France
-- /articles/maison/decheteries-mobiles-a-lyon-que-peut-on-deposer-et-quand-preferer-une-decheterie-fixe/ | Déchèteries mobiles à Lyon: que peut-on déposer et quand préférer une déchèterie fixe? | maison | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/activites/musee-soulages-a-rodez-les-activites-famille-a-reserver-pour-l-ete-2026/ | Musée Soulages à Rodez en famille: que faire en septembre 2026? | activites | Rodez, Aveyron, Occitanie
-- /articles/activites/chateau-de-la-buzine-en-famille-sempe-le-petit-nicolas-et-le-parc-de-pagnol-a-marseille/ | Château de la Buzine en famille: Sempé, le Petit Nicolas et le parc de Pagnol à Marseille | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/activites/aquarium-de-paris-en-famille-meduses-requins-et-spectacles-compris-dans-le-billet/ | Aquarium de Paris en famille: méduses, requins et spectacles compris dans le billet | activites | Paris, Paris, Île-de-France
-- /articles/bons-plans/musees-et-bibliotheques-gratuits-a-nimes-ce-que-les-familles-paient-vraiment/ | Musées et bibliothèques gratuits à Nîmes: ce que les familles paient vraiment | bons-plans | Nîmes, Gard, Occitanie
-- /articles/sorties/gouffre-de-proumeyssac-avec-des-enfants-visite-classique-ou-descente-en-nacelle/ | Gouffre de Proumeyssac avec des enfants: visite classique ou descente en nacelle ? | sorties | Audrix, Dordogne, Nouvelle-Aquitaine
-- /articles/voyages/saint-laurent-du-maroni-en-famille-deux-jours-entre-le-camp-de-la-transportation-et-le-maroni/ | Saint-Laurent-du-Maroni en famille: deux jours entre le camp de la Transportation et le Maroni | voyages | Saint-Laurent-du-Maroni, Guyane, Guyane
-- /articles/maison/prime-air-bois-dans-l-est-lyonnais-jusqu-a-2-800-euros-pour-remplacer-un-vieux-poele-ou-une-cheminee-ouverte/ | Prime Air Bois dans l'Est lyonnais: jusqu'à 2 800 euros pour remplacer un vieux poêle ou une cheminée ouverte | maison | Rhône, Auvergne-Rhône-Alpes
-- /articles/sorties/a-sainte-rose-decouvrir-le-grand-cul-de-sac-marin-en-bateau-en-famille/ | À Sainte-Rose, découvrir le Grand Cul-de-Sac Marin en bateau en famille | sorties | Sainte-Rose, Guadeloupe, Guadeloupe
-- /articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/ | Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents | parentalite | Amiens, Somme, Hauts-de-France
-- /articles/activites/musee-unterlinden-en-famille-partir-a-la-rencontre-des-monstres-a-colmar/ | Musée Unterlinden en famille: partir à la rencontre des monstres à Colmar | activites | Colmar, Haut-Rhin, Grand Est
-- /articles/maison/ressourceries-du-val-de-marne-ou-donner-chiner-et-reparer-pour-la-maison-en-famille/ | Ressourceries du Val-de-Marne: où donner, chiner et réparer pour la maison en famille ? | maison | Val-de-Marne, Île-de-France
+- /articles/voyages/la-piscine-de-roubaix-en-famille-decouvrir-l-art-dans-une-ancienne-piscine/ | La Piscine de Roubaix en famille: découvrir l’art dans une ancienne piscine | voyages | Roubaix, Nord, Hauts-de-France
+- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
+- /articles/maison/composter-en-famille-dans-la-metropole-lilloise-avec-ou-sans-jardin/ | Composter en famille dans la métropole lilloise: avec ou sans jardin | maison | Nord, Hauts-de-France
 - /articles/evenements/festi-bocca-2027-a-bonifacio-un-week-end-gourmand-en-famille-dans-la-citadelle/ | Festi Bocca 2027 à Bonifacio: un week-end gourmand en famille dans la citadelle | evenements | Bonifacio, Corse-du-Sud, Corse
-- /articles/voyages/chartres-en-famille-le-temps-d-un-week-end-cathedrale-mosaiques-et-basse-ville/ | Chartres en famille le temps d'un week-end: cathédrale, mosaïques et basse ville | voyages | Chartres, Eure-et-Loir, Centre-Val de Loire
-- /articles/bons-plans/bus-gratuits-le-week-end-a-quimper-comment-en-profiter-en-famille/ | Bus gratuits le week-end à Quimper: comment en profiter en famille | bons-plans | Quimper, Finistère, Bretagne
-- /articles/sorties/grand-aquarium-de-saint-malo-en-famille-requins-bassins-tactiles-et-expedition-nautibus/ | Grand Aquarium de Saint-Malo en famille: requins, bassins tactiles et Expédition Nautibus | sorties | Saint-Malo, Ille-et-Vilaine, Bretagne
 - /articles/evenements/les-myceliades-a-montauban-en-famille-science-fiction-cinema-et-jeux-video-du-30-janvier-au-14-fevrier-2027/ | Les Mycéliades à Montauban en famille: science-fiction, cinéma et jeux vidéo du 30 janvier au 14 février 2027 | evenements | Montauban, Tarn-et-Garonne, Occitanie
-- /articles/sorties/a-dijon-decouvrir-la-gastronomie-en-famille-a-la-cite/ | À Dijon, découvrir la gastronomie en famille à la Cité | sorties | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/cuisine/cours-de-cuisine-parent-enfant-a-la-rochelle-classe-des-gourmets-ou-atelier-gourmand/ | Cours de cuisine parent-enfant à La Rochelle: Classe des Gourmets ou Atelier Gourmand ? | cuisine | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/activites/l-aiguille-du-midi-en-famille-a-partir-de-quel-age-monter-a-3-842-metres/ | L'Aiguille du Midi en famille: à partir de quel âge monter à 3 842 mètres ? | activites | Chamonix-Mont-Blanc, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/maison/renover-sa-maison-dans-le-puy-de-dome-le-conseil-gratuit-a-appeler-avant-de-signer-un-devis/ | Rénover sa maison dans le Puy-de-Dôme: le conseil gratuit à appeler avant de signer un devis | maison | Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/voyages/les-baux-de-provence-en-famille-un-week-end-entre-chateau-medieval-et-carrieres-des-lumieres/ | Les Baux-de-Provence en famille: un week-end entre château médiéval et Carrières des Lumières | voyages | Les Baux-de-Provence, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/bons-plans/activite-sport-ou-culture-dans-l-orne-jusqu-a-80-d-aide-caf-par-enfant/ | Activité sport ou culture dans l'Orne: jusqu'à 80 € d'aide Caf par enfant | bons-plans | Orne, Normandie
-- /articles/sorties/bioparc-de-doue-la-fontaine-en-famille-visiter-le-zoo-troglodytique-en-hiver/ | Bioparc de Doué-la-Fontaine en famille: visiter le zoo troglodytique en hiver | sorties | Doué-en-Anjou, Maine-et-Loire, Pays de la Loire
-- /articles/parentalite/maison-des-adolescents-en-meurthe-et-moselle-un-lieu-gratuit-ou-parents-et-jeunes-de-11-a-25-ans-peuvent-etre-ecoutes/ | Maison des Adolescents en Meurthe-et-Moselle: un lieu gratuit où parents et jeunes de 11 à 25 ans peuvent être écoutés | parentalite | Meurthe-et-Moselle, Grand Est
-- /articles/activites/grotte-de-niaux-en-famille-decouvrir-les-animaux-du-salon-noir/ | Grotte de Niaux en famille: découvrir les animaux du Salon Noir | activites | Niaux, Ariège, Occitanie
-- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
-- /articles/vie-pratique/pass-hauts-de-seine-2026-2027-80-a-100-d-activites-cantine-imagine-r-et-ordinateur/ | Pass+ Hauts-de-Seine 2026-2027: 80 à 100 € d'activités, cantine, Imagine R et ordinateur | vie-pratique | Hauts-de-Seine, Île-de-France
 - /articles/evenements/festival-du-cerf-volant-de-chatelaillon-plage-2027-en-famille/ | Festival du cerf-volant de Châtelaillon-Plage 2027 en famille | evenements | Châtelaillon-Plage, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/activites/parc-des-loups-du-gevaudan-en-famille-observer-les-meutes-sans-confondre-legende-et-vrai-loup/ | Parc des Loups du Gévaudan en famille: observer les meutes sans confondre légende et vrai loup | activites | Saint-Léger-de-Peyre, Lozère, Occitanie
+- /articles/evenements/l-enjambee-creusoise-2027-a-bourganeuf-quelle-randonnee-choisir-en-famille/ | L’Enjambée Creusoise 2027 à Bourganeuf: quelle randonnée choisir en famille ? | evenements | Bourganeuf, Creuse, Nouvelle-Aquitaine
 
 ### Historique Radar lié
 
-- refresh | /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | 2026-11-28T20:12:14.746Z
-- opportunity | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-10-20T22:29:05.422Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-11-14T01:32:47.055Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
-- refresh | /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | 2026-10-17T18:40:41.973Z
-- refresh | /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | 2026-11-02T06:34:10.210Z
-- refresh | /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | 2026-12-01T12:33:11.563Z
-- refresh | /articles/sorties/le-sourou-a-roura-en-famille-une-journee-entre-pirogue-kayak-et-foret/ | 2026-12-07T20:52:00.912Z
-- opportunity | /articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/ | 2026-10-31T19:33:18.323Z
-- refresh | /articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/ | 2026-11-16T15:57:24.274Z
-- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | 2026-12-11T23:33:30.198Z
-- opportunity | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-10-16T17:46:42.470Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-07T00:30:17.397Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
-- opportunity | /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | 2026-10-19T13:54:07.745Z
-- opportunity | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-10-28T15:29:23.387Z
-- refresh | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-11-17T22:37:09.520Z
-- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-12-17T03:28:44.906Z
-- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
-- refresh | /articles/voyages/pres-de-saint-florent-decouvrir-la-corse-en-ulm-avec-un-ado/ | 2026-12-03T13:33:13.984Z
-- refresh | /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | 2026-12-07T16:30:41.322Z
-- refresh | /articles/vie-pratique/rennes-avec-des-enfants-les-transports-sont-gratuits-avant-12-ans-mais-pas-sans-carte/ | 2026-11-19T15:28:48.214Z
-- opportunity | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-10-30T12:36:12.349Z
-- refresh | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-11-21T23:34:21.270Z
-- refresh | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-12-10T18:29:24.261Z
-- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
-- opportunity | /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | 2026-10-11T11:27:54.175Z
+- refresh | /articles/evenements/carnaval-de-guyane-2027-en-famille-preparer-ses-premieres-sorties/ | 2026-12-20T19:22:49.954Z
+- refresh | /articles/voyages/musee-de-l-illusion-a-lille-une-visite-a-partager-en-famille/ | 2026-12-18T14:53:36.242Z
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-region-20261222-0254-cite-immersive-viking-a-rouen-seine-maritime-normandie-categorie-evene
-- HEAD: publication: phase 3 region-20261222-0254-cite-immersive-viking-a-rouen-seine-maritime-normandie-categorie-evene
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
----
-category: "evenements"
-title: "Cité Immersive Viking à Rouen en famille: parcours, âge des enfants et tarifs"
-subtitle: "Sur les quais de Seine, un parcours couvert pour comprendre comment les Vikings sont devenus les Normands"
-summary: "À Rouen, la Cité Immersive Viking fait découvrir Rollon et la naissance de la Normandie aux enfants, en parcours couvert de 1 h 30 à 2 h."
-keywords:
-  - "Cité Immersive Viking Rouen"
-  - "sortie famille Rouen"
-  - "Vikings Normandie enfants"
-location:
-  city: "Rouen"
-  department: "Seine-Maritime"
-  region: "Normandie"
-sources:
-  - title: "Cité Immersive Viking, informations pratiques"
-    url: "https://viking.cites-immersives.fr/en/practical-information/"
-  - title: "Cité Immersive Viking, vacances de Noël à Rouen en famille"
-    url: "https://viking.cites-immersives.fr/fr/vacances-noel-rouen-famille/"
-  - title: "Cité Immersive Viking, questions fréquentes"
-    url: "https://viking.cites-immersives.fr/fr/faq/"
----
-
-À Rouen, la Cité Immersive Viking raconte aux enfants une histoire qui les concerne directement: comment des navigateurs venus de Scandinavie, remontés le long de la Seine, ont fini par fonder la Normandie. Le parcours est installé au Hangar 105 bis, allée François Mitterrand, sur les quais de la rive gauche. Tout se fait en intérieur, ce qui en fait une sortie facile à placer un jour de pluie ou pendant un week-end en ville.
-
-## Ce que l'on fait dans le parcours
-
-On avance en déambulation libre, sans visite guidée, de salle en salle. Les décors grandeur nature, les cartes à manipuler sur écrans tactiles et les énigmes cachées dans le parcours donnent aux enfants autre chose à faire que lire des panneaux. Le fil rouge est Rollon, le chef viking qui a fait la paix avec les Francs et marqué la naissance de la Normandie. Il y a même un trône viking pour la photo de famille.
-
-Le moment fort reste la Salle des rêves: un spectacle de 25 minutes en projection à 360 degrés, où les images couvrent les murs et le sol pour voyager de la Normandie vers les terres explorées par les Vikings. Des casques audio sont fournis pour toute la visite, avec des commentaires en français et en anglais, selon les questions fréquentes du site officiel.
-
-Comptez 1 h 30 en moyenne, et jusqu'à 2 h si les enfants prennent le temps des écrans interactifs et des énigmes. Il n'y a pas de limite de temps imposée pendant les horaires d'ouverture, mais une fois entré, toute sortie est définitive: mieux vaut passer aux toilettes avant de commencer, car il n'y en a pas le long du parcours.
-
-## Pour quel âge ?
-
-Le lieu se dit ouvert à tous, sans scène choquante. Dans les faits, le site officiel recommande la visite à partir de 3 à 4 ans, âge où les enfants profitent vraiment des contenus et des activités interactives. En dessous, un tout-petit peut venir en poussette, mais il regardera surtout les images et les lumières.
-
-Ce point mérite d'être connu avant de réserver: le parcours comporte de nombreux écrans, des projections enveloppantes et une ambiance sonore marquée. Pour un enfant sensible aux changements de lumière ou au bruit, un créneau du matin, en semaine, sera plus confortable qu'un samedi après-midi.
-
-Les poussettes sont admises tout au long du parcours, sans consigne dédiée. Le lieu est de plain-pied et entièrement accessible aux personnes à mobilité réduite. Des casiers gratuits permettent de déposer manteaux et sacs, et une table à langer est prévue pour les bébés, d'après la page des informations pratiques.
-
-## Tarifs: le billet famille vaut le coup
-
-Le plein tarif est de 18,90 €. Le billet jeune, pour les 3 à 17 ans, coûte 13,90 €, et l'entrée est gratuite pour les moins de 3 ans. Le tarif réduit de 16,90 € concerne notamment les étudiants, les seniors de 65 ans et plus et les personnes en situation de handicap, dont l'accompagnateur entre gratuitement.
-
-Pour deux adultes et deux enfants payants, le tarif famille à 59,90 € est le bon choix: les mêmes billets achetés séparément reviendraient à 65,60 €. En revanche, si l'un des enfants a moins de 3 ans, il entre gratuitement et le tarif famille perd son intérêt. Les chèques vacances papier sont acceptés sur place.
-
-La réservation en ligne est conseillée: sans réservation, l'accès n'est pas garanti. Vous pouvez [réserver vos billets pour la Cité Immersive Viking à Rouen](https://www.getyourguide.com/fr-fr/rouen-l32677/rouen-musee-immersion-viking-t773758/) en vérifiant si le tarif famille est proposé pour votre créneau. Arrivez cinq minutes avant l'heure du billet, le temps du contrôle et des casiers.
-
-## Horaires et accès
-
-La Cité est ouverte du lundi au dimanche, de 10 h 30 à 18 h. Pendant les fêtes, elle ferme les 24 et 25 décembre et le 1er janvier, et ferme plus tôt le 31 décembre, à 14 h avec dernière entrée à 12 h 30. Ces horaires ont évolué par rapport à d'anciennes présentations fermées le lundi: vérifiez le créneau choisi sur la billetterie avant de vous déplacer.
-
-Le lieu est à 15 minutes à pied du centre-ville, au pied du pont Guillaume le Conquérant, le long de la Seine. En transports, le bus 33 s'arrête à « Hangars », le tramway T4 aux arrêts « Orléans » ou « Belges », le métro à « Joffre Mutualité », et le bateau Calypso à « Hangars ». En voiture, un parking visiteurs est disponible à proximité, près de l'A13 et de l'A150.
-
-## Faut-il y aller pendant un week-end à Rouen ?
-
-Oui, si vos enfants ont au moins 3 ou 4 ans et aiment les histoires de navigateurs, de cartes et de trésors. La visite donne un sens concret au mot « Normandie »: ce n'est pas un musée de vitrines, mais un récit que l'on traverse. Elle se combine facilement avec une balade dans le centre historique, à un quart d'heure à pied, et remplace avantageusement une sortie en extérieur quand le temps ne suit pas. Pour prolonger le séjour sans alourdir le budget, [notre sélection de musées gratuits autour de Rouen à découvrir avec des enfants](https://www.fam-space.fr/articles/bons-plans/musees-gratuits-autour-de-rouen-lesquels-choisir-avec-des-enfants/) aide à compléter le programme.
-
-À la sortie, la boutique-librairie prolonge la visite avec des livres, jeux et costumes sur les Vikings. Elle est accessible sans billet pendant les horaires d'ouverture, ce qui permet aussi d'y passer avant de décider. En revanche, il n'y a pas de restauration sur place et manger ou boire dans l'exposition n'est pas autorisé: prévoyez le goûter après, dans les restaurants et cafés des quais voisins.
-
-## Dormir près des quais après la visite
-
-Si la Cité Immersive devient le prétexte d'une nuit à Rouen, le [Novotel Rouen Centre Cathédrale, sur les quais de Seine](https://www.expedia.fr/Rouen-Hotel-Novotel-Rouen-Centre-Cathedrale.h102540024.Description-Hotel) propose une chambre familiale pour quatre personnes, avec un lit double et un canapé-lit, à quelques minutes à pied de la cathédrale et du Gros-Horloge. La piscine intérieure plaît aux enfants après une journée de visite. Vérifiez le prix, la disponibilité de la chambre familiale et les conditions d'annulation pour vos dates au moment de réserver, le parking étant en supplément.
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
