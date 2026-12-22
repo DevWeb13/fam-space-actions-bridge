@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261222-1855-carnaval-de-nice-2027-en-famille-a-nice-alpes-maritimes-provence-alpes",
+  "lastProcessedCommit": "8adae4a0747b9fdd9de9eacc389a55a1a7d7b26d"
 }
