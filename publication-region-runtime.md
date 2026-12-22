@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -16,7 +16,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "sorties"
@@ -64,9 +64,9 @@ Le reste se choisit selon l'âge. Les plus jeunes, dès 4 ans, trouvent à la Ci
 
 La Cité de l'espace conseille elle-même de venir deux jours pour tout explorer sans contrainte de temps. Ce n'est pas qu'une formule commerciale: avec les spectacles, LuneXplorer, les jardins et l'exposition temporaire, une seule journée impose des choix, surtout avec de jeunes enfants.
 
-Le billet 2 jours vaut pour deux jours consécutifs, achetés simultanément le premier jour de visite, comme l'indique la page du [billet 2 jours](https://www.cite-espace.com/visiter/billetterie/billet-2-jours/). Il convient aux familles venues de loin, qui dorment à Toulouse et veulent visiter à rythme d'enfant. Pour une famille toulousaine ou de passage une journée, le billet 1 jour suffit si l'on accepte de trier: un spectacle, LuneXplorer si la taille le permet, Pokémon, les jardins et une ou deux expositions.
+Le billet 2 jours vaut pour deux jours consécutifs, achetés simultanément le premier jour de visite, selon la billetterie du parc. Il convient aux familles venues de loin, qui dorment à Toulouse et veulent visiter à rythme d'enfant. Pour une famille toulousaine ou de passage une journée, le billet 1 jour suffit si l'on accepte de trier: un spectacle, LuneXplorer si la taille le permet, Pokémon, les jardins et une ou deux expositions.
 
-Côté budget, Toulouse Tourisme affiche un tarif adulte de 29 à 32 euros et un tarif enfant de 22,50 à 25,50 euros selon la date. Les moins de 5 ans entrent gratuitement: l'entrée gratuite leur est remise aux tourniquets, selon la FAQ officielle. Les tarifs peuvent évoluer, même en cours de saison, donc vérifiez le prix de votre date sur la [billetterie officielle](https://www.cite-espace.com/visiter/billetterie/billet-1-jour/) avant de partir. Acheter en ligne facilite l'accès, et le billet du jour permet de sortir puis de revenir pendant sa durée de validité, ce qui aide pour une pause avec un bébé. Le site est d'ailleurs accessible en poussette, à laisser dans un espace dédié à l'entrée de chaque spectacle.
+Côté budget, Toulouse Tourisme affiche un tarif adulte de 29 à 32 euros et un tarif enfant de 22,50 à 25,50 euros selon la date. Les moins de 5 ans entrent gratuitement: l'entrée gratuite leur est remise aux tourniquets, selon la FAQ officielle. Les tarifs peuvent évoluer, même en cours de saison, donc vérifiez le prix de votre date avant de partir: vous pouvez [réserver vos billets d'entrée pour la Cité de l'espace sur Tiqets](https://www.tiqets.com/fr/toulouse-attractions-c66619/billets-pour-cite-de-lespace-p975967/) et comparer le prix final et les conditions d'annulation. Acheter en ligne facilite l'accès, et le billet du jour permet de sortir puis de revenir pendant sa durée de validité, ce qui aide pour une pause avec un bébé. Le site est d'ailleurs accessible en poussette, à laisser dans un espace dédié à l'entrée de chaque spectacle.
 
 ## Horaires, fermeture hivernale et accès
 
@@ -74,11 +74,35 @@ Les horaires varient selon la période: le plus souvent 10 h à 17 h hors vacanc
 
 Pour venir, le bus Linéo L12 dessert directement l'arrêt « Cité de l'espace », depuis le métro A à Roseraie ou le métro B à Rangueil. En voiture, des parkings gratuits existent sur le site, mais un chantier de modernisation réduit temporairement les places et suspend le stationnement des camping-cars sur place: la page [comment venir](https://www.cite-espace.com/visiter/comment-venir/) recommande les transports en commun ou un parc relais. Anticipez ce point les jours de forte affluence, car arriver en retard décale toute la journée de spectacles.
 
+## Dormir près du parc pour le billet 2 jours
+
+Si vous choisissez deux jours, dormir à l'est de Toulouse évite de traverser la ville avec des enfants fatigués. [L'Hotel Arena Toulouse](https://www.booking.com/hotel/fr/hotel-arena-toulouse.fr.html), avenue Jean Gonord, propose des chambres familiales et un parking gratuit clôturé, à quelques minutes du parc. Vérifiez les couchages, le petit déjeuner et les conditions d'annulation pour vos dates avant de réserver.
+
+Pour prolonger le séjour, notre guide [Toulouse en famille](https://www.fam-space.fr/destinations/occitanie/haute-garonne/toulouse/) aide à compléter le programme, par exemple avec le [Muséum de Toulouse en famille](https://www.fam-space.fr/articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/).
+
 En résumé de choix, sans refaire la visite: venez pour le parc, profitez de Pokémon comme d'un bonus daté, et gardez le billet 2 jours pour les familles qui veulent vraiment tout voir. C'est là que la Cité de l'espace donne le meilleur d'elle-même.
 
-## Affiliation et parcours du lecteur
+## Lecture éditoriale
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -114,29 +138,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -161,18 +175,8 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
-Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
