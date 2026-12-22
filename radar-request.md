@@ -32,3 +32,4 @@ Absence d'affiliation naturelle : sujet d'aide tarifaire sans logique de réserv
 
 ## Continuations internes
 - L'article Carte Familles Nombreuses déjà lié reste le relais pour les familles de trois enfants et plus ; ne pas redévelopper ses conditions ici.
+
