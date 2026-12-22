@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Cherrueix en famille: découvrir le char à voile dans la baie du Mont-Saint-Michel"
-subtitle: Char à voile dès 8 ans, tarifs et escapade à Dol-de-Bretagne
-summary: Préparez une initiation au char à voile à Cherrueix dès 8 ans, estimez votre budget et découvrez la baie du Mont-Saint-Michel en famille.
+subtitle: Char à voile dès 8 ans, séances à réserver selon le calendrier
+summary: À Cherrueix, vérifiez d'abord qu'une séance de char à voile est programmée le jour de votre visite, puis préparez votre sortie en famille dans la baie du Mont-Saint-Michel.
 slug: cherrueix-en-famille-decouvrir-le-char-a-voile-dans-la-baie-du-mont-saint-michel
 status: published
 publishedAt: 2026-11-23T22:02:40+01:00
@@ -96,6 +99,10 @@ image:
 sources:
   - title: Char en Baie - Séances de char à voile
     url: https://www.charenbaie.fr/activites/char-%C3%A0-voile
+    accessedAt: 2026-12-22
+  - title: Char en Baie - Calendrier officiel de réservation
+    url: https://charenbaie.resa-charavoile.fr/
+    accessedAt: 2026-12-22
   - title: Office de tourisme Saint-Malo Baie du Mont-Saint-Michel - Char en Baie
     url: https://www.saint-malo-tourisme.com/offres/centre-de-char-a-voile-char-en-baie-cherrueix-fr-3645877/
   - title: Office de tourisme - Formules Char en Baie
@@ -112,7 +119,7 @@ affiliate:
   destination: Cherrueix
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/voyages/(2026)/(11)/cherrueix-en-famille-decouvrir-le-char-a-voile-dans-la-baie-du-mont-saint-michel/index.md
   targetSha: 75561ec86f0ebe1b83c6868e7749933e3a78b4df
@@ -139,35 +146,78 @@ radar:
       - char a voile cherrueix
       - char à voile cherrueix
       - char à voile mont saint michel
+reviewAt: 2027-03-01
 ---
 
-## Mission retenue
-Refresh de l'article Cherrueix en famille : initiation au char à voile au centre Char en Baie, 1 rue de la Plage, dans la baie du Mont-Saint-Michel.
+<!-- article-image-credit -->
+*Photo: [Faustavigilia](https://commons.wikimedia.org/wiki/File:Paysage_de_la_baie_du_Mont_Saint_Michel_%C3%A0_partir_de_Cherrueix.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Signal rapidDrop du snapshot du jour (44 impressions sur le pic des 25-27 novembre, 12 sur les 18-20 décembre, cause non établie) et lacune indépendante vérifiée le 22 décembre 2026 : l'article dit des initiations « toute l'année, généralement l'après-midi », alors que le calendrier officiel de réservation du centre ne programme aucune session prochainement fin décembre et n'annonce en janvier que des séances découverte ponctuelles certains jours (par exemple 7, 8, 9, 12, 14, 15 et 16 janvier, à 13 h 30, 14 h ou 15 h 30, durée 1 h 30, 12 places). Une famille peut donc organiser un week-end sur une date sans séance.
+À Cherrueix, dans la baie du Mont-Saint-Michel, les grandes étendues de sable se prêtent bien à une première séance de char à voile. Assis dans un petit véhicule à trois roues poussé par le vent, on apprend à manœuvrer avec un moniteur.
 
-## Décision du lecteur
-Choisir une date où une séance est effectivement programmée, vérifier l'âge et le matériel pour chaque enfant, puis seulement décider du déplacement et d'une éventuelle nuit à Cherrueix.
+Le point à vérifier avant tout le reste : une séance est-elle programmée le jour de votre visite ? En hiver, ce n'est pas le cas tous les jours. Réservez d'abord le créneau, puis organisez le déplacement et, si vous le souhaitez, la nuit sur place.
 
-## Faits à traiter
-- Remplacer la formulation vague sur les horaires par le fonctionnement réel du calendrier officiel : en hiver, séances ponctuelles certains jours seulement, pas de séance quotidienne à supposer, capacité limitée affichée (12 places sur les créneaux de janvier consultés), réservation du créneau avant tout déplacement. Ne pas recopier une liste de dates vite périmée ; donner le réflexe de vérification et, si une date est citée, la dater explicitement.
-- Revérifier sur le calendrier officiel et le site du centre : durée 1 h 30, âge dès 8 ans, tarifs 34 € / 32 € / 30 € selon le nombre de participants et le cas de exactement 8 participants, matériel et casque inclus, modalités de report ou d'annulation en cas de vent insuffisant ou excessif.
-- Corriger ou nuancer l'affirmation selon laquelle les séances ne sont pas fixées en fonction des marées : ne l'affirmer que si le centre le dit explicitement ; sinon, expliquer simplement que l'horaire du créneau réservé fait foi et qu'il ne faut pas déduire un horaire de la seule marée basse.
-- Préserver ce qui fonctionne : prudence sur l'estran sans guide, équipement à prévoir, accès handicap annoncé à confirmer, prolongement à Dol-de-Bretagne, avertissement sur le transfert depuis la gare de Dol.
-- Ne pas promettre de disponibilité ni de tarif hébergement pour des dates précises.
+## Découvrir le char à voile à Cherrueix
 
-## Sources de départ
-- Réservation officielle Char en Baie : https://charenbaie.resa-charavoile.fr/
-- Site du centre Char en Baie : http://www.charenbaie.fr/
-- Office de tourisme Saint-Malo Baie du Mont-Saint-Michel, fiche du centre (adresse, tarifs 30 à 34 €, périodes d'ouverture) : https://www.saint-malo-tourisme.co.uk/offers/centre-de-char-a-voile-char-en-baie-cherrueix-en-3645877/
+<!-- article-image-body:01 -->
 
-## Affiliation
-Conserver les deux hébergements existants à Cherrueix (maison familiale Abritel et Chez Maria sur Booking.com, deux chambres, cuisine et parking selon l'article) après revérification de leur identité et de leur capacité familiale, y compris par recherche web si l'accès direct à la fiche est bloqué ; ne pas les retirer pour un simple refus d'accès automatisé. Tarifs, disponibilités et conditions d'annulation en formulation conditionnelle. Aucun lien billets partenaire pour le centre : sa réservation officielle reste la voie normale, sans lien concurrent à ajouter dans le corps.
+![Exemple de pratique du char à voile sur la plage de Cabourg, en Normandie](/images/articles/2026/11/cherrueix-en-famille-decouvrir-le-char-a-voile-dans-la-baie-du-mont-saint-michel-body-01.webp)
 
-## Continuations internes
-- Renvoyer vers les articles Mont-Saint-Michel existants pour le week-end complet plutôt que redévelopper la visite du Mont.
-- Garder Dol-de-Bretagne comme prolongement court, sans en faire un second guide.
+*Photo: [Jmdigne](https://commons.wikimedia.org/wiki/File:Cabourg_-_Char_%C3%A0_Voile.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+Au **1 rue de la Plage**, le centre Char en Baie propose des séances d'initiation et de perfectionnement. Les débutants apprennent à orienter la voile, diriger le char et ralentir.
+
+La séance découverte comprend **1 h 30 de roulage**, avec un moniteur diplômé. Le matériel, le casque et l'assurance responsabilité civile sont inclus. Les tarifs affichés sont de 34 € par personne, 32 € de 4 à 7 participants et 30 € au-delà de 8 participants. Pour quatre personnes, comptez ainsi 128 €. Pour exactement huit participants, demandez confirmation du tarif au centre. L'office de tourisme mentionne aussi des formules de 2 h : vérifiez la durée et le prix de la prestation que vous choisissez.
+
+## Le bon réflexe : le calendrier officiel
+
+Le centre annonce des séances toute l'année, généralement l'après-midi, quand les brises thermiques sont favorables. Il précise aussi que le char à voile se pratique indépendamment des horaires de marée. Ne déduisez donc pas un horaire de la seule marée basse : c'est l'horaire du créneau réservé qui fait foi.
+
+En revanche, « toute l'année » ne veut pas dire « tous les jours ». Le [calendrier officiel de réservation du centre](https://charenbaie.resa-charavoile.fr/) ne programme les séances découverte que certains jours, surtout en hiver. À titre d'exemple, consulté le 22 décembre 2026, il n'affichait aucune session prochaine fin décembre, puis des séances ponctuelles en janvier, à 13 h 30, 14 h ou 15 h 30 selon les jours. Chaque créneau consulté était limité à 12 places.
+
+Concrètement : choisissez une date où une séance est effectivement programmée, réservez-la, puis seulement ensuite prévoyez la route ou un hébergement. Le vent reste déterminant : demandez au centre les modalités de report ou d'annulation en cas de vent insuffisant ou trop fort. Le règlement s'effectue sur place, notamment par carte ou chèques-vacances.
+
+## Quel âge pour les enfants et quel équipement prévoir ?
+
+L'initiation est accessible **dès 8 ans**, selon le centre. **Indiquez l'âge et la taille de chaque enfant avant de réserver** pour vérifier le matériel adapté et les conditions d'accompagnement. Le centre dispose notamment de chars monoplaces et biplaces, sans que cela garantisse une formule adulte-enfant à chaque séance.
+
+Des équipements et un accompagnement adaptés aux personnes en situation de handicap sont annoncés. Le centre indique que ses locaux sont accessibles et que la zone de pratique est accessible par une cale. Pour des besoins particuliers, faites confirmer les conditions exactes de la séance.
+
+Prévoyez des chaussures fermées, un pantalon confortable et un coupe-vent. Le sable peut être projeté et l'air reste frais, même sous le soleil.
+
+## Admirer la baie en restant prudent
+
+Les conditions d'une séance encadrée ne sont pas celles d'une promenade libre sur l'estran. Après la séance, profitez du front de mer de Cherrueix pour observer les paysages changeants de la baie. À marée basse, le sable semble s'étendre à perte de vue.
+
+**Ne vous aventurez pas sur la grève sans guide qualifié.** La remontée de la mer, les chenaux et les zones de sol instable peuvent surprendre. Restez sur les promenades et chemins autorisés. À proximité, la [plage de la Grève à Hirel](https://www.saint-malo-tourisme.com/offres/plage-de-la-greve-hirel-fr-3645957/) est également signalée comme peu adaptée à la baignade, en raison des fortes marées et du retrait important de la mer.
+
+Avec de jeunes enfants, une courte promenade et un goûter face à la baie suffisent à prolonger agréablement l'activité.
+
+## Une escapade à Dol-de-Bretagne
+
+<!-- article-image-body:02 -->
+
+![Vue extérieure de la cathédrale Saint-Samson de Dol-de-Bretagne](/images/articles/2026/11/cherrueix-en-famille-decouvrir-le-char-a-voile-dans-la-baie-du-mont-saint-michel-body-02.webp)
+
+*Photo: [Chris06](https://commons.wikimedia.org/wiki/File:Cathedrale_Saint-Samson_de_Dol-de-Bretagne_(1).jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+À l'intérieur des terres, Dol-de-Bretagne permet de varier les découvertes. Ses maisons anciennes et sa cathédrale offrent un contraste avec les grands espaces du littoral.
+
+Le circuit [« Dol La Mystérieuse », en version adaptée](https://www.saint-malo-tourisme.com/offres/circuit-adapte-dol-la-mysterieuse-dol-de-bretagne-fr-3645483/) propose une balade de **1,4 km** dans le centre historique. Attention : malgré son intitulé, le parcours présente des pentes et des dévers qui peuvent compliquer le passage en fauteuil roulant.
+
+La [cathédrale Saint-Samson](https://www.saint-malo-tourisme.com/offres/cathedrale-saint-samson-dol-de-bretagne-fr-3646261/) est une autre halte intéressante pour observer les vitraux et l'architecture. L'accès peut être limité pendant les offices.
+
+## Organiser une journée ou un week-end
+
+**En une journée**, réservez d'abord le char à voile, puis adaptez la suite à l'horaire confirmé. Une promenade sur le front de mer est facile à prévoir. Dol-de-Bretagne peut compléter le programme si le temps et l'énergie des enfants le permettent.
+
+**Sur deux jours**, consacrez une journée à Cherrueix et une autre à Dol-de-Bretagne ou aux chemins aménagés du littoral. En cas d'annulation du char à voile, privilégiez le patrimoine de Dol plutôt qu'une exploration improvisée de l'estran. Pour prolonger jusqu'au Mont lui-même, voyez notre guide [Mont-Saint-Michel en famille : une journée ou un week-end, où dormir et quel budget prévoir](/articles/voyages/mont-saint-michel-en-famille-en-2026-une-journee-ou-un-week-end-ou-dormir-et-quel-budget-prevoir/).
+
+### Dormir près de la baie
+
+Pour prolonger le séjour, la [maison familiale à Cherrueix proposée sur Abritel](https://www.abritel.fr/location-vacances/p948780) accueille jusqu'à 6 personnes dans 3 chambres, avec cuisine équipée et parking sur place : une piste pratique pour un groupe qui veut cuisiner. Autre possibilité, [Chez Maria sur Booking.com](https://www.booking.com/hotel/fr/chez-maria-cherrueix.fr.html), une maison de vacances près de la plage de Cherrueix, avec deux chambres, cuisine équipée et parking privé. Vérifiez la capacité, les dates, les tarifs et les conditions de chaque hébergement au moment de réserver, une fois votre séance de char à voile confirmée.
+
+Si vous arrivez par le train à Dol-de-Bretagne, prévoyez le transfert jusqu'à Cherrueix : la gare n'est pas au pied du centre et une correspondance locale ne doit pas être supposée disponible à l'heure de la séance.
 
 ## Article source exact à préserver et améliorer
 
