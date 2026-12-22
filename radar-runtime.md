@@ -827,26 +827,84 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 ### Publication en cours
 
 - Branche: automation/publication-20261222-1414-renovation-energetique-du-logement-en-haute-saone-ou-obtenir-un-consei
-- HEAD: publication: phase 1 renovation-energetique-du-logement-en-haute-saone-ou-obtenir-un-consei
+- HEAD: publication: phase 2 20261222-1414-renovation-energetique-du-logement-en-haute-saone-ou-obtenir-un-consei
+
+---
+category: "maison"
+title: "Maison froide en Haute-Saône: le conseil gratuit à demander avant tout devis de rénovation"
+subtitle: "ADERA, ADIL ou SOLIHA: qui contacter selon votre situation, avant de vous engager auprès d'un artisan"
+summary: "En Haute-Saône, un conseil public gratuit et neutre existe avant tout devis de rénovation. Voici qui contacter selon votre situation de logement."
+keywords:
+  - "rénovation énergétique Haute-Saône"
+  - "conseil gratuit rénovation Vesoul"
+  - "France Rénov' Haute-Saône"
+location:
+  department: "Haute-Saône"
+  region: "Bourgogne-Franche-Comté"
+sources:
+  - title: "ADERA, Espace Conseil France Rénov' de Haute-Saône"
+    url: "https://adera.asso.fr/espace-france-renov/"
+  - title: "ADERA, permanences territoriales"
+    url: "https://adera.asso.fr/permanences-ecfr/"
+  - title: "ADIL 70-90, site officiel"
+    url: "https://www.adil70.org/"
+  - title: "ADIL 70-90, horaires et permanences"
+    url: "https://www.anil.org/adil-70-90/horaires-et-permanences/"
+  - title: "SOLIHA Haute-Saône"
+    url: "https://hautesaone.soliha.fr/"
+---
+
+Quand une maison reste froide malgré le chauffage, le premier réflexe est souvent de demander un devis: isolation des combles, nouvelle chaudière, pompe à chaleur. Le risque, c'est de payer pour le mauvais chantier, ou de signer avant de savoir quelles aides vous pouvez toucher. En Haute-Saône, il existe un conseil public gratuit et neutre, sans rien à vous vendre. Encore faut-il frapper à la bonne porte, car trois organismes se partagent le terrain.
+
+## Vous habitez le logement: commencez par l'ADERA
+
+Si vous êtes propriétaire occupant, ou si le projet concerne votre copropriété, votre interlocuteur est l'ADERA. Cette association assure depuis 2001 l'[Espace Conseil France Rénov' de Haute-Saône](https://adera.asso.fr/espace-france-renov/), financé avec le Département. Le conseil est gratuit, neutre et personnalisé.
+
+Concrètement, un conseiller peut vous aider à trier les travaux vraiment utiles chez vous: isolation, ventilation, chauffage, eau chaude, énergies renouvelables. Il vous explique les aides possibles, comme MaPrimeRénov' ou les primes des fournisseurs d'énergie, les démarches pour les obtenir et les solutions de financement. Il peut aussi relire un devis déjà reçu et vous donner des critères objectifs pour choisir un artisan. C'est exactement l'étape à faire avant de signer quoi que ce soit.
+
+Pour prendre rendez-vous, appelez le 03 84 92 15 29, du lundi au vendredi de 9 h à 12 h et de 13 h 45 à 17 h 30, ou écrivez à france-renov@adera.asso.fr. Les rendez-vous durent environ une heure. À Vesoul, l'ADERA reçoit tous les mercredis matin, sur des créneaux à 9 h, 10 h et 11 h, à la Maison départementale de l'Aménagement des Territoires, 6 rue de la Mutualité. Des [permanences itinérantes](https://adera.asso.fr/permanences-ecfr/) ont aussi lieu dans d'autres communes du département: le calendrier change au fil des mois, donc vérifiez la date la plus proche de chez vous au moment d'appeler. Un accueil est également possible sur demande à Combeaufontaine, au siège de l'association.
+
+Pour que l'heure soit utile, préparez ce que vous avez: factures d'énergie récentes, surface et année de construction du logement, devis déjà reçus et votre dernier avis d'imposition, qui sert à estimer les aides. L'ADERA propose aussi un questionnaire logement à remplir avant l'échange.
+
+## Vous louez le logement, ou vous êtes locataire: l'ADIL
+
+Les propriétaires bailleurs ne relèvent pas de l'ADERA. Pour eux, comme pour les locataires, la bonne adresse est l'[ADIL 70-90](https://www.adil70.org/), l'Agence d'information sur le logement de la Haute-Saône et du Territoire de Belfort. Son conseil est gratuit, neutre et porte sur les questions juridiques, financières et fiscales liées à l'habitat: location, copropriété, travaux, accession, mal-logement. C'est aussi vers l'ADIL qu'il faut se tourner pour un projet d'adaptation du logement lié à l'âge ou au handicap.
+
+L'agence de Vesoul se trouve 30 place Renet. L'accueil téléphonique, au 03 84 75 60 19, fonctionne du lundi au vendredi de 9 h à 12 h 30 et de 13 h 30 à 17 h. L'accueil physique a lieu du mardi au vendredi, de 9 h 30 à 12 h et de 14 h à 17 h, plutôt sur rendez-vous. Des permanences existent aussi près de chez vous, par exemple à [Gray, Lure et Luxeuil-les-Bains](https://www.anil.org/adil-70-90/horaires-et-permanences/) à un rythme mensuel, hors juillet et août. Attention en cette fin d'année: l'ADIL annonce une fermeture pour les fêtes, avec une réouverture le 4 janvier 2027.
+
+## Budget serré ou gros travaux: pensez aussi à SOLIHA
+
+Troisième porte d'entrée, [SOLIHA Haute-Saône](https://hautesaone.soliha.fr/), opérateur missionné par le Département, informe sur les dispositifs d'aide à la rénovation et accompagne les ménages, notamment les plus modestes, dans le montage de leur dossier de subventions. Son agence est à Vesoul, 2 place du Moulin des Prés, joignable au 03 84 75 38 56 du lundi au vendredi, de 8 h 30 à 12 h et de 13 h 30 à 17 h. Si votre projet est lourd, ou si les démarches administratives vous découragent, c'est un appui précieux.
+
+## Le bon ordre, et le piège à éviter
+
+La démarche qui protège votre budget tient en trois temps: d'abord le conseil neutre, ensuite les devis, et les aides vérifiées avant toute signature. Signer un devis ou verser un acompte trop tôt peut vous faire perdre certaines aides, et un artisan qui vous démarchage par téléphone ou à domicile en promettant une rénovation « à 1 euro » n'a rien à voir avec le service public France Rénov'. Les conseillers de l'ADERA, de l'ADIL et de SOLIHA ne vendent ni travaux ni matériel: c'est ce qui rend leur avis utile pour décider, en famille, par où commencer.
+
+
+### Publication en cours
+
+- Branche: automation/publication-region-20261222-1455-titanic-en-realite-virtuelle-chez-eclipso-nantes-en-famille-des-8-ans-
+- HEAD: publication: phase 1 titanic-en-realite-virtuelle-chez-eclipso-nantes-en-famille-des-8-ans-
 
 ## Sujet retenu
-Rénovation énergétique du logement en Haute-Saône : où obtenir un conseil gratuit et neutre avant de signer un devis. Titre de travail : « Maison froide en Haute-Saône : le conseil gratuit à demander avant tout devis de rénovation ». Angle principal : en plein hiver, beaucoup de familles hésitent entre isolation, chauffage et ventilation sans savoir par où commencer ni à qui se fier ; le département dispose d'un réseau de conseil public gratuit (ADERA, ADIL 70-90, SOLIHA 70) dont les rôles se complètent mais ne se recouvrent pas. L'article explique qui contacter selon sa situation, avant tout engagement auprès d'un artisan.
+Titanic en réalité virtuelle chez Eclipso Nantes, en famille dès 8 ans. Titre de travail : « Titanic en VR à Nantes en famille : plonger sur l'épave puis monter à bord en 1912 ». Affectation : voyages, Pays de la Loire, Loire-Atlantique, Nantes. Au Carré Feydeau (19 parvis Neptune, niveau -1, 44000 Nantes), l'expérience « Titanic — Le Rêve Englouti » fait d'abord plonger en sous-marin virtuel à près de 4 000 mètres sur l'épave, guidé par un historien, puis remonter en 1912 à bord du paquebot : cabines de première et troisième classe, salle des machines, grand escalier, pont des embarcations. Ce n'est ni un musée ni une exposition d'objets : c'est une immersion en déambulation libre avec casque VR, reconstituée à partir de sources historiques et d'archives, centrée sur l'exploration plutôt que sur la mise en scène du drame.
 
 ## Besoin du lecteur
-Comprendre, selon qu'il est propriétaire occupant, copropriétaire, bailleur ou locataire, quel interlocuteur gratuit contacter en Haute-Saône pour un projet d'isolation, de chauffage, de ventilation ou d'adaptation du logement. Savoir ce que ce conseil couvre concrètement (travaux pertinents, choix des artisans, aides financières, relecture de devis), comment prendre rendez-vous près de chez lui (permanences à Vesoul et en itinérance dans le département), et quels documents préparer. Le lecteur doit repartir avec un ordre de démarche clair : conseil neutre d'abord, devis ensuite, aides vérifiées avant signature.
+Comprendre ce que vivent réellement les enfants et les parents pendant l'immersion, pour qui c'est adapté et pour qui ça ne l'est pas, et décider si la sortie vaut son prix pour une famille. Points à traiter : âge minimum de 8 ans et surveillance d'un adulte pendant toute l'immersion, y compris si l'enfant veut interrompre (un adulte sort avec lui) ; durée réelle (30 minutes d'immersion, 45 minutes à 1 heure sur place avec accueil, briefing et équipement, arrivée 10 à 15 minutes avant) ; contre-indications annoncées (problèmes cardiaques, épilepsie, pacemaker) et incompatibilité avec bébé en porte-bébé ou poussette selon la FAQ ; caractère émotionnellement fort sans reconstitution du naufrage, pour préparer un enfant sensible ; langues proposées (français, anglais, espagnol, mandarin, choix avant l'immersion) ; jours et horaires d'ouverture réels à revérifier sur la billetterie (les horaires de lancement, mercredi à vendredi après-midi et week-end, ne garantissent pas le calendrier actuel) ; accès tramway lignes 1, 2 et 3, arrêts Bouffay ou Commerce, parking Feydeau payant ; budget familial complet selon les catégories de billets réellement vendues, sans confondre tarif officiel et tarif partenaire ; possibilité d'enchaîner le même jour avec « Colisée — L'Arène de Légende » sur créneaux consécutifs, et place de la sortie dans une journée à Nantes.
 
 ## Valeur éditoriale
-La distinction des rôles est le cœur de l'article et ce que les pages officielles prises une à une ne donnent pas : l'ADERA, Espace Conseil France Rénov' du département depuis 2001, conseille gratuitement et de façon neutre les propriétaires occupants et les copropriétés (isolation, ventilation, chauffage, aides MaPrimeRénov' et CEE, relecture de devis), avec des rendez-vous d'environ une heure, notamment tous les mercredis matin à Vesoul et en permanences itinérantes (par exemple Quers le 18 décembre 2026). Les propriétaires bailleurs, les projets d'adaptation ou d'autonomie et le mal-logement relèvent de l'ADIL 70-90, conseil juridique, financier et fiscal gratuit, agence à Vesoul (30 place Renet) et permanences notamment à Gray, Lure et Luxeuil-les-Bains. SOLIHA 70, opérateur missionné par le Département, informe et accompagne sur les dispositifs d'aide, notamment les ménages modestes. Fam Space apporte le tri pratique entre ces trois portes d'entrée, le calendrier des permanences revérifié au moment de la rédaction (ne pas recopier de dates périmées) et les pièges à éviter : signer avant de vérifier les aides, confondre conseil public gratuit et démarchage commercial. Ne pas affirmer de montants d'aides sans revérifier les règles en vigueur à la date de rédaction auprès des sources officielles.
+Aucun article Fam Space sur Eclipso ni sur cette expérience ; les articles nantais récents couvrent le Planétarium, Illusion Nantes, le musée Dobrée et la Folle Journée, sujets différents. La valeur n'est pas de recopier la page de l'exploitant, mais d'aider une famille à trancher : enfant de 8 ans ou adolescent, enfant sensible au sujet du naufrage, fratrie avec un enfant de moins de 8 ans qui ne pourra pas participer, parent sujet au vertige ou porteur de lunettes, budget pour quatre personnes pour une expérience courte. Expliquer aussi ce qui fait la crédibilité historique revendiquée (production Small Creative, documentation et archives) sans la prendre pour argent comptant, et distinguer clairement immersion VR, musée et cinéma. Sortie d'intérieur, utile en hiver et par mauvais temps, dans une affectation voyages régionale.
 
 ## Affiliation
-Aucune offre partenaire pertinente après vérification de la liste : il s'agit d'une aide au logement à domicile, sans logique de déplacement, de billet ou de réservation. Ni hébergement, ni location de voiture, ni attraction ne répondent naturellement au besoin du lecteur ; n'ajouter aucun lien partenaire forcé. Le sujet est retenu pour sa valeur éditoriale et son utilité hivernale immédiate.
+- Billets, offre principale vérifiée le 22 décembre 2026 : GetYourGuide, « Nantes : billet d'entrée pour l'expérience Titanic en réalité virtuelle à Eclipso », affichée à partir de 24 € et disponible : https://www.getyourguide.com/fr-fr/nantes-l296/nantes-billet-d-entree-eclipso-pour-l-experience-titanic-vr-t1118593/ . Vérifier en rédaction les catégories (adulte, réduit, groupe), l'âge minimum appliqué par le billet, les conditions d'annulation et le total pour une famille ; ne pas présenter le prix partenaire comme le tarif officiel, la page officielle consultée n'affichant pas de montant lisible.
+- Hébergement secondaire, pour les familles qui transforment la sortie en week-end à Nantes : ibis Styles Nantes Centre Place Royale, 3 rue Couedic, 44000 Nantes, entre place Royale et place du Commerce, suite familiale standard jusqu'à 4 personnes (lit double et lits jumeaux, 20 m²) vérifiée sur la fiche officielle Accor. L'URL exacte de la fiche Booking.com de cet établissement n'a pas été obtenue lors de cette phase malgré la recherche web de repli ; ne pas inventer d'URL, retrouver la fiche partenaire exacte (booking.com, expedia.fr ou agoda.com) en phase suivante avant tout lien, et ne rien affirmer sur tarifs datés, disponibilités ou annulation sans consultation actuelle.
+- Aucune autre offre secondaire nécessaire : ne pas ajouter de location de voiture ni de transfert sans raison propre au sujet, le centre de Nantes se visitant en tramway et à pied.
 
 ## Sources de départ
-- ADERA, Espace Conseil France Rénov' de Haute-Saône (publics conseillés, missions, contacts) : https://adera.asso.fr/espace-france-renov/
-- ADERA, permanences territoriales (Vesoul le mercredi matin, itinérance, rendez-vous d'une heure, renvoi ADIL et SOLIHA) : https://adera.asso.fr/permanences-ecfr/
-- ADIL 70-90, site officiel (conseil gratuit juridique, financier et fiscal, agence de Vesoul) : https://www.adil70.org/
-- ADIL 70-90, horaires et permanences (Gray, Lure, Luxeuil-les-Bains) : https://www.anil.org/adil-70-90/horaires-et-permanences/
-- Communauté de communes du Triangle Vert, permanence ADERA à Quers le 18 décembre 2026 (actualité du dispositif) : https://www.cctv70.fr/fr/nw/2237003/3062490/permanence-conseil-france-renov-adera-a-quers
+- Page officielle de l'expérience, Eclipso Nantes : https://eclipso-entertainment.com/nantes/titanic/
+- FAQ officielle Eclipso (âge, surveillance des enfants, bébé et poussette, durée) : https://eclipso-entertainment.com/faq/
+- Fiche partenaire billets vérifiée : https://www.getyourguide.com/fr-fr/nantes-l296/nantes-billet-d-entree-eclipso-pour-l-experience-titanic-vr-t1118593/
+- Fiche officielle de l'hébergement secondaire envisagé (identité, adresse, capacité familiale) : https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=6855&merchantid=seo-maps-FR-6855&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps
 
 
 ### Destination en cours
