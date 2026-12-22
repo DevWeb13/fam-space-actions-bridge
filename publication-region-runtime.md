@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,90 +16,129 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Musée des Confluences à Lyon en famille, avec un titre de travail du type : « Musée des Confluences en famille : papillons, animaux et entrée gratuite pour les enfants ». Le musée, au confluent du Rhône et de la Saône (86 quai Perrache, Lyon 2e), réunit sciences naturelles, sciences humaines et cultures du monde dans un bâtiment emblématique. L'angle est la visite en famille maintenant : la nouvelle exposition Papillons, ouverte le 18 décembre 2026, l'exposition Animal culte, le parcours permanent, l'espace des tout-petits et le point qui change le budget, l'entrée gratuite pour les moins de 18 ans. Affectation : sorties, Auvergne-Rhône-Alpes, Lyon (Rhône).
-
-## Besoin du lecteur
-Le lecteur doit savoir si la visite vaut le déplacement avec ses enfants, ce qu'on y voit concrètement selon l'âge, combien de temps prévoir, qui paie et qui entre gratuitement, quels billets sont distincts (Nuage des petits, ateliers), quand le musée ouvre, comment y aller et comment organiser la journée sans courir. Il doit aussi comprendre qu'il ne faut pas acheter de billet enfant pour les moins de 18 ans, la gratuité se faisant sur justificatif.
-
-## Valeur éditoriale
-- Actualité réelle et durable : Papillons, du 18 décembre 2026 au 22 octobre 2028, plus de 260 spécimens, du cycle de l'œuf au papillon adulte, dans la Petite galerie. Animal culte reste visible jusqu'au 15 août 2027. Les deux sont comprises dans le billet journée.
-- Budget famille clair : billet plein 12 euros, réduit 7 euros, gratuit pour les moins de 18 ans et les étudiants de 18 à 25 ans sur justificatif, selon la page tarifs officielle. Les moins de 13 ans doivent être accompagnés d'un adulte dans les expositions.
-- Services familles officiels : vestiaire gratuit avec consignes poussettes, prêt de poussettes et de casques anti-bruit pour enfants, espace avec table à langer et coin allaitement ou biberon, livrets-jeux dès 7 ans, deux espaces de restauration dont un menu enfant annoncé à 10 euros au restaurant Rives. À revérifier à la rédaction.
-- Le Nuage des petits vise les 2 à 6 ans, en séance d'une heure avec un adulte, sur réservation et avec un billet distinct de celui des expositions : distinction essentielle à expliquer, prix et créneaux à confirmer sur la page officielle avant publication.
-- Point de vigilance daté : la salle Sociétés du parcours permanent ferme du 3 janvier 2027 au 17 décembre 2027 pour refonte, selon le site officiel. L'article ne doit pas la promettre comme visible.
-- Horaires à présenter avec prudence : ouverture habituelle du mardi au dimanche de 10 h 30 à 18 h 30, tous les jours pendant les vacances scolaires hors été, fermetures les 25 décembre et 1er janvier. Revérifier la page horaires officielle à la rédaction, y compris la nocturne éventuelle.
-- Aucun doublon avec les articles récents : Lyon y figure pour l'impression sur soie, le musée de l'Illusion et l'arrivée en train, pas pour le musée des Confluences.
-
-## Affiliation
-- Billets, offre principale vérifiée le 22 décembre 2026 : GetYourGuide, « Lyon : billet d'entrée au musée des Confluences », billet journée coupe-file donnant accès aux expositions permanentes et temporaires, affiché à partir de 14 euros et en stock : https://www.getyourguide.com/es-es/lyon-l295/lyon-ticket-de-entrada-al-museo-de-las-confluencias-t398521/
-- Avertissement indispensable pour la rédaction : ce billet partenaire coûte plus cher que le plein tarif officiel de 12 euros et ne concerne que les adultes payants. Les gratuités, dont les moins de 18 ans, se récupèrent au musée sur justificatif et ne sont pas vendues sur GetYourGuide. Ne jamais laisser croire qu'il faut un billet partenaire par enfant, et présenter l'achat en ligne comme un moyen d'éviter la file, pas comme une économie.
-- Piste secondaire à vérifier avec son URL exacte avant usage : la Lyon City Card vendue sur GetYourGuide à partir de 32 euros, avec accès prioritaire au musée des Confluences et transports illimités selon la durée. Elle ne se justifie que pour un séjour lyonnais avec plusieurs visites, car les enfants entrent déjà gratuitement au musée.
-- Hébergement secondaire pour un week-end à Lyon, fiches retrouvées par recherche web, capacité familiale exacte et conditions à revérifier avant tout conseil : Appart'hôtel Odalys City Lyon Centre Confluence sur Expedia.fr, 7 cours Bayard, Lyon 2e : https://www.expedia.fr/Lyon-Hotel-Odalys-City-Lyon-Confluence.h6567451.Description-Hotel et MOB Hotel Lyon Confluence, 55 quai Rambaud, Lyon 2e, à quelques minutes à pied du musée, chambres avec futon enfant et suite signalées sur Trip.com : https://www.trip.com/hotels/detail/?adult=2&checkIn=2027-01-15&checkOut=2027-01-19&crn=1&curr=USD&hotelId=10555668
-- Ne pas affirmer de tarif, de disponibilité ni de condition d'annulation d'hébergement sans consultation actuelle qui les établisse. Formuler en invitation à vérifier aux dates du séjour.
-
-## Sources de départ
-- Tarifs et billetterie officiels du musée : https://museedesconfluences.fr/fr/preparer-ma-visite/tarifs-et-billetterie
-- Accueil des familles, services et équipements enfants : https://museedesconfluences.fr/en/node/593235
-- Communiqué officiel de l'exposition Papillons, dates et contenu : https://museedesconfluences.fr/sites/default/files/uploads/2026-10/cp_papillons.pdf
-- Page officielle de l'exposition Animal culte : https://museedesconfluences.fr/fr/expositions/expositions-temporaires/animal-culte
-- Plan interactif officiel, salles et dates des expositions temporaires : https://museedesconfluences.fr/fr/plan-interactif
-- Offre partenaire GetYourGuide vérifiée : https://www.getyourguide.com/es-es/lyon-l295/lyon-ticket-de-entrada-al-museo-de-las-confluencias-t398521/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Musée des Confluences en famille: papillons, animaux et entrée gratuite pour les enfants"
+subtitle: "À Lyon, un musée de sciences et de cultures où les moins de 18 ans ne paient pas l'entrée"
+summary: "Papillons, animaux, parcours permanent et Nuage des petits: ce qu'une famille voit au musée des Confluences à Lyon, avec tarifs et horaires vérifiés."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "musée des Confluences en famille"
+  - "musée des Confluences Lyon enfants"
+  - "sortie famille Lyon"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Lyon"
+  department: "Rhône"
+  region: "Auvergne-Rhône-Alpes"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Musée des Confluences, tarifs et billetterie officiels"
+    url: "https://museedesconfluences.fr/fr/preparer-ma-visite/tarifs-et-billetterie"
+  - title: "Musée des Confluences, exposition Animal culte"
+    url: "https://museedesconfluences.fr/fr/expositions/expositions-temporaires/animal-culte"
+  - title: "Musée des Confluences, plan interactif"
+    url: "https://museedesconfluences.fr/fr/plan-interactif"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À la pointe de la Presqu'île de Lyon, là où le Rhône et la Saône se rejoignent, le musée des Confluences réunit sciences naturelles, sciences humaines et cultures du monde. Dinosaures, mammouth, momies, animaux et objets du quotidien s'y croisent dans un bâtiment de verre et d'acier que les enfants repèrent de loin. Pour une famille, l'intérêt est double: le contenu parle à des âges très différents, et l'entrée des expositions est gratuite pour les moins de 18 ans.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Deux expositions temporaires à voir maintenant
+
+La nouveauté de la fin d'année, c'est Papillons, ouverte le 18 décembre 2026 dans la Petite galerie et visible jusqu'au 22 octobre 2028. Plus de 260 spécimens y racontent le cycle complet, de l'œuf au papillon adulte. Le sujet est simple à suivre pour un enfant d'école primaire, et assez riche pour ne pas lasser les parents.
+
+Animal culte, visible jusqu'au 15 août 2027, explore nos liens avec les animaux, compagnons, sauvages, d'élevage ou sacrés, à travers plus de 330 objets et spécimens selon la [page officielle de l'exposition](https://museedesconfluences.fr/fr/expositions/expositions-temporaires/animal-culte). Les deux expositions sont comprises dans le billet journée, comme le parcours permanent.
+
+Un point à connaître avant de promettre tout le musée aux enfants: la salle Sociétés du parcours permanent ferme du 3 janvier 2027 au 17 décembre 2027 pour refonte, d'après le [plan interactif officiel](https://museedesconfluences.fr/fr/plan-interactif). Le reste du parcours reste accessible.
+
+## Selon l'âge des enfants
+
+Avec des tout-petits, le Nuage des petits est l'espace pensé pour eux. Il accueille les 2 à 6 ans pour une séance d'une heure, avec un adulte, sur réservation. Attention, son billet est distinct de celui des expositions: réserver une séance ne donne pas l'entrée du musée, et l'inverse non plus. Les créneaux et le prix de la séance se confirment au moment de la réservation.
+
+À partir de 7 ans, les livrets-jeux aident à parcourir les salles sans que l'adulte ait à tout expliquer. Les moins de 13 ans doivent de toute façon être accompagnés d'un adulte dans les expositions, précise la [page tarifs officielle](https://museedesconfluences.fr/fr/preparer-ma-visite/tarifs-et-billetterie).
+
+Pour ne pas épuiser les enfants, mieux vaut choisir: une exposition temporaire, une partie du parcours permanent, puis une pause. Comptez environ deux à trois heures sur place pour une visite familiale sans courir. Le jardin et les terrasses offrent une vraie coupure entre deux salles.
+
+## Combien coûte la visite
+
+Le billet journée, valable pour les expositions permanentes et temporaires, coûte 12 euros en plein tarif et 7 euros en tarif réduit, notamment pour les jeunes actifs de 18 à 25 ans. Il est gratuit pour les moins de 18 ans et pour les étudiants de 18 à 25 ans, sur présentation d'un justificatif en cours de validité, selon la [billetterie officielle](https://museedesconfluences.fr/fr/preparer-ma-visite/tarifs-et-billetterie).
+
+Concrètement, une famille avec deux enfants paie donc les seuls billets adultes. Pensez à emporter un justificatif d'âge pour chaque enfant, c'est lui qui ouvre la gratuité au contrôle d'accès. Les visites guidées, ateliers et spectacles ont leurs propres tarifs, en plus du billet d'entrée pour les visites.
+
+## Horaires et accès
+
+Le musée ouvre habituellement du mardi au dimanche, de 10 h 30 à 18 h 30, avec une nocturne jusqu'à 22 h le premier jeudi du mois. Pendant les vacances scolaires hors été, il ouvre aussi le lundi. Il ferme les 25 décembre et 1er janvier, et les 24 et 31 décembre il ferme plus tôt, à 17 h 30. Les guichets ferment 45 minutes avant le musée. Vérifiez l'horaire du jour choisi sur le site officiel avant de partir, surtout un lundi ou un jour férié.
+
+L'adresse est le 86 quai Perrache, dans le 2e arrondissement de Lyon. Le tram T1 s'arrête devant le musée, à l'arrêt Musée des Confluences, à quelques stations de Perrache.
+
+## Services utiles aux familles
+
+Le vestiaire est gratuit, avec des consignes pour les poussettes. Le musée prête aussi poussettes et casques anti-bruit pour enfants, ce qui aide dans les salles les plus sonores. Un espace avec table à langer et coin allaitement ou biberon est prévu pour les bébés.
+
+Pour manger, deux espaces de restauration sont sur place. Vérifiez le menu et les prix du jour avant de vous installer, ils peuvent changer selon la saison.
+
+En résumé, c'est une sortie lyonnaise qui se décide facilement: un billet adulte, les enfants gratuits, de quoi occuper deux à trois heures, et en ce moment des papillons à découvrir en plus du parcours permanent.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -124,8 +163,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
