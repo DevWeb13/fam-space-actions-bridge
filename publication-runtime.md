@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,80 +14,145 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Gironde
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Saint-Émilion en famille, au-delà du vin : la cité médiévale, ses monuments souterrains et ses jeux de piste. Titre de travail : « Saint-Émilion en famille : église souterraine, ruelles et chasse au trésor, sans se limiter au vin ». Saint-Émilion est une cité médiévale de Gironde au cœur d'un vignoble classé, mais son intérêt familial tient d'abord à son patrimoine : une église monolithe creusée dans le calcaire, des catacombes, un ermitage, des ruelles pavées en pente, un clocher et des parcours ludiques pour enfants. Angle : montrer comment organiser une vraie journée en famille sur place, en distinguant ce qui se visite librement, ce qui exige un guide et ce qui convient selon l'âge des enfants.
-
-## Besoin du lecteur
-Le lecteur doit savoir quoi faire concrètement à Saint-Émilion avec des enfants sans transformer la sortie en visite de caves : réserver la visite guidée des monuments souterrains (seul accès à l'église monolithe), prévoir sa durée et son budget, choisir entre jeux de piste gratuits ou payants, gérer les ruelles en pente et les escaliers avec poussette ou jeunes enfants, et décider entre excursion organisée depuis Bordeaux, venue en train ou nuit sur place. Il doit aussi comprendre les limites : photos interdites sous terre, billet séparé pour le clocher, horaires de l'office de tourisme réduits en hiver.
-
-## Valeur éditoriale
-Fam Space peut apporter le tri que les pages officielles ne font pas : l'office de tourisme confirme que la visite souterraine dure 45 minutes à 1 heure, couvre 4 monuments (ermitage d'Émilion, chapelle de la Trinité, catacombes, église monolithe présentée comme la plus vaste d'Europe creusée dans la roche), avec en 2026 des tarifs de 15 euros adulte, 8 euros pour les 6-17 ans et gratuité pour les moins de 6 ans (billet obligatoire), plus 2 euros par personne pour le clocher en billet séparé. La brochure famille 2026 de l'office ajoute des options pensées pour les enfants : enquête souterraine spéciale 6-12 ans, Tèrra Aventura gratuit, pistes de Robin pour les 5-10 ans. L'article peut croiser ces éléments avec l'accessibilité réelle (escaliers uniquement pour l'ermitage et les catacombes, sols irréguliers, accès de plain-pied possible pour la chapelle et l'église selon le guide accessibilité 2026) et les horaires d'hiver de l'office (du mercredi au dimanche de novembre à début février, tous les jours pendant les vacances de Noël sauf le 25 décembre), pour éviter les mauvaises surprises. Aucun doublon avec les articles récents Gironde, centrés sur Bordeaux, le Bassin et la parentalité.
-
-## Affiliation
-- GetYourGuide, jeu de piste familial sur place, vérifié le 22 décembre 2026 : « Saint-Émilion : Jeu de piste & découverte de la ville, La Tournée Légendaire », escape game extérieur d'environ 2 heures au départ de la place du Clocher, annoncé à partir de 24 euros par groupe jusqu'à 2 personnes, annulation gratuite jusqu'à 24 heures avant. URL exacte : https://www.getyourguide.com/fr-fr/saint-emilion-l44102/saint-emilion-jeu-de-piste-decouverte-de-la-ville-la-tournee-legendaire-t1431226/
-- GetYourGuide, excursion journée depuis Bordeaux, vérifiée le 22 décembre 2026 : « Journée complète à Saint-Emilion : Village, sous-sols et châteaux », départ de l'office de tourisme de Bordeaux à 9 h 45, temps libre dans le village, visite guidée des monuments souterrains à 14 h 15, retour à Bordeaux à 18 h, annoncée à partir de 99 euros. À présenter comme l'option sans voiture ni organisation, en signalant qu'elle inclut des dégustations, donc moins adaptée aux très jeunes enfants. URL exacte : https://www.getyourguide.com/fr-fr/bordeaux-l287/journee-complete-a-saint-emilion-village-sous-sols-et-chateaux-t76657/
-- Hébergement : l'Hôtel Au Logis des Remparts, 18 rue Guadet à Saint-Émilion, au cœur de la cité, avec jardin, piscine extérieure et chambres familiales, a été identifié et recoupé par recherche web (adresse, équipements, chambres familiales). En revanche, l'URL exacte de sa fiche Booking.com n'a pas pu être obtenue par la recherche alternative lors de ce passage : ne pas inventer de lien, revérifier la fiche partenaire exacte avant de retenir cet hébergement dans l'article, et ne rien affirmer sur tarifs datés, disponibilités ou annulation sans consultation actuelle.
-
-## Sources de départ
-- Office de tourisme du Grand Saint-Émilionnais, magazine 2026 (visite souterraine, tarifs, durée, 4 monuments) : https://www.saint-emilion-tourisme.com/uploads/brochure/mag-st-em-2026-200x260-fr-web-69b019235a95d233125497.pdf
-- Office de tourisme, brochure famille 2026 (enquête souterraine 6-12 ans, Tèrra Aventura, pistes de Robin, tarifs enfants) : https://www.saint-emilion-tourisme.com/uploads/brochure/brochure-famille-2026-compressed-6a43e0bed90c1927435548.pdf
-- Office de tourisme, guide accessibilité 2026 (escaliers, plain-pied, achat des billets) : https://www.saint-emilion-tourisme.com/uploads/brochure/fr-saint-emilion-pour-tous-guide-2026-compressed-6a6ca4d64d535124537456.pdf
-- Office de tourisme, Saint-Émilion en hiver (horaires d'hiver, visite monolithe sur réservation, activités enfants) : https://www.saint-emilion-tourisme.com/en/sejourner/en-hiver/saint-emilion-en-hiver?page=2
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Saint-Émilion en famille: église souterraine, ruelles et chasse au trésor"
+subtitle: "Visiter la cité médiévale de Gironde avec des enfants, sans se limiter au vin"
+summary: "Église creusée dans la roche, ruelles pavées et jeux de piste gratuits: comment visiter Saint-Émilion en famille sans se limiter aux caves."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Saint-Émilion en famille"
+  - "église monolithe Saint-Émilion"
+  - "visiter Saint-Émilion avec des enfants"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Saint-Émilion"
+  department: "Gironde"
+  region: "Nouvelle-Aquitaine"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Office de tourisme du Grand Saint-Émilionnais, magazine 2026"
+    url: "https://www.saint-emilion-tourisme.com/uploads/brochure/mag-st-em-2026-200x260-fr-web-69b019235a95d233125497.pdf"
+  - title: "Office de tourisme du Grand Saint-Émilionnais, brochure famille 2026"
+    url: "https://www.saint-emilion-tourisme.com/uploads/brochure/brochure-famille-2026-compressed-6a43e0bed90c1927435548.pdf"
+  - title: "Office de tourisme du Grand Saint-Émilionnais, guide accessibilité 2026"
+    url: "https://www.saint-emilion-tourisme.com/uploads/brochure/fr-saint-emilion-pour-tous-guide-2026-compressed-6a6ca4d64d535124537456.pdf"
+  - title: "Office de tourisme du Grand Saint-Émilionnais, Saint-Émilion en hiver"
+    url: "https://www.saint-emilion-tourisme.com/en/sejourner/en-hiver/saint-emilion-en-hiver?page=2"
+  - title: "Billetterie de l'office de tourisme, visite des monuments souterrains"
+    url: "https://boutique.saint-emilion-tourisme.com/es/producto/underground-st-emilion"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Saint-Émilion, en Gironde, est surtout connu pour son vignoble. Avec des enfants, la cité médiévale vaut pourtant le déplacement pour autre chose: une église entièrement creusée dans le calcaire, des ruelles pavées en pente, des lavoirs, des remparts et plusieurs jeux de piste pensés pour les familles. La journée se prépare simplement, à condition de réserver le seul rendez-vous qui ne s'improvise pas: la visite guidée des monuments souterrains.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Le rendez-vous à réserver: les monuments souterrains
+
+L'église monolithe, creusée dans un seul bloc de roche au début du XIIe siècle, ne se visite pas librement. On y entre uniquement avec un guide de l'office de tourisme, lors d'une visite de 45 minutes à 1 heure qui réunit quatre lieux: l'ermitage d'Émilion, la chapelle de la Trinité et ses peintures médiévales, les catacombes et l'église souterraine, présentée par l'office comme la plus vaste d'Europe creusée dans la roche. Le [magazine 2026 de l'office de tourisme](https://www.saint-emilion-tourisme.com/uploads/brochure/mag-st-em-2026-200x260-fr-web-69b019235a95d233125497.pdf) indique des tarifs de 15 euros par adulte, 12 euros en tarif réduit, 8 euros pour les 6 à 17 ans et la gratuité pour les moins de 6 ans, avec un billet tout de même obligatoire pour ces derniers.
+
+Le départ se fait place de l'Église Monolithe, à l'heure inscrite sur le billet, acheté en ligne ou au guichet de l'office. Arrivez en avance: une fois le groupe parti sous terre et les portes refermées, il n'est plus possible de le rejoindre, et la [billetterie de l'office](https://boutique.saint-emilion-tourisme.com/es/producto/underground-st-emilion) précise qu'il n'y a alors pas de remboursement. Les photos sont interdites dans les monuments souterrains. Prévoyez aussi un gilet: il y fait environ 13 °C, ce qui surprend en plein été.
+
+Le clocher, qui signale l'église depuis la place, fait l'objet d'un billet séparé, à 2 euros par personne au guichet de l'office. C'est un petit supplément à décider sur place, selon l'énergie des enfants pour la montée.
+
+Pendant les vacances scolaires, les mercredis, l'office propose une variante qui parle davantage aux enfants: l'« Enquête dans les souterrains », un jeu de piste guidé à travers les mêmes quatre monuments, réservé aux 6 à 12 ans. La [brochure famille 2026](https://www.saint-emilion-tourisme.com/uploads/brochure/brochure-famille-2026-compressed-6a43e0bed90c1927435548.pdf) l'annonce à 10 euros par enfant comme par adulte, et 35 euros pour une famille de deux adultes et deux enfants. Si votre visite tombe un mercredi de vacances, c'est souvent le meilleur choix pour cette tranche d'âge.
+
+## Deux jeux de piste gratuits pour parcourir la cité
+
+Le reste de la cité se découvre librement, et c'est là que les jeux de piste changent la visite. Sans eux, des enfants peuvent vite trouver les vieilles pierres répétitives. Avec eux, chaque ruelle devient une étape.
+
+Tèrra Aventura propose un parcours gratuit dans les ruelles et les chemins du village, « Mais que fait la Jurade ?! », à suivre sur l'application du même nom, en français et en anglais. Il convient à tous les âges, enfants accompagnés.
+
+Les pistes de Robin s'adressent aux 5 à 10 ans. Le support de jeu se récupère à l'office de tourisme, et les énigmes mènent d'un monument à l'autre dans la cité médiévale. La brochure famille 2026 confirme que ce jeu est lui aussi gratuit.
+
+Ces deux parcours se combinent bien avec la visite souterraine: un jeu le matin, la visite guidée ensuite, ou l'inverse selon l'horaire de votre billet. Inutile de tout faire le même jour si les enfants sont jeunes, un seul jeu suffit largement à remplir une demi-journée.
+
+## Ruelles en pente et poussette: ce qu'il faut savoir
+
+Saint-Émilion est bâti sur un éperon rocheux. Les rues sont pavées et parfois pentues, avec des passages en escaliers, les « escalettes », qui relient le haut et le bas du village. Le [guide accessibilité 2026 de l'office de tourisme](https://www.saint-emilion-tourisme.com/uploads/brochure/fr-saint-emilion-pour-tous-guide-2026-compressed-6a6ca4d64d535124537456.pdf) propose des plans indiquant les rues les plus accessibles, y compris avec une poussette, téléchargeables sur son site ou remis gratuitement sur demande. La brochure famille conseille de son côté un porte-bébé pour plus de confort, et des chaussures confortables sans talons pour tout le monde.
+
+Sous terre, l'accessibilité varie selon les monuments. L'ermitage et les catacombes ne sont accessibles que par un escalier, avec un sol irrégulier dans les catacombes. La chapelle de la Trinité est de plain-pied, et l'église souterraine peut l'être aussi. Avec un bébé en porte-bébé, la visite reste faisable. Avec une poussette, mieux vaut demander conseil à l'office avant de réserver, comme il le recommande lui-même pour les personnes à mobilité réduite.
+
+Le centre du village est majoritairement piéton. Les rues Madame Bouquey, des Girondins et du Clocher sont piétonnes tous les jours de 11 h à 18 h, sauf le week-end en basse saison, ce qui rend la balade plus tranquille avec des enfants.
+
+## Venir en train, en bus ou en voiture
+
+Saint-Émilion se trouve sur la ligne TER n° 33 Bordeaux-Bergerac-Sarlat. Le train est une bonne option depuis Bordeaux, mais il faut connaître le piège de l'arrivée: la gare est à 1,5 km en contrebas du village, soit 20 à 30 minutes de marche en montée, avec des portions sans trottoir, et aucun service n'est disponible en gare. Avec de jeunes enfants ou une poussette, cette montée peut peser dans la journée. En saison estivale, des prestataires proposent une navette entre la gare et le village. Autre possibilité indiquée par l'office: descendre à Libourne et terminer en taxi.
+
+D'avril à octobre, la ligne 304 des cars régionaux de Gironde dessert Saint-Émilion depuis Bordeaux ou Libourne, avec un arrêt au rond-point de la place Bourgeoise, dans le village.
+
+En voiture, les places de stationnement sont limitées. Le magazine 2026 signale un parking gratuit de la Gendarmerie et des parkings payants autour de l'église collégiale, en haut du village, et place Bouqueyre, en bas, à 2 euros de l'heure avec 5 heures de stationnement maximum. En haute saison, arriver tôt reste le plus simple.
+
+## En hiver, vérifiez les jours d'ouverture
+
+La cité se visite toute l'année, mais l'hiver demande un peu plus d'attention. De novembre à début février, l'office de tourisme n'ouvre que du mercredi au dimanche, de 10 h 30 à 12 h 30 et de 14 h à 17 h, avec une ouverture tous les jours pendant les vacances de Noël, sauf le 25 décembre où il est complètement fermé, comme l'indique la [page hivernale de l'office](https://www.saint-emilion-tourisme.com/en/sejourner/en-hiver/saint-emilion-en-hiver?page=2). La visite de l'église monolithe reste possible, uniquement en visite guidée réservée à l'avance, pendant les horaires d'ouverture de l'office. La Tour du Roy, elle, est fermée de novembre à début février.
+
+En contrepartie, l'hiver offre des ruelles bien plus calmes qu'en été, et les monuments souterrains gardent la même température. Pour une famille qui n'aime pas la foule, c'est une saison tout à fait valable, à condition de réserver la visite souterraine avant de partir et de caler la journée sur les jours d'ouverture de l'office, ne serait-ce que pour récupérer le jeu des pistes de Robin.
+
+## Une journée type, sans courir
+
+Pour une première visite avec des enfants de 5 à 12 ans, un programme simple fonctionne bien: arrivée en fin de matinée, jeu de piste gratuit dans la cité, déjeuner, puis visite guidée des monuments souterrains en début d'après-midi, et fin de journée libre entre les lavoirs, les remparts et la place du Clocher. Avec des enfants de moins de 5 ans, raccourcissez: la visite souterraine, une balade dans les rues les plus douces et un goûter suffisent à faire une belle sortie.
+
+Le vin peut rester en arrière-plan. Si les parents souhaitent tout de même découvrir une propriété, plusieurs châteaux proposent des visites familiales où les enfants goûtent du jus de raisin pendant que les adultes dégustent, recensées dans la brochure famille 2026. Mais ce n'est pas nécessaire pour réussir la journée: à Saint-Émilion, ce sont la pierre, les souterrains et les énigmes qui occupent les enfants.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -116,4 +181,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
