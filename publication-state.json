@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261222-0614-saint-emilion-en-famille-au-dela-du-vin-la-cite-medievale-ses-monument",
+  "lastProcessedCommit": "50768b6b2fb9ddb42184a54ff0fe3fb6c5b7626e"
 }
