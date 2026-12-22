@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,133 +14,92 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Région: Auvergne-Rhône-Alpes
 - Département: facultatif, si le sujet concerne un département précis de cette région
 - Ville: facultative, si le sujet concerne une commune précise
-
-### Articles publiés récemment
-
-- 2026-12-22: Loi Montagne en Savoie: pneus hiver, chaînes ou chaussettes jusqu'au 31 mars 2027
-- 2026-12-21: Prime Air Bois dans l'Est lyonnais: jusqu'à 2 800 euros pour remplacer un vieux poêle ou une cheminée ouverte
-- 2026-12-20: L'Aiguille du Midi en famille: à partir de quel âge monter à 3 842 mètres ?
-- 2026-12-19: Rénover sa maison dans le Puy-de-Dôme: le conseil gratuit à appeler avant de signer un devis
-- 2026-12-18: Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson
-- 2026-12-17: LAEP dans la Drôme: où aller avec son tout-petit et quand ?
-- 2026-12-15: Ardelaine à Saint-Pierreville: découvrir la laine en famille
-- 2026-12-15: Grandes Médiévales d’Andilly 2027 en famille
-- 2026-12-14: Composter en Haute-Loire: quelles solutions avec ou sans jardin?
-- 2026-12-13: Carnaval vénitien d’Annecy 2027 en famille: quel jour choisir ?
-- 2026-12-12: Chiens de traîneau en Savoie en famille: trois balades pour l’hiver 2026-2027
-- 2026-12-10: Arriver à Lyon en train avec des enfants: Part-Dieu, Perrache et transports
-- 2026-12-09: Grotte Chauvet 2 en famille: préparer sa visite en Ardèche
-- 2026-12-09: Transport scolaire dans le Puy-de-Dôme: voyager aussi pendant les vacances avec Scolaire+
-- 2026-12-08: Énergie et humidité en Isère: trois kits à emprunter pour comprendre son logement
-- 2026-12-06: Planétarium de Saint-Étienne en famille: quelles séances choisir selon l'âge des enfants?
-- 2026-12-04: Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille
-- 2026-12-03: La Ferme aux Crocodiles en famille: une sortie d’hiver à Pierrelatte
-- 2026-12-02: Le musée d’art et d’archéologie d’Aurillac en famille: parapluies et trésors du Cantal
-- 2026-11-30: Montluçon sans voiture: bus Maelis et transport à la demande en famille
-- 2026-11-29: Château d'Aubenas en famille: gratuités, forfait et pass annuel
-- 2026-11-27: À Lyon, découvrir l’impression sur soie en famille chez Brochier
-- 2026-11-27: Location de vélos familiaux à Bourg-en-Bresse: tester le cargo au quotidien
-- 2026-11-26: Samoëns en famille cet hiver: un premier séjour à la neige avec ou sans ski
-- 2026-11-24: Sculptures sur glace et neige à Valloire en janvier 2027
-- 2026-11-23: Musée de l'Illusion à Lyon en famille: que voir et combien coûte la visite ?
-- 2026-11-22: Parc animalier d'Auvergne en famille: billets, animaux et conseils de visite
-- 2026-11-21: Ravioles du Dauphiné: trois repas simples en famille
-- 2026-11-20: Transaltitude hiver 2026-2027: partir à la neige en Isère sans voiture
-- 2026-11-19: Poterie à Dieulefit en famille: ateliers et savoir-faire
-
-Ne reproduis pas les mêmes sujets.
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour cette affectation régionale, choisis un sujet concernant toute la région ou un département, une commune ou un lieu de cette région.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Pars des offres de billets partenaires dans la région (GetYourGuide, Tiqets, Klook, et en secours Wegotrip, KKday, GoCity pour les city pass) : cherche d'abord des sujets dont l'activité principale peut être réservée chez l'un d'eux, vérifie l'offre, puis construis le sujet utile aux familles autour d'elle. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Partir de l'affiliation billets
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-Retiens en priorité un sujet dont l'offre de billets partenaire est vérifiée et pertinente pour les familles. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Ne retiens un sujet sans offre de billets partenaire que si aucune offre pertinente n'existe après une recherche sérieuse dans toute la région. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+Musée des Confluences à Lyon en famille, avec un titre de travail du type : « Musée des Confluences en famille : papillons, animaux et entrée gratuite pour les enfants ». Le musée, au confluent du Rhône et de la Saône (86 quai Perrache, Lyon 2e), réunit sciences naturelles, sciences humaines et cultures du monde dans un bâtiment emblématique. L'angle est la visite en famille maintenant : la nouvelle exposition Papillons, ouverte le 18 décembre 2026, l'exposition Animal culte, le parcours permanent, l'espace des tout-petits et le point qui change le budget, l'entrée gratuite pour les moins de 18 ans. Affectation : sorties, Auvergne-Rhône-Alpes, Lyon (Rhône).
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+Le lecteur doit savoir si la visite vaut le déplacement avec ses enfants, ce qu'on y voit concrètement selon l'âge, combien de temps prévoir, qui paie et qui entre gratuitement, quels billets sont distincts (Nuage des petits, ateliers), quand le musée ouvre, comment y aller et comment organiser la journée sans courir. Il doit aussi comprendre qu'il ne faut pas acheter de billet enfant pour les moins de 18 ans, la gratuité se faisant sur justificatif.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+- Actualité réelle et durable : Papillons, du 18 décembre 2026 au 22 octobre 2028, plus de 260 spécimens, du cycle de l'œuf au papillon adulte, dans la Petite galerie. Animal culte reste visible jusqu'au 15 août 2027. Les deux sont comprises dans le billet journée.
+- Budget famille clair : billet plein 12 euros, réduit 7 euros, gratuit pour les moins de 18 ans et les étudiants de 18 à 25 ans sur justificatif, selon la page tarifs officielle. Les moins de 13 ans doivent être accompagnés d'un adulte dans les expositions.
+- Services familles officiels : vestiaire gratuit avec consignes poussettes, prêt de poussettes et de casques anti-bruit pour enfants, espace avec table à langer et coin allaitement ou biberon, livrets-jeux dès 7 ans, deux espaces de restauration dont un menu enfant annoncé à 10 euros au restaurant Rives. À revérifier à la rédaction.
+- Le Nuage des petits vise les 2 à 6 ans, en séance d'une heure avec un adulte, sur réservation et avec un billet distinct de celui des expositions : distinction essentielle à expliquer, prix et créneaux à confirmer sur la page officielle avant publication.
+- Point de vigilance daté : la salle Sociétés du parcours permanent ferme du 3 janvier 2027 au 17 décembre 2027 pour refonte, selon le site officiel. L'article ne doit pas la promettre comme visible.
+- Horaires à présenter avec prudence : ouverture habituelle du mardi au dimanche de 10 h 30 à 18 h 30, tous les jours pendant les vacances scolaires hors été, fermetures les 25 décembre et 1er janvier. Revérifier la page horaires officielle à la rédaction, y compris la nocturne éventuelle.
+- Aucun doublon avec les articles récents : Lyon y figure pour l'impression sur soie, le musée de l'Illusion et l'arrivée en train, pas pour le musée des Confluences.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+- Billets, offre principale vérifiée le 22 décembre 2026 : GetYourGuide, « Lyon : billet d'entrée au musée des Confluences », billet journée coupe-file donnant accès aux expositions permanentes et temporaires, affiché à partir de 14 euros et en stock : https://www.getyourguide.com/es-es/lyon-l295/lyon-ticket-de-entrada-al-museo-de-las-confluencias-t398521/
+- Avertissement indispensable pour la rédaction : ce billet partenaire coûte plus cher que le plein tarif officiel de 12 euros et ne concerne que les adultes payants. Les gratuités, dont les moins de 18 ans, se récupèrent au musée sur justificatif et ne sont pas vendues sur GetYourGuide. Ne jamais laisser croire qu'il faut un billet partenaire par enfant, et présenter l'achat en ligne comme un moyen d'éviter la file, pas comme une économie.
+- Piste secondaire à vérifier avec son URL exacte avant usage : la Lyon City Card vendue sur GetYourGuide à partir de 32 euros, avec accès prioritaire au musée des Confluences et transports illimités selon la durée. Elle ne se justifie que pour un séjour lyonnais avec plusieurs visites, car les enfants entrent déjà gratuitement au musée.
+- Hébergement secondaire pour un week-end à Lyon, fiches retrouvées par recherche web, capacité familiale exacte et conditions à revérifier avant tout conseil : Appart'hôtel Odalys City Lyon Centre Confluence sur Expedia.fr, 7 cours Bayard, Lyon 2e : https://www.expedia.fr/Lyon-Hotel-Odalys-City-Lyon-Confluence.h6567451.Description-Hotel et MOB Hotel Lyon Confluence, 55 quai Rambaud, Lyon 2e, à quelques minutes à pied du musée, chambres avec futon enfant et suite signalées sur Trip.com : https://www.trip.com/hotels/detail/?adult=2&checkIn=2027-01-15&checkOut=2027-01-19&crn=1&curr=USD&hotelId=10555668
+- Ne pas affirmer de tarif, de disponibilité ni de condition d'annulation d'hébergement sans consultation actuelle qui les établisse. Formuler en invitation à vérifier aux dates du séjour.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
+- Tarifs et billetterie officiels du musée : https://museedesconfluences.fr/fr/preparer-ma-visite/tarifs-et-billetterie
+- Accueil des familles, services et équipements enfants : https://museedesconfluences.fr/en/node/593235
+- Communiqué officiel de l'exposition Papillons, dates et contenu : https://museedesconfluences.fr/sites/default/files/uploads/2026-10/cp_papillons.pdf
+- Page officielle de l'exposition Animal culte : https://museedesconfluences.fr/fr/expositions/expositions-temporaires/animal-culte
+- Plan interactif officiel, salles et dates des expositions temporaires : https://museedesconfluences.fr/fr/plan-interactif
+- Offre partenaire GetYourGuide vérifiée : https://www.getyourguide.com/es-es/lyon-l295/lyon-ticket-de-entrada-al-museo-de-las-confluencias-t398521/
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département librement choisi dans la région"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -153,30 +112,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-region-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-region-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
