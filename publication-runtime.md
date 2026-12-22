@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,82 +14,132 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Loir-et-Cher
 - Région: Centre-Val de Loire
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Vendôme en famille le temps d'un week-end ou d'une journée, dans le Loir-et-Cher. Titre de travail : « Vendôme en famille : château en ruines, bras du Loir et abbaye, que faire en une journée ? ». Angle : une petite ville d'art et d'histoire à taille d'enfant, qui se visite à pied toute l'année, sans billet d'entrée pour son site principal. Vendôme, traversée par les bras du Loir (à ne pas confondre avec la Loire), réunit les vestiges du château des Bourbon-Vendôme et son parc panoramique, l'abbaye de la Trinité, la porte Saint-Georges, la place Saint-Martin et le parc Ronsard, le tout dans un centre compact.
-
-## Besoin du lecteur
-Savoir si Vendôme vaut une journée ou un week-end en famille, dans quel ordre visiter, et ce qui est réellement faisable avec de jeunes enfants. L'article doit donner un parcours à pied réaliste (porte Saint-Georges, bras du Loir et parc Ronsard, place Saint-Martin, abbaye de la Trinité, montée au parc du château), les durées, ce qui est gratuit, où faire des pauses, et comment venir : la gare TGV Vendôme-Villiers-sur-Loir est à l'écart du centre (navette ou voiture à prévoir, point à vérifier précisément), la gare TER est en ville. Préciser les limites honnêtes : la montée au château grimpe, le musée de Vendôme est fermé pour transfert selon une source de décembre 2026 (à revérifier auprès de la ville avant de le mentionner), et les visites ludiques famille de l'office de tourisme sont saisonnières (vacances, été), pas un rendez-vous permanent.
-
-## Valeur éditoriale
-Aucun article récent ne traite Vendôme : la production Loir-et-Cher récente tourne autour de Blois, Chambord, Cheverny, Chaumont et Beauval. Vendôme apporte un autre visage du département, la vallée du Loir, et une visite presque entièrement gratuite et en plein air, utile aux familles qui cherchent une sortie simple en toute saison. Les châteaux de Beauregard (Cellettes, réouverture annoncée le 25 mars 2027) et de Villesavin (fermé du 15 novembre au 1er mars) ont été écartés pour cette raison : fermés en hiver, ils videraient un article publié maintenant. Distinctions à faire valoir : le parc et les vestiges du château sont en accès libre et gratuit, avec le cèdre planté en 1807 et la vue sur la ville ; le château est le berceau des Bourbon-Vendôme, parents d'Henri IV ; deux circuits balisés par des clous dorés au sol et l'application Wivisites permettent de visiter sans guide ; l'abbaye de la Trinité, fondée en 1033, est le monument majeur. Ne pas promettre d'horaires du parc sans source officielle datée : les horaires varient selon la saison, à confirmer auprès de la ville ou de l'office de tourisme.
-
-## Affiliation
-Hébergement vérifié pour transformer la journée en week-end, en centre-ville à distance de marche des sites :
-- trip.com (secours hébergement) : Logis Hôtel le Saint Georges, 14 rue Poterie, 41100 Vendôme, avec chambre quadruple familiale et kitchenette selon la fiche, à quelques pas de la place Saint-Martin et de l'abbaye : https://fr.trip.com/hotels/vendome-hotel-detail-8767548/le-saint-georges/
-- trip.com : Hôtel Vendôme, BW Signature Collection, 15 faubourg Chartrain, 41100 Vendôme, près du centre historique, enfants acceptés, lits d'appoint et berceaux selon la fiche : https://www.trip.com/hotels/la-ville-aux-clercs-hotel-detail-9160944/hotel-vendome-bw-signature-collection/
-- abritel.fr (location de vacances) : page destination Vendôme, maisons et appartements familiaux dans le centre historique : https://www.abritel.fr/d/27182/vendome
-Tarifs, disponibilités et conditions d'annulation non affirmés : à présenter en formulation conditionnelle, vérification à la réservation. Aucune offre billets partenaire pertinente retrouvée pour Vendôme (pas de fiche GetYourGuide ou Tiqets pour les visites de la ville) : les visites guidées passent par l'office de tourisme, sans lien partenaire. Ne pas inventer d'offre billets.
-
-## Sources de départ
-- Ville de Vendôme, page officielle du château (histoire, Bourbon-Vendôme, cèdre de 1807, parc) : https://www.vendome.eu/dynamique/patrimoine/le-chateau-de-vendome/
-- Office de tourisme de Vendôme, visites guidées (ville d'art et d'histoire, abbaye de la Trinité fondée en 1033, château et panorama, tarifs groupes à ne pas confondre avec les visites individuelles) : https://www.vendome-tourisme.fr/service-groupes/journees-groupes-2027/vendome/
-- Office de tourisme de Vendôme, dossier de presse 2025 (bras du Loir, patrimoine, accès TGV environ 45 minutes depuis Paris) : https://www.vendome-tourisme.fr/app/uploads/vendome/2025/03/Dossier-de-Presse-2025-1.pdf
-- Ville de Vendôme, brochure « Rendez-vous à Vendôme » avril à octobre 2026 (visites ludiques en famille saisonnières, ateliers enfants, tarifs 2026 à ne pas présenter comme actuels) : https://www.vendome.eu/app/uploads/1/2026/04/brochure-web.pdf
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Vendôme en famille: château en ruines, bras du Loir et abbaye en une journée"
+subtitle: "Une petite ville d'art et d'histoire du Loir-et-Cher qui se visite à pied, presque entièrement gratuitement"
+summary: "Vendôme se visite à pied en une journée: château en ruines gratuit, abbaye de la Trinité, bras du Loir et parc Ronsard, à environ 45 minutes de Paris en TGV."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Vendôme en famille"
+  - "visiter Vendôme avec des enfants"
+  - "château de Vendôme"
+  - "Loir-et-Cher en famille"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Vendôme"
+  department: "Loir-et-Cher"
+  region: "Centre-Val de Loire"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ville de Vendôme, le château de Vendôme"
+    url: "https://www.vendome.eu/dynamique/patrimoine/le-chateau-de-vendome/"
+  - title: "Office de tourisme de Vendôme, visites guidées de Vendôme"
+    url: "https://www.vendome-tourisme.fr/service-groupes/journees-groupes-2027/vendome/"
+  - title: "Ville de Vendôme, délibération sur le musée de Vendôme"
+    url: "https://www.vendome.eu/app/uploads/2023/12/VVD20231214-15.pdf"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Vendôme, dans le Loir-et-Cher, est une petite ville d'art et d'histoire traversée par les bras du Loir. Attention à ne pas confondre: le Loir, sans « e », est la rivière qui passe ici, pas la Loire des grands châteaux. Le centre est compact et se visite à pied, ce qui en fait une journée facile avec des enfants, en toute saison. Son site principal, le parc et les vestiges du château, est en accès libre et gratuit. On peut donc voir l'essentiel sans acheter de billet.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Un parcours simple, dans le bon ordre
+
+Commencez par la porte Saint-Georges, au bord du Loir. C'est la seule des anciennes portes fortifiées de la ville encore debout. Elle donne le ton de la visite: Vendôme garde un vrai air de ville médiévale, avec ses ruelles et ses maisons anciennes.
+
+Traversez ensuite vers le parc Ronsard, un jardin posé entre les bras de la rivière, en plein centre. C'est l'endroit des pauses: ombre, pelouses et eau tout autour. Avec de jeunes enfants, prévoyez d'y revenir entre deux visites plutôt que de tout enchaîner d'un trait.
+
+Remontez vers la place Saint-Martin, le cœur vivant de la ville. C'est là que la journée se cale facilement: un café, un déjeuner, un goûter, avant de repartir. Tout est à quelques minutes à pied, donc pas besoin de reprendre la voiture entre les étapes.
+
+## L'abbaye de la Trinité, le monument majeur
+
+À quelques rues de la place, l'abbaye de la Trinité domine le centre. Fondée en 1033, cette ancienne abbaye bénédictine a des proportions de petite cathédrale. L'[office de tourisme de Vendôme](https://www.vendome-tourisme.fr/service-groupes/journees-groupes-2027/vendome/) la présente comme un des incontournables du patrimoine de la région Centre-Val de Loire. Sa façade sculptée, œuvre de Jean Texier, dit Jean de Beauce, vaut à elle seule le détour, même pour les enfants qui ne resteront que quelques minutes à l'intérieur.
+
+Ne comptez pas, en revanche, sur le musée de Vendôme pour occuper une journée de pluie. Selon une [délibération de la ville](https://www.vendome.eu/app/uploads/2023/12/VVD20231214-15.pdf), son ouverture au public est interrompue depuis septembre 2022, le temps de son transfert vers le quartier Rochambeau. Vérifiez auprès de l'office de tourisme avant votre visite si une réouverture a été confirmée.
+
+## Finir par le château, pour la vue
+
+Gardez la montée au château pour la fin de journée, quand la lumière est belle sur la ville. Il ne reste du château des comtes puis ducs de Vendôme que des vestiges: des murs d'enceinte, la tour de Poitiers et le plan de l'ancienne collégiale Saint-Georges dessiné par des haies d'ifs. La [ville de Vendôme](https://www.vendome.eu/dynamique/patrimoine/le-chateau-de-vendome/) rappelle que c'est le berceau de la maison de Bourbon-Vendôme, la famille d'Henri IV, qui a même dû faire le siège de son propre château en 1589. Une histoire qui parle bien aux enfants en âge de s'intéresser aux rois.
+
+Le parc qui entoure les ruines est l'autre récompense: allées sinueuses, plantes qui fleurissent au fil des saisons, et un cèdre majestueux planté en 1807. De la terrasse, la vue embrasse toute la ville, l'abbaye et les bras du Loir. En été, des expositions photographiques y sont présentées.
+
+La limite honnête: ça grimpe. La montée depuis le centre se fait à pied et demande un effort, surtout avec une poussette ou un enfant de 3 ans déjà fatigué. Prévoyez des chaussures adaptées et gardez cette étape pour le moment où tout le monde a encore de l'énergie, ou acceptez de la raccourcir.
+
+## Visiter sans guide, en suivant les clous dorés
+
+Vendôme se prête bien à la visite libre en famille. Deux circuits balisés par des clous dorés au sol traversent le centre et montent vers le château, avec des pupitres explicatifs le long du parcours. L'application gratuite Wivisites propose en plus des itinéraires audioguidés et géolocalisés, à suivre à votre rythme. Les brochures des circuits sont disponibles à l'office de tourisme, rue Poterie.
+
+Les visites guidées et les animations ludiques pour les familles existent, mais elles sont saisonnières, surtout pendant les vacances et l'été. Ne construisez pas votre journée dessus sans avoir vérifié le programme du moment auprès de l'office de tourisme.
+
+## Venir à Vendôme
+
+En train, attention au piège classique: la gare TGV Vendôme-Villiers-sur-Loir n'est pas en ville. Elle se trouve à environ 5 kilomètres du centre. Depuis Paris-Montparnasse, le trajet dure environ 45 minutes, mais il faut ensuite rejoindre le centre en navette du réseau de bus Move, en taxi ou en voiture. Vérifiez les horaires de navette en fonction de votre train, surtout le soir et le week-end. La gare TER de Vendôme, elle, est en ville, avec des trains régionaux.
+
+En voiture, le centre se rejoint facilement et la visite se fait ensuite entièrement à pied. C'est l'option la plus simple avec de jeunes enfants, car elle évite la correspondance entre la gare TGV et le centre.
+
+## Une journée suffit, un week-end se défend
+
+Pour l'essentiel, une journée suffit: porte Saint-Georges, parc Ronsard, place Saint-Martin, abbaye et château tiennent sans courir, avec des pauses. Le week-end devient intéressant si vous voulez prendre le temps, refaire le parc du château à une autre heure, ou rayonner dans la vallée du Loir autour de Vendôme. Dans les deux cas, le budget reste doux: la visite repose surtout sur des sites en accès libre, et c'est ce qui rend Vendôme si pratique en famille.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -118,4 +168,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
