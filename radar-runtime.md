@@ -826,73 +826,30 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 
 ### Publication en cours
 
-- Branche: automation/publication-region-20261222-1855-carnaval-de-nice-2027-en-famille-a-nice-alpes-maritimes-provence-alpes
-- HEAD: publication: phase 3 region-20261222-1855-carnaval-de-nice-2027-en-famille-a-nice-alpes-maritimes-provence-alpes
+- Branche: automation/publication-20261222-2214-luchon-superbagneres-en-famille-cet-hiver-ski-luge-et-thermes-sans-cou
+- HEAD: publication: phase 1 luchon-superbagneres-en-famille-cet-hiver-ski-luge-et-thermes-sans-cou
 
----
-category: "evenements"
-title: "Carnaval de Nice 2027 en famille: promenoirs gratuits, batailles de fleurs et corsos à choisir selon l'âge"
-subtitle: "Du 9 au 28 février 2027, l'édition « Vive l'Amour » rend les places debout gratuites sur réservation"
-summary: "Carnaval de Nice 2027 en famille: promenoirs gratuits sur réservation, tarifs des tribunes et rendez-vous de jour ou de nuit selon l'âge des enfants."
-keywords:
-  - "Carnaval de Nice 2027"
-  - "Carnaval de Nice en famille"
-  - "promenoirs gratuits Nice"
-location:
-  city: "Nice"
-  department: "Alpes-Maritimes"
-  region: "Provence-Alpes-Côte d’Azur"
-eventEndsAt: "2027-02-28"
-sources:
-  - title: "Carnaval de Nice, annonce officielle de l'édition 2027 « Vive l'Amour »"
-    url: "https://www.nicecarnaval.com/actualite/carnaval-de-nice-2027-decouvrez-le-programme-et-les-grandes-nouveautes-de-ledition-vive-lamour/"
-  - title: "Carnaval de Nice, programme officiel 2027"
-    url: "https://www.nicecarnaval.com/edition-2027/programme-officiel/"
-  - title: "Carnaval de Nice, tarifs et points de vente"
-    url: "https://www.nicecarnaval.com/pratique/billetterie/tarifs-et-points-de-vente/"
----
+## Sujet retenu
+Luchon-Superbagnères en famille cet hiver : ski, luge et thermes sans courir. Titre de travail : « Luchon-Superbagnères en famille : une journée de ski, de luge et de thermes ». Angle : montrer comment une famille organise concrètement un week-end ou une journée depuis Bagnères-de-Luchon, en dormant en ville et en montant en télécabine, avec ou sans skieurs confirmés. La station compte 28 pistes entre 1 465 et 2 125 m, trois secteurs, une zone débutants gratuite de 1 600 m² sur le plateau à 1 800 m, des zones de luge, des circuits raquettes et, en ville, l'espace Ressources & Vous des thermes dès 4 ans.
 
-Le Carnaval de Nice est la grande fête d'hiver de la ville: des chars géants défilent autour de la place Masséna, le soir en version illuminée et l'après-midi pour les batailles de fleurs, où les personnages costumés lancent des fleurs au public. L'édition 2027, placée sous le thème « Vive l'Amour », se tient du 9 au 28 février 2027. L'organisateur annonce 56 manifestations, dont 45 entièrement gratuites, dans [son annonce officielle de l'édition 2027](https://www.nicecarnaval.com/actualite/carnaval-de-nice-2027-decouvrez-le-programme-et-les-grandes-nouveautes-de-ledition-vive-lamour/).
+## Besoin du lecteur
+Savoir si Luchon convient à son niveau et à l'âge de ses enfants, combien coûtent réellement les forfaits en 2026-2027 (tarif unique de 5 à 70 ans, pas de tarif enfant), comment monter sans voiture (télécabine Crémaillère Express incluse dans les forfaits ski, billet piéton séparé), quoi faire avec un parent ou un enfant non skieur, et comment combiner ski et thermes le même jour. Le lecteur doit aussi comprendre les dates de saison, les horaires et les soirées, et décider entre journée, week-end et séjour.
 
-La nouveauté qui change le budget des familles: les promenoirs, les places debout le long du parcours, sont gratuits sur réservation pour l'ensemble des corsos et des batailles de fleurs. Payer une tribune devient un choix de confort, pas une condition pour voir le spectacle. Encore faut-il réserver, et réserver pour chaque enfant aussi.
+## Valeur éditoriale
+Sujet de saison, utile dès maintenant et jusqu'au 29 mars 2027, absent des articles récents Haute-Garonne centrés sur Toulouse. La matière dépasse le simple tarif : choix du forfait (3 heures, journée, petit domaine), zone débutants gratuite, luge, raquettes, piétons, formule Ski + Balnéo, accès train depuis Toulouse et navette gratuite gare-télécabine. Point de vigilance à expliquer clairement : de 5 à 70 ans, enfants et adultes paient le même prix, seul l'enfant de moins de 5 ans a un tarif réduit en caisse avec justificatif. Ne pas présenter la date d'ouverture du 4 décembre 2026 comme certaine : elle est annoncée prévisionnelle, selon l'enneigement.
 
-## Choisir le bon rendez-vous selon l'âge
+## Affiliation
+- Hébergement vérifié : agoda.com, Résidence Lagrange Vacances Le Belvédère à Bagnères-de-Luchon (Saint-Mamet), appartements, piscine intérieure chauffée, sauna et hammam, chambres familiales, enfants de tout âge acceptés, parking sur place. URL exacte : https://www.agoda.com/fr-fr/lagrange-vacances-le-belvedere/hotel/bagneres-de-luchon-fr.html . Conditions à revérifier à la réservation et à ne pas affirmer sans contrôle daté : wifi payant, parking éventuellement payant et sur réservation, lit bébé en supplément, arrivée 17 h à 19 h (20 h le samedi et en haute saison), ménage de fin de séjour à la charge du client pour 7 nuits et plus.
+- Billets et attractions : aucune offre GetYourGuide, Tiqets ou Klook pertinente trouvée pour Superbagnères après recherche ; les forfaits se vendent par la station et la formule Ski + Balnéo par l'office de tourisme Pyrénées 31. Ne pas inventer de lien billets.
+- Location de voiture : piste secondaire seulement pour les familles venant de loin via Toulouse, à vérifier en phase rédaction chez kayak.fr ; l'accès train liO Toulouse-Luchon plus navette gratuite doit rester l'option mise en avant pour les lecteurs sans voiture.
 
-Avec des enfants jeunes, visez les rendez-vous de jour. Les batailles de fleurs ont lieu à 14 h 30 les mercredis 17 et 24 février et les samedis 20 et 27 février. Le corso d'Aqui, le défilé de jour aux traditions niçoises, passe le dimanche 21 février à 14 h 30. La Carnavalina, le carnaval des enfants, est annoncée le samedi 13 février à 14 h, avec cette année des chars de batailles de fleurs dans son défilé. Ces jours et horaires figurent au [programme officiel 2027](https://www.nicecarnaval.com/edition-2027/programme-officiel/), communiqué sous réserve de modifications.
-
-Avec des enfants plus grands, les corsos illuminés du soir sont le spectacle le plus impressionnant: ouverture le samedi 13 février à 21 h, puis les mardis 16 et 23 février et le samedi 20 février à 20 h 30, et clôture le samedi 27 février à partir de 20 h 30, suivie de l'incinération du Roi et d'un feu d'artifice à 22 h 45 sur la Promenade des Anglais. Comptez une soirée tardive et une foule dense: ce n'est pas le rendez-vous à choisir avec un enfant qui s'endort à 20 h.
-
-Entre les deux, le Village de Carnaval offre une sortie plus souple. Il ouvre du vendredi 12 au dimanche 28 février, tous les jours de 11 h à 19 h, et jusqu'à 20 h 30 les soirs de corso. On y passe quand on veut, sans tenir une place pendant des heures, avec des soirées nissardes les jeudis 18 et 25 février et des goûters les mercredis après les batailles de fleurs.
-
-## Promenoir gratuit ou tribune payante
-
-Le promenoir gratuit convient si vos enfants tiennent debout le temps du défilé et si vous arrivez assez tôt pour une bonne place le long des barrières. La tribune assise vaut son prix avec un enfant jeune qui ne verrait rien derrière les adultes, ou si vous voulez éviter l'attente debout dans la foule.
-
-Côté tarifs adultes en tribune, selon la [page officielle des tarifs](https://www.nicecarnaval.com/pratique/billetterie/tarifs-et-points-de-vente/): 30 € en zone A place Masséna et 25 € en zone B Promenade des Anglais pour un corso illuminé comme pour une bataille de fleurs, qui ajoute une zone C quai des États-Unis à 30 €. Le corso d'Aqui de jour coûte moins cher: 25 € en zone A et 22 € en zone B. Un enfant de 6 à 12 ans paie 10 € en zones A et C et 8 € en zone B. Les moins de 6 ans entrent gratuitement, mais avec un billet.
-
-Deux précisions qui évitent les mauvaises surprises. En tribune, un enfant de 0 à 2 ans reste sur les genoux d'un adulte, un seul par adulte, et son billet gratuit se demande par e-mail à l'organisateur. Un enfant de 3 à 5 ans doit occuper une place assise, deux au maximum par adulte, et son billet gratuit s'ajoute au panier lors de la commande. Et dans tous les cas, promenoir gratuit compris, chaque enfant doit avoir son propre billet: une entrée gratuite sans billet ne passe pas le contrôle.
-
-Si vous restez plusieurs jours, le forfait deux spectacles combine un corso et une bataille de fleurs, hors samedi: 50 € en zones A et C, 45 € en zone B pour un adulte. Il ne vaut le coup que si vous comptiez de toute façon payer deux tribunes. Si le promenoir gratuit vous suffit pour l'un des deux spectacles, le forfait ne sert à rien.
-
-## Ce qui change en 2027
-
-Les batailles de fleurs prennent un nouveau parcours: place Masséna, avenue de Verdun, Promenade des Anglais, quai des États-Unis jusqu'à la rue Raoul Bosio, puis avenue Max Gallo. Les nouvelles tribunes et promenoirs du quai des États-Unis, face à la mer, ajoutent plus de 2 000 places. Le cortège passe de 14 à 16 chars, et des pointus fleuris, les barques traditionnelles niçoises, doivent défiler en mer si la météo le permet.
-
-Le programme s'étoffe aussi de rendez-vous gratuits: Mardi Gras déguisé le mardi 9 février pour lancer les festivités, arrivée des chars du Roi et de la Reine place Masséna le vendredi 12 février à 18 h, grande soirée dansante costumée au Théâtre de Verdure le vendredi 19 février, et journée d'Aqui le dimanche 21 février avec grand bain du Carnaval à 10 h 30 quai des États-Unis et banquet au Village à 11 h. Pour une famille, ces temps gratuits permettent de vivre le Carnaval sans aligner les billets de tribune.
-
-## Préparer la sortie avec des enfants
-
-Réservez vos promenoirs gratuits et vos tribunes dès que la billetterie ouvre, en ajoutant un billet pour chaque enfant, même gratuit. Les modalités exactes d'ouverture des réservations n'étaient pas encore détaillées sur les pages officielles au moment de notre vérification: surveillez le site du Carnaval de Nice plutôt que de compter sur une place le jour même.
-
-Le jour J, arrivez en avance, surtout en promenoir où la place se joue à l'arrivée. L'organisateur recommande d'équiper les jeunes enfants d'un bracelet avec leur identité et le numéro de téléphone du responsable: dans la foule de la place Masséna, c'est le conseil le plus utile de cette page. Déguisement bienvenu, il fait partie de la fête, à condition que l'enfant puisse marcher et attendre dedans sans avoir trop chaud ni trop froid.
-
-Enfin, gardez en tête que le programme est communiqué sous réserve de modifications et que l'agenda détaillé du Village était encore en cours de mise à jour lors de notre vérification. Revérifiez l'horaire de votre rendez-vous sur le programme officiel avant de partir, surtout si vous venez de loin pour un seul défilé.
-
-## Dormir près du parcours avec des enfants
-
-Si vous venez de loin, ou si vous visez un corso illuminé du soir, dormir dans le centre change la fin de journée: pas de trajet à rallonge avec des enfants fatigués et déguisés. Dans le Carré d'Or, à environ dix minutes à pied de la place Masséna et à 450 mètres de la Promenade des Anglais, [l'Hôtel Busby et sa chambre quadruple de 26 m² pour quatre personnes](https://www.agoda.com/ha-tel-busby/hotel/nice-fr.html) conviennent bien à une famille qui veut rester près du parcours. L'établissement, labellisé Famille Plus depuis 2025, propose aussi des chambres triples et une réception ouverte 24 h/24, pratique après un corso qui se termine tard. Vérifiez à la réservation la capacité exacte de la chambre choisie, le prix pour vos dates de Carnaval et les conditions d'annulation, car février est une période très demandée à Nice.
-
-Et si vous restez un jour de plus entre deux défilés, notre guide [Nice en famille](https://www.fam-space.fr/destinations/provence-alpes-cote-d-azur/alpes-maritimes/nice/) aide à choisir quoi faire dans le Vieux-Nice, sur la colline du Château ou à Cimiez sans courir partout.
+## Sources de départ
+- Haute-Garonne Montagne, hiver à Luchon (domaine, dates, luge, raquettes, thermes, Ski + Balnéo, train) : https://www.haute-garonne-montagne.com/en/things-to-do-luchon-winter/
+- Haute-Garonne Montagne, forfaits Superbagnères 2026-2027 : https://www.haute-garonne-montagne.com/en/superbagneres-lift-pass/
+- Haute-Garonne Montagne, télécabine Crémaillère Express (horaires et billet piéton) : https://www.haute-garonne-montagne.com/en/luchon-gondola/
+- Haute-Garonne Montagne, Superbagnères sans skier : https://www.haute-garonne-montagne.com/en/superbagneres-without-skiing/
+- Grille tarifaire hiver 2026-2027, délibération Haute-Garonne Montagne (document qui tranche les tarifs) : https://actes.haute-garonne-montagne.com/api/documents/9
+- Fiche partenaire Agoda de l'hébergement (vérification d'offre uniquement, pas source éditoriale) : https://www.agoda.com/fr-fr/lagrange-vacances-le-belvedere/hotel/bagneres-de-luchon-fr.html
 
 
 ### Destination en cours
