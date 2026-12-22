@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,79 +14,129 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Savoie
 - Région: Auvergne-Rhône-Alpes
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Titre de travail : « Loi Montagne en Savoie : pneus hiver, chaînes ou chaussettes, ce que les familles doivent avoir en voiture jusqu'au 31 mars 2027 ».
-Angle principal : en Savoie, l'obligation d'équipement hivernal ne concerne pas seulement les stations. Elle s'applique sur l'ensemble du département, du 1er novembre au 31 mars, y compris à Chambéry et à Aix-les-Bains. L'article explique simplement les deux façons d'être en règle, comment reconnaître un pneu accepté, quoi vérifier avant un trajet en famille et quoi demander si la voiture est louée.
-
-## Besoin du lecteur
-Le lecteur doit savoir, avant de prendre la route en Savoie cet hiver, si sa voiture est en règle et ce qu'il doit encore acheter, mettre dans le coffre ou vérifier. Il doit comprendre la différence entre quatre pneus hiver marqués 3PMSF et des chaînes ou chaussettes à bord pour au moins deux roues motrices, pourquoi un marquage M+S seul ne suffit plus, et pourquoi des pneus 4 saisons ne comptent que s'ils portent le symbole 3PMSF. Il doit aussi savoir adapter les chaînes ou chaussettes à la taille des roues, les garder prêtes à servir, et vérifier l'équipement d'une voiture de location avant de quitter l'agence.
-
-## Valeur éditoriale
-Le point fort est local : beaucoup de familles pensent à l'équipement seulement pour monter en station, alors qu'en Savoie l'obligation vaut sur tout le département. L'article peut donner des repères concrets pour les trajets du quotidien comme pour les départs en vacances : école, travail, week-end au lac ou montée en Tarentaise ou en Maurienne. Il doit distinguer l'obligation de détenir un équipement pendant la période hivernale et le panneau B26, qui impose de rouler avec les chaînes quand il est en place. Il doit rester prudent sur les sanctions : ne pas annoncer d'amende précise sans source officielle récente qui la confirme pour cette obligation. Les conseils pratiques doivent rester simples : vérifier le flanc des pneus, essayer les chaînes avant le jour du départ, prévoir gants et lampe, et ne pas découvrir au comptoir de location que l'équipement hiver est une option à réserver.
-
-## Affiliation
-Piste vérifiée, naturelle pour les familles qui arrivent en train ou en avion puis louent une voiture pour circuler en Savoie : Auto Europe, location de voiture à l'aéroport de Genève, point d'arrivée fréquent vers les stations savoyardes : https://www.autoeurope.eu/car-rental-geneva-airport/
-Le lien doit être présenté comme un conseil pratique pour comparer une location, avec une consigne claire : vérifier avant la réservation si les pneus hiver sont inclus ou si des chaînes doivent être demandées en option, puis contrôler l'équipement réel au retrait. Ne pas affirmer que l'équipement hiver est inclus dans toutes les offres. Aucun hébergement n'est nécessaire pour ce sujet de vie pratique centré sur la conduite.
-
-## Sources de départ
-- Savoie Route, page départementale sur les équipements spéciaux obligatoires sur toutes les routes de Savoie, avec l'application sur l'ensemble du département et les modalités par type de véhicule : https://savoie-route.fr/conseils-aux-usagers?id=14578
-- Service-Public, obligations pneus hiver et chaînes jusqu'au 31 mars 2027, publié le 20 octobre 2026 : https://www.service-public.gouv.fr/particuliers/actualites/A14389
-- Sécurité routière, page nationale sur les nouveaux équipements hivernaux, le marquage 3PMSF et les pneus 4 saisons : https://www.securite-routiere.gouv.fr/chacun-son-mode-de-deplacement/dangers-de-la-route-en-voiture/equipement-de-la-voiture/nouveaux
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "vie-pratique"
+title: "Loi Montagne en Savoie: pneus hiver, chaînes ou chaussettes jusqu'au 31 mars 2027"
+subtitle: "L'obligation vaut sur tout le département, pas seulement sur la route des stations"
+summary: "En Savoie, l'équipement hiver est obligatoire partout jusqu'au 31 mars 2027. Pneus 3PMSF ou chaînes à bord: voici comment vérifier votre voiture."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "loi Montagne Savoie"
+  - "pneus hiver 3PMSF"
+  - "chaînes neige Savoie"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Savoie"
+  region: "Auvergne-Rhône-Alpes"
+eventEndsAt: "2027-03-31"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Savoie Route, équipements spéciaux obligatoires sur toutes les routes du département de la Savoie"
+    url: "https://savoie-route.fr/conseils-aux-usagers?id=14578"
+  - title: "Service-Public, pneus hiver et chaînes: obligations jusqu'au 31 mars 2027"
+    url: "https://www.service-public.gouv.fr/particuliers/actualites/A14389"
+  - title: "Sécurité routière, nouveaux équipements hivernaux"
+    url: "https://www.securite-routiere.gouv.fr/chacun-son-mode-de-deplacement/dangers-de-la-route-en-voiture/equipement-de-la-voiture/nouveaux"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+En Savoie, on ne s'équipe pas seulement pour monter en station. Du 1er novembre 2026 au 31 mars 2027, l'obligation d'équipement hivernal s'applique sur l'ensemble du département, comme le rappelle [Savoie Route](https://savoie-route.fr/conseils-aux-usagers?id=14578). Elle concerne donc aussi les trajets du quotidien à Chambéry ou à Aix-les-Bains, un week-end au bord d'un lac, comme une montée en Tarentaise ou en Maurienne.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Pour une famille, la question est simple avant de partir: la voiture est-elle en règle, ou faut-il encore acheter, monter ou mettre quelque chose dans le coffre ? Il existe deux façons d'être en règle. Il suffit d'en remplir une.
+
+## Deux façons d'être en règle
+
+La première consiste à détenir dans la voiture au moins deux chaînes à neige métalliques ou deux chaussettes à neige textiles, pour équiper au moins deux roues motrices. Elles doivent rester à bord, prêtes à servir, pendant les trajets concernés. Pas besoin de rouler avec quand la route est dégagée: c'est leur présence dans le véhicule qui compte pour cette obligation.
+
+La seconde consiste à rouler avec quatre pneus hiver. Pour une voiture, ils doivent être montés sur au moins deux roues de chaque essieu. [Service-Public](https://www.service-public.gouv.fr/particuliers/actualites/A14389) précise que cette obligation vise les véhicules à quatre roues et plus, voitures, utilitaires et camping-cars compris. Les véhicules équipés de pneus à clous en sont dispensés.
+
+## Le marquage à chercher sur le flanc du pneu
+
+Tous les pneus présentés comme adaptés à la neige ne suffisent pas. Seuls les pneus marqués 3PMSF sont admis à la place des chaînes ou des chaussettes. On reconnaît ce marquage au symbole d'une montagne à trois pics contenant un flocon de neige, gravé sur le flanc du pneu.
+
+Un marquage M+S seul ne suffit donc plus. De même, des pneus 4 saisons, parfois vendus sous les mentions All Season ou All Weather, ne comptent comme pneus hiver que s'ils portent aussi le symbole 3PMSF. C'est le point que souligne la [Sécurité routière](https://www.securite-routiere.gouv.fr/chacun-son-mode-de-deplacement/dangers-de-la-route-en-voiture/equipement-de-la-voiture/nouveaux): sans ce symbole, il faut en plus détenir des chaînes ou des chaussettes à bord.
+
+Avant un départ, prenez donc deux minutes pour regarder le flanc des quatre pneus, et pas seulement la facture du garage ou le nom commercial du modèle. Si le symbole alpin n'y est pas, la solution la plus simple reste de garder une paire de chaînes ou de chaussettes adaptée dans le coffre.
+
+## Chaînes ou chaussettes: choisir selon l'usage
+
+Les chaînes métalliques offrent la meilleure adhérence sur neige épaisse ou verglas et conviennent à un usage fréquent. Elles sont en revanche plus difficiles à poser, surtout de nuit, au bord d'une route enneigée, avec des enfants qui attendent dans la voiture.
+
+Les chaussettes textiles sont plus simples à installer et souvent moins chères. Elles conviennent mieux à un usage occasionnel. Elles sont toutefois moins efficaces en fort enneigement et s'usent plus vite.
+
+Dans les deux cas, vérifiez la taille avant d'acheter. Le dispositif doit correspondre aux dimensions des roues et laisser assez d'espace entre la roue et la carrosserie. Essayez aussi la pose une première fois au sec, à la maison ou sur un parking, plutôt que de découvrir le mode d'emploi dans le froid. Une paire de gants et une lampe dans le coffre rendent ce moment bien plus simple.
+
+## Le panneau B26 peut imposer davantage
+
+Détenir un équipement ne dispense pas de l'utiliser quand les conditions l'exigent. Le panneau B26 continue d'imposer le port de chaînes sur les routes enneigées, même en dehors de la période du 1er novembre au 31 mars.
+
+En règle générale, un véhicule équipé selon la réglementation hivernale est considéré comme conforme à cette obligation. Mais si un panonceau précise « chaînes à neige obligatoires », ce sont bien les chaînes qu'il faut monter. Dans ce cas, quatre pneus hiver ne suffisent pas à eux seuls pour franchir le tronçon concerné.
+
+## Si vous louez la voiture
+
+Le piège le plus fréquent concerne les familles qui arrivent en train ou en avion, puis louent une voiture pour circuler en Savoie. Ne partez pas du principe que l'équipement hiver est toujours inclus.
+
+Avant de réserver, demandez si la voiture sera livrée avec quatre pneus marqués 3PMSF ou avec des chaînes ou des chaussettes à bord, et si cet équipement fait partie du prix ou d'une option à ajouter. Au retrait, contrôlez l'équipement réel avant de quitter l'agence: symbole sur les pneus, ou paire de chaînes ou de chaussettes présente dans le coffre et adaptée à la taille des roues. C'est beaucoup plus simple à régler au comptoir que sur une route de montagne.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,4 +165,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
