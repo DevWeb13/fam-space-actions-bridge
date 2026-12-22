@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,107 +16,128 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Exposition « Planète Préhistorique : Dinosaures » aux Bassins des Lumières, à Bordeaux (Gironde, Nouvelle-Aquitaine), dans l'ancienne base sous-marine du quartier Bacalan / Bassins à flot.
-
-Titre de travail : « Dinosaures aux Bassins des Lumières à Bordeaux : la sortie immersive à faire en famille cet hiver ».
-
-Angle principal : une sortie d'hiver en intérieur, spectaculaire et courte, qui vaut le déplacement avant la fin de l'exposition, à condition de bien choisir son jour, son créneau et de préparer les plus jeunes à l'obscurité, au son et au froid du lieu.
-
-Ce qu'est réellement le sujet : une expérience immersive de projections à 360 degrés, issue de la série documentaire Planète Préhistorique d'Apple TV, avec narration de Gérard Lanvin et musique notamment de Hans Zimmer. Le site officiel annonce l'exposition jusqu'au 3 février (2027), ouverte 7 jours sur 7, durée de visite environ 1 h à 1 h 30, dernière entrée 1 h avant la fermeture, gratuite pour les moins de 6 ans. Attention : les programmes alternent selon les jours avec « Matisse, la symphonie des couleurs » ; le calendrier officiel par date fait foi et doit être revérifié avant rédaction. Ne pas confondre avec un musée de dinosaures classique : il n'y a ni squelettes ni parcours d'objets, c'est un spectacle projeté dans les bassins, en déambulation libre.
-
-Doublons écartés : Lascaux IV déjà traité par Fam Space (billet et budget 2026) ; Aquarium de La Rochelle envisagé mais sans offre de billets partenaire vérifiée chez Tiqets ou GetYourGuide après recherche ; Bordeaux CityPass déjà publié le 25 novembre 2026 et page destination Bordeaux existante, qui mentionnent les Bassins des Lumières sans traiter cette exposition précise. L'article ne doit donc pas refaire le comparatif CityPass, seulement le mentionner en passant si utile.
-
-## Besoin du lecteur
-
-Le lecteur doit pouvoir décider si cette sortie convient à ses enfants, puis l'organiser sans mauvaise surprise :
-
-- comprendre ce qu'on voit vraiment (projections grandeur nature, ptérosaures, mosasaures, tyrannosaure, narration en français) et ce que ce n'est pas ;
-- savoir jusqu'à quand l'exposition est visible et comment vérifier que le programme Dinosaures, et non Matisse, est bien proposé le jour choisi ;
-- évaluer l'âge adapté : tous publics selon le site officiel, gratuit avant 6 ans, mais expérience non recommandée avant 2 ans et risques signalés pour les personnes épileptiques ou photosensibles (page accès officielle) ; obscurité, son puissant et scènes de chasse à préparer avec les tout-petits ;
-- connaître la durée réelle, le rythme libre de la visite, l'accessibilité aux personnes à mobilité réduite et la question des poussettes, à revérifier sur source officielle ;
-- préparer le budget famille avec la grille officielle complète (plein tarif, jeune 6-25 ans, famille, gratuités et leurs conditions de réservation), sans se limiter à ce seul calcul ;
-- organiser l'accès : adresse impasse Brown de Colstoun, tram C puis bus 9 depuis Quinconces ou la gare Saint-Jean, bus 5 depuis Tourny, parkings sur place et municipal gratuit selon places, froid intérieur en hiver à prévoir dans l'habillement ;
-- savoir s'il faut réserver en ligne à l'avance, surtout les week-ends et vacances, et ce que permet l'échange de billet annoncé par le site officiel.
-
-## Valeur éditoriale
-
-- Une actualité datée et utile maintenant : exposition en cours jusqu'au 3 février 2027 selon le site officiel, donc encore plus de 30 jours d'utilité au moment de la rédaction, pendant les vacances de Noël puis de février selon les zones.
-- Le lieu lui-même fait partie de l'expérience : une ancienne base sous-marine de la Seconde Guerre mondiale, dont l'échelle et l'eau des bassins changent le spectacle par rapport à une salle immersive classique ; à expliquer simplement aux enfants sans en faire un cours d'histoire.
-- La distinction qui évite les déceptions : spectacle projeté en déambulation libre, pas de dinosaures « en vrai », pas de parcours muséal ; durée courte adaptée aux enfants, mais ambiance sombre et sonore à anticiper.
-- Le piège pratique principal : l'alternance des programmes selon les jours. Fam Space apporte une vraie valeur en expliquant comment vérifier le programme du jour choisi avant de réserver.
-- Le budget famille complet et honnête, gratuités des moins de 6 ans comprises, plutôt qu'un prix d'appel « dès 7 euros » repris sans contexte.
-- Une sortie combinable avec le quartier des Bassins à flot et la Cité du Vin toute proche, sans refaire l'article CityPass déjà publié.
-
-## Affiliation
-
-- Billets, offre principale vérifiée : Tiqets vend bien le billet d'entrée « Bassins des Lumières : Prehistoric Planet - Discovering Dinosaurs Exhibition » (produit Tiqets p1137322, vu en réservation à 16 euros le billet adulte, cohérent avec le plein tarif officiel). L'URL de fiche produit propre n'a pas été retrouvée dans les résultats de recherche : seule une URL de checkout portant le paramètre d'un autre partenaire est apparue, à ne pas reprendre telle quelle. Avant rédaction, retrouver la fiche produit Tiqets correspondante et n'utiliser que cette URL exacte, après vérification du programme, de la date et des conditions.
-- Billets, offre combinée vérifiée en secours : Tiqets, « Expérience VR Bordeaux Mondes Disparus + Bassins des Lumières : Planète préhistorique », en stock au moment du contrôle, billet d'entrée Bassins des Lumières inclus, non reprogrammable selon la fiche. URL exacte : https://zoo.tiqets.com/fr/experience-vr-bordeaux-mondes-disparus-bassins-des-lumieres-planete-prehistorique-b299588/ . À n'utiliser que si elle sert vraiment le lecteur : l'expérience VR a ses propres contraintes (équipement incompatible avec porte-bébé et poussette selon la fiche), donc ce n'est pas l'offre principale pour une famille avec de jeunes enfants.
-- Hébergement secondaire vérifié : Expedia, Appart Hôtel Mer & Golf City Bordeaux - Bassins à Flot, 21 rue de Gironde, 33300 Bordeaux, dans le quartier des Bassins à flot, avec chambre familiale quadruple proposée, parking sur place annoncé à 10 euros par jour et petit-déjeuner en supplément selon la fiche Expedia consultée. URL exacte : https://www.expedia.com/Bordeaux-Hotels-Appart-Hotel-Mer-Golf-City-Bordeaux-Bassins-A-Flot.h13276684.Hotel-Information . Tarifs, disponibilités et conditions d'annulation non affirmés comme vérifiés : formulation conditionnelle invitant à vérifier aux dates du séjour, et revérification de la capacité et des couchages avant rédaction.
-- Aucune offre GetYourGuide de billet d'entrée pour cette exposition n'a été retrouvée après recherche ; ne pas en inventer.
-
-## Sources de départ
-
-- Site officiel des Bassins des Lumières, page de l'exposition (dates, contenu, durée, tarifs d'appel, gratuité moins de 6 ans, échange de billet, froid en hiver) : https://www.bassins-lumieres.com/fr/programmation/planete-prehistorique-dinosaures
-- Site officiel des Bassins des Lumières, page accès (transports, parkings, animaux interdits sauf chiens guides, non recommandé avant 2 ans, risques épilepsie et photosensibilité) : https://www.bassins-lumieres.com/fr/visiter/informations-pratiques/acces
-- À retrouver sur le site officiel avant rédaction : la page tarifs complète (plein tarif, senior, réduit, jeune 6-25 ans, famille 2 adultes et 2 jeunes, conditions des gratuités et de leur réservation) et le calendrier des programmes par date, pour confirmer l'alternance Dinosaures / Matisse et la date de fin exacte.
-- Article Fam Space existant à ne pas dupliquer, pour le renvoi interne éventuel sur le CityPass : https://www.fam-space.fr/articles/bons-plans/bordeaux-citypass-en-famille-quel-pass-choisir-pour-economiser/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Dinosaures aux Bassins des Lumières à Bordeaux: la sortie immersive à faire en famille cet hiver"
+subtitle: "Projections géantes dans l'ancienne base sous-marine, jusqu'au 3 février 2027"
+summary: "À Bordeaux, les dinosaures s'affichent en projections géantes aux Bassins des Lumières jusqu'au 3 février 2027. Âges, tarifs famille et accès."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "dinosaures Bassins des Lumières Bordeaux"
+  - "Planète Préhistorique Bordeaux famille"
+  - "exposition immersive Bordeaux enfants"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Bordeaux"
+  department: "Gironde"
+  region: "Nouvelle-Aquitaine"
+eventEndsAt: "2027-02-03"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Bassins des Lumières, exposition Planète Préhistorique: Dinosaures"
+    url: "https://www.bassins-lumieres.com/fr/programmation/planete-prehistorique-dinosaures"
+  - title: "Bassins des Lumières, accès et informations pratiques"
+    url: "https://www.bassins-lumieres.com/fr/visiter/informations-pratiques/acces"
+  - title: "Bassins des Lumières, tarifs d'entrée"
+    url: "https://www.bassins-lumieres.com/fr/faq/2-horaires-et-tarifs/quels-sont-les-tarifs"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Bordeaux, dans le quartier des Bassins à flot, une ancienne base sous-marine de la Seconde Guerre mondiale accueille des dinosaures grandeur nature. Pas de squelettes ni de vitrines: aux Bassins des Lumières, tout est projeté sur les murs, les sols et l'eau des bassins. L'exposition [« Planète Préhistorique: Dinosaures »](https://www.bassins-lumieres.com/fr/programmation/planete-prehistorique-dinosaures) est annoncée jusqu'au 3 février 2027. C'est une sortie d'intérieur courte et spectaculaire, bien adaptée à un après-midi d'hiver en famille, à condition de vérifier le programme du jour choisi.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Ce que l'on voit vraiment
+
+L'expérience est tirée de la série documentaire Planète Préhistorique d'Apple TV. Gérard Lanvin assure la narration en français, avec sous-titres en anglais, et la musique est notamment signée Hans Zimmer. On croise des ptérosaures, des mosasaures, créatures marines géantes, et le célèbre tyrannosaure, projetés à 360 degrés dans les paysages de la Terre d'il y a 66 millions d'années.
+
+La visite se fait en déambulation libre. On avance à son rythme, on s'arrête où l'on veut, on regarde les images se refléter dans l'eau des bassins. La durée annoncée est d'environ 1 h à 1 h 30, un format qui convient bien aux enfants. Le lieu lui-même compte autant que les images: l'échelle de la base sous-marine donne au spectacle une ampleur qu'une salle classique n'offre pas. Expliquer simplement aux enfants que des sous-marins dormaient autrefois dans ces bassins rend la visite encore plus marquante.
+
+## Le piège à éviter: l'alternance des programmes
+
+Les Bassins des Lumières proposent aussi « Matisse, la symphonie des couleurs », et les deux programmes se succèdent selon les jours et les créneaux. Tous les jours ne sont donc pas des jours « Dinosaures ». Avant de réserver, vérifiez sur la [page officielle de l'exposition](https://www.bassins-lumieres.com/fr/programmation/planete-prehistorique-dinosaures) que le programme Dinosaures est bien proposé à la date et à l'heure que vous visez. C'est le point qui évite la déception d'arriver devant Matisse avec un enfant venu pour les tyrannosaures.
+
+Le centre est ouvert 7 jours sur 7. La billetterie ferme et la dernière entrée a lieu 1 h avant la fermeture du site. Les horaires varient selon les périodes, donc contrôlez aussi l'heure de fermeture du jour choisi.
+
+## À partir de quel âge ?
+
+L'exposition est annoncée tous publics et gratuite pour les enfants de moins de 6 ans. Deux réserves importantes figurent sur la [page accès officielle](https://www.bassins-lumieres.com/fr/visiter/informations-pratiques/acces): l'expérience n'est pas recommandée pour les enfants de moins de 2 ans, et elle peut présenter des risques pour les personnes épileptiques ou photosensibles.
+
+Pour les tout-petits, préparez aussi l'ambiance: obscurité, son puissant et scènes de chasse entre animaux préhistoriques. Un enfant de 3 ou 4 ans fasciné par les dinosaures peut adorer, mais mieux vaut le prévenir que les images sont très grandes et que le lieu est sombre. Les poussettes sont autorisées, mais le site conseille de se munir d'un porte-bébé. Le lieu est entièrement accessible aux personnes à mobilité réduite.
+
+Dernier détail qui compte en hiver: les Bassins sont frais. Prévoyez de quoi couvrir tout le monde, enfants compris, même si la visite se fait en intérieur.
+
+## Le budget famille
+
+La [grille tarifaire officielle](https://www.bassins-lumieres.com/fr/faq/2-horaires-et-tarifs/quels-sont-les-tarifs) donne le plein tarif à 16 euros. Le tarif jeune, de 6 à 25 ans inclus, est de 9 euros. Le tarif senior, à partir de 65 ans, est de 15 euros, et le tarif réduit de 12,50 euros, notamment pour les étudiants, les enseignants, les demandeurs d'emploi et les détenteurs d'une carte famille nombreuse, sur justificatif.
+
+Pour une famille, le tarif le plus intéressant est le billet famille à 43 euros, pour 2 adultes et 2 jeunes de 6 à 25 ans. Achetés séparément, ces quatre entrées coûteraient 50 euros. Avec un troisième enfant de 6 ans ou plus, ajoutez un billet jeune à 9 euros, soit 52 euros au total. Si vos enfants ont moins de 6 ans, leur entrée est gratuite, mais la réservation reste obligatoire et un justificatif peut être demandé. Deux adultes avec un enfant de 4 ans paient donc 32 euros.
+
+La réservation en ligne est fortement recommandée, surtout les week-ends et pendant les vacances. Si vos plans changent, le billet est échangeable jusqu'à 24 h avant la venue, moyennant 2 euros par billet. Les porteurs du CityPass Bordeaux peuvent entrer sans réservation préalable.
+
+## Y aller
+
+L'adresse est impasse Brown de Colstoun, 33300 Bordeaux. Depuis les Quinconces ou la gare Saint-Jean, prenez le tram C jusqu'à Ravezies, puis le bus 9 jusqu'à l'arrêt base sous-marine. Depuis Tourny, le bus 5 rejoint l'arrêt Bassins à Flot. En voiture, un parking sécurisé sur place peut se réserver, et un parking municipal gratuit existe devant la base sous-marine, dans la limite des places disponibles. Le site signale un parking non stabilisé avec des zones dégradées, à garder en tête avec une poussette ou des chaussures fragiles. Les animaux sont interdits, à l'exception des chiens guides.
+
+Le quartier des Bassins à flot se prête bien à une sortie plus longue, avec la Cité du Vin toute proche. Mais même seule, la visite des dinosaures suffit à remplir un bel après-midi d'hiver, à condition de partir avec des vêtements chauds et un créneau Dinosaures confirmé.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -141,8 +162,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
