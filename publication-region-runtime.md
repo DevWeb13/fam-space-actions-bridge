@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,80 +16,135 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Île de Groix en famille depuis Lorient, dans le Morbihan, en Bretagne. Titre de travail : « Île de Groix en famille depuis Lorient : traversée, vélo et plages sans se presser ». L'angle est de préparer une vraie escapade insulaire, à la journée ou avec une nuit sur place, sans transformer l'article en simple horaire de bateau. Groix est une île habitée de 8 km de long sur 3 km de large, rejointe depuis la gare maritime de Lorient jusqu'à Port-Tudy. On la découvre surtout à pied ou à vélo, entre ports, plages, phares et sentier côtier.
-
-## Besoin du lecteur
-Le lecteur doit savoir si Groix convient à l'âge de ses enfants et au temps dont il dispose. Il doit comprendre comment choisir sa traversée, quoi réserver à l'avance, et ce qui change entre une journée et un week-end. Il doit aussi savoir comment se déplacer une fois à Port-Tudy : vélo de location, bus, marche, et limites avec une poussette ou de jeunes enfants. Enfin, il doit pouvoir choisir ses étapes selon la météo et l'énergie des enfants : plage abritée, grande plage, pointe rocheuse ou balade courte, sans vouloir tout faire en une journée.
-
-## Valeur éditoriale
-L'article peut distinguer les plages au lieu de les lister : les Grands Sables et leur forme convexe, les Sables Rouges liés aux grenats, Locmaria plus abritée, et Port Mélite. Il peut opposer les deux pointes : Pen Men, sauvage à l'ouest, et la Pointe des Chats, plus minérale à l'est. Il doit expliquer le rôle de Port-Tudy et du bourg pour manger, louer un vélo et se ravitailler, car le reste de l'île offre peu de services. Il doit traiter les points qui décident de la journée : durée de traversée annoncée par l'exploitant, rotations selon le jour, billet obligatoire même pour les moins de 4 ans si le tarif gratuit est confirmé, embarquement du vélo, bus à l'arrivée, vent, absence d'ombre et d'eau sur le sentier côtier. Tous les horaires, tarifs, surveillances de plage et ouvertures saisonnières sont à revérifier à la rédaction sur les sources officielles ci-dessous, avec leurs dates de validité. Ne pas reprendre un prix ou un horaire d'un site tiers.
-
-## Affiliation
-- GetYourGuide, billet de ferry Lorient vers l'île de Groix, offre principale du sujet, options aller simple ou aller-retour à revérifier sur la fiche avant rédaction : https://www.getyourguide.com/en-gb/lorient-l152715/lorient-ferry-ticket-fromto-ile-de-groix-t636940/
-- Expedia.fr, Hôtel Ty Mad à Port-Tudy, pour les familles qui restent une nuit : hôtel 3 étoiles près de l'embarcadère, enfants admis, appartement Lodge 003 de 52 m² annoncé pour 4 personnes, piscine extérieure en saison, lit bébé et lit d'appoint en supplément selon la fiche consultée le 23 décembre 2026. Prix, disponibilités et conditions d'annulation à revérifier à la réservation, sans les affirmer comme acquis : https://www.expedia.fr/Groix-Hotel-Hotel-Ty-Mad.h48697852.Description-Hotel
-
-## Sources de départ
-- BreizhGo Océane, exploitant de la ligne Lorient vers l'île de Groix, traversée, rotations et principes tarifaires : https://oceane.breizhgo.bzh/line/destination-ile-de-groix-au-depart-de-lorient/
-- BreizhGo Océane, fiche horaires Lorient-Groix 2026, à utiliser pour les horaires datés et leurs exceptions : https://oceane.breizhgo.bzh/wp-content/uploads/2026/01/Horaires-Lorient-Groix-2026.pdf
-- Lorient Bretagne Sud Tourisme, office de tourisme, présentation de Groix, taille de l'île, vélo, Grands Sables, Sables Rouges, Pointe des Chats et Pen Men : https://www.lorientbretagnesudtourisme.fr/fr/experiences/visiter-lorient-bretagne-sud-en-5-jours/
-- Lorient Bretagne Sud Tourisme, plan de l'île de Groix, services, loueurs, transports et sites à visiter : https://reservation.lorientbretagnesudtourisme.fr/medias/documents/documentation/documentation-26PLGROIX-FR.pdf
-- Hôtel Ty Mad, site de l'établissement, emplacement à Port-Tudy, chambres et lodges dont la suite familiale : https://www.tymad.com/en/accommodation-in-groix-stay-at-ty-mad-between-port-tudy-island-light-and-gentle-brittany/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Île de Groix en famille depuis Lorient: traversée, vélo et plages sans se presser"
+subtitle: "Une île de 8 km sur 3 km dans le Morbihan, à découvrir à pied ou à vélo entre Port-Tudy, le bourg et les pointes"
+summary: "Depuis Lorient, Groix se rejoint en 45 minutes de bateau. Voici comment choisir la traversée, se déplacer sur l'île et doser plages et balades avec des enfants."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "île de Groix en famille"
+  - "Lorient Groix bateau"
+  - "plages île de Groix"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Groix"
+  department: "Morbihan"
+  region: "Bretagne"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "BreizhGo Océane, traversée Lorient vers l'île de Groix"
+    url: "https://oceane.breizhgo.bzh/line/destination-ile-de-groix-au-depart-de-lorient/"
+  - title: "BreizhGo Océane, tarifs et conditions"
+    url: "https://oceane.breizhgo.bzh/wp-content/uploads/2025/01/Annexe-9.3.pdf"
+  - title: "Lorient Bretagne Sud Tourisme, visiter Lorient Bretagne Sud en 5 jours"
+    url: "https://www.lorientbretagnesudtourisme.fr/fr/experiences/visiter-lorient-bretagne-sud-en-5-jours/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Groix est une île habitée du Morbihan, au large de Lorient, en Bretagne. Elle mesure 8 km de long sur 3 km de large. On y arrive par bateau à Port-Tudy, le port principal, puis on la découvre surtout à pied ou à vélo. Pour une famille, l'intérêt est simple: en une journée, on peut enchaîner un port coloré, une grande plage et une pointe rocheuse, à condition de ne pas vouloir tout faire.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## La traversée depuis Lorient
+
+Le départ se fait à la gare maritime de Lorient. [BreizhGo Océane, l'exploitant de la ligne](https://oceane.breizhgo.bzh/line/destination-ile-de-groix-au-depart-de-lorient/), annonce 45 minutes de traversée jusqu'à Port-Tudy et 5 rotations par jour toute l'année, avec des horaires renforcés en saison. Les prix varient selon la période et la fréquentation. En haute saison, l'exploitant conseille de réserver à l'avance pour choisir ses créneaux.
+
+Un point compte avec de jeunes enfants: la traversée est gratuite pour les moins de 4 ans, mais l'enfant doit quand même avoir un billet, pour le comptage des passagers à l'embarquement, comme le précisent les [conditions tarifaires de BreizhGo Océane](https://oceane.breizhgo.bzh/wp-content/uploads/2025/01/Annexe-9.3.pdf). Pensez donc à l'ajouter à la réservation, même s'il ne paie pas.
+
+Choisir son bateau, c'est choisir sa journée. Un départ tôt laisse le temps de traverser l'île et de profiter d'une plage sans courir. Un retour en fin de journée évite de regarder l'heure dès le goûter. Avec un bébé ou un enfant qui se fatigue vite, une journée plus courte, centrée sur Port-Tudy, le bourg et une seule plage, sera souvent plus réussie qu'un tour complet.
+
+## Se déplacer une fois à Port-Tudy
+
+Port-Tudy et le bourg concentrent l'essentiel des services: commerces, restaurants, loueurs de vélos et ravitaillement. Le reste de l'île en compte très peu. Faites vos courses et remplissez les gourdes avant de partir vers les pointes, surtout sur le sentier côtier, où il ne faut compter ni sur l'ombre ni sur un point d'eau.
+
+[L'office de tourisme de Lorient Bretagne Sud](https://www.lorientbretagnesudtourisme.fr/fr/experiences/visiter-lorient-bretagne-sud-en-5-jours/) présente le vélo comme le meilleur moyen de découvrir l'île en une journée. L'île compte plus de 40 km d'itinéraires cyclables. La montée de Port-Tudy vers le bourg donne vite le ton: certains passages demandent un effort, et un vélo électrique peut changer la journée avec des enfants derrière ou sur leur propre vélo. Réservez les vélos, sièges enfant et remorques à l'avance en saison, et vérifiez ce que le loueur propose pour les plus petits.
+
+À pied, le tour de l'île par le sentier côtier est une belle randonnée, mais longue pour de jeunes enfants. Mieux vaut choisir un tronçon, par exemple autour d'une pointe, puis revenir. Avec une poussette, restez sur les rues du bourg et les chemins faciles: le sentier côtier, étroit et parfois escarpé, n'est pas fait pour elle. Un porte-bébé sera plus adapté pour les pointes.
+
+Des bus desservent aussi l'île au départ de Port-Tudy. Ils peuvent dépanner pour rejoindre une plage ou rentrer au port avec des enfants fatigués. Vérifiez les horaires du jour avant de compter dessus pour le retour, car ils conditionnent l'heure du bateau.
+
+## Choisir sa plage selon les enfants
+
+Groix compte une quinzaine de plages et criques. Elles ne se valent pas toutes pour une famille.
+
+Les Grands Sables, au nord-est, sont la plage emblématique: une grande plage convexe, c'est-à-dire bombée vers la mer au lieu de former une baie. C'est l'une des rares plages de ce type en Europe. On y a de la place pour jouer, mais le vent peut y être bien présent. Prévoyez un coupe-vent même en été.
+
+Les Sables Rouges doivent leur couleur aux grenats, les minéraux qui donnent à Groix son surnom d'île aux grenats. Les enfants aiment y chercher les grains rouges dans le sable. C'est une halte courte et marquante, facile à caser dans une journée.
+
+Locmaria, sur la côte sud, est plus abritée et convient bien à une baignade tranquille avec de jeunes enfants. Port Mélite offre une autre option de plage à taille humaine. Dans tous les cas, vérifiez sur place la surveillance de baignade en saison et les conditions du jour avant de laisser les enfants entrer dans l'eau: sur une île, la météo change vite.
+
+## Les deux pointes, sans tout cumuler
+
+À l'ouest, Pen Men est le bout sauvage de l'île: falaises, lande, phare et réserve naturelle. C'est le paysage le plus impressionnant, mais aussi le plus exposé au vent. À l'est, la Pointe des Chats est plus minérale, avec son phare et son plateau rocheux riche en grenats et en minéraux brillants au soleil.
+
+En une journée avec des enfants, choisissez une pointe, pas les deux. Pen Men pour le côté sauvage et les oiseaux, la Pointe des Chats pour les rochers et les grenats. Gardez l'autre pour une prochaine visite, ou pour un week-end.
+
+## Journée ou nuit sur place ?
+
+La journée suffit pour une première découverte: bateau du matin, vélo ou marche, une plage, une pointe, retour en fin de journée. C'est le bon format avec des enfants qui tiennent une journée dehors, à condition de réserver traversée et vélos en saison.
+
+Une nuit sur place change le rythme. On peut voir Pen Men en fin de journée, profiter des plages le matin quand elles sont calmes, et ne pas dépendre du dernier bateau. C'est aussi plus simple avec un bébé, car on peut couper la journée par une vraie pause. En contrepartie, les hébergements sont peu nombreux sur l'île: réservez tôt, surtout pendant les vacances scolaires.
+
+Dans les deux cas, préparez le sac comme pour une sortie en mer: eau en quantité, chapeaux, crème solaire, coupe-vents et une collation de secours. Sur Groix, le plaisir vient de ce qu'on ne presse pas. Une plage, une pointe et le temps de regarder les bateaux à Port-Tudy font déjà une belle journée.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,8 +169,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
