@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,143 +14,82 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Région: Grand Est
 - Département: facultatif, si le sujet concerne un département précis de cette région
 - Ville: facultative, si le sujet concerne une commune précise
-
-### Articles publiés récemment
-
-- 2026-12-22: Composteur gratuit à Metz: le bon modèle selon votre logement
-- 2026-12-20: Musée Unterlinden en famille: partir à la rencontre des monstres à Colmar
-- 2026-12-19: Maison des Adolescents en Meurthe-et-Moselle: un lieu gratuit où parents et jeunes de 11 à 25 ans peuvent être écoutés
-- 2026-12-16: Carnaval vénitien de Remiremont 2027 en famille: préparer sa visite
-- 2026-12-15: Saint-Dizier en famille quand il pleut: trois sorties à l'abri
-- 2026-12-13: Bar-sur-Aube en famille: un week-end entre patrimoine, rivière et piscine
-- 2026-12-12: Festival Plein sens à Charleville-Mézières: quels spectacles voir en famille en février 2027 ?
-- 2026-12-11: Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ?
-- 2026-12-10: Musée zoologique de Strasbourg en famille: à la découverte du monde animal
-- 2026-12-10: Zoo d’Amnéville en famille en hiver: préparer sa visite
-- 2026-12-08: Compostage dans la Meuse: quelles solutions en maison ou en appartement?
-- 2026-12-07: Composter en famille dans le Grand Reims, avec ou sans jardin
-- 2026-12-05: Pressoria en famille à Aÿ-Champagne: de la vigne aux bulles
-- 2026-12-01: Maison pour les parents à Mulhouse: horaires, rendez-vous et ateliers gratuits
-- 2026-11-29: Château du Haut-Koenigsbourg en famille: explorer la vie au Moyen Âge
-- 2026-11-28: Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille
-- 2026-11-27: Médiathèques Escales dans les Vosges: emprunter des livres et des jeux en famille
-- 2026-11-25: Metz en famille sans voiture: train, bus et bagages
-- 2026-11-23: Séraphine Louis à Metz: découvrir l’exposition avec les enfants
-- 2026-11-21: Cuisiner local en Meurthe-et-Moselle: producteurs, paniers et idées de repas
-- 2026-11-18: Langres en famille: deux musées gratuits le premier dimanche du mois
-- 2026-11-16: Château de La Motte-Tilly en famille: visite, jeu de piste et parc gratuit
-- 2026-11-16: Lac du Der en famille: observer les grues en automne et en hiver
-- 2026-11-15: Voie verte Sud-Ardennes en famille: quelle balade à vélo choisir ?
-- 2026-11-14: Atelier chocolat à Colmar avec des enfants: fabriquer sa tablette chez Choco-Story
-- 2026-11-13: Lieux d'accueil enfants-parents dans le Bas-Rhin: où aller avec un tout-petit?
-- 2026-11-12: Se déplacer sans voiture dans la Meuse en famille: cars Fluo, tarifs et réservation
-- 2026-11-11: Cité du Train à Mulhouse en famille: que voir selon l’âge ?
-- 2026-11-10: Bibliothèques de la Marne en famille: livres, jeux et services numériques
-- 2026-11-06: Humidité et moisissures en hiver dans le Haut-Rhin: que faire et qui contacter ?
-- 2026-11-05: Troyes en famille à petit budget: musées, gratuités et balades dans le centre
-- 2026-11-03: Ateliers de cuisine parent-enfant près de Strasbourg: où s'inscrire selon l'âge ?
-- 2026-11-03: Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille
-- 2026-11-03: Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement
-- 2026-11-03: Visite Disney à Strasbourg au 5e Lieu: dates et billets de Noël 2026
-- 2026-11-02: Confiserie des Hautes Vosges à Plainfaing: une visite gratuite en famille
-- 2026-11-02: Saint-Nicolas-de-Port 2026 en famille: horaires du défilé et de la procession
-- 2026-11-01: Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille
-- 2026-11-01: Noël 2026 à Sélestat en famille: marchés, sapins et visites gratuites
-- 2026-11-01: Saint-Nicolas et marché de Noël 2026 à Épinal: horaires jusqu'au 3 janvier en famille
-
-Ne reproduis pas les mêmes sujets.
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour cette affectation régionale, choisis un sujet concernant toute la région ou un département, une commune ou un lieu de cette région.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Pars des offres de billets partenaires dans la région (GetYourGuide, Tiqets, Klook, et en secours Wegotrip, KKday, GoCity pour les city pass) : cherche d'abord des sujets dont l'activité principale peut être réservée chez l'un d'eux, vérifie l'offre, puis construis le sujet utile aux familles autour d'elle. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Partir de l'affiliation billets
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-Retiens en priorité un sujet dont l'offre de billets partenaire est vérifiée et pertinente pour les familles. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Ne retiens un sujet sans offre de billets partenaire que si aucune offre pertinente n'existe après une recherche sérieuse dans toute la région. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+Nancy en famille le temps d'un week-end, en Meurthe-et-Moselle, dans le Grand Est. Titre de travail : « Nancy en famille : aquarium, parc animalier gratuit et musées offerts aux moins de 26 ans ». Angle principal : construire un week-end simple et peu coûteux autour de la place Stanislas, en alternant le Muséum-Aquarium, l'espace animalier gratuit de la Pépinière, les serres du jardin botanique Jean-Marie Pelt et une touche d'Art nouveau adaptée aux enfants, sans payer de billets de musée pour les enfants. Nancy est une capitale régionale de l'Art nouveau, mais l'article doit rester une sortie familiale concrète, pas une visite patrimoniale d'adultes.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+Savoir quoi faire à Nancy avec des enfants selon leur âge et la météo, dans quel ordre organiser une journée ou un week-end, ce qui est gratuit, ce que les parents paient réellement, quand le Nancy CityPass vaut le coup pour les adultes et quand il ne sert à rien, et où dormir avec une cuisine si la famille reste sur place. Le lecteur doit aussi comprendre les pièges pratiques : musées fermés le lundi, petit train touristique saisonnier, serres fermées à la pause de midi, villa Majorelle sur réservation, transports Stan gratuits le week-end.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+Le point fort, à mettre en avant dès le début : à Nancy, les musées de la Métropole sont gratuits pour les moins de 26 ans, donc une famille ne paie que les billets des parents. Le Muséum-Aquarium, à quelques minutes de la place Stanislas, réunit aquariums et galerie de zoologie, ouvre du mardi au dimanche de 9 h à 18 h, jusqu'à 20 h le jeudi, avec un tarif réduit pour tous à partir de 17 h 15 ; plein tarif adulte relevé à 7,10 €, à revérifier avant publication. L'espace animalier de la Pépinière est gratuit, ouvert toute l'année aux horaires du parc, avec un espace pédagogique ouvert les après-midi. Le parc du jardin botanique Jean-Marie Pelt, à Villers-lès-Nancy, est gratuit ; seules les serres tropicales sont payantes, 6,20 € en plein tarif et gratuites pour les moins de 26 ans selon la grille officielle relevée, avec des horaires d'hiver coupés le midi. Fam Space apporte le tri que les pages officielles ne font pas : ne pas acheter un CityPass aux enfants, comparer le pass adulte au prix des entrées réellement prévues, profiter de la gratuité des transports le week-end et du premier dimanche du mois, et doser l'Art nouveau en jeu d'observation plutôt qu'en parcours complet de 5,5 km trop long pour de jeunes enfants.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+- GetYourGuide, Nancy CityPass 24, 48 ou 72 h, produit vérifié en stock le 23 décembre 2026, affiché à partir de 25 € sur la fiche partenaire : https://www.getyourguide.com/it-it/arrondissement-di-nancy-l132963/nancy-citypass-24h-visita-di-piu-spendi-meno-t637220/ . Le pass donne accès aux musées et sites du Grand Nancy, dont le Muséum-Aquarium, le musée des Beaux-Arts, le musée de l'École de Nancy, la villa Majorelle et le jardin botanique, plus une visite guidée, une visite audioguidée, le réseau Stan, une entrée piscine et le petit train en saison. Point de vigilance à traiter honnêtement dans l'article : l'office de tourisme vend le même pass 24, 48 ou 72 h et des sources récentes annoncent 20 €, 30 € et 35 € ; revérifier le prix exact des deux côtés avant publication et ne recommander le pass que s'il reste rentable pour les adultes selon le programme. Ne jamais le présenter comme nécessaire pour les enfants, déjà gratuits dans les musées.
+- Agoda, Aparthotel Adagio Access Nancy Centre, 31 avenue du XXe Corps à Nancy, fiche partenaire vérifiée : https://www.agoda.com/aparthotel-adagio-access-nancy-centre/hotel/nancy-fr.html . Appartements jusqu'à 4 personnes avec cuisine équipée, à environ 10 minutes à pied de la place Stanislas et près du tramway, parking payant à proximité. Adapté aux familles qui transforment la sortie en week-end. Tarifs, disponibilités et conditions d'annulation à vérifier au moment de la réservation, sans prix daté affirmé dans l'article.
+- Aucune autre offre nécessaire : pas de location de voiture ni de transfert à pousser pour un centre-ville qui se visite à pied et en tramway.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
+- Destination Nancy, office de tourisme métropolitain, page CityPass et accueil place Stanislas : https://www.destination-nancy.com/tourisme/quoi-faire-a-nancy/services-de-loffice-de-tourisme/les-bonnes-raisons-de-venir-a-loffice-de-tourisme/
+- Ville de Nancy, Muséum-Aquarium, adresse, horaires et fermetures : https://www.nancy.fr/agenda/details-lieu-agenda?cHash=413f10e1b6a26f4c1d215d275fc139b9&place=37
+- Ville de Nancy, espace animalier de la Pépinière, gratuité et espace pédagogique : https://www.nancy.fr/nancy-la-ville/la-nature-dans-la-ville/lespace-animalier-de-la-pepiniere
+- Jardin botanique Jean-Marie Pelt, tarifs officiels, parc gratuit et serres : https://www.jardinbotaniquedenancy.eu/en/jardin-botanique-jean-marie-pelt/practical-information/rates
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département librement choisi dans la région"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -163,30 +102,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-region-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-region-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
