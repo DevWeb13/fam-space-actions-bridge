@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -16,7 +16,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "evenements"
@@ -40,13 +40,13 @@ sources:
     url: "https://chateaublois.tickeasy.com/fr-FR/une-question-"
 ---
 
-À la tombée de la nuit, les quatre façades de la cour du château royal de Blois deviennent un écran géant. Le spectacle « Ainsi Blois vous est conté » projette images, effets spéciaux et voix sur la pierre pendant 45 minutes. Il raconte mille ans d'histoire du château et de la France, de la citadelle médiévale à la Renaissance, en passant par Catherine de Médicis, le duc de Guise et Jeanne d'Arc. Le texte est d'Alain Decaux, porté par les voix de Robert Hossein, Pierre Arditi et Fabrice Luchini, comme le présente le [dossier de presse du château](https://www.chateaudeblois.fr/include/viewFile.php?idtf=37266&path=31%2F37266_749_2026-I-CP-Son-et-Lumiere-au-chateau-royal-de-Blois.pdf).
+À la tombée de la nuit, les quatre façades de la cour du château royal de Blois deviennent un écran géant. Le spectacle « Ainsi Blois vous est conté » projette images, effets spéciaux et voix sur la pierre pendant 45 minutes. Il raconte mille ans d'histoire du château et de la France, de la citadelle médiévale à la Renaissance, en passant par Catherine de Médicis, le duc de Guise et Jeanne d'Arc. Le texte est d'Alain Decaux, porté par les voix de Robert Hossein, Pierre Arditi et Fabrice Luchini, comme le présente le dossier de presse du château.
 
 Pour une famille, la vraie question n'est pas seulement le spectacle. C'est l'heure. Selon la période, la séance commence à 19 h 15 ou à 22 h 30. Cela change tout avec de jeunes enfants.
 
 ## La saison 2027 n'est pas continue
 
-Le château annonce la saison 2027 du 27 mars au 6 novembre, tous les soirs sauf les 21 juin et 11 septembre. Attention, il y a des interruptions entre les périodes. Voici le calendrier publié par le [château royal de Blois](https://en.chateaudeblois.fr/):
+Le château annonce la saison 2027 du 27 mars au 6 novembre, tous les soirs sauf les 21 juin et 11 septembre. Attention, il y a des interruptions entre les périodes. Voici le calendrier publié par le château royal de Blois:
 
 - Du 27 au 29 mars, puis du 3 au 30 avril: séance à 22 h.
 - Du 1er mai au 31 août: séance à 22 h 30.
@@ -77,7 +77,9 @@ Le récit n'est pas qu'une suite d'images décoratives. Il parle aussi d'intrigu
 
 Le billet du spectacle seul coûte 13 € par adulte, 11 € en tarif réduit et 8 € pour les enfants de 6 à 17 ans. Il est gratuit pour les moins de 6 ans. Une audiolangue de traduction est proposée en 10 langues.
 
-Le billet combiné visite du château et spectacle coûte 24 € par adulte, 19 € en tarif réduit et 12 € pour les 6 à 17 ans. Il vaut le coup si vous voulez aussi découvrir les appartements royaux et les collections en journée. D'après la [billetterie du château](https://chateaublois.tickeasy.com/fr-FR/une-question-), ce billet n'est pas daté: il est valable pendant la saison en cours, et la visite de jour et le spectacle peuvent se faire à deux dates différentes. C'est pratique avec des enfants. Vous pouvez visiter le château un matin, puis revenir un autre soir pour le spectacle, sans faire une journée interminable.
+Le billet combiné visite du château et spectacle coûte 24 € par adulte, 19 € en tarif réduit et 12 € pour les 6 à 17 ans. Il vaut le coup si vous voulez aussi découvrir les appartements royaux et les collections en journée. D'après la billetterie du château, ce billet n'est pas daté: il est valable pendant la saison en cours, et la visite de jour et le spectacle peuvent se faire à deux dates différentes. C'est pratique avec des enfants. Vous pouvez visiter le château un matin, puis revenir un autre soir pour le spectacle, sans faire une journée interminable.
+
+Si vous préférez acheter à l'avance et présenter vos billets sur smartphone, le [billet du son et lumière du château royal de Blois sur Tiqets](https://www.tiqets.com/en/blois-attractions-c67107/tickets-for-royal-chateau-de-blois-sound-and-light-show-p1008267/) couvre le spectacle seul, et le [billet d'entrée du château royal de Blois sur Tiqets](https://www.tiqets.com/en/blois-attractions-c67107/tickets-for-royal-chateau-de-blois-entrance-p1008168/) permet d'ajouter le spectacle en option au moment de la commande. Vérifiez les dates 2027 proposées, le prix final et les conditions d'annulation ou de report affichées avant de payer: elles ne sont pas forcément les mêmes que celles du billet combiné non daté décrit ci-dessus. Les moins de 6 ans entrent gratuitement, sans billet.
 
 Si vous ne restez qu'une soirée à Blois et que le château ne vous attire pas en journée, le billet du spectacle seul suffit. Si vous dormez sur place, le combiné étalé sur deux moments est souvent le choix le plus confortable.
 
@@ -85,11 +87,33 @@ Si vous ne restez qu'une soirée à Blois et que le château ne vous attire pas 
 
 Le château se trouve en centre-ville, place du Château. Après une séance qui se termine vers 23 h 15 en été, reprendre la route ou un train tardif avec des enfants fatigués n'est pas l'option la plus reposante. Dormir à Blois même simplifie la soirée: dîner tôt, spectacle, puis retour à pied à l'hébergement.
 
+Pour rester à distance de marche, le [Mercure Blois Centre sur Expedia.fr](https://www.expedia.fr/Blois-Hotel-Mercure-Blois-Centre.h23819.Description-Hotel), 28 quai Saint Jean, est à environ 10 minutes à pied du château. Il propose une chambre familiale pour 4 personnes, avec un lit double et deux lits une place, ainsi qu'une piscine couverte. Un lit bébé peut être demandé gratuitement. Le parking et le petit déjeuner sont en supplément: vérifiez le prix et les conditions d'annulation pour vos dates avant de réserver.
+
 Un déroulé qui fonctionne bien en famille: visite du château en fin de matinée ou en début d'après-midi, pause et goûter, dîner tôt, puis arrivée dans la cour un peu avant la séance pour choisir une place où les enfants voient bien les quatre façades. En été, gardez la soirée du lendemain libre. La magie du spectacle tient aussi au fait de ne pas avoir à se lever aux aurores le jour suivant.
 
-## Affiliation et parcours du lecteur
+Si vous prolongez le séjour dans le Loir-et-Cher, notre guide [Blois en famille](https://www.fam-space.fr/destinations/centre-val-de-loire/loir-et-cher/blois/) aide à compléter le week-end, et notre article sur les [pass châteaux du Loir-et-Cher](https://www.fam-space.fr/articles/bons-plans/pass-chateaux-du-loir-et-cher-quelles-economies-en-famille/) permet de vérifier si un billet groupé vaut le coup selon l'âge de vos enfants.
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+## Lecture éditoriale
+
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -125,29 +149,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -172,18 +186,8 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
-Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
