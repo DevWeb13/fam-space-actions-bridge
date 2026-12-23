@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit?"
-subtitle: Des rencontres gratuites pour jouer ensemble, de Chartres au Perche
-summary: Découvrez les LAEP d'Eure-et-Loir, leur fonctionnement, les âges accueillis et les adresses utiles pour une première visite avec votre enfant.
+subtitle: Gratuit et sans inscription, de Chartres au Perche, vacances scolaires comprises
+summary: "LAEP et temps d'éveil en Eure-et-Loir: les accueils ouverts pendant les vacances scolaires, les âges, les adresses et les horaires à Chartres, Dreux, Maintenon, Châteaudun et Nogent-le-Rotrou."
 slug: lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit
 status: published
 publishedAt: 2026-12-05T09:03:44+01:00
 updatedAt: null
 category: parentalite
-readingTime: 3
+readingTime: 4
 location:
   city: ""
   department: Eure-et-Loir
@@ -103,9 +106,13 @@ sources:
     url: https://dreux.com/futurs-et-jeunes-parents/
   - title: "Ville de Maintenon: lieu d'accueil enfants-parents"
     url: https://www.maintenon.fr/lieu-d-accueil-enfants-parents-laep--_l_FR_r_29.html
+  - title: "Ville de Châteaudun: LAEP La Passerelle"
+    url: https://www.ville-chateaudun.fr/contacts/lieu-daccueil-enfants-parents-laep/
+  - title: Liste des LAEP et temps d'éveil en Eure-et-Loir
+    url: https://www.maintenon.fr/maintenon_images/0-a-3-ans/liste-des-laep--amp--temps-deveil.pdf
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(12)/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/index.md
   targetSha: 471f311efc8da6540c397ec327980f8d5f392bbc
@@ -133,35 +140,70 @@ radar:
       - lieu parent enfant
 ---
 
-## Mission retenue
-Refresh de l'article LAEP en Eure-et-Loir (Chartres, Dreux, Maintenon détaillés, dix autres communes seulement citées). Signal Search Console en chute rapide mais cause non établie; la lacune ci-dessous est indépendante et vérifiée sur les sources officielles.
+<!-- article-image-credit -->
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Parc_Bords_Eure_-_Chartres_(FR28)_-_2021-03-14_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article ne permet pas de répondre à la question du moment, en vacances scolaires: quels accueils restent ouverts et lesquels ferment. Il dit « période scolaire » pour Chartres et « mêmes horaires pendant les vacances » pour Dreux sans en faire une réponse claire, et il ignore les lieux d'éveil de Dreux publiés par la ville. Les communes citées sans horaires (dont Châteaudun et Nogent-le-Rotrou, annoncées ouvertes pendant les vacances) ne servent pas le lecteur qui cherche où aller près de chez lui.
+Quand on passe ses journées avec un bébé ou un jeune enfant, les occasions de rencontrer d'autres familles ne sont pas toujours nombreuses. En Eure-et-Loir, les lieux d'accueil enfants-parents (LAEP) offrent un espace où les petits découvrent de nouveaux jeux et où les adultes échangent avec d'autres parents ou des accueillants formés.
 
-## Décision du lecteur
-Choisir le bon accueil selon sa commune, l'âge de l'enfant et la période, et savoir s'il faut appeler avant de partir pendant les vacances.
+Le point à vérifier avant de partir, c'est la période: pendant les vacances scolaires, tous les accueils ne fonctionnent pas. À Dreux, les deux LAEP et deux des trois lieux d'éveil gardent les mêmes horaires. À Chartres et à Maintenon, les accueils sont fermés hors période scolaire. Pour les autres communes, un appel avant de se déplacer évite un trajet pour rien, surtout autour des fêtes.
 
-## Faits à traiter
-- Mettre la distinction vacances scolaires en évidence dès le début: Chartres et Maintenon hors vacances scolaires; Dreux mêmes horaires pendant les vacances pour ses deux LAEP (vérifié le 23 décembre 2026 sur dreux.com). Ne pas affirmer de fermeture exceptionnelle de fêtes sans source officielle datée.
-- Ajouter les lieux d'éveil de Dreux absents de l'article, vérifiés sur dreux.com: Maison de la Petite Enfance, vendredi 8 h 45-11 h 30 toute l'année; centre social Dunant-Kennedy, mardi 8 h 45-11 h 30 et jeudi 13 h 30-17 h 30, mêmes horaires pendant les vacances; centre social des Rochelles, lundi 8 h 45-11 h 30 sauf vacances scolaires. Préciser la différence LAEP / temps d'éveil selon la CAF.
-- Détailler Châteaudun si les horaires sont confirmés sur une source officielle actuelle: LAEP La Passerelle, 0-6 ans, 17 avenue Edgard Boutaric, tél. 02 37 47 32 04 (ville-chateaudun.fr); n'ajouter jours et horaires que s'ils sont établis par la source, sinon les présenter comme à confirmer par téléphone. Même exigence pour Nogent-le-Rotrou et toute autre commune ajoutée: pas d'horaire sans source officielle.
-- Préserver tout l'existant encore vrai: gratuité, anonymat, sans inscription, adulte présent, adresses, téléphones et horaires de Chartres, Dreux et Maintenon, divergence d'heure de fin de la Maison des Enfants à Chartres.
-- Revérifier chaque horaire repris sur la source officielle de la commune ou de la CAF; la page chartres.fr a refusé la consultation automatisée le 23 décembre 2026, passer par la recherche web ou le guide petite enfance officiel de la ville si besoin, sans inventer.
+## Comment se passe une première visite?
 
-## Sources de départ
-- CAF d'Eure-et-Loir, LAEP et temps d'éveil: https://www.caf.fr/allocataires/offre-de-service/caf-d-eure-et-loir/vie-personnelle/evenements-de-vie-nous-sommes-vos-cotes/parentalite-les-lieux-et-dispositifs-connaitre/LAEP%20-et-Temps-d-%C3%A9veil
-- Ville de Dreux, futurs et jeunes parents: https://dreux.com/futurs-et-jeunes-parents/
-- Ville de Chartres, les LAEP: https://www.chartres.fr/petite-enfance/les-lieux-daccueil-enfants-parents-laep
-- Ville de Maintenon, LAEP: https://www.maintenon.fr/lieu-d-accueil-enfants-parents-laep--_l_FR_r_29.html
-- Ville de Châteaudun, LAEP La Passerelle: https://www.ville-chateaudun.fr/contacts/lieu-daccueil-enfants-parents-laep/
+Selon la [CAF d'Eure-et-Loir](https://www.caf.fr/allocataires/offre-de-service/caf-d-eure-et-loir/vie-personnelle/evenements-de-vie-nous-sommes-vos-cotes/parentalite-les-lieux-et-dispositifs-connaitre/LAEP%20-et-Temps-d-%C3%A9veil), ces accueils sont gratuits, anonymes et sans inscription. Un adulte familier reste auprès de l'enfant pendant toute la visite: ce n'est pas un mode de garde.
 
-## Affiliation
-Aucune. Ne pas ajouter d'hébergement ni d'offre commerciale à ce sujet de service public gratuit.
+Vous pouvez venir pour jouer ensemble, rencontrer d'autres familles ou discuter avec les accueillants des questions du quotidien. Votre enfant peut prendre le temps d'observer les autres avant de se joindre à eux. Les échanges restent confidentiels et la participation est libre.
 
-## Continuations internes
-- Garder le lien vers le guide général des LAEP déjà présent.
-- Ne pas redévelopper les LAEP des départements voisins déjà couverts (Cher, Vaucluse, Manche); ce refresh reste centré sur l'Eure-et-Loir.
+La CAF distingue les LAEP des temps d'éveil: le principe est le même, mais les temps d'éveil peuvent proposer des animations thématiques selon les besoins des familles. Pour mieux comprendre le fonctionnement des LAEP, consultez notre [guide des lieux d'accueil enfants-parents](https://www.fam-space.fr/articles/parentalite/laep-enfants-parents-gratuit-sans-inscription/).
+
+## À Chartres: trois accueils, hors vacances scolaires
+
+La [mairie de Chartres](https://www.chartres.fr/petite-enfance/les-lieux-daccueil-enfants-parents-laep) présente trois lieux gratuits, sans réservation, pour les enfants de deux mois et demi à quatre ans accompagnés d'un proche.
+
+- **1, 2, 3 Petits Pas**, espace Domino, place du Général-de-Sonis: mardi de 9 h à 11 h 30, en période scolaire. Tél.: 02 37 28 88 73.
+- **Graine d'Éveil**, Maison pour Tous du Pont Neuf, 9 place des Fondeurs: vendredi de 9 h à 11 h 30, sauf vacances et jours fériés. Tél.: 02 37 36 57 56.
+- **La Maison des Enfants**, espace Petite Enfance, 3 rue du Puits Drouet: mardi à partir de 14 h, en période scolaire. Tél.: 02 37 88 05 30.
+
+Pour la Maison des Enfants, l'heure de fermeture diverge selon les sources: 16 h 30 selon la mairie, 17 h selon la CAF. Confirmez l'heure de fin auprès de l'équipe avant votre visite.
+
+## À Dreux: des accueils aussi pendant les vacances
+
+Les deux LAEP présentés par la [ville de Dreux](https://dreux.com/futurs-et-jeunes-parents/) s'adressent aux enfants de 0 à 6 ans accompagnés et aux futurs parents, avec les mêmes horaires pendant les vacances scolaires.
+
+- **Maison Proximum des Bâtes**, boulevard de l'Europe: lundi de 13 h 30 à 17 h 30 et mercredi de 8 h 45 à 11 h 30. Tél.: 02 37 38 55 82.
+- **Maison Proximum Centre-Ville**, 2 place Evesham: mardi de 13 h 30 à 17 h 30 et jeudi de 8 h 45 à 11 h 30. Tél.: 06 49 33 99 60.
+
+La ville propose aussi trois lieux d'éveil, gratuits et sans inscription, où l'enfant fait ses premiers pas vers la vie en groupe, toujours avec son adulte.
+
+- **Maison de la Petite Enfance**, 11 rue des Grandes Bruyères: vendredi de 8 h 45 à 11 h 30, toute l'année. Tél.: 06 49 33 99 60.
+- **Centre social Dunant-Kennedy**, 41 rue du Lièvre-d'Or: mardi de 8 h 45 à 11 h 30 et jeudi de 13 h 30 à 17 h 30, mêmes horaires pendant les vacances scolaires. Tél.: 06 49 33 99 60.
+- **Centre social des Rochelles**, rue Pierre Miguet, dans les locaux périscolaires de l'école Condorcet: lundi de 8 h 45 à 11 h 30, sauf vacances scolaires. Tél.: 06 49 33 99 60.
+
+Vérifiez les éventuelles fermetures exceptionnelles autour des fêtes avant de vous déplacer.
+
+## À Maintenon: un accueil le vendredi, hors vacances
+
+PARENThèse ENFANTine accueille les enfants de 0 à 4 ans avec leurs proches, ainsi que les futurs parents. Rendez-vous à la crèche familiale municipale Jean-Louis Mathieu, au 2 rue Geneviève Raindre, le vendredi de 14 h à 16 h, hors vacances scolaires. L'accueil est gratuit, anonyme et sans inscription.
+
+Contactez le [service petite enfance de Maintenon](https://www.maintenon.fr/lieu-d-accueil-enfants-parents-laep--_l_FR_r_29.html) au 02 37 23 09 19.
+
+## À Châteaudun: La Passerelle, à confirmer par téléphone
+
+Le LAEP [La Passerelle](https://www.ville-chateaudun.fr/contacts/lieu-daccueil-enfants-parents-laep/) accueille les enfants de 0 à 6 ans avec leurs parents, grands-parents ou futurs parents, au 17 avenue Edgard Boutaric. L'accueil y est gratuit, anonyme et sans inscription.
+
+La page de la ville ne publie pas les jours et horaires d'ouverture. Le répertoire départemental signale une ouverture pendant une partie des vacances scolaires: appelez le 02 37 47 32 04 pour connaître le créneau exact, et la semaine concernée pendant les vacances, avant de vous déplacer.
+
+## À Nogent-le-Rotrou: La Luciole, hors vacances
+
+Selon la [liste départementale des LAEP](https://www.maintenon.fr/maintenon_images/0-a-3-ans/liste-des-laep--amp--temps-deveil.pdf), La Luciole accueille les enfants de 0 à 4 ans au 1 avenue Jean-Moulin, le lundi de 8 h 45 à 11 h 30, le mardi de 13 h 30 à 16 h 30 et le vendredi de 8 h 45 à 11 h 30, hors vacances scolaires. Confirmez ces créneaux au 02 37 29 92 12 avant votre première visite.
+
+## Trouver un accueil plus proche de chez soi
+
+Le répertoire départemental de la CAF recense aussi des LAEP à Mainvilliers, Lucé, Épernon, Auneau, Voves, Illiers-Combray, Authon-du-Perche et La Loupe. Consultez la liste départementale liée plus haut pour retrouver les coordonnées, les créneaux et le fonctionnement pendant les vacances.
+
+Les limites d'âge varient selon les structures. Si vous venez avec plusieurs enfants d'âges différents ou avez besoin d'un aménagement particulier pour accéder aux locaux, renseignez-vous auprès de l'équipe.
+
+Informations pratiques vérifiées le 23 décembre 2026.
 
 ## Article source exact à préserver et améliorer
 
@@ -268,12 +310,12 @@ Informations pratiques vérifiées le 5 décembre 2026.
 - /articles/vie-pratique/accueil-periscolaire-a-chartres-forfait-ou-carte-occasionnelle-en-2026-2027/ | Accueil périscolaire à Chartres: forfait ou carte occasionnelle en 2026-2027 ? | vie-pratique | Chartres, Eure-et-Loir, Centre-Val de Loire
 - /articles/activites/chateau-de-maintenon-avec-de-jeunes-enfants-ce-qu-il-faut-prevoir/ | Château de Maintenon avec de jeunes enfants: ce qu'il faut prévoir | activites | Maintenon, Eure-et-Loir, Centre-Val de Loire
 - /articles/cuisine/apres-une-cueillette-en-eure-et-loir-5-recettes-faciles-a-faire-avec-les-enfants/ | Après une cueillette en Eure-et-Loir: 5 recettes faciles à faire avec les enfants | cuisine | Chartres, Eure-et-Loir, Centre-Val de Loire
-- /articles/parentalite/pmi-dans-le-nord-consultations-gratuites-ateliers-et-visites-a-domicile/ | PMI dans le Nord: consultations gratuites, ateliers et visites à domicile | parentalite | Nord, Hauts-de-France
 - /articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/ | Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents | parentalite | Amiens, Somme, Hauts-de-France
 - /articles/parentalite/maison-des-adolescents-en-meurthe-et-moselle-un-lieu-gratuit-ou-parents-et-jeunes-de-11-a-25-ans-peuvent-etre-ecoutes/ | Maison des Adolescents en Meurthe-et-Moselle: un lieu gratuit où parents et jeunes de 11 à 25 ans peuvent être écoutés | parentalite | Meurthe-et-Moselle, Grand Est
 - /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | LAEP dans le Val-d'Oise: où jouer avec son enfant et rencontrer d'autres parents gratuitement | parentalite | Val-d'Oise, Île-de-France
 - /articles/parentalite/laep-en-aveyron-ou-aller-avec-son-bebe-ou-son-jeune-enfant/ | LAEP en Aveyron: où aller avec son bébé ou son jeune enfant? | parentalite | Aveyron, Occitanie
 - /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/ | Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles? | parentalite | Landes, Nouvelle-Aquitaine
 
 ### Historique Radar lié
 
