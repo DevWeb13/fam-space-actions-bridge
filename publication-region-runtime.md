@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,133 +14,90 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Région: Bourgogne-Franche-Comté
 - Département: facultatif, si le sujet concerne un département précis de cette région
 - Ville: facultative, si le sujet concerne une commune précise
-
-### Articles publiés récemment
-
-- 2026-12-22: Maison froide en Haute-Saône: le conseil gratuit à demander avant tout devis de rénovation
-- 2026-12-20: À Dijon, découvrir la gastronomie en famille à la Cité
-- 2026-12-15: Château de Savigny-lès-Beaune en famille: avions, voitures et pompiers
-- 2026-12-15: Les Rendez-Vous de l'Aventure 2027 à Lons-le-Saunier: le festival en famille
-- 2026-12-14: Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?
-- 2026-12-12: Musée des Ursulines à Mâcon en famille: enquêtes, jeux et ateliers
-- 2026-12-11: Ludothèques de la Nièvre: où emprunter des jeux en famille
-- 2026-12-09: À Montbéliard, une exposition sur le corps pour les 3-6 ans
-- 2026-12-07: Mont d’Or du Haut-Doubs au four: la recette sans vin
-- 2026-12-03: Le Hameau Dubœuf en famille: collections, cinémas et spectacle de la Gare
-- 2026-12-02: Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature
-- 2026-11-29: À pas contés 2027 à Dijon: quels spectacles choisir en famille?
-- 2026-11-28: Abbaye de Cluny avec des enfants: retrouver une église presque disparue
-- 2026-11-27: Transports scolaires Optymo dans le Territoire de Belfort: quelle carte choisir ?
-- 2026-11-25: Se déplacer en famille en Haute-Saône sans voiture au quotidien
-- 2026-11-22: Parents d’ados dans l’Yonne: contacter la Maison des adolescents
-- 2026-11-18: Les Rousses en hiver avec des enfants: ski, luge et sorties sans neige
-- 2026-11-17: Parc du Moulin à Tan à Sens: une sortie nature gratuite en famille
-- 2026-11-15: À Beaune, fabriquer sa moutarde en famille et l’utiliser en cuisine
-- 2026-11-15: Niépce, et après ? Une exposition photo à découvrir en famille à Chalon-sur-Saône
-- 2026-11-14: Les Z'Accrochés près de Nevers: quel accrobranche choisir avec des enfants?
-- 2026-11-10: Rénover ou aménager sa maison dans le Doubs: qui peut vous conseiller gratuitement ?
-- 2026-11-09: Électroménager en panne à Dijon: réparer ou acheter reconditionné
-- 2026-11-06: Week-end dans l'Auxois en famille: château de Bussy-Rabutin et Semur-en-Auxois
-- 2026-11-04: TRAIN Mobigo en famille: quels billets choisir et comment préparer le trajet
-- 2026-11-04: Visiter l'abbaye de Fontenay avec des enfants, même en hiver
-- 2026-11-02: Planétarium de Belfort en famille: étoiles, météorites et infos pratiques
-- 2026-11-01: Noël 2026 à Besançon en famille: contes, marché solidaire et artisans
-- 2026-11-01: Quatre jeux de piste gratuits en Haute-Saône: lequel choisir en famille ?
-- 2026-10-30: Festival des Petits Explorateurs 2026 à Dijon: ateliers, horaires et tarifs
-
-Ne reproduis pas les mêmes sujets.
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour cette affectation régionale, choisis un sujet concernant toute la région ou un département, une commune ou un lieu de cette région.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Pars des offres de billets partenaires dans la région (GetYourGuide, Tiqets, Klook, et en secours Wegotrip, KKday, GoCity pour les city pass) : cherche d'abord des sujets dont l'activité principale peut être réservée chez l'un d'eux, vérifie l'offre, puis construis le sujet utile aux familles autour d'elle. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Partir de l'affiliation billets
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-Retiens en priorité un sujet dont l'offre de billets partenaire est vérifiée et pertinente pour les familles. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Ne retiens un sujet sans offre de billets partenaire que si aucune offre pertinente n'existe après une recherche sérieuse dans toute la région. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+
+Noyers-sur-Serein en famille, dans l'Yonne, en Bourgogne-Franche-Comté. Titre de travail : « Noyers-sur-Serein en famille : visiter le village médiéval en escape game ». Angle : découvrir un village médiéval classé parmi les Plus Beaux Villages de France en jouant, plutôt qu'en suivant une visite classique. Noyers est un bourg fortifié dans un méandre du Serein, avec remparts, tours, portes, places à arcades et maisons à pans de bois. L'escape game extérieur « L'Héritage de Miles X » transforme ces rues en terrain d'enquête pour les familles, dès 7 ans accompagné.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+
+Comprendre ce que vaut une halte à Noyers avec des enfants, et comment organiser la journée. Le lecteur doit savoir ce que contient le jeu (durée, âge, taille d'équipe, point de départ, réservation), ce qu'il verra vraiment dans le village pendant et après le jeu, et ce qui peut compléter la visite : remparts et bords du Serein, places anciennes, site du Vieux Château, musée des Arts Naïfs et Populaires selon son ouverture réelle. Il doit aussi pouvoir situer Noyers dans un séjour en Bourgogne du Nord, avec Vézelay, Chablis, Montréal ou les grottes d'Arcy-sur-Cure à proximité, sans confondre une demi-journée de village avec une journée entière d'attraction.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+
+Le sujet joint un lieu patrimonial fort et une activité pensée pour les familles. Le jeu donne aux enfants une raison d'observer les façades, les tours et les places, au lieu de traverser le village sans le regarder. L'article peut expliquer simplement qui étaient les seigneurs Miles, pourquoi le village était fortifié, et ce qu'il reste du château détruit sur ordre d'Henri IV. Il doit aussi être honnête sur les limites : visite surtout extérieure, rues pavées, musée à ne pas promettre sans vérification de son ouverture du moment, et intérêt moindre pour les très jeunes enfants que le jeu ne vise pas. Aucun article Fam Space récent ne traite Noyers-sur-Serein.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+
+Offre principale vérifiée chez GetYourGuide : « Escape Game Outdoor à Noyers-sur-Serein : l'Héritage de Miles X », environ 1 h 30, équipes de 2 à 5 joueurs, dès 7 ans accompagné, en français ou en anglais, annoncé toute l'année, à partir de 18 € sur la fiche française consultée le 23 décembre 2026. URL exacte : https://www.getyourguide.com/noyers-l291088/outdoor-escape-game-in-noyers-sur-serein-the-legacy-of-miles-x-t1452652/
+
+Hébergement secondaire : aucune fiche partenaire familiale avec URL exacte n'a été vérifiée dans le village même pendant cette phase, malgré la recherche web de repli prévue pour Booking.com. Ne pas inventer de lien. À la rédaction, revérifier une offre pertinente et vérifiable à Noyers ou dans les environs immédiats chez les partenaires hébergement ou location de vacances, avec capacité familiale réelle, avant d'ajouter un lien séjour.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+- Organisateur du jeu, site officiel : https://escapegamebourgogne-milesx.com/
+- Office de tourisme Destination Grand Vézelay, livret de visite de Noyers : https://www.destinationgrandvezelay.com/wp-content/uploads/2020/07/livret-noyers-2020-GB.pdf
+- Commune de Noyers, page du musée des Arts Naïfs et Populaires : https://www.noyers-en-bourgogne.com/decouvrir/2429
+- Ministère de la Culture, notice du musée d'art naïf de Noyers : https://pop.culture.gouv.fr:443/notice/museo/M0187
+- Créateur du jeu, présentation de la création à Noyers : https://www.mobilaventure.fr/creation-escape-game-medieval-noyers-bourgogne.php
+
+Point à trancher à la rédaction auprès de la commune ou de l'office de tourisme avant toute affirmation : des sources secondaires annoncent le musée des Arts Naïfs et Populaires fermé pour travaux jusqu'au début avril 2027, avec des dates de début et de fin qui varient selon la source. Ne pas présenter le musée comme repli intérieur tant que la fermeture et la réouverture ne sont pas confirmées par une source officielle datée.
+
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département librement choisi dans la région"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -153,30 +110,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-region-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-region-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
