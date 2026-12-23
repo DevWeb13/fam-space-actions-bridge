@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261223-1054-le-son-et-lumiere-ainsi-blois-vous-est-conte-au-chateau-royal-de-blois",
+  "lastProcessedCommit": "035c2b6f346f75928754e683a7d78b03f06d90d2"
 }
