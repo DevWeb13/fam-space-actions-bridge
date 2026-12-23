@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - Phase 1/3
 
 ## Mission
 
@@ -8,38 +8,29 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
+# Radar - Phase 1/3
 
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
+Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
 
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
+Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
 
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
+Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
 
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
+Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
+- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
+- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
+- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
+- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
 
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
+**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
 
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
 
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
+Applique directement les règles partenaires ci-dessous.
 
 ### Partenaires disponibles
 
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`.
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
 - **Location de vacances:** `abritel.fr`, `vrbo.com`.
 - **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
 - **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
@@ -71,282 +62,1029 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-## Candidat validé de la phase précédente
-
----
-title: "Car liO dans le Tarn avec des enfants: ligne 703 Albi-Castres, tarifs et billets"
-subtitle: Horaires du samedi et du dimanche, réservation, prix selon l'âge et agences d'Albi et de Castres
-summary: Ligne 703 Albi-Castres le week-end, billet à 2 €, gratuité des moins de 4 ans, achat des billets et horaires d'agence pour voyager en car liO dans le Tarn avec des enfants.
-slug: prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles
-status: published
-publishedAt: 2026-09-02T22:01:45+02:00
-updatedAt: 2026-09-15T09:44:24+02:00
-category: vie-pratique
-readingTime: 5
-location:
-  city: Albi
-  department: Tarn
-  region: Occitanie
-topic:
-  key: vie-pratique|albi|prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles|2026
-  keywords:
-    - car liO Tarn famille
-    - transport enfants Tarn
-image:
-  src: /images/articles/2026/09/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles.webp
-  alt: Un car liO Iveco Crossway à la gare routière de Nîmes
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/vie-pratique/(2026)/(09)/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/index.md
-  targetSha: 40ec35bd85a85f0f1cd6f524ec6e4d5e11f9c9e9
-  targetUrl: /articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/
-  decision: Savoir si un aller-retour Albi-Castres en car liO 703 est réellement faisable en famille le jour choisi, surtout le samedi, le dimanche et pendant les petites vacances, et à quel prix pour chaque enfant
-  affiliationPotential: "Absence d'affiliation naturelle pour ce sujet de transport local du quotidien: ne pas ajouter d'offre partenaire"
-  gsc:
-    retrievedAt: 2026-12-23T01:22:45.054Z
-    dataThrough: 2026-12-21
-    signal: uncertain
-    basis: "Visibilité récente : 31 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
-    peakStart: 2026-12-06
-    peakEnd: 2026-12-08
-    recentStart: 2026-12-19
-    recentEnd: 2026-12-21
-    peakImpressions: 31
-    recentImpressions: 10
-    commonQueries: 0
-    positionDelta: null
-    impressionRatio: 0.182
-    focusQueries:
-      - boutique lio albi
-      - lio 703
-      - tarn bus 703 horaires 2026
-      - 703 albi castres
-      - bus lio 703 horaires
-sources:
-  - title: Fiche horaire officielle de la ligne 703 Albi-Castres, valable du 1er septembre 2026 au 31 août 2027
-    url: https://storage.googleapis.com/is-wp-90-prod/uploads-prod/2026/08/OC-0726-FHliO-81-703-web.pdf
-    accessedAt: 2026-12-23
-  - title: Titres et tarifs liO Car
-    url: https://www.lio-occitanie.fr/titres-et-tarifs/titres-et-tarifs-lio-car/
-    accessedAt: 2026-12-23
-  - title: Annuaire des services régionaux des mobilités, agences du Tarn
-    url: https://www.lio-occitanie.fr/contact-et-aide/lannuaire-des-services-regionaux-des-mobilites/
-    accessedAt: 2026-12-23
-  - title: Horaires et plans liO
-    url: https://www.lio-occitanie.fr/horaires-et-plans/
-    accessedAt: 2026-12-23
-  - title: "Achats de titres liO Car: des nouveautés dans le Tarn"
-    url: https://www.lio-occitanie.fr/actualites/achats-de-titres-lio-car-des-nouveautes-dans-le-tarn/
-    accessedAt: 2026-12-23
----
-
-<!-- article-image-credit -->
-*Photo: [Yehnu](https://commons.wikimedia.org/wiki/File:Car_liO_%C3%A0_la_gare_routi%C3%A8re_de_N%C3%AEmes.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Dans le Tarn, le car liO peut éviter de prendre la voiture pour certains trajets du quotidien ou certaines sorties en famille. Le réseau dessert notamment Albi, Castres, Gaillac, Carmaux, Graulhet, Lavaur, Cordes-sur-Ciel, Lacaune ou encore Lautrec. Entre Albi et Castres, la ligne 703 est l'axe le plus simple à utiliser en famille, à condition de bien regarder le jour choisi: le service du week-end n'a rien à voir avec celui de la semaine.
-
-## Ligne 703 Albi-Castres: fréquente en semaine, rare le week-end
-
-D'après la [fiche horaire officielle de la ligne 703](https://storage.googleapis.com/is-wp-90-prod/uploads-prod/2026/08/OC-0726-FHliO-81-703-web.pdf), valable du 1er septembre 2026 au 31 août 2027, les départs de semaine sont fréquents dans les deux sens, de 6 h 15 à 19 h 15 depuis la gare routière d'Albi comme depuis celle de Castres, pour environ 52 minutes de trajet entre les deux gares routières. Certains départs ne circulent que certains jours ou en période scolaire: vérifiez la colonne du jour exact avant de caler une correspondance ou un rendez-vous.
-
-Le samedi, le service tombe à cinq départs par sens. Depuis Albi gare routière: 8 h 45, 12 h 15, 14 h 15, 16 h 30 et 18 h 35. Depuis Castres gare routière: 7 h 45, 11 h, 13 h 15, 15 h 30 et 17 h 15. Pour une journée à Castres depuis Albi, le retour se joue donc entre 15 h 30 et 17 h 15: mieux vaut choisir son programme en fonction de ces deux cars plutôt que l'inverse.
-
-Le dimanche et les jours fériés, il ne reste que deux départs par sens: d'Albi à 10 h 15 et 16 h 15, de Castres à 9 h 15 et 15 h 15. Cela permet une sortie courte et bien calée, pas une journée improvisée. La fiche indique en plus une réservation pour les dimanches et les jours fériés au 08 05 60 81 00, le vendredi avant 16 h pour le dimanche et la veille avant 16 h pour un jour férié: passez cet appel avant de compter sur ces cars. La fiche liste aussi les jours fériés où ce service circule, dont le 25 décembre et le 1er janvier; le 1er mai n'y figure pas.
-
-Dans tous les cas, présentez-vous à l'arrêt 5 minutes avant l'horaire du car, comme le demande la fiche. Avec des enfants, ce petit quart d'heure d'avance évite de courir après le seul retour de l'après-midi.
-
-## Combien coûte un trajet avec des enfants?
-
-La tarification régionale liO Car affiche un **billet unitaire à 2 €**, valable 2 heures avec correspondance possible pendant cette durée, et la **gratuité pour les enfants de moins de 4 ans**. Un pass de 10 voyages est proposé à 15 €. Pour les trajets répétés, par exemple ceux d'un collégien ou d'un lycéen entre Albi et Castres, regardez aussi l'abonnement mensuel jeunes de moins de 26 ans à 20 € et l'abonnement mensuel tout public à 44 €.
-
-Concrètement, un aller-retour Albi-Castres pour deux adultes et un enfant de 6 ans coûte 12 € en billets unitaires, et un bébé de moins de 4 ans ne paie pas. Attention à un cas particulier: les arrêts de la ligne 703 situés sur le réseau libéA à Albi relèvent de la tarification libéA pour un trajet effectué uniquement entre ces arrêts, selon la note de la fiche horaire. Avant un trajet inhabituel, vérifiez la [page officielle des titres et tarifs liO Car](https://www.lio-occitanie.fr/titres-et-tarifs/titres-et-tarifs-lio-car/).
-
-## Où acheter le billet dans le Tarn?
-
-Depuis le 4 mai 2026, les titres liO Car dans le Tarn peuvent être achetés ou rechargés de plusieurs façons. Vous pouvez notamment:
-
-- acheter un titre à bord du car;
-- utiliser l'application liO Occitanie ou Fairtiq pour voyager sans carte sans contact;
-- acheter ou recharger certains titres sur la e-boutique liO;
-- passer par les agences commerciales d'Albi ou de Castres.
 
-Si vous possédez déjà une carte Pastel ou une carte sans contact liO, elle peut continuer à être utilisée. La Région indique également que la carte liO est gratuite lors de sa première édition, alors que la première carte Pastel coûte 10 € hors usage scolaire.
-
-Les détails sur le changement de système dans le département sont regroupés sur la [page officielle consacrée aux achats de titres dans le Tarn](https://www.lio-occitanie.fr/actualites/achats-de-titres-lio-car-des-nouveautes-dans-le-tarn/).
-
-## Le point à ne pas négliger: vérifier l'horaire du jour
-
-Depuis le 1er septembre 2026, les lignes du Tarn fonctionnent avec leurs horaires 2026-2027. La page liO des [horaires et plans](https://www.lio-occitanie.fr/horaires-et-plans/) publie les fiches de chaque ligne, par exemple 701 entre Albi et Carmaux, 702 entre Albi, Gaillac et Saint-Sulpice, 703 entre Albi et Castres ou 704 entre Gaillac, Graulhet et Castres.
-
-Ne vous contentez pas d'une ancienne capture d'écran ou d'un horaire enregistré plusieurs mois auparavant. Le réseau publie aussi les changements temporaires et perturbations dans son [espace d'information trafic](https://plan.lio-occitanie.fr/fr/infos-trafic). C'est particulièrement utile avec de jeunes enfants, car une attente imprévue ou une correspondance manquée complique vite la journée.
-
-Pour une sortie, regardez d'abord le retour, puis seulement l'activité prévue. Le site liO propose plusieurs idées de sorties accessibles en car dans le Tarn, notamment Lautrec, Sorèze, Lacaune ou Carmaux. Si vous envisagez une journée au Garric, notre guide de [Cap'Découverte en famille](https://www.fam-space.fr/articles/activites/cap-decouverte-en-famille-activites-tarifs-et-conseils-pour-organiser-la-journee/) permet aussi de vérifier ce qui vaut le déplacement une fois sur place.
-
-## Albi et Castres: les deux agences utiles en cas de besoin
-
-<!-- article-image-body:01 -->
-
-![Le bâtiment voyageurs de la gare de Castres dans le Tarn](/images/articles/2026/09/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles-body-01.webp)
-
-*Photo: [Matgrt](https://commons.wikimedia.org/wiki/File:BV_gare_de_Castres_-_2024.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-L'agence commerciale d'Albi se trouve **2 place Jean Jaurès, 81000 Albi**. En période scolaire, elle ouvre du lundi au vendredi de 7 h 30 à 12 h puis de 14 h à 18 h, avec le mercredi matin jusqu'à 12 h 30. Pendant les petites vacances scolaires, les horaires changent: du lundi au vendredi de 8 h à 12 h 30 puis de 14 h à 17 h 15, avec là aussi le mercredi matin jusqu'à 12 h 30. Le mercredi, visez donc le matin dans les deux cas.
-
-L'agence commerciale de Castres se situe au **Pôle d'Échanges Multimodal, 110 avenue Albert 1er, 81100 Castres**. L'annuaire officiel ne publie pas ses horaires: vérifiez l'[annuaire officiel des services régionaux des mobilités](https://www.lio-occitanie.fr/contact-et-aide/lannuaire-des-services-regionaux-des-mobilites/) avant de vous déplacer.
-
-Pour une question qui ne peut pas être réglée en ligne, le service régional des mobilités est joignable au [0 806 800 350](tel:0806800350), service gratuit plus prix d'un appel.
-
-## La checklist familiale avant de monter dans le car
-
-Pour éviter les mauvaises surprises, gardez quatre vérifications simples:
-
-1. ouvrez la fiche horaire correspondant exactement à votre ligne et à la période de circulation;
-2. le dimanche ou un jour férié, réservez au 08 05 60 81 00 dans les délais indiqués sur la fiche;
-3. vérifiez l'info trafic le jour même et préparez votre titre de transport, ou prévoyez son achat à bord;
-4. notez l'horaire du dernier retour raisonnable pour votre famille et arrivez 5 minutes avant.
-
-Le réseau liO rend plusieurs déplacements tarnais accessibles pour un budget modéré, mais la fréquence varie fortement d'un jour à l'autre. Pour une famille, la meilleure économie n'est donc pas seulement le billet à 2 €: c'est surtout de choisir un trajet dont le retour est suffisamment simple pour ne pas transformer la sortie en casse-tête.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/vie-pratique/(2026)/(09)/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/index.md
-
----
-title: "Prendre le car liO dans le Tarn avec des enfants: tarifs, billets et réflexes utiles"
-subtitle: Ce qu'il faut vérifier avant de partir entre Albi, Castres, Gaillac, Carmaux ou les villages desservis
-summary: Tarif à 2 €, gratuité des moins de 4 ans, achat des billets, horaires et points de vigilance pour voyager en car liO dans le Tarn avec des enfants.
-slug: prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles
-status: published
-publishedAt: 2026-09-02T22:01:45+02:00
-updatedAt: 2026-09-15T09:44:24+02:00
-category: vie-pratique
-readingTime: 4
-location:
-  city: Albi
-  department: Tarn
-  region: Occitanie
-topic:
-  key: vie-pratique|albi|prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles|2026
-  keywords:
-    - car liO Tarn famille
-    - transport enfants Tarn
-image:
-  src: "/images/articles/2026/09/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles.webp"
-  alt: "Un car liO Iveco Crossway à la gare routière de Nîmes"
----
-<!-- article-image-credit -->
-*Photo: [Yehnu](https://commons.wikimedia.org/wiki/File:Car_liO_%C3%A0_la_gare_routi%C3%A8re_de_N%C3%AEmes.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Dans le Tarn, le car liO peut éviter de prendre la voiture pour certains trajets du quotidien ou certaines sorties en famille. Le réseau dessert notamment Albi, Castres, Gaillac, Carmaux, Graulhet, Lavaur, Cordes-sur-Ciel, Lacaune ou encore Lautrec. Pour un parent, les deux questions les plus importantes sont simples: combien coûte réellement le trajet et où vérifier l'horaire qui s'applique le jour du départ?
-
-## Combien coûte un trajet avec des enfants?
-
-La tarification régionale liO Car affiche un **billet unitaire à 2 €** et la **gratuité pour les enfants de moins de 4 ans**. Un pass de 10 voyages est proposé à 15 €. La Région précise toutefois que certains tarifs peuvent varier selon la ligne ou le département: avant un trajet inhabituel, le plus sûr reste donc de vérifier la [page officielle des titres et tarifs liO Car](https://www.lio-occitanie.fr/titres-et-tarifs/titres-et-tarifs-lio-car/).
-
-Pour une famille qui voyage occasionnellement, le billet unitaire reste le choix le plus simple. Pour des trajets répétés, comparez le coût avec le pass 10 voyages ou les abonnements avant d'acheter.
-
-## Où acheter le billet dans le Tarn?
-
-Depuis le 4 mai 2026, les titres liO Car dans le Tarn peuvent être achetés ou rechargés de plusieurs façons. Vous pouvez notamment:
-
-- acheter un titre à bord du car;
-- utiliser l'application liO Occitanie ou Fairtiq pour voyager sans carte sans contact;
-- acheter ou recharger certains titres sur la e-boutique liO;
-- passer par les agences commerciales d'Albi ou de Castres.
-
-Si vous possédez déjà une carte Pastel ou une carte sans contact liO, elle peut continuer à être utilisée. La Région indique également que la carte liO est gratuite lors de sa première édition, alors que la première carte Pastel coûte 10 € hors usage scolaire.
-
-Les détails sur le changement de système dans le département sont regroupés sur la [page officielle consacrée aux achats de titres dans le Tarn](https://www.lio-occitanie.fr/actualites/achats-de-titres-lio-car-des-nouveautes-dans-le-tarn/).
-
-## Le point à ne pas négliger: vérifier l'horaire du jour
-
-Depuis le 1er septembre 2026, les lignes du Tarn fonctionnent avec leurs horaires 2026-2027. La page liO des [horaires et plans](https://www.lio-occitanie.fr/horaires-et-plans/) publie les fiches de chaque ligne, par exemple 701 entre Albi et Carmaux, 702 entre Albi, Gaillac et Saint-Sulpice, 703 entre Albi et Castres ou 704 entre Gaillac, Graulhet et Castres.
-
-Ne vous contentez pas d'une ancienne capture d'écran ou d'un horaire enregistré plusieurs mois auparavant. Le réseau publie aussi les changements temporaires et perturbations dans son [espace d'information trafic](https://plan.lio-occitanie.fr/fr/infos-trafic). C'est particulièrement utile avec de jeunes enfants, car une attente imprévue ou une correspondance manquée complique vite la journée.
-
-## Pour une sortie, choisissez d'abord le trajet retour
-
-Avec des enfants, il est souvent plus prudent de regarder le retour avant même de fixer l'heure de départ. Certaines destinations ont beaucoup moins de passages en soirée, le week-end ou pendant les vacances scolaires.
-
-Le site liO propose plusieurs idées de sorties accessibles en car dans le Tarn, notamment Lautrec, Sorèze, Lacaune ou Carmaux. Pour certaines destinations, le trajet en car est annoncé à 2 €. Si vous envisagez une journée au Garric, notre guide de [Cap'Découverte en famille](https://www.fam-space.fr/articles/activites/cap-decouverte-en-famille-activites-tarifs-et-conseils-pour-organiser-la-journee/) permet aussi de vérifier ce qui vaut le déplacement une fois sur place.
-
-Avant de partir, contrôlez donc dans cet ordre: l'arrêt exact, l'heure du retour, les éventuelles perturbations, puis seulement l'activité ou la visite prévue.
-
-## Albi et Castres: les deux agences utiles en cas de besoin
-
-<!-- article-image-body:01 -->
-
-![Le bâtiment voyageurs de la gare de Castres dans le Tarn](/images/articles/2026/09/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles-body-01.webp)
-
-*Photo: [Matgrt](https://commons.wikimedia.org/wiki/File:BV_gare_de_Castres_-_2024.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-L'agence commerciale d'Albi se trouve **2 place Jean Jaurès, 81000 Albi**. En période scolaire, les horaires annoncés sont du lundi au vendredi de 7h30 à 12h puis de 14h à 18h, avec une ouverture le mercredi de 7h30 à 12h30.
-
-L'agence commerciale de Castres se situe au **Pôle d'Échanges Multimodal, 110 avenue Albert 1er, 81100 Castres**. Les horaires pouvant changer selon la période, vérifiez l'[annuaire officiel des services régionaux des mobilités](https://www.lio-occitanie.fr/contact-et-aide/lannuaire-des-services-regionaux-des-mobilites/) avant de vous déplacer.
-
-Pour une question qui ne peut pas être réglée en ligne, le service régional des mobilités est joignable au [0 806 800 350](tel:0806800350), service gratuit plus prix d'un appel.
-
-## La checklist familiale avant de monter dans le car
-
-Pour éviter les mauvaises surprises, gardez quatre vérifications simples:
-
-1. ouvrez la fiche horaire correspondant exactement à votre ligne et à la période de circulation;
-2. vérifiez l'info trafic le jour même;
-3. préparez votre titre de transport ou prévoyez son achat à bord;
-4. notez l'horaire du dernier retour raisonnable pour votre famille.
-
-Le réseau liO rend plusieurs déplacements tarnais accessibles pour un budget modéré, mais la fréquence varie fortement d'un axe à l'autre. Pour une famille, la meilleure économie n'est donc pas seulement le billet à 2 €: c'est surtout de choisir un trajet dont le retour est suffisamment simple pour ne pas transformer la sortie en casse-tête.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/cuisine/ateliers-de-cuisine-pour-enfants-dans-le-tarn-quatre-adresses-a-comparer/ | Ateliers de cuisine pour enfants dans le Tarn: quatre adresses à comparer | cuisine | Albi, Tarn, Occitanie
+Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+
+## Mission retenue
+Le sujet et ce que c'est réellement.
+
+## Pourquoi cette mission
+Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+
+## Décision du lecteur
+Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+
+## Faits à traiter
+Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+
+## Sources de départ
+Les meilleures sources officielles ou directement responsables.
+
+## Affiliation
+Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+
+## Continuations internes
+Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+
+Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+
+## Catégories éditoriales autorisées
+
+- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
+- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
+- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
+- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
+- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
+- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
+- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
+- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
+- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+
+## Snapshot GSC préparé
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T01:22:45.054Z",
+  "dataThrough": "2026-12-21",
+  "from": "2026-11-24",
+  "refresh": [
+    {
+      "url": "/articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/",
+      "title": "À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents",
+      "category": "sorties",
+      "publishedAt": "2026-12-10T11:09:00+01:00",
+      "location": {
+        "city": "San-Nicolao",
+        "department": "Haute-Corse",
+        "region": "Corse"
+      },
+      "ageDays": 13,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 32,
+      "recentImpressions": 4,
+      "score": 84,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.077,
+      "focusQueries": [
+        "accrobranche moriani",
+        "accrobranche haute-corse",
+        "parc aventure moriani",
+        "accrobranche haute corse",
+        "accrobranche bastia"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/",
+      "title": "Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses",
+      "category": "cuisine",
+      "publishedAt": "2026-08-21T15:09:08+02:00",
+      "location": {
+        "city": "Moissac",
+        "department": "Tarn-et-Garonne",
+        "region": "Occitanie"
+      },
+      "ageDays": 124,
+      "rapidDrop": true,
+      "peakStart": "2026-12-16",
+      "peakEnd": "2026-12-18",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "moissac",
+        "chocolatier moissac",
+        "moissac aujourd'hui",
+        "moissac centre ville",
+        "moissac magasin"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/",
+      "title": "Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit?",
+      "category": "parentalite",
+      "publishedAt": "2026-12-05T09:03:44+01:00",
+      "location": {
+        "city": "",
+        "department": "Eure-et-Loir",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 18,
+      "rapidDrop": true,
+      "peakStart": "2026-12-08",
+      "peakEnd": "2026-12-10",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 32,
+      "recentImpressions": 11,
+      "score": 63,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.667,
+      "focusQueries": [
+        "laep dreux",
+        "laep chartres",
+        "maison des enfants",
+        "lieu parent enfant"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/",
+      "title": "Maison pour les parents à Mulhouse: des ateliers pour mieux vivre le quotidien familial",
+      "category": "parentalite",
+      "publishedAt": "2026-12-01T03:06:21+01:00",
+      "location": {
+        "city": "Mulhouse",
+        "department": "Haut-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 22,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 32,
+      "recentImpressions": 11,
+      "score": 63,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.2,
+      "focusQueries": [
+        "maison pour les parents mulhouse",
+        "maison des parents mulhouse",
+        "maison de la parentalité",
+        "oui les deux svp",
+        "расскажи про первый вариант"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/",
+      "title": "Prendre le car liO dans le Tarn avec des enfants: tarifs, billets et réflexes utiles",
+      "category": "vie-pratique",
+      "publishedAt": "2026-09-02T22:01:45+02:00",
+      "location": {
+        "city": "Albi",
+        "department": "Tarn",
+        "region": "Occitanie"
+      },
+      "ageDays": 112,
+      "rapidDrop": true,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 31,
+      "recentImpressions": 10,
+      "score": 63,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 31 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.182,
+      "focusQueries": [
+        "boutique lio albi",
+        "lio 703",
+        "tarn bus 703 horaires 2026",
+        "703 albi castres",
+        "bus lio 703 horaires"
+      ]
+    },
+    {
+      "url": "/articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/",
+      "title": "Visiter le Théâtre antique d’Orange en famille",
+      "category": "voyages",
+      "publishedAt": "2026-11-27T20:15:01+01:00",
+      "location": {
+        "city": "Orange",
+        "department": "Vaucluse",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 26,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 20,
+      "recentImpressions": 4,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Théâtre antique d’Orange en famille",
+        "visite romaine avec enfants",
+        "Orange en hiver"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "location": {
+        "city": "Sarlat-la-Canéda",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 44,
+      "rapidDrop": false,
+      "peakStart": "2026-12-08",
+      "peakEnd": "2026-12-14",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 315,
+      "recentImpressions": 112,
+      "score": 203,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Fête de la Truffe Sarlat 2027",
+        "Sarlat en famille janvier",
+        "truffe noire du Périgord"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/",
+      "title": "Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons",
+      "category": "cuisine",
+      "publishedAt": "2026-11-05T18:00:52+01:00",
+      "location": {
+        "city": "",
+        "department": "Vendée",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 48,
+      "rapidDrop": false,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-11",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 348,
+      "recentImpressions": 173,
+      "score": 175,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "mogettes de Vendée en famille",
+        "cuisson mogettes sèches",
+        "recettes mogettes"
+      ]
+    },
+    {
+      "url": "/articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/",
+      "title": "Médiévales de Provins 2027 en famille: dates, billets et conseils",
+      "category": "evenements",
+      "publishedAt": "2026-11-28T22:58:03+01:00",
+      "location": {
+        "city": "Provins",
+        "department": "Seine-et-Marne",
+        "region": "Île-de-France"
+      },
+      "ageDays": 25,
+      "rapidDrop": false,
+      "peakStart": "2026-12-08",
+      "peakEnd": "2026-12-14",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 621,
+      "recentImpressions": 468,
+      "score": 153,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Médiévales de Provins 2027 en famille",
+        "fête médiévale Provins 2027",
+        "sortie enfants Seine-et-Marne mai 2027"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/",
+      "title": "ÉduConnect parents: activer son compte et retrouver ses enfants",
+      "category": "parentalite",
+      "publishedAt": "2026-09-12T20:02:41+02:00",
+      "ageDays": 102,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 170,
+      "recentImpressions": 19,
+      "score": 151,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "EduConnect parents",
+        "Scolarité Services"
+      ]
+    },
+    {
+      "url": "/articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/",
+      "title": "Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille",
+      "category": "evenements",
+      "publishedAt": "2026-10-24T19:30:32.602Z",
+      "location": {
+        "city": "Thoiry",
+        "department": "Yvelines",
+        "region": "Île-de-France"
+      },
+      "ageDays": 60,
+      "rapidDrop": false,
+      "peakStart": "2026-12-08",
+      "peakEnd": "2026-12-14",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 331,
+      "recentImpressions": 217,
+      "score": 149,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Thoiry Lumières Sauvages 2026 2027",
+        "Thoiry Pachamama tarifs enfants",
+        "billet soirée ou journée Thoiry"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "publishedAt": "2026-12-02T18:01:03+01:00",
+      "location": {
+        "city": "Dunkerque",
+        "department": "Nord",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 21,
+      "rapidDrop": false,
+      "peakStart": "2026-12-08",
+      "peakEnd": "2026-12-14",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 862,
+      "recentImpressions": 741,
+      "score": 121,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "gaufres sèches de Dunkerque",
+        "recette gaufres dunkerquoises sans alcool",
+        "gaufres d'étrennes du Nord"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/",
+      "title": "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates",
+      "category": "vie-pratique",
+      "publishedAt": "2026-09-28T09:22:04+02:00",
+      "location": {
+        "city": "Toulouse",
+        "department": "Haute-Garonne",
+        "region": "Occitanie"
+      },
+      "ageDays": 86,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 291,
+      "recentImpressions": 170,
+      "score": 121,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "aide restauration scolaire Haute-Garonne",
+        "aide cantine collège Haute-Garonne",
+        "ARS Haute-Garonne 2026-2027"
+      ]
+    },
+    {
+      "url": "/articles/voyages/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/",
+      "title": "Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026",
+      "category": "voyages",
+      "publishedAt": "2026-07-30T16:51:04+02:00",
+      "location": {
+        "city": "Chasseneuil-du-Poitou",
+        "department": "Vienne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 146,
+      "rapidDrop": false,
+      "peakStart": "2026-12-07",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 275,
+      "recentImpressions": 157,
+      "score": 118,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Futuroscope en famille 2026",
+        "séjour Futuroscope 2026",
+        "hôtel près du Futuroscope",
+        "budget séjour Futuroscope",
+        "Futuroscope combien de jours"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/carte-tattoo-isere-2026-2027-comment-obtenir-60-a-120-pour-les-activites-d-un-collegien/",
+      "title": "Carte Tattoo Isère 2026-2027: comment obtenir 60 à 120 € pour les activités d'un collégien",
+      "category": "bons-plans",
+      "publishedAt": "2026-09-12T18:04:35+02:00",
+      "location": {
+        "city": "Grenoble",
+        "department": "Isère",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 102,
+      "rapidDrop": false,
+      "peakStart": "2026-12-07",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 236,
+      "recentImpressions": 119,
+      "score": 117,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "carte Tattoo Isère 2026 2027",
+        "aide activités collégien Isère"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 822,
+      "recentClicks": 70,
+      "recentPosition": 4.869,
+      "retention": 1.695
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 342,
+      "recentClicks": 24,
+      "recentPosition": 2.795,
+      "retention": 0.919
+    },
+    {
+      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
+      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
+      "category": "evenements",
+      "recentImpressions": 1172,
+      "recentClicks": 10,
+      "recentPosition": 6.924,
+      "retention": 9.376
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 741,
+      "recentClicks": 10,
+      "recentPosition": 8.108,
+      "retention": 0.86
+    },
+    {
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
+      "category": "evenements",
+      "recentImpressions": 134,
+      "recentClicks": 9,
+      "recentPosition": 5.545,
+      "retention": 1.301
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 486,
+      "recentClicks": 7,
+      "recentPosition": 7.348,
+      "retention": 0.986
+    },
+    {
+      "url": "/articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/",
+      "title": "Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël",
+      "category": "evenements",
+      "recentImpressions": 343,
+      "recentClicks": 6,
+      "recentPosition": 6.478,
+      "retention": 1.089
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 909,
+      "recentClicks": 5,
+      "recentPosition": 8.05,
+      "retention": 0.74
+    },
+    {
+      "url": "/articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/",
+      "title": "Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement",
+      "category": "evenements",
+      "recentImpressions": 523,
+      "recentClicks": 5,
+      "recentPosition": 7.214,
+      "retention": 3.51
+    },
+    {
+      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
+      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
+      "category": "maison",
+      "recentImpressions": 302,
+      "recentClicks": 5,
+      "recentPosition": 9.954,
+      "retention": 1.148
+    }
+  ],
+  "excluded": {
+    "expired": 245,
+    "cooling": 76
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Catalogue ciblé (doublons et publications récentes)
+
+### Articles comparables et publications récentes
+
+- /articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/ | À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents | sorties | San-Nicolao, Haute-Corse, Corse
+- /articles/evenements/festival-film-lama-2026-famille/ | Festival du Film de Lama 2026 en Corse: préparer une soirée cinéma en famille | evenements | Lama, Haute-Corse, Corse
+- /articles/sorties/parc-family-aventure-en-haute-loire-tarifs-parcours-et-conseils-en-famille/ | Parc Family Aventure La Séauve: tarifs 2026 et parcours dès 3 ans | sorties | La Séauve-sur-Semène, Haute-Loire, Auvergne-Rhône-Alpes
+- /articles/sorties/a-cupulatta-en-famille-duree-tarifs-et-conseils-pour-preparer-la-visite/ | A Cupulatta en famille: durée, tarifs et conseils pour préparer la visite | sorties | Vero, Corse-du-Sud, Corse
+- /articles/cuisine/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/ | Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses | cuisine | Moissac, Tarn-et-Garonne, Occitanie
+- /articles/cuisine/week-end-gourmand-a-felletin-en-famille-marche-specialites-creusoises-et-bonnes-adresses/ | Week-end gourmand à Felletin en famille: marché, spécialités creusoises et bonnes adresses | cuisine | Felletin, Creuse, Nouvelle-Aquitaine
+- /articles/cuisine/week-end-gourmand-a-nyons-en-famille-marche-olives-et-bonnes-adresses/ | Week-end gourmand à Nyons en famille: marché, olives et bonnes adresses | cuisine | Nyons, Drôme, Auvergne-Rhône-Alpes
+- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
+- /articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/ | Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit? | parentalite | Eure-et-Loir, Centre-Val de Loire
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ? | parentalite | Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-cher-ou-aller-avec-son-tout-petit/ | Lieux d’accueil enfants-parents dans le Cher: où aller avec son tout-petit ? | parentalite | Cher, Centre-Val de Loire
+- /articles/parentalite/laep-dans-la-manche-ou-aller-avec-son-enfant-de-moins-de-6-ans/ | LAEP dans la Manche: où aller avec son enfant de moins de 6 ans ? | parentalite | Manche, Normandie
+- /articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/ | Maison pour les parents à Mulhouse: des ateliers pour mieux vivre le quotidien familial | parentalite | Mulhouse, Haut-Rhin, Grand Est
+- /articles/bons-plans/mulhouse-trois-musees-gratuits-pour-une-journee-culturelle-avec-des-enfants/ | Mulhouse: trois musées gratuits pour une journée culturelle avec des enfants | bons-plans | Mulhouse, Haut-Rhin, Grand Est
+- /articles/parentalite/l-ilot-des-familles-a-tarbes-quels-ateliers-pour-les-parents-d-enfants-de-0-a-6-ans/ | L'îlot des Familles à Tarbes: quels ateliers pour les parents d'enfants de 0 à 6 ans? | parentalite | Tarbes, Hautes-Pyrénées, Occitanie
+- /articles/voyages/mulhouse-sans-voiture-avec-des-enfants-comment-organiser-2-jours/ | Mulhouse sans voiture avec des enfants: comment organiser 2 jours | voyages | Mulhouse, Haut-Rhin, Grand Est
+- /articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/ | Prendre le car liO dans le Tarn avec des enfants: tarifs, billets et réflexes utiles | vie-pratique | Albi, Tarn, Occitanie
 - /articles/vie-pratique/cars-lio-dans-l-herault-en-famille-billets-tram-et-poussettes/ | Cars liO dans l'Hérault en famille: billets, tram et poussettes | vie-pratique | Montpellier, Hérault, Occitanie
 - /articles/vie-pratique/visiter-le-gard-sans-voiture-avec-des-enfants-les-trajets-qui-fonctionnent/ | Visiter le Gard sans voiture avec des enfants: les trajets qui fonctionnent | vie-pratique | Gard, Occitanie
 - /articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/ | Transport scolaire en Ariège: gratuité liO, inscription et aide si aucun car ne dessert votre domicile | vie-pratique | Ariège, Occitanie
-- /articles/vie-pratique/sud-des-landes-sans-voiture-en-famille-quel-train-et-quel-bus-prendre/ | Sud des Landes sans voiture en famille: quel train et quel bus prendre ? | vie-pratique | Landes, Nouvelle-Aquitaine
-- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
-- /articles/vie-pratique/transport-scolaire-en-aveyron-que-faire-apres-la-date-limite-d-inscription/ | Transport scolaire en Aveyron: que faire après la date limite d'inscription ? | vie-pratique | Rodez, Aveyron, Occitanie
-- /articles/sorties/musee-des-jouets-de-montauban-en-famille-que-voir-que-faire-et-a-quel-prix/ | Musée des Jouets de Montauban en famille: que voir, que faire et à quel prix ? | sorties | Montauban, Tarn-et-Garonne, Occitanie
-- /articles/bons-plans/albi-en-famille-a-petit-budget-deux-programmes-entre-patrimoine-et-musee/ | Albi en famille à petit budget: deux programmes entre patrimoine et musée | bons-plans | Albi, Tarn, Occitanie
-- /articles/maison/acheter-son-premier-logement-dans-l-albigeois-jusqu-a-8-000-avec-ma-prime-1re-clef/ | Acheter son premier logement dans l'Albigeois: jusqu'à 8 000 € avec Ma Prime 1re Clef | maison | Albi, Tarn, Occitanie
-- /articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/ | Prendre le car liO dans le Tarn avec des enfants: tarifs, billets et réflexes utiles | vie-pratique | Albi, Tarn, Occitanie
-- /articles/bons-plans/mazamet-en-famille-passerelle-hautpoul-et-chasse-au-tresor-gratuite/ | Mazamet en famille: passerelle, Hautpoul et chasse au trésor gratuite | bons-plans | Mazamet, Tarn, Occitanie
+- /articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/ | Visiter le Théâtre antique d’Orange en famille | voyages | Orange, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/voyages/orange-avec-des-enfants-ou-dormir-pour-tout-faire-a-pied/ | Orange avec des enfants: où dormir pour tout faire à pied | voyages | Orange, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes: vacances de février et mars 2027 | evenements | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/sorties/mariana-en-famille-du-musee-aux-vestiges-de-la-cite-antique/ | Mariana en famille: du musée aux vestiges de la cité antique | sorties | Lucciana, Haute-Corse, Corse
+- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/ | Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons | cuisine | Vendée, Pays de la Loire
+- /articles/sorties/zoo-des-sables-en-famille-la-visite-d-hiver-et-de-printemps-animaux-horaires-et-budget/ | Zoo des Sables en famille: la visite d'hiver et de printemps, animaux, horaires et budget | sorties | Les Sables-d'Olonne, Vendée, Pays de la Loire
+- /articles/cuisine/petit-epeautre-du-ventoux-quatre-idees-pour-le-cuisiner-en-famille/ | Petit épeautre du Ventoux: quatre idées pour le cuisiner en famille | cuisine | Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | Ravioles du Dauphiné: trois repas simples en famille | cuisine | Auvergne-Rhône-Alpes
+- /articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/ | Médiévales de Provins 2027 en famille: dates, billets et conseils | evenements | Provins, Seine-et-Marne, Île-de-France
+- /articles/evenements/fete-moisson-provins-2026-famille/ | Fête de la Moisson 2026 à Provins: chars de blé et traditions en famille | evenements | Provins, Seine-et-Marne, Île-de-France
+- /articles/evenements/la-legende-des-chevaliers-a-provins-en-famille-tarifs-horaires-et-conseils-2026/ | La Légende des Chevaliers à Provins en famille: tarifs, horaires et conseils 2026 | evenements | Provins, Seine-et-Marne, Île-de-France
+- /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | Noël à Provins 2026: marché médiéval, animations et visites en famille | evenements | Provins, Seine-et-Marne, Île-de-France
+- /articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/ | ÉduConnect parents: activer son compte et retrouver ses enfants | parentalite
 - /articles/parentalite/laep-dans-le-tarn-ou-aller-avec-son-enfant/ | LAEP dans le Tarn: où aller avec son enfant ? | parentalite | Tarn, Occitanie
-- /articles/activites/cap-decouverte-en-famille-activites-tarifs-et-conseils-pour-organiser-la-journee/ | Cap'Découverte en famille: activités, tarifs et conseils pour organiser la journée | activites | Le Garric, Tarn, Occitanie
-- /articles/sorties/chasse-tresor-lisle-sur-tarn-famille-2026/ | Chasse au trésor à Lisle-sur-Tarn: une balade gourmande en famille | sorties | Lisle-sur-Tarn, Tarn, Occitanie
+- /articles/vie-pratique/france-services-en-charente-ou-obtenir-de-l-aide-pour-ses-demarches-administratives/ | France services en Charente: où obtenir de l'aide pour ses démarches administratives ? | vie-pratique | Charente, Nouvelle-Aquitaine
+- /articles/parentalite/a-pamandzi-decouvrir-le-laep-avec-son-jeune-enfant/ | À Pamandzi, découvrir le LAEP avec son jeune enfant | parentalite | Pamandzi, Mayotte, Mayotte
+- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
+- /articles/voyages/zoo-de-thoiry-en-famille-safari-parc-a-pied-et-conseils-de-visite/ | Zoo de Thoiry en famille: safari, parc à pied et conseils de visite | voyages | Thoiry, Yvelines, Île-de-France
+- /articles/activites/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite/ | Wow Safari Thoiry en famille: tarifs 2026, billets et durée | activites | Thoiry, Yvelines, Île-de-France
+- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
+- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
+- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
+- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
+- /articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/ | Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates | vie-pratique | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/cantine-au-college-dans-l-herault-jusqu-a-3-60-d-aide-par-repas/ | Cantine au collège dans l'Hérault: jusqu'à 3,60 € d'aide par repas | bons-plans | Montpellier, Hérault, Occitanie
+- /articles/maison/moustique-tigre-en-haute-garonne-proteger-la-maison-et-le-jardin/ | Moustique tigre en Haute-Garonne: protéger la maison et le jardin | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026 | voyages | Chasseneuil-du-Poitou, Vienne, Nouvelle-Aquitaine
+- /articles/voyages/disneyland-paris-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Disneyland Paris en famille en 2026: combien de jours, quel hôtel et quel budget prévoir | voyages | Chessy, Seine-et-Marne, Île-de-France
+- /articles/voyages/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Puy du Fou en famille en 2027: 1, 2 ou 3 jours, billets, Cinéscénie et budget | voyages | Les Epesses, Vendée, Pays de la Loire
+- /articles/voyages/zooparc-de-beauval-en-famille-en-2026-un-ou-deux-jours-quel-hotel-et-quel-budget-prevoir/ | ZooParc de Beauval: billets, 1 ou 2 jours, hôtel et budget 2026 | voyages | Saint-Aignan, Loir-et-Cher, Centre-Val de Loire
+- /articles/bons-plans/carte-tattoo-isere-2026-2027-comment-obtenir-60-a-120-pour-les-activites-d-un-collegien/ | Carte Tattoo Isère 2026-2027: comment obtenir 60 à 120 € pour les activités d'un collégien | bons-plans | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/vie-pratique/carte-okay-savoie-2026-2027-comment-obtenir-et-utiliser-les-80-du-collegien/ | Carte OKAY Savoie 2026-2027: comment obtenir et utiliser les 80 € du collégien | vie-pratique | Chambéry, Savoie, Auvergne-Rhône-Alpes
+- /articles/bons-plans/carte-top-dep-art-comment-utiliser-les-45-et-les-4-sorties-offertes-dans-la-drome/ | Carte Top Dép'Art: comment utiliser les 45 € et les 4 sorties offertes dans la Drôme | bons-plans | Valence, Drôme, Auvergne-Rhône-Alpes
+- /articles/cuisine/ravioles-du-dauphine-en-isere-bien-les-choisir-et-reussir-leur-cuisson/ | Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson | cuisine | Isère, Auvergne-Rhône-Alpes
+- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
+- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
+- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
+- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
+- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
+- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
+- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
+- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
+- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
+- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
+- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
+- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
+- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
+- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël | evenements | Angers, Maine-et-Loire, Pays de la Loire
+- /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
+- /articles/vie-pratique/garde-d-enfants-sur-horaires-atypiques-a-angers-qui-peut-demander-l-aide-du-ccas/ | Garde d'enfants sur horaires atypiques à Angers: qui peut demander l'aide du CCAS? | vie-pratique | Angers, Maine-et-Loire, Pays de la Loire
+- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
+- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
+- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
+- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
+- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
+- /articles/maison/composteur-gratuit-a-metz-le-bon-modele-selon-votre-logement/ | Composteur gratuit à Metz: le bon modèle selon votre logement | maison | Metz, Moselle, Grand Est
+- /articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/ | Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026 | maison | Caen, Calvados, Normandie
+- /articles/sorties/dragon-de-calais-en-famille-embarquer-ou-l-observer-depuis-la-plage/ | Dragon de Calais en famille: embarquer ou l’observer depuis la plage | sorties | Calais, Pas-de-Calais, Hauts-de-France
+- /articles/maison/decheteries-mobiles-a-lyon-que-peut-on-deposer-et-quand-preferer-une-decheterie-fixe/ | Déchèteries mobiles à Lyon: que peut-on déposer et quand préférer une déchèterie fixe? | maison | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/activites/musee-soulages-a-rodez-les-activites-famille-a-reserver-pour-l-ete-2026/ | Musée Soulages à Rodez en famille: que faire en septembre 2026? | activites | Rodez, Aveyron, Occitanie
+- /articles/voyages/vendome-en-famille-chateau-en-ruines-bras-du-loir-et-abbaye-en-une-journee/ | Vendôme en famille: château en ruines, bras du Loir et abbaye en une journée | voyages | Vendôme, Loir-et-Cher, Centre-Val de Loire
+- /articles/voyages/titanic-en-vr-a-nantes-en-famille-plonger-sur-l-epave-puis-monter-a-bord-en-1912/ | Titanic en VR à Nantes en famille: plonger sur l'épave puis monter à bord en 1912 | voyages | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/maison/maison-froide-en-haute-saone-le-conseil-gratuit-a-demander-avant-tout-devis-de-renovation/ | Maison froide en Haute-Saône: le conseil gratuit à demander avant tout devis de rénovation | maison | Haute-Saône, Bourgogne-Franche-Comté
+- /articles/sorties/cite-de-l-espace-a-toulouse-en-famille-pokemon-lunexplorer-et-le-bon-rythme-de-visite/ | Cité de l'espace à Toulouse en famille: Pokémon, LuneXplorer et le bon rythme de visite | sorties | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/dinosaures-aux-bassins-des-lumieres-a-bordeaux-la-sortie-immersive-a-faire-en-famille-cet-hiver/ | Dinosaures aux Bassins des Lumières à Bordeaux: la sortie immersive à faire en famille cet hiver | activites | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/voyages/saint-emilion-en-famille-eglise-souterraine-ruelles-et-chasse-au-tresor/ | Saint-Émilion en famille: église souterraine, ruelles et chasse au trésor | voyages | Saint-Émilion, Gironde, Nouvelle-Aquitaine
+- /articles/evenements/cite-immersive-viking-a-rouen-en-famille-parcours-age-des-enfants-et-tarifs/ | Cité Immersive Viking à Rouen en famille: parcours, âge des enfants et tarifs | evenements | Rouen, Seine-Maritime, Normandie
 - /articles/vie-pratique/loi-montagne-en-savoie-pneus-hiver-chaines-ou-chaussettes-jusqu-au-31-mars-2027/ | Loi Montagne en Savoie: pneus hiver, chaînes ou chaussettes jusqu'au 31 mars 2027 | vie-pratique | Savoie, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/pass-hauts-de-seine-2026-2027-80-a-100-d-activites-cantine-imagine-r-et-ordinateur/ | Pass+ Hauts-de-Seine 2026-2027: 80 à 100 € d'activités, cantine, Imagine R et ordinateur | vie-pratique | Hauts-de-Seine, Île-de-France
-- /articles/vie-pratique/transport-scolaire-dans-les-cotes-d-armor-inscriptions-reseaux-et-tarifs/ | Transport scolaire dans les Côtes-d'Armor: inscriptions, réseaux et tarifs | vie-pratique | Côtes-d'Armor, Bretagne
-- /articles/vie-pratique/aides-aux-loisirs-dans-les-yvelines-caf-et-pass-yvelines-en-2026-2027/ | Aides aux loisirs dans les Yvelines: Caf et Pass Yvelines + en 2026-2027 | vie-pratique | Yvelines, Île-de-France
-- /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
-- /articles/vie-pratique/ludotheques-de-la-nievre-ou-emprunter-des-jeux-en-famille/ | Ludothèques de la Nièvre: où emprunter des jeux en famille | vie-pratique | Nièvre, Bourgogne-Franche-Comté
-- /articles/vie-pratique/arriver-a-lyon-en-train-avec-des-enfants-part-dieu-perrache-et-transports/ | Arriver à Lyon en train avec des enfants: Part-Dieu, Perrache et transports | vie-pratique | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/voyages/petite-terre-en-famille-le-lac-dziani-moya-et-dzaoudzi-en-une-journee/ | Petite-Terre en famille: le lac Dziani, Moya et Dzaoudzi en une journée | voyages | Mayotte, Mayotte
+- /articles/voyages/tour-eiffel-en-famille-sommet-ou-2e-etage-quel-billet-choisir-selon-l-age-des-enfants/ | Tour Eiffel en famille: sommet ou 2e étage, quel billet choisir selon l'âge des enfants ? | voyages | Paris, Paris, Île-de-France
+- /articles/maison/equiper-sa-maison-en-sarthe-aide-caf-jusqu-a-600-envie-maine-et-occasion-solidaire/ | Équiper sa maison en Sarthe: aide Caf jusqu'à 600 €, Envie Maine et occasion solidaire | maison | Sarthe, Pays de la Loire
+- /articles/voyages/la-mangrove-de-genipa-en-famille-en-bateau-depuis-les-trois-ilets/ | La mangrove de Génipa en famille, en bateau depuis les Trois-Îlets | voyages | Les Trois-Îlets, Martinique, Martinique
+- /articles/activites/manoir-de-l-automobile-a-loheac-en-famille-400-vehicules-vieux-metiers-et-visite-gratuite-avant-10-ans/ | Manoir de l'Automobile à Lohéac en famille: 400 véhicules, vieux métiers et visite gratuite avant 10 ans | activites | Lohéac, Ille-et-Vilaine, Bretagne
+- /articles/sorties/canoe-raft-sur-la-riviere-des-marsouins-une-premiere-descente-en-famille-a-saint-benoit/ | Canoë raft sur la rivière des Marsouins: une première descente en famille à Saint-Benoît | sorties | Saint-Benoît, La Réunion, La Réunion
+- /articles/activites/chateau-de-la-buzine-en-famille-sempe-le-petit-nicolas-et-le-parc-de-pagnol-a-marseille/ | Château de la Buzine en famille: Sempé, le Petit Nicolas et le parc de Pagnol à Marseille | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/activites/aquarium-de-paris-en-famille-meduses-requins-et-spectacles-compris-dans-le-billet/ | Aquarium de Paris en famille: méduses, requins et spectacles compris dans le billet | activites | Paris, Paris, Île-de-France
+- /articles/bons-plans/musees-et-bibliotheques-gratuits-a-nimes-ce-que-les-familles-paient-vraiment/ | Musées et bibliothèques gratuits à Nîmes: ce que les familles paient vraiment | bons-plans | Nîmes, Gard, Occitanie
+- /articles/sorties/gouffre-de-proumeyssac-avec-des-enfants-visite-classique-ou-descente-en-nacelle/ | Gouffre de Proumeyssac avec des enfants: visite classique ou descente en nacelle ? | sorties | Audrix, Dordogne, Nouvelle-Aquitaine
+- /articles/voyages/saint-laurent-du-maroni-en-famille-deux-jours-entre-le-camp-de-la-transportation-et-le-maroni/ | Saint-Laurent-du-Maroni en famille: deux jours entre le camp de la Transportation et le Maroni | voyages | Saint-Laurent-du-Maroni, Guyane, Guyane
+- /articles/maison/prime-air-bois-dans-l-est-lyonnais-jusqu-a-2-800-euros-pour-remplacer-un-vieux-poele-ou-une-cheminee-ouverte/ | Prime Air Bois dans l'Est lyonnais: jusqu'à 2 800 euros pour remplacer un vieux poêle ou une cheminée ouverte | maison | Rhône, Auvergne-Rhône-Alpes
+- /articles/sorties/a-sainte-rose-decouvrir-le-grand-cul-de-sac-marin-en-bateau-en-famille/ | À Sainte-Rose, découvrir le Grand Cul-de-Sac Marin en bateau en famille | sorties | Sainte-Rose, Guadeloupe, Guadeloupe
+- /articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/ | Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents | parentalite | Amiens, Somme, Hauts-de-France
+- /articles/activites/musee-unterlinden-en-famille-partir-a-la-rencontre-des-monstres-a-colmar/ | Musée Unterlinden en famille: partir à la rencontre des monstres à Colmar | activites | Colmar, Haut-Rhin, Grand Est
+- /articles/maison/ressourceries-du-val-de-marne-ou-donner-chiner-et-reparer-pour-la-maison-en-famille/ | Ressourceries du Val-de-Marne: où donner, chiner et réparer pour la maison en famille ? | maison | Val-de-Marne, Île-de-France
+- /articles/evenements/festi-bocca-2027-a-bonifacio-un-week-end-gourmand-en-famille-dans-la-citadelle/ | Festi Bocca 2027 à Bonifacio: un week-end gourmand en famille dans la citadelle | evenements | Bonifacio, Corse-du-Sud, Corse
+- /articles/voyages/chartres-en-famille-le-temps-d-un-week-end-cathedrale-mosaiques-et-basse-ville/ | Chartres en famille le temps d'un week-end: cathédrale, mosaïques et basse ville | voyages | Chartres, Eure-et-Loir, Centre-Val de Loire
+- /articles/bons-plans/bus-gratuits-le-week-end-a-quimper-comment-en-profiter-en-famille/ | Bus gratuits le week-end à Quimper: comment en profiter en famille | bons-plans | Quimper, Finistère, Bretagne
 
 ### Historique Radar lié
 
+- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
+- opportunity | /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | 2026-10-13T05:01:12.150Z
+- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | 2026-12-11T23:33:30.198Z
+- opportunity | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-10-16T17:46:42.470Z
+- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-07T00:30:17.397Z
+- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
+- opportunity | /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | 2026-10-19T13:54:07.745Z
+- opportunity | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-10-28T15:29:23.387Z
+- refresh | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-11-17T22:37:09.520Z
+- refresh | /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | 2026-12-19T08:56:06.257Z
+- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
+- opportunity | /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | 2026-10-24T03:31:56.628Z
+- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
+- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-12-17T03:28:44.906Z
+- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
+- refresh | /articles/voyages/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | 2026-12-15T18:53:00.371Z
+- refresh | /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | 2026-12-07T16:30:41.322Z
+- opportunity | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-10-30T12:36:12.349Z
+- refresh | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-11-21T23:34:21.270Z
+- refresh | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-12-10T18:29:24.261Z
+- refresh | /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | 2026-12-10T03:29:43.787Z
+- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- opportunity | /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | 2026-10-11T11:27:54.175Z
+- opportunity | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-03T03:34:06.534Z
+- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
+- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
 - refresh | /articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/ | 2026-11-30T08:37:37.808Z
 - refresh | /articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/ | 2026-12-15T12:49:46.041Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-06T21:35:30.246Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-12-16T13:46:25.456Z
+- refresh | /articles/activites/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite/ | 2026-12-22T10:22:12.980Z
 
-### Phases 2 et 3
+## Travaux éditoriaux en cours
 
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
+### Publication en cours
 
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
+- Branche: automation/publication-20261223-1013-la-pmi-dans-le-nord-de-la-grossesse-aux-6-ans-de-l-enfant-titre-de-tra
+- HEAD: publication: phase 2 20261223-1013-la-pmi-dans-le-nord-de-la-grossesse-aux-6-ans-de-l-enfant-titre-de-tra
 
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
+---
+category: "parentalite"
+title: "PMI dans le Nord: consultations gratuites, ateliers et visites à domicile"
+subtitle: "De la grossesse aux 6 ans de l'enfant, un service du Département ouvert à toutes les familles"
+summary: "Dans le Nord, la PMI accompagne gratuitement futurs parents et enfants de moins de 6 ans: consultations, visites à domicile, ateliers et psychologues."
+keywords:
+  - "PMI Nord"
+  - "Protection maternelle et infantile"
+  - "consultation PMI gratuite"
+  - "Maisons Nord Solidarités"
+location:
+  department: "Nord"
+  region: "Hauts-de-France"
+sources:
+  - title: "Département du Nord, ce que le Département fait pour l'enfance"
+    url: "https://info.lenord.fr/ce-que-le-departement-fait-pour-lenfance"
+  - title: "Département du Nord, règlement départemental d'aide sociale, fiche PMI"
+    url: "https://rdas.lenord.fr/protection-maternelle-infantile-pmi"
+  - title: "Département du Nord, accompagnement par la Protection maternelle et infantile"
+    url: "https://services.lenord.fr/accompagnement-par-la-protection-maternelle-et-infantile-pmi"
+---
+
+La Protection maternelle et infantile, ou PMI, n'est pas réservée aux familles en difficulté. Dans le Nord, ce service du Département accompagne les futurs parents dès la grossesse, puis les enfants jusqu'à leurs 6 ans. On y trouve des consultations de prévention, des visites à domicile, des ateliers pour les parents et l'écoute de psychologues, près de chez soi, dans les Maisons Nord Solidarités et leurs points d'accueil.
+
+Le Département annonce 362 points d'accueil dans tout le Nord et 780 professionnels: médecins, sages-femmes, puéricultrices, infirmiers, psychologues, mais aussi psychomotriciens et éducateurs de jeunes enfants selon les actions. L'idée est simple: poser ses questions tôt, sans attendre que le petit souci devienne un vrai problème, comme l'explique le Département dans [sa présentation de l'action pour l'enfance](https://info.lenord.fr/ce-que-le-departement-fait-pour-lenfance).
+
+## C'est gratuit, sans avance de frais
+
+Toutes les prestations de la PMI sont gratuites pour les familles. Pour les consultations médicales, il n'y a pas d'avance de frais: la prise en charge se fait sur présentation de la carte Vitale. Le [règlement départemental d'aide sociale du Nord](https://rdas.lenord.fr/protection-maternelle-infantile-pmi) précise aussi que les prestations médicales restent gratuites pour les personnes sans couverture sociale ou qui souhaitent garder le secret.
+
+Concrètement, vous n'avez pas à choisir entre la PMI et votre médecin habituel. La PMI fait de la prévention: suivi de la grossesse, examens de santé de l'enfant, vaccinations, dépistages et conseils. Si un bilan fait apparaître une difficulté, l'équipe oriente la famille vers le professionnel de santé adapté.
+
+## Pendant la grossesse, puis après la naissance
+
+Dès le début de la grossesse, la PMI propose des consultations prénatales avec des sages-femmes, des médecins et des puéricultrices. Le suivi peut aussi se faire à domicile, avec une sage-femme du Département. C'est dans ce cadre que sont proposés l'entretien prénatal précoce, des séances de préparation à la naissance et à la parentalité, puis l'entretien post-natal précoce après l'accouchement.
+
+Après la naissance, une sage-femme ou une puéricultrice de PMI peut venir à votre domicile si vous le souhaitez. Ces visites servent à faire le point sur les soins du bébé, l'allaitement, le sommeil, le retour à la maison, et tout ce qui paraît évident vu de l'extérieur mais beaucoup moins à 3 heures du matin.
+
+Le Département porte une attention particulière aux 1 000 premiers jours, de la conception aux 2 ans de l'enfant. Dans le Nord, 80 professionnels sont référents sur cette période, où se construisent l'attachement, le langage et une grande partie du développement.
+
+## Jusqu'à 6 ans: consultations et bilan en maternelle
+
+Pour les enfants de moins de 6 ans, les consultations infantiles de prévention réunissent médecins, puéricultrices et psychologues. Elles permettent de suivre la croissance et le développement, de réaliser les examens de santé obligatoires, de vérifier les vaccinations et de dépister d'éventuels troubles du développement.
+
+Entre 3 et 4 ans, la PMI organise un bilan de santé, en école maternelle ou en consultation, en présence des parents. On y échange sur les modes de vie de l'enfant, on surveille sa croissance et son développement physique, psychomoteur et affectif, et on dépiste tôt les difficultés de vision, d'audition, de langage ou de comportement. Les vaccinations sont aussi vérifiées à cette occasion.
+
+Ce bilan ne remplace ni l'école ni le médecin de famille: il sert à repérer ce qui mérite un avis plus poussé avant que l'enfant ne soit gêné dans ses apprentissages.
+
+## Bien plus que des consultations
+
+La PMI du Nord compte 90 psychologues pour accompagner les jeunes parents et leurs enfants jusqu'à 6 ans. Fatigue, doute, pleurs qui ne passent pas, place du deuxième parent, famille monoparentale: ce sont des sujets que l'on peut y aborder sans passer par un cabinet libéral.
+
+Les équipes organisent aussi régulièrement des ateliers pratiques de parentalité: allaitement, portage, massage des tout-petits. On y apprend des gestes concrets, et on y rencontre d'autres parents du secteur, ce qui compte beaucoup quand on vient d'arriver dans une commune ou quand l'entourage est loin.
+
+La PMI a également un rôle dans l'accueil des jeunes enfants: elle assure le suivi, l'accompagnement et le contrôle des modes d'accueil, crèches, jardins d'enfants, assistants maternels et maisons d'assistants maternels. Ce n'est donc pas elle qui garde votre enfant, mais elle fait partie des services qui veillent à la qualité de cet accueil, comme le rappelle la [page du Département sur l'accompagnement par la PMI](https://services.lenord.fr/accompagnement-par-la-protection-maternelle-et-infantile-pmi).
+
+Pour les futurs parents, le Département propose en plus l'infolettre gratuite « Être parent », pensée pour vivre la grossesse plus sereinement. Les jeunes parents peuvent aussi écouter le podcast « Doudou m'a dit », créé en partenariat avec la PMI du Nord.
+
+## Comment prendre rendez-vous
+
+Le rendez-vous se prend auprès du service de PMI le plus proche de chez vous, à partir des Maisons Nord Solidarités. C'est la porte d'entrée pour les consultations infantiles comme pour le suivi prénatal.
+
+La réservation en ligne n'est pas généralisée: le Département l'expérimente pour deux services seulement, Tourcoing-Neuville et Haubourdin-La Bassée. Ailleurs, il faut donc contacter directement la Maison Nord Solidarités de son secteur. La page départementale de la PMI donne accès à la carte et à la liste des points d'accueil du Nord, ce qui permet de repérer le plus proche avant d'appeler.
+
+Si vous attendez un enfant ou si votre enfant a moins de 6 ans, le plus simple est de pousser la porte une première fois, même sans question précise. C'est exactement pour cela que le service existe.
+
+
+### Publication en cours
+
+- Branche: automation/publication-region-20261223-1054-le-son-et-lumiere-ainsi-blois-vous-est-conte-au-chateau-royal-de-blois
+- HEAD: publication: phase 1 le-son-et-lumiere-ainsi-blois-vous-est-conte-au-chateau-royal-de-blois
+
+## Sujet retenu
+
+Le son et lumière « Ainsi Blois vous est conté » au château royal de Blois (Loir-et-Cher, Centre-Val de Loire), saison 2027. Titre de travail : « Son et lumière de Blois en famille : à quel âge y aller et comment organiser la soirée ? »
+
+C'est un spectacle nocturne de 45 minutes projeté sur les quatre façades de la cour du château royal de Blois, qui raconte mille ans d'histoire du château et de la France avec des voix connues (Robert Hossein, Pierre Arditi, Fabrice Luchini selon la présentation officielle). La saison 2027 est annoncée par le château du 27 mars au 6 novembre 2027, tous les soirs sauf les 21 juin et 11 septembre, avec des horaires qui changent selon la période : 22 h fin mars et en avril, 22 h 30 de mai à août, 21 h 30 du 1er au 25 septembre, puis 19 h 15 du 23 octobre au 6 novembre pendant les vacances de la Toussaint. L'angle principal n'est pas le seul spectacle : c'est la soirée complète en famille à Blois, du choix de la période selon l'âge des enfants au billet combiné avec la visite de jour, en passant par le retour à l'hébergement après une séance tardive.
+
+## Besoin du lecteur
+
+Le lecteur doit pouvoir décider si ce spectacle convient à ses enfants et organiser la soirée sans mauvaise surprise. Il doit comprendre ce que montre le spectacle, combien de temps il dure, qu'il se suit debout dans la cour sans places assises (siège pliant autorisé pour les personnes qui supportent mal la station debout, à revérifier sur la page officielle), qu'il n'est pas annulé en cas de mauvais temps, et qu'une scène peut impressionner les plus jeunes selon l'avertissement de l'organisateur rapporté par plusieurs sources, à confirmer sur le site officiel avant rédaction. Il doit aussi savoir quelle période choisir selon l'âge : les séances de 22 h et 22 h 30 conviennent plutôt aux enfants plus grands, la séance de 19 h 15 à la Toussaint est la plus simple avec des enfants plus jeunes, et septembre à 21 h 30 est un compromis. Enfin, il doit comprendre la différence entre le billet du spectacle seul, le billet de visite de jour et le billet combiné, la gratuité pour les moins de 6 ans, l'absence de réservation de date imposée, l'ouverture de la billetterie 30 minutes avant la séance, et l'intérêt de dormir à Blois même plutôt que de reprendre la route ou le train après 23 h.
+
+## Valeur éditoriale
+
+Fam Space peut apporter ce que la page officielle ne dit pas : un tri honnête par âge et par période, alors que la plupart des présentations vendent le spectacle sans parler de l'heure tardive, du bruit, de la station debout ni de la scène qui peut impressionner les petits. L'article peut comparer concrètement les quatre périodes de la saison 2027 pour une famille, expliquer quand le billet combiné château et spectacle vaut le coup par rapport aux deux billets séparés, et proposer un déroulé de journée réaliste à Blois : visite du château en journée sans tout enchaîner, pause, dîner tôt, puis spectacle. Il peut aussi signaler les deux soirées sans spectacle (21 juin et 11 septembre 2027) et le fait que la saison ne couvre pas tout l'automne, seulement les vacances de la Toussaint après le 25 septembre, ce qui évite aux familles de prévoir une soirée en octobre hors vacances. Le sujet a une longue durée d'utilité, de fin mars à début novembre 2027, et ne double aucun article récent de la région : aucun article récent ne porte sur Blois ni sur ce spectacle.
+
+## Affiliation
+
+- Billets, offre principale vérifiée : Tiqets, « Royal Château de Blois: Sound and Light Show », billet du seul spectacle son et lumière, URL exacte : https://www.tiqets.com/en/blois-attractions-c67107/tickets-for-royal-chateau-de-blois-sound-and-light-show-p1008267/ . La fiche Tiqets du château confirme l'existence de ce produit distinct de l'entrée de jour. Le prix et les conditions exactes du billet Tiqets (annulation, validité, gratuité des moins de 6 ans) devront être revérifiés sur la fiche au moment de la rédaction, sans reprendre les tarifs officiels du château comme s'ils étaient ceux de Tiqets.
+- Hébergement secondaire vérifié, pour les familles qui dorment à Blois après la séance : Expedia.fr, ibis budget Blois Centre, 4 rue Jean Moulin, 41000 Blois, à quelques minutes à pied du château royal selon la fiche, avec une chambre familiale de 38 m² pour 4 personnes (2 lits doubles) et des lits bébé gratuits annoncés, URL exacte : https://www.expedia.fr/Blois-Hotel-Ibis-Budget-Blois-Centre.h17083664.Description-Hotel . Les tarifs et disponibilités dépendent des dates et devront être présentés de façon conditionnelle, à vérifier à la réservation.
+- Aucune autre offre n'est retenue à ce stade : pas de location de voiture ni de transfert, le château étant en centre-ville et la gare de Blois-Chambord proche.
+
+## Sources de départ
+
+- Site officiel du château royal de Blois, page du son et lumière avec la saison 2027, les horaires par période, la durée, l'absence de réservation de date et le maintien en cas de mauvais temps : https://en.chateaudeblois.fr/ (version anglaise consultée, chercher la page française équivalente sur chateaudeblois.fr pour la rédaction et y confirmer tarifs 2027, gratuité des moins de 6 ans, siège pliant et avertissement sur la scène qui peut impressionner les plus jeunes).
+- Dossier de presse officiel du château sur le son et lumière, pour la présentation du spectacle, les voix et les effets : https://www.chateaudeblois.fr/include/viewFile.php?idtf=37266&path=31%2F37266_749_2026-I-CP-Son-et-Lumiere-au-chateau-royal-de-Blois.pdf
+- Fiche Tiqets du produit spectacle, pour vérifier l'offre partenaire : https://www.tiqets.com/en/blois-attractions-c67107/tickets-for-royal-chateau-de-blois-sound-and-light-show-p1008267/
+- Fiche Expedia.fr de l'hébergement secondaire : https://www.expedia.fr/Blois-Hotel-Ibis-Budget-Blois-Centre.h17083664.Description-Hotel
+
+Points à revérifier en phase de rédaction auprès du site officiel avant toute affirmation : tarifs 2027 exacts du spectacle seul et du combiné, âge de gratuité, conditions du siège pliant, avertissement sur la scène sensible pour les jeunes enfants, et date d'ouverture de la vente en ligne 2027.
+
+
+### Destination en cours
+
+- Branche: automation/destination-20261010-0720-vincennes
+- HEAD: content: destination candidate Vincennes
+
+---
+result: enriched
+kind: city
+name: "Vincennes"
+url: "/destinations/ile-de-france/val-de-marne/vincennes/"
+intro:
+  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
+sections:
+  - title: "Une journée sur place : associer le château au Parc floral"
+    paragraphs:
+      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
+      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
+  - title: "Sur deux jours, garder le zoo pour une autre sortie"
+    paragraphs:
+      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
+      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
+  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
+    paragraphs:
+      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
+accommodation:
+  title: "Où dormir selon les sorties prévues ?"
+  paragraphs:
+    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
+sources:
+  - title: "Fam Space - Destination Vincennes et ses deux articles"
+    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Château de Vincennes en famille"
+    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
+    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
+    accessedAt: "2026-10-10"
+  - title: "Ville de Paris - Parc floral de Paris"
+    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Informations pratiques"
+    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
+    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
+    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Services et conseils de visite"
+    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
+    accessedAt: "2026-10-10"
+---
+
+### Destination en cours
+
+- Branche: automation/destination-20261013-0112-haut-rhin
+- HEAD: content: destination Haut-Rhin enrichment candidate
+
+---
+result: enriched
+kind: department
+name: "Haut-Rhin"
+url: "/destinations/grand-est/haut-rhin/"
+intro:
+  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
+sections:
+  - title: "Colmar pour les villages, Mulhouse pour les musées"
+    paragraphs:
+      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
+      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
+  - title: "Deux parcs à Ungersheim : prévoir deux journées"
+    paragraphs:
+      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
+      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
+  - title: "Ne pas confondre train et bus touristique"
+    paragraphs:
+      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
+accommodation:
+  title: "Où se baser dans le Haut-Rhin ?"
+  paragraphs:
+    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
+sources:
+  - title: "Fam Space - Haut-Rhin"
+    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
+    accessedAt: "2026-10-13"
+  - title: "Mulhouse Tourisme - Transports en commun"
+    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
+    accessedAt: "2026-10-13"
+  - title: "Parc du Petit Prince - Informations pratiques"
+    url: "https://parcdupetitprince.com/infos-pratiques"
+    accessedAt: "2026-10-13"
+  - title: "Écomusée d'Alsace - Accès"
+    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
+    accessedAt: "2026-10-13"
+  - title: "Ville de Turckheim - Accès"
+    url: "https://www.turckheim.fr/acces-et-plan/"
+    accessedAt: "2026-10-13"
+  - title: "Office de tourisme de Colmar - Kut'zig"
+    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
+    accessedAt: "2026-10-13"
+---
+
+### Phase 1 - refresh
+
+Écris `radar-request.md` avec seulement la décision éditoriale:
+
+```yaml
+---
+action: start
+mode: refresh
+targetUrl: "/articles/categorie/slug/"
+decision: "Décision précise du lecteur à mieux servir"
+affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
+
+### Phase 1 - opportunity
+
+Écris le minimum éditorial nécessaire au futur article:
+
+```yaml
+---
+action: start
+mode: opportunity
+title: "Titre de travail"
+subtitle: "Sous-titre utile"
+summary: "Résumé"
+category: sorties
+location:
+  city: "Ville"
+  department: "Département"
+  region: "Région"
+keywords:
+  - "mot-clé utile"
+sources:
+  - title: "Source officielle"
+    url: "https://..."
+gscSignal: strong_page
+gscSourceUrl: "/articles/categorie/page-forte/"
+decision: "Décision précise du lecteur"
+affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
 
 ## Écriture autorisée
 
