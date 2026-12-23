@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,83 +14,134 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Landes
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Observer les grues cendrées à Arjuzanx en famille cet hiver, en distinguant les observatoires en accès libre et la visite guidée depuis la tour. Titre de travail : « Grues cendrées à Arjuzanx en famille : où les voir gratuitement et quand réserver la tour ? »
-La réserve naturelle nationale d'Arjuzanx, à Morcenx-la-Nouvelle dans les Landes, est une ancienne mine de lignite devenue un site majeur d'hivernage des grues cendrées. L'agenda officiel annonce les observations guidées du 2 novembre 2026 au 14 février 2027, le matin au lever ou le soir au retour au dortoir. À côté de cette visite payante et sur réservation, trois points d'observation en libre accès permettent une sortie gratuite : Bedade, la porte de Villenave et les Quatre Cantons par la porte de Rion-des-Landes. L'article doit aider à choisir entre ces deux façons de vivre le spectacle, selon l'âge des enfants, l'heure acceptée, la marche possible et le budget.
-
-## Besoin du lecteur
-Le lecteur doit comprendre pourquoi les grues sont là en hiver, à quels moments de la journée elles sont visibles, et ce que chaque option change concrètement. Il doit pouvoir décider entre une sortie libre et gratuite, plus souple mais sans garde et avec des vues différentes selon l'observatoire, et la visite guidée de 2 h 30 depuis la tour de 15 m, limitée à 17 personnes et uniquement sur réservation. Il doit aussi préparer les enfants au froid, à l'attente, au silence, à la marche et à la montée de la tour, et savoir ce qui reste à vérifier avant de partir : dates et horaires exacts de la billetterie, âge minimum éventuel, accès aux observatoires libres, stationnement, chiens et état des sentiers.
-
-## Valeur éditoriale
-La valeur de l'article est le tri honnête entre gratuit et guidé, sans promettre la même expérience. L'Atlas des paysages des Landes décrit les trois points en libre accès et leurs vues respectives : Bedade, facile d'accès et populaire, pour le passage au lever ou au crépuscule ; Villenave, par un parcours en forêt vers une plateforme panoramique ; Quatre Cantons, avec vue sur l'île du lac qui accueille les grues en hiver, accessible à vélo depuis Rion-des-Landes. Le site officiel de la réserve donne le cadre de la visite guidée : de novembre à février, environ 2 h 30, rendez-vous à 7 h ou 7 h 30 le matin et à 15 h 30 ou 16 h le soir selon la période, 10 euros par adulte et 5 euros pour les enfants de 6 à 16 ans. Tourisme Landes ajoute la gratuité avant 6 ans et un tarif réduit, à recouper avec la billetterie officielle avant publication. L'article peut aussi replacer le spectacle dans l'histoire du site, ancienne mine de lignite réhabilitée, et donner des repères simples aux enfants : dortoir la nuit, départ vers les champs le matin, retour le soir. Ne pas affirmer un effectif précis de grues sans comptage officiel daté de la saison en cours, et ne pas présenter les observatoires libres comme garantissant une vue rapprochée.
-
-## Affiliation
-Aucune offre de billets partenaire n'a été trouvée pour la visite guidée des grues : elle se réserve auprès de la réserve, et il ne faut pas inventer d'équivalent chez GetYourGuide, Tiqets ou Klook.
-Hébergement secondaire vérifié pour transformer la sortie en week-end, utile vu les horaires de lever et de coucher du soleil : Gîte Commanday à Morcenx-la-Nouvelle, sur vrbo.com, fiche relue le 23 décembre 2026. La fiche indique 6 couchages en 3 chambres (2 lits de 140 cm et 2 lits de 90 cm), cuisine, séjour, lave-linge et lave-vaisselle, enfants de 0 à 17 ans admis, accès adapté aux personnes à mobilité réduite, et le site d'Arjuzanx à 2 minutes à pied selon la fiche. URL exacte : https://www.vrbo.com/it-it/affitto-vacanze/p2255340a
-Les tarifs, disponibilités et conditions d'annulation dépendent des dates et n'ont pas été établis : les formuler de façon conditionnelle et revérifier la fiche avant publication. L'Hôtel du Lac d'Arjuzanx, pourtant tout proche, a été écarté : sa fiche Trip.com indique que les enfants ne sont pas admis.
-
-## Sources de départ
-- Réserve naturelle d'Arjuzanx, agenda officiel des observations, dates du 2 novembre 2026 au 14 février 2027 : https://www.reserve-arjuzanx.fr/infos-pratiques/agenda
-- Réserve naturelle d'Arjuzanx, page de l'observation des grues matin ou soir, horaires de rendez-vous, durée et tarifs adulte et enfant : https://www.reserve-arjuzanx.fr/infos-pratiques/agenda/observation-des-grues-cendrees-le-matin-ou-le-soir
-- Réserve naturelle d'Arjuzanx, découvrir la réserve accompagné, tour de 15 m, capacité de 17 personnes, chiens interdits en visite guidée, préparation et vertige : https://www.reserve-arjuzanx.fr/decouvrir/decouvrir-la-reserve-accompagne
-- Atlas des paysages des Landes, site d'Arjuzanx, trois points en libre accès et leurs vues : https://atlas-des-paysages.landes.fr/spip.php?article242
-- Tourisme Landes, rencontre avec la grue cendrée, tarifs détaillés et observatoires en libre accès, à recouper : https://www.tourismelandes.com/es/agenda-es/destacados/encuentro-con-la-grulla-cenicienta/
-- Réserve naturelle d'Arjuzanx, plan des sentiers ouverts au public : https://www.reserve-arjuzanx.fr/decouvrir/decouvrir-librement-la-reserve/plan-des-sentiers-ouverts-au-public
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "bons-plans"
+title: "Grues cendrées à Arjuzanx en famille: les voir gratuitement ou réserver la tour"
+subtitle: "Trois observatoires en libre accès, une visite guidée au lever ou au coucher du soleil: comment choisir avec des enfants dans les Landes"
+summary: "À Arjuzanx, les grues cendrées se voient gratuitement depuis trois observatoires ou en visite guidée depuis la tour. Horaires, tarifs et choix selon l'âge."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "grues cendrées Arjuzanx"
+  - "observer les grues en famille"
+  - "réserve naturelle Arjuzanx"
+  - "sortie gratuite Landes hiver"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Morcenx-la-Nouvelle"
+  department: "Landes"
+  region: "Nouvelle-Aquitaine"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Réserve naturelle d'Arjuzanx, agenda des observations"
+    url: "https://www.reserve-arjuzanx.fr/infos-pratiques/agenda"
+  - title: "Réserve naturelle d'Arjuzanx, observation des grues le matin ou le soir"
+    url: "https://www.reserve-arjuzanx.fr/infos-pratiques/agenda/observation-des-grues-cendrees-le-matin-ou-le-soir"
+  - title: "Réserve naturelle d'Arjuzanx, découvrir la réserve accompagné"
+    url: "https://www.reserve-arjuzanx.fr/decouvrir/decouvrir-la-reserve-accompagne"
+  - title: "Atlas des paysages des Landes, le site d'Arjuzanx"
+    url: "https://atlas-des-paysages.landes.fr/spip.php?article242"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Arjuzanx, dans les Landes, l'hiver se reconnaît au ciel. Des milliers de grues cendrées y passent la saison froide, dans une réserve naturelle installée sur une ancienne mine de lignite, à Morcenx-la-Nouvelle. Le spectacle ne se joue pas toute la journée: les oiseaux dorment sur le site, partent le matin vers les champs pour se nourrir, puis reviennent le soir. C'est donc au lever ou au coucher du soleil qu'il faut venir, et deux façons très différentes de les voir s'offrent aux familles: gratuitement, depuis trois observatoires en libre accès, ou en visite guidée depuis la tour, sur réservation.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Pourquoi les grues sont là en hiver
+
+Le site d'Arjuzanx est un dortoir. Les grues y arrivent à partir de la mi-octobre et y restent jusqu'à la mi-février environ. La nuit, elles se rassemblent dans les zones humides de la réserve, à l'abri. Le jour, elles partent s'alimenter dans les grandes plaines agricoles des environs. Pour un enfant, le repère est simple: le matin, on assiste au départ; le soir, au retour, avec les cris qui annoncent les vols avant même qu'on les aperçoive.
+
+Le décor ajoute à la sortie. L'exploitation du lignite, un charbon brun, a duré de 1959 à 1992. Les fosses creusées se sont remplies d'eau et sont devenues des lacs. La réserve occupe aujourd'hui une grande partie du site, entre forêts de pins, landes et plans d'eau. L'[Atlas des paysages des Landes](https://atlas-des-paysages.landes.fr/spip.php?article242) retrace cette transformation d'une mine en sanctuaire pour les oiseaux.
+
+## L'option gratuite: trois observatoires en libre accès
+
+Trois points d'observation, aménagés en bordure de la réserve, sont accessibles librement. Ils ne donnent pas la même vue, et c'est là que le choix se fait.
+
+L'observatoire de Bedade, en bordure de la réserve, est le plus simple: facile d'accès, il permet d'assister au passage des grues au lever du jour ou au crépuscule. C'est aussi le plus populaire. Pour une première sortie avec de jeunes enfants, ou si la marche doit rester courte, c'est le point de départ logique.
+
+La porte de Villenave, sur la bordure est, demande un peu plus d'effort: un parcours sinueux en forêt mène à une plateforme surélevée, avec une vue panoramique sur la lande et le lac des Agréous. L'ambiance y est plus sauvage, et le soir, le ciel se remplit des cris des grues. Elle convient mieux aux enfants qui aiment marcher et pour qui le chemin fait partie de la sortie.
+
+L'observatoire des Quatre Cantons, par la porte de Rion-des-Landes, sur la bordure ouest, est accessible à vélo depuis le bourg de Rion-des-Landes. Sa vue porte sur l'île du lac qui accueille les grues en hiver. C'est l'option à combiner avec une balade à vélo, si la météo et l'âge des enfants le permettent.
+
+Ces trois points ont un avantage décisif: ils sont gratuits et sans horaire imposé. On peut arriver, attendre un moment, repartir si les enfants ont froid ou perdent patience. En revanche, personne n'est là pour expliquer ce qu'on voit, et rien ne garantit une vue rapprochée: les grues passent, parfois loin. Une paire de jumelles change vraiment l'expérience, surtout pour les enfants.
+
+## L'option guidée: la tour, au lever ou au retour
+
+La visite guidée donne accès au cœur de la réserve, depuis une tour d'observation de 15 mètres, avec un garde naturaliste. Pour la saison en cours, l'[agenda officiel de la réserve](https://www.reserve-arjuzanx.fr/infos-pratiques/agenda) annonce les observations du 2 novembre 2026 au 14 février 2027.
+
+Le rendez-vous est fixé à 7 h ou 7 h 30 le matin, selon la période, et à 15 h 30 ou 16 h le soir pour la rentrée des grues. La visite dure environ 2 h 30. Le tarif est de 10 euros par adulte et de 5 euros pour les enfants de 6 à 16 ans, selon la [page officielle de l'observation des grues](https://www.reserve-arjuzanx.fr/infos-pratiques/agenda/observation-des-grues-cendrees-le-matin-ou-le-soir). La capacité est limitée à 17 personnes, et la réservation est obligatoire, en ligne ou à la Maison de site. Le tarif des enfants de moins de 6 ans n'est pas indiqué sur cette page: mieux vaut le demander au moment de réserver plutôt que de le supposer.
+
+Ce que la visite apporte, c'est le commentaire du garde: la vie des grues, l'histoire du site, ce qu'il faut regarder et écouter. La vue depuis la tour, au-dessus des lacs et des plaines, n'a pas d'équivalent depuis les observatoires libres. En contrepartie, le format est exigeant pour un petit enfant: un rendez-vous très matinal ou en fin d'après-midi, 2 h 30 sur place, de l'attente, du silence à respecter, et la montée de la tour. La réserve précise que l'escalier est progressif, avec des marches pleines et peu hautes, des paliers pour se reposer et deux rampes, mais elle invite aussi à tenir compte du vertige. Les chiens sont interdits en visite guidée. Ces précisions figurent sur la page [découvrir la réserve accompagné](https://www.reserve-arjuzanx.fr/decouvrir/decouvrir-la-reserve-accompagne).
+
+## Choisir selon l'âge et l'heure que vous acceptez
+
+Avec un enfant de moins de 6 ans, l'observatoire libre est souvent le meilleur premier essai: gratuit, souple, sans engagement si la patience s'épuise. Bedade en fin de journée évite en plus le lever très matinal. Si l'enfant accroche, la tour pourra venir une autre fois.
+
+Avec des enfants de 6 ans et plus, curieux et capables de tenir 2 h 30 dehors en hiver, la visite guidée vaut son prix: le garde transforme un vol d'oiseaux en histoire, et le groupe reste petit. Le soir, avec un rendez-vous à 15 h 30 ou 16 h, est généralement plus facile à vivre en famille que le départ de 7 h, sauf pour les lève-tôt assumés.
+
+Dans les deux cas, la préparation compte autant que le choix. En hiver, la réserve recommande des chaussures de randonnée ou de sport bien chaudes, et de bonnes chaussures fermées pour les chemins caillouteux. Ajoutez des couches chaudes, un bonnet, des gants et une boisson chaude: l'attente, immobile, refroidit vite, surtout pour les enfants. Prévenez-les aussi que le spectacle se mérite: on écoute d'abord les cris, on cherche ensuite les vols dans le ciel qui s'éclaircit ou qui s'assombrit.
+
+## Avant de partir
+
+Les dates et horaires exacts de chaque visite, ainsi que les places restantes, se vérifient sur la billetterie de la réserve, accessible depuis sa page d'observation. Pour les observatoires libres, l'accès, le stationnement et l'état des sentiers peuvent évoluer selon la météo: un coup d'œil au site officiel avant de prendre la route évite les mauvaises surprises. Et si la sortie commence à 7 h, dormir à proximité la veille change tout: le réveil reste matinal, mais le trajet dans le noir, lui, disparaît.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -119,4 +170,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
