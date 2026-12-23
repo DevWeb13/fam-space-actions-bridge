@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,88 +16,117 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Noyers-sur-Serein en famille, dans l'Yonne, en Bourgogne-Franche-Comté. Titre de travail : « Noyers-sur-Serein en famille : visiter le village médiéval en escape game ». Angle : découvrir un village médiéval classé parmi les Plus Beaux Villages de France en jouant, plutôt qu'en suivant une visite classique. Noyers est un bourg fortifié dans un méandre du Serein, avec remparts, tours, portes, places à arcades et maisons à pans de bois. L'escape game extérieur « L'Héritage de Miles X » transforme ces rues en terrain d'enquête pour les familles, dès 7 ans accompagné.
-
-## Besoin du lecteur
-
-Comprendre ce que vaut une halte à Noyers avec des enfants, et comment organiser la journée. Le lecteur doit savoir ce que contient le jeu (durée, âge, taille d'équipe, point de départ, réservation), ce qu'il verra vraiment dans le village pendant et après le jeu, et ce qui peut compléter la visite : remparts et bords du Serein, places anciennes, site du Vieux Château, musée des Arts Naïfs et Populaires selon son ouverture réelle. Il doit aussi pouvoir situer Noyers dans un séjour en Bourgogne du Nord, avec Vézelay, Chablis, Montréal ou les grottes d'Arcy-sur-Cure à proximité, sans confondre une demi-journée de village avec une journée entière d'attraction.
-
-## Valeur éditoriale
-
-Le sujet joint un lieu patrimonial fort et une activité pensée pour les familles. Le jeu donne aux enfants une raison d'observer les façades, les tours et les places, au lieu de traverser le village sans le regarder. L'article peut expliquer simplement qui étaient les seigneurs Miles, pourquoi le village était fortifié, et ce qu'il reste du château détruit sur ordre d'Henri IV. Il doit aussi être honnête sur les limites : visite surtout extérieure, rues pavées, musée à ne pas promettre sans vérification de son ouverture du moment, et intérêt moindre pour les très jeunes enfants que le jeu ne vise pas. Aucun article Fam Space récent ne traite Noyers-sur-Serein.
-
-## Affiliation
-
-Offre principale vérifiée chez GetYourGuide : « Escape Game Outdoor à Noyers-sur-Serein : l'Héritage de Miles X », environ 1 h 30, équipes de 2 à 5 joueurs, dès 7 ans accompagné, en français ou en anglais, annoncé toute l'année, à partir de 18 € sur la fiche française consultée le 23 décembre 2026. URL exacte : https://www.getyourguide.com/noyers-l291088/outdoor-escape-game-in-noyers-sur-serein-the-legacy-of-miles-x-t1452652/
-
-Hébergement secondaire : aucune fiche partenaire familiale avec URL exacte n'a été vérifiée dans le village même pendant cette phase, malgré la recherche web de repli prévue pour Booking.com. Ne pas inventer de lien. À la rédaction, revérifier une offre pertinente et vérifiable à Noyers ou dans les environs immédiats chez les partenaires hébergement ou location de vacances, avec capacité familiale réelle, avant d'ajouter un lien séjour.
-
-## Sources de départ
-
-- Organisateur du jeu, site officiel : https://escapegamebourgogne-milesx.com/
-- Office de tourisme Destination Grand Vézelay, livret de visite de Noyers : https://www.destinationgrandvezelay.com/wp-content/uploads/2020/07/livret-noyers-2020-GB.pdf
-- Commune de Noyers, page du musée des Arts Naïfs et Populaires : https://www.noyers-en-bourgogne.com/decouvrir/2429
-- Ministère de la Culture, notice du musée d'art naïf de Noyers : https://pop.culture.gouv.fr:443/notice/museo/M0187
-- Créateur du jeu, présentation de la création à Noyers : https://www.mobilaventure.fr/creation-escape-game-medieval-noyers-bourgogne.php
-
-Point à trancher à la rédaction auprès de la commune ou de l'office de tourisme avant toute affirmation : des sources secondaires annoncent le musée des Arts Naïfs et Populaires fermé pour travaux jusqu'au début avril 2027, avec des dates de début et de fin qui varient selon la source. Ne pas présenter le musée comme repli intérieur tant que la fermeture et la réouverture ne sont pas confirmées par une source officielle datée.
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Noyers-sur-Serein en famille: visiter le village médiéval en escape game"
+subtitle: "Remparts, maisons à pans de bois et enquête en plein air dans l'Yonne"
+summary: "À Noyers-sur-Serein, un escape game extérieur fait observer remparts et maisons anciennes aux enfants, le temps d'une demi-journée en Bourgogne du Nord."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Noyers-sur-Serein en famille"
+  - "escape game Noyers-sur-Serein"
+  - "village médiéval Yonne"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Noyers-sur-Serein"
+  department: "Yonne"
+  region: "Bourgogne-Franche-Comté"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Escape Game Noyers, L'Héritage de Miles X"
+    url: "https://escapegamebourgogne-milesx.com/"
+  - title: "Office de tourisme Destination Grand Vézelay, livret de visite de Noyers"
+    url: "https://www.destinationgrandvezelay.com/wp-content/uploads/2020/07/livret-noyers-2020-GB.pdf"
+  - title: "Commune de Noyers, musée des Arts Naïfs et Populaires"
+    url: "https://www.noyers-en-bourgogne.com/decouvrir/2429"
+  - title: "Mobilaventure, création de l'escape game médiéval de Noyers"
+    url: "https://www.mobilaventure.fr/creation-escape-game-medieval-noyers-bourgogne.php"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Noyers-sur-Serein est un bourg fortifié de l'Yonne, dans un méandre du Serein, classé parmi les Plus Beaux Villages de France. On y vient pour ses remparts, ses tours, ses portes anciennes et ses maisons à pans de bois. Avec des enfants, la visite gagne à se faire en jouant: l'escape game extérieur « L'Héritage de Miles X » envoie les familles chercher des indices dans les rues mêmes du village, au lieu de les traverser en regardant à peine les façades.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Une enquête dans les rues, pas dans une salle
+
+Le principe est simple. L'organisateur accueille les joueurs à La Goguette, au cœur du village, puis chaque équipe part dans les ruelles avec sa feuille de route. Les énigmes mènent de la place du marché aux remparts, en passant par les maisons à colombages et des passages plus discrets. [Le site de l'organisateur](https://escapegamebourgogne-milesx.com/) annonce des équipes de 2 à 5 joueurs, un jeu accessible dès 7 ans accompagné, en français ou en anglais, avec des tarifs affichés de 16 € par joueur, 11 € pour les moins de 14 ans et la gratuité pour les moins de 8 ans. Comptez environ 1 h 30 de jeu, à réserver avant de venir plutôt que de tenter sa chance sur place un week-end chargé.
+
+L'histoire s'appuie sur la lignée des seigneurs Miles, qui ont fait de Noyers une place forte au Moyen Âge. Pour les enfants, c'est une bonne porte d'entrée: les tours et les portes cessent d'être un décor pour devenir des pièces du puzzle. Le jeu a été conçu sur mesure pour le village, avec des énigmes réparties dans ses rues et ses détails d'architecture, comme l'explique [Mobilaventure, qui l'a créé](https://www.mobilaventure.fr/creation-escape-game-medieval-noyers-bourgogne.php). Tout se joue dehors, sans salle fermée: par temps de pluie soutenue, mieux vaut décaler que subir.
+
+En dessous de 7 ans, l'intérêt baisse vite. Les plus jeunes peuvent suivre la promenade, mais les énigmes ne sont pas pensées pour eux, et le parcours se fait sur des rues pavées où une poussette avance mal. Des chaussures qui tiennent bien au pied valent mieux que des sandales, pour les enfants comme pour les parents.
+
+## Ce que le village montre, une fois le jeu fini
+
+Le jeu donne envie de rester un peu. [Le livret de visite de l'office de tourisme Destination Grand Vézelay](https://www.destinationgrandvezelay.com/wp-content/uploads/2020/07/livret-noyers-2020-GB.pdf) rappelle que 19 des 23 tours de l'enceinte du XIIIe siècle sont toujours debout. La Porte Peinte, haute de 18 mètres, la Porte de Tonnerre, les places à arcades comme celle de l'Hôtel de Ville, la place du Marché au blé et son église Notre-Dame construite entre 1491 et 1515 forment un centre ancien compact, qui se parcourt à pied sans effort d'orientation.
+
+Deux promenades complètent bien la partie. Le long du Serein, la promenade des Fossés suit l'ancien tracé des défenses, aujourd'hui transformé en chemin ombragé au bord de l'eau: c'est l'endroit le plus calme du village pour souffler avec des enfants. En hauteur, le site du Vieux Château domine le bourg. Le château fort, construit au XIIe siècle sous les seigneurs Miles, a été détruit en 1599 sur ordre d'Henri IV; il en reste des vestiges et surtout une vue qui explique d'un coup d'œil pourquoi on avait fortifié cet éperon dans la boucle de la rivière.
+
+Le musée des Arts Naïfs et Populaires, installé dans un ancien collège, présente sur trois étages des collections d'art naïf, brut et populaire, dont des œuvres de Yankel et des albums d'Hokusai, d'après [la page de la commune](https://www.noyers-en-bourgogne.com/decouvrir/2429). Avant de compter sur lui comme repli en cas de pluie, vérifiez son ouverture du moment auprès de la commune ou de l'office de tourisme: ses horaires ne sont pas affichés de façon stable en ligne, et ce serait dommage de construire la journée dessus pour trouver porte close.
+
+## Une demi-journée, à insérer dans un séjour
+
+Noyers se visite en une demi-journée bien remplie: le jeu, un tour des places et des remparts, la promenade au bord du Serein. Ce n'est pas une destination d'une journée entière pour une famille, et c'est justement ce qui en fait une bonne étape. Le village s'insère naturellement dans un séjour en Bourgogne du Nord, entre Vézelay et sa basilique, les vignobles de Chablis, le village de Montréal ou les grottes d'Arcy-sur-Cure. Enchaîner Noyers le matin et un de ces sites l'après-midi donne une journée équilibrée, sans courir.
+
+Le bon rythme, avec des enfants de 7 ans et plus: arriver en fin de matinée, jouer, déjeuner dans le village, puis flâner une heure entre les tours et la rivière avant de repartir. Les familles qui aiment les vieilles pierres y trouveront un village remarquablement conservé; celles qui cherchent une attraction à la journée seront déçues, et autant le savoir avant de faire la route.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -122,8 +151,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
