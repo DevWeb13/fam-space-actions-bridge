@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -63,1028 +62,309 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026"
+subtitle: Choisir la bonne durée, comparer les formules et trouver un hébergement adapté sans payer des options inutiles
+summary: "Séjour Futuroscope 2026: choisissez 1, 2 ou 3 jours, comparez billet et hôtel, puis prévoyez Aquascope, parking et budget selon l'âge des enfants."
+slug: futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir
+status: published
+publishedAt: 2026-07-30T16:51:04+02:00
+updatedAt: 2026-08-28T10:22:10+02:00
+category: voyages
+readingTime: 8
+image:
+  src: /images/articles/2026/07/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir.webp
+  alt: Une famille se dirige vers la sphère futuriste du Futuroscope sous un ciel d'été
+location:
+  city: Chasseneuil-du-Poitou
+  department: Vienne
+  region: Nouvelle-Aquitaine
+topic:
+  key: voyages|chasseneuil-du-poitou|futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir|2026
+  keywords:
+    - Futuroscope en famille 2026
+    - séjour Futuroscope 2026
+    - hôtel près du Futuroscope
+    - budget séjour Futuroscope
+    - Futuroscope combien de jours
+affiliate:
+  enabled: true
+  type: travel
+  destination: Chasseneuil-du-Poitou
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/voyages/(2026)/(07)/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/index.md
+  targetSha: 12ccfa1fff9e6fd5eaf548375441f599cdf51be4
+  targetUrl: /articles/voyages/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/
+  decision: Choisir, pour un séjour Futuroscope en 2027, la durée et la formule au meilleur rapport coût et rythme selon l'âge des enfants, en distinguant l'offre de lancement des 40 ans du 6 février au 2 avril 2027 des prix de référence applicables à partir du 3 avril 2027.
+  affiliationPotential: "Conserver et revérifier les offres existantes : billet Futuroscope sur Booking.com attractions, Hôtel Alteora sur Booking.com et appartement T3 sur Abritel.fr. Aucune nouvelle offre sans vérification de la fiche exacte."
+  gsc:
+    retrievedAt: 2026-12-23T01:22:45.054Z
+    dataThrough: 2026-12-21
+    signal: needs_query_check
+    basis: Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.
+    peakStart: 2026-12-07
+    peakEnd: 2026-12-13
+    recentStart: 2026-12-15
+    recentEnd: 2026-12-21
+    peakImpressions: 275
+    recentImpressions: 157
+    commonQueries: null
+    positionDelta: null
+    impressionRatio: null
+    focusQueries:
+      - Futuroscope en famille 2026
+      - séjour Futuroscope 2026
+      - hôtel près du Futuroscope
+      - budget séjour Futuroscope
+      - Futuroscope combien de jours
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+Refresh du guide Futuroscope en famille (1, 2 ou 3 jours, hôtel, Aquascope, budget), encore entièrement construit sur la saison 2026 : titre, prix d'appel, promotion du troisième jour offert jusqu'au 11 octobre 2026 et renvoi à Futuroween 2026. Le faire basculer en saison 2027, celle des 40 ans du parc.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+Les articles en chute rapide ont été examinés en premier : Moriani (13 jours, déjà détaillé, horaires de Noël non publiés par l'exploitant), Moissac (le village de Noël se termine le 23 décembre, refresh vite périmé), LAEP Eure-et-Loir et Orange (récents et complets, aucune lacune vérifiée), Maison pour les parents à Mulhouse et car liO du Tarn (déjà rafraîchis ce matin même), Thoiry (mis à jour ce matin). La Fête de la Truffe de Sarlat attend encore son programme détaillé officiel. En revanche, le Futuroscope a ouvert sa saison 2027 avec une offre datée et chiffrée, alors que l'article affiche des prix 2026 et une promotion expirée depuis le 11 octobre 2026 : l'amélioration est précise, factuelle et utile dès maintenant pour les vacances d'hiver 2027.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+Savoir combien de jours prévoir et quelle formule payer (billets seuls, séjour officiel, ajout Aquascope, hôtel séparé) pour sa famille en 2027, sans confondre les prix de lancement de février à début avril avec les prix de référence du reste de la saison.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+- Offre officielle de lancement saison 2027, visites du 6 février au 2 avril 2027 inclus : moins 20 % sur les billets datés 1, 2 ou 3 jours consécutifs (dès 34,40 euros par adulte) et sur le billet Aquascope (exemple affiché 32 euros par adulte), jusqu'à moins 40 % sur les séjours avec hôtel dans une sélection d'hôtels, moins 20, 30 ou 40 % sur l'Aquascope ajouté à un séjour selon la date. Réservation en ligne jusqu'à la veille, selon disponibilités, non cumulable, hors options, billets Tribu, Soirée, Nocturne et non datés, gratuit pour les moins de 5 ans sur réservation. Frais de gestion 4 euros sans hébergement, 11 euros avec.
+- Prix de référence 2027 applicables aux visites à partir du 3 avril 2027 : les relever sur les pages officielles billets et séjours au moment de la rédaction, avec les tranches d'âge (adulte dès 13 ans, enfant 5 à 12 ans, gratuit avant 5 ans) et la variation selon la date, sans reprendre les prix d'appel 2026 (47 euros, 126,50 euros, 165,50 euros) ni l'offre troisième jour offert expirée.
+- Retirer ou dater clairement tout ce qui relève de 2026 : promotion jusqu'au 11 octobre 2026, tableau des repères 2026, question « Trois jours valent-ils le coup en 2026 ? », renvoi Futuroween 2026. Ne garder une mention 2026 que si elle sert encore le lecteur avant la fermeture de saison, sinon la supprimer.
+- Calendrier 2027 : réouverture le 6 février 2027, jours et horaires variables selon la date, à vérifier sur le calendrier officiel ; ne pas affirmer d'horaires types sans la date.
+- Aquascope : créneau réservé obligatoire, durée estimée 3 à 4 heures, sortie définitive, gratuité avant 5 ans ; revérifier le prix 2027 hors promotion sur la page officielle.
+- Parking et accès : revérifier le tarif parking actuel (13 euros la journée, 8 euros dès 14 h dans l'article) et l'accès gare sur les pages officielles avant de les reconduire.
+- À préserver : la méthode de comparaison des totaux complets, le choix de durée selon trajet et âge, les seuils de taille des attractions (0,90 m, 1,05 m, 1,20 m) après revérification, et les continuations vers Poitiers en 3 jours.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+- Futuroscope, offre 40 ans jusqu'à moins 40 % : https://www.futuroscope.com/fr/offres/jusqua-40-sur-les-billets-et-les-sejours
+- Futuroscope, calendrier et horaires : https://www.futuroscope.com/fr/infos-pratiques/horaires-calendrier
+- Futuroscope, séjour avec Aquascope : https://www.futuroscope.com/fr/offres/sejour-futuroscope-aquascope
+- Pages officielles billets, séjours et venir au Futuroscope déjà liées dans l'article, à rouvrir pour les prix de référence 2027 et le parking.
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+Offres existantes à conserver après revérification des fiches exactes : billet Futuroscope sur Booking.com attractions, The Originals City Hôtel Alteora sur Booking.com (identité confirmée par le repli web : avenue du Futuroscope à Chasseneuil-du-Poitou, chambres familiales climatisées, parking, piscine extérieure chauffée de mai à septembre ; capacité exacte, petit déjeuner, annulation et prix selon dates à confirmer sur la fiche, formulation conditionnelle sinon), appartement T3 sur Abritel.fr pour jusqu'à 6 personnes avec cuisine. Ne pas remplacer l'Alteora au seul motif d'un accès direct Booking.com bloqué : appliquer la vérification par repli web prévue au runtime. Les liens officiels Futuroscope du corps restent informatifs, sans achat concurrent mis en avant à la place des offres partenaires.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+- L'itinéraire Futuroscope et Poitiers en 3 jours prend le relais sur le programme jour par jour : ne pas le redévelopper ici.
+- Le guide Futuroween reste le relais saisonnier de la Toussaint : ne le citer que dans sa version à jour, sinon retirer le renvoi daté 2026.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+## Article source exact à préserver et améliorer
 
-## Catégories éditoriales autorisées
+Chemin: src/routes/articles/voyages/(2026)/(07)/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/index.md
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+---
+title: "Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026"
+subtitle: Choisir la bonne durée, comparer les formules et trouver un hébergement adapté sans payer des options inutiles
+summary: "Séjour Futuroscope 2026: choisissez 1, 2 ou 3 jours, comparez billet et hôtel, puis prévoyez Aquascope, parking et budget selon l'âge des enfants."
+slug: futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir
+status: published
+publishedAt: 2026-07-30T16:51:04+02:00
+updatedAt: 2026-08-28T10:22:10+02:00
+category: voyages
+readingTime: 8
 
-## Snapshot GSC préparé
+image:
+  src: "/images/articles/2026/07/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir.webp"
+  alt: "Une famille se dirige vers la sphère futuriste du Futuroscope sous un ciel d'été"
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-23T01:22:45.054Z",
-  "dataThrough": "2026-12-21",
-  "from": "2026-11-24",
-  "refresh": [
-    {
-      "url": "/articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/",
-      "title": "À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents",
-      "category": "sorties",
-      "publishedAt": "2026-12-10T11:09:00+01:00",
-      "location": {
-        "city": "San-Nicolao",
-        "department": "Haute-Corse",
-        "region": "Corse"
-      },
-      "ageDays": 13,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 32,
-      "recentImpressions": 4,
-      "score": 84,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.077,
-      "focusQueries": [
-        "accrobranche moriani",
-        "accrobranche haute-corse",
-        "parc aventure moriani",
-        "accrobranche haute corse",
-        "accrobranche bastia"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/",
-      "title": "Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses",
-      "category": "cuisine",
-      "publishedAt": "2026-08-21T15:09:08+02:00",
-      "location": {
-        "city": "Moissac",
-        "department": "Tarn-et-Garonne",
-        "region": "Occitanie"
-      },
-      "ageDays": 124,
-      "rapidDrop": true,
-      "peakStart": "2026-12-16",
-      "peakEnd": "2026-12-18",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 23,
-      "recentImpressions": 0,
-      "score": 69,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "moissac",
-        "chocolatier moissac",
-        "moissac aujourd'hui",
-        "moissac centre ville",
-        "moissac magasin"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/",
-      "title": "Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-05T09:03:44+01:00",
-      "location": {
-        "city": "",
-        "department": "Eure-et-Loir",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 18,
-      "rapidDrop": true,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-10",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 32,
-      "recentImpressions": 11,
-      "score": 63,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.667,
-      "focusQueries": [
-        "laep dreux",
-        "laep chartres",
-        "maison des enfants",
-        "lieu parent enfant"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/",
-      "title": "Maison pour les parents à Mulhouse: des ateliers pour mieux vivre le quotidien familial",
-      "category": "parentalite",
-      "publishedAt": "2026-12-01T03:06:21+01:00",
-      "location": {
-        "city": "Mulhouse",
-        "department": "Haut-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 22,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 32,
-      "recentImpressions": 11,
-      "score": 63,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.2,
-      "focusQueries": [
-        "maison pour les parents mulhouse",
-        "maison des parents mulhouse",
-        "maison de la parentalité",
-        "oui les deux svp",
-        "расскажи про первый вариант"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/",
-      "title": "Prendre le car liO dans le Tarn avec des enfants: tarifs, billets et réflexes utiles",
-      "category": "vie-pratique",
-      "publishedAt": "2026-09-02T22:01:45+02:00",
-      "location": {
-        "city": "Albi",
-        "department": "Tarn",
-        "region": "Occitanie"
-      },
-      "ageDays": 112,
-      "rapidDrop": true,
-      "peakStart": "2026-12-06",
-      "peakEnd": "2026-12-08",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 31,
-      "recentImpressions": 10,
-      "score": 63,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 31 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.182,
-      "focusQueries": [
-        "boutique lio albi",
-        "lio 703",
-        "tarn bus 703 horaires 2026",
-        "703 albi castres",
-        "bus lio 703 horaires"
-      ]
-    },
-    {
-      "url": "/articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/",
-      "title": "Visiter le Théâtre antique d’Orange en famille",
-      "category": "voyages",
-      "publishedAt": "2026-11-27T20:15:01+01:00",
-      "location": {
-        "city": "Orange",
-        "department": "Vaucluse",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 26,
-      "rapidDrop": true,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-07",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 20,
-      "recentImpressions": 4,
-      "score": 48,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Théâtre antique d’Orange en famille",
-        "visite romaine avec enfants",
-        "Orange en hiver"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
-      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
-      "category": "cuisine",
-      "publishedAt": "2026-11-09T02:03:08+01:00",
-      "location": {
-        "city": "Sarlat-la-Canéda",
-        "department": "Dordogne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 44,
-      "rapidDrop": false,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-14",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 315,
-      "recentImpressions": 112,
-      "score": 203,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Fête de la Truffe Sarlat 2027",
-        "Sarlat en famille janvier",
-        "truffe noire du Périgord"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/",
-      "title": "Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons",
-      "category": "cuisine",
-      "publishedAt": "2026-11-05T18:00:52+01:00",
-      "location": {
-        "city": "",
-        "department": "Vendée",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 48,
-      "rapidDrop": false,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-11",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 348,
-      "recentImpressions": 173,
-      "score": 175,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "mogettes de Vendée en famille",
-        "cuisson mogettes sèches",
-        "recettes mogettes"
-      ]
-    },
-    {
-      "url": "/articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/",
-      "title": "Médiévales de Provins 2027 en famille: dates, billets et conseils",
-      "category": "evenements",
-      "publishedAt": "2026-11-28T22:58:03+01:00",
-      "location": {
-        "city": "Provins",
-        "department": "Seine-et-Marne",
-        "region": "Île-de-France"
-      },
-      "ageDays": 25,
-      "rapidDrop": false,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-14",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 621,
-      "recentImpressions": 468,
-      "score": 153,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Médiévales de Provins 2027 en famille",
-        "fête médiévale Provins 2027",
-        "sortie enfants Seine-et-Marne mai 2027"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/",
-      "title": "ÉduConnect parents: activer son compte et retrouver ses enfants",
-      "category": "parentalite",
-      "publishedAt": "2026-09-12T20:02:41+02:00",
-      "ageDays": 102,
-      "rapidDrop": false,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-05",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 170,
-      "recentImpressions": 19,
-      "score": 151,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "EduConnect parents",
-        "Scolarité Services"
-      ]
-    },
-    {
-      "url": "/articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/",
-      "title": "Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille",
-      "category": "evenements",
-      "publishedAt": "2026-10-24T19:30:32.602Z",
-      "location": {
-        "city": "Thoiry",
-        "department": "Yvelines",
-        "region": "Île-de-France"
-      },
-      "ageDays": 60,
-      "rapidDrop": false,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-14",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 331,
-      "recentImpressions": 217,
-      "score": 149,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Thoiry Lumières Sauvages 2026 2027",
-        "Thoiry Pachamama tarifs enfants",
-        "billet soirée ou journée Thoiry"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "publishedAt": "2026-12-02T18:01:03+01:00",
-      "location": {
-        "city": "Dunkerque",
-        "department": "Nord",
-        "region": "Hauts-de-France"
-      },
-      "ageDays": 21,
-      "rapidDrop": false,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-14",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 862,
-      "recentImpressions": 741,
-      "score": 121,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "gaufres sèches de Dunkerque",
-        "recette gaufres dunkerquoises sans alcool",
-        "gaufres d'étrennes du Nord"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/",
-      "title": "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates",
-      "category": "vie-pratique",
-      "publishedAt": "2026-09-28T09:22:04+02:00",
-      "location": {
-        "city": "Toulouse",
-        "department": "Haute-Garonne",
-        "region": "Occitanie"
-      },
-      "ageDays": 86,
-      "rapidDrop": false,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-05",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 291,
-      "recentImpressions": 170,
-      "score": 121,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "aide restauration scolaire Haute-Garonne",
-        "aide cantine collège Haute-Garonne",
-        "ARS Haute-Garonne 2026-2027"
-      ]
-    },
-    {
-      "url": "/articles/voyages/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/",
-      "title": "Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026",
-      "category": "voyages",
-      "publishedAt": "2026-07-30T16:51:04+02:00",
-      "location": {
-        "city": "Chasseneuil-du-Poitou",
-        "department": "Vienne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 146,
-      "rapidDrop": false,
-      "peakStart": "2026-12-07",
-      "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 275,
-      "recentImpressions": 157,
-      "score": 118,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Futuroscope en famille 2026",
-        "séjour Futuroscope 2026",
-        "hôtel près du Futuroscope",
-        "budget séjour Futuroscope",
-        "Futuroscope combien de jours"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/carte-tattoo-isere-2026-2027-comment-obtenir-60-a-120-pour-les-activites-d-un-collegien/",
-      "title": "Carte Tattoo Isère 2026-2027: comment obtenir 60 à 120 € pour les activités d'un collégien",
-      "category": "bons-plans",
-      "publishedAt": "2026-09-12T18:04:35+02:00",
-      "location": {
-        "city": "Grenoble",
-        "department": "Isère",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 102,
-      "rapidDrop": false,
-      "peakStart": "2026-12-07",
-      "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 236,
-      "recentImpressions": 119,
-      "score": 117,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "carte Tattoo Isère 2026 2027",
-        "aide activités collégien Isère"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
-      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
-      "category": "maison",
-      "recentImpressions": 822,
-      "recentClicks": 70,
-      "recentPosition": 4.869,
-      "retention": 1.695
-    },
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 342,
-      "recentClicks": 24,
-      "recentPosition": 2.795,
-      "retention": 0.919
-    },
-    {
-      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
-      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
-      "category": "evenements",
-      "recentImpressions": 1172,
-      "recentClicks": 10,
-      "recentPosition": 6.924,
-      "retention": 9.376
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "recentImpressions": 741,
-      "recentClicks": 10,
-      "recentPosition": 8.108,
-      "retention": 0.86
-    },
-    {
-      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
-      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
-      "category": "evenements",
-      "recentImpressions": 134,
-      "recentClicks": 9,
-      "recentPosition": 5.545,
-      "retention": 1.301
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 486,
-      "recentClicks": 7,
-      "recentPosition": 7.348,
-      "retention": 0.986
-    },
-    {
-      "url": "/articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/",
-      "title": "Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël",
-      "category": "evenements",
-      "recentImpressions": 343,
-      "recentClicks": 6,
-      "recentPosition": 6.478,
-      "retention": 1.089
-    },
-    {
-      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
-      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
-      "category": "evenements",
-      "recentImpressions": 909,
-      "recentClicks": 5,
-      "recentPosition": 8.05,
-      "retention": 0.74
-    },
-    {
-      "url": "/articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/",
-      "title": "Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement",
-      "category": "evenements",
-      "recentImpressions": 523,
-      "recentClicks": 5,
-      "recentPosition": 7.214,
-      "retention": 3.51
-    },
-    {
-      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
-      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
-      "category": "maison",
-      "recentImpressions": 302,
-      "recentClicks": 5,
-      "recentPosition": 9.954,
-      "retention": 1.148
-    }
-  ],
-  "excluded": {
-    "expired": 245,
-    "cooling": 76
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+location:
+  city: Chasseneuil-du-Poitou
+  department: Vienne
+  region: Nouvelle-Aquitaine
+topic:
+  key: voyages|chasseneuil-du-poitou|futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir|2026
+  keywords:
+    - Futuroscope en famille 2026
+    - séjour Futuroscope 2026
+    - hôtel près du Futuroscope
+    - budget séjour Futuroscope
+    - Futuroscope combien de jours
+affiliate:
+  enabled: true
+  type: travel
+  destination: Chasseneuil-du-Poitou
+---
 
-## Catalogue ciblé (doublons et publications récentes)
+Organiser un séjour au Futuroscope ne consiste pas seulement à choisir une date. Il faut décider si une journée suffit, si une nuit sur place est utile, si l'Aquascope mérite une demi-journée supplémentaire et quelle formule revient réellement le moins cher pour la famille.
 
-### Articles comparables et publications récentes
+Le bon choix dépend surtout de l'âge des enfants, du temps de trajet et du rythme que vous souhaitez garder. En 2026, une promotion sur le troisième jour change aussi le calcul pour certaines dates. Voici une méthode concrète pour choisir sans payer des options inutiles.
 
-- /articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/ | À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents | sorties | San-Nicolao, Haute-Corse, Corse
-- /articles/evenements/festival-film-lama-2026-famille/ | Festival du Film de Lama 2026 en Corse: préparer une soirée cinéma en famille | evenements | Lama, Haute-Corse, Corse
-- /articles/sorties/parc-family-aventure-en-haute-loire-tarifs-parcours-et-conseils-en-famille/ | Parc Family Aventure La Séauve: tarifs 2026 et parcours dès 3 ans | sorties | La Séauve-sur-Semène, Haute-Loire, Auvergne-Rhône-Alpes
-- /articles/sorties/a-cupulatta-en-famille-duree-tarifs-et-conseils-pour-preparer-la-visite/ | A Cupulatta en famille: durée, tarifs et conseils pour préparer la visite | sorties | Vero, Corse-du-Sud, Corse
-- /articles/cuisine/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/ | Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses | cuisine | Moissac, Tarn-et-Garonne, Occitanie
-- /articles/cuisine/week-end-gourmand-a-felletin-en-famille-marche-specialites-creusoises-et-bonnes-adresses/ | Week-end gourmand à Felletin en famille: marché, spécialités creusoises et bonnes adresses | cuisine | Felletin, Creuse, Nouvelle-Aquitaine
-- /articles/cuisine/week-end-gourmand-a-nyons-en-famille-marche-olives-et-bonnes-adresses/ | Week-end gourmand à Nyons en famille: marché, olives et bonnes adresses | cuisine | Nyons, Drôme, Auvergne-Rhône-Alpes
-- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
-- /articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/ | Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit? | parentalite | Eure-et-Loir, Centre-Val de Loire
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ? | parentalite | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-cher-ou-aller-avec-son-tout-petit/ | Lieux d’accueil enfants-parents dans le Cher: où aller avec son tout-petit ? | parentalite | Cher, Centre-Val de Loire
-- /articles/parentalite/laep-dans-la-manche-ou-aller-avec-son-enfant-de-moins-de-6-ans/ | LAEP dans la Manche: où aller avec son enfant de moins de 6 ans ? | parentalite | Manche, Normandie
-- /articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/ | Maison pour les parents à Mulhouse: des ateliers pour mieux vivre le quotidien familial | parentalite | Mulhouse, Haut-Rhin, Grand Est
-- /articles/bons-plans/mulhouse-trois-musees-gratuits-pour-une-journee-culturelle-avec-des-enfants/ | Mulhouse: trois musées gratuits pour une journée culturelle avec des enfants | bons-plans | Mulhouse, Haut-Rhin, Grand Est
-- /articles/parentalite/l-ilot-des-familles-a-tarbes-quels-ateliers-pour-les-parents-d-enfants-de-0-a-6-ans/ | L'îlot des Familles à Tarbes: quels ateliers pour les parents d'enfants de 0 à 6 ans? | parentalite | Tarbes, Hautes-Pyrénées, Occitanie
-- /articles/voyages/mulhouse-sans-voiture-avec-des-enfants-comment-organiser-2-jours/ | Mulhouse sans voiture avec des enfants: comment organiser 2 jours | voyages | Mulhouse, Haut-Rhin, Grand Est
-- /articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/ | Prendre le car liO dans le Tarn avec des enfants: tarifs, billets et réflexes utiles | vie-pratique | Albi, Tarn, Occitanie
-- /articles/vie-pratique/cars-lio-dans-l-herault-en-famille-billets-tram-et-poussettes/ | Cars liO dans l'Hérault en famille: billets, tram et poussettes | vie-pratique | Montpellier, Hérault, Occitanie
-- /articles/vie-pratique/visiter-le-gard-sans-voiture-avec-des-enfants-les-trajets-qui-fonctionnent/ | Visiter le Gard sans voiture avec des enfants: les trajets qui fonctionnent | vie-pratique | Gard, Occitanie
-- /articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/ | Transport scolaire en Ariège: gratuité liO, inscription et aide si aucun car ne dessert votre domicile | vie-pratique | Ariège, Occitanie
-- /articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/ | Visiter le Théâtre antique d’Orange en famille | voyages | Orange, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/voyages/orange-avec-des-enfants-ou-dormir-pour-tout-faire-a-pied/ | Orange avec des enfants: où dormir pour tout faire à pied | voyages | Orange, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes: vacances de février et mars 2027 | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/sorties/mariana-en-famille-du-musee-aux-vestiges-de-la-cite-antique/ | Mariana en famille: du musée aux vestiges de la cité antique | sorties | Lucciana, Haute-Corse, Corse
-- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
-- /articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/ | Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons | cuisine | Vendée, Pays de la Loire
-- /articles/sorties/zoo-des-sables-en-famille-la-visite-d-hiver-et-de-printemps-animaux-horaires-et-budget/ | Zoo des Sables en famille: la visite d'hiver et de printemps, animaux, horaires et budget | sorties | Les Sables-d'Olonne, Vendée, Pays de la Loire
-- /articles/cuisine/petit-epeautre-du-ventoux-quatre-idees-pour-le-cuisiner-en-famille/ | Petit épeautre du Ventoux: quatre idées pour le cuisiner en famille | cuisine | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | Ravioles du Dauphiné: trois repas simples en famille | cuisine | Auvergne-Rhône-Alpes
-- /articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/ | Médiévales de Provins 2027 en famille: dates, billets et conseils | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/evenements/fete-moisson-provins-2026-famille/ | Fête de la Moisson 2026 à Provins: chars de blé et traditions en famille | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/evenements/la-legende-des-chevaliers-a-provins-en-famille-tarifs-horaires-et-conseils-2026/ | La Légende des Chevaliers à Provins en famille: tarifs, horaires et conseils 2026 | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | Noël à Provins 2026: marché médiéval, animations et visites en famille | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/ | ÉduConnect parents: activer son compte et retrouver ses enfants | parentalite
-- /articles/parentalite/laep-dans-le-tarn-ou-aller-avec-son-enfant/ | LAEP dans le Tarn: où aller avec son enfant ? | parentalite | Tarn, Occitanie
-- /articles/vie-pratique/france-services-en-charente-ou-obtenir-de-l-aide-pour-ses-demarches-administratives/ | France services en Charente: où obtenir de l'aide pour ses démarches administratives ? | vie-pratique | Charente, Nouvelle-Aquitaine
-- /articles/parentalite/a-pamandzi-decouvrir-le-laep-avec-son-jeune-enfant/ | À Pamandzi, découvrir le LAEP avec son jeune enfant | parentalite | Pamandzi, Mayotte, Mayotte
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/voyages/zoo-de-thoiry-en-famille-safari-parc-a-pied-et-conseils-de-visite/ | Zoo de Thoiry en famille: safari, parc à pied et conseils de visite | voyages | Thoiry, Yvelines, Île-de-France
-- /articles/activites/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite/ | Wow Safari Thoiry en famille: tarifs 2026, billets et durée | activites | Thoiry, Yvelines, Île-de-France
-- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
-- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
-- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
-- /articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/ | Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates | vie-pratique | Toulouse, Haute-Garonne, Occitanie
-- /articles/bons-plans/cantine-au-college-dans-l-herault-jusqu-a-3-60-d-aide-par-repas/ | Cantine au collège dans l'Hérault: jusqu'à 3,60 € d'aide par repas | bons-plans | Montpellier, Hérault, Occitanie
-- /articles/maison/moustique-tigre-en-haute-garonne-proteger-la-maison-et-le-jardin/ | Moustique tigre en Haute-Garonne: protéger la maison et le jardin | maison | Toulouse, Haute-Garonne, Occitanie
-- /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
-- /articles/voyages/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026 | voyages | Chasseneuil-du-Poitou, Vienne, Nouvelle-Aquitaine
+## En bref
+
+- **Durée la plus équilibrée:** deux jours et une nuit pour une première visite familiale.
+- **Une seule journée:** surtout adaptée aux familles proches du parc, avec des enfants capables d'enchaîner les attractions.
+- **Trois jours jusqu'au 11 octobre 2026:** le troisième jour de Futuroscope peut être offert sur certaines réservations, ce qui rend cette durée plus intéressante même sans Aquascope.
+- **Avec l'Aquascope:** prévoyez un créneau réservé et une demi-journée supplémentaire.
+- **Hébergement:** comparez le forfait officiel avec une réservation séparée aux mêmes dates, puis choisissez un hébergement qui répond réellement à votre famille plutôt qu'une recherche générique.
+
+| Formule | Convient surtout à | Repère tarifaire 2026 |
+| --- | --- | --- |
+| Une journée | Familles proches du parc prêtes à faire des choix | Billet daté à partir de 47 euros par adulte |
+| Deux jours et une nuit | Première visite avec le meilleur équilibre | Séjour officiel à partir de 126,50 euros par adulte |
+| Trois jours et deux nuits | Familles voulant prendre leur temps jusqu'au 11 octobre | Promotion à partir de 172 euros par adulte au lieu de 193 euros |
+| Futuroscope avec Aquascope | Familles souhaitant ajouter une expérience aquatique | Formule à partir de 165,50 euros par adulte; enfant de 5 à 12 ans à partir de 108 euros |
+
+Ces prix d'appel varient selon les dates, l'hôtel et la composition familiale. Ils servent uniquement à comparer les formules avant une simulation complète.
+
+## Une journée, deux jours ou trois jours: quelle durée choisir?
+
+### Une journée pour une première découverte ciblée
+
+Une journée peut convenir si vous habitez à moins de deux heures du parc, si les enfants sont assez grands pour enchaîner les attractions et si vous acceptez de faire des choix. Le billet daté 1 jour est affiché en 2026 à partir de 47 euros par adulte, avec des tarifs variables selon la date. Le spectacle nocturne est inclus lorsqu'il est programmé.
+
+Vérifiez le [calendrier d'ouverture du Futuroscope](https://www.futuroscope.com/fr/infos-pratiques/horaires-calendrier) avant de réserver. Les horaires changent selon les jours et influencent fortement l'intérêt d'une visite sur une seule journée.
+
+Pour acheter l'entrée séparément, [le billet Futuroscope proposé sur Booking.com](https://www.booking.com/attractions/fr/prezfo69w0qm-futuroscope-park.fr.html) est une option actuelle à vérifier pour votre date. Contrôlez le prix final, ce qui est inclus et les conditions avant paiement.
+
+Cette formule est moins adaptée avec de jeunes enfants, un long trajet le matin ou une visite pendant une période très fréquentée. Vous risquez alors de passer une partie de la journée dans les déplacements et les files d'attente.
+
+### Deux jours et une nuit pour le meilleur équilibre
+
+Pour la majorité des familles, deux jours et une nuit représentent le compromis le plus confortable. Le premier jour permet de découvrir les attractions principales sans courir. Le second sert à compléter les expériences manquées, revenir vers les préférées des enfants et profiter des espaces plus calmes.
+
+Le Futuroscope propose des séjours comprenant les billets, une nuit et le petit déjeuner. Le prix d'appel 2026 est affiché à partir de 126,50 euros par adulte pour deux jours et une nuit dans la formule la moins chère. Ce montant varie selon la date, l'hôtel et l'occupation de la chambre. Des frais de dossier, l'assurance facultative et la taxe de séjour peuvent s'ajouter.
+
+Vérifiez le [détail du séjour Futuroscope deux jours et une nuit](https://www.futuroscope.com/fr/offres/prix-appel-billet-hotel), puis comparez le coût total avec des billets et un hébergement réservés séparément.
+
+### Trois jours: une vraie option tant que le troisième jour est offert
+
+Jusqu'au 11 octobre 2026, le Futuroscope met en avant une offre qui rend trois jours nettement plus compétitifs: pour une visite éligible de trois jours consécutifs, le troisième jour est offert. Le billet 3 jours est alors annoncé au prix du billet 2 jours, à partir de 81 euros par adulte au lieu de 102 euros. Le séjour 3 jours et 2 nuits avec petits déjeuners est annoncé à partir de 172 euros par adulte au lieu de 193 euros.
+
+L'offre est soumise aux dates, disponibilités et conditions précisées par le parc et ne s'applique pas à l'Aquascope. Consultez donc les [conditions de l'offre troisième jour gratuit](https://www.futuroscope.com/fr/offres/offre-3eme-jour-gratuit) pour votre date avant de choisir entre deux et trois jours.
+
+Trois jours restent particulièrement intéressants lorsque les enfants ont besoin de pauses fréquentes ou lorsque le trajet justifie un vrai court séjour. Si vous préférez consacrer une partie du troisième jour à Poitiers plutôt qu'au parc, notre [itinéraire de 3 jours à Poitiers et au Futuroscope](/articles/voyages/futuroscope-et-poitiers-en-famille-pendant-3-jours-itineraire-pratique/) propose un programme jour par jour.
+
+### Ajouter l'Aquascope sans surcharger le séjour
+
+L'Aquascope est un parc aquatique intérieur de 6 000 m² avec huit toboggans, un espace pour les jeunes enfants et une eau annoncée à 29 degrés toute l'année. La réservation d'un créneau est obligatoire et la durée de visite estimée est de trois à quatre heures.
+
+La formule Futuroscope et Aquascope est proposée sur deux ou trois jours. Le prix d'appel officiel est affiché à partir de 165,50 euros par adulte pour deux jours, une nuit et l'option Aquascope. L'enfant de 5 à 12 ans logé dans la chambre des parents est annoncé à partir de 108 euros. Les moins de 5 ans bénéficient de la gratuité selon les conditions de l'offre.
+
+Consultez les [conditions du séjour Futuroscope et Aquascope](https://www.futuroscope.com/fr/offres/sejour-futuroscope-aquascope) avant de choisir. Ne passez pas automatiquement à trois jours uniquement pour ajouter l'Aquascope: vérifiez d'abord le créneau disponible et le rythme que les enfants peuvent réellement suivre.
+
+## Hôtel du parc ou hôtel indépendant: comment décider?
+
+Un hôtel du resort simplifie l'organisation. Certains établissements sont accessibles à pied et l'Hôtel du Futuroscope dispose d'un accès direct. Les formules officielles regroupent les billets et la chambre, ce qui facilite la comparaison du coût total.
+
+Un hôtel indépendant peut cependant être plus intéressant si vous cherchez une vraie chambre familiale, davantage de services pour les enfants, une annulation différente ou un logement avec cuisine.
+
+Pour une famille de quatre ou cinq personnes qui veut rester près du parc, [The Originals City, Hôtel Alteora sur Booking.com](https://www.booking.com/hotel/fr/comfort-hotel-alteora-poitiers-nord.html) propose des chambres familiales. L'établissement est proche du Futuroscope et dispose notamment d'un parking gratuit, d'une salle de jeux, d'un mini-golf et d'une piscine extérieure saisonnière. Vérifiez la capacité exacte de la chambre disponible, le petit déjeuner et les conditions pour vos dates.
+
+Pour une famille jusqu'à six personnes qui préfère une cuisine et plusieurs couchages, [cet appartement T3 près du Futuroscope sur Abritel](https://www.abritel.fr/location-vacances/p5400042a) propose deux chambres, une cuisine, un jardin et du stationnement. Ce type de logement devient surtout intéressant pour plusieurs nuits, lorsque préparer certains repas sur place compte davantage qu'un service hôtelier.
+
+Ne comparez pas uniquement le prix affiché de la chambre. Ajoutez le parking, le petit déjeuner, le temps de trajet jusqu'au parc et les éventuels frais d'annulation. Une chambre légèrement plus chère à distance piétonne peut revenir moins cher qu'un hébergement éloigné nécessitant deux journées de stationnement.
+
+## Quel budget prévoir pour une famille?
+
+Le budget exact dépend de la date et de l'âge des enfants, mais vous pouvez le construire avec cinq postes simples:
+
+1. les billets ou le forfait hôtel et billets;
+2. la chambre et le petit déjeuner;
+3. le transport et le parking;
+4. les repas;
+5. les options comme l'Aquascope, un pass ou une assurance.
+
+Pour une visite en voiture, le parking du parc coûte officiellement 13 euros pour une journée complète ou 8 euros à partir de 14 h. L'accès routier se fait par la sortie 28 de l'autoroute A10. La gare du Futuroscope permet également un accès direct au parc par une passerelle piétonne selon les horaires des trains. Retrouvez les informations à jour sur la page officielle [Venir au Futuroscope](https://www.futuroscope.com/fr/infos-pratiques/venir-au-futuroscope).
+
+Pour éviter une mauvaise comparaison, calculez deux totaux complets:
+
+- formule officielle avec hôtel, billets, petit déjeuner, frais et taxe de séjour;
+- billets seuls, hôtel séparé, petit déjeuner, parking et déplacements.
+
+La solution la moins chère n'est pas toujours celle qui affiche le tarif d'appel le plus bas.
+
+## Le parc convient-il aux jeunes enfants?
+
+Le Futuroscope propose plusieurs expériences accessibles à partir de 0,90 mètre, notamment dans l'espace Futuropolis. Certaines attractions demandent 1,05 mètre ou 1,20 mètre. Mesurer les enfants avant la réservation aide à savoir combien d'attractions leur seront réellement accessibles.
+
+Le parc recommande de faire mesurer l'enfant aux points d'information pour obtenir un bracelet correspondant à sa taille. Une solution de relais pour les jeunes enfants peut être proposée lorsque l'un des parents doit rester avec un enfant trop petit pour une attraction.
+
+Consultez la sélection officielle des [attractions pour les plus jeunes](https://www.futuroscope.com/fr/xperiences/futuroscope/theme/pour-les-plus-jeunes). Avec un enfant de moins de 0,90 mètre, privilégiez un séjour sans programme trop chargé et vérifiez les conditions de chaque attraction.
+
+## La méthode la plus simple pour réserver
+
+Commencez par choisir la durée selon votre trajet et l'âge des enfants. Comparez ensuite le forfait officiel avec une réservation séparée aux mêmes dates. Ajoutez enfin les coûts souvent oubliés: parking, petit déjeuner, taxe de séjour, frais de dossier et repas.
+
+Si trois jours vous tentent avant le 11 octobre, vérifiez d'abord l'éligibilité à l'offre du troisième jour gratuit. Si vous ajoutez l'Aquascope, réservez le créneau avant de figer le reste du programme.
+
+En pratique, deux jours et une nuit restent le meilleur point de départ pour une première visite familiale. Trois jours deviennent beaucoup plus intéressants pendant la période de promotion, tandis qu'une journée convient surtout aux familles proches du parc et prêtes à sélectionner leurs priorités.
+
+Si vous préparez une visite pendant les vacances de la Toussaint, notre guide [Futuroween 2026 au Futuroscope avec des enfants](/articles/voyages/futuroween-2026-futuroscope-billet-programme-enfants/) regroupe les informations saisonnières sans alourdir ce guide général.
+
+## Questions fréquentes
+
+### Une journée suffit-elle pour visiter le Futuroscope en famille?
+
+Oui, si vous habitez à proximité, que les enfants supportent une journée soutenue et que vous acceptez de sélectionner les attractions. Deux jours sont plus confortables pour une première visite.
+
+### L'Aquascope est-il inclus dans le billet du Futuroscope?
+
+Pas automatiquement. Il dépend de la formule choisie et nécessite un créneau réservé. Vérifiez précisément ce qui est inclus avant le paiement.
+
+### Deux jours et une nuit sont-ils vraiment nécessaires?
+
+Ce n'est pas obligatoire, mais c'est le format le plus équilibré pour découvrir le parc sans concentrer le trajet, les files d'attente et les attractions sur une seule journée.
+
+### Trois jours valent-ils le coup en 2026?
+
+Oui, surtout tant que l'offre du troisième jour gratuit s'applique à vos dates. Hors promotion, trois jours se justifient davantage pour un rythme lent, un long trajet ou un séjour combiné avec d'autres activités.
+
+### Hôtel du parc ou hôtel indépendant: lequel choisir?
+
+Comparez le coût total aux mêmes dates. Un hôtel du parc simplifie les déplacements; un établissement indépendant ou un appartement peut mieux convenir à une famille de quatre à six personnes, notamment si vous avez besoin de plusieurs couchages ou d'une cuisine.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/voyages/disneyland-paris-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Disneyland Paris en famille en 2026: combien de jours, quel hôtel et quel budget prévoir | voyages | Chessy, Seine-et-Marne, Île-de-France
 - /articles/voyages/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Puy du Fou en famille en 2027: 1, 2 ou 3 jours, billets, Cinéscénie et budget | voyages | Les Epesses, Vendée, Pays de la Loire
 - /articles/voyages/zooparc-de-beauval-en-famille-en-2026-un-ou-deux-jours-quel-hotel-et-quel-budget-prevoir/ | ZooParc de Beauval: billets, 1 ou 2 jours, hôtel et budget 2026 | voyages | Saint-Aignan, Loir-et-Cher, Centre-Val de Loire
-- /articles/bons-plans/carte-tattoo-isere-2026-2027-comment-obtenir-60-a-120-pour-les-activites-d-un-collegien/ | Carte Tattoo Isère 2026-2027: comment obtenir 60 à 120 € pour les activités d'un collégien | bons-plans | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/carte-okay-savoie-2026-2027-comment-obtenir-et-utiliser-les-80-du-collegien/ | Carte OKAY Savoie 2026-2027: comment obtenir et utiliser les 80 € du collégien | vie-pratique | Chambéry, Savoie, Auvergne-Rhône-Alpes
-- /articles/bons-plans/carte-top-dep-art-comment-utiliser-les-45-et-les-4-sorties-offertes-dans-la-drome/ | Carte Top Dép'Art: comment utiliser les 45 € et les 4 sorties offertes dans la Drôme | bons-plans | Valence, Drôme, Auvergne-Rhône-Alpes
-- /articles/cuisine/ravioles-du-dauphine-en-isere-bien-les-choisir-et-reussir-leur-cuisson/ | Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson | cuisine | Isère, Auvergne-Rhône-Alpes
-- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
-- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
-- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
-- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
-- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
-- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
-- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël | evenements | Angers, Maine-et-Loire, Pays de la Loire
-- /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
-- /articles/vie-pratique/garde-d-enfants-sur-horaires-atypiques-a-angers-qui-peut-demander-l-aide-du-ccas/ | Garde d'enfants sur horaires atypiques à Angers: qui peut demander l'aide du CCAS? | vie-pratique | Angers, Maine-et-Loire, Pays de la Loire
-- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
-- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
-- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
-- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
-- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
-- /articles/maison/composteur-gratuit-a-metz-le-bon-modele-selon-votre-logement/ | Composteur gratuit à Metz: le bon modèle selon votre logement | maison | Metz, Moselle, Grand Est
-- /articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/ | Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026 | maison | Caen, Calvados, Normandie
-- /articles/sorties/dragon-de-calais-en-famille-embarquer-ou-l-observer-depuis-la-plage/ | Dragon de Calais en famille: embarquer ou l’observer depuis la plage | sorties | Calais, Pas-de-Calais, Hauts-de-France
-- /articles/maison/decheteries-mobiles-a-lyon-que-peut-on-deposer-et-quand-preferer-une-decheterie-fixe/ | Déchèteries mobiles à Lyon: que peut-on déposer et quand préférer une déchèterie fixe? | maison | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/activites/musee-soulages-a-rodez-les-activites-famille-a-reserver-pour-l-ete-2026/ | Musée Soulages à Rodez en famille: que faire en septembre 2026? | activites | Rodez, Aveyron, Occitanie
+- /articles/voyages/parc-asterix-en-famille-en-2026-une-ou-deux-journees-quel-hotel-et-quel-budget-prevoir/ | Parc Astérix en famille en 2026: une ou deux journées, quel hôtel et quel budget prévoir | voyages | Plailly, Oise, Hauts-de-France
+- /articles/voyages/vulcania-en-famille-en-2026-un-ou-deux-jours-ou-dormir-et-quel-budget-prevoir/ | Vulcania en famille: 1 ou 2 jours, tarifs et hébergements 2026 | voyages | Saint-Ours-les-Roches, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/voyages/futuroween-2026-futuroscope-billet-programme-enfants/ | Futuroween 2026 au Futuroscope: billet, programme et conseils avec des enfants | voyages | Chasseneuil-du-Poitou, Vienne, Nouvelle-Aquitaine
+- /articles/voyages/futuroscope-et-poitiers-en-famille-pendant-3-jours-itineraire-pratique/ | 3 jours à Poitiers et au Futuroscope en famille: itinéraire jour par jour | voyages | Poitiers, Vienne, Nouvelle-Aquitaine
+- /articles/activites/futuroscope-en-famille-choisir-les-attractions-selon-la-taille-et-les-envies/ | Futuroscope en famille: choisir les attractions selon la taille et les envies | activites | Chasseneuil-du-Poitou, Vienne, Nouvelle-Aquitaine
+- /articles/voyages/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026 | voyages | Chasseneuil-du-Poitou, Vienne, Nouvelle-Aquitaine
+- /articles/evenements/gamers-assembly-2027-a-poitiers-visiter-le-festival-en-famille/ | Gamers Assembly 2027 à Poitiers: visiter le festival en famille | evenements | Poitiers, Vienne, Nouvelle-Aquitaine
+- /articles/voyages/domaine-de-dienne-en-famille-quel-hebergement-insolite-choisir/ | Domaine de Dienné en famille: quel hébergement insolite choisir? | voyages | Dienné, Vienne, Nouvelle-Aquitaine
+- /articles/sorties/chauvigny-en-famille-cite-medievale-et-deux-chasses-aux-tresors/ | Chauvigny en famille: cité médiévale et deux chasses aux trésors | sorties | Chauvigny, Vienne, Nouvelle-Aquitaine
+- /articles/bons-plans/abbaye-de-saint-savin-en-famille-tarifs-gratuites-et-visite-avec-les-enfants/ | Abbaye de Saint-Savin en famille: tarifs, gratuités et visite avec les enfants | bons-plans | Saint-Savin, Vienne, Nouvelle-Aquitaine
+- /articles/parentalite/espace-mendes-france-a-poitiers-en-famille-que-faire-selon-l-age/ | Espace Mendès France à Poitiers en famille: que faire selon l’âge ? | parentalite | Poitiers, Vienne, Nouvelle-Aquitaine
+- /articles/cuisine/entre-terre-et-miel-a-marnay-decouvrir-le-miel-en-famille/ | Entre Terre et Miel à Marnay: découvrir le miel en famille | cuisine | Marnay, Vienne, Nouvelle-Aquitaine
+- /articles/maison/renover-son-logement-a-grand-poitiers-par-ou-commencer-avant-de-signer-les-devis/ | Rénover son logement à Grand Poitiers: par où commencer avant de signer les devis | maison | Poitiers, Vienne, Nouvelle-Aquitaine
+- /articles/vie-pratique/bus-gratuit-a-poitiers-pour-les-moins-de-12-ans-quelle-carte-faut-il-prevoir/ | Bus gratuit à Poitiers pour les moins de 12 ans: quelle carte faut-il prévoir ? | vie-pratique | Poitiers, Vienne, Nouvelle-Aquitaine
+- /articles/activites/vallee-des-singes-a-romagne-combien-de-temps-prevoir-pour-la-visite/ | Vallée des Singes à Romagne: combien de temps prévoir pour la visite? | activites | Romagne, Vienne, Nouvelle-Aquitaine
 - /articles/voyages/vendome-en-famille-chateau-en-ruines-bras-du-loir-et-abbaye-en-une-journee/ | Vendôme en famille: château en ruines, bras du Loir et abbaye en une journée | voyages | Vendôme, Loir-et-Cher, Centre-Val de Loire
 - /articles/voyages/titanic-en-vr-a-nantes-en-famille-plonger-sur-l-epave-puis-monter-a-bord-en-1912/ | Titanic en VR à Nantes en famille: plonger sur l'épave puis monter à bord en 1912 | voyages | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/maison/maison-froide-en-haute-saone-le-conseil-gratuit-a-demander-avant-tout-devis-de-renovation/ | Maison froide en Haute-Saône: le conseil gratuit à demander avant tout devis de rénovation | maison | Haute-Saône, Bourgogne-Franche-Comté
-- /articles/sorties/cite-de-l-espace-a-toulouse-en-famille-pokemon-lunexplorer-et-le-bon-rythme-de-visite/ | Cité de l'espace à Toulouse en famille: Pokémon, LuneXplorer et le bon rythme de visite | sorties | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/dinosaures-aux-bassins-des-lumieres-a-bordeaux-la-sortie-immersive-a-faire-en-famille-cet-hiver/ | Dinosaures aux Bassins des Lumières à Bordeaux: la sortie immersive à faire en famille cet hiver | activites | Bordeaux, Gironde, Nouvelle-Aquitaine
 - /articles/voyages/saint-emilion-en-famille-eglise-souterraine-ruelles-et-chasse-au-tresor/ | Saint-Émilion en famille: église souterraine, ruelles et chasse au trésor | voyages | Saint-Émilion, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/cite-immersive-viking-a-rouen-en-famille-parcours-age-des-enfants-et-tarifs/ | Cité Immersive Viking à Rouen en famille: parcours, âge des enfants et tarifs | evenements | Rouen, Seine-Maritime, Normandie
-- /articles/vie-pratique/loi-montagne-en-savoie-pneus-hiver-chaines-ou-chaussettes-jusqu-au-31-mars-2027/ | Loi Montagne en Savoie: pneus hiver, chaînes ou chaussettes jusqu'au 31 mars 2027 | vie-pratique | Savoie, Auvergne-Rhône-Alpes
 - /articles/voyages/petite-terre-en-famille-le-lac-dziani-moya-et-dzaoudzi-en-une-journee/ | Petite-Terre en famille: le lac Dziani, Moya et Dzaoudzi en une journée | voyages | Mayotte, Mayotte
-- /articles/voyages/tour-eiffel-en-famille-sommet-ou-2e-etage-quel-billet-choisir-selon-l-age-des-enfants/ | Tour Eiffel en famille: sommet ou 2e étage, quel billet choisir selon l'âge des enfants ? | voyages | Paris, Paris, Île-de-France
-- /articles/maison/equiper-sa-maison-en-sarthe-aide-caf-jusqu-a-600-envie-maine-et-occasion-solidaire/ | Équiper sa maison en Sarthe: aide Caf jusqu'à 600 €, Envie Maine et occasion solidaire | maison | Sarthe, Pays de la Loire
-- /articles/voyages/la-mangrove-de-genipa-en-famille-en-bateau-depuis-les-trois-ilets/ | La mangrove de Génipa en famille, en bateau depuis les Trois-Îlets | voyages | Les Trois-Îlets, Martinique, Martinique
-- /articles/activites/manoir-de-l-automobile-a-loheac-en-famille-400-vehicules-vieux-metiers-et-visite-gratuite-avant-10-ans/ | Manoir de l'Automobile à Lohéac en famille: 400 véhicules, vieux métiers et visite gratuite avant 10 ans | activites | Lohéac, Ille-et-Vilaine, Bretagne
-- /articles/sorties/canoe-raft-sur-la-riviere-des-marsouins-une-premiere-descente-en-famille-a-saint-benoit/ | Canoë raft sur la rivière des Marsouins: une première descente en famille à Saint-Benoît | sorties | Saint-Benoît, La Réunion, La Réunion
-- /articles/activites/chateau-de-la-buzine-en-famille-sempe-le-petit-nicolas-et-le-parc-de-pagnol-a-marseille/ | Château de la Buzine en famille: Sempé, le Petit Nicolas et le parc de Pagnol à Marseille | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/activites/aquarium-de-paris-en-famille-meduses-requins-et-spectacles-compris-dans-le-billet/ | Aquarium de Paris en famille: méduses, requins et spectacles compris dans le billet | activites | Paris, Paris, Île-de-France
-- /articles/bons-plans/musees-et-bibliotheques-gratuits-a-nimes-ce-que-les-familles-paient-vraiment/ | Musées et bibliothèques gratuits à Nîmes: ce que les familles paient vraiment | bons-plans | Nîmes, Gard, Occitanie
-- /articles/sorties/gouffre-de-proumeyssac-avec-des-enfants-visite-classique-ou-descente-en-nacelle/ | Gouffre de Proumeyssac avec des enfants: visite classique ou descente en nacelle ? | sorties | Audrix, Dordogne, Nouvelle-Aquitaine
-- /articles/voyages/saint-laurent-du-maroni-en-famille-deux-jours-entre-le-camp-de-la-transportation-et-le-maroni/ | Saint-Laurent-du-Maroni en famille: deux jours entre le camp de la Transportation et le Maroni | voyages | Saint-Laurent-du-Maroni, Guyane, Guyane
-- /articles/maison/prime-air-bois-dans-l-est-lyonnais-jusqu-a-2-800-euros-pour-remplacer-un-vieux-poele-ou-une-cheminee-ouverte/ | Prime Air Bois dans l'Est lyonnais: jusqu'à 2 800 euros pour remplacer un vieux poêle ou une cheminée ouverte | maison | Rhône, Auvergne-Rhône-Alpes
-- /articles/sorties/a-sainte-rose-decouvrir-le-grand-cul-de-sac-marin-en-bateau-en-famille/ | À Sainte-Rose, découvrir le Grand Cul-de-Sac Marin en bateau en famille | sorties | Sainte-Rose, Guadeloupe, Guadeloupe
-- /articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/ | Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents | parentalite | Amiens, Somme, Hauts-de-France
-- /articles/activites/musee-unterlinden-en-famille-partir-a-la-rencontre-des-monstres-a-colmar/ | Musée Unterlinden en famille: partir à la rencontre des monstres à Colmar | activites | Colmar, Haut-Rhin, Grand Est
-- /articles/maison/ressourceries-du-val-de-marne-ou-donner-chiner-et-reparer-pour-la-maison-en-famille/ | Ressourceries du Val-de-Marne: où donner, chiner et réparer pour la maison en famille ? | maison | Val-de-Marne, Île-de-France
-- /articles/evenements/festi-bocca-2027-a-bonifacio-un-week-end-gourmand-en-famille-dans-la-citadelle/ | Festi Bocca 2027 à Bonifacio: un week-end gourmand en famille dans la citadelle | evenements | Bonifacio, Corse-du-Sud, Corse
-- /articles/voyages/chartres-en-famille-le-temps-d-un-week-end-cathedrale-mosaiques-et-basse-ville/ | Chartres en famille le temps d'un week-end: cathédrale, mosaïques et basse ville | voyages | Chartres, Eure-et-Loir, Centre-Val de Loire
-- /articles/bons-plans/bus-gratuits-le-week-end-a-quimper-comment-en-profiter-en-famille/ | Bus gratuits le week-end à Quimper: comment en profiter en famille | bons-plans | Quimper, Finistère, Bretagne
 
 ### Historique Radar lié
 
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
-- opportunity | /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | 2026-10-13T05:01:12.150Z
-- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | 2026-12-11T23:33:30.198Z
-- opportunity | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-10-16T17:46:42.470Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-07T00:30:17.397Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
-- opportunity | /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | 2026-10-19T13:54:07.745Z
-- opportunity | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-10-28T15:29:23.387Z
-- refresh | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-11-17T22:37:09.520Z
-- refresh | /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | 2026-12-19T08:56:06.257Z
-- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
-- opportunity | /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | 2026-10-24T03:31:56.628Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-12-17T03:28:44.906Z
-- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
+- refresh | /articles/vie-pratique/bus-gratuit-a-poitiers-pour-les-moins-de-12-ans-quelle-carte-faut-il-prevoir/ | 2026-11-02T13:56:41.474Z
 - refresh | /articles/voyages/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | 2026-12-15T18:53:00.371Z
-- refresh | /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | 2026-12-07T16:30:41.322Z
-- opportunity | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-10-30T12:36:12.349Z
-- refresh | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-11-21T23:34:21.270Z
-- refresh | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-12-10T18:29:24.261Z
-- refresh | /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | 2026-12-10T03:29:43.787Z
-- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
-- opportunity | /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | 2026-10-11T11:27:54.175Z
-- opportunity | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-03T03:34:06.534Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
-- refresh | /articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/ | 2026-11-30T08:37:37.808Z
-- refresh | /articles/vie-pratique/transport-scolaire-en-ariege-gratuite-lio-inscription-et-aide-si-aucun-car-ne-dessert-votre-domicile/ | 2026-12-15T12:49:46.041Z
-- refresh | /articles/activites/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite/ | 2026-12-22T10:22:12.980Z
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-20261223-1013-la-pmi-dans-le-nord-de-la-grossesse-aux-6-ans-de-l-enfant-titre-de-tra
-- HEAD: publication: phase 2 20261223-1013-la-pmi-dans-le-nord-de-la-grossesse-aux-6-ans-de-l-enfant-titre-de-tra
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
----
-category: "parentalite"
-title: "PMI dans le Nord: consultations gratuites, ateliers et visites à domicile"
-subtitle: "De la grossesse aux 6 ans de l'enfant, un service du Département ouvert à toutes les familles"
-summary: "Dans le Nord, la PMI accompagne gratuitement futurs parents et enfants de moins de 6 ans: consultations, visites à domicile, ateliers et psychologues."
-keywords:
-  - "PMI Nord"
-  - "Protection maternelle et infantile"
-  - "consultation PMI gratuite"
-  - "Maisons Nord Solidarités"
-location:
-  department: "Nord"
-  region: "Hauts-de-France"
-sources:
-  - title: "Département du Nord, ce que le Département fait pour l'enfance"
-    url: "https://info.lenord.fr/ce-que-le-departement-fait-pour-lenfance"
-  - title: "Département du Nord, règlement départemental d'aide sociale, fiche PMI"
-    url: "https://rdas.lenord.fr/protection-maternelle-infantile-pmi"
-  - title: "Département du Nord, accompagnement par la Protection maternelle et infantile"
-    url: "https://services.lenord.fr/accompagnement-par-la-protection-maternelle-et-infantile-pmi"
----
-
-La Protection maternelle et infantile, ou PMI, n'est pas réservée aux familles en difficulté. Dans le Nord, ce service du Département accompagne les futurs parents dès la grossesse, puis les enfants jusqu'à leurs 6 ans. On y trouve des consultations de prévention, des visites à domicile, des ateliers pour les parents et l'écoute de psychologues, près de chez soi, dans les Maisons Nord Solidarités et leurs points d'accueil.
-
-Le Département annonce 362 points d'accueil dans tout le Nord et 780 professionnels: médecins, sages-femmes, puéricultrices, infirmiers, psychologues, mais aussi psychomotriciens et éducateurs de jeunes enfants selon les actions. L'idée est simple: poser ses questions tôt, sans attendre que le petit souci devienne un vrai problème, comme l'explique le Département dans [sa présentation de l'action pour l'enfance](https://info.lenord.fr/ce-que-le-departement-fait-pour-lenfance).
-
-## C'est gratuit, sans avance de frais
-
-Toutes les prestations de la PMI sont gratuites pour les familles. Pour les consultations médicales, il n'y a pas d'avance de frais: la prise en charge se fait sur présentation de la carte Vitale. Le [règlement départemental d'aide sociale du Nord](https://rdas.lenord.fr/protection-maternelle-infantile-pmi) précise aussi que les prestations médicales restent gratuites pour les personnes sans couverture sociale ou qui souhaitent garder le secret.
-
-Concrètement, vous n'avez pas à choisir entre la PMI et votre médecin habituel. La PMI fait de la prévention: suivi de la grossesse, examens de santé de l'enfant, vaccinations, dépistages et conseils. Si un bilan fait apparaître une difficulté, l'équipe oriente la famille vers le professionnel de santé adapté.
-
-## Pendant la grossesse, puis après la naissance
-
-Dès le début de la grossesse, la PMI propose des consultations prénatales avec des sages-femmes, des médecins et des puéricultrices. Le suivi peut aussi se faire à domicile, avec une sage-femme du Département. C'est dans ce cadre que sont proposés l'entretien prénatal précoce, des séances de préparation à la naissance et à la parentalité, puis l'entretien post-natal précoce après l'accouchement.
-
-Après la naissance, une sage-femme ou une puéricultrice de PMI peut venir à votre domicile si vous le souhaitez. Ces visites servent à faire le point sur les soins du bébé, l'allaitement, le sommeil, le retour à la maison, et tout ce qui paraît évident vu de l'extérieur mais beaucoup moins à 3 heures du matin.
-
-Le Département porte une attention particulière aux 1 000 premiers jours, de la conception aux 2 ans de l'enfant. Dans le Nord, 80 professionnels sont référents sur cette période, où se construisent l'attachement, le langage et une grande partie du développement.
-
-## Jusqu'à 6 ans: consultations et bilan en maternelle
-
-Pour les enfants de moins de 6 ans, les consultations infantiles de prévention réunissent médecins, puéricultrices et psychologues. Elles permettent de suivre la croissance et le développement, de réaliser les examens de santé obligatoires, de vérifier les vaccinations et de dépister d'éventuels troubles du développement.
-
-Entre 3 et 4 ans, la PMI organise un bilan de santé, en école maternelle ou en consultation, en présence des parents. On y échange sur les modes de vie de l'enfant, on surveille sa croissance et son développement physique, psychomoteur et affectif, et on dépiste tôt les difficultés de vision, d'audition, de langage ou de comportement. Les vaccinations sont aussi vérifiées à cette occasion.
-
-Ce bilan ne remplace ni l'école ni le médecin de famille: il sert à repérer ce qui mérite un avis plus poussé avant que l'enfant ne soit gêné dans ses apprentissages.
-
-## Bien plus que des consultations
-
-La PMI du Nord compte 90 psychologues pour accompagner les jeunes parents et leurs enfants jusqu'à 6 ans. Fatigue, doute, pleurs qui ne passent pas, place du deuxième parent, famille monoparentale: ce sont des sujets que l'on peut y aborder sans passer par un cabinet libéral.
-
-Les équipes organisent aussi régulièrement des ateliers pratiques de parentalité: allaitement, portage, massage des tout-petits. On y apprend des gestes concrets, et on y rencontre d'autres parents du secteur, ce qui compte beaucoup quand on vient d'arriver dans une commune ou quand l'entourage est loin.
-
-La PMI a également un rôle dans l'accueil des jeunes enfants: elle assure le suivi, l'accompagnement et le contrôle des modes d'accueil, crèches, jardins d'enfants, assistants maternels et maisons d'assistants maternels. Ce n'est donc pas elle qui garde votre enfant, mais elle fait partie des services qui veillent à la qualité de cet accueil, comme le rappelle la [page du Département sur l'accompagnement par la PMI](https://services.lenord.fr/accompagnement-par-la-protection-maternelle-et-infantile-pmi).
-
-Pour les futurs parents, le Département propose en plus l'infolettre gratuite « Être parent », pensée pour vivre la grossesse plus sereinement. Les jeunes parents peuvent aussi écouter le podcast « Doudou m'a dit », créé en partenariat avec la PMI du Nord.
-
-## Comment prendre rendez-vous
-
-Le rendez-vous se prend auprès du service de PMI le plus proche de chez vous, à partir des Maisons Nord Solidarités. C'est la porte d'entrée pour les consultations infantiles comme pour le suivi prénatal.
-
-La réservation en ligne n'est pas généralisée: le Département l'expérimente pour deux services seulement, Tourcoing-Neuville et Haubourdin-La Bassée. Ailleurs, il faut donc contacter directement la Maison Nord Solidarités de son secteur. La page départementale de la PMI donne accès à la carte et à la liste des points d'accueil du Nord, ce qui permet de repérer le plus proche avant d'appeler.
-
-Si vous attendez un enfant ou si votre enfant a moins de 6 ans, le plus simple est de pousser la porte une première fois, même sans question précise. C'est exactement pour cela que le service existe.
-
-
-### Publication en cours
-
-- Branche: automation/publication-region-20261223-1054-le-son-et-lumiere-ainsi-blois-vous-est-conte-au-chateau-royal-de-blois
-- HEAD: publication: phase 1 le-son-et-lumiere-ainsi-blois-vous-est-conte-au-chateau-royal-de-blois
-
-## Sujet retenu
-
-Le son et lumière « Ainsi Blois vous est conté » au château royal de Blois (Loir-et-Cher, Centre-Val de Loire), saison 2027. Titre de travail : « Son et lumière de Blois en famille : à quel âge y aller et comment organiser la soirée ? »
-
-C'est un spectacle nocturne de 45 minutes projeté sur les quatre façades de la cour du château royal de Blois, qui raconte mille ans d'histoire du château et de la France avec des voix connues (Robert Hossein, Pierre Arditi, Fabrice Luchini selon la présentation officielle). La saison 2027 est annoncée par le château du 27 mars au 6 novembre 2027, tous les soirs sauf les 21 juin et 11 septembre, avec des horaires qui changent selon la période : 22 h fin mars et en avril, 22 h 30 de mai à août, 21 h 30 du 1er au 25 septembre, puis 19 h 15 du 23 octobre au 6 novembre pendant les vacances de la Toussaint. L'angle principal n'est pas le seul spectacle : c'est la soirée complète en famille à Blois, du choix de la période selon l'âge des enfants au billet combiné avec la visite de jour, en passant par le retour à l'hébergement après une séance tardive.
-
-## Besoin du lecteur
-
-Le lecteur doit pouvoir décider si ce spectacle convient à ses enfants et organiser la soirée sans mauvaise surprise. Il doit comprendre ce que montre le spectacle, combien de temps il dure, qu'il se suit debout dans la cour sans places assises (siège pliant autorisé pour les personnes qui supportent mal la station debout, à revérifier sur la page officielle), qu'il n'est pas annulé en cas de mauvais temps, et qu'une scène peut impressionner les plus jeunes selon l'avertissement de l'organisateur rapporté par plusieurs sources, à confirmer sur le site officiel avant rédaction. Il doit aussi savoir quelle période choisir selon l'âge : les séances de 22 h et 22 h 30 conviennent plutôt aux enfants plus grands, la séance de 19 h 15 à la Toussaint est la plus simple avec des enfants plus jeunes, et septembre à 21 h 30 est un compromis. Enfin, il doit comprendre la différence entre le billet du spectacle seul, le billet de visite de jour et le billet combiné, la gratuité pour les moins de 6 ans, l'absence de réservation de date imposée, l'ouverture de la billetterie 30 minutes avant la séance, et l'intérêt de dormir à Blois même plutôt que de reprendre la route ou le train après 23 h.
-
-## Valeur éditoriale
-
-Fam Space peut apporter ce que la page officielle ne dit pas : un tri honnête par âge et par période, alors que la plupart des présentations vendent le spectacle sans parler de l'heure tardive, du bruit, de la station debout ni de la scène qui peut impressionner les petits. L'article peut comparer concrètement les quatre périodes de la saison 2027 pour une famille, expliquer quand le billet combiné château et spectacle vaut le coup par rapport aux deux billets séparés, et proposer un déroulé de journée réaliste à Blois : visite du château en journée sans tout enchaîner, pause, dîner tôt, puis spectacle. Il peut aussi signaler les deux soirées sans spectacle (21 juin et 11 septembre 2027) et le fait que la saison ne couvre pas tout l'automne, seulement les vacances de la Toussaint après le 25 septembre, ce qui évite aux familles de prévoir une soirée en octobre hors vacances. Le sujet a une longue durée d'utilité, de fin mars à début novembre 2027, et ne double aucun article récent de la région : aucun article récent ne porte sur Blois ni sur ce spectacle.
-
-## Affiliation
-
-- Billets, offre principale vérifiée : Tiqets, « Royal Château de Blois: Sound and Light Show », billet du seul spectacle son et lumière, URL exacte : https://www.tiqets.com/en/blois-attractions-c67107/tickets-for-royal-chateau-de-blois-sound-and-light-show-p1008267/ . La fiche Tiqets du château confirme l'existence de ce produit distinct de l'entrée de jour. Le prix et les conditions exactes du billet Tiqets (annulation, validité, gratuité des moins de 6 ans) devront être revérifiés sur la fiche au moment de la rédaction, sans reprendre les tarifs officiels du château comme s'ils étaient ceux de Tiqets.
-- Hébergement secondaire vérifié, pour les familles qui dorment à Blois après la séance : Expedia.fr, ibis budget Blois Centre, 4 rue Jean Moulin, 41000 Blois, à quelques minutes à pied du château royal selon la fiche, avec une chambre familiale de 38 m² pour 4 personnes (2 lits doubles) et des lits bébé gratuits annoncés, URL exacte : https://www.expedia.fr/Blois-Hotel-Ibis-Budget-Blois-Centre.h17083664.Description-Hotel . Les tarifs et disponibilités dépendent des dates et devront être présentés de façon conditionnelle, à vérifier à la réservation.
-- Aucune autre offre n'est retenue à ce stade : pas de location de voiture ni de transfert, le château étant en centre-ville et la gare de Blois-Chambord proche.
-
-## Sources de départ
-
-- Site officiel du château royal de Blois, page du son et lumière avec la saison 2027, les horaires par période, la durée, l'absence de réservation de date et le maintien en cas de mauvais temps : https://en.chateaudeblois.fr/ (version anglaise consultée, chercher la page française équivalente sur chateaudeblois.fr pour la rédaction et y confirmer tarifs 2027, gratuité des moins de 6 ans, siège pliant et avertissement sur la scène qui peut impressionner les plus jeunes).
-- Dossier de presse officiel du château sur le son et lumière, pour la présentation du spectacle, les voix et les effets : https://www.chateaudeblois.fr/include/viewFile.php?idtf=37266&path=31%2F37266_749_2026-I-CP-Son-et-Lumiere-au-chateau-royal-de-Blois.pdf
-- Fiche Tiqets du produit spectacle, pour vérifier l'offre partenaire : https://www.tiqets.com/en/blois-attractions-c67107/tickets-for-royal-chateau-de-blois-sound-and-light-show-p1008267/
-- Fiche Expedia.fr de l'hébergement secondaire : https://www.expedia.fr/Blois-Hotel-Ibis-Budget-Blois-Centre.h17083664.Description-Hotel
-
-Points à revérifier en phase de rédaction auprès du site officiel avant toute affirmation : tarifs 2027 exacts du spectacle seul et du combiné, âge de gratuité, conditions du siège pliant, avertissement sur la scène sensible pour les jeunes enfants, et date d'ouverture de la vente en ligne 2027.
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
