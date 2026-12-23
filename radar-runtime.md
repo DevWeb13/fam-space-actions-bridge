@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Festival Momix 2027 à Kingersheim: quels spectacles choisir selon l'âge des enfants"
-subtitle: Du 29 janvier au 7 février, une trentaine de spectacles jeune public, des pass dès 4 € par spectacle et des animations gratuites le week-end
-summary: "Momix 2027 à Kingersheim: choisir les spectacles selon l'âge, comparer billet à l'unité et pass famille, et profiter des animations gratuites entre les séances."
+subtitle: Du 29 janvier au 7 février 2027, plus de 30 spectacles dès la naissance, des pass famille et des animations gratuites les deux week-ends
+summary: "Momix 2027 à Kingersheim: choisir les spectacles selon l'âge des enfants, comparer billets à l'unité et pass famille, et profiter des animations gratuites entre les séances."
 category: evenements
 location:
   city: Kingersheim
@@ -84,15 +87,21 @@ keywords:
   - Momix Kingersheim famille
   - spectacle jeune public Haut-Rhin
 sources:
+  - title: "Festival Momix: programme des spectacles 2027"
+    url: https://www.momix.org/spectacles/
   - title: "Festival Momix: animations en famille entre les spectacles"
     url: https://www.momix.org/des-animations-a-partager-en-famille-entre-les-spectacles/
   - title: "Festival Momix: billetterie et tarifs"
     url: https://www.momix.org/tickets/
+  - title: "Festival Momix: venir au festival"
+    url: https://www.momix.org/getting-to-the-festival/
+  - title: "CRÉA de Kingersheim: festival Momix"
+    url: https://www.crea-kingersheim.com/momix/
   - title: "B&B Hotel Mulhouse Kingersheim: chambres familiales"
     url: https://www.hotel-bb.com/en/hotel/mulhouse-kingersheim
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: opportunity
   slug: festival-momix-2027-a-kingersheim-quels-spectacles-choisir-selon-l-age-des-enfants
   decision: Choisir, pour le week-end du 30-31 janvier ou du 6-7 février 2027, les spectacles adaptés à l'âge de chaque enfant et la formule la moins chère entre billets à l'unité et pass Momix, en tenant compte des animations gratuites entre les séances.
@@ -102,33 +111,55 @@ radar:
     dataThrough: 2026-12-21
     signal: seasonal_opportunity
     basis: "Opportunité saisonnière vérifiée via « Festival Momix: animations en famille entre les spectacles »; aucune page forte GSC n'est requise."
+eventEndsAt: 2027-02-07
 ---
 
-## Mission retenue
-Nouvel article sur la 36e édition du Festival Momix, festival international jeune public organisé par le CRÉA à Kingersheim, près de Mulhouse, du 29 janvier au 7 février 2027. Une trentaine de spectacles, de la naissance à l'adolescence, à Kingersheim et dans des salles partenaires, plus des animations gratuites les deux week-ends.
+La 36e édition du festival Momix se tient du vendredi 29 janvier au dimanche 7 février 2027 à Kingersheim, près de Mulhouse. Le festival, porté par le CRÉA, annonce plus de 30 spectacles jeune public, de la naissance à l'adolescence. Les spectacles se jouent dans plusieurs lieux de Kingersheim, dont le CRÉA, l'Espace Tival et la salle Cité Jardin, et certains partent en balade dans des salles partenaires, comme le Théâtre de la Sinne à Mulhouse.
 
-## Pourquoi cette mission
-Aucun article existant du snapshot ne justifiait un refresh ce passage: les chutes rapides restantes sont récentes et déjà complètes (Moriani, LAEP Eure-et-Loir, Orange), déjà rafraîchies aujourd'hui (Mulhouse, car liO Tarn, Thoiry, Futuroscope, aide cantine), ou sans fait nouveau vérifié (Sarlat sans programme 2027 publié, Provins, carte Tattoo, mogettes, gaufres, ÉduConnect). Momix est l'événement saisonnier fort du moment: billetterie ouverte depuis le 4 décembre 2026, programme par âge publié, aucun article Momix ni Kingersheim sur le site, et un vrai choix à faire avant les vacances de février.
+En semaine, beaucoup de séances relèvent des journées professionnelles, du 2 au 5 février, ou des scolaires. Pour les familles, ce sont les deux week-ends, les 30 et 31 janvier puis les 6 et 7 février, qui concentrent les séances tout public et les animations gratuites. La billetterie en ligne est déjà ouverte, et certaines séances affichaient complet dès le 23 décembre : mieux vaut choisir ses spectacles sans attendre. Le [programme complet](https://www.momix.org/spectacles/) donne l'âge, la durée et le lieu de chaque spectacle.
 
-## Décision du lecteur
-Savoir quels spectacles réserver selon l'âge de ses enfants, si un pass vaut le coup pour sa famille, et comment remplir la journée entre deux séances sans payer davantage.
+## Quels spectacles choisir selon l'âge
 
-## Faits à traiter
-- Dates et lieux: 29 janvier au 7 février 2027, Kingersheim (CRÉA, 27 rue de Hirschau, Espace Tival, Les Sheds, Maison de la Citoyenneté, médiathèque) et salles partenaires dont le Théâtre de la Sinne à Mulhouse. Distinguer les séances scolaires et professionnelles des séances tout public du week-end.
-- Choix par âge, exemples vérifiés dans le programme officiel: dès la naissance (Parlecœur, Maison des Choubidous gratuite), dès 6 mois (Au fond des mers), dès 18 mois (Debout, de bois), dès 2 ans (Antes de…), dès 3 ans (Murmur), dès 4 ans (Souvenirshop), dès 5 ans, dès 8 ans (Diva Syndicat, ouverture le 29 janvier). Revérifier chaque âge, durée et séance week-end sur la fiche spectacle officielle avant rédaction.
-- Tarifs Kingersheim à revérifier sur la billetterie 2027: plein 12 €, moins de 16 ans 7 €, spectacles courts 7 €; pass 3 spectacles enfant 15 €, adulte 30 €, famille 70 €; pass 5 spectacles enfant 20 €, adulte 45 €, famille 100 €. Pass famille pour 4 personnes dont au moins 2 enfants de moins de 16 ans, valables à Kingersheim et au Théâtre de la Sinne. La page billetterie anglaise affiche encore un libellé 2026: ne reprendre que les montants confirmés pour 2027, calculer le seuil où le pass devient rentable pour une famille type.
-- Animations gratuites des deux week-ends: Maison des Choubidous dès la naissance (9 h à 12 h, 14 h à 17 h), sérigraphie à la médiathèque, BadaBoum le 6 février, Briques en scène les 30 et 31 janvier, Tous en piste les 6 et 7 février. Ateliers payants sur réservation à 2 € ou 5 € à distinguer.
-- Accès depuis Mulhouse et stationnement: à vérifier sur une source officielle, sans inventer de ligne de tram ou de bus.
+Chaque spectacle indique un âge minimum, et beaucoup sont sans paroles, ce qui aide les plus jeunes. Attention, tous ne jouent pas les deux week-ends : certains titres ne sont là qu'un seul week-end, voire une seule journée.
 
-## Sources de départ
-Site officiel du festival (programme par spectacle, animations, billetterie), CRÉA de Kingersheim, et pour l'hébergement le site officiel de l'hôtel. La presse locale ne sert qu'à recouper l'ouverture de billetterie du 4 décembre 2026.
+- **Dès la naissance :** *Parlecœur*, 45 minutes suivies de 10 minutes d'exploration, pensé pour les 0 à 3 ans, au Village des Enfants les samedi 6 et dimanche 7 février. Plusieurs séances étaient déjà complètes le 23 décembre.
+- **Dès 6 mois :** *Au fond des mers*, 25 minutes sans paroles, au CRÉA les samedi 30 et dimanche 31 janvier.
+- **Dès 18 mois :** *Debout, de bois*, 25 minutes sans paroles, au CRÉA les 30 et 31 janvier à 9 h 45, 11 h et 17 h. Un bon premier spectacle, court et en journée.
+- **Dès 2 ans :** *Antes de…*, 40 minutes sans paroles, salle Cité Jardin le samedi 6 février à 9 h 30 et le dimanche 7 février à 10 h et 16 h.
+- **Dès 3 ans :** *Murmures*, 30 minutes sans paroles, au Hangar 1 les 30 et 31 janvier. Le second week-end, *Cube* (55 minutes) se joue le samedi 6 février à 16 h au Théâtre de la Sinne à Mulhouse, mais la séance affichait complet le 23 décembre.
+- **Dès 4 ans :** *Souvenirshop*, 40 minutes sans paroles, uniquement le dimanche 31 janvier à l'Espace Tival.
+- **Dès 5 ans :** *Hopeful Monsters*, 40 minutes sans paroles, salle Cité Jardin le samedi 30 janvier à 11 h et 16 h et le dimanche 31 janvier à 14 h 30. Ou *Keur Mame Boye*, 35 minutes, au Hangar 2, avec trois séances par jour les 30 et 31 janvier.
+- **Dès 8 ans :** *Diva Syndicat*, 1 heure, ouvre le festival le vendredi 29 janvier à 19 h à l'Espace Tival, avec une seconde séance le samedi 30 janvier à 14 h.
+- **Dès 10 ans :** *Mytho ! #4*, 1 h 20 autour du mythe de Thésée, au Village des Enfants les 6 et 7 février.
+- **Dès 13 ans :** *Random*, 1 h 20, le samedi 30 janvier à 20 h et le dimanche 31 janvier à 16 h 30 à l'école de la Strueth.
 
-## Affiliation
-Pas de billet partenaire pour le festival: billetterie directe du CRÉA, à présenter comme telle. Hébergement naturel pour un week-end: B&B Hotel Mulhouse Kingersheim, chambre familiale limitée à 2 adultes et 1 enfant, petit déjeuner enfant à petit prix jusqu'à 10 ans selon l'hôtel, parking gratuit, caution de 100 € et aucun lit d'appoint selon la fiche Trip.com vérifiée. Familles de 4 et plus: chercher une seconde offre vérifiable à Mulhouse ou Kingersheim plutôt que forcer cet hôtel. Prix et disponibilités aux dates du festival à vérifier à la réservation, sans les affirmer.
+Pour les spectacles sans horaire indiqué ici, les heures de séance se choisissent directement sur la billetterie en ligne du festival.
 
-## Continuations internes
-- Musée Unterlinden à Colmar et articles Mulhouse existants (musées gratuits, marché de Noël hors saison) pour prolonger le week-end dans le Haut-Rhin, sans redévelopper leurs contenus.
-- Ne pas créer de second article Momix par tranche d'âge: un seul guide, choix par âge à l'intérieur.
+## Billets à l'unité ou pass : le calcul pour une famille
+
+Pour les spectacles à Kingersheim, les tarifs annoncés sont de 12 € en plein tarif, 7 € pour les moins de 16 ans, et 7 € en tarif unique pour les spectacles courts de 40 minutes ou moins. Les pass existent en version 3 ou 5 spectacles : 15 € ou 20 € pour un enfant de moins de 16 ans, 30 € ou 45 € pour un adulte, et 70 € ou 100 € pour le pass famille, qui couvre 4 personnes dont au moins 2 enfants de moins de 16 ans. Les pass sont valables à Kingersheim et au Théâtre de la Sinne, hors le spectacle-repas *Les Grands Fourneaux*.
+
+Prenons une famille de 2 adultes et 2 enfants. En billets à l'unité, un spectacle plein tarif coûte 38 € pour les quatre. Trois spectacles reviennent donc à 114 €, contre 70 € avec le pass famille 3 spectacles. Sur cinq spectacles, l'écart se creuse encore : 190 € à l'unité contre 100 € en pass. Le pass famille est donc vite rentable dès que vous visez trois spectacles dans le week-end.
+
+Deux nuances avant de choisir. Si vous ne prenez que des spectacles courts à 7 €, le pass adulte perd son intérêt : trois spectacles courts coûtent 21 € à l'unité, contre 30 € en pass 3 spectacles. Le pass enfant, lui, reste gagnant dans tous les cas, à 5 € le spectacle en pass 3 et 4 € en pass 5. Et si vous êtes 2 adultes et 1 enfant, le pass famille ne s'applique pas, puisqu'il faut être 4 : combinez plutôt deux pass adultes et un pass enfant, soit 75 € pour trois spectacles chacun, contre 93 € à l'unité en plein tarif.
+
+Petite vigilance : au 23 décembre, la [page tarifs du festival](https://www.momix.org/tickets/) affichait encore un libellé 2026, alors que les montants annoncés pour 2027 sont les mêmes. Vérifiez le montant affiché au moment de payer. Les billets s'achètent en ligne, par téléphone au 03 89 50 68 50, ou à la billetterie du CRÉA, 27 rue de Hirschau à Kingersheim. Pour les spectacles en balade chez un partenaire, vérifiez la billetterie du lieu concerné.
+
+## Entre les spectacles : les animations gratuites
+
+Les deux week-ends, des [animations gratuites](https://www.momix.org/des-animations-a-partager-en-famille-entre-les-spectacles/) remplissent les temps morts entre deux séances. La Maison des Choubidous, à la Maison de la Citoyenneté, accueille les tout-petits dès la naissance, de 9 h à 12 h et de 14 h à 17 h, avec jeux, comptines et petites histoires. C'est l'endroit où souffler avec un bébé entre deux spectacles. À la médiathèque, Momix en sérigraphie permet de personnaliser vêtements et supports apportés de la maison, de 14 h à 18 h.
+
+Le premier week-end, Briques en scène propose une mosaïque géante en LEGO au CRÉA, les 30 et 31 janvier. Le second week-end est plus dense : la BadaBoum aux Sheds le samedi 6 février, avec fabrication d'accessoires dès 5 ans de 14 h à 16 h puis la boum dansante à 16 h, et Tous en piste, initiation aux arts du cirque pour les 5 à 11 ans au CRÉA, le samedi après-midi et le dimanche.
+
+Quelques ateliers sont payants, sur réservation en billetterie en ligne : 2 € pour les ateliers parents-enfants dès 5 ans le second week-end, et 5 € pour Place au jeu, initiation au théâtre pour les 8 à 12 ans, le dimanche 31 janvier de 10 h à 12 h.
+
+## Venir à Kingersheim et dormir sur place
+
+Depuis Mulhouse, le festival indique le tram Soléa ligne 1 direction Châtaignier jusqu'au terminus, puis le bus C4 direction Wittenheim Sainte-Barbe, descente à l'arrêt Hirschau, à 5 minutes à pied du CRÉA. En voiture, comptez la sortie 32 de l'A35 ou la sortie 18b de l'A36, direction Kingersheim. Le détail des itinéraires figure sur la [page d'accès du festival](https://www.momix.org/getting-to-the-festival/).
+
+Si vous transformez la sortie en week-end, le [B&B Hotel Mulhouse Kingersheim](https://agoda.com/en-ie/hotel-roi-soleil-mulhouse-kingersheim/hotel/wittenheim-fr.html), 13B rue de la Griotte à Kingersheim, propose des chambres familiales pour 2 adultes et 1 enfant, avec parking privé gratuit et petit déjeuner enfant à petit prix jusqu'à 10 ans. Prévoyez une caution de 100 € par carte, et notez qu'aucun lit d'appoint n'est possible : pour un deuxième enfant, ce n'est pas la bonne adresse. Les familles de 4 personnes seront mieux au [ResidHotel Mulhouse Centre](https://www.trip.com/hotels/reiningue-hotel-detail-2140424/residhotel-mulhouse-centre/), 49 rue de la Sinne à Mulhouse, dont l'appartement 2 pièces accueille jusqu'à 4 personnes avec kitchenette, ce qui aide pour les repas des enfants. Le parking y est payant et une caution est demandée. Dans les deux cas, vérifiez prix et disponibilités pour les dates du festival au moment de réserver.
+
+Pour prolonger le séjour dans le Haut-Rhin, Mulhouse se visite facilement en famille : notre guide des [trois musées gratuits de Mulhouse](/articles/bons-plans/mulhouse-trois-musees-gratuits-pour-une-journee-culturelle-avec-des-enfants/) et celui de la [Cité du Train](/articles/sorties/cite-du-train-a-mulhouse-en-famille-que-voir-selon-l-age/) donnent des idées selon l'âge des enfants. Et si vous poussez jusqu'à Colmar, le [musée Unterlinden](/articles/activites/musee-unterlinden-en-famille-partir-a-la-rencontre-des-monstres-a-colmar/) vaut le détour en famille.
 
 ## Contexte éditorial ciblé pour le maillage et les doublons
 
