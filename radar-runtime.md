@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -63,951 +62,246 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates"
+subtitle: L'aide départementale peut couvrir de 20 % à 100 % de la demi-pension selon le quotient familial
+summary: Barème, conditions, démarches et échéances 2026-2027 de l'aide à la restauration scolaire pour les collégiens de Haute-Garonne.
+slug: aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates
+status: published
+publishedAt: 2026-09-28T09:22:04+02:00
+updatedAt: 2026-09-28T11:56:59+02:00
+category: vie-pratique
+readingTime: 4
+location:
+  city: Toulouse
+  department: Haute-Garonne
+  region: Occitanie
+topic:
+  key: vie-pratique|toulouse|aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates|2026
+  keywords:
+    - aide restauration scolaire Haute-Garonne
+    - aide cantine collège Haute-Garonne
+    - ARS Haute-Garonne 2026-2027
+image:
+  src: /images/articles/2026/09/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates.webp
+  alt: Bâtiment du Conseil départemental de la Haute-Garonne boulevard de la Marquette à Toulouse
+sources:
+  - title: Aide à la restauration scolaire (ARS)
+    url: https://www.haute-garonne.fr/aide-la-restauration-scolaire-ars
+  - title: Aide à la Restauration Scolaire - FAQ 2026-2027
+    url: https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/-13187.htm
+  - title: Justificatifs 2026-2027
+    url: https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/justificatifs-2026-2027-13191.htm
+  - title: Modalité de prise en charge des établissements privés 2026-2027
+    url: https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/2026-2027-modalite-de-prise-en-charge-des-etablissements-prives-13193.htm
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/vie-pratique/(2026)/(09)/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/index.md
+  targetSha: a3424de70f2c89ed228ecae144b70a68bb907862
+  targetUrl: /articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/
+  decision: Savoir, avant le 31 décembre 2026, si une demande complète d'aide à la restauration scolaire peut encore ouvrir les droits des 2e et 3e trimestres pour son collégien, à quel taux, et ce qui sera réellement remboursé dans un collège privé
+  affiliationPotential: "Absence d'affiliation naturelle pour ce service public départemental: ne pas ajouter d'offre partenaire"
+  gsc:
+    retrievedAt: 2026-12-23T01:22:45.054Z
+    dataThrough: 2026-12-21
+    signal: needs_query_check
+    basis: Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.
+    peakStart: 2026-11-29
+    peakEnd: 2026-12-05
+    recentStart: 2026-12-15
+    recentEnd: 2026-12-21
+    peakImpressions: 291
+    recentImpressions: 170
+    commonQueries: null
+    positionDelta: null
+    impressionRatio: null
+    focusQueries:
+      - aide restauration scolaire Haute-Garonne
+      - aide cantine collège Haute-Garonne
+      - ARS Haute-Garonne 2026-2027
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+Refresh de l'article sur l'Aide à la Restauration Scolaire (ARS) de Haute-Garonne 2026-2027, recentré sur l'échéance du 31 décembre 2026 et complété par le simulateur officiel et les plafonds chiffrés des collèges privés, absents de l'article actuel.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+Le snapshot du jour signale une baisse d'impressions sans cause établie (291 impressions sur la fenêtre pic, 170 sur la récente), mais l'amélioration repose sur un fait daté et vérifié le 23 décembre sur la page officielle du Département : une demande complète déposée jusqu'au 31 décembre 2026 inclus ouvre encore les droits des 2e et 3e trimestres, alors qu'à partir du 1er janvier 2027 seul le 3e trimestre reste ouvert. Il reste donc huit jours pour ne pas perdre un trimestre d'aide, et l'article, inchangé depuis le 28 septembre, ne met pas cette échéance en avant. Il dit aussi que l'aide en collège privé est plafonnée, sans donner les montants, et il ne mentionne pas le simulateur de taux officiel. Les articles en chute rapide examinés avant celui-ci n'ont pas montré de lacune aussi nette : Moriani est récent avec l'hiver déjà traité, la Maison pour les parents de Mulhouse, le car liO du Tarn et Thoiry Lumières Sauvages ont été rafraîchis aujourd'hui même. Parmi les autres baisses, Sarlat et Provins attendent toujours leur programme détaillé, et Mogettes, ÉduConnect, les gaufres de Dunkerque et la carte Tattoo Isère ne présentent pas de changement daté à corriger.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+Décider de déposer ou de compléter sa demande avant le 31 décembre 2026 pour conserver les droits des 2e et 3e trimestres, estimer son taux selon son quotient familial, et savoir à l'avance ce qui sera pris en charge ou remboursé selon que le collège est public ou privé.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+- Mettre l'échéance en tête d'article, d'après le calendrier officiel consulté le 23 décembre : demande complète jusqu'au 30 septembre 2026, droits pour toute l'année ; du 1er octobre au 31 décembre 2026 inclus, droits pour les 2e et 3e trimestres, le 1er étant clôturé ; du 1er janvier au 31 mars 2027 inclus, droits pour le seul 3e trimestre. Insister sur le mot « complète » : c'est la demande complète déposée dans le délai qui compte, pas une demande commencée.
+- Ajouter le simulateur officiel de taux, présent sur la page du Département et absent de l'article, pour que la famille estime son aide avant de déposer. Donner aussi l'accès direct à l'application, cd31.net/ars, avec le choix « Nouvelle demande » ou « Renouveler ou suivre ma demande » selon que la famille a déjà déposé l'an dernier.
+- Chiffrer le plafond des collèges privés pour septembre à décembre 2026, d'après la FAQ officielle des établissements privés consultée le 23 décembre : forfait 5 jours par semaine plafonné à 256,90 €, forfait 4 jours à 205,52 €, et tarif au ticket de 3,67 € par repas effectivement consommé. Préciser que le plafond appliqué dépend du choix de forfait fait à l'inscription, que le Département verse l'aide à l'établissement en fin de trimestre et que le collège rembourse ensuite la famille, donc sans déduction immédiate sur la facture. Vérifier en phase 2 si des plafonds de janvier à mars 2027 sont publiés avant d'en parler.
+- Compléter les exclusions d'après la FAQ officielle d'éligibilité : les élèves en Maison Familiale et Rurale ou en pré-apprentissage ne relèvent pas du dispositif, l'enseignement agricole a ses propres aides, et les élèves de 3e scolarisés en lycée relèvent des bourses du lycée d'affectation. Conserver l'orientation déjà présente pour la maternelle, le primaire et le lycée.
+- Préserver les informations encore vraies et utiles : barème inchangé de 100 % jusqu'à 599 € de quotient familial mensuel à 20 % de 1 000 à 1 199 €, taux appliqué au tarif de demi-pension du collège, quatre conditions d'éligibilité, demi-pension régulière de quatre repas par semaine minimum avec extension au mercredi si le service est ouvert, récupération automatique du quotient familial via la CAF ou la MSA sans justificatif quand la famille est reconnue, liste officielle des justificatifs sinon, décision communiquée par courriel à la famille et au collège, plateforme d'assistance au 05 34 33 14 56.
+- Ne pas promettre de délai d'instruction ni de date de remboursement que les sources officielles ne donnent pas : pour le calendrier concret en collège privé, renvoyer au service comptabilité de l'établissement, comme la FAQ le demande.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+- Conseil départemental de la Haute-Garonne, page officielle de l'aide à la restauration scolaire, barème, calendrier des droits, simulateur et accès à l'application, consultée le 23 décembre 2026 : https://www.haute-garonne.fr/aide-la-restauration-scolaire-ars
+- CD31 eCollège, FAQ 2026-2027 sur les modalités de prise en charge des établissements privés, plafonds septembre à décembre 2026, consultée le 23 décembre 2026 : https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/2026-2027-modalite-de-prise-en-charge-des-etablissements-prives-13193.htm
+- CD31 eCollège, FAQ 2026-2027 sur les conditions d'éligibilité et les exclusions, consultée le 23 décembre 2026 : https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/-13187.htm
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+Aucune affiliation naturelle pour ce service public départemental. Ne pas ajouter d'offre partenaire.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+- L'article cantine au collège dans l'Hérault reste le relais pour les familles de ce département : ne pas mélanger les deux barèmes dans cet article.
+- Si le Département publie les plafonds du privé pour janvier à mars 2027, ce sera le point à revérifier au prochain passage utile, sans attendre la clôture du 31 mars 2027.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+## Article source exact à préserver et améliorer
 
-## Catégories éditoriales autorisées
+Chemin: src/routes/articles/vie-pratique/(2026)/(09)/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/index.md
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+---
+title: "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates"
+subtitle: L'aide départementale peut couvrir de 20 % à 100 % de la demi-pension selon le quotient familial
+summary: Barème, conditions, démarches et échéances 2026-2027 de l'aide à la restauration scolaire pour les collégiens de Haute-Garonne.
+slug: aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates
+status: published
+publishedAt: 2026-09-28T09:22:04+02:00
+updatedAt: 2026-09-28T11:56:59+02:00
+category: vie-pratique
+readingTime: 4
+location:
+  city: Toulouse
+  department: Haute-Garonne
+  region: Occitanie
+topic:
+  key: vie-pratique|toulouse|aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates|2026
+  keywords:
+    - aide restauration scolaire Haute-Garonne
+    - aide cantine collège Haute-Garonne
+    - ARS Haute-Garonne 2026-2027
+image:
+  src: "/images/articles/2026/09/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates.webp"
+  alt: "Bâtiment du Conseil départemental de la Haute-Garonne boulevard de la Marquette à Toulouse"
+sources:
+  - title: Aide à la restauration scolaire (ARS)
+    url: https://www.haute-garonne.fr/aide-la-restauration-scolaire-ars
+  - title: Aide à la Restauration Scolaire - FAQ 2026-2027
+    url: https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/-13187.htm
+  - title: Justificatifs 2026-2027
+    url: https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/justificatifs-2026-2027-13191.htm
+  - title: Modalité de prise en charge des établissements privés 2026-2027
+    url: https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/2026-2027-modalite-de-prise-en-charge-des-etablissements-prives-13193.htm
+---
 
-## Snapshot GSC préparé
+En Haute-Garonne, l'Aide à la Restauration Scolaire (ARS) du Conseil départemental réduit le coût de la demi-pension des collégiens en fonction des ressources de la famille. Pour l'année 2026-2027, elle peut couvrir de 20 % à 100 % du tarif facturé par le collège.
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-23T01:22:45.054Z",
-  "dataThrough": "2026-12-21",
-  "from": "2026-11-24",
-  "refresh": [
-    {
-      "url": "/articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/",
-      "title": "À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents",
-      "category": "sorties",
-      "publishedAt": "2026-12-10T11:09:00+01:00",
-      "location": {
-        "city": "San-Nicolao",
-        "department": "Haute-Corse",
-        "region": "Corse"
-      },
-      "ageDays": 13,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 32,
-      "recentImpressions": 4,
-      "score": 84,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.077,
-      "focusQueries": [
-        "accrobranche moriani",
-        "accrobranche haute-corse",
-        "parc aventure moriani",
-        "accrobranche haute corse",
-        "accrobranche bastia"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/",
-      "title": "Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses",
-      "category": "cuisine",
-      "publishedAt": "2026-08-21T15:09:08+02:00",
-      "location": {
-        "city": "Moissac",
-        "department": "Tarn-et-Garonne",
-        "region": "Occitanie"
-      },
-      "ageDays": 124,
-      "rapidDrop": true,
-      "peakStart": "2026-12-16",
-      "peakEnd": "2026-12-18",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 23,
-      "recentImpressions": 0,
-      "score": 69,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "moissac",
-        "chocolatier moissac",
-        "moissac aujourd'hui",
-        "moissac centre ville",
-        "moissac magasin"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/",
-      "title": "Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-05T09:03:44+01:00",
-      "location": {
-        "city": "",
-        "department": "Eure-et-Loir",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 18,
-      "rapidDrop": true,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-10",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 32,
-      "recentImpressions": 11,
-      "score": 63,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.667,
-      "focusQueries": [
-        "laep dreux",
-        "laep chartres",
-        "maison des enfants",
-        "lieu parent enfant"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/",
-      "title": "Maison pour les parents à Mulhouse: des ateliers pour mieux vivre le quotidien familial",
-      "category": "parentalite",
-      "publishedAt": "2026-12-01T03:06:21+01:00",
-      "location": {
-        "city": "Mulhouse",
-        "department": "Haut-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 22,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 32,
-      "recentImpressions": 11,
-      "score": 63,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.2,
-      "focusQueries": [
-        "maison pour les parents mulhouse",
-        "maison des parents mulhouse",
-        "maison de la parentalité",
-        "oui les deux svp",
-        "расскажи про первый вариант"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/",
-      "title": "Prendre le car liO dans le Tarn avec des enfants: tarifs, billets et réflexes utiles",
-      "category": "vie-pratique",
-      "publishedAt": "2026-09-02T22:01:45+02:00",
-      "location": {
-        "city": "Albi",
-        "department": "Tarn",
-        "region": "Occitanie"
-      },
-      "ageDays": 112,
-      "rapidDrop": true,
-      "peakStart": "2026-12-06",
-      "peakEnd": "2026-12-08",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 31,
-      "recentImpressions": 10,
-      "score": 63,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 31 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.182,
-      "focusQueries": [
-        "boutique lio albi",
-        "lio 703",
-        "tarn bus 703 horaires 2026",
-        "703 albi castres",
-        "bus lio 703 horaires"
-      ]
-    },
-    {
-      "url": "/articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/",
-      "title": "Visiter le Théâtre antique d’Orange en famille",
-      "category": "voyages",
-      "publishedAt": "2026-11-27T20:15:01+01:00",
-      "location": {
-        "city": "Orange",
-        "department": "Vaucluse",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 26,
-      "rapidDrop": true,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-07",
-      "recentStart": "2026-12-19",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 20,
-      "recentImpressions": 4,
-      "score": 48,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Théâtre antique d’Orange en famille",
-        "visite romaine avec enfants",
-        "Orange en hiver"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
-      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
-      "category": "cuisine",
-      "publishedAt": "2026-11-09T02:03:08+01:00",
-      "location": {
-        "city": "Sarlat-la-Canéda",
-        "department": "Dordogne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 44,
-      "rapidDrop": false,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-14",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 315,
-      "recentImpressions": 112,
-      "score": 203,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Fête de la Truffe Sarlat 2027",
-        "Sarlat en famille janvier",
-        "truffe noire du Périgord"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/",
-      "title": "Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons",
-      "category": "cuisine",
-      "publishedAt": "2026-11-05T18:00:52+01:00",
-      "location": {
-        "city": "",
-        "department": "Vendée",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 48,
-      "rapidDrop": false,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-11",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 348,
-      "recentImpressions": 173,
-      "score": 175,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "mogettes de Vendée en famille",
-        "cuisson mogettes sèches",
-        "recettes mogettes"
-      ]
-    },
-    {
-      "url": "/articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/",
-      "title": "Médiévales de Provins 2027 en famille: dates, billets et conseils",
-      "category": "evenements",
-      "publishedAt": "2026-11-28T22:58:03+01:00",
-      "location": {
-        "city": "Provins",
-        "department": "Seine-et-Marne",
-        "region": "Île-de-France"
-      },
-      "ageDays": 25,
-      "rapidDrop": false,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-14",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 621,
-      "recentImpressions": 468,
-      "score": 153,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Médiévales de Provins 2027 en famille",
-        "fête médiévale Provins 2027",
-        "sortie enfants Seine-et-Marne mai 2027"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/",
-      "title": "ÉduConnect parents: activer son compte et retrouver ses enfants",
-      "category": "parentalite",
-      "publishedAt": "2026-09-12T20:02:41+02:00",
-      "ageDays": 102,
-      "rapidDrop": false,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-05",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 170,
-      "recentImpressions": 19,
-      "score": 151,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "EduConnect parents",
-        "Scolarité Services"
-      ]
-    },
-    {
-      "url": "/articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/",
-      "title": "Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille",
-      "category": "evenements",
-      "publishedAt": "2026-10-24T19:30:32.602Z",
-      "location": {
-        "city": "Thoiry",
-        "department": "Yvelines",
-        "region": "Île-de-France"
-      },
-      "ageDays": 60,
-      "rapidDrop": false,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-14",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 331,
-      "recentImpressions": 217,
-      "score": 149,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Thoiry Lumières Sauvages 2026 2027",
-        "Thoiry Pachamama tarifs enfants",
-        "billet soirée ou journée Thoiry"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "publishedAt": "2026-12-02T18:01:03+01:00",
-      "location": {
-        "city": "Dunkerque",
-        "department": "Nord",
-        "region": "Hauts-de-France"
-      },
-      "ageDays": 21,
-      "rapidDrop": false,
-      "peakStart": "2026-12-08",
-      "peakEnd": "2026-12-14",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 862,
-      "recentImpressions": 741,
-      "score": 121,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "gaufres sèches de Dunkerque",
-        "recette gaufres dunkerquoises sans alcool",
-        "gaufres d'étrennes du Nord"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/",
-      "title": "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates",
-      "category": "vie-pratique",
-      "publishedAt": "2026-09-28T09:22:04+02:00",
-      "location": {
-        "city": "Toulouse",
-        "department": "Haute-Garonne",
-        "region": "Occitanie"
-      },
-      "ageDays": 86,
-      "rapidDrop": false,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-05",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 291,
-      "recentImpressions": 170,
-      "score": 121,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "aide restauration scolaire Haute-Garonne",
-        "aide cantine collège Haute-Garonne",
-        "ARS Haute-Garonne 2026-2027"
-      ]
-    },
-    {
-      "url": "/articles/voyages/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/",
-      "title": "Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026",
-      "category": "voyages",
-      "publishedAt": "2026-07-30T16:51:04+02:00",
-      "location": {
-        "city": "Chasseneuil-du-Poitou",
-        "department": "Vienne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 146,
-      "rapidDrop": false,
-      "peakStart": "2026-12-07",
-      "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 275,
-      "recentImpressions": 157,
-      "score": 118,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Futuroscope en famille 2026",
-        "séjour Futuroscope 2026",
-        "hôtel près du Futuroscope",
-        "budget séjour Futuroscope",
-        "Futuroscope combien de jours"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/carte-tattoo-isere-2026-2027-comment-obtenir-60-a-120-pour-les-activites-d-un-collegien/",
-      "title": "Carte Tattoo Isère 2026-2027: comment obtenir 60 à 120 € pour les activités d'un collégien",
-      "category": "bons-plans",
-      "publishedAt": "2026-09-12T18:04:35+02:00",
-      "location": {
-        "city": "Grenoble",
-        "department": "Isère",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 102,
-      "rapidDrop": false,
-      "peakStart": "2026-12-07",
-      "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-15",
-      "recentEnd": "2026-12-21",
-      "peakImpressions": 236,
-      "recentImpressions": 119,
-      "score": 117,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "carte Tattoo Isère 2026 2027",
-        "aide activités collégien Isère"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
-      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
-      "category": "maison",
-      "recentImpressions": 822,
-      "recentClicks": 70,
-      "recentPosition": 4.869,
-      "retention": 1.695
-    },
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 342,
-      "recentClicks": 24,
-      "recentPosition": 2.795,
-      "retention": 0.919
-    },
-    {
-      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
-      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
-      "category": "evenements",
-      "recentImpressions": 1172,
-      "recentClicks": 10,
-      "recentPosition": 6.924,
-      "retention": 9.376
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "recentImpressions": 741,
-      "recentClicks": 10,
-      "recentPosition": 8.108,
-      "retention": 0.86
-    },
-    {
-      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
-      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
-      "category": "evenements",
-      "recentImpressions": 134,
-      "recentClicks": 9,
-      "recentPosition": 5.545,
-      "retention": 1.301
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 486,
-      "recentClicks": 7,
-      "recentPosition": 7.348,
-      "retention": 0.986
-    },
-    {
-      "url": "/articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/",
-      "title": "Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël",
-      "category": "evenements",
-      "recentImpressions": 343,
-      "recentClicks": 6,
-      "recentPosition": 6.478,
-      "retention": 1.089
-    },
-    {
-      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
-      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
-      "category": "evenements",
-      "recentImpressions": 909,
-      "recentClicks": 5,
-      "recentPosition": 8.05,
-      "retention": 0.74
-    },
-    {
-      "url": "/articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/",
-      "title": "Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement",
-      "category": "evenements",
-      "recentImpressions": 523,
-      "recentClicks": 5,
-      "recentPosition": 7.214,
-      "retention": 3.51
-    },
-    {
-      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
-      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
-      "category": "maison",
-      "recentImpressions": 302,
-      "recentClicks": 5,
-      "recentPosition": 9.954,
-      "retention": 1.148
-    }
-  ],
-  "excluded": {
-    "expired": 245,
-    "cooling": 76
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+Le dispositif a évolué cette année: le barème va désormais jusqu'à un quotient familial mensuel de 1 199 €, le nombre d'enfants à charge n'entre plus dans le calcul du taux et la récupération du quotient familial peut être automatisée via la CAF ou la MSA.
 
-## Catalogue ciblé (doublons et publications récentes)
+## Qui peut bénéficier de l'aide ?
 
-### Articles comparables et publications récentes
+Le [Conseil départemental de la Haute-Garonne](https://www.haute-garonne.fr/aide-la-restauration-scolaire-ars) retient quatre conditions principales. La famille doit résider en Haute-Garonne, avoir la garde légale et effective de l'enfant et respecter le barème de ressources. Le collégien doit être scolarisé de la 6e à la 3e dans un collège public ou privé sous contrat situé en Haute-Garonne, ou dans un établissement limitrophe à moins de 20 km du département.
 
-- /articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/ | À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents | sorties | San-Nicolao, Haute-Corse, Corse
-- /articles/evenements/festival-film-lama-2026-famille/ | Festival du Film de Lama 2026 en Corse: préparer une soirée cinéma en famille | evenements | Lama, Haute-Corse, Corse
-- /articles/sorties/parc-family-aventure-en-haute-loire-tarifs-parcours-et-conseils-en-famille/ | Parc Family Aventure La Séauve: tarifs 2026 et parcours dès 3 ans | sorties | La Séauve-sur-Semène, Haute-Loire, Auvergne-Rhône-Alpes
-- /articles/sorties/a-cupulatta-en-famille-duree-tarifs-et-conseils-pour-preparer-la-visite/ | A Cupulatta en famille: durée, tarifs et conseils pour préparer la visite | sorties | Vero, Corse-du-Sud, Corse
-- /articles/cuisine/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/ | Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses | cuisine | Moissac, Tarn-et-Garonne, Occitanie
-- /articles/cuisine/week-end-gourmand-a-felletin-en-famille-marche-specialites-creusoises-et-bonnes-adresses/ | Week-end gourmand à Felletin en famille: marché, spécialités creusoises et bonnes adresses | cuisine | Felletin, Creuse, Nouvelle-Aquitaine
-- /articles/cuisine/week-end-gourmand-a-nyons-en-famille-marche-olives-et-bonnes-adresses/ | Week-end gourmand à Nyons en famille: marché, olives et bonnes adresses | cuisine | Nyons, Drôme, Auvergne-Rhône-Alpes
-- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
-- /articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/ | Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit? | parentalite | Eure-et-Loir, Centre-Val de Loire
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ? | parentalite | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-cher-ou-aller-avec-son-tout-petit/ | Lieux d’accueil enfants-parents dans le Cher: où aller avec son tout-petit ? | parentalite | Cher, Centre-Val de Loire
-- /articles/parentalite/laep-dans-la-manche-ou-aller-avec-son-enfant-de-moins-de-6-ans/ | LAEP dans la Manche: où aller avec son enfant de moins de 6 ans ? | parentalite | Manche, Normandie
-- /articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/ | Maison pour les parents à Mulhouse: horaires, rendez-vous et ateliers gratuits | parentalite | Mulhouse, Haut-Rhin, Grand Est
-- /articles/bons-plans/mulhouse-trois-musees-gratuits-pour-une-journee-culturelle-avec-des-enfants/ | Mulhouse: trois musées gratuits pour une journée culturelle avec des enfants | bons-plans | Mulhouse, Haut-Rhin, Grand Est
-- /articles/evenements/marche-de-noel-de-mulhouse-2026-en-famille-dates-etoffe-et-parcours-avec-les-enfants/ | Marché de Noël de Mulhouse 2026 en famille: horaires, étoffe et animations | evenements | Mulhouse, Haut-Rhin, Grand Est
-- /articles/parentalite/ateliers-parents-malins-dans-l-oise-quels-rendez-vous-gratuits-choisir-avant-fin-2026/ | Ateliers Parents Malins dans l'Oise: quels rendez-vous gratuits choisir avant fin 2026 ? | parentalite | Plusieurs communes, Oise, Hauts-de-France
-- /articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/ | Car liO dans le Tarn avec des enfants: ligne 703 Albi-Castres, tarifs et billets | vie-pratique | Albi, Tarn, Occitanie
-- /articles/cuisine/ateliers-de-cuisine-pour-enfants-dans-le-tarn-quatre-adresses-a-comparer/ | Ateliers de cuisine pour enfants dans le Tarn: quatre adresses à comparer | cuisine | Albi, Tarn, Occitanie
-- /articles/vie-pratique/cars-lio-dans-l-herault-en-famille-billets-tram-et-poussettes/ | Cars liO dans l'Hérault en famille: billets, tram et poussettes | vie-pratique | Montpellier, Hérault, Occitanie
-- /articles/vie-pratique/visiter-le-gard-sans-voiture-avec-des-enfants-les-trajets-qui-fonctionnent/ | Visiter le Gard sans voiture avec des enfants: les trajets qui fonctionnent | vie-pratique | Gard, Occitanie
-- /articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/ | Visiter le Théâtre antique d’Orange en famille | voyages | Orange, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/voyages/orange-avec-des-enfants-ou-dormir-pour-tout-faire-a-pied/ | Orange avec des enfants: où dormir pour tout faire à pied | voyages | Orange, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes: vacances de février et mars 2027 | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/sorties/mariana-en-famille-du-musee-aux-vestiges-de-la-cite-antique/ | Mariana en famille: du musée aux vestiges de la cité antique | sorties | Lucciana, Haute-Corse, Corse
-- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
-- /articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/ | Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons | cuisine | Vendée, Pays de la Loire
-- /articles/sorties/zoo-des-sables-en-famille-la-visite-d-hiver-et-de-printemps-animaux-horaires-et-budget/ | Zoo des Sables en famille: la visite d'hiver et de printemps, animaux, horaires et budget | sorties | Les Sables-d'Olonne, Vendée, Pays de la Loire
-- /articles/cuisine/petit-epeautre-du-ventoux-quatre-idees-pour-le-cuisiner-en-famille/ | Petit épeautre du Ventoux: quatre idées pour le cuisiner en famille | cuisine | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | Ravioles du Dauphiné: trois repas simples en famille | cuisine | Auvergne-Rhône-Alpes
-- /articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/ | Médiévales de Provins 2027 en famille: dates, billets et conseils | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/evenements/fete-moisson-provins-2026-famille/ | Fête de la Moisson 2026 à Provins: chars de blé et traditions en famille | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/evenements/la-legende-des-chevaliers-a-provins-en-famille-tarifs-horaires-et-conseils-2026/ | La Légende des Chevaliers à Provins en famille: tarifs, horaires et conseils 2026 | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | Noël à Provins 2026: marché médiéval, animations et visites en famille | evenements | Provins, Seine-et-Marne, Île-de-France
-- /articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/ | ÉduConnect parents: activer son compte et retrouver ses enfants | parentalite
-- /articles/parentalite/laep-dans-le-tarn-ou-aller-avec-son-enfant/ | LAEP dans le Tarn: où aller avec son enfant ? | parentalite | Tarn, Occitanie
-- /articles/vie-pratique/france-services-en-charente-ou-obtenir-de-l-aide-pour-ses-demarches-administratives/ | France services en Charente: où obtenir de l'aide pour ses démarches administratives ? | vie-pratique | Charente, Nouvelle-Aquitaine
-- /articles/parentalite/a-pamandzi-decouvrir-le-laep-avec-son-jeune-enfant/ | À Pamandzi, découvrir le LAEP avec son jeune enfant | parentalite | Pamandzi, Mayotte, Mayotte
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/voyages/zoo-de-thoiry-en-famille-safari-parc-a-pied-et-conseils-de-visite/ | Zoo de Thoiry en famille: safari, parc à pied et conseils de visite | voyages | Thoiry, Yvelines, Île-de-France
-- /articles/activites/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite/ | Wow Safari Thoiry en famille: tarifs 2026, billets et durée | activites | Thoiry, Yvelines, Île-de-France
-- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
-- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
-- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
-- /articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/ | Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates | vie-pratique | Toulouse, Haute-Garonne, Occitanie
+L'aide concerne les demi-pensionnaires qui fréquentent régulièrement le service de restauration, en principe au moins quatre repas par semaine. La [FAQ départementale 2026-2027](https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/-13187.htm) précise que la prise en charge peut s'étendre à cinq jours lorsque le collège sert également le mercredi. Pour les élèves internes, seule la partie correspondant aux repas du midi relève de ce dispositif.
+
+Les élèves de maternelle, de primaire ou de lycée ne relèvent pas de cette aide départementale pour collégiens. Les familles doivent alors se tourner vers la commune ou l'établissement selon la situation.
+
+## Quel taux d'aide selon le quotient familial ?
+
+Pour 2026-2027, le taux appliqué au coût de la demi-pension dépend du quotient familial mensuel CAF ou MSA:
+
+- jusqu'à 599 €: 100 %;
+- de 600 à 699 €: 70 %;
+- de 700 à 799 €: 60 %;
+- de 800 à 899 €: 50 %;
+- de 900 à 999 €: 40 %;
+- de 1 000 à 1 199 €: 20 %.
+
+Au-delà de 1 199 €, le barème publié ne prévoit pas de prise en charge. Le taux s'applique au tarif de demi-pension pratiqué par le collège, il ne s'agit donc pas d'un montant forfaitaire identique pour toutes les familles.
+
+## La date de la demande change les trimestres couverts
+
+Le 30 septembre n'est pas la date de fermeture définitive du dispositif. Elle détermine surtout l'ouverture des droits pour le premier trimestre.
+
+Le [calendrier officiel de l'ARS](https://www.haute-garonne.fr/aide-la-restauration-scolaire-ars) prévoit trois échéances:
+
+- une demande complète déposée au plus tard le 30 septembre 2026 ouvre les droits pour les trois trimestres;
+- une demande complète déposée du 1er octobre au 31 décembre 2026 ouvre les droits pour les deuxième et troisième trimestres;
+- une demande complète déposée du 1er janvier au 31 mars 2027 ouvre les droits uniquement pour le troisième trimestre.
+
+Une famille qui dépasse le 30 septembre peut donc encore déposer une demande. Elle perd en revanche la prise en charge du ou des trimestres déjà clôturés.
+
+## Comment déposer ou renouveler la demande ?
+
+La demande se fait en ligne sur la plateforme ARS du Département, accessible depuis la [page officielle du dispositif](https://www.haute-garonne.fr/aide-la-restauration-scolaire-ars). Une famille qui n'a jamais utilisé l'aide choisit une nouvelle demande. Une famille déjà bénéficiaire l'année précédente utilise le parcours de renouvellement ou de suivi.
+
+Pour 2026-2027, le Département utilise une connexion sécurisée avec la CAF et la MSA. Si le demandeur est reconnu par ce système, son quotient familial est récupéré automatiquement et aucun justificatif n'est demandé pour cette vérification.
+
+Si la récupération automatique ne fonctionne pas, ou si la famille ne souhaite pas l'utiliser, les documents à fournir dépendent de la situation. La [liste officielle des justificatifs](https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/justificatifs-2026-2027-13191.htm) prévoit notamment des attestations CAF ou MSA récentes, avec des règles particulières pour les non-allocataires, les familles venant d'un autre département ou les gardes alternées.
+
+Après instruction, la décision est communiquée à la famille et au collège.
+
+## Dans un collège privé, le remboursement peut arriver après le paiement
+
+Le fonctionnement est différent dans les collèges privés sous contrat. Le Conseil départemental verse l'aide à l'établissement à partir des éléments financiers transmis en fin de trimestre. Le collège rembourse ensuite la famille.
+
+La [FAQ consacrée aux établissements privés](https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/2026-2027-modalite-de-prise-en-charge-des-etablissements-prives-13193.htm) précise également que la prise en charge est plafonnée. Une famille concernée ne doit donc pas s'attendre nécessairement à voir l'aide déduite immédiatement de sa facture de demi-pension. Pour connaître le calendrier concret du remboursement, le service comptabilité du collège reste l'interlocuteur utile.
+
+## En cas de blocage sur le dossier
+
+La plateforme d'assistance ARS du Département est joignable au 05 34 33 14 56. La page officielle indique également un accueil au Conseil départemental à Toulouse.
+
+Avant de redéposer un dossier, mieux vaut utiliser le suivi de la demande existante: le collège est informé de la décision du Département et peut également aider à identifier un dossier en attente ou une pièce manquante.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/bons-plans/cantine-au-college-dans-l-herault-jusqu-a-3-60-d-aide-par-repas/ | Cantine au collège dans l'Hérault: jusqu'à 3,60 € d'aide par repas | bons-plans | Montpellier, Hérault, Occitanie
 - /articles/maison/moustique-tigre-en-haute-garonne-proteger-la-maison-et-le-jardin/ | Moustique tigre en Haute-Garonne: protéger la maison et le jardin | maison | Toulouse, Haute-Garonne, Occitanie
 - /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
-- /articles/voyages/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026 | voyages | Chasseneuil-du-Poitou, Vienne, Nouvelle-Aquitaine
-- /articles/voyages/disneyland-paris-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Disneyland Paris en famille en 2026: combien de jours, quel hôtel et quel budget prévoir | voyages | Chessy, Seine-et-Marne, Île-de-France
-- /articles/voyages/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | Puy du Fou en famille en 2027: 1, 2 ou 3 jours, billets, Cinéscénie et budget | voyages | Les Epesses, Vendée, Pays de la Loire
-- /articles/voyages/zooparc-de-beauval-en-famille-en-2026-un-ou-deux-jours-quel-hotel-et-quel-budget-prevoir/ | ZooParc de Beauval: billets, 1 ou 2 jours, hôtel et budget 2026 | voyages | Saint-Aignan, Loir-et-Cher, Centre-Val de Loire
-- /articles/bons-plans/carte-tattoo-isere-2026-2027-comment-obtenir-60-a-120-pour-les-activites-d-un-collegien/ | Carte Tattoo Isère 2026-2027: comment obtenir 60 à 120 € pour les activités d'un collégien | bons-plans | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/carte-okay-savoie-2026-2027-comment-obtenir-et-utiliser-les-80-du-collegien/ | Carte OKAY Savoie 2026-2027: comment obtenir et utiliser les 80 € du collégien | vie-pratique | Chambéry, Savoie, Auvergne-Rhône-Alpes
-- /articles/bons-plans/carte-top-dep-art-comment-utiliser-les-45-et-les-4-sorties-offertes-dans-la-drome/ | Carte Top Dép'Art: comment utiliser les 45 € et les 4 sorties offertes dans la Drôme | bons-plans | Valence, Drôme, Auvergne-Rhône-Alpes
-- /articles/cuisine/ravioles-du-dauphine-en-isere-bien-les-choisir-et-reussir-leur-cuisson/ | Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson | cuisine | Isère, Auvergne-Rhône-Alpes
-- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
-- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
-- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
-- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
-- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
-- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
-- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | Planète Préhistorique à Bordeaux: dates, durée et tarifs en famille | sorties | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël | evenements | Angers, Maine-et-Loire, Pays de la Loire
-- /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | Marché de Noël d'Amiens 2026 en famille: horaires, Père Noël et patinoire | evenements | Amiens, Somme, Hauts-de-France
-- /articles/vie-pratique/garde-d-enfants-sur-horaires-atypiques-a-angers-qui-peut-demander-l-aide-du-ccas/ | Garde d'enfants sur horaires atypiques à Angers: qui peut demander l'aide du CCAS? | vie-pratique | Angers, Maine-et-Loire, Pays de la Loire
-- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
-- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
-- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
-- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
-- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
-- /articles/maison/composteur-gratuit-a-metz-le-bon-modele-selon-votre-logement/ | Composteur gratuit à Metz: le bon modèle selon votre logement | maison | Metz, Moselle, Grand Est
-- /articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/ | Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026 | maison | Caen, Calvados, Normandie
-- /articles/sorties/dragon-de-calais-en-famille-embarquer-ou-l-observer-depuis-la-plage/ | Dragon de Calais en famille: embarquer ou l’observer depuis la plage | sorties | Calais, Pas-de-Calais, Hauts-de-France
-- /articles/maison/decheteries-mobiles-a-lyon-que-peut-on-deposer-et-quand-preferer-une-decheterie-fixe/ | Déchèteries mobiles à Lyon: que peut-on déposer et quand préférer une déchèterie fixe? | maison | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/activites/musee-soulages-a-rodez-les-activites-famille-a-reserver-pour-l-ete-2026/ | Musée Soulages à Rodez en famille: que faire en septembre 2026? | activites | Rodez, Aveyron, Occitanie
-- /articles/sorties/musee-des-confluences-en-famille-papillons-animaux-et-entree-gratuite-pour-les-enfants/ | Musée des Confluences en famille: papillons, animaux et entrée gratuite pour les enfants | sorties | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/vie-pratique/cantine-au-college-en-deux-sevres-comment-s-inscrire-en-ligne-pour-2026-2027/ | Cantine au collège en Deux-Sèvres: comment s'inscrire en ligne pour 2026-2027 | vie-pratique | Niort, Deux-Sèvres, Nouvelle-Aquitaine
+- /articles/vie-pratique/cantine-au-college-dans-le-pas-de-calais-les-tarifs-2026-et-les-reductions-pour-les-boursiers/ | Cantine au collège dans le Pas-de-Calais: les tarifs 2026 et les réductions pour les boursiers | vie-pratique | Hénin-Beaumont, Pas-de-Calais, Hauts-de-France
+- /articles/vie-pratique/cantine-au-college-en-essonne-obtenir-son-tarif-2026-2027-sans-refaire-la-mauvaise-demarche/ | Cantine au collège en Essonne: obtenir son tarif 2026-2027 sans refaire la mauvaise démarche | vie-pratique | Évry-Courcouronnes, Essonne, Île-de-France
 - /articles/voyages/luchon-superbagneres-en-famille-ski-luge-et-thermes/ | Luchon-Superbagnères en famille: ski, luge et thermes | voyages | Bagnères-de-Luchon, Haute-Garonne, Occitanie
-- /articles/evenements/carnaval-de-nice-2027-en-famille-promenoirs-gratuits-batailles-de-fleurs-et-corsos-a-choisir-selon-l-age/ | Carnaval de Nice 2027 en famille: promenoirs gratuits, batailles de fleurs et corsos à choisir selon l'âge | evenements | Nice, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/voyages/vendome-en-famille-chateau-en-ruines-bras-du-loir-et-abbaye-en-une-journee/ | Vendôme en famille: château en ruines, bras du Loir et abbaye en une journée | voyages | Vendôme, Loir-et-Cher, Centre-Val de Loire
-- /articles/voyages/titanic-en-vr-a-nantes-en-famille-plonger-sur-l-epave-puis-monter-a-bord-en-1912/ | Titanic en VR à Nantes en famille: plonger sur l'épave puis monter à bord en 1912 | voyages | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/maison/maison-froide-en-haute-saone-le-conseil-gratuit-a-demander-avant-tout-devis-de-renovation/ | Maison froide en Haute-Saône: le conseil gratuit à demander avant tout devis de rénovation | maison | Haute-Saône, Bourgogne-Franche-Comté
+- /articles/voyages/saint-bertrand-de-comminges-avec-des-enfants-village-seul-ou-grande-boucle-a-pied/ | Saint-Bertrand-de-Comminges avec des enfants: village seul ou grande boucle à pied? | voyages | Saint-Bertrand-de-Comminges, Haute-Garonne, Occitanie
 - /articles/sorties/cite-de-l-espace-a-toulouse-en-famille-pokemon-lunexplorer-et-le-bon-rythme-de-visite/ | Cité de l'espace à Toulouse en famille: Pokémon, LuneXplorer et le bon rythme de visite | sorties | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/dinosaures-aux-bassins-des-lumieres-a-bordeaux-la-sortie-immersive-a-faire-en-famille-cet-hiver/ | Dinosaures aux Bassins des Lumières à Bordeaux: la sortie immersive à faire en famille cet hiver | activites | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/voyages/saint-emilion-en-famille-eglise-souterraine-ruelles-et-chasse-au-tresor/ | Saint-Émilion en famille: église souterraine, ruelles et chasse au trésor | voyages | Saint-Émilion, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/cite-immersive-viking-a-rouen-en-famille-parcours-age-des-enfants-et-tarifs/ | Cité Immersive Viking à Rouen en famille: parcours, âge des enfants et tarifs | evenements | Rouen, Seine-Maritime, Normandie
+- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
+- /articles/parentalite/laep-a-toulouse-ou-jouer-gratuitement-avec-son-enfant-de-moins-de-6-ans/ | LAEP à Toulouse: où jouer gratuitement avec son enfant de moins de 6 ans? | parentalite | Toulouse, Haute-Garonne, Occitanie
+- /articles/cuisine/ateliers-de-cuisine-parent-enfant-a-toulouse-chocolat-patisserie-ou-menu-complet/ | Ateliers de cuisine parent-enfant à Toulouse: chocolat, pâtisserie ou menu complet ? | cuisine | Toulouse, Haute-Garonne, Occitanie
+- /articles/evenements/noel-a-toulouse-2026-quel-marche-choisir-avec-les-enfants-et-combien-coute-la-patinoire/ | Noël à Toulouse 2026 en famille: marchés, Père Noël et patinoire | evenements | Toulouse, Haute-Garonne, Occitanie
+- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/sorties/aeroscopia-en-famille-quels-avions-visiter-avec-les-enfants/ | Aeroscopia en famille: quels avions visiter avec les enfants? | sorties | Blagnac, Haute-Garonne, Occitanie
+- /articles/evenements/festival-bd-colomiers-2026-en-famille-quel-jour-choisir-et-combien-prevoir/ | Festival BD Colomiers 2026 en famille: programme, tarifs et accès | evenements | Colomiers, Haute-Garonne, Occitanie
+- /articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/ | Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates | vie-pratique | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
 - /articles/vie-pratique/loi-montagne-en-savoie-pneus-hiver-chaines-ou-chaussettes-jusqu-au-31-mars-2027/ | Loi Montagne en Savoie: pneus hiver, chaînes ou chaussettes jusqu'au 31 mars 2027 | vie-pratique | Savoie, Auvergne-Rhône-Alpes
-- /articles/voyages/petite-terre-en-famille-le-lac-dziani-moya-et-dzaoudzi-en-une-journee/ | Petite-Terre en famille: le lac Dziani, Moya et Dzaoudzi en une journée | voyages | Mayotte, Mayotte
-- /articles/voyages/tour-eiffel-en-famille-sommet-ou-2e-etage-quel-billet-choisir-selon-l-age-des-enfants/ | Tour Eiffel en famille: sommet ou 2e étage, quel billet choisir selon l'âge des enfants ? | voyages | Paris, Paris, Île-de-France
-- /articles/maison/equiper-sa-maison-en-sarthe-aide-caf-jusqu-a-600-envie-maine-et-occasion-solidaire/ | Équiper sa maison en Sarthe: aide Caf jusqu'à 600 €, Envie Maine et occasion solidaire | maison | Sarthe, Pays de la Loire
-- /articles/voyages/la-mangrove-de-genipa-en-famille-en-bateau-depuis-les-trois-ilets/ | La mangrove de Génipa en famille, en bateau depuis les Trois-Îlets | voyages | Les Trois-Îlets, Martinique, Martinique
-- /articles/activites/manoir-de-l-automobile-a-loheac-en-famille-400-vehicules-vieux-metiers-et-visite-gratuite-avant-10-ans/ | Manoir de l'Automobile à Lohéac en famille: 400 véhicules, vieux métiers et visite gratuite avant 10 ans | activites | Lohéac, Ille-et-Vilaine, Bretagne
-- /articles/sorties/canoe-raft-sur-la-riviere-des-marsouins-une-premiere-descente-en-famille-a-saint-benoit/ | Canoë raft sur la rivière des Marsouins: une première descente en famille à Saint-Benoît | sorties | Saint-Benoît, La Réunion, La Réunion
-- /articles/activites/chateau-de-la-buzine-en-famille-sempe-le-petit-nicolas-et-le-parc-de-pagnol-a-marseille/ | Château de la Buzine en famille: Sempé, le Petit Nicolas et le parc de Pagnol à Marseille | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/activites/aquarium-de-paris-en-famille-meduses-requins-et-spectacles-compris-dans-le-billet/ | Aquarium de Paris en famille: méduses, requins et spectacles compris dans le billet | activites | Paris, Paris, Île-de-France
-- /articles/bons-plans/musees-et-bibliotheques-gratuits-a-nimes-ce-que-les-familles-paient-vraiment/ | Musées et bibliothèques gratuits à Nîmes: ce que les familles paient vraiment | bons-plans | Nîmes, Gard, Occitanie
-- /articles/sorties/gouffre-de-proumeyssac-avec-des-enfants-visite-classique-ou-descente-en-nacelle/ | Gouffre de Proumeyssac avec des enfants: visite classique ou descente en nacelle ? | sorties | Audrix, Dordogne, Nouvelle-Aquitaine
-- /articles/voyages/saint-laurent-du-maroni-en-famille-deux-jours-entre-le-camp-de-la-transportation-et-le-maroni/ | Saint-Laurent-du-Maroni en famille: deux jours entre le camp de la Transportation et le Maroni | voyages | Saint-Laurent-du-Maroni, Guyane, Guyane
-- /articles/maison/prime-air-bois-dans-l-est-lyonnais-jusqu-a-2-800-euros-pour-remplacer-un-vieux-poele-ou-une-cheminee-ouverte/ | Prime Air Bois dans l'Est lyonnais: jusqu'à 2 800 euros pour remplacer un vieux poêle ou une cheminée ouverte | maison | Rhône, Auvergne-Rhône-Alpes
-- /articles/sorties/a-sainte-rose-decouvrir-le-grand-cul-de-sac-marin-en-bateau-en-famille/ | À Sainte-Rose, découvrir le Grand Cul-de-Sac Marin en bateau en famille | sorties | Sainte-Rose, Guadeloupe, Guadeloupe
-- /articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/ | Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents | parentalite | Amiens, Somme, Hauts-de-France
-- /articles/activites/musee-unterlinden-en-famille-partir-a-la-rencontre-des-monstres-a-colmar/ | Musée Unterlinden en famille: partir à la rencontre des monstres à Colmar | activites | Colmar, Haut-Rhin, Grand Est
-- /articles/maison/ressourceries-du-val-de-marne-ou-donner-chiner-et-reparer-pour-la-maison-en-famille/ | Ressourceries du Val-de-Marne: où donner, chiner et réparer pour la maison en famille ? | maison | Val-de-Marne, Île-de-France
-- /articles/evenements/festi-bocca-2027-a-bonifacio-un-week-end-gourmand-en-famille-dans-la-citadelle/ | Festi Bocca 2027 à Bonifacio: un week-end gourmand en famille dans la citadelle | evenements | Bonifacio, Corse-du-Sud, Corse
+- /articles/vie-pratique/pass-hauts-de-seine-2026-2027-80-a-100-d-activites-cantine-imagine-r-et-ordinateur/ | Pass+ Hauts-de-Seine 2026-2027: 80 à 100 € d'activités, cantine, Imagine R et ordinateur | vie-pratique | Hauts-de-Seine, Île-de-France
+- /articles/vie-pratique/transport-scolaire-dans-les-cotes-d-armor-inscriptions-reseaux-et-tarifs/ | Transport scolaire dans les Côtes-d'Armor: inscriptions, réseaux et tarifs | vie-pratique | Côtes-d'Armor, Bretagne
+- /articles/vie-pratique/aides-aux-loisirs-dans-les-yvelines-caf-et-pass-yvelines-en-2026-2027/ | Aides aux loisirs dans les Yvelines: Caf et Pass Yvelines + en 2026-2027 | vie-pratique | Yvelines, Île-de-France
 
 ### Historique Radar lié
 
-- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | 2026-12-11T23:33:30.198Z
-- opportunity | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-10-16T17:46:42.470Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-07T00:30:17.397Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
-- refresh | /articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/ | 2026-12-23T07:22:17.607Z
-- opportunity | /articles/evenements/marche-de-noel-d-amiens-2026-en-famille-village-du-pere-noel-patinoire-et-parades/ | 2026-10-19T13:54:07.745Z
-- opportunity | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-10-28T15:29:23.387Z
-- refresh | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-11-17T22:37:09.520Z
-- opportunity | /articles/evenements/marche-de-noel-de-mulhouse-2026-en-famille-dates-etoffe-et-parcours-avec-les-enfants/ | 2026-10-19T09:37:22.517Z
+- refresh | /articles/cuisine/ateliers-de-cuisine-parent-enfant-a-toulouse-chocolat-patisserie-ou-menu-complet/ | 2026-11-11T05:36:32.395Z
+- refresh | /articles/cuisine/ateliers-de-cuisine-parent-enfant-a-toulouse-chocolat-patisserie-ou-menu-complet/ | 2026-11-26T20:35:41.449Z
+- refresh | /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | 2026-11-08T04:30:49.530Z
+- opportunity | /articles/evenements/festival-bd-colomiers-2026-en-famille-quel-jour-choisir-et-combien-prevoir/ | 2026-10-29T23:28:55.064Z
+- refresh | /articles/parentalite/laep-a-toulouse-ou-jouer-gratuitement-avec-son-enfant-de-moins-de-6-ans/ | 2026-11-25T09:33:23.157Z
+- refresh | /articles/parentalite/laep-a-toulouse-ou-jouer-gratuitement-avec-son-enfant-de-moins-de-6-ans/ | 2026-12-10T08:35:04.353Z
 - refresh | /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | 2026-12-19T08:56:06.257Z
-- opportunity | /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | 2026-10-30T06:28:26.726Z
-- opportunity | /articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/ | 2026-10-24T03:31:56.628Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-12-17T03:28:44.906Z
-- refresh | /articles/sorties/planete-prehistorique-a-bordeaux-avec-des-enfants-age-duree-et-tarifs/ | 2026-10-22T18:35:19.372Z
-- refresh | /articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/ | 2026-12-23T10:22:06.745Z
-- refresh | /articles/voyages/puy-du-fou-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/ | 2026-12-15T18:53:00.371Z
-- refresh | /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | 2026-12-07T16:30:41.322Z
-- opportunity | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-10-30T12:36:12.349Z
-- refresh | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-11-21T23:34:21.270Z
-- refresh | /articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/ | 2026-12-10T18:29:24.261Z
-- refresh | /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | 2026-12-10T03:29:43.787Z
-- opportunity | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-10-24T19:30:32.700Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-12-23T04:22:31.360Z
-- opportunity | /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | 2026-10-11T11:27:54.175Z
-- opportunity | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-03T03:34:06.534Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
-- refresh | /articles/activites/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite/ | 2026-12-22T10:22:12.980Z
+- opportunity | /articles/evenements/noel-a-toulouse-2026-quel-marche-choisir-avec-les-enfants-et-combien-coute-la-patinoire/ | 2026-10-24T23:34:36.270Z
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-20261223-1413-observer-les-grues-cendrees-a-arjuzanx-en-famille-cet-hiver-en-disting
-- HEAD: publication: phase 1 observer-les-grues-cendrees-a-arjuzanx-en-famille-cet-hiver-en-disting
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
-## Sujet retenu
-Observer les grues cendrées à Arjuzanx en famille cet hiver, en distinguant les observatoires en accès libre et la visite guidée depuis la tour. Titre de travail : « Grues cendrées à Arjuzanx en famille : où les voir gratuitement et quand réserver la tour ? »
-La réserve naturelle nationale d'Arjuzanx, à Morcenx-la-Nouvelle dans les Landes, est une ancienne mine de lignite devenue un site majeur d'hivernage des grues cendrées. L'agenda officiel annonce les observations guidées du 2 novembre 2026 au 14 février 2027, le matin au lever ou le soir au retour au dortoir. À côté de cette visite payante et sur réservation, trois points d'observation en libre accès permettent une sortie gratuite : Bedade, la porte de Villenave et les Quatre Cantons par la porte de Rion-des-Landes. L'article doit aider à choisir entre ces deux façons de vivre le spectacle, selon l'âge des enfants, l'heure acceptée, la marche possible et le budget.
-
-## Besoin du lecteur
-Le lecteur doit comprendre pourquoi les grues sont là en hiver, à quels moments de la journée elles sont visibles, et ce que chaque option change concrètement. Il doit pouvoir décider entre une sortie libre et gratuite, plus souple mais sans garde et avec des vues différentes selon l'observatoire, et la visite guidée de 2 h 30 depuis la tour de 15 m, limitée à 17 personnes et uniquement sur réservation. Il doit aussi préparer les enfants au froid, à l'attente, au silence, à la marche et à la montée de la tour, et savoir ce qui reste à vérifier avant de partir : dates et horaires exacts de la billetterie, âge minimum éventuel, accès aux observatoires libres, stationnement, chiens et état des sentiers.
-
-## Valeur éditoriale
-La valeur de l'article est le tri honnête entre gratuit et guidé, sans promettre la même expérience. L'Atlas des paysages des Landes décrit les trois points en libre accès et leurs vues respectives : Bedade, facile d'accès et populaire, pour le passage au lever ou au crépuscule ; Villenave, par un parcours en forêt vers une plateforme panoramique ; Quatre Cantons, avec vue sur l'île du lac qui accueille les grues en hiver, accessible à vélo depuis Rion-des-Landes. Le site officiel de la réserve donne le cadre de la visite guidée : de novembre à février, environ 2 h 30, rendez-vous à 7 h ou 7 h 30 le matin et à 15 h 30 ou 16 h le soir selon la période, 10 euros par adulte et 5 euros pour les enfants de 6 à 16 ans. Tourisme Landes ajoute la gratuité avant 6 ans et un tarif réduit, à recouper avec la billetterie officielle avant publication. L'article peut aussi replacer le spectacle dans l'histoire du site, ancienne mine de lignite réhabilitée, et donner des repères simples aux enfants : dortoir la nuit, départ vers les champs le matin, retour le soir. Ne pas affirmer un effectif précis de grues sans comptage officiel daté de la saison en cours, et ne pas présenter les observatoires libres comme garantissant une vue rapprochée.
-
-## Affiliation
-Aucune offre de billets partenaire n'a été trouvée pour la visite guidée des grues : elle se réserve auprès de la réserve, et il ne faut pas inventer d'équivalent chez GetYourGuide, Tiqets ou Klook.
-Hébergement secondaire vérifié pour transformer la sortie en week-end, utile vu les horaires de lever et de coucher du soleil : Gîte Commanday à Morcenx-la-Nouvelle, sur vrbo.com, fiche relue le 23 décembre 2026. La fiche indique 6 couchages en 3 chambres (2 lits de 140 cm et 2 lits de 90 cm), cuisine, séjour, lave-linge et lave-vaisselle, enfants de 0 à 17 ans admis, accès adapté aux personnes à mobilité réduite, et le site d'Arjuzanx à 2 minutes à pied selon la fiche. URL exacte : https://www.vrbo.com/it-it/affitto-vacanze/p2255340a
-Les tarifs, disponibilités et conditions d'annulation dépendent des dates et n'ont pas été établis : les formuler de façon conditionnelle et revérifier la fiche avant publication. L'Hôtel du Lac d'Arjuzanx, pourtant tout proche, a été écarté : sa fiche Trip.com indique que les enfants ne sont pas admis.
-
-## Sources de départ
-- Réserve naturelle d'Arjuzanx, agenda officiel des observations, dates du 2 novembre 2026 au 14 février 2027 : https://www.reserve-arjuzanx.fr/infos-pratiques/agenda
-- Réserve naturelle d'Arjuzanx, page de l'observation des grues matin ou soir, horaires de rendez-vous, durée et tarifs adulte et enfant : https://www.reserve-arjuzanx.fr/infos-pratiques/agenda/observation-des-grues-cendrees-le-matin-ou-le-soir
-- Réserve naturelle d'Arjuzanx, découvrir la réserve accompagné, tour de 15 m, capacité de 17 personnes, chiens interdits en visite guidée, préparation et vertige : https://www.reserve-arjuzanx.fr/decouvrir/decouvrir-la-reserve-accompagne
-- Atlas des paysages des Landes, site d'Arjuzanx, trois points en libre accès et leurs vues : https://atlas-des-paysages.landes.fr/spip.php?article242
-- Tourisme Landes, rencontre avec la grue cendrée, tarifs détaillés et observatoires en libre accès, à recouper : https://www.tourismelandes.com/es/agenda-es/destacados/encuentro-con-la-grulla-cenicienta/
-- Réserve naturelle d'Arjuzanx, plan des sentiers ouverts au public : https://www.reserve-arjuzanx.fr/decouvrir/decouvrir-librement-la-reserve/plan-des-sentiers-ouverts-au-public
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
