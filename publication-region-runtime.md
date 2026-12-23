@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,79 +16,126 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Bonifacio par la mer en hiver, en famille : falaises, grottes vues depuis l'eau et vieille ville suspendue. Titre de travail : « Bonifacio par la mer en hiver : la balade en bateau de 75 minutes en famille ». Bonifacio, en Corse-du-Sud, est une cité médiévale perchée sur des falaises calcaires blanches au-dessus des Bouches de Bonifacio, dans la réserve naturelle du même nom. Depuis le port, une courte sortie en bateau permet de voir la ville, les falaises et les grottes marines depuis l'eau, y compris hors saison estivale, lorsque l'offre passe en formule hivernale.
-
-## Besoin du lecteur
-Comprendre ce que l'on voit réellement pendant cette balade hivernale, combien de temps elle dure, à quels horaires elle part, pour quels âges elle convient, et ce qu'il ne faut pas en attendre. Le lecteur doit aussi savoir préparer la sortie : météo et vent dans les Bouches, vêtements, annulation possible, et comment combiner la balade avec la visite de la citadelle à pied le même jour.
-
-## Valeur éditoriale
-Le point décisif à expliquer clairement : les deux grottes les plus connues, Saint-Antoine (chapeau de Napoléon) et Sdragonato, ne se visitent pas de l'intérieur. Des arrêtés préfectoraux du 29 juillet 2022 réglementent la navigation, le mouillage et la plongée à leurs abords en raison d'un risque d'éboulement ; on les observe depuis l'eau, à distance. C'est la correction d'attente qui rend l'article utile face aux pages qui promettent encore « les grottes » sans précision. Autres apports : la formule hivernale précise (75 minutes, deux départs, à partir du 1er novembre), l'âge minimum indiqué par l'offre partenaire (pas adapté aux enfants de moins de 3 ans ni aux femmes enceintes), le petit groupe, le parking gratuit annoncé, et le contexte de la réserve naturelle des Bouches de Bonifacio, plus grande réserve naturelle de France métropolitaine selon la capitainerie. Ne pas confondre avec les circuits d'été vers les îles Lavezzi avec escale baignade, ni avec l'article existant sur où dormir à Bonifacio.
-
-## Affiliation
-- Billets, offre principale vérifiée sur sa fiche le 23 décembre 2026 : GetYourGuide, « Visiter Bonifacio par la mer » par Corse Nautic Escape, 75 minutes, formule hivernale à partir du 1er novembre avec départs de 11 h à 12 h 15 et de 14 h 30 à 15 h 45, à partir de 35 € sur la fiche partenaire, annulation gratuite jusqu'à 24 heures avant, guide en français, non adapté aux moins de 3 ans. URL exacte : https://www.getyourguide.com/fr-fr/bonifacio-l91244/visiter-bonifacio-par-la-mer-t732368/
-- Hébergement secondaire pour un week-end sur place, identité et caractère familial vérifiés par repli web : Le Royal Hôtel Restaurant, 8 rue Fred Scamaroni, 20169 Bonifacio, dans la citadelle ; le site de l'établissement indique une chambre familiale et 5 apparts hôtels pour les familles. Fiche partenaire de secours Trip.com : https://fr.trip.com/hotels/bonifacio-hotel-detail-9038692/le-royal-htel-restaurant/ . Tarifs par dates, disponibilités et conditions d'annulation non affirmés : à vérifier à la réservation.
-
-## Sources de départ
-- Capitainerie du port de Bonifacio, espaces naturels, réserve et arrêtés grottes de 2022 : https://www.bonifacio-marina.corsica/fr/espaces-naturels/
-- Prestataire direct de la balade, formule hivernale, horaires et tarifs directs annoncés : https://www.corse-nautic-escape.com/excursion-visite-de-bonifacio-par-la-mer-25
-- Autre compagnie locale, circuit hivernal Bonifacio et Lavezzi/Cavallo sans escale, pour comparer les formules sans la promouvoir : https://www.spmbonifacio.com/circuits
-- Hôtel Le Royal, chambres et apparts familiaux : https://www.hotel-leroyal.com/fr/chambres
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Bonifacio par la mer en hiver: la balade en bateau de 75 minutes en famille"
+subtitle: "Falaises blanches et grottes marines vues depuis l'eau, sans entrer dedans"
+summary: "En hiver, une sortie de 75 minutes depuis le port de Bonifacio longe les falaises et montre les grottes depuis l'eau. Horaires, âges et météo à prévoir."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Bonifacio par la mer en hiver"
+  - "balade en bateau Bonifacio famille"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Bonifacio"
+  department: "Corse-du-Sud"
+  region: "Corse"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Capitainerie du port de Bonifacio, espaces naturels et grottes marines"
+    url: "https://www.bonifacio-marina.corsica/fr/espaces-naturels/"
+  - title: "Corse Nautic Escape, visite de Bonifacio par la mer"
+    url: "https://www.corse-nautic-escape.com/excursion-visite-de-bonifacio-par-la-mer-25"
+  - title: "Hôtel Le Royal à Bonifacio, chambres et apparts familiaux"
+    url: "https://www.hotel-leroyal.com/fr/chambres"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Bonifacio, à l'extrême sud de la Corse, est une vieille ville perchée sur des falaises calcaires blanches, à plus de 60 mètres au-dessus de la mer. Depuis les ruelles, on voit le port et la Sardaigne au loin. Depuis l'eau, on comprend vraiment la ville: les maisons semblent suspendues au bord du vide, et la falaise tombe à pic dans les Bouches de Bonifacio, le détroit entre la Corse et la Sardaigne.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+En hiver, une courte sortie en bateau depuis le port permet de faire ce tour sans la foule de l'été. La formule hivernale dure 75 minutes. Elle convient bien à une famille qui veut voir l'essentiel sans y passer la journée, à condition de savoir ce qu'elle montre, et ce qu'elle ne montre pas.
+
+## Ce que l'on voit pendant la balade
+
+Le bateau longe les falaises sous la vieille ville. On passe notamment devant le Grain de Sable, un rocher isolé près de la côte, le Gouvernail de la Corse, l'escalier du Roy d'Aragon taillé dans la falaise et la calanque de Fazzio, selon l'itinéraire du jour. L'équipage commente les lieux au fil de la navigation, en petit groupe de 12 passagers maximum d'après le [prestataire de la sortie](https://www.corse-nautic-escape.com/excursion-visite-de-bonifacio-par-la-mer-25).
+
+Ce n'est pas un circuit vers les îles Lavezzi avec escale et baignade, comme ceux proposés en été. Ici, on reste au pied des falaises de Bonifacio, sans descendre du bateau. Pour des enfants, c'est justement ce qui rend la sortie facile: elle est courte, on ne marche pas, et le spectacle change en permanence.
+
+## Les grottes se regardent depuis l'eau
+
+C'est le point à connaître avant de réserver. Les deux grottes les plus connues, Saint-Antoine, aussi appelée grotte du Chapeau de Napoléon, et Sdragonato, dont l'ouverture évoque la forme de la Corse, ne se visitent pas de l'intérieur.
+
+La [capitainerie du port de Bonifacio](https://www.bonifacio-marina.corsica/fr/espaces-naturels/) rappelle que des arrêtés préfectoraux du 29 juillet 2022 réglementent la navigation, le mouillage et la plongée à leurs abords, en raison d'un risque d'éboulement. On les observe donc depuis le bateau, à distance. Les pages qui promettent encore « les grottes » sans cette précision entretiennent une attente fausse.
+
+La sortie navigue aussi dans la réserve naturelle des Bouches de Bonifacio. La capitainerie la présente comme la plus grande réserve naturelle de France métropolitaine, avec 80 000 hectares entre la Corse et la Sardaigne. On y croise parfois des oiseaux marins, mais la balade n'est pas une sortie d'observation animalière: son sujet, ce sont les falaises et la ville.
+
+## Horaires, tarifs et âges en formule hivernale
+
+À partir du 1er novembre, le prestataire passe à l'heure d'hiver: 1 h 15 au pied des falaises, avec deux départs par jour, de 11 h à 12 h 15 le matin et de 14 h 30 à 15 h 45 l'après-midi. Les tarifs directs annoncés sont de 25 € par adulte et 20 € par enfant, avec un parking gratuit pendant la journée et la soirée du jour de l'excursion. Les prix et les horaires peuvent varier selon la saison et les conditions de navigation: vérifiez-les au moment de réserver.
+
+L'offre de réservation indique que la sortie n'est pas adaptée aux enfants de moins de 3 ans ni aux femmes enceintes. Avec un tout-petit, mieux vaut donc renoncer ou vérifier directement auprès du prestataire avant de payer, plutôt que de découvrir la restriction à l'embarquement.
+
+## Météo et vêtements: le vrai sujet en hiver
+
+Les Bouches de Bonifacio sont un détroit venté. En hiver, une belle journée peut offrir une lumière douce sur les falaises et une mer calme, mais le vent peut aussi lever la houle. Le prestataire précise que l'itinéraire et les horaires peuvent être adaptés selon la météo, que la sortie peut être reportée si les conditions sont incompatibles avec la navigation, et qu'elle est remboursée intégralement en cas d'annulation de son fait.
+
+Prévoyez des vêtements chauds et un coupe-vent, même si le soleil brille au port: sur l'eau, en mouvement, l'air paraît toujours plus froid. Des lunettes de soleil restent utiles, car la lumière se reflète sur la roche blanche et sur la mer. Si un enfant est sensible au mal de mer, le départ du matin, souvent plus calme, est un choix prudent, sans garantie.
+
+## Combiner la balade avec la citadelle
+
+La balade se combine bien avec la visite de la vieille ville à pied le même jour. Une organisation simple: les ruelles et les remparts le matin, quand la lumière est douce, puis le bateau de 14 h 30, quand le soleil réchauffe les falaises. Ou l'inverse, avec le départ de 11 h, puis la citadelle après le déjeuner.
+
+Pour un week-end sur place, l'[hôtel Le Royal](https://www.hotel-leroyal.com/fr/chambres), 8 rue Fred Scamaroni dans la citadelle, indique une chambre familiale et 5 apparts hôtels pensés pour les familles. Les tarifs selon les dates, les disponibilités et les conditions d'annulation sont à vérifier à la réservation.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -113,8 +160,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
