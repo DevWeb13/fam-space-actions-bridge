@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,79 +14,123 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Calvados
 - Région: Normandie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Les Franciscaines à Deauville en famille : titre de travail « Les Franciscaines à Deauville en famille : musée, médiathèque et cloître à l'abri ». Angle : une sortie couverte et durable dans le Calvados, utile en hiver comme par temps de pluie, qui combine expositions, univers jeunesse de la médiathèque, ateliers selon l'âge et pause dans le cloître vitré. Le lieu occupe l'ancien couvent des sœurs franciscaines, 145 B avenue de la République à Deauville, et réunit musée, médiathèque, salle de spectacle et FabLab autour de cinq univers (Deauville, Cheval, Spectacles, Art de vivre, Jeunesse). Ne pas centrer l'article sur le festival Planches Contact en cours jusqu'au 3 janvier 2027 : le mentionner seulement comme exemple d'exposition temporaire, car l'article doit rester utile après.
-
-## Besoin du lecteur
-Savoir si le lieu convient à ses enfants selon leur âge, ce qui est gratuit ou payant, combien de temps prévoir, quels jours venir, et comment organiser la visite sans payer une exposition qui ne correspond pas à l'âge des enfants. Le lecteur doit comprendre la différence entre l'accès libre aux univers et au cloître, les expositions payantes pour les adultes (gratuites pour les moins de 16 ans selon la grille officielle, à revérifier en phase suivante) et les ateliers jeunesse sur réservation (par exemple Frimousse 3-6 ans le samedi, visites 7-11 ans pendant les vacances, selon la programmation du moment).
-
-## Valeur éditoriale
-Distinguer clairement gratuit et payant, ce que les pages officielles présentent de façon éclatée. Donner un parcours réaliste par âge : tout-petits et 3-6 ans autour de l'univers Jeunesse et des histoires, 7-11 ans autour des visites et ateliers, adolescents autour des expositions photo et des univers Cheval et Spectacles. Préciser les horaires officiels (du mardi au dimanche, 10 h 30-18 h 30, fermé le lundi, dernier accès aux expositions à 17 h 45, fermetures exceptionnelles les 25 décembre et 1er mai) et le fait que les billets gratuits des moins de 16 ans se retirent à l'accueil sur justificatif. Éviter tout doublon avec l'article récent sur le festival de l'illusion à Deauville : autre lieu, autre angle.
-
-## Affiliation
-- Hébergement secondaire pour un week-end à Deauville : Expedia (expedia.fr), Hôtel Barrière Le Normandy Deauville, établissement familial du centre-ville proposant notamment un appartement familial ; fiche vérifiée par recherche : https://www.expedia.com/Deauville-Hotels-Hotel-Barriere-Le-Normandy-Deauville.h1698.Hotel-Information?rm1=a2 . Tarifs, disponibilités et conditions à revérifier avant publication, sans les affirmer. Si une option plus abordable est préférée, l'ibis Styles Deauville Centre et l'ibis Deauville Centre figurent aussi chez Expedia.fr parmi les hôtels familiaux du centre (lits bébé gratuits signalés) ; retrouver la fiche exacte de l'établissement retenu avant de lier.
-- Activité secondaire éventuelle, seulement si elle s'intègre naturellement à un week-end en famille : GetYourGuide, page des activités à Deauville (mini-golf indoor, visites guidées) : https://www.getyourguide.com/deauville-l33006/?currency=USD&locale_autoredirect_optout=true . Ne retenir qu'une offre précise et adaptée aux enfants après vérification de l'âge minimum et du prix.
-Aucun billet partenaire pour les Franciscaines elles-mêmes n'a été trouvé : l'entrée se prend sur place ou sur la billetterie officielle.
-
-## Sources de départ
-- Informations pratiques officielles (horaires, tarifs, gratuité moins de 16 ans) : https://lesfranciscaines.fr/en/come/practical-information
-- Univers Jeunesse officiel : https://lesfranciscaines.fr/en/spaces/youth-universe
-- Billetterie officielle (ateliers Frimousse 3-6 ans, visites 7-11 ans, expositions en cours) : https://lesfranciscaines.tickeasy.com/fr-FR/produits
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Les Franciscaines à Deauville en famille: musée, médiathèque et cloître à l'abri"
+subtitle: "Entrer sans billet, puis choisir seulement l'exposition ou l'atelier adapté à l'âge de vos enfants"
+summary: "À Deauville, les Franciscaines mêlent musée, médiathèque et cloître vitré: accès libre aux univers, expositions gratuites pour les moins de 16 ans."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Franciscaines Deauville famille"
+  - "activité enfants Deauville"
+  - "musée Deauville enfants"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Deauville"
+  department: "Calvados"
+  region: "Normandie"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Les Franciscaines, informations pratiques"
+    url: "https://lesfranciscaines.fr/en/come/practical-information"
+  - title: "Les Franciscaines, règlement intérieur"
+    url: "https://lesfranciscaines.fr/fr/reglement-interieur"
+  - title: "Les Franciscaines, univers Jeunesse"
+    url: "https://lesfranciscaines.fr/en/spaces/youth-universe"
+  - title: "Billetterie officielle des Franciscaines"
+    url: "https://lesfranciscaines.tickeasy.com/fr-FR/produits"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Deauville, les Franciscaines occupent l'ancien couvent des sœurs franciscaines, au 145 B avenue de la République, à environ 600 mètres de la plage. Le lieu réunit un musée, une médiathèque, une salle de spectacle et un FabLab autour d'un cloître couvert d'une verrière. Pour une famille, son principal atout est simple: on peut y entrer, lire, regarder et faire une pause à l'abri sans acheter de billet, puis décider sur place si une exposition ou un atelier vaut le coup pour l'âge de ses enfants.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Ce qui est gratuit, ce qui est payant
+
+L'accès à l'établissement est libre et gratuit. Le [règlement intérieur des Franciscaines](https://lesfranciscaines.fr/fr/reglement-interieur) précise que l'accueil, le cloître, le restaurant, la boutique et les cinq univers thématiques ne demandent aucun titre d'accès. Ces univers, Deauville, Cheval, Spectacles, Art de vivre et Jeunesse, mélangent livres, documents, œuvres et espaces d'écoute ou de projection sur deux étages autour du cloître.
+
+Les expositions temporaires, en revanche, sont payantes pour les adultes. Le pass donnant accès à toutes les expositions coûte 16 € en plein tarif, et un billet pour une seule exposition peut coûter moins cher selon la programmation. Les moins de 16 ans entrent gratuitement aux expositions, mais leur billet se retire à l'accueil, sur présentation d'un justificatif. Les 16 et 17 ans bénéficient du tarif jeune, par exemple 9 € pour le pass toutes expositions. La grille complète figure dans les [informations pratiques officielles](https://lesfranciscaines.fr/en/come/practical-information).
+
+Concrètement, une famille avec de jeunes enfants peut donc profiter du lieu sans rien payer. Le billet adulte ne se justifie que si l'exposition du moment intéresse vraiment les parents ou les plus grands. À titre d'exemple, le festival de photographie Planches Contact occupe les lieux jusqu'au 3 janvier 2027, avant de laisser place à d'autres expositions temporaires.
+
+## Que faire selon l'âge des enfants
+
+Avec des tout-petits et des enfants de 3 à 6 ans, le cœur de la visite est l'[univers Jeunesse](https://lesfranciscaines.fr/en/spaces/youth-universe), qui rassemble l'offre de lecture et d'audiovisuel pour le jeune public, au sein d'une médiathèque de 70 000 documents, dont une ludothèque. On y lit une histoire, on feuillette un album, puis on redescend faire une pause dans le cloître. Le samedi, l'atelier Frimousse accueille les 3 à 6 ans de 11 h à 11 h 45 autour des histoires de la médiathèque, pour 5 € par enfant, avec un parent accompagnateur gratuit.
+
+Entre 7 et 11 ans, les enfants peuvent suivre une visite des expositions pensée pour eux. Le rendez-vous « Le grand va au musée » a lieu le samedi matin pendant les vacances scolaires, de 11 h à 11 h 45, pour 5 €. Pendant ces mêmes vacances, la Semaine créative propose des ateliers d'1 h 30, de 11 h à 12 h 30, pour 10 € la séance et 8 participants seulement. Les thèmes changent à chaque période, entre arts plastiques, écriture, arts vivants et photographie.
+
+Pour les 8 à 15 ans attirés par le numérique, le FabLab prend le relais. Les Mini Makers, de 8 à 10 ans, se retrouvent le mercredi pendant les vacances scolaires, de 14 h à 15 h 30. Le Maker Club, de 11 à 15 ans, a lieu le samedi pendant les vacances, de 14 h 30 à 16 h 30. Fabrication d'objets personnalisés, modélisation 3D ou programmation: chaque atelier coûte 10 € et réunit 6 participants. Les âges minimums sont stricts, pour des raisons de sécurité, et les places partent vite vu les petits effectifs. Les dates et thèmes du moment se vérifient sur la [billetterie officielle](https://lesfranciscaines.tickeasy.com/fr-FR/produits), où se fait aussi la réservation.
+
+Les adolescents, eux, trouveront davantage leur compte dans les expositions temporaires, souvent photographiques, et dans les univers Cheval et Spectacles, qui racontent l'histoire des courses et des artistes à Deauville à travers œuvres, livres et films.
+
+## Combien de temps prévoir
+
+Pour découvrir les univers et le cloître, comptez environ une heure sans vous presser. Avec une exposition ou un atelier, la visite devient facilement une demi-journée, d'autant que le lieu compte un espace de restauration, Le Réfectoire, et une librairie-boutique pour prolonger la pause. C'est ce qui en fait une bonne option un jour de pluie ou en plein hiver, quand la plage et les planches ne suffisent plus à occuper la journée.
+
+## Horaires et accès
+
+Les Franciscaines ouvrent du mardi au dimanche, de 10 h 30 à 18 h 30, et ferment le lundi, ainsi que les 25 décembre et 1er mai. Le dernier accès aux expositions est à 17 h 45. Attention en janvier: l'établissement ferme aussi trois semaines ce mois-là, sans que les dates soient détaillées sur la page des informations pratiques. Vérifiez-les avant de prévoir une visite à cette période.
+
+Le bâtiment est entièrement accessible aux personnes à mobilité réduite, avec un ascenseur desservant tous les étages, et un fauteuil roulant peut être prêté gratuitement à l'accueil contre une pièce d'identité. Côté stationnement, le parking de l'église est à 300 mètres et celui des Lais de Mer à 500 mètres, avec un stationnement payant dans le secteur du 1er avril au 31 octobre. La gare de Trouville-Deauville est à 1,4 km, soit environ 18 minutes à pied.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,4 +159,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
