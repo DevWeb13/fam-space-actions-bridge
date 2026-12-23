@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates"
-subtitle: L'aide départementale peut couvrir de 20 % à 100 % de la demi-pension selon le quotient familial
-summary: Barème, conditions, démarches et échéances 2026-2027 de l'aide à la restauration scolaire pour les collégiens de Haute-Garonne.
+subtitle: Demande complète avant le 31 décembre 2026 pour garder les 2e et 3e trimestres, aide de 20 % à 100 % selon le quotient familial
+summary: Échéance du 31 décembre 2026, barème, simulateur, démarches et plafonds des collèges privés pour l'aide à la restauration scolaire en Haute-Garonne.
 slug: aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates
 status: published
 publishedAt: 2026-09-28T09:22:04+02:00
@@ -96,15 +99,18 @@ image:
 sources:
   - title: Aide à la restauration scolaire (ARS)
     url: https://www.haute-garonne.fr/aide-la-restauration-scolaire-ars
+    accessedAt: 2026-12-23
   - title: Aide à la Restauration Scolaire - FAQ 2026-2027
     url: https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/-13187.htm
+    accessedAt: 2026-12-23
   - title: Justificatifs 2026-2027
     url: https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/justificatifs-2026-2027-13191.htm
   - title: Modalité de prise en charge des établissements privés 2026-2027
     url: https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/2026-2027-modalite-de-prise-en-charge-des-etablissements-prives-13193.htm
+    accessedAt: 2026-12-23
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(09)/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/index.md
   targetSha: a3424de70f2c89ed228ecae144b70a68bb907862
@@ -129,36 +135,71 @@ radar:
       - aide restauration scolaire Haute-Garonne
       - aide cantine collège Haute-Garonne
       - ARS Haute-Garonne 2026-2027
+reviewAt: 2027-01-02
 ---
 
-## Mission retenue
-Refresh de l'article sur l'Aide à la Restauration Scolaire (ARS) de Haute-Garonne 2026-2027, recentré sur l'échéance du 31 décembre 2026 et complété par le simulateur officiel et les plafonds chiffrés des collèges privés, absents de l'article actuel.
+Il reste peu de temps pour ne pas perdre un trimestre d'aide. En Haute-Garonne, une demande complète d'Aide à la Restauration Scolaire (ARS) déposée jusqu'au 31 décembre 2026 inclus ouvre encore les droits des 2e et 3e trimestres. À partir du 1er janvier 2027, seul le 3e trimestre reste ouvert.
 
-## Pourquoi cette mission
-Le snapshot du jour signale une baisse d'impressions sans cause établie (291 impressions sur la fenêtre pic, 170 sur la récente), mais l'amélioration repose sur un fait daté et vérifié le 23 décembre sur la page officielle du Département : une demande complète déposée jusqu'au 31 décembre 2026 inclus ouvre encore les droits des 2e et 3e trimestres, alors qu'à partir du 1er janvier 2027 seul le 3e trimestre reste ouvert. Il reste donc huit jours pour ne pas perdre un trimestre d'aide, et l'article, inchangé depuis le 28 septembre, ne met pas cette échéance en avant. Il dit aussi que l'aide en collège privé est plafonnée, sans donner les montants, et il ne mentionne pas le simulateur de taux officiel. Les articles en chute rapide examinés avant celui-ci n'ont pas montré de lacune aussi nette : Moriani est récent avec l'hiver déjà traité, la Maison pour les parents de Mulhouse, le car liO du Tarn et Thoiry Lumières Sauvages ont été rafraîchis aujourd'hui même. Parmi les autres baisses, Sarlat et Provins attendent toujours leur programme détaillé, et Mogettes, ÉduConnect, les gaufres de Dunkerque et la carte Tattoo Isère ne présentent pas de changement daté à corriger.
+Le mot important est « complète ». C'est la demande complète déposée dans le délai qui compte, pas un dossier commencé. Pour l'année 2026-2027, l'aide du Conseil départemental peut couvrir de 20 % à 100 % du tarif de demi-pension du collège, selon les ressources de la famille.
 
-## Décision du lecteur
-Décider de déposer ou de compléter sa demande avant le 31 décembre 2026 pour conserver les droits des 2e et 3e trimestres, estimer son taux selon son quotient familial, et savoir à l'avance ce qui sera pris en charge ou remboursé selon que le collège est public ou privé.
+## Les dates qui changent les trimestres couverts
 
-## Faits à traiter
-- Mettre l'échéance en tête d'article, d'après le calendrier officiel consulté le 23 décembre : demande complète jusqu'au 30 septembre 2026, droits pour toute l'année ; du 1er octobre au 31 décembre 2026 inclus, droits pour les 2e et 3e trimestres, le 1er étant clôturé ; du 1er janvier au 31 mars 2027 inclus, droits pour le seul 3e trimestre. Insister sur le mot « complète » : c'est la demande complète déposée dans le délai qui compte, pas une demande commencée.
-- Ajouter le simulateur officiel de taux, présent sur la page du Département et absent de l'article, pour que la famille estime son aide avant de déposer. Donner aussi l'accès direct à l'application, cd31.net/ars, avec le choix « Nouvelle demande » ou « Renouveler ou suivre ma demande » selon que la famille a déjà déposé l'an dernier.
-- Chiffrer le plafond des collèges privés pour septembre à décembre 2026, d'après la FAQ officielle des établissements privés consultée le 23 décembre : forfait 5 jours par semaine plafonné à 256,90 €, forfait 4 jours à 205,52 €, et tarif au ticket de 3,67 € par repas effectivement consommé. Préciser que le plafond appliqué dépend du choix de forfait fait à l'inscription, que le Département verse l'aide à l'établissement en fin de trimestre et que le collège rembourse ensuite la famille, donc sans déduction immédiate sur la facture. Vérifier en phase 2 si des plafonds de janvier à mars 2027 sont publiés avant d'en parler.
-- Compléter les exclusions d'après la FAQ officielle d'éligibilité : les élèves en Maison Familiale et Rurale ou en pré-apprentissage ne relèvent pas du dispositif, l'enseignement agricole a ses propres aides, et les élèves de 3e scolarisés en lycée relèvent des bourses du lycée d'affectation. Conserver l'orientation déjà présente pour la maternelle, le primaire et le lycée.
-- Préserver les informations encore vraies et utiles : barème inchangé de 100 % jusqu'à 599 € de quotient familial mensuel à 20 % de 1 000 à 1 199 €, taux appliqué au tarif de demi-pension du collège, quatre conditions d'éligibilité, demi-pension régulière de quatre repas par semaine minimum avec extension au mercredi si le service est ouvert, récupération automatique du quotient familial via la CAF ou la MSA sans justificatif quand la famille est reconnue, liste officielle des justificatifs sinon, décision communiquée par courriel à la famille et au collège, plateforme d'assistance au 05 34 33 14 56.
-- Ne pas promettre de délai d'instruction ni de date de remboursement que les sources officielles ne donnent pas : pour le calendrier concret en collège privé, renvoyer au service comptabilité de l'établissement, comme la FAQ le demande.
+Le [calendrier officiel de l'ARS](https://www.haute-garonne.fr/aide-la-restauration-scolaire-ars) prévoit trois échéances :
 
-## Sources de départ
-- Conseil départemental de la Haute-Garonne, page officielle de l'aide à la restauration scolaire, barème, calendrier des droits, simulateur et accès à l'application, consultée le 23 décembre 2026 : https://www.haute-garonne.fr/aide-la-restauration-scolaire-ars
-- CD31 eCollège, FAQ 2026-2027 sur les modalités de prise en charge des établissements privés, plafonds septembre à décembre 2026, consultée le 23 décembre 2026 : https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/2026-2027-modalite-de-prise-en-charge-des-etablissements-prives-13193.htm
-- CD31 eCollège, FAQ 2026-2027 sur les conditions d'éligibilité et les exclusions, consultée le 23 décembre 2026 : https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/-13187.htm
+- demande complète jusqu'au 30 septembre 2026 inclus : droits pour toute l'année scolaire ;
+- demande complète du 1er octobre au 31 décembre 2026 inclus : droits pour les 2e et 3e trimestres, le 1er étant clôturé ;
+- demande complète du 1er janvier au 31 mars 2027 inclus : droits pour le seul 3e trimestre.
 
-## Affiliation
-Aucune affiliation naturelle pour ce service public départemental. Ne pas ajouter d'offre partenaire.
+Une famille qui a dépassé le 30 septembre peut donc encore déposer. Elle perd seulement le trimestre déjà clôturé.
 
-## Continuations internes
-- L'article cantine au collège dans l'Hérault reste le relais pour les familles de ce département : ne pas mélanger les deux barèmes dans cet article.
-- Si le Département publie les plafonds du privé pour janvier à mars 2027, ce sera le point à revérifier au prochain passage utile, sans attendre la clôture du 31 mars 2027.
+## Quel taux selon le quotient familial ?
+
+Avant de déposer, la page du Département propose un simulateur pour tester le taux de l'aide. Le taux dépend du quotient familial mensuel CAF ou MSA :
+
+- jusqu'à 599 € : 100 % ;
+- de 600 à 699 € : 70 % ;
+- de 700 à 799 € : 60 % ;
+- de 800 à 899 € : 50 % ;
+- de 900 à 999 € : 40 % ;
+- de 1 000 à 1 199 € : 20 %.
+
+Au-delà de 1 199 €, le barème publié ne prévoit pas de prise en charge. Le taux s'applique au tarif de demi-pension pratiqué par le collège. Ce n'est donc pas un montant identique pour toutes les familles. Cette année, le barème va jusqu'à 1 199 €, le nombre d'enfants à charge n'entre plus dans le calcul du taux et le quotient familial peut être récupéré automatiquement via la CAF ou la MSA.
+
+## Qui peut bénéficier de l'aide ?
+
+Le [Conseil départemental de la Haute-Garonne](https://www.haute-garonne.fr/aide-la-restauration-scolaire-ars) retient quatre conditions. La famille doit résider en Haute-Garonne, avoir la garde légale et effective de l'enfant et respecter le barème de ressources. Le collégien doit être scolarisé de la 6e à la 3e dans un collège public ou privé sous contrat situé en Haute-Garonne, ou dans un établissement limitrophe à moins de 20 km du département.
+
+L'aide concerne les demi-pensionnaires réguliers, en principe au moins quatre repas par semaine, sauf aménagement du temps scolaire pour raisons de santé. La [FAQ départementale 2026-2027](https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/-13187.htm) précise que la prise en charge peut s'étendre à cinq jours si le collège sert aussi le mercredi. Pour les internes, seule la partie des repas du midi relève du dispositif.
+
+Certains élèves ne relèvent pas de cette aide. Les élèves en Maison Familiale et Rurale ou en pré-apprentissage sont hors dispositif. L'enseignement agricole a ses propres aides. Les élèves de 3e scolarisés en lycée, comme les lycéens, doivent s'adresser au lycée d'affectation pour les bourses. Pour la maternelle et le primaire, c'est la commune qui est l'interlocuteur.
+
+Les familles de l'Hérault ne doivent pas mélanger les deux barèmes : [l'aide à la cantine au collège dans l'Hérault](/articles/bons-plans/cantine-au-college-dans-l-herault-jusqu-a-3-60-d-aide-par-repas/) suit ses propres règles.
+
+## Comment déposer ou renouveler la demande ?
+
+La demande se fait sur l'application ARS du Département : [cd31.net/ars](https://cd31.net/ars). Une famille qui n'a jamais déposé choisit « Nouvelle demande ». Une famille qui a déjà déposé l'an dernier choisit « Renouveler ou suivre ma demande ».
+
+Si la famille est reconnue par la connexion CAF ou MSA, son quotient familial est récupéré automatiquement. Aucun justificatif n'est alors demandé pour cette vérification. Si la récupération automatique ne fonctionne pas, ou si la famille ne souhaite pas l'utiliser, les documents dépendent de la situation. La [liste officielle des justificatifs](https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/justificatifs-2026-2027-13191.htm) prévoit notamment des attestations CAF ou MSA récentes, avec des règles particulières pour les non-allocataires, les familles venant d'un autre département ou les gardes alternées.
+
+Après instruction, la décision est communiquée par courriel à la famille. Le collège est aussi informé.
+
+## Collège privé : des plafonds chiffrés, un remboursement après coup
+
+Dans un collège privé sous contrat, le fonctionnement est différent. Le Département verse l'aide à l'établissement, sur la base des éléments financiers transmis en fin de trimestre. Le collège rembourse ensuite la famille. Il ne faut donc pas attendre une déduction immédiate sur la facture de demi-pension.
+
+La prise en charge est aussi plafonnée. Pour septembre à décembre 2026, la [FAQ des établissements privés](https://www.ecollege.haute-garonne.fr/restauration-scolaire/aide-a-la-restauration-scolaire-faq-2026-2027/2026-2027-modalite-de-prise-en-charge-des-etablissements-prives-13193.htm) donne ces montants :
+
+- forfait 5 jours par semaine : plafond de 256,90 € ;
+- forfait 4 jours par semaine : plafond de 205,52 € ;
+- tarif au ticket : 3,67 € par repas effectivement consommé.
+
+Le plafond appliqué dépend du forfait choisi à l'inscription au service de demi-pension. La FAQ consultée le 23 décembre 2026 ne donne que les montants de septembre à décembre 2026. Pour le calendrier concret du remboursement et la suite de l'année, le service comptabilité du collège reste l'interlocuteur utile.
+
+## En cas de blocage sur le dossier
+
+La plateforme d'assistance ARS du Département est joignable au 05 34 33 14 56. La page officielle indique également un accueil au Conseil départemental à Toulouse.
+
+Avant de redéposer un dossier, mieux vaut utiliser le suivi de la demande existante. Le collège est informé de la décision du Département et peut aider à repérer un dossier en attente ou une pièce manquante.
 
 ## Article source exact à préserver et améliorer
 
