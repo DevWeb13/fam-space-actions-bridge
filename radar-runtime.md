@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille"
-subtitle: "Pachamama: tarifs 2026, billet soirée ou journée et parcours avec les enfants"
-summary: "Du 17 octobre 2026 au 7 mars 2027, préparez Thoiry Lumières Sauvages: tarifs 2026, billets soirée ou journée, budgets et conseils pour les familles."
+subtitle: "Pachamama: billet Futé de Noël, soirée ou journée et parcours avec les enfants"
+summary: "Du 17 octobre 2026 au 7 mars 2027, préparez Thoiry Lumières Sauvages: Futé de Noël à 29 €, soirée seule, budgets famille et conseils pratiques."
 category: evenements
 location:
   city: Thoiry
@@ -85,12 +88,16 @@ image:
 sources:
   - title: Wow Safari Thoiry - Lumières Sauvages 2026-2027
     url: https://www.thoiry.net/thoiry-lumieres-sauvages/
+    accessedAt: 2026-12-23
   - title: Wow Safari Thoiry - Tarifs
     url: https://www.thoiry.net/tarifs/
+    accessedAt: 2026-12-23
   - title: Wow Safari Thoiry - Calendrier et horaires
     url: https://www.thoiry.net/calendrier-et-horaires/
+    accessedAt: 2026-12-23
   - title: Wow Safari Thoiry - Informations pratiques
     url: https://www.thoiry.net/informations-pratiques/
+    accessedAt: 2026-12-23
 eventEndsAt: 2027-03-07
 topic:
   key: evenements|thoiry|thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille|2026
@@ -107,10 +114,10 @@ affiliate:
   enabled: true
   type: travel
   destination: Thoiry
-reviewAt: 2026-12-15
+reviewAt: 2027-01-03
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/index.md
   targetSha: df896ebab5294950eb0be25721ce0bdf3fb4c64f
@@ -137,34 +144,71 @@ radar:
       - billet soirée ou journée Thoiry
 ---
 
-## Mission retenue
-Refresh de l'article Thoiry Lumières Sauvages 2026-2027, centré sur la grille tarifaire de Noël désormais en vigueur et sur le choix soirée seule ou journée complète.
+<!-- article-image-credit -->
+*Photo: [Harmonia Amanda](https://commons.wikimedia.org/wiki/File:PA00087655-Thoiry088.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le snapshot du jour signale une baisse d'impressions sans cause établie, mais l'amélioration repose sur un fait indépendant et vérifié le 23 décembre sur la page tarifs officielle du parc : le billet Futé a changé depuis la vérification du 13 novembre reprise dans l'article. Il est présenté comme une offre exclusive des vacances de Noël à 29 € par adulte dès 11 ans et 19 € par enfant de 3 à 10 ans, à réserver en ligne au moins 5 jours à l'avance, au lieu des 30 € et 21 € avec sept jours d'avance encore annoncés. Les comparaisons budgétaires de l'article sont donc fausses pour les familles qui réservent maintenant, et sa date de révision du 15 décembre est dépassée. Les articles en chute rapide examinés avant celui-ci n'ont pas montré de lacune aussi nette et immédiate.
+Du **17 octobre 2026 au 7 mars 2027**, **Thoiry Lumières Sauvages** revient dans les Yvelines avec sa neuvième édition, *Sur les traces de Pachamama*. Le parcours nocturne rassemble plus de **3 000 sculptures lumineuses sur près de 3 km**. Les familles peuvent venir uniquement pour les illuminations ou visiter le safari et le zoo en journée avant de poursuivre le soir. **Le festival n'est pas ouvert tous les jours** de cette période.
 
-## Décision du lecteur
-Savoir quelle formule coûte réellement le moins cher pour sa composition familiale et sa date, entre soirée seule au tarif de Noël, billet Futé de Noël, billet Liberté et Pack Famille, et comprendre les délais et conditions qui peuvent faire perdre l'avantage affiché.
+Pendant les vacances de Noël, le choix a changé: le parc propose un **billet Futé de Noël** moins cher qu'avant pour la journée complète. Voici les prix vérifiés le **23 décembre 2026** sur la page tarifs officielle, et ce qu'ils donnent pour une famille.
 
-## Faits à traiter
-- Corriger le billet Futé : offre exclusive des vacances de Noël selon la page tarifs officielle consultée le 23 décembre, 29 € adulte dès 11 ans, 19 € enfant de 3 à 10 ans, 18 € PSH, réservation en ligne au moins 5 jours à l'avance, valable le jour choisi ou le lendemain si le parc ouvre, non remboursable, non échangeable, non modifiable, accès aux Lumières Sauvages lorsqu'elles ont lieu. Vérifier dans la billetterie officielle jusqu'à quelle date cette offre est vendue et la première date achetable au moment de la rédaction, sans déduire un délai exact non affiché.
-- Recalculer les budgets : pour deux adultes et deux enfants de 3 à 10 ans, le Futé de Noël donne 96 € au lieu des 102 € annoncés, contre 88 € pour la soirée seule du 19 décembre au 2 janvier et 118 € en Liberté. Pour deux adultes et trois enfants de 3 à 10 ans, cinq billets Futé donnent 115 €, donc moins que le Pack Famille à 118 € : inverser la conclusion actuelle, en gardant les conditions de chaque formule.
-- Corriger les conditions du billet Liberté : la page officielle indique désormais un droit de rétractation de 14 jours calendaires pour les billets non utilisés, alors que l'article le dit non remboursable, non échangeable et non modifiable. Reprendre exactement le périmètre officiel, sans l'étendre aux autres billets.
-- Conserver et dater clairement ce qui reste vrai : soirée seule 23 € adulte et 19 € enfant, 25 € adulte du 19 décembre 2026 au 2 janvier 2027, gratuité avant 3 ans sur justificatif, tarif PSH 18 €, Liberté 34 € et 25 € valable jusqu'au 31 décembre 2026, Pack Famille 118 € pour deux adultes et trois enfants de 3 à 10 ans acheté au moins la veille pour une date précise. Ne pas présenter les prix journée 2026 comme garantis pour janvier à mars 2027.
-- Vérifier le calendrier officiel d'ouverture pour les jours de fêtes et la suite de saison, notamment les 24, 25 et 31 décembre et le 1er janvier, ainsi que les soirées de janvier à mars 2027 si elles sont publiées. La page calendrier consultée en phase 1 ne restituait pas les dates en texte : ne rien affirmer sans lecture effective du calendrier ou de la billetterie, et garder une formulation conditionnelle sinon.
-- Préserver les informations encore utiles : parcours Pachamama d'environ 1 h 30 sur chemin forestier, poussette à grandes roues conseillée, contradiction officielle sur l'accessibilité PMR et contact du parc avant réservation, arrivée après 14 h insuffisante pour les deux circuits animaliers, restauration et pauses sur le parcours, application facultative.
+## Billet soirée ou journée: tarifs et conditions
 
-## Sources de départ
-- Page tarifs officielle du parc, consultée le 23 décembre 2026 : https://www.thoiry.net/tarifs/
-- Page officielle du festival : https://www.thoiry.net/thoiry-lumieres-sauvages/
-- Calendrier et horaires officiels : https://www.thoiry.net/calendrier-et-horaires/
-- Informations pratiques officielles : https://www.thoiry.net/informations-pratiques/
+<!-- article-image-body:01 -->
 
-## Affiliation
-Le lien Klook existant pour le billet Safari Thoiry est à conserver seulement après revérification qu'il couvre bien les Lumières Sauvages à la date choisie, avec l'écart d'âge adulte déjà signalé, dès 12 ans chez le revendeur contre dès 11 ans au parc, et comparaison du total familial avec le Futé de Noël officiel. L'hébergement Booking.com existant, Thoiry Etoile Lodge, Sure Hotel Collection by Best Western, à Thoiry, est à préserver : l'identité de l'établissement, son adresse 38 rue de la Porte Saint Martin à Thoiry et l'existence d'une chambre familiale avec canapé-lit ont été corroborées par la fiche Best Western retrouvée en recherche le 23 décembre, mais la fiche Booking.com elle-même n'a pas été retrouvée par la recherche ciblée de phase 1. Revérifier la fiche partenaire exacte en phase 2 selon la procédure prévue, sans affirmer prix, disponibilité ni conditions d'annulation non consultés, et sans retirer l'hébergement au seul motif d'un accès direct refusé.
+![Girafes et zèbres sur le circuit safari en voiture de Thoiry, photographiés en avril 2022, hors festival.](/images/articles/2026/10/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille-body-01.webp)
 
-## Continuations internes
-Le guide Wow Safari Thoiry en famille reste le relais pour les circuits animaliers et l'organisation d'une journée complète : ne pas redévelopper ces parties ici. L'article zoo de Thoiry en famille couvre la visite hors festival.
+<!-- /article-image-body:01 -->
+
+Pour les **illuminations seules**, le billet coûte **23 € à partir de 11 ans** et **19 € de 3 à 10 ans**. Du **19 décembre 2026 au 2 janvier 2027**, le prix adulte passe à **25 €**, sans changement pour les enfants. L'entrée est gratuite avant 3 ans sur justificatif. Le tarif pour une personne en situation de handicap est de **18 € sur justificatif**; les contraintes du parcours sont à vérifier avant l'achat, voir plus bas. Le billet soirée n'inclut ni le safari ni le zoo en journée, il n'est pas coupe-fil et l'accès n'est pas garanti en cas de forte affluence. Le parc indique qu'il est possible de l'acheter en ligne ou sur place.
+
+Les **billets journée** comprennent le safari en voiture, le zoo à pied et les illuminations **si le festival est ouvert le soir de la visite**. Les offres affichées pour les vacances de Noël, vérifiées le **23 décembre 2026**, sont:
+
+- **Futé de Noël: 29 € à partir de 11 ans, 19 € de 3 à 10 ans, 18 € pour une personne en situation de handicap.** Le parc le présente comme une offre exclusive des vacances de Noël. Achat en ligne **au moins cinq jours à l'avance**, visite possible le jour choisi ou le lendemain si le parc est ouvert ce jour-là. Non remboursable, non échangeable et non modifiable, non coupe-fil, accès non garanti en cas de forte affluence. La page tarifs ne donne pas la date de fin de vente de cette offre: vérifiez qu'elle est encore proposée pour votre date avant de compter sur ce prix.
+- **Liberté: 34 € à partir de 11 ans, 25 € de 3 à 10 ans, 22 € pour une personne en situation de handicap.** Achat en ligne, utilisable les jours d'ouverture jusqu'au **31 décembre 2026**, sans réservation de date, non coupe-fil, accès non garanti en cas de forte affluence. Pour ce billet, le parc indique un **droit de rétractation de 14 jours calendaires** à compter de la conclusion du contrat, avec remboursement si les billets n'ont pas été utilisés, en notifiant la décision à sav@thoiry.net. Ce droit ne s'étend pas aux autres formules ci-dessus.
+- **Pack Famille: 118 € pour exactement deux adultes et trois enfants de 3 à 10 ans.** Achat en ligne au moins la veille, billet daté valable uniquement le jour choisi, non remboursable, non échangeable et non modifiable. Ce n'est pas un forfait pour deux adultes et deux enfants.
+
+Le **Pass Annuel** comprend également les illuminations les soirs où elles ont lieu. Les prix journée ci-dessus sont ceux affichés pour **2026** et les vacances de Noël: ne les considérez pas comme garantis pour janvier, février ou mars **2027**.
+
+Pour une journée avec les animaux, [le billet Safari Thoiry sur Klook](https://tp.media/r?campaign_id=137&marker=728434&p=4110&sub_id=fam_space&trs=568297&u=https%3A%2F%2Fwww.klook.com%2Ffr%2Factivity%2F139228-safari-thoiry-ticket-in-france%2F) inclut l'accès aux Lumières Sauvages en hiver, pour la date sélectionnée, avec annulation gratuite jusqu'à 24 heures avant. La fiche ne nomme pas l'édition 2026-2027: **vérifiez que votre soirée est bien couverte avant de payer**. Le revendeur applique le tarif adulte **dès 12 ans**, alors que le parc l'applique **dès 11 ans**: comparez le total final avec le Futé de Noël selon l'âge de vos enfants. Cette offre ne doit pas être confondue avec un billet pour les seules illuminations.
+
+## Combien coûte la sortie pour une famille ?
+
+Pour **deux adultes et deux enfants de 3 à 10 ans**, hors trajet et repas, selon les tarifs vérifiés le 23 décembre 2026:
+
+- **Soirée seule: 88 €** du 19 décembre au 2 janvier, **84 €** hors de cette période.
+- **Journée avec billets Futé de Noël et illuminations: 96 €**, si l'offre est encore vendue pour votre date, si le délai de cinq jours est respecté et si le festival ouvre ce soir-là.
+- **Journée avec billets Liberté et illuminations: 118 €**, pour une visite avant fin 2026 lorsque le festival ouvre.
+
+Pour **deux adultes et trois enfants de 3 à 10 ans**, le calcul s'inverse par rapport à l'ancien Futé: cinq billets Futé de Noël donnent **115 €**, soit **moins que le Pack Famille à 118 €**. Le Pack garde un avantage pratique: il s'achète jusqu'à la veille, alors que le Futé demande cinq jours d'avance. En soirée seule pendant les vacances de Noël, la même famille paie **107 €**.
+
+Ces budgets sont des **calculs à partir des tarifs publiés**, pas une garantie de disponibilité. Pour une visite en **2027**, refaites le calcul avec les prix proposés à votre date.
+
+Si les enfants souhaitent surtout voir les lumières, la soirée suffit. Si vous souhaitez aussi observer les animaux, le billet journée évite de payer une seconde entrée, mais implique une visite beaucoup plus longue. Les circuits animaliers, les aires de jeux, le camion brousse et l'organisation d'une journée entière sont détaillés dans notre [guide Wow Safari Thoiry en famille](/articles/activites/wow-safari-thoiry-en-famille-tarifs-duree-et-conseils-pour-organiser-la-visite/).
+
+## Quels jours et à quelle heure venir ?
+
+Le festival est programmé **du 17 octobre 2026 au 7 mars 2027**, mais **pas chaque soir**. Comptez **environ 1 h 30** pour la promenade.
+
+Pendant les fêtes, le calendrier officiel consulté le 23 décembre 2026 affiche le parc et les Lumières Sauvages ouverts les **24, 25 et 31 décembre 2026 et le 1er janvier 2027**, avec les illuminations de **17 h à 21 h** et un dernier accès à **20 h**. Attention le **25 décembre et le 1er janvier**: le zoo et le safari n'ouvrent que de **14 h à 17 h**, ce qui laisse peu de temps pour les animaux avant la soirée. Les autres jours de cette période, le zoo et le safari ouvrent de **11 h à 17 h**.
+
+La suite de saison est publiée dans le calendrier officiel. En janvier, le parc n'ouvre pas tous les jours: la semaine du 4 au 10 janvier 2027, il est par exemple fermé le lundi, le mardi et le jeudi, et les soirées affichées se terminent à **20 h** en semaine, à **21 h** le samedi. En février, l'ouverture des illuminations glisse à **18 h**, puis à **18 h 30** en fin de mois, jusqu'à la dernière soirée affichée le **7 mars 2027**. Vérifiez votre date précise dans le calendrier et les éventuelles annonces de fermeture avant de partir, même si vous détenez un billet journée: les horaires et ouvertures peuvent changer, notamment avec la météo.
+
+Pour voir les animaux avant les lumières, arrivez suffisamment tôt. Le parc avertit qu'une arrivée **après 14 h** ne permet pas de parcourir intégralement ses deux circuits animaliers.
+
+## Le parcours Pachamama avec des enfants
+
+L'histoire suit un aventurier à travers les océans, le Groenland, la Mongolie, l'Inde et le Pérou, à la recherche d'un secret lié à **Pachamama**, figure de la Terre-Mère dans les cultures andines. Sculptures, lumières et ambiance sonore accompagnent la promenade.
+
+Le circuit se déroule **dehors, sur un chemin forestier non aménagé**. Des chaussures adaptées à un sol humide et une **poussette à grandes roues** sont préférables avec de jeunes enfants. **Attention à l'accessibilité:** la page officielle du festival évoque l'accès des fauteuils adaptés, mais la page des tarifs indique que le parcours forestier n'est **pas adapté aux personnes à mobilité réduite**. Ces deux indications ne permettent pas de garantir l'accessibilité dans toutes les situations. **Contactez le parc au 01 34 87 40 67 avant de réserver** si un membre de votre famille utilise un fauteuil ou rencontre des difficultés de déplacement.
+
+L'application gratuite **WOW Animal Explorer** déclenche des contenus sonores géolocalisés. Elle est **facultative**; pour l'utiliser sans connexion pendant la visite, téléchargez le parcours à l'avance et activez la localisation.
+
+Pour les pauses, le parc annonce des **boissons chaudes, crêpes, gaufres et snacks**, notamment dans un chalet, ainsi qu'une offre de restauration au **Café Delicio**. Des **toilettes, tables de pique-nique et espaces abrités** sont également indiqués sur le parcours.
+
+## Dormir à proximité après les illuminations
+
+Pour un séjour dans les Yvelines, [Thoiry Etoile Lodge, Sure Hotel Collection by Best Western, sur Booking.com](https://www.booking.com/hotel/fr/auberge-du-chac-teau.fr.html) se trouve à Thoiry, rue de la Porte Saint Martin, et propose notamment une chambre familiale avec canapé-lit et grand lit double. Renseignez **le nombre et l'âge des enfants** pour vérifier la capacité réelle, les disponibilités et le prix aux dates de votre visite. L'hébergement ne comprend pas automatiquement les billets du festival.
 
 ## Article source exact à préserver et améliorer
 
