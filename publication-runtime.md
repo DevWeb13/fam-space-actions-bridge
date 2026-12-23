@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,83 +14,127 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Haute-Savoie
 - Région: Auvergne-Rhône-Alpes
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Avoriaz en famille sans skier cet hiver, avec Aquariaz comme activité centrale. Titre de travail : « Avoriaz en famille sans skier : Aquariaz, luge, patinoire et activités hors-ski ». Angle : montrer qu'une famille peut passer de vraies journées à Avoriaz 1800 sans forfait de ski, ou occuper un après-midi de mauvais temps et les non-skieurs du groupe, dans une station piétonne où tout se fait à pied. Aquariaz est le centre aqualudique tropical de la station (rivière à courant doux, pataugeoire chauffée, toboggans, jacuzzi extérieur chauffé), ouvert cet hiver du 13 décembre 2026 au 16 avril 2027, du dimanche au vendredi de 14 h 30 à 19 h 30, donc fermé le samedi, jour d'arrivée de la plupart des vacanciers.
-
-## Besoin du lecteur
-Le lecteur doit pouvoir décider si Avoriaz vaut le déplacement sans skier, et organiser ses journées : ce qu'Aquariaz propose selon l'âge des enfants (pataugeoire à 32 °C et petits toboggans pour les tout-petits, espace Tree House pour les 6-12 ans, Slidewinder réservé aux plus de 1,30 m, jacuzzi extérieur pour les parents), les horaires et tarifs hiver 2026-2027 (12 € adulte, 11 € senior 65 ans et plus, 8 € enfant de 3 à 11 ans, gratuit de 0 à 2 ans, dernière entrée à 18 h 30, évacuation des bassins à 19 h), l'accès sans réservation mais avec risque d'affluence et fréquentation en temps réel à consulter, shorts de bain autorisés, enfants de moins de 12 ans accompagnés d'un adulte, location de serviettes sur place. Il doit aussi connaître les autres activités hors-ski de la station et leurs limites : patinoire en plein air selon la qualité de la glace, piste de luge des Dromonts en accès libre, cinéma des Portes du Soleil, bowling, bloc d'escalade et squash, Village des Enfants (3 à 16 ans) et garderie Avrizou (dès 6 mois) pour les parents qui skient, sorties encadrées (raquettes, chiens de traîneau, parapente) avec âges minimums à revérifier auprès de chaque prestataire. Enfin, l'accès à une station sans voitures : arrivée à l'entrée de la station ou par le Prodains Express depuis Morzine, parking à réserver, bagages en traîneau ou motoneige-taxi.
-
-## Valeur éditoriale
-Le sujet n'a pas été traité récemment : les derniers articles Haute-Savoie portent sur l'Aiguille du Midi, les Médiévales d'Andilly, le Carnaval vénitien d'Annecy, Samoëns cet hiver et le musée de la Musique Mécanique aux Gets. Avoriaz et Morzine sont absents de la liste. L'article apporte ce que les pages officielles ne disent pas ensemble : le piège du samedi fermé à Aquariaz, le créneau uniquement d'après-midi, l'affluence les jours de mauvais temps, l'âge réel de chaque espace aquatique, et une journée type sans ski pour une famille avec enfants d'âges différents. La saison court jusqu'au 16 avril 2027, l'article reste utile tout l'hiver. Points à revérifier en rédaction avant affirmation : la gratuité Aquariaz avec le Multi Pass mentionnée par l'office de tourisme (à confirmer pour l'hiver, le Multi Pass étant surtout un produit d'été), la date de début des séances d'aquafitness (13 ou 20 décembre selon les pages officielles), les horaires exacts de la patinoire, du cinéma et du bowling, et les âges minimums des sorties encadrées.
-
-## Affiliation
-- Hébergement, piste principale vérifiée : expedia.fr, Résidence Pierre & Vacances Antarès à Avoriaz 1800, présentée comme résidence pratique pour les familles à proximité du centre aquatique Aquariaz, appartements et studios pour 4 à 6 personnes avec kitchenette, chaise haute, lit bébé en supplément indiqué à 45 € par semaine sur la fiche. URL exacte : https://www.expedia.fr/Morzine-Hotel-Residence-Pierre-Vacances-Antares.h1559790.Description-Hotel . Tarifs, disponibilités et conditions d'annulation à vérifier à la réservation selon les dates, ne pas les affirmer dans l'article.
-- Hébergement, secours vérifié : agoda.com, appartement au cœur d'Avoriaz pour 4 personnes, Village du Festival, 22 m², adapté aux petites familles. URL exacte : https://www.agoda.com/en-ie/appartement-au-cour-d-avoriaz-pour-4-pers-22-m-village-du-festival-fr-1-633-81/hotel/morzine-fr.html . Même réserve sur prix et disponibilités.
-- Billets et activités : aucun billet Aquariaz n'est vendu chez getyourguide.com, tiqets.com ou klook.com, l'entrée se prend sur place sans réservation ; ne pas inventer de billetterie partenaire. Les sorties encadrées (chiens de traîneau, parapente, raquettes) sont proposées par des prestataires locaux listés par l'office de tourisme, sans offre partenaire vérifiée à ce stade.
-- Transfert, piste secondaire à confirmer en rédaction : kiwitaxi.com propose la liaison aéroport de Genève vers Avoriaz, mais l'URL exacte de la page de trajet n'a pas pu être obtenue pendant cette phase ; ne retenir ce lien que si la page exacte du trajet est retrouvée et vérifiée, sinon l'écarter. La station étant piétonne, tout transfert dépose à l'entrée de la station, pas devant la résidence.
-
-## Sources de départ
-- Office de tourisme d'Avoriaz, fiche Aquariaz (horaires et tarifs hiver 2026-2027, règles d'accès) : https://www.avoriaz.com/fiche/aquariaz-espace-aqualudique/
-- Office de tourisme d'Avoriaz, page sur place (Aquariaz, affluence, navettes Morzine-Avoriaz) : https://www.avoriaz.com/je-suis-sur-place/
-- Office de tourisme d'Avoriaz, activités hors-ski par mauvais temps (Aquariaz, cinéma, bowling, escalade) : https://www.avoriaz.com/decouvrir/micro-aventure/restez-au-sec-a-avoriaz/
-- Office de tourisme d'Avoriaz, station famille (Village des Enfants, garderie Avrizou, station piétonne) : https://www.avoriaz.com/decouvrir/la-station/station-famille/
-- Office de tourisme d'Avoriaz, activités hiver de la station : https://www.avoriaz.com/activites-hiver/nos-activites-hiver/toutes-nos-activites-hiver/
-- Office de tourisme d'Avoriaz, activités outdoor hiver (chiens de traîneau, parapente, raquettes) : https://www.avoriaz.com/activites-hiver/outdoor-hiver/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée doit apparaître naturellement dans le corps sous forme de lien Markdown au passage qu'elle documente. Recopie ces sources dans le frontmatter `sources`.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Avoriaz en famille sans skier: Aquariaz, luge, patinoire et activités hors-ski"
+subtitle: "Une station piétonne où les non-skieurs ont de vraies journées, à condition de connaître les horaires"
+summary: "À Avoriaz 1800, Aquariaz, luge gratuite, patinoire et cinéma occupent les non-skieurs. Horaires, tarifs et piège du samedi fermé."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Avoriaz sans skier"
+  - "Aquariaz en famille"
+  - "activités hors-ski Avoriaz"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Avoriaz"
+  department: "Haute-Savoie"
+  region: "Auvergne-Rhône-Alpes"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Office de tourisme d'Avoriaz, fiche Aquariaz"
+    url: "https://www.avoriaz.com/fiche/aquariaz-espace-aqualudique/"
+  - title: "Office de tourisme d'Avoriaz, activités par mauvais temps"
+    url: "https://www.avoriaz.com/decouvrir/micro-aventure/restez-au-sec-a-avoriaz/"
+  - title: "Office de tourisme d'Avoriaz, station famille"
+    url: "https://www.avoriaz.com/decouvrir/la-station/station-famille/"
+  - title: "Office de tourisme d'Avoriaz, piste de luge des Dromonts"
+    url: "https://www.avoriaz.com/fiche/piste-de-luge---piste-des-dromonts/"
+  - title: "Office de tourisme d'Avoriaz, arrivée et départ dans une station piétonne"
+    url: "https://www.avoriaz.com/sejourner/acces-et-transport/arrivee-et-depart/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Avoriaz 1800, station de Haute-Savoie au-dessus de Morzine, a un atout rare pour les familles où tout le monde ne skie pas: elle est entièrement piétonne. On y circule à pied dans des rues enneigées, entre les résidences, et les activités hors-ski sont regroupées au cœur de la station. Un parent qui ne skie pas, un enfant fatigué ou une journée de mauvais temps ne condamnent donc pas la journée. Le centre aqualudique Aquariaz en est la pièce maîtresse, mais il impose son rythme: il n'ouvre que l'après-midi, et pas le samedi.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Aquariaz, l'après-midi au chaud à 1 800 mètres
+
+Aquariaz est un centre aqualudique décoré comme une serre tropicale, au milieu de la station. Une rivière à courant doux traverse les bassins, et un jacuzzi extérieur chauffé donne sur les sommets. Pour les parents, c'est souvent le moment le plus apprécié de la journée.
+
+Les espaces sont pensés par âge. Les tout-petits ont une grande pataugeoire chauffée à 32 °C, avec de petits toboggans et des jeux d'eau. L'espace Tree House, avec geysers, canons à eau et toboggans, vise les 6 à 12 ans; les moins de 6 ans n'y sont tolérés qu'accompagnés d'un parent. Le Slidewinder, un toboggan en demi-lune que l'on descend en bouée depuis 10 mètres de haut, est réservé aux personnes de plus de 1,30 m, accompagnées ou non. Un enfant plus petit ne pourra donc pas y aller, même avec un adulte: mieux vaut le savoir avant de promettre la descente.
+
+Cet hiver, [Aquariaz ouvre du 13 décembre 2026 au 16 avril 2027, du dimanche au vendredi de 14 h 30 à 19 h 30](https://www.avoriaz.com/fiche/aquariaz-espace-aqualudique/). Il est donc fermé le samedi, jour d'arrivée de la plupart des vacanciers, et les matinées restent à occuper autrement. La dernière entrée se fait à 18 h 30, avec évacuation des bassins à 19 h: arriver en fin d'après-midi laisse peu de temps sur place.
+
+Côté tarifs hiver 2026-2027, comptez 12 € pour un adulte, 11 € pour un senior de 65 ans et plus, 8 € pour un enfant de 3 à 11 ans, et c'est gratuit pour les 0 à 2 ans. L'entrée se prend sur place, sans réservation. Les jours de mauvais temps, tout le monde a la même idée: l'office de tourisme recommande de [consulter la fréquentation en temps réel avant de se déplacer](https://www.avoriaz.com/decouvrir/micro-aventure/restez-au-sec-a-avoriaz/), car le centre peut afficher complet à certaines heures. Les shorts de bain sont autorisés, les enfants de moins de 12 ans doivent être accompagnés d'un adulte, et des serviettes sont vendues ou louées sur place si vous avez oublié les vôtres.
+
+Petit point de vigilance: certaines pages de l'office de tourisme mentionnent une entrée gratuite avec le Multi Pass. C'est un produit surtout estival, et la fiche hiver d'Aquariaz ne le confirme pas pour cette saison. Ne construisez pas votre budget dessus sans vérifier sur place.
+
+## Le reste de la journée, sans forfait
+
+La matinée et le samedi se remplissent facilement dans la station. La [piste de luge des Dromonts](https://www.avoriaz.com/fiche/piste-de-luge---piste-des-dromonts/), à côté du téléski du même nom, est un espace partagé en accès libre, ouvert tous les jours de la saison. Plusieurs commerces louent ou vendent des luges. C'est l'activité la plus simple pour les petits, et elle ne coûte rien une fois la luge en main.
+
+La patinoire en plein air, au cœur de la station piétonne, loue des patins à l'entrée. Son ouverture dépend de la qualité de la glace: vérifiez le jour même avant de promettre une séance aux enfants. Pour les plus grands et les ados, le cinéma des Portes du Soleil propose plusieurs séances par jour, et le bowling Strike Roc, avec ses jeux d'arcade, dépanne bien en fin de journée. La salle Squash & Bloc combine squash et escalade de bloc, avec réservation du créneau en ligne. Les horaires exacts de ces activités varient selon la période: le programme des animations de la station, consultable à l'office de tourisme, donne ceux de la semaine.
+
+Les sorties encadrées complètent le tableau: raquettes, chiens de traîneau, parapente. Elles sont proposées par des prestataires locaux, avec des âges minimums qui changent selon l'activité et le prestataire. Réservez directement auprès d'eux et demandez l'âge requis pour votre enfant avant de vous engager.
+
+Si les parents veulent skier pendant que les enfants sont gardés, la [station est organisée pour cela](https://www.avoriaz.com/decouvrir/la-station/station-famille/): le Village des Enfants accueille les 3 à 16 ans au centre de la station, à moins de 300 mètres des résidences, et la garderie Avrizou prend les petits dès 6 mois. Cela permet aux non-skieurs de ne pas être les seuls à gérer les journées des enfants.
+
+## Arriver dans une station sans voitures
+
+Avoriaz ne se traverse pas en voiture: on laisse son véhicule à l'entrée de la station. Deux options: monter par la route depuis Morzine jusqu'aux parkings d'altitude, ou prendre le téléphérique Prodains Express depuis le hameau des Prodains, dans la vallée, qui dépose place Jean Vuarnet en quelques minutes. Le parking couvert à l'entrée est réservable, et l'office de tourisme conseille de s'y prendre tôt; le parking extérieur, lui, ne se réserve pas.
+
+Une fois garés, [les bagages et les passagers sont déposés aux quais de déchargement](https://www.avoriaz.com/sejourner/acces-et-transport/arrivee-et-depart/), puis des traîneaux tirés par des chevaux et des chenillettes assurent le transport jusqu'à la résidence. Le service interne ne se réserve pas: on le commande une fois prêt, à l'extérieur. Prévoyez donc des bagages compacts et bien fermés, et gardez à portée de main ce dont les enfants auront besoin pendant l'attente. Le samedi, jour de chassé-croisé, ce transfert prend plus de temps: mieux vaut ne pas caler une activité juste après l'arrivée, d'autant qu'Aquariaz est fermé ce jour-là.
+
+En résumé, Avoriaz convient bien aux familles mixtes, skieurs et non-skieurs, à condition d'organiser les journées autour de l'après-midi d'Aquariaz et de garder la luge, la patinoire et le cinéma pour les matinées et le samedi.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -119,4 +163,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
