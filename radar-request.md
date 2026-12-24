@@ -1,5 +1,5 @@
 ---
-action: advance
+action: retry
 radarReview:
   summary: "Anti-régression ancien/nouveau et revérification officielle le 24 décembre 2026: marchés et dîners-croisières terminés retirés à juste titre, Bal du Château-Neuf confirmé (18 h-22 h dimanche-mercredi, 18 h-minuit jeudi-samedi, 17 h-2 h les nuits des 24 et 31 décembre), croisières des 26, 27 et 30 décembre confirmées à la boutique Laval Tourisme (16 h 45, 12 euros, gratuit moins de 2 ans, billets non repris ni échangés), Duel d'illuminés confirmé les 26 décembre et 2 janvier (18 h 30-20 h, 10 euros, réservation obligatoire). Deux corrections: horaires hors vacances de la grande roue restaurés pour les 4-10 janvier après la reprise des cours le 4 janvier, et capacité hôtel corrigée (deux appartements annoncés pour quatre personnes maximum, pas surtout deux). Lien Booking.com existant conservé, identité et adresse recoupées via le site officiel et la recherche web, tarifs et annulation laissés à confirmer à la réservation."
   sources:
@@ -31,7 +31,7 @@ Il n'est pas nécessaire de parcourir tous ces lieux: pour de jeunes enfants, le
 
 <!-- article-image-body:01 -->
 
-![Place du 11-Novembre à Laval, point de départ du parcours des Lumières](/images/articles/2026/10/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere-body-01.webp)
+![Place du 11-Novembre à Laval après son réaménagement, lieu des marchés de Noël](/images/articles/2026/10/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere-body-01.webp)
 
 *Photo: [Onca53](https://commons.wikimedia.org/wiki/File:Place_du_11-Novembre_(2026)_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
