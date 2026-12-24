@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,116 +14,80 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Région: Mayotte
 - Département: facultatif, si le sujet concerne un département précis de cette région
 - Ville: facultative, si le sujet concerne une commune précise
-
-### Articles publiés récemment
-
-- 2026-12-22: Petite-Terre en famille: le lac Dziani, Moya et Dzaoudzi en une journée
-- 2026-12-18: Tsingoni en famille: découvrir Mayotte au temps des sultans
-- 2026-12-13: Le lagon de Mayotte en famille: choisir sa journée en bateau
-- 2026-12-03: Pilao mahorais au poulet: une recette familiale de riz aux épices
-- 2026-11-19: N’Gouja en famille: profiter de la plage à petit budget
-- 2026-11-13: À Pamandzi, découvrir le LAEP avec son jeune enfant
-- 2026-11-08: Saison des pluies à Mayotte: préparer sa maison en famille
-- 2026-11-07: À Chiconi, découvrir la cuisine mahoraise en famille
-- 2026-11-02: Chaleur à Mayotte: comment rendre son logement plus confortable
-- 2026-10-28: À Mayotte, passer de Petite-Terre à Grande-Terre en famille
-- 2026-10-24: Lac Dziani en famille: une balade autour d’un cratère à Mayotte
-- 2026-10-07: PER de Coconi en famille: jardin, écomusée et marché paysan
-- 2026-09-10: Jardin d'Imany à Mayotte: demi-journée ou journée complète avec des enfants ?
-
-Ne reproduis pas les mêmes sujets.
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour cette affectation régionale, choisis un sujet concernant toute la région ou un département, une commune ou un lieu de cette région.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Pars des offres de billets partenaires dans la région (GetYourGuide, Tiqets, Klook, et en secours Wegotrip, KKday, GoCity pour les city pass) : cherche d'abord des sujets dont l'activité principale peut être réservée chez l'un d'eux, vérifie l'offre, puis construis le sujet utile aux familles autour d'elle. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Partir de l'affiliation billets
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-Retiens en priorité un sujet dont l'offre de billets partenaire est vérifiée et pertinente pour les familles. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Ne retiens un sujet sans offre de billets partenaire que si aucune offre pertinente n'existe après une recherche sérieuse dans toute la région. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+La Folle Aventure des Artistes 2027 à Dembéni, Mayotte, le dimanche 31 janvier 2027. Titre de travail : « À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni ». Angle principal : une première édition qui mélange sport et culture, où chaque membre de la famille peut choisir son rythme, du trail de 50 km pour les coureurs entraînés à la marche santé de 4 km, à la randonnée de 8 km et aux animations familiales sur la plage d'Iloni. L'événement est organisé par l'association Les Rapaces Nouvelle Génération (LRNG), avec un Festival des Artistes consacré à la musique, à la danse, aux traditions et aux artistes du territoire. La date laisse plus de 30 jours d'utilité à partir de la publication.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+Comprendre ce qu'est cette première édition et décider comment y participer en famille : qui peut faire le trail de 50 km, comment s'inscrire avant la date limite du 8 janvier 2027 à 23 h 59, quel tarif prévoir (35 euros pour le trail), quelles pièces fournir (certificat médical, PPS ou licence Athlétisme), et quelles options existent pour ceux qui ne courent pas le trail, randonnée de 8 km à 7 h 30, marche santé de 4 km à 8 h, animations et activités familles à 9 h et scène ouverte à 10 h sur la plage d'Iloni. Le lecteur doit aussi savoir organiser sa journée : départ du trail à 6 h au collège d'Iloni, arrivée à la plage d'Iloni, stands de restauration payants, chaleur et saison des pluies à Mayotte fin janvier, eau, protection solaire et chaussures adaptées.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+Le sujet est nouveau, local et daté, sans doublon avec les articles récents sur Mayotte (Petite-Terre, Tsingoni, lagon en bateau, N'Gouja, Pamandzi, Chiconi, Coconi). Fam Space peut apporter un tri clair que les pages existantes ne font pas : distinguer l'épreuve sportive exigeante (50 km, 1 824 m de dénivelé positif annoncé, 150 coureurs maximum, personnes entraînées) des formats accessibles aux familles, et donner un programme de journée réaliste pour les accompagnants et les enfants. Il faut signaler honnêtement ce qui reste à confirmer auprès de l'organisateur : parcours définitif, conditions et tarifs éventuels de la randonnée et de la marche santé, retrait des dossards, stationnement et accès à la plage d'Iloni. Ne pas affirmer que les animations familiales sont gratuites sans confirmation de l'organisateur.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+Aucune offre de billets partenaire pertinente n'existe pour cet événement après recherche sérieuse à Mayotte. GetYourGuide ne propose à Mayotte qu'une croisière dans le lagon avec snorkeling (4 heures, à partir d'environ 450 euros, départ Mamoudzou), sans rapport avec l'événement et déjà couverte par l'article récent sur le lagon en bateau : ne pas la rattacher à ce sujet. Tiqets, Klook, Wegotrip et KKday n'ont pas d'activité pertinente à Mayotte (KKday ne ressort que pour des eSIM). Piste secondaire hébergement, pour les familles qui dorment à Mamoudzou la veille : Trip.com (partenaire de secours hébergement), Hotel Résidence Maharajah, 2 rue du Commerce à Mamoudzou, enfants acceptés, lits d'appoint et lits bébé possibles, petit déjeuner buffet de 6 h à 9 h en supplément, réception 24 h sur 24. URL exacte vérifiée : https://fr.trip.com/hotels/mamoudzou-hotel-detail-9899139/hotel-maharajah/ . La fiche Booking.com de cet établissement n'a pas été retrouvée par la recherche web de repli ; ne pas affirmer de tarif ni de disponibilité pour la nuit du 30 au 31 janvier 2027 sans consultation actuelle, inviter à vérifier à la réservation. Piste location de voiture à vérifier en phase suivante chez les partenaires habituels pour rejoindre Dembéni depuis Mamoudzou ou l'aéroport, sans URL retenue à ce stade.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
+- Règlement et programme officiels de l'épreuve, Sport PRO Réunion, page de l'événement de l'organisateur : https://www.sportpro.re/courses/02197-la-folle-aventure-des-artistes-2027/
+- Annonce de la première édition, programme sport et culture, Info 976 : https://info976.yt/articles/la-folle-aventure-des-artistes-2027-prevue-le-31-janvier-sur-la-plage-diloni-a-dembeni
+- Plage d'Iloni, localisation et accès, document du rectorat de Mayotte (EPS, année scolaire 2026-2027) : https://eps.ac-mayotte.fr/IMG/pdf/possn-eps_2026-2027_version_compre_sse_e_.pdf
+- Hébergement secondaire, fiche Trip.com de l'Hotel Résidence Maharajah à Mamoudzou : https://fr.trip.com/hotels/mamoudzou-hotel-detail-9899139/hotel-maharajah/
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département librement choisi dans la région"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -136,30 +100,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-region-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-region-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
