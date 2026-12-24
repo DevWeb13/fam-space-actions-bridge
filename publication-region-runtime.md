@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,76 +16,137 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-OCEANMAN Martinique, première édition du 18 au 20 juin 2027 : préparer un week-end de nage en eau libre en famille, avec la course enfants OceanKids. Titre de travail : « OCEANMAN Martinique 2027 en famille : la course enfants de 500 m et les formats pour les parents ». L'OCEANMAN est un circuit international de nage en eau libre qui fait étape pour la première fois en Martinique, avec cinq formats : 10 km, 5 km, sprint 2 km, relais OceanTeams et course enfants OceanKids sur 500 m. Le lieu annoncé par les calendriers de course est Les Trois-Îlets ; le journaliste revérifiera le lieu exact des départs sur la page officielle de la course avant rédaction, car la page Martinique Tourisme ne le précise pas.
-
-## Besoin du lecteur
-Comprendre ce qu'est cette première édition, qui peut participer à chaque format, et comment une famille organise le week-end : l'enfant sur le 500 m du samedi 19 juin 2027 à 9 h 30, un parent sur le sprint 2 km ou le relais, l'autre en spectateur. Le lecteur doit aussi savoir ce qui reste à vérifier avant de s'inscrire : âges exacts d'OceanKids, tarifs, certificat ou autorisation parentale, bouée de sécurité obligatoire, horaires de retrait des dossards et lieu précis des départs. Ne pas affirmer ces points sans la page officielle d'inscription : ils ne figurent pas sur la page Martinique Tourisme consultée.
-
-## Valeur éditoriale
-Première édition en Martinique, donc un sujet nouveau pour Fam Space, sans doublon avec les articles récents (Carnaval 2027, dauphins, mangrove de Génipa). La matière dépasse l'annonce : choisir son format selon le niveau de nage, préparer un enfant à 500 m en mer sans pression de temps, la bouée obligatoire, les barrières horaires des longues distances (2,5 km en 1 h 15, 5 km en 2 h 30), la qualification possible pour la finale mondiale du circuit, et prolonger le week-end aux Trois-Îlets. Martinique Tourisme invite explicitement à arriver avant ou rester après en famille, ce qui donne l'angle séjour. Écartés : Carnaval 2027 (déjà publié le 7 décembre), Tour des Yoles Rondes 2027 (parcours non publié, plus lointain), Martinique Surf Pro (édition 2027 non confirmée), championnat de photo sous-marine de mai 2027 (public familial trop étroit).
-
-## Affiliation
-Aucune offre de billets partenaire ne vend l'inscription à la course : l'inscription se fait sur le site officiel OCEANMAN, liené depuis Martinique Tourisme. Recherches faites chez GetYourGuide (offres Martinique nombreuses mais aucune liée à la course), Tiqets et Klook (aucune offre d'activité en Martinique trouvée). Pistes secondaires réellement vérifiées pour prolonger le week-end aux Trois-Îlets : GetYourGuide, demi-journée en mer snorkeling et nage avec les tortues au départ des Trois-Îlets, petit groupe, matériel fourni : https://www.getyourguide.com/les-trois-ilets-l141126/martinique-small-group-sea-outing-with-aperitif-swimming-and-snorkeling-t1230810/ . Hébergement : page Expedia.fr des hôtels aux Trois-Îlets, qui liste des établissements familiaux à la Pointe du Bout (Hôtel La Pagerie, Carayou Hôtel et Spa, Hôtel Bambou et Spa) : https://www.Expedia.fr/Trois-Ilets-Hotel.d9340.Voyage-Guide-Hotels . L'établissement précis retenu dans l'article devra être revérifié à la phase de rédaction, identité, couchages et conditions, sans affirmer de tarif ni de disponibilité non consultés.
-
-## Sources de départ
-- Martinique Tourisme, page officielle de l'événement, dates, programme des cinq courses, horaires et bouée obligatoire : https://www.martinique.org/fr/oceanman2027
-- Page officielle OCEANMAN de la course, lienée depuis Martinique Tourisme, pour l'inscription, les âges, les tarifs et le lieu exact (page en JavaScript, à ouvrir en navigateur) : https://oceanmanswim.com/races/martinique-caribbean-2027
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "OCEANMAN Martinique 2027 en famille: la course enfants de 500 m et les formats pour les parents"
+subtitle: "Première édition du 18 au 20 juin 2027, avec cinq distances de nage en mer, du 500 m des enfants au 10 km"
+summary: "Du 18 au 20 juin 2027, l'OCEANMAN arrive en Martinique: 500 m pour les enfants, sprint, relais et longues distances pour les parents."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "OCEANMAN Martinique 2027"
+  - "OceanKids Martinique"
+  - "nage en eau libre en famille"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  region: "Martinique"
+eventEndsAt: "2027-06-20"
+reviewAt: "2027-05-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Martinique Tourisme, OCEANMAN en Martinique"
+    url: "https://www.martinique.org/fr/oceanman2027"
+  - title: "OCEANMAN, page officielle de la course Martinique Caribbean 2027"
+    url: "https://oceanmanswim.com/races/martinique-caribbean-2027"
+  - title: "OCEANMAN, règlement général des courses"
+    url: "https://wgtuyzcchhquyzlkjwoy.supabase.co/storage/v1/object/public/content/documents/6a27bf2d-b8b1-4b5b-a7d0-7947b90f57b5.pdf"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Du 18 au 20 juin 2027, la Martinique accueille pour la première fois une étape de l'OCEANMAN, un circuit international de nage en eau libre, c'est-à-dire de nage en mer, hors piscine et hors lignes d'eau. [Martinique Tourisme](https://www.martinique.org/fr/oceanman2027) présente l'événement comme ouvert aux compétiteurs comme aux nageurs amateurs. Pour une famille, l'intérêt est simple: le même week-end propose une course pour les enfants et plusieurs distances pour les parents, sans obliger tout le monde à nager le même parcours.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Cinq formats sont annoncés. Le samedi 19 juin 2027: le sprint de 2 km, la course enfants OceanKids sur 500 m et le relais OceanTeams, où trois nageurs se relaient sur 500 m chacun. Le dimanche 20 juin 2027: le Half OCEANMAN sur 5 km et l'OCEANMAN sur 10 km. Les meilleurs de chaque catégorie d'âge peuvent y décrocher une place pour la finale mondiale du circuit, mais ce n'est pas le seul motif de venue: les formats courts du samedi sont pensés comme une porte d'entrée.
+
+## OceanKids: 500 m en mer, sans pression de temps
+
+OceanKids est le format qui change tout pour les familles. [La page officielle de la course](https://oceanmanswim.com/races/martinique-caribbean-2027) annonce 500 m le samedi 19 juin 2027, pour les enfants de 7 à 14 ans, répartis en deux catégories: 7 à 10 ans et 11 à 14 ans. Martinique Tourisme insiste sur un cadre sécurisé et festif, sans pression de temps. Aucun temps limite n'est indiqué pour cette course.
+
+500 m en mer, ce n'est pas 500 m en piscine. Il n'y a pas de mur pour se reposer, l'eau bouge et l'orientation compte autant que la nage. Un enfant qui tient la distance en bassin, sans s'arrêter au bord, part avec une base réelle. Quelques sorties en mer avant le jour J, avec la bouée de sécurité, valent mieux qu'un entraînement de dernière minute: c'est là que l'enfant apprend à lever la tête pour se repérer et à rester calme quand une vague le bouscule.
+
+La bouée de sécurité est obligatoire sur toutes les courses, OceanKids comprise. Le [règlement général OCEANMAN](https://wgtuyzcchhquyzlkjwoy.supabase.co/storage/v1/object/public/content/documents/6a27bf2d-b8b1-4b5b-a7d0-7947b90f57b5.pdf) précise qu'elle doit rester visible pendant toute la course et qu'elle n'est pas listée dans le contenu du sac de course: prévoyez donc de l'apporter. Elle doit mesurer au minimum 41 cm sur 31 cm dégonflée, 30 cm de haut gonflée, ne pas être noire, et être reliée à la taille par une sangle de 20 à 60 cm. Arriver sans bouée, ou avec un modèle non conforme, peut coûter le départ.
+
+## Le samedi pour les parents: sprint ou relais
+
+Le sprint de 2 km part le samedi 19 juin 2027 à 8 h, sans ravitaillement, avec un temps limite de 1 h 30. C'est le format d'un parent qui nage régulièrement mais ne prépare pas une longue distance, ou d'un nageur plus rapide qui veut une course intense et courte.
+
+OceanTeams part le même jour, en relais de trois nageurs sur 500 m chacun. La page officielle annonce des équipes masculines, féminines et mixtes. Pour une famille, c'est le format le plus convivial du week-end: un parent, un grand adolescent et un ami peuvent se partager la course, pendant que le reste de la famille encourage depuis la plage. Aucun temps limite n'est indiqué pour le relais.
+
+L'enchaînement du samedi permet une organisation simple: un parent nage le sprint à 8 h, l'enfant prend son départ OceanKids ensuite, puis le relais occupe la fin de matinée. Attention toutefois aux horaires exacts: la page officielle affiche 9 h 30 pour OceanKids et 10 h 15 pour OceanTeams dans ses détails techniques, mais 9 h et 10 h dans son programme du 19 juin. Martinique Tourisme reprend 9 h 30 et 10 h 15. Avant de caler la matinée, revérifiez l'horaire définitif sur la page de la course.
+
+## Le dimanche: 5 km et 10 km pour les nageurs préparés
+
+Le dimanche 20 juin 2027, le 10 km part à 8 h et le 5 km à 9 h. Ce sont des courses d'endurance, avec des barrières horaires strictes. Sur le 10 km, il faut avoir nagé 2,5 km en 1 h 15 et 5 km en 2 h 30, pour un temps limite total de 4 h 30. Sur le 5 km, la barrière des 2,5 km est aussi fixée à 1 h 15 et le temps limite à 2 h 30. Les points de ravitaillement seront précisés plus tard, indique Martinique Tourisme.
+
+Ces barrières disent l'essentiel: le 5 km et le 10 km ne s'improvisent pas pendant des vacances. Ils conviennent à un parent déjà entraîné en eau libre, qui connaît son allure sur la distance. Les âges minimums affichés sur la page de la course sont de 15 ans pour le 5 km et de 16 ans pour le 10 km.
+
+## Ce qu'il faut vérifier avant de s'inscrire
+
+Plusieurs points décisifs ne sont pas encore tranchés publiquement, et il vaut mieux le savoir avant de réserver un séjour autour de la course.
+
+Le lieu précis des départs et des arrivées n'est pas indiqué: la page officielle affiche « TBC », c'est-à-dire à confirmer, pour les zones de départ et d'arrivée des cinq formats, ainsi que pour l'enregistrement et la remise des prix. Ne choisissez donc pas encore un hébergement en fonction d'une plage de départ supposée.
+
+Les tarifs d'inscription ne figurent pas non plus sur la page de la course. L'inscription se fait sur le site officiel OCEANMAN, depuis le bouton d'inscription de la page Martinique Caribbean 2027.
+
+Les âges minimums demandent aussi une confirmation. La page de la course annonce le sprint dès 10 ans et le relais dès 10 ans, avec des catégories OceanKids de 7 à 10 ans et de 11 à 14 ans. Le règlement général du circuit indique de son côté 14 ans minimum pour le sprint, 12 ans pour OceanTeams et des catégories OceanKids plus fines, de 7 à 14 ans. Pour un enfant ou un adolescent proche d'une limite d'âge, demandez la règle appliquée en Martinique avant de l'inscrire, surtout sur le sprint et le relais.
+
+Pour les mineurs, le règlement général exige un consentement parental signé, à présenter au bureau d'enregistrement avant le retrait du sac de course, et la présence d'un parent à l'enregistrement. Aucun certificat médical n'est mentionné dans ce règlement: chaque participant signe sur place une décharge où il déclare être apte à participer et avoir consulté un médecin sur sa capacité. Une licence de fédération de natation figure parmi les pièces pouvant être présentées, avec une pièce d'identité. Comme il s'agit du règlement général du circuit et non d'un texte propre à la Martinique, confirmez ces pièces sur la page de la course à l'approche de l'événement.
+
+Côté annulation, le règlement général prévoit un remboursement intégral seulement si la demande est faite dans les 15 jours suivant l'inscription. Au-delà, un transfert vers une autre course OCEANMAN dans l'année peut être possible selon les disponibilités, et le transfert du dossard à une autre personne coûte 15 € jusqu'à 7 jours avant la course. C'est une raison de plus de vérifier lieu, âges et horaires avant de payer, plutôt qu'après.
+
+## Prolonger le week-end en Martinique
+
+Martinique Tourisme invite explicitement les participants à arriver quelques jours avant ou à rester après, en famille ou entre amis. L'idée a du sens: une première édition attire des nageurs venus de loin, et le voyage vaut plus qu'un aller-retour pour une matinée de course. Gardez simplement la réservation de l'hébergement pour le moment où le lieu de départ sera confirmé, afin de ne pas loger à l'autre bout de l'île.
+
+En résumé, le week-end se construit autour du samedi: OceanKids pour les 7 à 14 ans, sprint ou relais pour les parents, et le dimanche réservé aux nageurs d'endurance. La première édition martiniquaise a l'attrait d'un événement nouveau, dans une mer chaude et claire. Il lui manque encore les informations qui permettent de s'engager sereinement: lieu, tarifs, horaires définitifs du samedi et âges minimums confirmés. Dès que la page officielle les publie, l'inscription des enfants sur le 500 m devient le point de départ du week-end familial.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -110,8 +171,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
