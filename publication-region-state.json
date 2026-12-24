@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261224-1854-oceanman-martinique-premiere-edition-du-18-au-20-juin-2027-preparer-un",
+  "lastProcessedCommit": "e22989653a491f3624710cc9256f7ad525aeedd2"
 }
