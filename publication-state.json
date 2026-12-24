@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261224-0615-planet-ocean-montpellier-en-famille-aquarium-et-planetarium-a-odysseum",
+  "lastProcessedCommit": "6f1c6244b893eebf1a362037b5003615dfbf5690"
 }
