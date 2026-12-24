@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,80 +14,163 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Ain
 - Région: Auvergne-Rhône-Alpes
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Maison en pisé dans l'Ain : reconnaître les murs en terre crue d'une ferme ou d'une maison ancienne de Bresse et de Dombes, et la rénover sans l'abîmer. Titre de travail : « Maison en pisé dans l'Ain : la rénover sans étouffer ses murs en terre ». Le pisé est une maçonnerie massive de terre crue compactée par couches, présente dans de nombreuses maisons, fermes et granges anciennes du département. L'angle est pratique et familial : quoi regarder avant d'acheter ou de lancer des travaux, quelles erreurs éviter, et qui consulter localement avant de signer un devis.
-
-## Besoin du lecteur
-Une famille qui visite, achète ou habite une maison ancienne dans l'Ain doit pouvoir reconnaître un mur en pisé (épaisseur, soubassement en pierre, brique ou galets, débords de toit), comprendre pourquoi l'eau est son principal ennemi, et savoir dans quel ordre agir : toiture et gouttières, pied des murs, retrait des revêtements étanches, réparations de la terre, puis enduits et isolation perspirants. Elle doit aussi savoir distinguer pisé, torchis à pans de bois et brique, fréquents dans le bâti bressan, et connaître les interlocuteurs publics de l'Ain pour un premier conseil gratuit avant travaux.
-
-## Valeur éditoriale
-Le sujet est durable, très local et distinct des articles récents sur Bourg-en-Bresse, Pérouges et le Parc des Oiseaux. Fam Space peut apporter mieux qu'une page d'entreprise : une grille de visite simple pour les familles, les signaux d'alerte au pied des murs, pourquoi ciment et isolants étanches peuvent dégrader la terre, les matériaux compatibles (chaux, terre, fibre de bois, chanvre), et la nuance entre confort d'été lié à l'inertie et performance énergétique réelle à vérifier par un audit. Mentionner à titre d'exemple patrimonial la ferme des Planons à Saint-Cyr-sur-Menthon avec prudence : sa maison d'habitation est à pans de bois et torchis, le pisé concerne notamment des bâtiments agricoles ; ne pas la présenter comme une maison d'habitation en pisé. Ne pas promettre de montants d'aides sans revérification datée : renvoyer vers le rendez-vous France Rénov' et l'ALEC de l'Ain.
-
-## Affiliation
-Aucune offre partenaire pertinente vérifiée pour ce sujet. C'est un contenu d'aide et de rénovation sans logique de déplacement : ne pas ajouter d'hébergement forcé. Des recherches Booking.com et Abritel sur des fermes bressanes de l'Ain n'ont pas permis de retrouver une fiche partenaire exacte et vérifiable à recommander dans ce brief ; ne pas inventer de lien. L'article peut rester publiable pour sa valeur éditoriale locale, sans lien d'affiliation.
-
-## Sources de départ
-- SPL ALEC Ain, espace conseil France Rénov' du département hors Grand Bourg Agglomération et Veyle, conseils isolation, chauffage, aides : https://www.alec-ain.fr/renovation-energetique-de-mon-logement/
-- France Rénov', MaPrimeRénov' pour une rénovation d'ampleur, conditions et rendez-vous conseiller obligatoire, à revérifier à la rédaction : https://france-renov.gouv.fr/aides/maprimerenov-renovation-ampleur
-- Département de l'Ain, musées départementaux et Domaine des Saveurs - Les Planons, ferme bressane classée, contexte patrimonial et état d'ouverture à revérifier si cité : https://www.ain.fr/musees-vacances/
-- Piron Tradition, restauration du pisé, interventions Ain et nord-est de Lyon, fonctionnement et réparations compatibles terre crue : https://www.pirontradition.fr/restauration-du-pise/
-- Façades Aindinoises, exemple récent de rénovation de façades en pisé à Saint-Julien-sur-Reyssouze, enduit à la chaux : https://www.facades-aindinoises.fr/realisations/bresse/renovation-des-facades-dune-maison-en-pise-a-saint-julien-sur-reyssouze-ain/
-- Construire au Naturel, priorités de rénovation d'une maison en pisé, ordre des travaux et enduits : https://www.construire-au-naturel.com/maison-ancienne/renover-maison-en-pise/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "maison"
+title: "Maison en pisé dans l'Ain: la rénover sans étouffer ses murs en terre"
+subtitle: "Reconnaître le pisé en Bresse et en Dombes, traiter l'eau avant les finitions et choisir des matériaux qui laissent sécher les murs"
+summary: "Reconnaître un mur en pisé dans l'Ain, éviter le ciment et isoler sans piéger l'humidité: l'ordre des travaux et les conseils gratuits avant un devis."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "maison en pisé Ain"
+  - "rénover maison en pisé"
+  - "pisé Bresse Dombes"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Ain"
+  region: "Auvergne-Rhône-Alpes"
+reviewAt: "2027-06-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "CAUE de l'Ain, fiches patrimoine: l'usage de la terre crue"
+    url: "https://cdn.s-pass.org/SPASSDATA/attachments/2024_03/27/173905-fiches-patrimoines-2024-hd.pdf"
+  - title: "Construire au Naturel, rénover une maison en pisé"
+    url: "https://www.construire-au-naturel.com/maison-ancienne/renover-maison-en-pise/"
+  - title: "Piron Tradition, restauration du pisé"
+    url: "https://www.pirontradition.fr/restauration-du-pise/"
+  - title: "SPL ALEC Ain, rénovation énergétique de mon logement"
+    url: "https://www.alec-ain.fr/renovation-energetique-de-mon-logement/"
+  - title: "France Rénov', MaPrimeRénov' pour une rénovation d'ampleur"
+    url: "https://france-renov.gouv.fr/aides/maprimerenov-renovation-ampleur"
+  - title: "Département de l'Ain, musées départementaux et Domaine des Saveurs - Les Planons"
+    url: "https://www.ain.fr/musees-vacances/"
+  - title: "CAUE de l'Ain, contact et conseil aux particuliers"
+    url: "https://www.caue01.org/fr/portail/93/contact"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+En Bresse, en Dombes et dans la plaine de l'Ain, beaucoup de maisons, fermes et granges anciennes ont des murs en pisé. Il s'agit de terre crue, légèrement humide, compactée par couches dans un coffrage en bois. Une fois sec et protégé de la pluie, ce mur massif tient très bien. Le problème commence quand une rénovation moderne l'empêche de sécher: enduit ciment, peinture étanche, doublage collé ou trottoir en béton contre la façade.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Pour une famille qui visite un bien ou prépare des travaux, la bonne question n'est donc pas seulement « comment isoler ? ». C'est d'abord: où va l'eau, et le mur peut-il encore l'évacuer ?
+
+## Reconnaître un mur en pisé, sans le confondre avec le torchis
+
+Le [CAUE de l'Ain](https://cdn.s-pass.org/SPASSDATA/attachments/2024_03/27/173905-fiches-patrimoines-2024-hd.pdf) rappelle que le pisé est très présent en Dombes, en Bresse et dans la plaine de l'Ain. On le repère à l'épaisseur des murs, souvent autour d'un demi-mètre, visible dans l'embrasure d'une fenêtre ou d'une porte. Le mur repose normalement sur un soubassement en pierre, en galets ou en brique, qui tient la terre à distance des éclaboussures et de l'humidité du sol. Un large débord de toit complète la protection.
+
+Quand l'enduit est tombé par endroits, la terre peut montrer des bandes horizontales, traces des couches compactées. Mais beaucoup de façades sont enduites: l'absence de terre visible ne prouve rien. Demandez au vendeur ou à l'artisan ce qu'il y a sous l'enduit, et regardez les endroits moins refaits, comme une grange, un placard ou le pied d'un mur intérieur.
+
+Ne confondez pas avec le torchis. Le torchis est un mélange de terre et de fibres, souvent de la paille, qui remplit une ossature en bois. Il n'est pas porteur comme le pisé. Dans le bâti bressan, les deux techniques peuvent coexister dans une même ferme, avec aussi de la brique. C'est le cas à la [ferme des Planons, à Saint-Cyr-sur-Menthon](https://www.ain.fr/musees-vacances/), ferme classée du Domaine des Saveurs: la maison d'habitation est à pans de bois et torchis, tandis que le pisé concerne notamment des bâtiments agricoles. Dire « ferme en pisé » sans préciser quel bâtiment peut donc induire en erreur.
+
+## Le vrai ennemi: l'eau qui reste
+
+Le pisé supporte l'humidité de l'air. Il supporte mal l'eau qui ruisselle, stagne ou reste piégée. Saturée, la terre perd sa cohésion, s'effrite et peut se creuser au pied du mur. [Construire au Naturel](https://www.construire-au-naturel.com/maison-ancienne/renover-maison-en-pise/) résume la règle des anciens bâtisseurs par « de bonnes bottes et un bon chapeau »: un soubassement qui protège le bas, un toit qui éloigne la pluie du haut.
+
+Lors d'une visite, regardez dans cet ordre:
+
+- le toit, les gouttières et les descentes d'eau: une fuite ou une descente qui rejette au pied du mur suffit à dégrader la terre;
+- le pied des murs, dedans et dehors: terre creusée au-dessus du soubassement, bande sombre, sels blancs, enduit qui cloque, odeur de cave;
+- le sol extérieur contre la façade: un trottoir en béton ou un terrain plus haut que le sol intérieur renvoie l'eau vers le mur;
+- l'enduit: s'il sonne creux, se décolle en plaques ou semble très dur et fermé, il peut s'agir d'un ciment qui retient l'humidité derrière lui;
+- les fissures et les angles: une fine fissure ancienne n'a pas le même sens qu'une fissure large qui s'ouvre d'une saison à l'autre, un angle qui se détache ou un mur qui penche. Dans ces cas, demandez l'avis d'un professionnel du bâti ancien avant d'acheter ou de signer.
+
+Un diagnostic d'achat classique ne remplace pas ce regard. Si le pied d'un mur est creusé ou si l'enduit cache l'état réel de la terre, faites chiffrer par un artisan habitué au pisé avant de vous engager. Le prix d'une reprise dépend de l'ampleur des zones à purger et à reconstruire, pas seulement de la surface à réenduire.
+
+## L'ordre des travaux qui évite de tout refaire
+
+La tentation est de commencer par ce qui se voit: enduit neuf, isolation, peinture. Sur du pisé, c'est souvent l'inverse qu'il faut faire.
+
+D'abord, mettez le bâtiment hors d'eau. Réparez la couverture et les gouttières, conservez ou rétablissez les débords de toit quand c'est possible, et éloignez les rejets d'eau des façades.
+
+Ensuite, traitez le pied des murs. Le terrain doit éloigner l'eau de la maison plutôt que la ramener contre elle. Un revêtement étanche collé à la façade peut devoir être retiré ou remplacé par un dispositif drainant adapté au terrain. Ce point se décide sur place: creuser sans réfléchir au pied d'un mur ancien peut aussi le déstabiliser.
+
+Puis retirez ce qui étouffe la terre, quand un professionnel confirme que c'est nécessaire: enduits ciment, peintures plastiques, doublages étanches. Après cette dépose, le mur a besoin de sécher. Réenduire trop vite, c'est risquer de voir le nouvel enduit se décoller après quelques hivers.
+
+Seulement après viennent les réparations de la terre elle-même: purge des parties qui ont perdu leur cohésion, reprise des angles et des pieds creusés, avec des mortiers compatibles. [Piron Tradition](https://www.pirontradition.fr/restauration-du-pise/), qui intervient notamment dans l'Ain, insiste sur ce point: on conserve les parties saines, on traite la cause avant la réparation, et on évite les mortiers trop rigides ou trop dosés en liants hydrauliques au contact de la terre crue.
+
+Les enduits et l'isolation arrivent en dernier, sur un mur sain et sec.
+
+## Enduits et isolation: laisser la vapeur passer
+
+À l'extérieur, l'enduit doit protéger de la pluie sans fermer le mur. Les solutions adaptées au pisé relèvent de la terre et de la chaux aérienne ou faiblement hydraulique, formulées selon l'état et l'exposition de la façade. À l'intérieur, un enduit en terre ou en chaux laisse aussi le mur absorber puis restituer une partie de l'humidité de la pièce. Un produit vendu comme « à la chaux » ne suffit pas: demandez la composition exacte, car certains mortiers prêts à l'emploi contiennent du ciment et des adjuvants.
+
+Pour l'isolation, le piège est le doublage étanche: isolant collé, pare-vapeur plastique et plaque de plâtre peuvent piéger la vapeur contre la terre froide. Les matériaux perspirants et capillaires, comme le chaux-chanvre, la fibre de bois enduite ou certains enduits terre et fibres en forte épaisseur, sont plus cohérents avec le fonctionnement du mur. Le choix entre intérieur et extérieur dépend de la façade, des débords de toit, des ouvertures et de l'état du pisé. Il ne se copie pas d'une maison en parpaing.
+
+Gardez aussi la tête froide sur le confort. La masse du pisé donne de l'inertie: elle lisse les écarts de température et aide souvent en été, surtout si la maison est ventilée la nuit. Ce n'est pas la même chose qu'une bonne isolation en hiver. Une maison en pisé peut rester fraîche en été et coûter cher à chauffer si le toit, les fenêtres, les sols et la ventilation sont négligés. L'audit ou l'évaluation énergétique sert à hiérarchiser ces postes au lieu de tout miser sur les murs.
+
+## Ouvrir un mur, couler une dalle: les gestes à ne pas improviser
+
+Créer une porte, élargir une fenêtre ou percer une baie dans un mur en pisé modifie la descente des charges. Le linteau et ses appuis doivent répartir le poids sans poinçonner la terre. C'est un travail structurel, pas une simple découpe. De même, une dalle béton coulée contre les murs sans réflexion sur l'humidité peut renvoyer l'eau du sol vers le pied des murs. Avant ce type de chantier, faites valider le principe par un professionnel qui connaît la terre crue, et vérifiez en mairie si une autorisation est nécessaire selon la nature des travaux et le secteur.
+
+## Qui consulter dans l'Ain avant de signer un devis
+
+Deux conseils publics et gratuits peuvent vous éviter une erreur coûteuse.
+
+Pour l'énergie et les aides, la [SPL ALEC Ain](https://www.alec-ain.fr/renovation-energetique-de-mon-logement/) est l'espace conseil France Rénov' du département, hors Grand Bourg Agglomération et Communauté de communes de la Veyle, qui ont leurs propres dispositifs. Ses conseillers sont indépendants des fournisseurs. Ils aident à construire les scénarios de travaux, à relire les devis et à identifier les aides possibles. Vous pouvez les joindre au 04 74 45 16 46. Si vous êtes dans le secteur de Bourg-en-Bresse ou de la Veyle, demandez quel espace conseil couvre votre commune.
+
+Ce rendez-vous n'est pas qu'une formalité. Pour une rénovation d'ampleur aidée par MaPrimeRénov', [France Rénov'](https://france-renov.gouv.fr/aides/maprimerenov-renovation-ampleur) indique qu'un rendez-vous gratuit avec un conseiller est obligatoire avant de déposer la demande, avec ensuite un accompagnement par Mon Accompagnateur Rénov'. Les conditions dépendent notamment de la classe énergétique du logement et du gain visé. Ne partez donc pas d'un montant d'aide lu sur un devis ou un site commercial: partez du rendez-vous, puis faites chiffrer.
+
+Pour le bâti lui-même, le [CAUE de l'Ain](https://www.caue01.org/fr/portail/93/contact) conseille gratuitement les particuliers sur leurs projets de construction ou de réhabilitation, sans assurer la maîtrise d'œuvre. C'est un bon premier regard si vous hésitez entre conserver un enduit, isoler par l'extérieur ou transformer une grange en pièce de vie.
+
+Enfin, quand vous comparez des devis, posez trois questions simples à chaque artisan: qu'est-ce qui cause l'humidité ou la dégradation, comment le mur séchera après vos travaux, et quelle est la composition exacte des mortiers et isolants proposés ? Une réponse claire à ces trois questions vaut souvent plus qu'un prix bas sur un enduit qui enfermera l'eau dans la terre.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -116,4 +199,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
