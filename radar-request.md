@@ -1,5 +1,5 @@
 ---
-action: advance
+action: retry
 subtitle: Travaux à la Conciergerie dès janvier 2027, billets gratuits et tarifs jumelés selon l'âge des visiteurs
 summary: Calculez le prix des deux monuments, réservez les gratuités même pour les bébés et sachez ce qui restera visitable à la Conciergerie pendant les grands travaux de 2027.
 sources:
