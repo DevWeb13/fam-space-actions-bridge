@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations"
-subtitle: "Place de l'Horloge: dates, accès et animations à choisir avec les enfants"
-summary: Du 27 novembre 2026 au 2 janvier 2027, le marché de Noël d'Avignon est gratuit place de l'Horloge. Horaires, Père Noël, jeux en bois, autres animations et accès.
+subtitle: "Place de l'Horloge jusqu'au 2 janvier: quel jour venir avec les enfants"
+summary: Jusqu'au 2 janvier 2027, le marché de Noël d'Avignon reste gratuit place de l'Horloge. Père Noël pendant les vacances, animations restantes, Halles, accès et jours fériés.
 category: evenements
 location:
   city: Avignon
@@ -87,18 +90,20 @@ sources:
     url: https://avignon-tourisme.com/offres/le-marche-de-noel-avignon-fr-5191837/
   - title: Ville d'Avignon - Avignon fête Noël
     url: https://www.avignon.fr/toutes-les-actualites/actualite/avignon-fete-noel-le-marche-retrouve-la-place-de-lhorloge
+  - title: Ville d'Avignon - Programme de Noël 2026
+    url: https://www.avignon.fr/fileadmin/user_upload/Noel/NoelProgramme2026-DP.pdf
   - title: Ville d'Avignon - Noël des enfants
     url: https://www.avignon.fr/noel-a-avignon/noel-des-enfants
-  - title: Ville d'Avignon - Programme de Noël
-    url: https://www.avignon.fr/noel-a-avignon
+  - title: Ville d'Avignon - Noël place des Corps-Saints
+    url: https://www.avignon.fr/avignon-fete-noel/noel-place-des-corps-saints
+  - title: Ville d'Avignon - Noël aux Halles, horaires des fêtes
+    url: https://www.avignon.fr/toutes-les-actualites/actualite/noel-aux-halles-davignon-les-animations-et-les-horaires-des-fetes
   - title: Avignon Tourisme - Où se garer à Avignon
     url: https://avignon-tourisme.com/informations-pratiques/ou-se-garer-a-avignon/
   - title: Avignon Tourisme - Gare Avignon Centre
     url: https://avignon-tourisme.com/offres/avignon-gare-centre-avignon-fr-4254665/
-  - title: Avignon Tourisme - Parade de Noël
-    url: https://avignon-tourisme.com/offres/parade-de-noel-avignon-fr-5277102/
 eventEndsAt: 2027-01-02
-reviewAt: 2026-11-25
+reviewAt: 2027-01-02
 topic:
   key: evenements|avignon|marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces|2026
   keywords:
@@ -116,7 +121,7 @@ affiliate:
   destination: Avignon
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/index.md
   targetSha: d6ebad9ba92a68aebe0a84332ad21a5cb28279b8
@@ -143,35 +148,70 @@ radar:
       - marché de Noël des commerçants Avignon horaires
 ---
 
-## Mission retenue
-Refresh de l'article sur le marché de Noël d'Avignon 2026, place de l'Horloge, ouvert jusqu'au 2 janvier 2027. L'article, mis à jour le 17 novembre, liste surtout des animations déjà passées (2, 9, 16, 19 et 23 décembre, parade du 19, petit train des 9 au 19). Il faut le recentrer sur la fin de saison.
+Le **marché de Noël d'Avignon** se termine **place de l'Horloge le samedi 2 janvier 2027**. L'entrée est gratuite: les familles peuvent parcourir les chalets sans billet. Pour la fin de saison, le choix du jour compte plus que la liste des animations déjà passées.
 
-## Pourquoi cette mission
-Les chutes rapides du snapshot ne donnaient pas de lacune indépendante vérifiée : Sainte-Chapelle déjà revérifiée le 9 décembre avec tarifs et gratuités complets, Moriani et LAEP Yonne récents et complets, Moissac rafraîchi ce matin même. La Fête de la Truffe de Sarlat reste sans programme 2027 publié au 24 décembre, refresh prématuré. Avignon, en revanche, est en pleine période de recherche, le marché court encore neuf jours et le contenu daté est devenu trompeur pour qui arrive maintenant.
+## Quel jour venir d'ici le 2 janvier
 
-## Décision du lecteur
-Choisir le bon jour entre le 24 décembre et le 2 janvier : ce qui reste comme animations, quand voir le Père Noël pendant les vacances scolaires, et ce qui est ouvert les 25 décembre et 1er janvier à proximité immédiate.
+Les chalets ouvrent **de 11 h à 20 h du dimanche au jeudi** et **de 11 h à 21 h les vendredis et samedis**, selon [Avignon Tourisme](https://avignon-tourisme.com/offres/le-marche-de-noel-avignon-fr-5191837/) et la Ville. Le dernier jour, samedi 2 janvier, relève donc de l'horaire jusqu'à 21 h.
 
-## Faits à traiter
-- Retirer ou reléguer les rendez-vous passés ; garder l'historique utile sans le présenter comme à venir.
-- Agenda officiel Avignon Tourisme revérifié le 24 décembre : démonstration de verre filé le jeudi 24 décembre de 15 h à 17 h, La Peña del Fuego Bagnolaise le mercredi 30 décembre de 14 h à 20 h, deux photobooths tous les jours, Père Noël les mercredis, samedis, dimanches et pendant toutes les vacances scolaires, photo souvenir, heures de présence non précisées.
-- Horaires du marché confirmés par la Ville et Avignon Tourisme : 11 h à 20 h du dimanche au jeudi, 11 h à 21 h les vendredis et samedis, jusqu'au 2 janvier. Aucune fermeture les 25 décembre et 1er janvier n'est annoncée dans les sources officielles consultées : ne pas affirmer une ouverture garantie de tous les chalets ces jours-là, inviter à vérifier avant de partir.
-- Ajouter les horaires exceptionnels officiels des Halles d'Avignon, place Pie, utiles en complément : 24 décembre 6 h à 19 h, 25 décembre et 1er janvier 8 h à 14 h, 30 décembre 6 h à 16 h, 31 décembre 6 h à 19 h.
-- Préserver les informations encore vraies : entrée gratuite, chalets et restauration, accès Avignon-Centre à pied, parking du Palais des Papes 1,90 m, P+R Italiens et Piot avec navettes gratuites, poussette dans le centre ancien, Palais des Glaces et Place Pie en folie jusqu'au 3 janvier avec tarifs à revérifier, crèche provençale place des Corps-Saints.
-- Revérifier avant rédaction : tarifs et horaires du Palais des Glaces, dates exactes de la crèche des Célestins et sa fermeture éventuelle le 25 décembre, horaires des navettes P+R les jours fériés.
+Deux rendez-vous restent annoncés dans l'agenda du marché:
 
-## Sources de départ
-- Avignon Tourisme, fiche du marché et agenda des animations : https://avignon-tourisme.com/offres/le-marche-de-noel-avignon-fr-5191837/
-- Ville d'Avignon, retour du marché place de l'Horloge : https://www.avignon.fr/toutes-les-actualites/actualite/avignon-fete-noel-le-marche-retrouve-la-place-de-lhorloge
-- Ville d'Avignon, Noël aux Halles et horaires des fêtes : https://www.avignon.fr/toutes-les-actualites/actualite/noel-aux-halles-davignon-les-animations-et-les-horaires-des-fetes
-- Ville d'Avignon, programme Noël des enfants déjà cité dans l'article.
+- **Jeudi 24 décembre, de 15 h à 17 h:** démonstration de verre filé.
+- **Mercredi 30 décembre, de 14 h à 20 h:** La Peña del Fuego Bagnolaise.
 
-## Affiliation
-Conserver le lien Booking.com existant vers l'ApartHotel Sainte-Marthe, 6 route de Lyon, face aux remparts, à environ 15 minutes à pied du centre historique, logements avec kitchenette, réfrigérateur et micro-ondes, capacités jusqu'à six personnes selon les fiches consultées le 24 décembre. Revérifier la fiche partenaire exacte, la caution éventuelle, le parking payant et les équipements bébé ; si l'accès direct est bloqué, passer par la recherche web du nom exact avec la ville. Aucun prix ni disponibilité affirmés, formulation conditionnelle à la réservation. Aucun lien de réservation officiel concurrent dans le corps.
+Deux photobooths sont annoncés tous les jours. Le **Père Noël accueille les enfants dans son chalet les mercredis, samedis et dimanches ainsi que pendant toutes les vacances scolaires**. Une photo souvenir est proposée, mais les heures précises de présence ne sont pas indiquées.
 
-## Continuations internes
-- Le guide du premier week-end à Avignon avec un bébé prend le relais sur les contraintes poussette au Palais des Papes, ne pas les redévelopper.
-- Le guide de gratuité du Palais des Papes et du pont pour les Avignonnais reste la référence pour les justificatifs.
+Les jeux en bois des mercredis de décembre, la parade du 19 décembre et le petit train gratuit sont terminés. Ne comptez plus dessus pour une visite de fin d'année.
+
+### Les 25 décembre et 1er janvier
+
+Aucune fermeture du marché n'est annoncée les **vendredis 25 décembre et 1er janvier** dans les sources officielles consultées. Cela ne garantit pas que tous les chalets seront ouverts ces jours fériés. Vérifiez l'agenda avant de partir, surtout si vous venez de loin.
+
+À quelques minutes, les **Halles d'Avignon**, place Pie, ouvrent **de 8 h à 14 h le 25 décembre et le 1er janvier**. Leurs autres horaires des fêtes sont **6 h à 19 h le 24 décembre**, **6 h à 16 h le 30 décembre** et **6 h à 19 h le 31 décembre**, selon [la Ville](https://www.avignon.fr/toutes-les-actualites/actualite/noel-aux-halles-davignon-les-animations-et-les-horaires-des-fetes). C'est le complément le plus sûr un jour férié, pour manger ou acheter des produits frais le matin.
+
+## Chalets et restauration place de l'Horloge
+
+Organisé par les commerçants et artisans, le marché rassemble des **chalets en bois**, des produits régionaux, des spécialités gourmandes, des bijoux, des tissus et des jouets en bois. Un espace de restauration permet de manger sur place.
+
+## Autour du marché, jusqu'au 3 janvier
+
+Le [programme de Noël de la Ville](https://www.avignon.fr/noel-a-avignon/noel-des-enfants) prolonge la sortie dans le centre-ville:
+
+- **Place du Palais des Papes:** le Palais des Glaces présente, jusqu'au **3 janvier**, plus d'une vingtaine de sculptures de glace dans un espace à **-10 °C**. Prévoyez bonnet et gants, surtout pour les petits. Pendant les vacances scolaires, l'horaire annoncé est **10 h à 21 h 30**. L'entrée coûte **8 €**, **5 € pour les enfants de 3 à 11 ans** et elle est **gratuite avant 3 ans**. Les Avignonnais paient **4 € dès 12 ans** et **2,50 € de 3 à 11 ans**, sur présentation d'une carte d'identité et d'un justificatif de domicile de moins de trois mois. Vérifiez l'horaire exact les jours fériés avant de vous déplacer.
+- **Places Pie et Saint-Jean-le-Vieux:** « Place Pie en folie » réunit manèges et attractions jusqu'au **3 janvier**. Le programme annonce des manèges **de 3 à 5 €**, ouverts **11 h à 20 h le mercredi et le dimanche** et **11 h à 21 h le vendredi et le samedi**. Les **2 et 3 janvier, les manèges sont à demi-tarif**. Des tickets de réduction sont aussi annoncés chez les commerçants participants.
+- **Place des Corps-Saints et église des Célestins:** la crèche provençale de plus de 600 santons et le marché des santonniers se visitent jusqu'au **31 décembre**, **tous les jours de 10 h à 20 h** en cette fin de saison, **sauf le 25 décembre, jour de fermeture**. Ateliers créatifs gratuits et mini-ferme complètent le rendez-vous selon les dates du programme. Après le 31 décembre, ce lieu ne fait plus partie de la sortie.
+
+## Rejoindre la place de l'Horloge
+
+<!-- article-image-body:01 -->
+
+![Façade de la gare d'Avignon-Centre photographiée en avril 2008](/images/articles/2026/10/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces-body-01.webp)
+
+<!-- /article-image-body:01 -->
+
+**En train:** descendez à **Avignon-Centre**, boulevard Saint-Roch, et non à Avignon TGV. La gare Centre est au bord du centre historique. Passez par la porte de la République et remontez la rue de la République vers la place de l'Horloge. Le trajet se fait à pied; prévoyez une marge avec de jeunes enfants.
+
+**En voiture, au plus près:** le **parking du Palais des Papes** est payant, ouvert 24 h/24 et limité aux véhicules de **1,90 m de hauteur**. Il se trouve près de la place de l'Horloge. Avec une poussette, utilisez la sortie piétonne **de plain-pied rue de la Juiverie**; la sortie place du Palais comporte des escaliers ou des ascenseurs. Les tarifs figurent dans le [guide officiel du stationnement](https://avignon-tourisme.com/informations-pratiques/ou-se-garer-a-avignon/). Le programme de Noël de la Ville annonce aussi le **stationnement de surface gratuit du 18 décembre au 3 janvier inclus**: utile si une place se libère, sans en faire votre seul plan.
+
+**Pour stationner gratuitement:** le **P+R Italiens**, avenue des Italiens, est desservi par la navette gratuite CityZen Italiens. Le **P+R Piot**, route de l'Islon, est relié gratuitement à la porte de l'Oulle par la navette P1. Dans les deux cas, il reste une marche jusqu'au marché. Vérifiez les horaires de la navette pour le retour, particulièrement après la tombée de la nuit et les **25 décembre et 1er janvier**, où les dessertes peuvent différer des jours ordinaires.
+
+## Visiter le marché avec une poussette
+
+<!-- article-image-body:02 -->
+
+![Place de l'Horloge à Avignon avec la mairie et l'opéra, photographiée hors marché de Noël en janvier 2010](/images/articles/2026/10/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces-body-02.webp)
+
+<!-- /article-image-body:02 -->
+
+La visite se fait à pied dans le centre ancien. Autour des chalets, l'affluence peut ralentir la circulation avec une poussette: prévoyez la possibilité de vous éloigner pour une pause.
+
+**La fiche du marché ne garantit ni espace de change ni équipement pour réchauffer un repas ou un biberon.** Si vous ajoutez une visite du Palais des Papes, notre [guide d'Avignon avec un bébé](https://www.fam-space.fr/articles/parentalite/premier-week-end-a-avignon-avec-un-bebe-ou-dormir-et-quoi-prevoir/) détaille les contraintes de poussette dans ce monument.
+
+Les habitants d'Avignon et de Montfavet peuvent aussi consulter notre [guide de la gratuité du Palais des Papes et du pont d'Avignon le week-end](https://www.fam-space.fr/articles/bons-plans/avignonnais-palais-des-papes-et-pont-gratuits-le-week-end/), avec les justificatifs nécessaires.
+
+## Dormir à Avignon pour le week-end
+
+Pour prolonger la sortie, l'[ApartHotel Sainte-Marthe sur Booking.com](https://www.booking.com/hotel/fr/ra-c-sidence-sainte-marthe.fr.html) propose, route de Lyon face aux remparts, des logements de plusieurs capacités, jusqu'à six personnes selon les fiches consultées, avec kitchenette, réfrigérateur et micro-ondes, utiles pour les repas des enfants. Comptez environ un quart d'heure à pied jusqu'au centre historique. Le parking privé est en supplément et une caution peut être demandée à l'arrivée: vérifiez son montant, la capacité, le lit bébé, le trajet avec une poussette et les conditions de réservation pour vos dates avant de réserver.
 
 ## Article source exact à préserver et améliorer
 
