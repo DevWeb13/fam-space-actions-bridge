@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,80 +14,143 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Oise
 - Région: Hauts-de-France
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Titre de travail : Rénover sa maison dans l'Oise : par où commencer pour ne pas perdre les aides ?
-Angle principal : le parcours concret d'une famille propriétaire dans l'Oise qui veut isoler ou chauffer mieux, en commençant par le conseil gratuit et neutre plutôt que par un devis ou un démarchage. Le sujet n'est pas un catalogue de primes : c'est l'ordre des étapes, qui fait quoi dans le département (ADIL de l'Oise, Espace Conseil France Rénov', Département, Anah), et les erreurs qui font perdre une aide.
-
-## Besoin du lecteur
-Comprendre, avant de signer quoi que ce soit : à qui s'adresser gratuitement dans l'Oise, la différence entre un conseil France Rénov', Mon Accompagnateur Rénov' et l'entreprise RGE, ce qu'est une rénovation d'ampleur, quelles aides peuvent se cumuler (MaPrimeRénov', aide départementale, éco-prêt à taux zéro, TVA à 5,5 %), et dans quel ordre déposer les demandes. Le lecteur doit repartir avec un premier geste simple et les pièces à préparer pour le rendez-vous.
-
-## Valeur éditoriale
-Distinctions qui justifient l'article : le rendez-vous personnalisé et gratuit avec un conseiller France Rénov' est obligatoire avant de déposer une demande MaPrimeRénov' pour une rénovation d'ampleur, avec attestation à joindre au dossier ; l'accompagnement par Mon Accompagnateur Rénov' est lui aussi obligatoire pour ce parcours ; la rénovation d'ampleur vise un gain d'au moins 2 classes énergétiques, concerne les logements classés E, F ou G construits depuis au moins 15 ans, avec au moins deux gestes d'isolation et des travaux par un artisan RGE ; en maison individuelle, le chauffage et l'eau chaude doivent être décarbonés, le maintien ou le renouvellement d'une chaudière gaz ou fioul exclut l'aide. Côté local : l'ADIL de l'Oise, basée à Beauvais et présente dans les intercommunalités du département, est aussi Espace Conseil France Rénov' et conseille gratuitement, de façon neutre, sans démarche commerciale ni orientation vers un professionnel nommé ; le Département abonde les aides de l'Anah jusqu'à 6 500 euros pour un propriétaire occupant sa résidence principale, sous condition de ressources (seuil Anah des ménages modestes). Points à revérifier en phase 2 avant toute affirmation : les plafonds de ressources et barèmes en vigueur au moment de la publication, le devenir du Plan Oise Rénov' dont la période affichée court jusqu'à décembre 2026 (ne pas le présenter comme ouvert en 2027 sans source officielle récente), les permanences et horaires actuels de l'ADIL, et les conditions exactes des parcours par geste, distincts de la rénovation d'ampleur. Ne pas donner de conseil financier personnalisé : expliquer les dispositifs et renvoyer au conseiller.
-
-## Affiliation
-Aucune offre partenaire pertinente après vérification de la liste : le sujet est un service public d'aide et de conseil, sans déplacement, sans billet et sans réservation. Hébergement, location de voiture, billets et transferts n'ont pas de lien naturel avec des travaux dans sa propre maison ; n'ajouter aucun lien d'affiliation forcé. L'article vaut par son utilité et son potentiel de recherche locale.
-
-## Sources de départ
-- Département de l'Oise, aide aux travaux d'économie d'énergie et rôle de l'ADIL : https://oise.fr/actions/logement-et-habitat/aide-a-la-realisation-de-travaux-deconomie-denergie-ou-dadaptation-a-la-perte-dautonomie
-- France Rénov', MaPrimeRénov' pour une rénovation d'ampleur, conditions et rendez-vous obligatoire : https://france-renov.gouv.fr/aides/maprimerenov-renovation-ampleur
-- France Rénov', rendez-vous personnalisé désormais obligatoire : https://france-renov.gouv.fr/actualites/maprimerenov-pour-une-renovation-d-ampleur-un-rendez-vous-personnalise-desormais
-- ANIL, rôles et missions de l'ADIL de l'Oise, Espace Conseil France Rénov' : https://www.anil.org/adil-60/roles-et-missions/
-- Annuaire service-public, ADIL de l'Oise à Beauvais, adresse, téléphone et horaires : https://lannuaire.service-public.gouv.fr/hauts-de-france/oise/8867bb4f-4abd-4652-babd-f18a34f8dc32
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "maison"
+title: "Rénover sa maison dans l'Oise: par où commencer pour ne pas perdre les aides"
+subtitle: "Conseil gratuit, rendez-vous obligatoire et ordre des demandes, avant de signer le moindre devis"
+summary: "Dans l'Oise, commencez par le conseil gratuit de l'ADIL avant tout devis: parcours, aides cumulables et erreurs qui font perdre MaPrimeRénov'."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "rénovation maison Oise"
+  - "MaPrimeRénov' Oise"
+  - "ADIL de l'Oise"
+  - "aides rénovation énergétique"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Oise"
+  region: "Hauts-de-France"
+reviewAt: "2027-01-10"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Département de l'Oise, aide aux travaux d'économie d'énergie et rôle de l'ADIL"
+    url: "https://oise.fr/actions/logement-et-habitat/aide-a-la-realisation-de-travaux-deconomie-denergie-ou-dadaptation-a-la-perte-dautonomie"
+  - title: "Département de l'Oise, Plan Oise Rénov'"
+    url: "https://oise.fr/actions/logement-et-habitat/plan-oise-renov-amelioration-du-parc-prive-du-departement-de-loise"
+  - title: "France Rénov', MaPrimeRénov' pour une rénovation d'ampleur"
+    url: "https://france-renov.gouv.fr/aides/maprimerenov-renovation-ampleur"
+  - title: "France Rénov', rendez-vous personnalisé désormais obligatoire"
+    url: "https://france-renov.gouv.fr/actualites/maprimerenov-pour-une-renovation-d-ampleur-un-rendez-vous-personnalise-desormais"
+  - title: "economie.gouv.fr, MaPrimeRénov' parcours par geste"
+    url: "https://www.economie.gouv.fr/particuliers/faire-des-economies-denergie/maprimerenov-parcours-par-geste-la-prime-pour-la-renovation-energetique"
+  - title: "ANIL, rôles et missions de l'ADIL de l'Oise"
+    url: "https://www.anil.org/adil-60/roles-et-missions/"
+  - title: "Annuaire service-public, ADIL de l'Oise à Beauvais"
+    url: "https://lannuaire.service-public.gouv.fr/hauts-de-france/oise/8867bb4f-4abd-4652-babd-f18a34f8dc32"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Votre maison est froide l'hiver, la chaudière fatigue, et les appels de démarchage promettent des travaux « presque gratuits ». Dans l'Oise, le bon premier geste n'est ni un devis ni une signature: c'est un rendez-vous gratuit et neutre pour savoir à quelles aides vous avez droit, et dans quel ordre les demander. Signer trop tôt, ou commencer les travaux avant le dépôt du dossier, peut suffire à perdre une aide.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Le premier rendez-vous: gratuit, neutre, et dans l'Oise
+
+L'ADIL de l'Oise, l'Agence départementale d'information sur le logement, est soutenue par le Département. Elle informe gratuitement, de façon neutre et objective, sur les questions juridiques, financières et fiscales liées au logement, dont la rénovation énergétique. C'est aussi un Espace Conseil France Rénov', le service public de la rénovation de l'habitat: ses conseillers vous aident à voir clair dans les aides et vous renvoient, si besoin, vers le bon interlocuteur local. Elle ne fait pas de démarche commerciale et n'oriente pas vers un professionnel nommé, ce qui change tout par rapport à un vendeur de travaux. Le Département la présente justement comme le recours face aux démarchages téléphoniques abusifs ([Département de l'Oise](https://oise.fr/actions/logement-et-habitat/aide-a-la-realisation-de-travaux-deconomie-denergie-ou-dadaptation-a-la-perte-dautonomie), [ANIL](https://www.anil.org/adil-60/roles-et-missions/)).
+
+Son siège est à Beauvais, au 17 rue Jean-Racine, ouvert du lundi au jeudi de 9 h à 12 h et de 14 h à 17 h. La permanence téléphonique, au 03 44 48 61 30, répond du lundi au vendredi de 9 h à 12 h 30 et de 13 h 30 à 17 h. L'équipe intervient aussi dans toutes les intercommunalités de l'Oise, en permanences, réunions et ateliers: inutile de traverser le département, demandez la permanence la plus proche de chez vous ([annuaire service-public](https://lannuaire.service-public.gouv.fr/hauts-de-france/oise/8867bb4f-4abd-4652-babd-f18a34f8dc32), [ANIL](https://www.anil.org/adil-60/roles-et-missions/)).
+
+Ce rendez-vous n'est pas seulement un bon conseil. Pour une rénovation d'ampleur, le rendez-vous personnalisé avec un conseiller France Rénov' est obligatoire avant de déposer la demande MaPrimeRénov', et l'attestation remise à l'issue de l'échange doit être jointe au dossier. Autant le prendre dès le début du projet, comme le recommande France Rénov' ([France Rénov'](https://france-renov.gouv.fr/actualites/maprimerenov-pour-une-renovation-d-ampleur-un-rendez-vous-personnalise-desormais)).
+
+## Deux parcours, à ne pas confondre
+
+MaPrimeRénov', l'aide de l'État versée par l'Anah, l'Agence nationale de l'habitat, se demande de deux façons très différentes.
+
+La rénovation d'ampleur vise un gain d'au moins deux classes énergétiques, par exemple passer d'un logement classé F à un logement classé D. Elle concerne les logements classés E, F ou G, construits depuis au moins 15 ans et occupés en résidence principale. Il faut réaliser au moins deux gestes d'isolation (murs, fenêtres, sols ou toiture), confier les travaux à un artisan RGE, reconnu garant de l'environnement, et être accompagné tout au long du projet par Mon Accompagnateur Rénov', lui aussi obligatoire: audit énergétique, plan de financement, aide au dossier et à l'analyse des devis. En maison individuelle, le chauffage et l'eau chaude doivent devenir décarbonés: un projet qui maintient ou renouvelle une chaudière au gaz, ou au fioul, n'ouvre pas droit à l'aide. L'aide peut financer jusqu'à 80 % de 40 000 euros de travaux, selon vos revenus, et vous devez ensuite vivre dans le logement pendant trois ans ([France Rénov'](https://france-renov.gouv.fr/aides/maprimerenov-renovation-ampleur)).
+
+Le parcours par geste, lui, finance un travail ciblé, surtout le changement de chauffage. Il s'est fortement resserré: depuis le 1er septembre 2026, l'isolation, la ventilation, les équipements au bois et le solaire thermique n'y sont plus pris en compte. Restent notamment la pompe à chaleur air/eau ou géothermique, le raccordement à un réseau de chaleur, la dépose d'une cuve à fioul et l'audit énergétique réalisé avec un geste de travaux. Le logement doit être une résidence principale construite depuis au moins 15 ans, les travaux réalisés par un professionnel RGE, et le montant dépend de votre catégorie de revenus, calculée à partir du revenu fiscal de référence de l'année précédente ([economie.gouv.fr](https://www.economie.gouv.fr/particuliers/faire-des-economies-denergie/maprimerenov-parcours-par-geste-la-prime-pour-la-renovation-energetique)).
+
+Concrètement, si votre projet est « isoler les combles et changer les fenêtres », ne partez pas du principe qu'une prime par geste suivra: c'est le conseiller qui vous dira si votre logement relève plutôt de la rénovation d'ampleur, ou d'autres aides comme l'éco-prêt à taux zéro.
+
+## Les aides qui peuvent s'ajouter, dont celle du Département
+
+MaPrimeRénov' peut, sous conditions, se cumuler avec les aides des collectivités locales, l'éco-prêt à taux zéro et la TVA réduite à 5,5 % sur les travaux ([France Rénov'](https://france-renov.gouv.fr/aides/maprimerenov-renovation-ampleur)).
+
+Dans l'Oise, le Département abonde les aides de l'Anah pour réduire le reste à charge: jusqu'à 6 500 euros pour un propriétaire occupant sa résidence principale, sous condition de ressources, au seuil Anah des ménages modestes. Le Plan Oise Rénov', mené avec l'Anah pour les intercommunalités qui n'ont pas leur propre dispositif, affiche une période 2023-2026, avec un accompagnement gratuit des ménages éligibles par SOLIHA, au 0 800 674 236. Sa période affichée se termine en décembre 2026: avant de compter dessus pour un projet en 2027, demandez à l'ADIL ou à SOLIHA si le dispositif est prolongé et si votre commune est concernée ([Département de l'Oise](https://oise.fr/actions/logement-et-habitat/aide-a-la-realisation-de-travaux-deconomie-denergie-ou-dadaptation-a-la-perte-dautonomie), [Plan Oise Rénov'](https://oise.fr/actions/logement-et-habitat/plan-oise-renov-amelioration-du-parc-prive-du-departement-de-loise)).
+
+Les barèmes et plafonds de ressources changent selon les années et la taille du foyer: ne vous fiez pas à un montant lu sur un prospectus ou un site commercial. Le conseiller France Rénov' vérifie votre catégorie de revenus et les aides mobilisables dans votre situation, sans vous vendre quoi que ce soit.
+
+## L'ordre qui protège vos aides
+
+1. Prenez rendez-vous avec un conseiller France Rénov', dans l'Oise via l'ADIL, avant tout devis signé. Vous repartirez avec l'attestation nécessaire si vous visez une rénovation d'ampleur.
+2. Définissez le parcours adapté à votre logement, puis, pour une rénovation d'ampleur, choisissez Mon Accompagnateur Rénov' dans la liste des accompagnateurs de votre territoire que le conseiller vous remettra.
+3. Demandez plusieurs devis à des artisans RGE et comparez-les, sans signer ni démarrer les travaux: le dossier de demande doit être déposé avant le début du chantier, et il est recommandé d'attendre la décision d'octroi de l'aide avant de lancer les travaux, car elle n'est pas automatique.
+4. Une fois les travaux terminés, déposez les factures dans votre espace en ligne pour demander le versement.
+
+Les erreurs qui coûtent cher sont presque toujours les mêmes: signer un devis sous la pression d'un démarcheur, commencer avant le dépôt du dossier, choisir une entreprise non RGE, ou prévoir une nouvelle chaudière au gaz dans un projet de rénovation d'ampleur. La seule exception au dépôt préalable concerne les urgences, comme une panne de chauffage en hiver ou une panne de chauffe-eau, avec un dossier à déposer ensuite dans un délai limité ([economie.gouv.fr](https://www.economie.gouv.fr/particuliers/faire-des-economies-denergie/maprimerenov-parcours-par-geste-la-prime-pour-la-renovation-energetique)).
+
+## Préparer le rendez-vous
+
+Pour que l'échange soit utile dès la première fois, apportez votre dernier avis d'imposition, qui sert à déterminer votre catégorie de revenus, et ce que vous savez de votre logement: année de construction, surface, mode de chauffage et d'eau chaude, et diagnostic de performance énergétique si vous en avez un. Notez aussi vos factures d'énergie récentes et les travaux que vous envisagez, même si l'idée est encore floue. Le conseiller est là pour trier avec vous, pas pour valider un devis déjà signé.
+
+Un dernier réflexe: si un interlocuteur vous promet une aide sans connaître vos revenus ni votre logement, ou vous presse de signer le jour même, raccrochez et appelez l'ADIL de l'Oise au 03 44 48 61 30. Le conseil public est gratuit, neutre, et c'est lui qui conditionne la suite de votre dossier.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -116,4 +179,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
