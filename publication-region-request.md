@@ -1,1 +1,21 @@
-# Ready
+---
+action: start
+---
+
+## Sujet retenu
+La Folle Aventure des Artistes 2027 à Dembéni, Mayotte, le dimanche 31 janvier 2027. Titre de travail : « À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni ». Angle principal : une première édition qui mélange sport et culture, où chaque membre de la famille peut choisir son rythme, du trail de 50 km pour les coureurs entraînés à la marche santé de 4 km, à la randonnée de 8 km et aux animations familiales sur la plage d'Iloni. L'événement est organisé par l'association Les Rapaces Nouvelle Génération (LRNG), avec un Festival des Artistes consacré à la musique, à la danse, aux traditions et aux artistes du territoire. La date laisse plus de 30 jours d'utilité à partir de la publication.
+
+## Besoin du lecteur
+Comprendre ce qu'est cette première édition et décider comment y participer en famille : qui peut faire le trail de 50 km, comment s'inscrire avant la date limite du 8 janvier 2027 à 23 h 59, quel tarif prévoir (35 euros pour le trail), quelles pièces fournir (certificat médical, PPS ou licence Athlétisme), et quelles options existent pour ceux qui ne courent pas le trail, randonnée de 8 km à 7 h 30, marche santé de 4 km à 8 h, animations et activités familles à 9 h et scène ouverte à 10 h sur la plage d'Iloni. Le lecteur doit aussi savoir organiser sa journée : départ du trail à 6 h au collège d'Iloni, arrivée à la plage d'Iloni, stands de restauration payants, chaleur et saison des pluies à Mayotte fin janvier, eau, protection solaire et chaussures adaptées.
+
+## Valeur éditoriale
+Le sujet est nouveau, local et daté, sans doublon avec les articles récents sur Mayotte (Petite-Terre, Tsingoni, lagon en bateau, N'Gouja, Pamandzi, Chiconi, Coconi). Fam Space peut apporter un tri clair que les pages existantes ne font pas : distinguer l'épreuve sportive exigeante (50 km, 1 824 m de dénivelé positif annoncé, 150 coureurs maximum, personnes entraînées) des formats accessibles aux familles, et donner un programme de journée réaliste pour les accompagnants et les enfants. Il faut signaler honnêtement ce qui reste à confirmer auprès de l'organisateur : parcours définitif, conditions et tarifs éventuels de la randonnée et de la marche santé, retrait des dossards, stationnement et accès à la plage d'Iloni. Ne pas affirmer que les animations familiales sont gratuites sans confirmation de l'organisateur.
+
+## Affiliation
+Aucune offre de billets partenaire pertinente n'existe pour cet événement après recherche sérieuse à Mayotte. GetYourGuide ne propose à Mayotte qu'une croisière dans le lagon avec snorkeling (4 heures, à partir d'environ 450 euros, départ Mamoudzou), sans rapport avec l'événement et déjà couverte par l'article récent sur le lagon en bateau : ne pas la rattacher à ce sujet. Tiqets, Klook, Wegotrip et KKday n'ont pas d'activité pertinente à Mayotte (KKday ne ressort que pour des eSIM). Piste secondaire hébergement, pour les familles qui dorment à Mamoudzou la veille : Trip.com (partenaire de secours hébergement), Hotel Résidence Maharajah, 2 rue du Commerce à Mamoudzou, enfants acceptés, lits d'appoint et lits bébé possibles, petit déjeuner buffet de 6 h à 9 h en supplément, réception 24 h sur 24. URL exacte vérifiée : https://fr.trip.com/hotels/mamoudzou-hotel-detail-9899139/hotel-maharajah/ . La fiche Booking.com de cet établissement n'a pas été retrouvée par la recherche web de repli ; ne pas affirmer de tarif ni de disponibilité pour la nuit du 30 au 31 janvier 2027 sans consultation actuelle, inviter à vérifier à la réservation. Piste location de voiture à vérifier en phase suivante chez les partenaires habituels pour rejoindre Dembéni depuis Mamoudzou ou l'aéroport, sans URL retenue à ce stade.
+
+## Sources de départ
+- Règlement et programme officiels de l'épreuve, Sport PRO Réunion, page de l'événement de l'organisateur : https://www.sportpro.re/courses/02197-la-folle-aventure-des-artistes-2027/
+- Annonce de la première édition, programme sport et culture, Info 976 : https://info976.yt/articles/la-folle-aventure-des-artistes-2027-prevue-le-31-janvier-sur-la-plage-diloni-a-dembeni
+- Plage d'Iloni, localisation et accès, document du rectorat de Mayotte (EPS, année scolaire 2026-2027) : https://eps.ac-mayotte.fr/IMG/pdf/possn-eps_2026-2027_version_compre_sse_e_.pdf
+- Hébergement secondaire, fiche Trip.com de l'Hotel Résidence Maharajah à Mamoudzou : https://fr.trip.com/hotels/mamoudzou-hotel-detail-9899139/hotel-maharajah/
