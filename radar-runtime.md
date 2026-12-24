@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "SnowWorld Amnéville en famille: luge, bouées ou ski ?"
-subtitle: Âges minimums, tarifs et réservations pour une sortie à la neige en Moselle
-summary: "Luge dès 3 ans, bouées dès 10 ans ou initiation au ski: comparez les conditions d'accès, le coût du matériel et les réservations à SnowWorld Amnéville."
+subtitle: Âges minimums, tarifs revérifiés et horaires des fêtes pour une sortie à la neige en Moselle
+summary: "Luge dès 3 ans, bouées dès 10 ans ou initiation au ski dès 5 ans: comparez les conditions d'accès, le coût du matériel et les horaires de Noël 2026 à SnowWorld Amnéville."
 slug: snowworld-amneville-en-famille-luge-bouees-ou-ski
 status: published
 publishedAt: 2026-11-01T00:58:13+01:00
@@ -97,24 +100,30 @@ image:
 sources:
   - title: SnowWorld Amnéville - horaires, accès et services
     url: https://www.snowworld.com/fr/amneville
+    accessedAt: 2026-12-24
   - title: SnowWorld Amnéville - luge
     url: https://www.snowworld.com/fr/amneville/luge
+    accessedAt: 2026-12-24
   - title: SnowWorld Amnéville - tubing
     url: https://www.snowworld.com/en/amneville/tubing
+    accessedAt: 2026-12-24
   - title: SnowWorld Amnéville - ski, location et accès
     url: https://www.snowworld.com/fr/amneville/ski-snowboard
+    accessedAt: 2026-12-24
   - title: ESF Amnéville - cours de ski et tarifs
     url: https://www.esf-amneville.com/cours
+    accessedAt: 2026-12-24
   - title: SnowWorld Amnéville - offres grand public
     url: https://www.snowworld.com/fr/amneville/offres-grand-public
+    accessedAt: 2026-12-24
 affiliate:
   enabled: true
   type: travel
   destination: Amnéville
-reviewAt: 2026-11-23
+reviewAt: 2027-04-20
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/activites/(2026)/(11)/snowworld-amneville-en-famille-luge-bouees-ou-ski/index.md
   targetSha: b5ccb6fce6441beb07b92669e350a106a3f9104d
@@ -142,36 +151,81 @@ radar:
       - ski indoor Moselle
 ---
 
-## Mission retenue
-Refresh de l'article SnowWorld Amnéville en famille: luge dès 3 ans, bouées dès 10 ans et 1,35 m, ski et cours ESF dès 5 ans, dans le complexe couvert d'Amnéville (Moselle).
+<!-- article-image-credit -->
+*Photo: [uploaded by User:Tom2](https://commons.wikimedia.org/wiki/File:Amn%C3%A9ville_Snowhall_indoor_ski_slope.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Signal search_potential du snapshot du jour, et lacune indépendante vérifiée: l'article, revérifié le 9 novembre 2026 avec reviewAt au 23 novembre, annonce encore les compétitions des 14, 15, 21 et 22 novembre 2026, déjà passées, et ne dit rien des vacances de Noël en cours. Les candidats en chute rapide ne justifiaient pas mieux: Sainte-Chapelle a été mise à jour aujourd'hui même, Moissac a été refreshé cette nuit, et le programme détaillé de la Fête de la Truffe de Sarlat 2027 n'est toujours pas publié par l'office de tourisme.
+Envie de faire découvrir la neige aux enfants sans partir à la montagne ? À Amnéville, en Moselle, **SnowWorld propose des pistes de glisse couvertes toute l'année**, autour de **-5 °C**. Pendant les vacances de Noël, le choix dépend surtout de l'âge des enfants: luge dès 3 ans, bouées dès 10 ans, premiers cours de ski dès 5 ans.
 
-## Décision du lecteur
-Savoir quelle activité convient à chaque enfant pendant les vacances de Noël, ce qu'elle coûte réellement pour la famille, et comment réserver sans se déplacer pour rien les jours de fête.
+## Horaires de Noël 2026: les jours à surveiller
 
-## Faits à traiter
-- Retirer les compétitions de novembre 2026, passées, et vérifier sur les pages officielles s'il existe des fermetures ou horaires réduits de piste annoncés pour la suite de la saison.
-- Ajouter le cadre des vacances de Noël: horaires officiels 10 h à 22 h tous les jours du 2 novembre au 2 mai, aucun horaire particulier publié pour les 24, 25, 31 décembre et 1er janvier dans les sources consultées le 24 décembre 2026; inviter à appeler le 03 56 71 99 90 avant de venir ces jours-là, sans affirmer une ouverture ou une fermeture non établie. Signaler l'affluence des vacances et l'intérêt de réserver en ligne ce qui peut l'être (tubing, ski), la luge restant vendue uniquement à la caisse.
-- Revérifier tous les tarifs datés du 9 novembre sur les pages officielles: luge 9,95 € l'heure puis 7,50 €, accompagnant gratuit pour un enfant de 3 à 12 ans, tubing 9,95 €, location skis ou snowboard avec chaussures 14,95 €, combinaison 10,95 €, casiers 2 €, supplément guichet de 3 € pour les forfaits ski, cours ESF dès 56 € et stages enfants dès 135 €. Ne conserver que ce que les pages actuelles confirment et dater la revérification.
-- Préserver ce qui fonctionne: conditions d'âge et de taille par activité, casque et gants obligatoires, durée du forfait comptée dès les portiques, accès TER Hagondange et bus, lien interne vers Luminescences.
-- Mettre à jour reviewAt en cohérence avec la saison (fin des horaires d'hiver début mai 2027).
+En saison d'hiver, du **2 novembre 2026 au 2 mai 2027**, SnowWorld Amnéville affiche une ouverture **tous les jours de 10 h à 22 h**. Deux jours de fête font exception dans les horaires publiés: le **25 décembre 2026, ouverture de 14 h à 22 h**, et le **31 décembre 2026, fermeture à 18 h**. Aucun horaire particulier n'était affiché pour le 1er janvier 2027 lors de notre vérification du 24 décembre: avant de venir ce jour-là, appelez le **03 56 71 99 90**.
 
-## Sources de départ
-- SnowWorld Amnéville, page principale et horaires: https://www.snowworld.com/fr/amneville
-- SnowWorld Amnéville, luge: https://www.snowworld.com/fr/amneville/luge
-- SnowWorld Amnéville, tubing: https://www.snowworld.com/en/amneville/tubing
-- SnowWorld Amnéville, ski et location: https://www.snowworld.com/fr/amneville/ski-snowboard
-- SnowWorld Amnéville, offres grand public: https://www.snowworld.com/fr/amneville/offres-grand-public
-- ESF Amnéville, cours et tarifs: https://www.esf-amneville.com/cours
+Les vacances attirent du monde. Réservez en ligne ce qui peut l'être, notamment les bouées et les forfaits de ski. La luge, elle, reste vendue uniquement à la caisse.
 
-## Affiliation
-Conserver l'hébergement existant: B&B HOTEL Amneville-les-Thermes sur Booking.com, ancien Hôtel Roi Soleil, rue de l'Europe à Hagondange, identité corroborée le 24 décembre 2026 par des fiches tierces concordantes (parking gratuit, chambres familiales). Revérifier la fiche partenaire exacte selon la procédure du runtime, capacité et conditions pour les dates; ne pas affirmer de tarif ni de disponibilité non consultés, et ne pas retirer l'offre au seul motif d'un accès direct refusé. Aucun lien de réservation concurrent dans le corps.
+## Luge, bouées ou ski: quelle activité choisir ?
 
-## Continuations internes
-- Luminescences à Amnéville, déjà lié: garder le renvoi pour combiner neige couverte et lanternes du zoo.
-- Zoo d'Amnéville en hiver: renvoi possible si utile, sans redévelopper la visite du zoo dans cet article.
+### La luge dès 3 ans, pour une première glisse
+
+La luge se pratique dans un espace dédié. Elle coûte **9,95 € par personne pour une heure**, puis **7,50 € pour une heure supplémentaire**. La luge, les chaussures et le casque sont fournis; il faut apporter des vêtements chauds et des gants, obligatoires sur la piste.
+
+**Pour un enfant de 3 à 12 ans muni d'un billet luge, un adulte accompagnant peut accéder gratuitement à la piste.** Cet accès permet de l'accompagner, pas de faire gratuitement de la luge à sa place.
+
+Les billets sont vendus **uniquement à la caisse**, sans réservation en ligne. Pour vérifier la disponibilité avant de venir, appelez le **03 56 71 99 90**. Les luges personnelles sont interdites.
+
+### Les bouées dès 10 ans et 1,35 m, pour les plus grands
+
+Le *tubing* consiste à dévaler une piste enneigée dans une bouée gonflable, par créneaux d'une heure. Il faut **avoir au moins 10 ans et mesurer au moins 135 cm**: les deux conditions sont obligatoires. Aucun apprentissage du ski n'est nécessaire.
+
+Chaque participant descend seul dans sa bouée. **Casque et gants sont obligatoires**; les casques sont prêtés gratuitement. Contrairement à la luge, le tubing se **réserve en ligne** sur le site de SnowWorld, où le tarif du créneau choisi s'affiche avant le paiement.
+
+### Le ski dès 5 ans, avec ou sans cours
+
+Pour apprendre à skier, l'**ESF d'Amnéville** propose des cours particuliers dès **5 ans**. Une leçon de 55 minutes coûte **à partir de 56 € pour une ou deux personnes de même niveau**. Les stages enfants commencent à **135 € pour quatre séances d'1 h 30**, soit six heures au total, pendant les vacances scolaires du lundi au jeudi. Pendant les vacances de Noël et du Nouvel An, l'ESF précise que les jours de stage peuvent différer à cause des réveillons: vérifiez les dates exactes à la réservation.
+
+**Le prix du cours n'inclut ni le forfait d'accès aux pistes ni la location du matériel.** Réservez le cours auprès de l'ESF Amnéville, puis prévoyez séparément le forfait et l'équipement auprès de SnowWorld.
+
+Pour les familles qui savent déjà skier, le complexe dispose d'une petite piste adaptée aux débutants et d'une grande piste de **620 mètres**, avec des passages bleus et rouges. Un snowpark y est installé de mi-novembre à mars. Les tarifs des forfaits changent selon la durée et la période: vérifiez le tarif du forfait avant de réserver.
+
+## Quel budget prévoir en famille ?
+
+Trois repères pour une heure d'activité ou une première leçon:
+
+- **Deux enfants de 6 et 9 ans à la luge: 19,90 €** pour une heure, avec un adulte accompagnant admis gratuitement par enfant selon les conditions de SnowWorld.
+- **Un enfant en cours particulier de ski: à partir de 72,95 € hors forfait d'accès**, soit 56 € de cours et 16,95 € de location skis ou snowboard avec chaussures, casque prêté gratuitement. Le total réel est supérieur dès qu'on ajoute le forfait d'accès.
+- **Les bouées:** le tarif n'est pas affiché sur la page de l'activité; il apparaît lors de la réservation en ligne du créneau.
+
+Pour le ski sans cours, la grille de location de SnowWorld affiche **16,95 € pour les skis ou le snowboard avec chaussures**, casque prêté gratuitement. Une combinaison peut être louée **12,50 €**, les casiers coûtent **2 €** et les gants doivent être apportés ou achetés sur place.
+
+SnowWorld propose aussi un forfait ski **Friends & Family** d'une, deux ou quatre heures, **sans matériel inclus**, disponible en ligne et à la billetterie. Vérifiez le prix du créneau choisi avant de réserver. Ajoutez le transport, les vêtements nécessaires et le repas.
+
+*Tarifs revérifiés sur les pages officielles le 24 décembre 2026, susceptibles d'évoluer.*
+
+## Préparer la visite: équipement et règles
+
+Sur les pistes, prévoyez une tenue d'hiver et **des gants obligatoires**. Le casque est également obligatoire pour le ski et les bouées; SnowWorld en prête gratuitement. Le restaurant Chalet 55° et le snack permettent aux accompagnants de patienter dans un espace plus tempéré.
+
+**La durée du forfait commence au passage des portiques** et ne s'arrête pas pour une pause. Récupérez donc le matériel et changez-vous avant d'entrer sur les pistes. Les jeux libres dans la neige sont interdits et le complexe ne propose pas de garde d'enfants.
+
+## Où se trouve SnowWorld Amnéville ?
+
+<!-- article-image-body:01 -->
+
+![Bâtiment voyageurs de la gare SNCF d'Hagondange, point d'arrivée possible en TER](/images/articles/2026/11/snowworld-amneville-en-famille-luge-bouees-ou-ski-body-01.webp)
+
+*Photo: [Alexandre Chapus (Coyote du 86)](https://commons.wikimedia.org/wiki/File:Gare_SNCF_d%27Hagondange.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le complexe se situe **chemin des Terrasses du Soleil, 57360 Amnéville**, dans le Centre thermal et touristique. **Le parking est gratuit**, avec des emplacements réservés aux personnes à mobilité réduite. SnowWorld accueille les personnes en situation de handicap; pour l'accès aux pistes, il recommande un accompagnant, qui doit disposer de son propre forfait. Le ski assis est possible avec son matériel et une pratique suffisante.
+
+Sans voiture, SnowWorld indique un TER jusqu'à **Hagondange**, puis un trajet à pied en montée vers le centre thermal. Autres possibilités mentionnées dans ses informations d'accès: le bus **77**, ou le **48** jusqu'à la mairie d'Amnéville, suivi de la navette **TR'AMM**. Vérifiez les correspondances et le retour avant de partir.
+
+## Prolonger la sortie à Amnéville
+
+Pour les familles qui viennent de loin, le [B&B HOTEL Amneville-les-Thermes sur Booking.com](https://www.booking.com/hotel/fr/roi-soleil-amneville-les-thermes.fr.html) est situé dans le secteur de loisirs, avec **chambres familiales et parking gratuit**. Vérifiez la capacité de la chambre et les conditions de séjour pour vos dates.
+
+Vous pouvez aussi compléter votre escapade avec les lanternes du zoo: notre guide de [Luminescences à Amnéville en famille](https://www.fam-space.fr/articles/evenements/luminescences-2026-2027-a-amneville-en-famille-soiree-seule-ou-zoo-et-lanternes/) explique les différentes formules de visite. Et si vous restez sur place, notre guide du [zoo d'Amnéville en hiver](https://www.fam-space.fr/articles/voyages/zoo-d-amneville-en-famille-en-hiver-preparer-sa-visite/) aide à préparer la journée.
 
 ## Article source exact à préserver et améliorer
 
