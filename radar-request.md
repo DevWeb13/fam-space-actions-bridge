@@ -1,5 +1,5 @@
 ---
-action: retry
+action: advance
 subtitle: Travaux à la Conciergerie dès janvier 2027, billets gratuits et tarifs jumelés selon l'âge des visiteurs
 summary: Calculez le prix des deux monuments, réservez les gratuités même pour les bébés et sachez ce qui restera visitable à la Conciergerie pendant les grands travaux de 2027.
 sources:
@@ -127,3 +127,4 @@ La Conciergerie n'est pas équipée d'un accès PMR. À la Sainte-Chapelle, les 
 Descendez à Cité (métro 4) ou à Saint-Michel (RER B ou C). Pour choisir les titres de transport de chaque membre de la famille, consultez notre [guide du métro parisien avec des enfants](/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/).
 
 Pour un week-end, les [chambres familiales du Royal Saint Michel](https://www.booking.com/hotel/fr/royal-saint-michel.fr.html), à quelques minutes à pied, proposent des configurations pour quatre ou cinq personnes. Vérifiez les disponibilités, les tarifs et les conditions d'annulation pour vos dates.
+
