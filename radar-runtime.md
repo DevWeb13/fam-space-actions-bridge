@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,345 +8,1114 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-## Candidat validé de la phase précédente
-
----
-title: "Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses"
-subtitle: Un séjour simple autour du marché du week-end, du cloître de l'abbatiale, des produits du Tarn-et-Garonne et d'un hébergement adapté aux familles
-summary: Un week-end gourmand à Moissac avec marché, cloître de l'abbatiale, Chasselas AOP, spécialités locales et hébergement avec cuisine pour une escapade en famille.
-slug: week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses
-status: published
-publishedAt: 2026-08-21T15:09:08+02:00
-updatedAt: 2026-09-14T12:20:09+02:00
-category: cuisine
-readingTime: 6
-location:
-  city: Moissac
-  department: Tarn-et-Garonne
-  region: Occitanie
-topic:
-  key: cuisine|moissac|week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses|2026
-  keywords:
-    - week-end gourmand Moissac famille
-    - Chasselas de Moissac marché
-image:
-  src: /images/articles/2026/08/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses.webp
-  alt: Des rangs de Chasselas cultivés à Cazes-Mondenard dans le Tarn-et-Garonne
-affiliate:
-  enabled: true
-  type: travel
-  destination: Moissac
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/cuisine/(2026)/(08)/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/index.md
-  targetSha: 75e1bc34a9569280f46c9249642866219825bc45
-  targetUrl: /articles/cuisine/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/
-  decision: Construire un week-end à Moissac qui enchaîne marché, bonnes adresses et visite du cloître selon la saison et l'âge des enfants, sans arriver devant une porte fermée
-  affiliationPotential: "Hébergement Booking.com existant à conserver et revérifier: Le T2 moderne des Palmiers au coeur de Moissac, 4 personnes avec cuisine"
-  gsc:
-    retrievedAt: 2026-12-23T01:22:45.054Z
-    dataThrough: 2026-12-21
-    signal: uncertain
-    basis: "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
-    peakStart: 2026-12-16
-    peakEnd: 2026-12-18
-    recentStart: 2026-12-19
-    recentEnd: 2026-12-21
-    peakImpressions: 23
-    recentImpressions: 0
-    commonQueries: 0
-    positionDelta: null
-    impressionRatio: 0
-    focusQueries:
-      - moissac
-      - chocolatier moissac
-      - moissac aujourd'hui
-      - moissac centre ville
-      - moissac magasin
-reviewAt: 2027-01-10
-sources:
-  - title: Marchés du week-end, ville de Moissac
-    url: https://www.moissac.fr/marche/
-    accessedAt: 2026-12-24
-  - title: Chasselas de Moissac, INAO
-    url: https://www.inao.gouv.fr/produit/chasselas-de-moissac-24381
-    accessedAt: 2026-12-24
-  - title: Visites guidées du cloître de Moissac, Montauban Tourisme
-    url: https://www.montauban-tourisme.com/en/stay/agenda/guided-tours-of-the-cloister-of-moissac-moissac-en-5023236/
-    accessedAt: 2026-12-24
-  - title: Abbaye de Moissac, site officiel
-    url: https://www.abbayemoissac.com/fr/accueil
-    accessedAt: 2026-12-24
-  - title: Le Bistrot Gourmand, Tarn-et-Garonne Tourisme
-    url: https://www.tourisme-tarnetgaronne.fr/restaurant/le-bistrot-gourmand/
-    accessedAt: 2026-12-24
----
-
-<!-- article-image-credit -->
-*Photo: [JeniC82](https://commons.wikimedia.org/wiki/File:Tbord_7.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Moissac se prête bien à un week-end gourmand en famille: le marché revient chaque samedi et dimanche matin, plusieurs spécialités sont directement liées au territoire et le centre permet d'enchaîner achats, pause gourmande et visite du cloître de l'abbatiale Saint-Pierre sans remplir la journée. L'idée la plus simple consiste à construire le séjour autour du marché, d'une ou deux bonnes adresses et d'un hébergement avec cuisine pour pouvoir aussi manger les produits achetés sur place.
-
-## Commencer par le marché du samedi ou du dimanche
-
-Le [marché de Moissac](https://www.moissac.fr/marche/) se tient place des Récollets le samedi et le dimanche matin, de 7 h à 13 h. L'accès au marché est gratuit.
-
-Avec des enfants, arriver en début de matinée évite de transformer la sortie en longue déambulation. On peut y acheter de quoi composer un pique-nique, prévoir un repas pour le soir ou choisir quelques fruits de saison.
-
-Moissac et le Tarn-et-Garonne sont particulièrement associés aux productions fruitières. Le contenu des étals varie cependant selon la période: il vaut mieux construire le repas autour de ce qui est réellement disponible le week-end de votre visite plutôt que partir avec une liste trop rigide.
-
-## Goûter le Chasselas de Moissac AOP au bon moment
-
-Le [Chasselas de Moissac AOP](https://www.inao.gouv.fr/produit/chasselas-de-moissac-24381) est un raisin de table blanc produit dans le Tarn-et-Garonne et le Lot. L'INAO décrit des grains dorés, croquants et très sucrés, récoltés à maturité puis triés manuellement. Son aire de production couvre 76 communes et l'appellation d'origine remonte à 1971.
-
-Pour organiser un week-end spécifiquement autour du raisin frais, visez plutôt la période allant de septembre à décembre. L'Office de tourisme de Moissac indique que le Chasselas frais se déguste sur cette période, tandis que Tarn-et-Garonne Tourisme situe les premières grappes autour de la mi-septembre. Une petite partie de la récolte est conservée jusqu'aux fêtes de fin d'année.
-
-Si vous venez avant la pleine saison, ne faites donc pas du Chasselas frais la condition du séjour. Vous pouvez vous rabattre sur d'autres fruits du marché ou sur des spécialités qui utilisent le Chasselas toute l'année.
-
-## Deux bonnes adresses faciles à intégrer avec des enfants
-
-Le [Bistrot Gourmand](https://www.tourisme-tarnetgaronne.fr/restaurant/le-bistrot-gourmand/) se trouve au 8 place Roger Delthil, face au parvis de l'abbatiale Saint-Pierre. La fiche touristique mentionne une cuisine du Sud-Ouest à base de produits de saison, avec notamment foie gras de canard, Chasselas de Moissac et desserts aux fruits, ainsi qu'un menu enfant. Elle indique une ouverture le samedi et le dimanche, midi et soir. Pour réserver ou vérifier le service du jour, vous pouvez appeler le [05 63 04 98 23](tel:+33563049823).
-
-Pour une pause plus courte, [Cédric Moretto, Le Grain Doré](https://fr-fr.facebook.com/patisseriecedricmoretto/) est installé au 6 rue du Marché. La spécialité maison associe chocolat noir, Chasselas et une pointe d'Armagnac: pensez à le signaler aux enfants avant de la leur proposer. Les horaires du week-end n'étant pas confirmés sur une fiche officielle à jour, vérifiez-les avant de vous déplacer au [05 63 04 03 05](tel:+33563040305).
-
-Pour limiter le budget, l'alternative la plus simple reste d'acheter au marché puis de pique-niquer. Tarn-et-Garonne Tourisme recommande notamment les bords du Tarn, entre le port et le kiosque de l'Uvarium, comme lieu de pause lors d'une journée à Moissac.
-
-## Placer le cloître dans le week-end, selon la saison
-
-Le cloître de l'[abbaye de Moissac](https://www.abbayemoissac.com/fr/accueil), au 6 place Durand de Bredon, est la visite à ne pas manquer entre deux repas, à quelques minutes du marché et face au Bistrot Gourmand. L'église abbatiale se visite librement, hors offices; c'est l'entrée du cloître qui est payante.
-
-En 2026, la [fiche officielle des visites guidées](https://www.montauban-tourisme.com/en/stay/agenda/guided-tours-of-the-cloister-of-moissac-moissac-en-5023236/) annonce 7 € en plein tarif, 5 € en tarif réduit, notamment pour les 12 à 17 ans, et la gratuité pour les moins de 12 ans. La visite guidée part chaque jour à 14 h 30, dure environ 1 h 15 et coûte 2 € de supplément par personne, gratuit pour les moins de 12 ans. Vérifiez ces tarifs avant votre venue, car ils sont annoncés pour 2026.
-
-Les horaires changent avec la saison, toujours selon cette fiche 2026: de juin à septembre, 9 h à 19 h; en avril, mai et octobre, 9 h à 12 h et 14 h à 18 h; de novembre à mars, 13 h 30 à 17 h en semaine, et 10 h à 12 h puis 13 h 30 à 17 h le week-end et pendant les vacances scolaires de la zone C. Le cloître est fermé les 1er janvier et 25 décembre.
-
-Concrètement, en hiver, visez le samedi après-midi ou la fin de matinée du week-end plutôt que le dimanche avant de repartir. En été, la fermeture à 19 h laisse au contraire une vraie marge après le marché et le déjeuner.
-
-## Choisir un hébergement qui simplifie vraiment les repas
-
-Pour ce type de séjour, une cuisine et un réfrigérateur ont plus de valeur qu'une longue liste d'équipements. Ils permettent de garder les achats du marché au frais, de préparer le petit-déjeuner à son rythme et de cuisiner un repas simple sans ressortir au restaurant avec les enfants.
-
-Une option précise est [Le T2 moderne des Palmiers au coeur de Moissac](https://www.booking.com/hotel/fr/le-t2-moderne-des-palmiers-au-coeur-de-moissac.fr.html). L'appartement peut accueillir jusqu'à 4 personnes et dispose d'une cuisine équipée, d'un réfrigérateur, d'une chambre et d'un canapé-lit. Il est situé au 35 place des Palmiers, à environ 100 m de l'abbatiale, des commerces et du marché, avec parking gratuit à proximité. L'arrivée est annoncée à partir de 15 h et le départ avant 11 h, sans ascenseur ni climatisation annoncés: tenez-en compte si vous arrivez le samedi matin ou si vous voyagez avec un bébé. Cette localisation permet de laisser la voiture et de faire l'essentiel du week-end à pied.
-
-Avant de payer, comparez le coût total pour vos dates et vérifiez au minimum:
-
-- la capacité réelle et la configuration des couchages;
-- le réfrigérateur et les équipements de cuisine dont vous avez besoin;
-- les conditions d'annulation et de prépaiement;
-- les horaires d'arrivée et de départ;
-- le stationnement si vous venez en voiture.
-
-## Un programme simple sur deux jours
-
-Le samedi matin, commencez par le marché de la place des Récollets. Si vous arrivez le jour même, gardez les achats fragiles pour le dimanche matin, puisque l'hébergement cité n'est accessible qu'à partir de 15 h.
-
-À midi, choisissez entre un pique-nique sur les bords du Tarn et un déjeuner au Bistrot Gourmand. Placez ensuite le cloître dans l'après-midi: visite guidée de 14 h 30 si vos enfants tiennent 1 h 15, ou visite libre à votre rythme dans les horaires de saison. Une halte au Grain Doré peut remplacer un long goûter au restaurant, après vérification de ses horaires.
-
-Le dimanche matin, le marché revient de 7 h à 13 h. C'est le moment de compléter les achats ou de repartir avec quelques produits du Tarn-et-Garonne, en gardant en tête le départ de l'hébergement avant 11 h. Terminez par un déjeuner simple avant le trajet retour.
-
-## Quel budget prévoir hors hébergement?
-
-Le marché et la promenade sont gratuits, l'abbatiale aussi hors offices. Pour le cloître, comptez par exemple, aux tarifs 2026, 19 € pour deux adultes et un adolescent de 12 à 17 ans en visite libre, et 25 € avec la visite guidée; les moins de 12 ans ne paient ni l'entrée ni le supplément guidé.
-
-Le reste du budget dépend surtout de ce que vous achetez et du choix entre pique-nique et restaurant. Pour garder les dépenses sous contrôle, fixez avant le départ un budget séparé pour les produits du marché et un autre pour un seul repas au restaurant. Cette organisation évite de cumuler achats gourmands, déjeuner, goûter et dîner payant le même jour.
-
-Si votre objectif principal est le Chasselas frais, décalez plutôt le séjour à partir de septembre. Si votre priorité est simplement un week-end gourmand à Moissac, le marché, le cloître, les pâtisseries et les autres produits locaux permettent de profiter de la ville toute l'année.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/cuisine/(2026)/(08)/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/index.md
-
----
-title: "Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses"
-subtitle: Un séjour simple autour du marché du week-end, des produits du Tarn-et-Garonne et d'un hébergement adapté aux familles
-summary: Un week-end gourmand à Moissac avec marché, Chasselas AOP, spécialités locales et hébergement avec cuisine pour une escapade en famille.
-slug: week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses
-status: published
-publishedAt: 2026-08-21T15:09:08+02:00
-updatedAt: 2026-09-14T12:20:09+02:00
-category: cuisine
-readingTime: 5
-location:
-  city: Moissac
-  department: Tarn-et-Garonne
-  region: Occitanie
-topic:
-  key: cuisine|moissac|week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses|2026
-  keywords:
-    - week-end gourmand Moissac famille
-    - Chasselas de Moissac marché
-image:
-  src: "/images/articles/2026/08/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses.webp"
-  alt: "Des rangs de Chasselas cultivés à Cazes-Mondenard dans le Tarn-et-Garonne"
-affiliate:
-  enabled: true
-  type: travel
-  destination: Moissac
----
-<!-- article-image-credit -->
-*Photo: [JeniC82](https://commons.wikimedia.org/wiki/File:Tbord_7.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Moissac se prête bien à un week-end gourmand en famille: le marché revient chaque samedi et dimanche matin, plusieurs spécialités sont directement liées au territoire et le centre permet d'enchaîner achats, pause gourmande et promenade sans remplir la journée. L'idée la plus simple consiste à construire le séjour autour du marché, d'une ou deux bonnes adresses et d'un hébergement avec cuisine pour pouvoir aussi manger les produits achetés sur place.
-
-## Commencer par le marché du samedi ou du dimanche
-
-Le [marché de Moissac](https://www.moissac.fr/marche/) se tient place des Récollets le samedi et le dimanche matin, de 7h à 13h, toute l'année. L'accès au marché est gratuit.
-
-Avec des enfants, arriver en début de matinée évite de transformer la sortie en longue déambulation. On peut y acheter de quoi composer un pique-nique, prévoir un repas pour le soir ou choisir quelques fruits de saison.
-
-Moissac et le Tarn-et-Garonne sont particulièrement associés aux productions fruitières. Le contenu des étals varie cependant selon la période: il vaut mieux construire le repas autour de ce qui est réellement disponible le week-end de votre visite plutôt que partir avec une liste trop rigide.
-
-## Goûter le Chasselas de Moissac AOP au bon moment
-
-Le [Chasselas de Moissac AOP](https://www.inao.gouv.fr/produit/chasselas-de-moissac-24381) est un raisin de table blanc produit dans le Tarn-et-Garonne et le Lot. L'INAO décrit des grains dorés, croquants et très sucrés, récoltés à maturité puis triés manuellement. Son aire de production couvre 76 communes et l'appellation d'origine remonte à 1971.
-
-Pour organiser un week-end spécifiquement autour du raisin frais, visez plutôt la période allant de septembre à décembre. L'Office de tourisme de Moissac indique que le Chasselas frais se déguste sur cette période, tandis que Tarn-et-Garonne Tourisme situe les premières grappes autour de la mi-septembre. Une petite partie de la récolte est conservée jusqu'aux fêtes de fin d'année.
-
-Si vous venez avant la pleine saison, ne faites donc pas du Chasselas frais la condition du séjour. Vous pouvez vous rabattre sur d'autres fruits du marché ou sur des spécialités qui utilisent le Chasselas toute l'année.
-
-## Deux bonnes adresses faciles à intégrer avec des enfants
-
-Le [Bistrot Gourmand](https://www.tourisme-tarnetgaronne.fr/restaurant/le-bistrot-gourmand/) se trouve au 8 place Roger Delthil, face au parvis de l'abbatiale Saint-Pierre. La fiche touristique 2026 mentionne une cuisine du Sud-Ouest à base de produits de saison, avec notamment foie gras de canard, Chasselas de Moissac et desserts aux fruits, ainsi qu'un menu enfant. Pour réserver ou vérifier le service du jour, vous pouvez appeler le [05 63 04 98 23](tel:+33563049823).
-
-Pour une pause plus courte, [Cédric Moretto, Le Grain Doré](https://www.tourisme-moissac-terresdesconfluences.fr/fr/fiche/commerce-et-service/cedric-moretto-le-grain-dore-moissac_TFO5820343/) est installé au 6 rue du Marché. La spécialité maison associe chocolat noir, Chasselas et une pointe d'Armagnac. La boutique est annoncée ouverte du mardi au samedi de 8h à 12h30 et de 15h à 19h, puis le dimanche de 8h à 13h. Le contact est le [05 63 04 03 05](tel:+33563040305).
-
-Pour limiter le budget, l'alternative la plus simple reste d'acheter au marché puis de pique-niquer. Tarn-et-Garonne Tourisme recommande notamment les bords du Tarn, entre le port et le kiosque de l'Uvarium, comme lieu de pause lors d'une journée à Moissac.
-
-## Choisir un hébergement qui simplifie vraiment les repas
-
-Pour ce type de séjour, une cuisine et un réfrigérateur ont plus de valeur qu'une longue liste d'équipements. Ils permettent de garder les achats du marché au frais, de préparer le petit-déjeuner à son rythme et de cuisiner un repas simple sans ressortir au restaurant avec les enfants.
-
-Une option précise est [Le T2 moderne des Palmiers au coeur de Moissac](https://www.booking.com/hotel/fr/le-t2-moderne-des-palmiers-au-coeur-de-moissac.fr.html). L'appartement peut accueillir jusqu'à 4 personnes et dispose d'une cuisine équipée, d'un réfrigérateur, d'une chambre et d'un canapé-lit. L'Office de tourisme le situe au 35 place des Palmiers, à environ 100 m de l'abbatiale, des commerces et du marché, avec parking gratuit à proximité. Cette localisation permet de laisser la voiture et de faire l'essentiel du week-end à pied.
-
-Avant de payer, comparez le coût total pour vos dates et vérifiez au minimum:
-
-- la capacité réelle et la configuration des couchages;
-- le réfrigérateur et les équipements de cuisine dont vous avez besoin;
-- les conditions d'annulation et de prépaiement;
-- les horaires d'arrivée et de départ;
-- le stationnement si vous venez en voiture.
-
-## Un programme simple sur deux jours
-
-Le samedi matin, commencez par le marché de la place des Récollets. Achetez quelques produits pour le déjeuner ou le soir, puis gardez la fin de matinée pour une promenade dans le centre. Si vous avez réservé un appartement avec cuisine, déposez les produits frais avant de poursuivre.
-
-À midi, choisissez entre un pique-nique sur les bords du Tarn et un déjeuner au Bistrot Gourmand. L'après-midi peut rester volontairement léger: promenade près du Tarn, pause dans le centre ou retour à l'hébergement si les enfants ont besoin de souffler. Une halte au Grain Doré peut remplacer un long goûter au restaurant.
-
-Le dimanche matin, le marché revient de 7h à 13h. C'est pratique pour compléter les achats ou repartir avec quelques produits du Tarn-et-Garonne. Terminez par un déjeuner simple avant le trajet retour.
-
-## Quel budget prévoir hors hébergement?
-
-Le marché et la promenade sont gratuits. Le budget dépend donc surtout de ce que vous achetez et du choix entre pique-nique et restaurant. Pour garder les dépenses sous contrôle, fixez avant le départ un budget séparé pour les produits du marché et un autre pour un seul repas au restaurant. Cette organisation évite de cumuler achats gourmands, déjeuner, goûter et dîner payant le même jour.
-
-Si votre objectif principal est le Chasselas frais, décalez plutôt le séjour à partir de septembre. Si votre priorité est simplement un week-end gourmand à Moissac, le marché, les pâtisseries et les autres produits locaux permettent de profiter de la ville toute l'année.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/cuisine/week-end-gourmand-a-felletin-en-famille-marche-specialites-creusoises-et-bonnes-adresses/ | Week-end gourmand à Felletin en famille: marché, spécialités creusoises et bonnes adresses | cuisine | Felletin, Creuse, Nouvelle-Aquitaine
-- /articles/cuisine/week-end-gourmand-a-nyons-en-famille-marche-olives-et-bonnes-adresses/ | Week-end gourmand à Nyons en famille: marché, olives et bonnes adresses | cuisine | Nyons, Drôme, Auvergne-Rhône-Alpes
-- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
-- /articles/evenements/noel-a-limoges-2026-en-famille-marche-animations-et-idees-pour-un-week-end/ | Noël à Limoges 2026 en famille: marché, animations et idées pour un week-end | evenements | Limoges, Haute-Vienne, Nouvelle-Aquitaine
-- /articles/cuisine/week-end-gourmand-a-poligny-en-famille-decouvrir-le-comte-sans-courir/ | Week-end gourmand à Poligny en famille: découvrir le Comté sans courir | cuisine | Poligny, Jura, Bourgogne-Franche-Comté
-- /articles/voyages/week-end-a-saint-antonin-noble-val-en-famille-village-gorges-et-canoe/ | Week-end à Saint-Antonin-Noble-Val en famille: village, gorges et canoë | voyages | Saint-Antonin-Noble-Val, Tarn-et-Garonne, Occitanie
-- /articles/cuisine/3-week-ends-gourmands-en-famille-a-decouvrir-en-france/ | 3 week-ends gourmands en famille à découvrir en France | cuisine
-- /articles/cuisine/week-end-gourmand-a-charleville-mezieres-5-specialites-ardennaises-a-decouvrir-en-famille/ | Week-end gourmand à Charleville-Mézières: 5 spécialités ardennaises à découvrir en famille | cuisine | Charleville-Mézières, Ardennes, Grand Est
-- /articles/cuisine/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/ | Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses | cuisine | Moissac, Tarn-et-Garonne, Occitanie
-- /articles/evenements/les-myceliades-a-montauban-en-famille-science-fiction-cinema-et-jeux-video-du-30-janvier-au-14-fevrier-2027/ | Les Mycéliades à Montauban en famille: science-fiction, cinéma et jeux vidéo du 30 janvier au 14 février 2027 | evenements | Montauban, Tarn-et-Garonne, Occitanie
-- /articles/sorties/musee-des-jouets-de-montauban-en-famille-que-voir-que-faire-et-a-quel-prix/ | Musée des Jouets de Montauban en famille: que voir, que faire et à quel prix ? | sorties | Montauban, Tarn-et-Garonne, Occitanie
-- /articles/bons-plans/musee-fermat-en-famille-jeux-tarifs-et-visite-avec-des-enfants/ | Musée Fermat en famille: jeux, tarifs et visite avec des enfants | bons-plans | Beaumont-de-Lomagne, Tarn-et-Garonne, Occitanie
-- /articles/parentalite/aide-a-domicile-caf-en-tarn-et-garonne-quand-un-parent-peut-demander-du-renfort/ | Aide à domicile Caf en Tarn-et-Garonne: quand un parent peut demander du renfort? | parentalite | Montauban, Tarn-et-Garonne, Occitanie
-- /articles/cuisine/cours-de-cuisine-parent-enfant-a-la-rochelle-classe-des-gourmets-ou-atelier-gourmand/ | Cours de cuisine parent-enfant à La Rochelle: Classe des Gourmets ou Atelier Gourmand ? | cuisine | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
-- /articles/cuisine/ravioles-du-dauphine-en-isere-bien-les-choisir-et-reussir-leur-cuisson/ | Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson | cuisine | Isère, Auvergne-Rhône-Alpes
-- /articles/cuisine/cuisiner-local-dans-l-aisne-des-producteurs-aux-repas-de-famille/ | Cuisiner local dans l'Aisne: des producteurs aux repas de famille | cuisine | Aisne, Hauts-de-France
-- /articles/cuisine/croustade-gasconne-aux-pommes-une-recette-familiale-sans-alcool/ | Croustade gasconne aux pommes: une recette familiale sans alcool | cuisine | Gers, Occitanie
-- /articles/cuisine/poires-tapees-de-rivarennes-deux-recettes-familiales-sans-alcool/ | Poires tapées de Rivarennes: deux recettes familiales sans alcool | cuisine | Rivarennes, Indre-et-Loire, Centre-Val de Loire
-- /articles/cuisine/garbure-bearnaise-en-famille-recette-et-astuces-pour-reussir-cette-soupe-repas/ | Garbure béarnaise en famille: recette et astuces pour réussir cette soupe-repas | cuisine | Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/cuisine/tourtons-du-champsaur-maison-la-recette-des-petits-chaussons-croustillants/ | Tourtons du Champsaur maison: la recette des petits chaussons croustillants | cuisine | Hautes-Alpes, Provence-Alpes-Côte d’Azur
-- /articles/cuisine/musee-du-chocolat-a-fecamp-decouvrir-la-fabrication-du-chocolat-en-famille/ | Musée du chocolat à Fécamp: découvrir la fabrication du chocolat en famille | cuisine | Fécamp, Seine-Maritime, Normandie
-
-### Historique Radar lié
-
-- Aucun historique lié.
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T01:22:45.054Z",
+  "dataThrough": "2026-12-21",
+  "from": "2026-11-24",
+  "refresh": [
+    {
+      "url": "/articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/",
+      "title": "À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents",
+      "category": "sorties",
+      "publishedAt": "2026-12-10T11:09:00+01:00",
+      "location": {
+        "city": "San-Nicolao",
+        "department": "Haute-Corse",
+        "region": "Corse"
+      },
+      "ageDays": 13,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 32,
+      "recentImpressions": 4,
+      "score": 84,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.077,
+      "focusQueries": [
+        "accrobranche moriani",
+        "accrobranche haute-corse",
+        "parc aventure moriani",
+        "accrobranche haute corse",
+        "accrobranche bastia"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/",
+      "title": "Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses",
+      "category": "cuisine",
+      "publishedAt": "2026-08-21T15:09:08+02:00",
+      "location": {
+        "city": "Moissac",
+        "department": "Tarn-et-Garonne",
+        "region": "Occitanie"
+      },
+      "ageDays": 124,
+      "rapidDrop": true,
+      "peakStart": "2026-12-16",
+      "peakEnd": "2026-12-18",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "moissac",
+        "chocolatier moissac",
+        "moissac aujourd'hui",
+        "moissac centre ville",
+        "moissac magasin"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/lieux-d-accueil-enfants-parents-en-eure-et-loir-ou-aller-avec-son-tout-petit/",
+      "title": "Lieux d'accueil enfants-parents en Eure-et-Loir: où aller avec son tout-petit?",
+      "category": "parentalite",
+      "publishedAt": "2026-12-05T09:03:44+01:00",
+      "location": {
+        "city": "",
+        "department": "Eure-et-Loir",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 18,
+      "rapidDrop": true,
+      "peakStart": "2026-12-08",
+      "peakEnd": "2026-12-10",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 32,
+      "recentImpressions": 11,
+      "score": 63,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.667,
+      "focusQueries": [
+        "laep dreux",
+        "laep chartres",
+        "maison des enfants",
+        "lieu parent enfant"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/maison-pour-les-parents-a-mulhouse-des-ateliers-pour-mieux-vivre-le-quotidien-familial/",
+      "title": "Maison pour les parents à Mulhouse: des ateliers pour mieux vivre le quotidien familial",
+      "category": "parentalite",
+      "publishedAt": "2026-12-01T03:06:21+01:00",
+      "location": {
+        "city": "Mulhouse",
+        "department": "Haut-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 22,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 32,
+      "recentImpressions": 11,
+      "score": 63,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 11 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.2,
+      "focusQueries": [
+        "maison pour les parents mulhouse",
+        "maison des parents mulhouse",
+        "maison de la parentalité",
+        "oui les deux svp",
+        "расскажи про первый вариант"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/prendre-le-car-lio-dans-le-tarn-avec-des-enfants-tarifs-billets-et-reflexes-utiles/",
+      "title": "Prendre le car liO dans le Tarn avec des enfants: tarifs, billets et réflexes utiles",
+      "category": "vie-pratique",
+      "publishedAt": "2026-09-02T22:01:45+02:00",
+      "location": {
+        "city": "Albi",
+        "department": "Tarn",
+        "region": "Occitanie"
+      },
+      "ageDays": 112,
+      "rapidDrop": true,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 31,
+      "recentImpressions": 10,
+      "score": 63,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 31 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.182,
+      "focusQueries": [
+        "boutique lio albi",
+        "lio 703",
+        "tarn bus 703 horaires 2026",
+        "703 albi castres",
+        "bus lio 703 horaires"
+      ]
+    },
+    {
+      "url": "/articles/voyages/visiter-le-theatre-antique-d-orange-en-famille/",
+      "title": "Visiter le Théâtre antique d’Orange en famille",
+      "category": "voyages",
+      "publishedAt": "2026-11-27T20:15:01+01:00",
+      "location": {
+        "city": "Orange",
+        "department": "Vaucluse",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 26,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 20,
+      "recentImpressions": 4,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Théâtre antique d’Orange en famille",
+        "visite romaine avec enfants",
+        "Orange en hiver"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "location": {
+        "city": "Sarlat-la-Canéda",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 44,
+      "rapidDrop": false,
+      "peakStart": "2026-12-08",
+      "peakEnd": "2026-12-14",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 315,
+      "recentImpressions": 112,
+      "score": 203,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Fête de la Truffe Sarlat 2027",
+        "Sarlat en famille janvier",
+        "truffe noire du Périgord"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/",
+      "title": "Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons",
+      "category": "cuisine",
+      "publishedAt": "2026-11-05T18:00:52+01:00",
+      "location": {
+        "city": "",
+        "department": "Vendée",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 48,
+      "rapidDrop": false,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-11",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 348,
+      "recentImpressions": 173,
+      "score": 175,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "mogettes de Vendée en famille",
+        "cuisson mogettes sèches",
+        "recettes mogettes"
+      ]
+    },
+    {
+      "url": "/articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/",
+      "title": "Médiévales de Provins 2027 en famille: dates, billets et conseils",
+      "category": "evenements",
+      "publishedAt": "2026-11-28T22:58:03+01:00",
+      "location": {
+        "city": "Provins",
+        "department": "Seine-et-Marne",
+        "region": "Île-de-France"
+      },
+      "ageDays": 25,
+      "rapidDrop": false,
+      "peakStart": "2026-12-08",
+      "peakEnd": "2026-12-14",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 621,
+      "recentImpressions": 468,
+      "score": 153,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Médiévales de Provins 2027 en famille",
+        "fête médiévale Provins 2027",
+        "sortie enfants Seine-et-Marne mai 2027"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/educonnect-pour-les-parents-activer-son-compte-et-retrouver-les-demarches-scolaires/",
+      "title": "ÉduConnect parents: activer son compte et retrouver ses enfants",
+      "category": "parentalite",
+      "publishedAt": "2026-09-12T20:02:41+02:00",
+      "ageDays": 102,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 170,
+      "recentImpressions": 19,
+      "score": 151,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "EduConnect parents",
+        "Scolarité Services"
+      ]
+    },
+    {
+      "url": "/articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/",
+      "title": "Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille",
+      "category": "evenements",
+      "publishedAt": "2026-10-24T19:30:32.602Z",
+      "location": {
+        "city": "Thoiry",
+        "department": "Yvelines",
+        "region": "Île-de-France"
+      },
+      "ageDays": 60,
+      "rapidDrop": false,
+      "peakStart": "2026-12-08",
+      "peakEnd": "2026-12-14",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 331,
+      "recentImpressions": 217,
+      "score": 149,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Thoiry Lumières Sauvages 2026 2027",
+        "Thoiry Pachamama tarifs enfants",
+        "billet soirée ou journée Thoiry"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "publishedAt": "2026-12-02T18:01:03+01:00",
+      "location": {
+        "city": "Dunkerque",
+        "department": "Nord",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 21,
+      "rapidDrop": false,
+      "peakStart": "2026-12-08",
+      "peakEnd": "2026-12-14",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 862,
+      "recentImpressions": 741,
+      "score": 121,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "gaufres sèches de Dunkerque",
+        "recette gaufres dunkerquoises sans alcool",
+        "gaufres d'étrennes du Nord"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/aide-a-la-cantine-en-haute-garonne-2026-2027-montant-conditions-et-dates/",
+      "title": "Aide à la cantine en Haute-Garonne 2026-2027: montant, conditions et dates",
+      "category": "vie-pratique",
+      "publishedAt": "2026-09-28T09:22:04+02:00",
+      "location": {
+        "city": "Toulouse",
+        "department": "Haute-Garonne",
+        "region": "Occitanie"
+      },
+      "ageDays": 86,
+      "rapidDrop": false,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-05",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 291,
+      "recentImpressions": 170,
+      "score": 121,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "aide restauration scolaire Haute-Garonne",
+        "aide cantine collège Haute-Garonne",
+        "ARS Haute-Garonne 2026-2027"
+      ]
+    },
+    {
+      "url": "/articles/voyages/futuroscope-en-famille-en-2026-combien-de-jours-quel-hotel-et-quel-budget-prevoir/",
+      "title": "Futuroscope en famille: 1, 2 ou 3 jours, hôtel et budget 2026",
+      "category": "voyages",
+      "publishedAt": "2026-07-30T16:51:04+02:00",
+      "location": {
+        "city": "Chasseneuil-du-Poitou",
+        "department": "Vienne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 146,
+      "rapidDrop": false,
+      "peakStart": "2026-12-07",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 275,
+      "recentImpressions": 157,
+      "score": 118,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Futuroscope en famille 2026",
+        "séjour Futuroscope 2026",
+        "hôtel près du Futuroscope",
+        "budget séjour Futuroscope",
+        "Futuroscope combien de jours"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/carte-tattoo-isere-2026-2027-comment-obtenir-60-a-120-pour-les-activites-d-un-collegien/",
+      "title": "Carte Tattoo Isère 2026-2027: comment obtenir 60 à 120 € pour les activités d'un collégien",
+      "category": "bons-plans",
+      "publishedAt": "2026-09-12T18:04:35+02:00",
+      "location": {
+        "city": "Grenoble",
+        "department": "Isère",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 102,
+      "rapidDrop": false,
+      "peakStart": "2026-12-07",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-15",
+      "recentEnd": "2026-12-21",
+      "peakImpressions": 236,
+      "recentImpressions": 119,
+      "score": 117,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "carte Tattoo Isère 2026 2027",
+        "aide activités collégien Isère"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 822,
+      "recentClicks": 70,
+      "recentPosition": 4.869,
+      "retention": 1.695
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 342,
+      "recentClicks": 24,
+      "recentPosition": 2.795,
+      "retention": 0.919
+    },
+    {
+      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
+      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
+      "category": "evenements",
+      "recentImpressions": 1172,
+      "recentClicks": 10,
+      "recentPosition": 6.924,
+      "retention": 9.376
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 741,
+      "recentClicks": 10,
+      "recentPosition": 8.108,
+      "retention": 0.86
+    },
+    {
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
+      "category": "evenements",
+      "recentImpressions": 134,
+      "recentClicks": 9,
+      "recentPosition": 5.545,
+      "retention": 1.301
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 486,
+      "recentClicks": 7,
+      "recentPosition": 7.348,
+      "retention": 0.986
+    },
+    {
+      "url": "/articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/",
+      "title": "Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël",
+      "category": "evenements",
+      "recentImpressions": 343,
+      "recentClicks": 6,
+      "recentPosition": 6.478,
+      "retention": 1.089
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 909,
+      "recentClicks": 5,
+      "recentPosition": 8.05,
+      "retention": 0.74
+    },
+    {
+      "url": "/articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/",
+      "title": "Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement",
+      "category": "evenements",
+      "recentImpressions": 523,
+      "recentClicks": 5,
+      "recentPosition": 7.214,
+      "retention": 3.51
+    },
+    {
+      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
+      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
+      "category": "maison",
+      "recentImpressions": 302,
+      "recentClicks": 5,
+      "recentPosition": 9.954,
+      "retention": 1.148
+    }
+  ],
+  "excluded": {
+    "expired": 245,
+    "cooling": 76
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const lastRefresh = history
+      .filter((item) => item.url === page && item.mode === "refresh")
+      .map((item) => item.publishedAt)
+      .sort()
+      .at(-1);
+    const cooling = Boolean(
+      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+    );
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || (cooling && !reviewDue)
+        ? 0
+        : Math.max(
+            rapidScore,
+            weeklyDecline,
+            clickPotentialScore,
+            // Relecture échue : priorité réelle, pas un simple bonus.
+            reviewDue ? 150 : 0,
+          );
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
