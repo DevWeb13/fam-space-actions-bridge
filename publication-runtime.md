@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,78 +14,142 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Loire-Atlantique
 - Région: Pays de la Loire
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Vélo cargo et longtail en famille à Nantes Métropole : louer avant d'acheter, et ce qui change en janvier 2027. Titre de travail : « Vélo cargo ou longtail à Nantes en famille : louer avec Naolib, tarifs solidaires et aide à l'achat ». Angle principal : aider une famille qui hésite à remplacer des trajets voiture (école, courses) par un vélo familial à choisir entre location moyenne/longue durée Naolib, très courte durée annoncée à partir de janvier 2027 pour tester, et achat aidé sous conditions de ressources. Le sujet est le service vélo de Nantes Métropole (marque Naolib vélo, nouvel opérateur Cykleo à compter de janvier 2027, flotte actuelle conservée, nouveaux longtails dont un pour un ou deux enfants) et, en regard, l'aide métropolitaine à l'achat d'un cargo, biporteur ou triporteur.
-
-## Besoin du lecteur
-Comprendre quel format convient à son usage réel (cargo à caisse avant, longtail pour enfants, vélo adapté), combien coûte la location selon la durée et le quotient familial, ce que la caution et l'entretien impliquent, où récupérer le vélo (espaces vélo de Nantes et Rezé, livraison payante possible selon la page métropolitaine), et à quel moment l'achat devient plus intéressant que la location, avec l'aide de 50 à 1 500 euros sous conditions. Le lecteur doit aussi savoir ce qui change en janvier 2027 pour ne pas s'engager sur une offre en transition sans le savoir, et quelles questions poser avant de signer (stationnement, antivol, marquage, charge utile, âge des enfants transportés).
-
-## Valeur éditoriale
-Le sujet est d'actualité immédiate : Nantes Métropole annonce pour janvier 2027 un nouvel opérateur, six nouveaux modèles dont deux longtails familiaux, et une location en très courte durée pour tester. Fam Space peut relier trois informations que les pages officielles présentent séparément : la location Naolib (sept modèles, tarification solidaire de 30 à 90 % pour un quotient familial jusqu'à 900), les nouveautés de janvier 2027, et l'aide à l'achat (quotient familial jusqu'à 900, avance possible si quotient jusqu'à 500, une aide tous les 3 ans, vélo neuf ou d'occasion chez un professionnel). Distinctions utiles : tester en location avant un achat de plusieurs milliers d'euros, comparer le coût annuel de location au reste à charge après aide, et ne pas confondre l'aide particuliers avec l'aide professionnels (30 % plafonnée à 600 euros). Les tarifs pleins relevés dans la presse spécialisée fin 2026 (cargo électrique et longtail autour de 90 euros par mois en annuel) devront être revérifiés sur la grille Naolib en vigueur au moment de la rédaction, car l'opérateur change en janvier 2027. Aucun doublon avec les articles récents : la tarification solidaire Naolib déjà traitée concerne les transports en commun, pas le vélo familial.
-
-## Affiliation
-Aucune offre partenaire pertinente vérifiée pour ce sujet. La location de vélo partenaire (bikesbooking.com) a été vérifiée pour Nantes : la page retrouvée concerne la location de scooters et motos, pas de vélos cargo ou familiaux au quotidien ; elle ne doit pas être utilisée. Les autres familles partenaires (hébergement, billets, location de voiture, transferts, consigne) n'ont pas de lien naturel avec un service de mobilité du quotidien pour les habitants de la métropole, et ajouter un hébergement serait sans raison propre au sujet. L'article doit donc paraître sans lien d'affiliation, en le sachant : sa valeur est éditoriale et d'actualité locale.
-
-## Sources de départ
-- Nantes Métropole, nouveautés location et stationnement vélo Naolib à partir de janvier 2027 (Cykleo, nouveaux longtails, très courte durée, espaces vélo Nantes et Rezé) : https://metropole.nantes.fr/actualites/location-et-stationnement-velo-naolib-ce-qui-va-changer
-- Nantes Métropole, louer un vélo : Naolib et autres services (location moyenne et longue durée dans les 24 communes, sept modèles, tarification solidaire 30 à 90 %) : https://metropole.nantes.fr/mes-services-mon-quotidien/louer-un-velo-naolib-et-autres-services
-- Nantes Métropole, aides à l'achat de vélo (50 à 1 500 euros, quotient familial jusqu'à 900, avance si quotient jusqu'à 500, pièces justificatives) : https://metropole.nantes.fr/mes-services-mon-quotidien/aides-et-bons-plans/aides-a-l-achat-de-velo
-- Naolib vélo, site du service (location longue durée, tarification solidaire, stationnement) : https://velo.naolib.fr/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "vie-pratique"
+title: "Vélo cargo ou longtail à Nantes en famille: louer avec Naolib avant d'acheter"
+subtitle: "Nouveaux longtails en janvier 2027, tarifs solidaires et aide à l'achat sous conditions de ressources"
+summary: "À Nantes Métropole, louer un cargo ou un longtail Naolib permet de tester le vélo familial avant un achat aidé sous conditions de ressources."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "vélo cargo Nantes famille"
+  - "location longtail Naolib"
+  - "aide achat vélo Nantes Métropole"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Nantes"
+  department: "Loire-Atlantique"
+  region: "Pays de la Loire"
+reviewAt: "2027-01-31"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Nantes Métropole, location et stationnement vélo Naolib: ce qui va changer"
+    url: "https://metropole.nantes.fr/actualites/location-et-stationnement-velo-naolib-ce-qui-va-changer"
+  - title: "Nantes Métropole, louer un vélo: Naolib et autres services"
+    url: "https://metropole.nantes.fr/mes-services-mon-quotidien/louer-un-velo-naolib-et-autres-services"
+  - title: "Nantes Métropole, aides à l'achat de vélo"
+    url: "https://metropole.nantes.fr/mes-services-mon-quotidien/aides-et-bons-plans/aides-a-l-achat-de-velo"
+  - title: "Naolib vélo, site du service"
+    url: "https://velo.naolib.fr/"
+  - title: "Cargologue, location vélo cargo: tarifs relevés fin 2026"
+    url: "https://cargologue.fr/blog/guides/location-velo-cargo"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Remplacer des trajets d'école ou de courses par un vélo familial coûte vite plusieurs milliers d'euros à l'achat. À Nantes Métropole, la location moyenne et longue durée [Naolib vélo](https://velo.naolib.fr/) sert justement à tester l'usage réel avant de s'engager: le service couvre les 24 communes de l'agglomération, avec sept modèles allant du vélo classique au cargo, selon [Nantes Métropole](https://metropole.nantes.fr/mes-services-mon-quotidien/louer-un-velo-naolib-et-autres-services). Et le calendrier compte: en janvier 2027, l'offre change d'opérateur et s'élargit.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Cargo à caisse ou longtail: deux usages différents
+
+Le cargo à caisse avant, en version biporteur ou triporteur, convient aux enfants en bas âge installés devant le conducteur, avec les courses dans la même caisse. Il est large et demande un stationnement adapté.
+
+Le longtail est un vélo allongé: les enfants s'assoient sur la partie arrière rallongée. Il se faufile plus facilement et se gare presque comme un vélo classique, mais les enfants doivent tenir assis et l'équilibre à l'arrêt demande un temps d'adaptation.
+
+Pour un parent qui transporte un enfant plus grand, ou deux enfants d'âges différents, le longtail est souvent le format le plus simple au quotidien. Pour un bébé et des charges volumineuses, la caisse avant reste plus pratique.
+
+## Ce qui change en janvier 2027
+
+À compter de janvier 2027, Cykleo, filiale de Keolis, déploie la location moyenne et longue durée et le stationnement vélo sous la marque Naolib vélo, annonce [Nantes Métropole](https://metropole.nantes.fr/actualites/location-et-stationnement-velo-naolib-ce-qui-va-changer). La flotte actuelle de 3 690 vélos est conservée et six nouveaux modèles arrivent.
+
+Parmi eux, deux longtails: l'un pour transporter un ou deux enfants, l'autre, compact, pensé pour un adulte ou un adolescent. S'ajoutent des vélos adaptés aux seniors et aux personnes à mobilité réduite, ainsi que des cargos shorty et XL orientés transport de marchandises.
+
+Autre nouveauté utile aux familles hésitantes: la location en très courte durée, pensée pour tester le service avant de s'engager sur plusieurs mois. Les deux espaces vélo de Nantes et de Rezé sont maintenus, et une maison du vélo mobile doit passer dans chaque commune au moins une fois par trimestre.
+
+Concrètement, une famille qui hésite entre les deux formats a intérêt à attendre cette très courte durée pour essayer les deux sur ses trajets réels, école et courses comprises, plutôt que de choisir sur catalogue.
+
+## Combien coûte la location
+
+La location se prend au mois ou à l'année. Après souscription, le vélo se récupère à l'espace Vélo Naolib, ou peut être livré au domicile ou sur le lieu de travail, livraison payante.
+
+Les tarifs pleins relevés fin 2026 pour le triporteur et le longtail électriques tournent autour de 150 euros par mois sur un mois, 125 euros sur trois mois, 110 euros sur neuf mois et 90 euros par mois sur douze mois, avec une caution de 2 200 euros, selon un [relevé de grilles publié fin 2026](https://cargologue.fr/blog/guides/location-velo-cargo). Ces montants sont des repères: l'opérateur change en janvier 2027, vérifiez la grille en vigueur au moment de souscrire, ainsi que ce que couvrent l'entretien et les accessoires enfants.
+
+La tarification solidaire change fortement la donne pour les ménages modestes. Elle s'applique à la location longue durée avec des réductions de 30 à 90 % pour un quotient familial inférieur ou égal à 900. À titre d'exemple donné par la Métropole, un vélo à assistance électrique revient à 2,50 euros par mois pour un quotient familial de 350 ou moins. Pour un cargo ou un longtail, demandez le tarif exact correspondant à votre quotient avant de comparer avec un achat.
+
+## L'aide à l'achat, si la location confirme l'usage
+
+Si le test est concluant, [Nantes Métropole](https://metropole.nantes.fr/mes-services-mon-quotidien/aides-et-bons-plans/aides-a-l-achat-de-velo) aide les particuliers à acheter, sous conditions de ressources: de 50 à 1 500 euros selon le quotient familial, qui doit être inférieur ou égal à 900, et selon le type de vélo.
+
+L'aide couvre les vélos neufs ou d'occasion achetés auprès de professionnels du cycle, dont les vélos à assistance électrique, cargos, biporteurs et triporteurs. L'antivol et le marquage comptent dans le calcul s'ils sont achetés en même temps que le vélo. Une seule aide individuelle est possible tous les trois ans, ce qui plaide pour bien choisir le format avant d'acheter.
+
+Si votre quotient familial est inférieur ou égal à 500, une avance peut être versée au vélociste partenaire, ce qui évite d'avancer la totalité du prix. La demande se fait en ligne avec pièce d'identité, justificatif de domicile de moins de trois mois, attestation de quotient familial et facture acquittée nominative de moins d'un an; tous les documents doivent être au même nom et à la même adresse.
+
+Ne confondez pas avec l'aide aux professionnels, qui couvre 30 % du prix dans la limite de 600 euros par vélo pour les livreurs, artisans ou soignants à domicile: elle ne concerne pas un usage familial.
+
+## Louer ou acheter: le bon ordre
+
+La location longue durée a une limite: elle sert à découvrir, pas à équiper durablement une famille. Son intérêt est de valider trois choses qu'un essai de dix minutes en magasin ne montre pas: la place de stationnement à la maison et à l'école, le comportement du vélo chargé sur vos pentes habituelles, et l'âge auquel vos enfants tiennent bien sur un longtail.
+
+Si ces trois points passent, l'achat aidé devient plus intéressant que des années de location au tarif plein. Si votre quotient familial ouvre droit à la tarification solidaire, la location peut au contraire rester très bon marché, et l'achat peut attendre.
+
+Avant de signer, dans les deux cas, posez les mêmes questions: charge utile totale, âge et poids maximum des enfants transportés, sièges et protections inclus ou en option, antivol fourni, et conditions de restitution ou de reprise. Ce sont ces réponses, plus que le prix affiché, qui décident si le vélo servira tous les jours.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,4 +178,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
