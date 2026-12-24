@@ -84,7 +84,7 @@ Si votre réduction n'est pas proposée en ligne, la FAQ de la Sainte-Chapelle i
 
 <!-- article-image-body:02 -->
 
-![Voûtes et colonnes de la salle des Gens d'Armes de la Conciergerie à Paris](/images/articles/2026/11/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir-body-02.webp)
+![Voûtes et colonnes de la salle des Gens d’Armes de la Conciergerie à Paris](/images/articles/2026/11/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir-body-02.webp)
 
 *Photo: [Jean-Pierre Dalbéra from Paris, France](https://commons.wikimedia.org/wiki/File:La_salle_des_gens_d%27armes_de_la_Conciergerie,_Paris_2018.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
 
@@ -127,4 +127,3 @@ La Conciergerie n'est pas équipée d'un accès PMR. À la Sainte-Chapelle, les 
 Descendez à Cité (métro 4) ou à Saint-Michel (RER B ou C). Pour choisir les titres de transport de chaque membre de la famille, consultez notre [guide du métro parisien avec des enfants](/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/).
 
 Pour un week-end, les [chambres familiales du Royal Saint Michel](https://www.booking.com/hotel/fr/royal-saint-michel.fr.html), à quelques minutes à pied, proposent des configurations pour quatre ou cinq personnes. Vérifiez les disponibilités, les tarifs et les conditions d'annulation pour vos dates.
-
