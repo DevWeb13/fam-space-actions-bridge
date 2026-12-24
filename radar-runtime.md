@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Lumières de Laval 2026 en famille: balade gratuite, marchés, roue et croisière"
-subtitle: Parcours lumineux, horaires, dates et budget pour choisir sa sortie
-summary: Du 21 novembre 2026 au 3 janvier 2027, découvrez gratuitement les lanternes, le Vieux-Laval illuminé et le Bal du Château-Neuf. Marchés, grande roue et croisières complètent la sortie selon votre budget.
+title: "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier"
+subtitle: Illuminations, Bal du Château-Neuf, grande roue et dernières croisières après la fin des marchés
+summary: Les marchés de Noël de Laval sont terminés, mais les illuminations restent gratuites jusqu'au 3 janvier 2027, la grande roue tourne jusqu'au 10 janvier et trois croisières promenade sont encore proposées les 26, 27 et 30 décembre.
 category: evenements
 location:
   city: Laval
@@ -83,36 +86,38 @@ image:
   src: /images/articles/2026/10/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere.webp
   alt: Illuminations des Lumières de Laval 2025 sur le pont Aristide-Briand à la nuit tombée
 sources:
-  - title: Laval Agglomération - Installations lumineuses 2026
-    url: https://www.agglo-laval.fr/lagglo-mon-territoire/laval-agglo/les-34-communes/lactu-de-nos-communes/installations-lumineuses-14262
-  - title: Laval Agglomération - Le Grand Bal de Noël
-    url: https://www.agglo-laval.fr/autres/actualites/le-grand-bal-de-noel-invite-la-ville-a-entrer-dans-la-danse-14261
-  - title: Laval Agglomération - Marchés de Noël
-    url: https://www.agglo-laval.fr/lagglo-mon-territoire/laval-agglo/les-34-communes/lactu-de-nos-communes/les-marches-de-noel-14263
-  - title: Laval Tourisme - Lumières de Laval 2026
-    url: https://www.laval-tourisme.com/sortez-vibrez/le-plein-d-evenements/les-lumieres-de-laval/
-  - title: Laval Tourisme - Croisière des Lumières 2026
-    url: https://www.laval-tourisme.com/offres/croisiere-des-lumieres-2026-laval-fr-6854586/
-  - title: Laval Agglomération - Réseau TUL
-    url: https://www.agglo-laval.fr/utile-au-quotidien/transports-et-mobilites/tul
-  - title: Ville de Laval - Programme des Lumières 2026
-    url: https://www.laval.fr/fileadmin/Galeries_photos_et_videos/Actualit%C3%A9_Agenda/2026/EVENEMENTS/LUMIERES_DE_LAVAL_2026/Lumieres_de_Laval_2026_-_tout_un_programme.pdf
   - title: Ville de Laval - Lumières de Laval 2026
     url: https://www.laval.fr/lumieres-de-laval
-  - title: Ville de Laval - Croisières et dîners sur la Mayenne
-    url: https://www.laval.fr/autre/actualites/croisieres-et-diners-sur-la-mayenne-14267
-  - title: Bouger en Mayenne - Les Lumières de Laval 2026
-    url: https://www.bouger-en-mayenne.com/fiche/les-lumi-res-de-laval-2026-96276.html
-  - title: Laval Tourisme - Conditions de réservation de la croisière
+    accessedAt: 2026-12-24
+  - title: Laval Agglomération - Installations lumineuses 2026
+    url: https://www.agglo-laval.fr/lagglo-mon-territoire/laval-agglo/les-34-communes/lactu-de-nos-communes/installations-lumineuses-14262
+    accessedAt: 2026-12-24
+  - title: Laval Tourisme - Le Bal du Château-Neuf
+    url: https://www.laval-tourisme.com/offres/le-bal-du-chateau-neuf-laval-fr-6890771/
+    accessedAt: 2026-12-24
+  - title: Laval Tourisme - Croisière des Lumières 2026
+    url: https://www.laval-tourisme.com/offres/croisiere-des-lumieres-2026-laval-fr-6854586/
+    accessedAt: 2026-12-24
+  - title: Laval Tourisme - Réservation de la croisière des Lumières
     url: https://boutique.laval-tourisme.com/event-type/croisiere-des-lumieres-2026-104
-  - title: TUL - Navette centre-ville
-    url: https://www.tul-laval.com/services/navette-centre-ville
+    accessedAt: 2026-12-24
+  - title: Laval Agglomération - Duel d'illuminés
+    url: https://www.agglo-laval.fr/autres/agenda/duel-dillumines-deux-guides-deux-histoires-14310
+    accessedAt: 2026-12-24
+  - title: Laval Tourisme - Grande Roue
+    url: https://www.laval-tourisme.com/en/touristic_sheet/grande-roue-laval-en-6039513/
+    accessedAt: 2026-12-24
+  - title: Ville de Laval - Programme des Lumières 2026
+    url: https://www.laval.fr/fileadmin/Galeries_photos_et_videos/Actualit%C3%A9_Agenda/2026/EVENEMENTS/LUMIERES_DE_LAVAL_2026/Lumieres_de_Laval_2026_-_tout_un_programme.pdf
+    accessedAt: 2026-12-24
+  - title: Laval Agglomération - Réseau TUL
+    url: https://www.agglo-laval.fr/utile-au-quotidien/transports-et-mobilites/tul
+    accessedAt: 2026-12-24
   - title: Hôtel Marin - Appartements
     url: https://www.marin-hotel.fr/fr/les-appartements-laval-proche-de-la-gare
-  - title: Laval Tourisme - Les Lumières de Laval, le bal de Noël
-    url: https://www.laval-tourisme.com/offres/les-lumieres-de-laval-le-bal-de-noel-laval-fr-6059570/
+    accessedAt: 2026-12-24
 eventEndsAt: 2027-01-10
-reviewAt: 2026-12-18
+reviewAt: 2027-01-04
 topic:
   key: evenements|laval|lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere|2026
   keywords:
@@ -132,7 +137,7 @@ affiliate:
   destination: Laval
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/index.md
   targetSha: 049e92cfd85c314117f8b97baf7c8ef2f3ed4b1a
@@ -161,35 +166,88 @@ radar:
       - croisière Lumières Laval tarif
 ---
 
-## Mission retenue
-Refresh des Lumières de Laval recentré sur la fin de saison: illuminations jusqu'au 3 janvier 2027, grande roue jusqu'au 10 janvier, dernières croisières promenade. Signal Search Console en forte hausse récente, cause non établie; la lacune ci-dessous est indépendante et vérifiée sur les sources officielles le 24 décembre 2026.
+Les **Lumières de Laval 2026** continuent jusqu'au **3 janvier 2027** sur le thème du « Grand Bal de Noël », et la promenade entre les décors lumineux reste **sans billet**. Attention au calendrier de fin de saison: les trois marchés de Noël sont terminés depuis le 13 décembre, tout comme les dîners-croisières. Il reste les illuminations, le Bal du Château-Neuf, la grande roue jusqu'au **10 janvier**, trois dernières croisières promenade et une visite guidée les 26 décembre et 2 janvier.
 
-## Pourquoi cette mission
-L'article, mis à jour le 27 novembre, présente encore comme à venir les trois marchés de Noël, terminés le 13 décembre, les dîners-croisières, terminés les 17 et 19 décembre, et un budget construit sur le samedi 12 décembre. Une famille qui le lit pendant les vacances peut se déplacer pour un marché qui n'existe plus. La date de révision du 18 décembre est passée. Le refresh sert la période qui reste, sans changer l'angle famille.
+## Où voir gratuitement les illuminations avec les enfants ?
 
-## Décision du lecteur
-Savoir, pour chaque jour restant, ce qui est encore ouvert: promenade gratuite, Bal du Château-Neuf, grande roue, croisière, et à quelle heure venir avec des enfants selon leur âge et le budget.
+La [Ville de Laval présente le parcours des Lumières](https://www.laval.fr/lumieres-de-laval), du Théâtre au pont Aristide-Briand en passant par le Vieux-Laval et la place du 11-Novembre. Pour une balade familiale, choisissez vos arrêts selon le temps et l'envie des enfants:
 
-## Faits à traiter
-- Retirer des conseils à venir les trois marchés (25-29 novembre, 4-6 et 9-13 décembre) et les dîners-croisières (jusqu'aux 17 et 19 décembre): les signaler brièvement comme terminés si c'est utile, sans garder leurs horaires détaillés ni le budget du 12 décembre.
-- Illuminations jusqu'au 3 janvier 2027: 17 h 30 à 22 h du dimanche au mercredi, jusqu'à minuit du jeudi au samedi, selon la Ville. Distinguer le Bal du Château-Neuf, place de la Trémoille, dont la fiche officielle de Laval Tourisme donne des horaires différents: 18 h à 22 h du dimanche au mercredi, 18 h à minuit du jeudi au samedi, et 17 h à 2 h les nuits des 24 et 31 décembre. L'article confond aujourd'hui ces horaires et présente la prolongation comme non confirmée.
-- Croisière promenade: la fiche officielle Laval Tourisme annonce du mercredi au dimanche jusqu'au 30 décembre, sauf 24 et 25 décembre, de 16 h 45 à 18 h, 12 €, gratuit avant 2 ans. Il reste donc les 26, 27 et 30 décembre. Embarquement 25 quai André-Pinçon, arrivée 15 minutes avant. Vérifier sur la boutique officielle les places et la réservation réellement proposées pour ces trois dates, le programme municipal annonçant une réservation dix jours à l'avance: ne promettre aucune place non confirmée. Billets non repris ni échangés, météo et minimum de participants à préserver.
-- Vérifier sur une fiche officielle le « Duel d'illuminés », visite guidée absente de l'article, annoncée le 26 décembre dans l'agenda de Laval Tourisme et le 2 janvier par des sources secondaires, de 18 h 30 à 20 h: ne l'ajouter qu'avec tarif, âge conseillé et réservation confirmés par l'organisateur, sinon l'omettre.
-- Grande roue square de Boston jusqu'au 10 janvier: horaires de vacances scolaires 11 h-23 h, jusqu'à minuit vendredi et samedi, 6 € adulte, 4 € avant 10 ans, gratuit avant 2 ans, moins de 10 ans accompagnés, cabine PMR. Vérifier spécifiquement l'ouverture les 25 décembre et 1er janvier avant d'affirmer une ouverture quotidienne ces jours-là.
-- Recalculer le budget famille sur une combinaison encore possible, par exemple croisière, roue et illuminations le 26, 27 ou 30 décembre. Préserver le parcours gratuit, les arrêts adaptés aux jeunes enfants, l'accès TUL et les conseils poussette, en revérifiant la gratuité des transports les mercredis, week-ends et jours fériés.
+- **Place du 11-Novembre:** les *lanternes fantastiques* forment un jardin de contes avec animaux géants, papillons, fleurs et champignons lumineux.
+- **Grande Rue, dans le Vieux-Laval:** lustres, robes et miroirs composent un grand bal d'hiver.
+- **Rue des Orfèvres:** ballons et éclairages multicolores rappellent un bal populaire.
+- **Rue du Pin-Doré:** des sphères irisées suspendues créent le *Bal des bulles*.
+- **Pont Aristide-Briand:** une voûte de guirlandes et de lustres lumineux habille le passage au-dessus de la Mayenne.
+- **Esplanade du Château-Neuf, place de la Trémoille:** boule à facettes géante, bonshommes de neige lumineux et jukebox interactif pour choisir la musique.
 
-## Sources de départ
-- Ville de Laval, Lumières de Laval, jusqu'au 3 janvier, grande roue jusqu'au 10 janvier: https://www.laval.fr/lumieres-de-laval
-- Laval Tourisme, Le Bal du Château-Neuf, horaires distincts et nuits des 24 et 31 décembre: https://www.laval-tourisme.com/offres/le-bal-du-chateau-neuf-laval-fr-6890771/
-- Laval Tourisme, Croisière des Lumières 2026, jours, horaire et tarif: https://www.laval-tourisme.com/offres/croisiere-des-lumieres-2026-laval-fr-6854586/
-- Ville de Laval, programme officiel des Lumières 2026, déjà en sources de l'article: https://www.laval.fr/fileadmin/Galeries_photos_et_videos/Actualit%C3%A9_Agenda/2026/EVENEMENTS/LUMIERES_DE_LAVAL_2026/Lumieres_de_Laval_2026_-_tout_un_programme.pdf
+Il n'est pas nécessaire de parcourir tous ces lieux: pour de jeunes enfants, les lanternes et le Château-Neuf constituent déjà deux haltes marquantes.
 
-## Affiliation
-Conserver l'hébergement Booking.com existant, Hôtel et Apparts Marin, 102 avenue Robert Buron à Laval, face à la gare: identité confirmée par la recherche web le 24 décembre 2026, appartements prévus pour 2 personnes avec kitchenette, lit bébé selon le type de chambre et aucun lit d'appoint ajouté. Revérifier la fiche Booking exacte, la capacité réelle pour une famille et les conditions du lit bébé avant de décrire l'offre; tarifs, disponibilités et annulation à vérifier à la réservation, sans prix daté affirmé. Ne pas ajouter de lien de réservation officiel concurrent pour la croisière dans le corps.
+<!-- article-image-body:01 -->
 
-## Continuations internes
-- L'itinéraire Mayenne en trois jours déjà lié prend le relais pour prolonger le séjour; ne pas le redévelopper ici.
-- Ne pas créer de nouvel article marchés de Noël de Laval: ce refresh corrige la page existante pour la fin de saison.
+![Place du 11-Novembre à Laval, point de départ du parcours des Lumières](/images/articles/2026/10/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere-body-01.webp)
+
+*Photo: [Onca53](https://commons.wikimedia.org/wiki/File:Place_du_11-Novembre_(2026)_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+**Horaires des illuminations:** de **17 h 30 à 22 h du dimanche au mercredi**, et jusqu'à **minuit du jeudi au samedi**, jusqu'au 3 janvier. Le **Bal du Château-Neuf** suit ses propres horaires selon Laval Tourisme: de **18 h à 22 h du dimanche au mercredi**, de **18 h à minuit du jeudi au samedi**, et de **17 h à 2 h les nuits des 24 et 31 décembre**. Avec de jeunes enfants, le début de soirée reste le plus simple, dès l'allumage de 17 h 30.
+
+## Les dernières croisières promenade: 26, 27 et 30 décembre
+
+La croisière promenade sur le **Vallis Guidonis** part du **25 quai André-Pinçon**, devant le Cinéville. Elle dure **1 h 15, de 16 h 45 à 18 h**, avec les commentaires du capitaine, et le programme municipal demande une arrivée quinze minutes avant le départ, soit à **16 h 30**.
+
+Il ne reste que trois départs: **samedi 26, dimanche 27 et mercredi 30 décembre**. Aucun départ n'est proposé les 24 et 25 décembre. La réservation en ligne de Laval Tourisme proposait ces trois dates au moment de notre vérification, mais les places ne sont pas garanties: réservez avant d'organiser la journée, et confirmez les conditions d'embarquement d'une poussette auprès de l'organisateur. La navigation dépend aussi d'une météo favorable et d'un minimum de participants.
+
+Le tarif est de **12 € par personne**, gratuit pour les **moins de 2 ans**. Les billets sont annoncés **non repris et non échangés**: choisissez la date avec soin.
+
+## « Duel d'illuminés »: la visite guidée des 26 décembre et 2 janvier
+
+[Laval Agglomération annonce le « Duel d'illuminés »](https://www.agglo-laval.fr/autres/agenda/duel-dillumines-deux-guides-deux-histoires-14310) le **samedi 26 décembre** et le **samedi 2 janvier**, de **18 h 30 à 20 h**. Deux guides racontent chacun leur version de l'histoire de Laval illuminée, au public de les départager. Le rendez-vous est fixé au parvis de l'Hôtel de ville, place du 11-Novembre, pour **10 € par personne**, sur réservation obligatoire auprès de Laval Tourisme. Le format d'une heure et demie en soirée convient surtout aux enfants capables de suivre une visite guidée jusqu'à 20 h.
+
+## Grande roue: jusqu'au 10 janvier, tarifs et conditions
+
+<!-- article-image-body:02 -->
+
+![Kiosque du square de Boston à Laval, où est installée la grande roue de Noël](/images/articles/2026/10/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere-body-02.webp)
+
+*Photo: [Fab5669](https://commons.wikimedia.org/wiki/File:Laval_-_square_de_Boston_01.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+La grande roue du **square de Boston** reste installée jusqu'au **10 janvier**, une semaine après la fin des illuminations. Pendant les vacances scolaires, elle est annoncée de **11 h à 23 h**, jusqu'à **minuit les vendredis et samedis**. Aucune fermeture n'est annoncée les 25 décembre et 1er janvier, mais confirmez l'ouverture du jour même avant de vous déplacer ces jours fériés.
+
+En cabine classique ou accessible aux personnes à mobilité réduite, les tarifs sont de **6 € par adulte**, **4 € par enfant de moins de 10 ans** et **gratuit pour les moins de 2 ans**. Les moins de 10 ans doivent être accompagnés d'un adulte. Pour voir la ville illuminée depuis la roue, choisissez un créneau après 17 h 30, et avant le 3 janvier si vous voulez profiter aussi des décors. Les modalités concrètes d'embarquement en cabine accessible sont à vérifier selon les besoins de la personne.
+
+## Quel budget pour une famille de quatre personnes ?
+
+Pour **2 adultes et 2 enfants de 6 et 9 ans**, hors repas et transport:
+
+- **Promenade dans les rues illuminées:** sans billet d'entrée.
+- **Grande roue:** **20 €** pour les quatre.
+- **Croisière promenade:** **48 €** pour les quatre.
+- **Visite « Duel d'illuminés »:** **40 €** pour les quatre, au tarif unique de 10 €.
+- **Croisière et grande roue le même jour:** **68 €** au total, possible les 26, 27 et 30 décembre si des places de bateau restent.
+
+Le samedi 26 décembre enchaîne croisière, visite guidée et illuminations, mais la journée devient longue pour de jeunes enfants. Pour une sortie plus souple, la promenade gratuite et éventuellement la roue évitent les horaires fixes.
+
+## Accès, poussette et besoins des bébés
+
+Le réseau **TUL** annonce la **gratuité des transports les mercredis, week-ends et jours fériés**. Sa navette gratuite de centre-ville circule du lundi au samedi, mais n'est pas annoncée le dimanche. Vérifiez les horaires du retour si vous restez après les illuminations, en particulier les soirs de fête. Pour les déplacements au-delà de Laval, consultez notre [guide pour se déplacer en Mayenne avec des enfants sans voiture](/articles/vie-pratique/se-deplacer-en-mayenne-avec-des-enfants-sans-voiture-bus-tad-et-ter/).
+
+La foule peut compliquer la circulation avec une poussette aux heures les plus fréquentées. Aucun micro-ondes public ni espace à langer propre à l'événement n'a été confirmé: prévoyez une solution pour le repas et le change du bébé.
+
+## Où dormir pour profiter des Lumières ?
+
+<!-- article-image-body:03 -->
+
+![Façade de la gare ferroviaire de Laval, près des hébergements du centre-ville](/images/articles/2026/10/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere-body-03.webp)
+
+*Photo: [Fab5669](https://commons.wikimedia.org/wiki/File:Laval_-_gare_01.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+Pour une famille arrivant en train ou restant le week-end, l'[Hôtel et Apparts Marin à Laval](https://www.booking.com/hotel/fr/marin-laval.fr.html), 102 avenue Robert Buron face à la gare, propose des chambres et des appartements avec kitchenette. Attention à la capacité: les logements sont surtout prévus pour deux personnes, aucun lit d'appoint n'est ajouté et le lit bébé dépend du type de chambre. Faites confirmer la capacité réelle pour votre famille, le lit bébé, le tarif et les conditions d'annulation avant de réserver.
+
+Si vous prolongez votre séjour, notre [itinéraire de trois jours en Mayenne avec des enfants](/articles/voyages/mayenne-en-famille-pendant-3-jours-laval-sainte-suzanne-et-chateau-gontier/) propose aussi Sainte-Suzanne et Château-Gontier-sur-Mayenne.
 
 ## Article source exact à préserver et améliorer
 
@@ -360,19 +418,19 @@ Si vous prolongez votre séjour, notre [itinéraire de trois jours en Mayenne av
 
 ### Articles proches préparés mécaniquement
 
-- /articles/sorties/exposition-trafic-especes-laval-famille-2026/ | Trafic d’espèces à Laval: une enquête gratuite à vivre en famille | sorties | Laval, Mayenne, Pays de la Loire
+- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
+- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
 - /articles/evenements/marche-de-noel-de-lille-2026-en-famille-village-grande-roue-et-infos-pratiques/ | Marché de Noël de Lille 2026 en famille: village, Grande Roue et infos pratiques | evenements | Lille, Nord, Hauts-de-France
 - /articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations | evenements | Reims, Marne, Grand Est
-- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
+- /articles/evenements/saint-nicolas-2026-a-epinal-en-famille-defile-du-5-decembre-ou-marche-de-noel/ | Saint-Nicolas et marché de Noël 2026 à Épinal: horaires jusqu'au 3 janvier en famille | evenements | Épinal, Vosges, Grand Est
 - /articles/evenements/ville-de-noel-d-arras-2026-en-famille-grande-roue-patinoire-et-horaires/ | Ville de Noël d’Arras 2026 en famille: horaires, attractions et budget | evenements | Arras, Pas-de-Calais, Hauts-de-France
-- /articles/activites/cremieu-en-famille-balade-gratuite-dans-la-cite-medievale/ | Crémieu en famille: balade gratuite dans la cité médiévale | activites | Crémieu, Isère, Auvergne-Rhône-Alpes
 - /articles/evenements/noel-a-chartres-2026-en-famille-marche-ou-illuminations-quel-soir-venir/ | Noël à Chartres 2026 en famille: marché et illuminations | evenements | Chartres, Eure-et-Loir, Centre-Val de Loire
 - /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
-- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
 - /articles/maison/composteur-gratuit-a-laval-agglomeration-quelle-solution-pour-votre-logement/ | Composteur gratuit à Laval Agglomération: quelle solution pour votre logement ? | maison | Laval, Mayenne, Pays de la Loire
 - /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | Lumières de Laval 2026 en famille: balade gratuite, marchés, roue et croisière | evenements | Laval, Mayenne, Pays de la Loire
 - /articles/evenements/le-lait-a-la-loupe-a-laval-faut-il-reserver-avec-des-enfants/ | Le lait à la loupe à Laval: faut-il réserver avec des enfants? | evenements | Laval, Mayenne, Pays de la Loire
 - /articles/voyages/mayenne-en-famille-pendant-3-jours-laval-sainte-suzanne-et-chateau-gontier/ | Mayenne en famille pendant 3 jours: Laval, Sainte-Suzanne et Château-Gontier | voyages | Laval, Mayenne, Pays de la Loire
+- /articles/sorties/exposition-trafic-especes-laval-famille-2026/ | Trafic d’espèces à Laval: une enquête gratuite à vivre en famille | sorties | Laval, Mayenne, Pays de la Loire
 - /articles/voyages/refuge-de-l-arche-en-famille-decouvrir-les-animaux-recueillis-et-preparer-sa-visite/ | Refuge de l’Arche en famille: découvrir les animaux recueillis et préparer sa visite | voyages | Château-Gontier-sur-Mayenne, Mayenne, Pays de la Loire
 - /articles/vie-pratique/se-deplacer-en-mayenne-avec-des-enfants-sans-voiture-bus-tad-et-ter/ | Se déplacer en Mayenne avec des enfants sans voiture: bus, TAD et TER | vie-pratique | Mayenne, Pays de la Loire
 - /articles/activites/grottes-de-saulges-en-famille-margot-ou-rochefort-selon-l-age/ | Grottes de Saulges en famille: découvrir Margot, Rochefort et le musée | activites | Thorigné-en-Charnie, Mayenne, Pays de la Loire
