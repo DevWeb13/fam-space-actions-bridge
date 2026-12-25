@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Samoëns en famille cet hiver: un premier séjour à la neige avec ou sans ski"
 subtitle: Choisir ses forfaits, son logement et ses activités pour profiter du Haut-Giffre
-summary: "Préparez vos vacances à Samoëns avec les enfants: forfaits débutants, luge, patinoire, accès aux pistes et conseils pour maîtriser votre budget."
+summary: "Préparez vos vacances à Samoëns avec les enfants: ce qui est ouvert depuis le 19 décembre, forfaits débutants ou Grand Massif, luge, patinoire et logement sans trajets inutiles."
 slug: samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski
 status: published
 publishedAt: 2026-11-26T14:00:03+01:00
@@ -94,9 +97,9 @@ image:
   src: /images/articles/2026/11/samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski.webp
   alt: Pistes enneigées et panorama vers Samoëns depuis les pentes de la Tête des Saix
 sources:
-  - title: "Grand Massif: calendrier et forfait Premières Neiges 2026-2027"
+  - title: "Grand Massif: ouverture du domaine, tarifs et secteurs fermés depuis le 19 décembre"
     url: https://www.grand-massif.com/ouverture-domaine/
-  - title: "Office de tourisme: secteur débutants"
+  - title: "Office de tourisme: secteur débutants Samoëns 1600"
     url: https://www.samoens.com/en/domaine/domaine-skiable-debutants-samoens-1600/
   - title: "Office de tourisme: forfaits de ski"
     url: https://www.samoens.com/activites-loisirs/ski-activites-sports-dhiver/forfaits-de-ski/
@@ -104,7 +107,7 @@ sources:
     url: https://www.samoens.com/equipement/patinoire-de-samoens/
   - title: "Office de tourisme: pistes de luge"
     url: https://www.samoens.com/activites-loisirs/ski-activites-sports-dhiver/faire-de-la-luge/
-  - title: "Communauté de communes des Montagnes du Giffre: navettes du 12 au 18 décembre"
+  - title: "Communauté de communes des Montagnes du Giffre: navettes hiver 2026-2027"
     url: https://www.montagnesdugiffre.fr/flash_infos/navettes-du-giffre-hiver-2026-2027/
   - title: "Office de tourisme: horaires des navettes 2026-2027"
     url: https://www.samoens.com/telechargements/horaires-de-bus-et-navettes/
@@ -114,10 +117,10 @@ affiliate:
   enabled: true
   type: travel
   destination: Samoëns
-reviewAt: 2026-12-19
+reviewAt: 2027-01-08
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/voyages/(2026)/(11)/samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski/index.md
   targetSha: 5dc25f00cd46752eaa6060ebc6eca5da58f52b58
@@ -146,40 +149,60 @@ radar:
       - premiere minute samoens
 ---
 
-## Mission retenue
-Refresh de l'article Samoëns en famille cet hiver, premier séjour à la neige avec ou sans ski. L'article a été relu le 12 décembre 2026 avec une date de relecture au 19 décembre, jour du début de saison complète : cette relecture est échue.
+Dans la vallée du Haut-Giffre, en Haute-Savoie, Samoëns permet de séjourner dans un village de montagne tout en rejoignant les pistes à 1 600 mètres d'altitude par télécabine. C'est une configuration intéressante lorsqu'un enfant découvre le ski, qu'un parent souhaite explorer le Grand Massif et que le reste de la famille préfère la luge ou les promenades.
 
-## Pourquoi cette mission
-Premier candidat en baisse rapide du snapshot (23 impressions au pic des 30 novembre-2 décembre, 8 sur les 21-23 décembre, cause non établie), et surtout lacune éditoriale indépendante et vérifiée : l'article met encore en avant la préouverture du 12 au 18 décembre, désormais terminée. Il présente le forfait « Premières Neiges » de cette période, annonce que la télécabine de Vercland ne fonctionne pas alors, et limite les navettes aux lignes jaune et bleue. Un lecteur qui prépare les vacances de Noël ou de février lit donc d'abord des informations périmées, alors que ses recherches portent sur l'hiver à Samoëns et les dates d'ouverture.
+## Ce qui est ouvert depuis le 19 décembre
 
-## Décision du lecteur
-Comprendre ce qui est ouvert maintenant, si le secteur débutants de Samoëns 1600 suffit pour ses enfants ou s'il faut le forfait Grand Massif, ce que la famille peut faire sans skier, et où dormir pour limiter les trajets.
+La saison complète a commencé le **19 décembre 2026** : selon [l'exploitant du Grand Massif](https://www.grand-massif.com/ouverture-domaine/), la quasi-totalité du domaine est ouverte et les liaisons entre stations fonctionnent. Deux limites comptent pour une famille. **Sixt-Fer-à-Cheval reste fermée pour le moment**, avec un réseau de navettes renforcé pour rejoindre Samoëns. Et le manque de neige sur le bas des Carroz et de Morillon a des effets concrets : retour aux Carroz par la télécabine Kédeuze, et **espace débutants de Morillon fermé**, le ski n'y étant praticable qu'à partir du télésiège de Bergin. Pour apprendre à skier, Samoëns 1600 reste donc le secteur débutants de référence du secteur.
 
-## Faits à traiter
-- Retirer ou reléguer en historique bref tout ce qui concerne la préouverture du 12 au 18 décembre : programme partiel, forfait « Premières Neiges » et ses tarifs, Vercland fermée, navettes limitées aux lignes jaune et bleue.
-- État réel depuis le 19 décembre 2026 selon l'exploitant Grand Massif, page consultée ce 25 décembre : quasi-totalité du domaine ouverte et liaisons entre stations, sauf Sixt-Fer-à-Cheval fermée pour le moment avec navettes renforcées vers Samoëns ; manque de neige sur le bas des Carroz et de Morillon, espace débutants de Morillon fermé, retour aux Carroz par la télécabine Kédeuze. Dire clairement que Samoëns 1600 reste le secteur débutants de référence et renvoyer à l'info en temps réel pour le jour du départ, sans promettre un enneigement.
-- Tarifs de saison confirmés par l'exploitant : Grand Massif 4 h à 56,70 € (15-74 ans) et 45,40 € (8-14 ans), journée à 63 € et 50,40 €. Revérifier les tarifs débutants Samoëns 1600, Vill4ges, gratuité des moins de 8 ans et support à 2 € sur le barème officiel avant de les reconduire, et garder les exemples de budget familial recalculés.
-- Fin de saison annoncée le 11 avril 2027 à Samoëns : à reconfirmer sur la source de l'exploitant.
-- Navettes hivernales : réseau complet depuis le 19 décembre, lignes et périodes à revérifier sur les fiches de l'office de tourisme et de la communauté de communes, y compris le renfort lié à la fermeture de Sixt.
-- Points famille utiles à ajouter ou confirmer : poussettes acceptées dans les télécabines du domaine selon l'exploitant, caisses du Grand Massif Express (8 h 30-16 h 30) et de Vercland (8 h 30-16 h), parking du Grand Massif Express payant du 12 décembre au 18 avril, consignes à skis au départ des télécabines.
-- Préserver ce qui reste vrai et utile : configuration village et télécabine vers 1 600 m, tapis de l'Oratoire, luge à Samoëns 1600 et au col de Joux Plane, patinoire couverte extérieure derrière la place du Marché avec ses tarifs et sa dernière admission 45 minutes avant fermeture (à revérifier pour les vacances), conseils de logement village contre Samoëns 1600.
-- Ne pas affirmer de disponibilité, de tarif d'hébergement ni de condition d'annulation non vérifiés à la réservation.
+Ces fermetures dépendent de l'enneigement et peuvent évoluer : consultez l'état d'ouverture des pistes et remontées en temps réel le jour du départ, sans compter sur un enneigement garanti en bas des stations. Les forfaits de saison présentés ci-dessous valent du 19 décembre 2026 au **11 avril 2027**, fin de saison annoncée à Samoëns.
 
-## Sources de départ
-- Grand Massif, ouverture du domaine, tarifs depuis le 19 décembre, secteurs fermés et mesures manque de neige : https://www.grand-massif.com/ouverture-domaine/
-- Office de tourisme de Samoëns, forfaits de ski : https://www.samoens.com/activites-loisirs/ski-activites-sports-dhiver/forfaits-de-ski/
-- Office de tourisme de Samoëns, secteur débutants Samoëns 1600 : https://www.samoens.com/en/domaine/domaine-skiable-debutants-samoens-1600/
-- Office de tourisme de Samoëns, patinoire : https://www.samoens.com/equipement/patinoire-de-samoens/
-- Office de tourisme de Samoëns, pistes de luge : https://www.samoens.com/activites-loisirs/ski-activites-sports-dhiver/faire-de-la-luge/
-- Office de tourisme de Samoëns, horaires des navettes 2026-2027 : https://www.samoens.com/telechargements/horaires-de-bus-et-navettes/
-- Communauté de communes des Montagnes du Giffre, navettes hiver 2026-2027 : https://www.montagnesdugiffre.fr/flash_infos/navettes-du-giffre-hiver-2026-2027/
+## Quel forfait choisir pour les enfants et les parents ?
 
-## Affiliation
-L'article porte déjà un hébergement Booking.com, l'appartement de la résidence Saskya route du Grand Massif, décrit pour quatre personnes avec deux chambres, cuisine, parking et local à skis. La recherche web de ce passage n'a pas retrouvé la fiche Booking.com exacte de cet établissement à Samoëns (elle confirme seulement l'existence d'un appartement Saskya au pied du Grand Massif Express, décrit ailleurs avec trois chambres) : la phase suivante doit retrouver la fiche partenaire exacte et vérifier identité, capacité et couchages, ou à défaut retenir une autre offre partenaire vérifiable à Samoëns. Ne pas supprimer l'hébergement au seul motif d'un accès direct refusé, et ne pas inventer d'URL.
+Le [secteur débutants de Samoëns 1600](https://www.samoens.com/en/domaine/domaine-skiable-debutants-samoens-1600/) se trouve près de l'arrivée du Grand Massif Express, sans escaliers à monter. Le tapis de l'Oratoire permet même de s'initier gratuitement au ski, hors transport éventuel jusqu'au secteur. Pour un premier séjour, c'est souvent suffisant, et l'écart de prix avec le domaine complet est net. Tarifs du 19 décembre 2026 au 11 avril 2027, adulte de 15 à 74 ans puis enfant de 8 à 14 ans, selon le [barème de l'office de tourisme](https://www.samoens.com/activites-loisirs/ski-activites-sports-dhiver/forfaits-de-ski/) :
 
-## Continuations internes
-- La page Haute-Savoie déjà liée en fin d'article reste le relais pour les sorties alentour, sans redévelopper les stations voisines.
-- Si la fermeture de Sixt se prolonge, ne pas créer d'article séparé : un encadré daté dans cet article suffit.
+- Débutants Samoëns 1600, quatre heures : 29,60 € et 23,70 €.
+- Débutants Samoëns 1600, journée : 32,90 € et 26,30 €.
+- Grand Massif, quatre heures : 56,70 € et 45,40 €.
+- Grand Massif, journée : 63 € et 50,40 €.
+
+Pour deux adultes et deux enfants de 8 à 14 ans, la journée revient à **118,40 € sur le secteur débutants contre 226,80 € sur le Grand Massif**. L'écart de 108,40 € peut financer une partie des cours ou de la location du matériel.
+
+Une formule intermédiaire, le forfait Vill4ges, est annoncée à 58,50 € par adulte et 46,80 € par enfant pour la journée, soit 210,60 € pour la même famille. Elle exclut Flaine. Elle intéressera davantage les skieurs déjà autonomes que les familles qui restent sur les pistes d'apprentissage.
+
+Les **moins de 8 ans bénéficient d'un forfait journée gratuit sur justificatif d'âge**, à retirer en caisse ; pour plusieurs jours, un pass Mini spécifique est proposé. Le support rechargeable coûte 2 € lorsqu'il faut en acheter un. Prévoyez séparément les cours, le matériel et l'assurance éventuelle. Demandez à l'école de ski quel forfait est nécessaire avant de l'acheter : tous les élèves n'utilisent pas les mêmes remontées.
+
+Côté pratique, les caisses du Grand Massif Express ouvrent de 8 h 30 à 16 h 30 et celles de Vercland de 8 h 30 à 16 h, selon l'exploitant. Les poussettes sont acceptées dans l'ensemble des télécabines du domaine, et des consignes à skis existent au départ des télécabines du Grand Massif Express et à l'arrivée de Vercland, gratuites ou payantes selon les magasins.
+
+## Deux journées sans imposer le ski à toute la famille
+
+<!-- article-image-body:01 -->
+
+![Patinoire de Samoëns photographiée en 2011](/images/articles/2026/11/samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski-body-01.webp)
+
+*Photo: [Raph74290](https://commons.wikimedia.org/wiki/File:Samo%C3%ABns_-_Patinoire.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le premier matin, consacrez quelques heures à la découverte des pistes. Un parent qui ne skie pas peut rejoindre le secteur d'altitude avec un titre de transport piéton adapté. Vérifiez son tarif et les horaires de descente auprès de l'exploitant. Il n'est pas nécessaire d'acheter un forfait de ski complet pour accompagner un enfant jusqu'à un rendez-vous accessible aux piétons.
+
+Après le déjeuner, la [piste de luge de Samoëns 1600](https://www.samoens.com/activites-loisirs/ski-activites-sports-dhiver/faire-de-la-luge/), sur le front de neige, offre une alternative aux pistes de ski lorsqu'elle est ouverte. Le col de Joux Plane, à 1 700 mètres, possède également un espace aménagé, avec location de luges sur place et navettes gratuites conseillées pour y accéder. L'accès à un espace de luge ne signifie pas que le transport en télécabine ou la location du matériel sont gratuits. Utilisez uniquement les espaces autorisés, avec un casque pour les enfants, et respectez les consignes locales.
+
+Le lendemain, les skieurs qui souhaitent progresser peuvent reprendre un cours pendant que les autres découvrent les ruelles du vieux bourg. Pour une activité commune l'après-midi, la [patinoire de Samoëns](https://www.samoens.com/equipement/patinoire-de-samoens/) est située derrière la place du Marché. Elle est couverte, mais reste extérieure : prévoyez des vêtements chauds. Un tiers de la glace est réservé à l'apprentissage pendant les séances publiques, avec prêt de matériel pédagogique.
+
+Pendant les vacances de Noël, du 19 décembre 2026 au 3 janvier 2027, elle ouvre le plus souvent de 10 h à 12 h 30 et de 14 h à 19 h, avec des soirées jusqu'à 22 h 30 certains jours ; le dimanche, ouverture seulement l'après-midi, et le jour de Noël à partir de 14 h. Les horaires changent ensuite selon les périodes, jusqu'au début avril. L'entrée avec location de patins coûte 9,80 € par adulte et 9 € pour les enfants de 5 à 17 ans, soit 37,60 € pour quatre personnes dans ces catégories. L'entrée seule est gratuite avant 5 ans ; renseignez-vous sur le matériel disponible pour les plus petits. La dernière admission intervient 45 minutes avant la fermeture.
+
+## Où loger pour éviter les trajets inutiles ?
+
+Le village convient particulièrement aux familles qui alternent ski et autres activités. Un appartement près du centre ou d'un arrêt desservant le Grand Massif Express permet de faire les courses et de rentrer facilement après les activités. À Samoëns 1600, privilégiez plutôt la proximité des pistes si toute la famille souhaite skier quotidiennement. Vérifiez alors les possibilités de restauration et les déplacements en soirée.
+
+Près du départ du Grand Massif Express, l'[appartement de la résidence Saskya](https://www.booking.com/hotel/fr/residence-saskya.fr.html), route du Grand Massif, permet de rejoindre les pistes à pied sans reprendre la voiture chaque matin. Vérifiez la capacité, les couchages, le tarif, la disponibilité et le montant de la caution à vos dates avant de réserver.
+
+Les **navettes du Giffre** desservent la vallée avec 18 lignes, 7 jours sur 7 cet hiver, selon la [Communauté de communes des Montagnes du Giffre](https://www.montagnesdugiffre.fr/flash_infos/navettes-du-giffre-hiver-2026-2027/), avec un renfort lié à la fermeture de Sixt. Deux détails évitent les mauvaises surprises : sur la ligne de Joux Plane, tout le monde doit être assis et la capacité est de 41 places, donc anticipez le départ ; et à Samoëns, l'arrêt « Office de Tourisme » se trouve désormais à l'arrière du bâtiment. La [page des horaires de l'office de tourisme](https://www.samoens.com/telechargements/horaires-de-bus-et-navettes/) donne les fiches par période et la localisation des arrêts. Avant de réserver un logement, vérifiez que la ligne choisie le dessert réellement.
+
+Comparez aussi le coût total du logement avec les frais de ménage, le stationnement et la distance réelle jusqu'aux remontées. Le [parking au départ du Grand Massif Express est payant](https://www.grand-massif.com/ouverture-domaine/) du 12 décembre 2026 au 18 avril 2027. Pour les accès routiers, les activités selon la météo et les équipements hivernaux, consultez les [informations pratiques de la station](https://www.samoens.com/pratique/votre-sejour-hiver-en-10-questions/) avant le départ.
+
+Pour prolonger votre séjour dans les environs, retrouvez nos [idées de sorties et de voyages en Haute-Savoie](/destinations/auvergne-rhone-alpes/haute-savoie/).
 
 ## Article source exact à préserver et améliorer
 
