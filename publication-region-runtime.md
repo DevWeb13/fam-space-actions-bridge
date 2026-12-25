@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,82 +16,128 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Le MuMa, musée d'art moderne André Malraux au Havre (Seine-Maritime, Normandie), en famille. Titre de travail : « MuMa au Havre en famille : Monet, Boudin et un musée entièrement réaccroché face à la mer ». Angle principal : profiter du réaccrochage complet des collections et de l'exposition « L'Art est une conquête ! André Malraux et l'art moderne, de Degas à Zao Wou-Ki », présentée du 28 novembre 2026 au 31 octobre 2027 en quatre saisons, pour construire une première visite d'art moderne avec des enfants, sans tout voir et en choisissant les salles selon leur âge. Le musée, installé au 2 boulevard Clemenceau face à l'entrée du port, conserve un ensemble impressionniste et fauve majeur, dont Boudin, Monet, Pissarro, Renoir, Dufy et Braque. La saison 1 de l'exposition temporaire, « Le Musée imaginaire », court jusqu'au 7 février 2027, puis trois autres saisons se succèdent jusqu'à l'automne 2027 : le sujet reste donc actuel bien au-delà des vacances de Noël.
-
-## Besoin du lecteur
-Comprendre ce que le réaccrochage change concrètement, quelles œuvres et quelles salles montrer en priorité à des enfants de 4 à 13 ans, combien de temps prévoir, et comment organiser la visite : horaires, fermeture du lundi, gratuité des moins de 26 ans, tarif adulte en période d'exposition, ateliers enfants sur réservation, accès en tram et bus depuis la gare, et enchaînement avec la plage et le front de mer tout proches. Le lecteur doit aussi savoir que le nouveau parcours thématique comprend une section consacrée au nu : à signaler honnêtement pour que chaque famille choisisse son itinéraire en connaissance de cause, en privilégiant par exemple les paysages, les portraits et la sculpture avec de jeunes enfants.
-
-## Valeur éditoriale
-Trois distinctions justifient l'article. D'abord l'actualité : pour la première fois depuis l'ouverture du musée en 1961 par André Malraux, l'ensemble des collections permanentes est réaccroché par affinités plutôt que par écoles, avec un tiers d'œuvres inédites ou rarement montrées, restaurées pour l'occasion ; même les familles havraises qui connaissent le MuMa y verront un autre musée. Ensuite le rapport qualité prix familial : les moins de 26 ans entrent gratuitement et le premier samedi du mois est gratuit pour tous, donc une famille ne paie que les billets adultes. Enfin la méthode : proposer un parcours court et ludique, comparer deux tableaux de neige ou deux bateaux, repérer les couleurs de Boudin et Dufy, plutôt qu'une visite exhaustive qui épuise les enfants. Ne pas présenter l'exposition « Monet au Havre », terminée le 27 septembre 2026, comme encore visible ; les Monet du MuMa relèvent des collections permanentes réaccrochées.
-
-## Affiliation
-Aucune offre de billets partenaire pertinente n'a été trouvée pour le MuMa après recherche chez GetYourGuide, Tiqets et Klook, puis Wegotrip et KKday en secours : les offres normandes vérifiées concernent le Mont-Saint-Michel, Giverny, la Cité Immersive Viking de Rouen déjà traitée le 22 décembre, des sites du Débarquement écartés pour ce sujet, AccroCamp Caen fermé hors saison, et les city pass de Rouen et Caen, villes déjà très présentes dans la production récente. L'entrée du MuMa se prend donc à l'accueil ou à la billetterie officielle des musées du Havre, sans lien partenaire dans le corps de l'article pour cette action principale. Besoin secondaire hébergement, pour transformer la sortie en week-end au Havre : trip.com (partenaire de secours hébergement), Hilton Garden Inn Le Havre Centre, 128 boulevard Clemenceau, à environ 9 minutes à pied du MuMa sur le même boulevard, face au port de plaisance. Identité et adresse vérifiées par repli web sur la fiche officielle Hilton et la fiche trip.com ; chambres communicantes et chambres avec canapé-lit adaptées aux familles, berceaux, parking couvert et sécurisé annoncé à 20 € par nuit sur le site officiel. URL exacte : https://fr.trip.com/hotels/le-havre-hotel-detail-80279881/hilton-garden-inn-le-havre/ . Tarifs, disponibilités et conditions d'annulation à formuler au conditionnel et à vérifier à la réservation, sans affirmer de prix daté.
-
-## Sources de départ
-- MuMa, exposition et réaccrochage, dates et contenu des sections du parcours : https://www.muma-lehavre.fr/fr/node/3267
-- MuMa, newsletter de décembre 2026, programme et visites commentées : https://www.muma-lehavre.fr/fr/content/newsletter-du-muma-decembre-2026
-- MuMa, visites commentées et calendrier des quatre saisons : https://www.muma-lehavre.fr/fr/evenement-type/visite?page=2
-- Musées de Normandie, fiche MuMa, horaires, accès tram et bus, accessibilité : https://www.musees-normandie.fr/musees-normandie/muma-musee-d-art-moderne-andre-malraux/
-- Seine-Maritime Tourisme, fiche MuMa : https://www.seine-maritime-tourisme.com/offres/musee-dart-moderne-andre-malraux-muma-le-havre-le-havre-fr-5133053/
-- Ville du Havre, vacances de Noël 2026-2027 et saison 1 au MuMa jusqu'au 7 février 2027 : http://lehavre.fr/actualites/toutes-les-actualites/vacances-de-noel-2026-2027-que-faire-au-havre
-- Hilton, fiche officielle de l'hôtel, équipements, chambres communicantes, parking : https://www.hilton.com/fr/hotels/lehlhgi-hilton-garden-inn-le-havre-centre/
-Points à revérifier en phase 2 sur les sources officielles avant rédaction : tarif adulte exact en période d'exposition (10 € plein tarif et 6 € réduit annoncés pour la période du 28 novembre 2026 au 31 octobre 2027), gratuité des moins de 26 ans et du premier samedi du mois, horaires du mardi au vendredi 11 h à 18 h et du week-end 11 h à 19 h, fermeture le lundi et les 1er janvier, 1er mai, 11 novembre et 25 décembre, ateliers enfants 4 à 6 ans et 7 à 13 ans du programme en cours avec leurs dates, âges et tarifs, et prêt de poussettes à l'accueil.
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "MuMa au Havre en famille: Monet, Boudin et un musée entièrement réaccroché face à la mer"
+subtitle: "Le nouveau parcours thématique et l'exposition Malraux, à découvrir en choisissant ses salles selon l'âge des enfants"
+summary: "Au Havre, le MuMa a entièrement réaccroché ses collections: un parcours par thèmes, gratuit pour les moins de 26 ans, à visiter sans tout voir."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "MuMa Le Havre en famille"
+  - "musée d'art moderne André Malraux enfants"
+  - "exposition Malraux Le Havre 2027"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Le Havre"
+  department: "Seine-Maritime"
+  region: "Normandie"
+reviewAt: "2027-02-08"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "MuMa, L'Art est une conquête, exposition et réaccrochage des collections"
+    url: "https://www.muma-lehavre.fr/fr/node/3267"
+  - title: "MuMa, visites commentées et calendrier des quatre saisons"
+    url: "https://www.muma-lehavre.fr/fr/evenement-type/visite?page=2"
+  - title: "Musées de Normandie, fiche MuMa, horaires, accès et accessibilité"
+    url: "https://www.musees-normandie.fr/musees-normandie/muma-musee-d-art-moderne-andre-malraux/"
+  - title: "MuMa, programme des vacances de Noël pour les enfants et les adultes"
+    url: "https://www.muma-lehavre.fr/fr/blog/les-vacances-de-noel-au-muma-3"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Le MuMa, musée d'art moderne André Malraux, se trouve au 2 boulevard Clemenceau au Havre, face à l'entrée du port et à quelques pas de la plage. Inauguré en 1961 par André Malraux, alors ministre de la Culture, il conserve l'une des plus importantes collections impressionnistes et fauves de France: Eugène Boudin, Claude Monet, Camille Pissarro, Auguste Renoir, Raoul Dufy et Georges Braque y côtoient des artistes plus récents. Depuis le 28 novembre 2026, ce musée que beaucoup de familles havraises connaissent déjà a changé de visage, et c'est une bonne raison d'y retourner avec des enfants, même sans être spécialiste de peinture.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Un accrochage entièrement renouvelé, par thèmes plutôt que par écoles
+
+Pour la première fois depuis l'ouverture du musée, l'ensemble des collections permanentes a été réaccroché. Au lieu de suivre l'ordre chronologique des écoles, le parcours rapproche les œuvres par affinités, autour de grandes sections: le portrait, le nu, la sculpture, le paysage, la peinture narrative, la nature morte et l'abstraction. Un tiers des œuvres présentées sont inédites ou rarement montrées, restaurées pour l'occasion, comme l'explique [la page officielle de l'exposition et du réaccrochage](https://www.muma-lehavre.fr/fr/node/3267).
+
+Pour des enfants, ce classement par thèmes est plus simple à suivre qu'une histoire de l'art en dates. On compare plutôt qu'on récite: deux paysages de neige signés Monet et Nicolas de Staël, des coques et des voilures chez Manet, Braque, Friesz ou Dufy, des portraits qui se répondent à trois siècles de distance. Le musée le dit lui-même: on ne sent bien que par comparaison. C'est exactement le jeu à proposer aux enfants, en leur demandant ce qui se ressemble et ce qui change d'un tableau à l'autre.
+
+Une précision honnête avant de partir: le parcours comprend une section consacrée au nu, avec des baigneurs et des modèles peints à différentes époques. Chaque famille décidera si elle la traverse, la regarde en passant ou la contourne. Avec de jeunes enfants, les paysages de l'étage, les portraits et la sculpture suffisent largement à une première visite réussie.
+
+## L'exposition Malraux se visite en quatre saisons, jusqu'à l'automne 2027
+
+En parallèle du réaccrochage, l'exposition temporaire « L'Art est une conquête ! André Malraux et l'art moderne, de Degas à Zao Wou-Ki » se déploie en quatre saisons successives, du 28 novembre 2026 au 31 octobre 2027. La première, « Le Musée imaginaire », court jusqu'au 7 février 2027 et revient sur la jeunesse de Malraux, son éblouissement devant Degas et ses années cubistes, avec des prêts des musées d'Orsay et de Lyon. Suivront « L'Intemporel » du 20 février au 9 mai 2027, « Les Voix du silence » du 22 mai au 1er août 2027, puis « L'Anti-destin » du 18 septembre au 31 octobre 2027, comme le détaille [le calendrier des visites du MuMa](https://www.muma-lehavre.fr/fr/evenement-type/visite?page=2).
+
+Concrètement, une visite pendant les vacances de Noël ou d'hiver montre la saison 1, et un retour au printemps ou à l'été montrera autre chose, sans repayer pour un musée identique. Attention en revanche à ne pas promettre aux enfants l'exposition « Monet au Havre »: elle s'est terminée le 27 septembre 2026. Les Monet visibles aujourd'hui sont ceux des collections permanentes, réaccrochés parmi les paysages.
+
+## Le parcours à privilégier selon l'âge
+
+Avec des enfants de 4 à 6 ans, visez court: les paysages de l'étage, face à la grande cimaise des œuvres de l'atelier d'Eugène Boudin, puis la sculpture, où les formes se regardent en tournant autour. Une heure suffit, et la sortie se prolonge naturellement par une promenade sur le front de mer ou la plage de galets toute proche.
+
+Entre 7 et 13 ans, ajoutez les portraits et la nature morte, et transformez la visite en enquête: retrouver un bateau, un fruit, un visage qui regarde le visiteur. Le musée propose aussi, selon le programme du moment, des visites dessinées pour les 7 à 13 ans, à faire sans les parents et sur réservation, comme celle organisée pendant [les vacances de Noël au MuMa](https://www.muma-lehavre.fr/fr/blog/les-vacances-de-noel-au-muma-3). Les ateliers enfants des vacances scolaires partent vite: mieux vaut consulter l'agenda du musée avant de fixer la date de la sortie.
+
+Pour les adolescents et les parents, la visite commentée de 45 minutes qui parcourt à la fois les collections réaccrochées et la saison en cours donne les clés sans transformer la sortie en cours magistral. Il existe aussi des visites « rafales » de 15 minutes certains dimanches, utiles pour orienter ensuite la visite libre.
+
+## Horaires, tarifs et accès
+
+Le MuMa ouvre du mardi au vendredi de 11 h à 18 h, et le samedi et le dimanche de 11 h à 19 h, avec un dernier accès en salle 15 minutes avant la fermeture. Il est fermé le lundi, ainsi que les 1er janvier, 1er mai, 11 novembre et 25 décembre, selon [la fiche du musée sur Musées de Normandie](https://www.musees-normandie.fr/musees-normandie/muma-musee-d-art-moderne-andre-malraux/).
+
+Pendant la période de l'exposition Malraux, jusqu'au 31 octobre 2027, le billet qui donne accès aux collections et à l'exposition en cours est annoncé à 10 € en plein tarif et 6 € en tarif réduit. L'entrée est gratuite pour les moins de 26 ans et pour tous le premier samedi du mois: pour une famille, seuls les billets des adultes de 26 ans et plus sont donc à prévoir, et le premier samedi du mois peut rendre la sortie entièrement gratuite. Vérifiez le tarif du jour choisi sur la billetterie officielle des musées du Havre avant de partir, car les grilles évoluent selon les expositions.
+
+Depuis la gare du Havre, le tramway mène jusqu'à l'Hôtel de Ville, puis le bus de la ligne 7 dessert l'arrêt MuMa. En voiture, un parking gratuit se trouve à proximité. Le musée est intégralement accessible aux personnes à mobilité réduite, avec rampe d'accès et ascenseur, et un fauteuil roulant ainsi que des sièges pliants sont disponibles à l'accueil.
+
+En sortant, la plage, le port de plaisance et le boulevard Clemenceau prolongent la visite sans reprendre la voiture. C'est ce qui fait la force de cette sortie: un grand musée d'art moderne, gratuit pour les enfants et les jeunes, à deux pas de la mer, où l'on peut ne montrer que trois salles et repartir avec l'envie de revenir pour la saison suivante.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -116,8 +162,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
