@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,26 +71,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Médiévales de Provins 2027 en famille: dates, billets et conseils"
-subtitle: Deux jours de fête dans la cité médiévale, avec une nocturne le samedi
-summary: Les Médiévales de Provins reviennent les 29 et 30 mai 2027. Animations, tarifs, accès et conseils pour organiser une journée ou un week-end avec les enfants.
+subtitle: Deux jours de fête dans la cité médiévale, nocturne le samedi et deux spectacles à placer dans la journée
+summary: Les Médiévales de Provins reviennent les 29 et 30 mai 2027. Tarifs de la fête, horaires des spectacles des chevaliers et des rapaces pendant le week-end, accès et conseils pour organiser une journée ou un week-end avec les enfants.
 slug: medievales-de-provins-2027-en-famille-dates-billets-et-conseils
 status: published
 publishedAt: 2026-11-28T22:58:03+01:00
 updatedAt: null
 eventEndsAt: 2027-05-30
 category: evenements
-readingTime: 5
+readingTime: 6
 location:
   city: Provins
   department: Seine-et-Marne
@@ -103,13 +106,15 @@ sources:
     url: https://provins-medievales.com/informations-pratiques/
   - title: "Seine-et-Marne Tourisme: Médiévales de Provins"
     url: https://www.tourisme-seine-et-marne.fr/agenda/757573-medievales-provins/
+  - title: "Provins Tourisme: brochure Groupes Enfants 2027, horaires des spectacles pendant les Médiévales"
+    url: https://provins.net/wp-content/uploads/2026/09/BATWEB_Brochure-Groupes-Enfants-2027_32-pages_A4_compressed.pdf
 affiliate:
   enabled: true
   type: travel
   destination: Provins
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/index.md
   targetSha: 7ebd9a8e05aeace27780a980fd869981173ff53f
@@ -136,35 +141,97 @@ radar:
       - sortie enfants Seine-et-Marne mai 2027
 ---
 
-## Mission retenue
-Refresh de l'article sur les Médiévales de Provins 2027, centré sur les deux spectacles permanents pendant le week-end de la fête: La Légende des Chevaliers et Les Aigles des Remparts.
+<!-- article-image-credit -->
+*Photo: [Thesupermat](https://commons.wikimedia.org/wiki/File:2009_-_f%C3%AAte_m%C3%A9di%C3%A9vale_-_Provins_-_vue_d%27ensemble.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Candidat du snapshot du jour, le plus gros volume des candidats restants (652 impressions au pic, 467 sur les sept derniers jours consolidés, cause de la baisse non établie). Les chutes rapides examinées d'abord ont déjà été écartées aujourd'hui comme à jour (Fécamp, LAEP de l'Yonne, musées gratuits d'Avignon, Deauville), le programme détaillé de la Fête de la Truffe de Sarlat n'est toujours pas publié, et le Forum des Sciences vient d'être rafraîchi. En revanche, l'article de Provins dit encore que les spectacles permanents sont payants en supplément, sans donner leurs horaires pendant la fête, alors que la brochure officielle 2027 de Provins Tourisme les publie désormais pour les 29 et 30 mai. C'est l'information qui permet à une famille de décider si elle ajoute un spectacle, et lequel.
+Les **29 et 30 mai 2027**, la cité médiévale de Provins, en Seine-et-Marne, se transforme en fête à ciel ouvert. Artisans, musiciens, jongleurs et spectacles de rue prennent place au milieu des remparts et des ruelles historiques. Pour les enfants, c'est l'occasion de découvrir le Moyen Âge autrement qu'au musée, au rythme des animations et des rencontres.
 
-## Décision du lecteur
-Décider si la journée de fête suffit, ou s'il vaut la peine de payer un spectacle en plus, choisir entre les chevaliers et les rapaces selon l'âge et les goûts des enfants, et placer la séance dans la journée sans rater la nocturne du samedi ni le retour du dimanche.
+Cette **42e édition des Médiévales de Provins** fait revivre l'ambiance des grandes Foires de Champagne, qui ont marqué la ville aux XIIe et XIIIe siècles. Le rendez-vous est confirmé, mais **le programme détaillé des animations de rue de 2027 n'est pas encore publié**. En revanche, les horaires des deux grands spectacles permanents pendant le week-end de la fête sont déjà connus, ce qui permet de décider dès maintenant si vous ajoutez l'un d'eux à votre journée. Les animations précises, leurs horaires et leurs emplacements devront être vérifiés avant le départ sur la [page de l'événement de Provins Tourisme](https://provins.net/agenda/fete-medievale-provins/).
 
-## Faits à traiter
-- Ajouter les horaires 2027 des deux spectacles pendant les Médiévales, d'après la brochure officielle Groupes Enfants 2027 de Provins Tourisme: La Légende des Chevaliers et Les Aigles des Remparts jouent tous les deux le samedi 29 mai à 14 h, 16 h et 18 h, et le dimanche 30 mai à 13 h, 15 h et 17 h. Chaque spectacle dure environ 45 minutes.
-- Dire clairement la conséquence pratique: les deux spectacles jouent aux mêmes heures, on ne peut pas les voir en même temps; pour voir les deux le même jour, il faut enchaîner deux créneaux, par exemple 14 h puis 16 h le samedi, ce qui laisse peu de temps pour la fête entre les deux. Avec de jeunes enfants, un seul spectacle suffit souvent.
-- Signaler que Les Aigles des Remparts est annoncé comme un nouveau spectacle de fauconnerie, en plein air au Théâtre des Remparts, avec visite de la volerie à l'issue de la représentation; La Légende des Chevaliers se joue en tribunes couvertes au pied des remparts, ce qui compte en cas de pluie ou de soleil fort.
-- Ne pas reprendre les tarifs de la brochure groupes (6,50 € par enfant à partir de 15 enfants): ce sont des tarifs scolaires, pas les tarifs familles. Vérifier les tarifs individuels 2027 sur les billetteries officielles des organisateurs (Equestrio pour les chevaliers, Vol Libre pour les aigles) avant d'affirmer un prix; à défaut de tarif 2027 confirmé, dire que le billet spectacle s'achète en supplément et inviter à vérifier le tarif du jour, sans recopier le tarif 2026 comme s'il valait pour 2027.
-- Garder la prudence existante: le programme détaillé des animations de rue 2027 reste annoncé « à venir » sur la page officielle de Provins Tourisme; ne pas présenter les horaires des spectacles comme le programme complet de la fête.
-- Conserver sans les affaiblir: dates des 29 et 30 mai 2027, nocturne du samedi jusqu'à minuit, tarifs de la fête (12 € un jour et 16 € deux jours en ligne, 13 € et 18 € sur place, gratuit pour les moins de 12 ans et les personnes en situation de handicap avec un accompagnateur, 9 € en costume médiéval sur place), absence de billet combiné fête et spectacles, accès train ligne P depuis Paris-Est, parkings et navettes gratuits, tampon pour sortir et revenir, animaux non admis, conseils poussette et affluence à partir de 11 h 30.
-- Ne rien supprimer d'encore vrai pour raccourcir; la longueur n'est pas un objectif.
+## Que peut-on faire avec des enfants aux Médiévales?
 
-## Sources de départ
-- Provins Tourisme, les 42e Médiévales de Provins, dates, tarifs et programme à venir: https://provins.net/agenda/fete-medievale-provins/
-- Provins Tourisme, brochure officielle Groupes Enfants 2027, horaires des spectacles pendant les Médiévales, pages spectacles médiévaux: https://provins.net/wp-content/uploads/2026/09/BATWEB_Brochure-Groupes-Enfants-2027_32-pages_A4_compressed.pdf
-- Billetteries officielles des spectacles à revérifier pour les tarifs individuels 2027: Equestrio et Vol Libre, via les pages spectacles de Provins Tourisme.
+<!-- article-image-body:01 -->
 
-## Affiliation
-Conserver l'hébergement partenaire existant: Hôtel Aux Vieux Remparts, 3 rue Couverte dans la cité médiévale. Identité et chambre familiale Deluxe pour quatre personnes, un grand lit et deux lits simples, revérifiées par repli web, parking privé gratuit signalé par l'hôtel; tarifs, disponibilités et conditions d'annulation pour la nuit du 29 au 30 mai 2027 à vérifier à la réservation, sans les affirmer. Aucun billet partenaire pour la fête ni les spectacles: ils sont vendus par les organisateurs, ne pas ajouter de lien concurrent dans le corps.
+![Forgeron au travail pendant la fête médiévale de Provins en juin 2009](/images/articles/2026/11/medievales-de-provins-2027-en-famille-dates-billets-et-conseils-body-01.webp)
 
-## Continuations internes
-- L'article existant sur La Légende des Chevaliers à Provins prend le relais pour le détail de ce spectacle hors week-end de fête; ne pas le redévelopper ici.
-- Les articles Noël à Provins et Fête de la Moisson restent les relais pour les autres rendez-vous provinois en famille.
+*Photo: [Thesupermat](https://commons.wikimedia.org/wiki/File:2009_-_f%C3%AAte_m%C3%A9di%C3%A9vale_-_Provins_-_un_forgeron.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+L'intérêt de la fête tient à la diversité de ce que l'on rencontre en se promenant: métiers d'art, artisans au travail, personnages costumés, jeux, théâtre de rue et musiques médiévales. L'édition 2027 annonce ces grandes familles d'animations, mais leur répartition exacte dans la ville reste à préciser.
+
+Avec de jeunes enfants, privilégiez les découvertes courtes et visuelles: regarder un artisan fabriquer un objet, écouter quelques morceaux, puis changer d'endroit si l'attention baisse. Les plus grands pourront s'intéresser aux reconstitutions et aux savoir-faire présentés, ou suivre plusieurs animations au fil de la journée.
+
+La fête se déploie dans la **ville haute**, le quartier historique de Provins. Ce n'est pas un spectacle unique avec un début et une fin: on peut explorer les rues et choisir les étapes qui attirent la famille. Gardez donc une certaine souplesse plutôt que de vouloir enchaîner toutes les représentations.
+
+## Samedi ou dimanche: quelle formule choisir?
+
+**Le samedi 29 mai**, les festivités sont annoncées de **9 h à minuit environ**, avec une nocturne. C'est le choix le plus intéressant pour les familles qui souhaitent découvrir l'ambiance de fin de journée, à condition de prévoir une pause ou un retour à l'hébergement pour les enfants qui fatiguent vite.
+
+**Le dimanche 30 mai**, les horaires annoncés dans la [FAQ de l'organisateur](https://provins-medievales.com/en/practical-information/) vont de **9 h à 17 h environ**. La journée plus courte se prête bien à une visite concentrée sur quelques animations, notamment avec de jeunes enfants ou pour ceux qui rentrent chez eux le soir.
+
+Dans les deux cas, **arriver tôt** facilite les déplacements. L'organisateur signale que les passages deviennent particulièrement chargés à partir d'environ **11 h 30**. Une poussette n'est pas interdite, mais un porte-bébé peut être plus pratique dans les rues fréquentées. Horaires et dispositions restent susceptibles d'évoluer.
+
+## Quel budget prévoir, et que comprend le billet?
+
+Pour 2027, [Provins Tourisme annonce](https://provins.net/agenda/fete-medievale-provins/) les tarifs suivants:
+
+- **Billet un jour:** 12 € en ligne ou 13 € sur place.
+- **Billet deux jours:** 16 € en ligne ou 18 € sur place.
+- **Enfants de moins de 12 ans:** entrée gratuite, également confirmée par [Seine-et-Marne Tourisme](https://www.tourisme-seine-et-marne.fr/agenda/757573-medievales-provins/).
+- **Visiteurs en costume médiéval complet:** tarif réduit de 9 € pour un jour, annoncé sur place, avec des conditions vestimentaires précises.
+
+L'organisateur affiche encore des documents de 2026. Vérifiez les conditions définitives avant de réserver. L'office de tourisme annonce également la gratuité pour les personnes en situation de handicap et un accompagnateur.
+
+Le billet de la fête permet de profiter des animations intégrées aux Médiévales. En revanche, les visites de monuments et les spectacles permanents de Provins, notamment **La Légende des Chevaliers** et **Les Aigles des Remparts**, sont **payants en supplément**. L'organisateur précise qu'il n'existe pas de billet combinant l'entrée aux Médiévales avec ces prestations. Une journée consacrée uniquement à la fête permet donc d'éviter ces dépenses additionnelles.
+
+## Faut-il ajouter un spectacle, et lequel?
+
+Pendant le week-end des Médiévales, les deux spectacles permanents jouent à des horaires spéciaux, publiés par Provins Tourisme dans sa [brochure officielle 2027](https://provins.net/wp-content/uploads/2026/09/BATWEB_Brochure-Groupes-Enfants-2027_32-pages_A4_compressed.pdf). Chacun dure **environ 45 minutes**.
+
+- **Samedi 29 mai:** séances à **14 h, 16 h et 18 h** pour les deux spectacles.
+- **Dimanche 30 mai:** séances à **13 h, 15 h et 17 h** pour les deux spectacles.
+
+Le point important pour organiser la journée: **les deux spectacles jouent aux mêmes heures**. On ne peut donc pas les voir en même temps. Pour assister aux deux le même jour, il faut enchaîner deux créneaux, par exemple 14 h puis 16 h le samedi, ce qui laisse peu de temps pour profiter de la fête entre les deux, une fois le trajet et l'installation comptés. Avec de jeunes enfants, un seul spectacle suffit souvent, et la fête elle-même occupe déjà largement la journée.
+
+**La Légende des Chevaliers** est le spectacle équestre au pied des remparts: joutes, cavalcades, cascades et combats, en **tribunes couvertes**, ce qui compte en cas de pluie ou de soleil fort. L'accès aux tribunes ouvre 30 minutes avant le début, et les enfants de moins de 4 ans y entrent gratuitement selon la billetterie de l'organisateur. Pour le détail de ce spectacle en dehors du week-end de fête, notre article sur [La Légende des Chevaliers à Provins en famille](/articles/evenements/la-legende-des-chevaliers-a-provins-en-famille-tarifs-horaires-et-conseils-2026/) prend le relais.
+
+**Les Aigles des Remparts** est annoncé comme un **nouveau spectacle de fauconnerie**, en **plein air au Théâtre des Remparts**: buses, faucons, aigles, vautours et oiseaux nocturnes volent entre ciel et remparts, avec une **visite de la volerie à l'issue de la représentation**, pour admirer 80 rapaces de 20 espèces différentes. C'est le choix qui plaît souvent aux enfants fascinés par les animaux, mais il se joue dehors, sans tribune couverte.
+
+Côté budget, retenez que chaque spectacle se paie en plus du billet de la fête, auprès de son organisateur. Les tarifs individuels 2027 de ces séances n'étant pas encore affichés de façon confirmée, vérifiez le tarif du jour sur la billetterie du spectacle choisi avant de réserver, plutôt que de vous fier aux prix des années précédentes. Ces horaires de spectacles ne sont pas le programme complet de la fête: les animations de rue 2027 restent annoncées « à venir » par Provins Tourisme.
+
+Un repère simple pour trancher: le samedi, une séance de 14 h ou 16 h laisse la soirée libre pour la nocturne, tandis que celle de 18 h enchaîne directement sur la fin de journée. Le dimanche, la séance de 13 h ou 15 h laisse une marge confortable avant la fin de la fête vers 17 h; celle de 17 h commence au moment où la fête se termine.
+
+## Venir à Provins et circuler pendant la fête
+
+<!-- article-image-body:02 -->
+
+![Porte Saint-Jean à Provins pendant la fête médiévale de juin 2009](/images/articles/2026/11/medievales-de-provins-2027-en-famille-dates-billets-et-conseils-body-02.webp)
+
+*Photo: [Thesupermat](https://commons.wikimedia.org/wiki/File:2009_-_f%C3%AAte_m%C3%A9di%C3%A9vale_-_Provins_-_la_porte_Saint-Jean.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+**Depuis Paris en transport en commun**, la solution directe indiquée par l'organisateur est le **train de la ligne P au départ de Paris-Est, direction Provins**. Consultez les horaires de retour pour le jour choisi, en particulier si vous comptez rester à la nocturne. Des petits trains touristiques payants sont également annoncés pour rejoindre les abords de la fête depuis la gare; leurs horaires et tarifs doivent être reconfirmés pour l'édition 2027.
+
+**En voiture**, des parkings gratuits sont prévus autour de Provins, avec des **navettes gratuites** vers la fête. Suivez le plan d'accès actualisé à l'approche du week-end: les plans actuellement téléchargeables sur le site peuvent encore porter la date de 2026.
+
+**Pour les personnes en fauteuil roulant**, les navettes gratuites annoncées ne sont pas adaptées. L'organisateur recommande de préparer le déplacement avec son équipe au **01 64 00 39 39**.
+
+Toutes ces informations d'accès, ainsi que les consignes mises à jour, sont réunies dans les [informations pratiques officielles des Médiévales](https://provins-medievales.com/informations-pratiques/).
+
+## Repas, pauses et quelques règles à connaître
+
+Des restaurants et des stands de restauration sont prévus pendant la fête. Il n'y a pas d'aire de pique-nique dédiée dans l'enceinte de l'événement, mais il est possible de pique-niquer dans la cité médiévale. Comme certains achats auprès des exposants se règlent plus facilement en espèces et qu'il y a peu de distributeurs dans le périmètre, prévoir un peu de liquide évite un détour.
+
+Après une première entrée, les sorties et retours dans la fête sont autorisés grâce à un système de tampon, avec un nouveau contrôle de sécurité à chaque passage. C'est utile pour faire une pause hors de l'agitation. Les animaux domestiques ne sont pas admis, et les répliques d'armes sont interdites, même pour compléter un costume.
+
+## Rester sur place après la nocturne
+
+Pour profiter de l'ambiance du samedi soir sans prévoir un long trajet de retour, l'[Hôtel Aux Vieux Remparts](https://www.booking.com/hotel/fr/aux-vieux-remparts.fr.html), situé rue Couverte dans la cité médiévale, propose notamment une chambre familiale Deluxe avec un lit double et deux lits simples, et un parking privé gratuit pour ses clients. Vérifiez les disponibilités pour la nuit du 29 au 30 mai, la capacité adaptée à votre famille et les conditions de réservation au moment de réserver.
+
+Si Provins vous donne envie d'y revenir à un autre moment de l'année, la [Fête de la Moisson](/articles/evenements/fete-moisson-provins-2026-famille/) et [Noël à Provins](/articles/evenements/noel-a-provins-2026-en-famille-marche-medieval-ou-visite-guidee/) sont les autres rendez-vous provinois à découvrir en famille.
 
 ## Article source exact à préserver et améliorer
 
