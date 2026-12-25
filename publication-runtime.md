@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,80 +14,151 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Bas-Rhin
 - Région: Grand Est
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Obernai en famille, dans le Bas-Rhin. Titre de travail : « Obernai en famille : vieille ville, Mont Sainte-Odile et parc de la Léonardsau le temps d'un week-end ». Angle principal : faire d'Obernai une base de séjour familial sur la route des vins d'Alsace, entre centre historique à taille d'enfant, nature proche et excursion au Mont Sainte-Odile, plutôt qu'une simple halte photo. Obernai est une cité médiévale et Renaissance au pied des Vosges, au sud-ouest de Strasbourg, avec place du Marché, beffroi, puits à six seaux, remparts et maisons à colombages. Le sujet se visite toute l'année, avec des nuances saisonnières à expliquer clairement.
-
-## Besoin du lecteur
-Le lecteur doit pouvoir décider combien de temps rester à Obernai avec des enfants, quoi voir dans la vieille ville sans courir, comment combiner Mont National, sentier de l'Ehn, parc de la Léonardsau et Mont Sainte-Odile, et ce qui reste possible selon la saison et la météo, y compris un plan pluie comme l'espace aquatique L'O. Il doit aussi comprendre les accès sans voiture ou avec, les limites avec poussette pour les sentiers et le mur païen, et où dormir dans le centre pour transformer la sortie en week-end. Ne pas réduire l'article au marché de Noël, déjà passé pour l'essentiel, ni à la seule dégustation de vin.
-
-## Valeur éditoriale
-La matière est riche et distincte des articles récents du Bas-Rhin, très centrés sur Strasbourg, Sélestat et le Haut-Koenigsbourg : aucun article récent ne traite Obernai. Fam Space peut apporter un vrai tri familial : centre historique libre et compact, parc de la Léonardsau de 8 hectares ouvert toute l'année et gratuit mais château ouvert seulement d'avril à octobre certains après-midis, Mont Sainte-Odile en accès libre avec terrasse, chapelles et mur païen de 11 km selon l'office de tourisme, et bus Fluo 257 Strasbourg - Obernai - Mont Sainte-Odile dont la saison et les horaires exacts doivent être revérifiés sur la source du réseau avant affirmation. Points de vigilance pour la rédaction : ne pas promettre le château de la Léonardsau en hiver, ne pas présenter la ligne 257 comme permanente sans preuve datée, distinguer visite libre du sanctuaire et respect des offices, et vérifier marché hebdomadaire, stationnement et tarifs datés sur les sources officielles.
-
-## Affiliation
-Hébergement pertinent et vérifié pour un week-end en famille dans le centre. Agoda, page Obernai listant notamment l'Hôtel Le Colombier et l'Hôtel La Diligence dans le centre historique : https://www.agoda.com/city/obernai-fr.html . Secours Trip.com, fiche de l'Hôtel La Cloche, 90 rue du Général Gouraud à Obernai, avec duplex familial pour 4 personnes indiqué sur la fiche : https://sg.trip.com/hotels/obernai-hotel-detail-4381520/htel-de-la-cloche/ . L'identité de La Cloche est corroborée par l'office de tourisme d'Obernai, qui indique aussi une chambre familiale ; les tarifs, disponibilités et conditions d'annulation ne sont pas affirmés ici et devront être revérifiés à la réservation. La fiche Booking.com exacte n'a pas été retrouvée par la recherche web de ce passage : ne pas inventer d'URL Booking ni Expedia, et revérifier la fiche partenaire exacte à la phase suivante avant tout lien. Excursion GetYourGuide « Trésors d'Alsace : Obernai, Barr, Mittelbergheim et Mont Sainte-Odile » vérifiée mais écartée comme recommandation principale : départ de Strasbourg, dégustation de vin au programme et note faible sur la fiche consultée, donc peu adaptée comme conseil familial central. URL consultée, à ne pas retenir sans nouvelle vérification : https://www.getyourguide.com/fr-fr/barr-l215927/visite-tresors-d-alsace-obernai-barr-mittelbergheim-et-mont-saint-odile-t1066942/
-
-## Sources de départ
-- Office de tourisme d'Obernai, histoire et patrimoine du centre, dont beffroi et puits à six seaux : https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Obernai/History.html
-- Office de tourisme d'Obernai, Mont Sainte-Odile, tombeau, chapelles, terrasse et mur païen : https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Around-Obernai/Mont-Sainte-Odile.html
-- Sanctuaire du Mont Sainte-Odile, site officiel, à utiliser pour horaires et règles du lieu : http://www.mont-sainte-odile.com/
-- Domaine de la Léonardsau, questions fréquentes officielles, parc toute l'année et château d'avril à octobre : https://www.leonardsau.fr/informations-pratiques/faq/
-- Office de tourisme d'Obernai, réseau Fluo et ligne 257 vers Obernai et le Mont Sainte-Odile, saison et horaires à confirmer sur le réseau : https://www.tourisme-obernai.fr/En/Getting-around/Reseau-FLUO-Intercity-Buses.html
-- Office de tourisme d'Obernai, espace aquatique L'O, plan famille et pluie : https://www.tourisme-obernai.fr/Fr/Voir-faire/Loisirs-sports-detente/Bien-etre-spa.html?fiche=220002924&date_debut_fiche=&date_fin_fiche=&pdf=ok
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Obernai en famille: vieille ville, Mont Sainte-Odile et parc de la Léonardsau le temps d'un week-end"
+subtitle: "Une base à taille d'enfant sur la route des vins d'Alsace, entre centre historique, nature proche et excursion en hauteur"
+summary: "Obernai se visite en famille sans courir: vieille ville compacte, parc de la Léonardsau, Mont Sainte-Odile et plan pluie, le temps d'un week-end."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Obernai en famille"
+  - "week-end Obernai enfants"
+  - "Mont Sainte-Odile famille"
+  - "parc de la Léonardsau"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Obernai"
+  department: "Bas-Rhin"
+  region: "Grand Est"
+reviewAt: "2027-04-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Office de tourisme d'Obernai, histoire et patrimoine du centre"
+    url: "https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Obernai/History.html"
+  - title: "Office de tourisme d'Obernai, Mont Sainte-Odile et mur païen"
+    url: "https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Around-Obernai/Mont-Sainte-Odile.html"
+  - title: "Domaine de la Léonardsau, questions fréquentes officielles"
+    url: "https://www.leonardsau.fr/informations-pratiques/faq/"
+  - title: "Office de tourisme d'Obernai, marché hebdomadaire du jeudi"
+    url: "https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Programme-of-events/All-events.html?fiche=220003609&date_debut_fiche=02/07/2026&date_fin_fiche=02/07/2026&pdf=ok"
+  - title: "Ville d'Obernai, parkings et accès au centre"
+    url: "https://www.obernai.fr/Fr/Divertir/Manifestations/Marche-Noel-Obernai.html"
+  - title: "CTBR, fiche horaires ligne 257 Mont Sainte-Odile - Strasbourg"
+    url: "https://www.ctbr67.fr/wp-content/uploads/2026/08/67R257.pdf"
+  - title: "L'O, espace aquatique d'Obernai, site officiel"
+    url: "http://www.lo-obernai.fr/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Obernai, dans le Bas-Rhin, est une cité médiévale et Renaissance au pied des Vosges, au sud-ouest de Strasbourg, sur la route des vins d'Alsace. Pour une famille, son intérêt n'est pas seulement de cocher une belle place en passant: le centre historique est compact, la nature commence à quelques minutes à pied, et le Mont Sainte-Odile, le sanctuaire perché au-dessus de la plaine d'Alsace, se rejoint en excursion à la demi-journée. Une journée suffit pour la vieille ville et un parc. Deux jours permettent d'ajouter le Mont Sainte-Odile sans transformer le week-end en course.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## La vieille ville, sans courir
+
+Le cœur d'Obernai se parcourt à pied, en boucle courte, ce qui convient bien aux enfants qui marchent encore par petites étapes. La place du Marché concentre l'essentiel: l'Hôtel de Ville, la Halle aux Blés, le beffroi et le puits à six seaux, daté de 1579, font partie des bâtiments Renaissance qui ont marqué l'âge d'or de la ville au XVIe siècle, comme le rappelle [l'office de tourisme d'Obernai](https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Obernai/History.html). Autour, les maisons à colombages et les ruelles du centre se regardent en flânant plutôt qu'en suivant un programme.
+
+Les remparts offrent une promenade plus au calme, avec de la verdure, quand les places sont animées. Le parc municipal, proche du centre historique, joue le même rôle de pause: pique-nique, jeux libres et ombre avant de repartir. Avec une poussette, le centre reste le terrain le plus simple du séjour; ce sont les sentiers de colline et de forêt, plus loin, qui demandent de changer d'équipement.
+
+Si votre séjour tombe un jeudi, le marché hebdomadaire du jeudi matin, mentionné dans les archives dès 1301 selon [l'office de tourisme](https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Programme-of-events/All-events.html?fiche=220003609&date_debut_fiche=02/07/2026&date_fin_fiche=02/07/2026&pdf=ok), donne une autre raison de rester dormir sur place plutôt que de passer en coup de vent. Vérifiez l'emplacement et les horaires du moment avant de partir, car ils ont évolué récemment, et prévoyez de circuler à pied dans le périmètre du marché.
+
+## Prendre de la hauteur: Mont National et sentier de l'Ehn
+
+Obernai n'est pas qu'une ville de plaine. Le Mont National, colline de vignes au-dessus de la ville, offre un point de vue sur les toits, le piémont et une partie de la plaine d'Alsace. C'est une montée courte mais réelle: de bonnes chaussures valent mieux que des sandales, et une poussette n'y a pas sa place. Pour les plus jeunes, le parc municipal et les remparts donnent déjà le sentiment d'espace sans la grimpette.
+
+Dans l'autre direction, le sentier de l'Ehn suit la rivière du même nom au départ du parc municipal. Il sert aussi de chemin vers le domaine de la Léonardsau: le domaine annonce environ 45 minutes de promenade depuis le centre-ville en passant par le parc municipal, le parcours de santé le long de l'Ehn et la voie verte. Avec des enfants, comptez plus large, et gardez cette marche pour un jour où personne n'est déjà fatigué. Le retour peut se faire par le même chemin, ce qui permet de faire demi-tour à tout moment sans être coincé dans une boucle.
+
+## Le parc de la Léonardsau, le bon plan gratuit
+
+À 4 km du centre-ville, au pied du Mont Sainte-Odile, le domaine de la Léonardsau associe un château restauré et un parc paysager de 8 hectares, propriété de la Ville d'Obernai. C'est souvent l'étape qui fait la différence avec des enfants: de l'espace, des jardins variés, un étang, des fontaines et des tables de pique-nique, sans billet d'entrée.
+
+Le point à retenir est la différence entre le parc et le château, expliquée dans la [foire aux questions officielle du domaine](https://www.leonardsau.fr/informations-pratiques/faq/). Le parc est ouvert toute l'année, gratuitement et sans réservation, de 7 h à 22 h du 1er avril au 31 octobre et de 8 h à 19 h du 1er novembre au 31 mars. Le château, lui, ne se visite en accès libre et gratuit que d'avril à octobre, certains mercredis, vendredis, samedis et le premier dimanche du mois, l'après-midi. En hiver, venez donc pour le parc, pas en promettant le château aux enfants.
+
+Le domaine conseille environ une heure pour le tour du parc, et deux à trois heures pour le parc et le château ensemble. Certaines allées peuvent être humides après la pluie: chaussures confortables conseillées. Les cheminements du parc sont adaptés aux personnes à mobilité réduite, et un parking gratuit de 120 places se trouve à l'entrée. En revanche, il n'y a ni buvette ni petite restauration sur place, seulement une fontaine à eau potable: emportez le goûter ou le pique-nique.
+
+## Le Mont Sainte-Odile, l'excursion du week-end
+
+Au-dessus d'Obernai, le Mont Sainte-Odile est le haut lieu spirituel de l'Alsace, dédié à sainte Odile, patronne de la région. On y visite le tombeau de sainte Odile, la chapelle des Larmes, la chapelle des Anges et la terrasse, qui ouvre un panorama sur la plaine d'Alsace, comme le décrit [l'office de tourisme](https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Around-Obernai/Mont-Sainte-Odile.html). La source dite miraculeuse demande environ 15 minutes de marche supplémentaire.
+
+Deux précisions évitent les déceptions. D'abord, c'est un lieu de pèlerinage vivant: la visite libre se fait dans le respect des offices et des personnes en prière, ce qui s'explique simplement aux enfants avant d'entrer. Ensuite, l'altitude change la météo: il peut faire nettement plus frais et plus venteux sur le plateau qu'à Obernai, même en été. Une couche de plus dans le sac règle la plupart des cas.
+
+Autour du plateau court le mur païen, une enceinte de pierre sèche de 11 km au total, large de 1,6 à 1,8 m et haute par endroits de 3 m. En faire le tour entier est une vraie randonnée, pas une promenade d'après-déjeuner avec de jeunes enfants. Le bon usage familial consiste à en suivre un tronçon, puis à revenir sur ses pas. Le terrain est forestier et irrégulier: porte-bébé plutôt que poussette, et demi-tour dès que les jambes fatiguent.
+
+## Et s'il pleut: l'espace aquatique L'O
+
+Le plan pluie le plus simple reste l'espace aquatique L'O, à Obernai même. Le [site officiel](http://www.lo-obernai.fr/) décrit un bassin sportif de 25 m, un bassin ludique de 510 m², un bassin petite enfance avec jeux d'eau et, en saison, un bassin extérieur avec pentagliss. Les horaires et les tarifs varient selon les périodes et les espaces: vérifiez-les sur le site officiel le jour même plutôt que de vous fier à un horaire recopié ailleurs. C'est aussi une bonne fin de journée après une matinée de visite, quand les enfants ont encore de l'énergie mais plus envie de marcher.
+
+## Venir et se garer
+
+Sans voiture, Obernai est facile depuis Strasbourg: la gare est proche du centre, et les trains directs mettent environ 30 minutes, selon les informations d'accès du domaine de la Léonardsau. C'est l'option la plus simple pour un week-end centré sur la vieille ville, le parc municipal et le sentier de l'Ehn.
+
+Pour le Mont Sainte-Odile sans voiture, la ligne 257 du réseau Fluo Grand Est relie Strasbourg, Obernai et le Mont Sainte-Odile, mais le prolongement jusqu'au sanctuaire ne fonctionne pas comme un bus urbain permanent: il dépend des jours et des périodes. Consultez la [fiche horaires officielle de la ligne 257](https://www.ctbr67.fr/wp-content/uploads/2026/08/67R257.pdf) pour votre date précise, et vérifiez l'horaire de retour avant de monter, pas une fois là-haut.
+
+En voiture, la Ville d'Obernai indique plusieurs parkings gratuits à quelques minutes à pied du centre, dont ceux des Remparts, de la rue Poincaré, du Stade et de l'Altau, ainsi que le parking payant Sainte-Odile, de 212 places, au centre-ville, comme le précise la [page municipale d'accès](https://www.obernai.fr/Fr/Divertir/Manifestations/Marche-Noel-Obernai.html). En période de marché de Noël ou de forte affluence, les parkings gratuits périphériques évitent de tourner dans les ruelles du centre avec des enfants impatients à l'arrière.
+
+## Où dormir pour en faire un vrai week-end
+
+Dormir dans le centre historique change le séjour: on profite de la vieille ville le matin et en soirée, quand les visiteurs de passage sont repartis, et tout se fait à pied. Pour une famille, cherchez en priorité une chambre familiale ou un duplex dans le centre, et vérifiez à la réservation la literie réelle pour les enfants, le petit-déjeuner et les conditions d'annulation, qui varient selon les dates. Si vous venez en voiture, demandez aussi où se garer: dans le centre, ce point compte autant que la taille de la chambre.
+
+Le bon rythme tient en deux journées: vieille ville, remparts et parc municipal le premier jour, avec le marché si c'est un jeudi; Léonardsau ou Mont Sainte-Odile le second, selon la saison et la météo, en gardant L'O en réserve. Obernai récompense ceux qui restent une nuit: c'est là que la halte photo devient un vrai week-end de famille.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -116,4 +187,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
