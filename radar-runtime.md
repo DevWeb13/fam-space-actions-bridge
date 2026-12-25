@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Forum des Sciences à Villeneuve-d'Ascq en famille: que choisir selon l'âge ?"
-subtitle: "Planétarium, expositions et enquêtes: âges, durées, tarifs et programmation"
-summary: Dès 2 ans, le Forum des Sciences près de Lille propose ateliers, planétarium et enquêtes. Les âges, durées, tarifs et réservations pour préparer la visite.
+subtitle: "Vacances de Noël et début janvier: séances restantes, âges, tarifs et dimanche gratuit"
+summary: "Forum des Sciences près de Lille: séances du 29 au 31 décembre 2026, ateliers gratuits, dimanche 3 janvier 2027 gratuit, âges et tarifs selon vos enfants."
 slug: forum-des-sciences-a-villeneuve-d-ascq-en-famille-que-choisir-selon-l-age
 status: published
 publishedAt: 2026-11-02T00:03:12+01:00
@@ -112,24 +115,22 @@ sources:
     url: https://forumdepartementaldessciences.fr/informations-pratiques/quand-et-comment-venir/
   - title: Forum des Sciences - Accessibilité
     url: https://forumdepartementaldessciences.fr/informations-pratiques/accessibilite/
-  - title: Forum des Sciences - Accueil et état de la billetterie
-    url: https://forumdepartementaldessciences.fr/
   - title: Forum des Sciences - Ça capte !
     url: https://forumdepartementaldessciences.fr/evenements/ca-capte/
-  - title: Forum des Sciences - Ateliers vacances
+  - title: Forum des Sciences - Ateliers vacances et billetterie
     url: https://forumdepartementaldessciences.fr/agenda/les-ateliers-vacances/
-  - title: Forum des Sciences - Dimanche gratuit du 6 décembre
-    url: https://forumdepartementaldessciences.fr/evenements/le-forum-des-sciences-est-gratuit/
+  - title: Département du Nord - Sorties des vacances de Noël
+    url: https://info.lenord.fr/faites-le-plein-d-idees-de-sorties-pour-les-vacances
   - title: Lille City Pass - Conditions de visite du Forum
     url: https://www.citypass.lillemetropole.fr/fr/prestation/18-visite-du-forum-departemental-des-sciences
 affiliate:
   enabled: true
   type: travel
   destination: Villeneuve-d'Ascq
-reviewAt: 2026-12-07
+reviewAt: 2027-01-04
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/activites/(2026)/(11)/forum-des-sciences-a-villeneuve-d-ascq-en-famille-que-choisir-selon-l-age/index.md
   targetSha: 2c209dac20e68ca29b032afc8b66eda779ae4328
@@ -156,35 +157,89 @@ radar:
       - activités scientifiques enfants Nord
 ---
 
-## Mission retenue
-Refresh de l'article Forum départemental des Sciences à Villeneuve-d'Ascq : le remettre à jour pour les vacances de Noël en cours et le début janvier 2027, sans changer son angle par âge.
+À Villeneuve-d'Ascq, près de Lille, le Forum départemental des Sciences permet aux enfants d'explorer les couleurs, les oiseaux, l'astronomie ou des énigmes scientifiques. Certaines activités commencent dès 2 ans, d'autres demandent d'avoir 7, 9 ou 12 ans. Choisissez selon l'âge des enfants et vérifiez la séance réellement programmée à votre date de visite: les ateliers ponctuels ne suivent pas forcément le calendrier des expositions. Pendant ces vacances, les séances restantes se concentrent du mardi 29 au jeudi 31 décembre 2026, avec une fermeture exceptionnelle à 16 h le jeudi 31.
 
-## Pourquoi cette mission
-Les quatre articles en baisse rapide sont récents (2 au 14 décembre), complets et sans lacune indépendante vérifiée. Parmi les autres candidats, celui-ci est en potentiel de recherche (position moyenne proche de 7, aucun clic sur la fenêtre récente) et contient des informations datées déjà passées : le programme gratuit du dimanche 6 décembre 2026 est encore détaillé, et les ateliers de vacances sont annoncés vaguement « à partir du 23 décembre ». Les séances restantes des 29 au 31 décembre et le premier dimanche gratuit de janvier donnent une amélioration concrète et immédiate pour les familles.
+## De 2 à 6 ans: trois expériences différentes
 
-## Décision du lecteur
-Savoir quelle activité réserver selon l'âge de chaque enfant entre le 29 décembre et la mi-janvier, à quelle heure, pour quel prix, et si le dimanche 3 janvier 2027 gratuit vaut le déplacement.
+**De 2 à 4 ans, l'Espace d'Atom** invite les tout-petits à découvrir les couleurs avec un adulte. Après un temps collectif animé par une médiatrice, ils expérimentent dans de petits ateliers sensoriels à leur rythme. La séance dure **1 heure**, avec **16 participants maximum**. Cette activité est annoncée jusqu'au **17 janvier 2027**: ce sont ses dernières semaines. [Découvrir l'Espace d'Atom](https://forumdepartementaldessciences.fr/activites/espace-datom/).
 
-## Faits à traiter
-- Retirer le détail du programme du 6 décembre 2026, passé. Le remplacer par la gratuité du premier dimanche du mois appliquée au dimanche 3 janvier 2027, confirmée par la page officielle des tarifs ; ne pas inventer le programme de séances de ce jour-là s'il n'est pas publié, inviter à le confirmer par téléphone.
-- Préciser les ateliers gratuits restants : « La fresque des écrans » dès 11 ans le mercredi 30 décembre à 14 h 30, et « Décrypter l'information à l'ère des réseaux sociaux » dès 13 ans le même jour à 16 h, selon le Département du Nord.
-- Ajouter l'atelier « Autour du vol », absent de l'article : du mardi 29 au jeudi 31 décembre à 14 h 30 et 16 h 30, une seule séance à 14 h 30 le jeudi 31, tarif 5 €, selon le Département du Nord. Vérifier l'âge conseillé sur la source avant de l'affirmer.
-- « Boule de plumes » : garder les séances restantes du 29 au 31 décembre ; l'article annonce 14 h 15, 15 h 30 et 16 h 45, le Département du Nord annonce 14 h, 15 h 30 et 16 h 45. Trancher avec la fiche officielle du Forum ou signaler la confirmation par téléphone, sans affirmer les deux.
-- Mettre en avant la fin proche de l'Espace d'Atom (2 à 4 ans) et de Croque Couleurs (3 à 6 ans), annoncés jusqu'au 17 janvier 2027 : dernières semaines pour en profiter.
-- Re-vérifier la billetterie en ligne : l'article signale des indications contradictoires ; la page officielle des tarifs propose désormais un lien de réservation en ligne. Dire ce qui est réellement constaté, garder le téléphone 03 59 73 96 00 pour les ateliers à jauge limitée.
-- Préserver tout le reste qui fonctionne : choix par âge, planétarium, Enigma, Ça capte !, tarifs et Pass tribu, accès, accessibilité, hébergements existants.
+**De 3 à 6 ans, Croque Couleurs** propose une exposition interactive pour jouer avec les couleurs et comprendre comment on les perçoit. La visite est accompagnée par un médiateur, dure **1 h 15** et accueille **16 personnes** par séance. Elle est programmée jusqu'au **17 janvier 2027**, là aussi pour ses dernières semaines. [Voir Croque Couleurs](https://forumdepartementaldessciences.fr/activites/croque-couleurs/).
 
-## Sources de départ
-- Forum des Sciences, ouverture et tarifs : https://forumdepartementaldessciences.fr/informations-pratiques/ouverture-et-tarifs/
-- Département du Nord, sorties des vacances : https://info.lenord.fr/faites-le-plein-d-idees-de-sorties-pour-les-vacances
-- Forum des Sciences, Boule de plumes : https://forumdepartementaldessciences.fr/evenements/boule-de-plumes/
+**Tous à plumes !**, accessible à tous les âges, permet de découvrir les oiseaux en **1 h 15 environ**. L'exposition reste annoncée jusqu'au **29 août 2027**. Elle ne doit pas être confondue avec **Boule de plumes**, atelier sensoriel d'**1 heure** pour les **3 à 6 ans accompagnés**, limité à **16 personnes** et inclus dans le billet de l'exposition. Le Département du Nord annonce les séances restantes du **29 au 31 décembre 2026, à 14 h, 15 h 30 et 16 h 45**. La [fiche de Boule de plumes](https://forumdepartementaldessciences.fr/evenements/boule-de-plumes/) ne reprend pas ces horaires: confirmez le créneau choisi auprès de l'accueil, surtout le jeudi 31 décembre, jour de fermeture à 16 h. [Découvrir Tous à plumes !](https://forumdepartementaldessciences.fr/activites/tous-a-plumes/).
 
-## Affiliation
-Conserver les deux hébergements existants, pertinents pour un week-end Lille / Villeneuve-d'Ascq. Aucun prix ni disponibilité par dates affirmés. Aucun billet partenaire pour le Forum lui-même : la réservation se fait auprès du Forum.
+Pour un enfant qui découvre le lieu, une seule de ces activités peut suffire. Tous à plumes ! est particulièrement intéressant si les frères et sœurs n'ont pas le même âge.
 
-## Continuations internes
-- Le guide de Lille en famille, déjà lié, prend le relais pour le reste du week-end.
-- L'article Noël d'autrefois à Villeneuve-d'Ascq peut être lié pour une autre sortie de vacances dans la même ville, si le lien n'existe pas déjà.
+## Dès 3 ans: le planétarium
+
+Rénové en 2025, le **planétarium** projette le ciel étoilé sous un dôme immersif, avec l'accompagnement d'un médiateur. Le programme varie selon l'âge:
+
+- **3 à 6 ans:** « Le petit ciel étoilé », une découverte du ciel en **45 minutes**.
+- **Dès 6 ans:** « À la belle étoile », autour des constellations, en **1 heure**.
+- **Dès 9 ans:** « Le ciel ce soir », pour apprendre à reconnaître les astres, en **1 heure**.
+
+En période scolaire, Le petit ciel étoilé est annoncé le mercredi à 15 h. Du 19 décembre 2026 au 2 janvier 2027, il est programmé à 16 h les jours d'ouverture. Attention le **jeudi 31 décembre: le Forum ferme exceptionnellement à 16 h**, donc cette séance ne peut pas avoir lieu ce jour-là. **L'accès est refusé après le début de la projection**: arrivez en avance. [Consulter les programmes du planétarium](https://forumdepartementaldessciences.fr/activites/le-planetarium/).
+
+## Dès 7 ans: résoudre une enquête Enigma
+
+Avec **Enigma**, les enfants observent, manipulent et raisonnent pour résoudre une investigation scientifique. Trois enquêtes alternent, **une seule étant proposée chaque semaine**:
+
+- **« Codes secrets »**, dès **7 ans**: messages chiffrés et cryptologie.
+- **« Illusions retrouvées »**, dès **9 ans**: vision, œil et cerveau.
+- **« En quête d'évolution »**, dès **12 ans**: biodiversité et évolution des espèces.
+
+Chaque enquête dure **1 h 15** et accueille au maximum **20 participants**. Les créneaux habituels sont **14 h 45 et 16 h 15** les jours d'ouverture au public. Le thème réellement programmé doit être confirmé auprès de l'accueil, surtout avec un enfant de moins de 12 ans. [Voir les enquêtes Enigma](https://forumdepartementaldessciences.fr/activites/enigma/).
+
+## Pendant les vacances: l'atelier Autour du vol
+
+Du **mardi 29 au jeudi 31 décembre 2026**, l'atelier **Autour du vol** retrace les débuts de l'aviation et la façon dont les animaux volent, avec un concours d'avions en papier. Séances à **14 h 30 et 16 h 30**, sauf le jeudi 31 décembre où seule la séance de **14 h 30** a lieu, avant la fermeture à 16 h. Tarif annoncé: **5 €**. L'âge conseillé n'est pas précisé par le Département du Nord: demandez-le à l'accueil avant de réserver pour un jeune enfant.
+
+## Dès 9 ans: comprendre le numérique avec Ça capte !
+
+Du 17 octobre 2026 au 29 août 2027, cette exposition gratuite retrace l'évolution des moyens de communication et invite à réfléchir aux usages du numérique à travers des objets et des expériences interactives. Elle convient aux enfants dès 9 ans. [Découvrir Ça capte !](https://forumdepartementaldessciences.fr/evenements/ca-capte/).
+
+Deux ateliers gratuits restent au programme le **mercredi 30 décembre 2026**: **La fresque des écrans**, dès **11 ans**, à **14 h 30**, et **Décrypter l'information à l'ère des réseaux sociaux**, dès **13 ans**, à **16 h**. Réservez avant de venir, les places sont limitées.
+
+## Organiser la visite sans courir d'une séance à l'autre
+
+Entre les ateliers guidés, les projections et les enquêtes, il est difficile de tout combiner dans un même après-midi.
+
+Avec plusieurs enfants d'âges différents, vous pouvez choisir l'exposition Tous à plumes !, ouverte à tous, ou prévoir deux activités distinctes si plusieurs adultes peuvent accompagner les enfants. Pour ajouter un planétarium ou une enquête, faites confirmer les horaires et les places disponibles avant de réserver: certaines séances se chevauchent.
+
+## Tarifs: le Pass tribu est-il intéressant ?
+
+Les [tarifs officiels du Forum des Sciences](https://forumdepartementaldessciences.fr/informations-pratiques/ouverture-et-tarifs/) indiquent:
+
+- **Planétarium:** 9 € par adulte, 4 € par enfant jusqu'à 12 ans; tarif réduit de 8 € pour les 13-18 ans.
+- **Expositions et Enigma:** 8 € par adulte, gratuit jusqu'à 12 ans; 6 € pour les 13-18 ans.
+- **Espace d'Atom:** 5 € par adulte et 5 € par enfant.
+- **Pass tribu:** 25 € pour quatre personnes et une activité, ou 35 € pour quatre personnes et deux activités.
+
+**Exemple pour deux adultes et deux enfants de moins de 13 ans:** une exposition seule coûte **16 €** en billets individuels, contre **25 €** avec le Pass tribu. En ajoutant le planétarium pour les quatre, le total individuel atteint **42 €**, contre **35 €** pour le Pass tribu deux activités, si cette combinaison est applicable aux séances retenues. Faites confirmer le tarif exact avant de payer.
+
+Le Forum annonce également la **gratuité pour tous le premier dimanche de chaque mois**. Le prochain tombe le **dimanche 3 janvier 2027**: c'est l'occasion de visiter sans payer l'entrée. Le programme détaillé des séances de ce jour-là n'est pas encore publié: confirmez les horaires et réservez par téléphone avant de vous déplacer, les séances à jauge limitée partent vite.
+
+Des gratuités existent sous conditions, notamment pour les bénéficiaires de certains minima sociaux et les personnes en situation de handicap, sur justificatif. Les activités pour les très jeunes enfants peuvent avoir des règles tarifaires particulières.
+
+Si vous avez déjà un Lille City Pass pour plusieurs visites dans la métropole, l'entrée au Forum est incluse selon l'office de tourisme, mais le planétarium reste payant. Ce pass touristique est distinct du Pass tribu. Pour une seule exposition gratuite ou une sortie avec de jeunes enfants, comparez d'abord les billets individuels.
+
+## Réservation, horaires et accès
+
+**La billetterie en ligne est actuellement indisponible**, annonce le Forum, même si la [page des tarifs](https://forumdepartementaldessciences.fr/informations-pratiques/ouverture-et-tarifs/) propose encore un lien de réservation. Pour confirmer le programme, les places et réserver, appelez le **03 59 73 96 00**. La réservation est particulièrement conseillée pour les ateliers limités à 16 places.
+
+Le Forum se situe **1 place François-Mitterrand, 59650 Villeneuve-d'Ascq**. En transports en commun, prenez la **ligne 1 du métro**, arrêt **Villeneuve-d'Ascq - Hôtel de Ville**. En voiture, l'accès indiqué passe par la **sortie 3 « Hôtel de Ville » de la RN 227**. [Voir les indications d'accès](https://forumdepartementaldessciences.fr/informations-pratiques/quand-et-comment-venir/).
+
+En période scolaire, le lieu ouvre **le mercredi, le week-end et les jours fériés de 14 h à 18 h**. Pendant les vacances scolaires, il ouvre **du mardi au dimanche de 14 h à 18 h**. Il ferme le lundi, ainsi que les **1er janvier, 1er mai et 25 décembre**, et exceptionnellement dès **16 h le jeudi 31 décembre 2026**.
+
+Les expositions sont annoncées accessibles aux personnes à mobilité réduite, avec un ascenseur dans le bâtiment. Le planétarium dispose de **quatre emplacements PMR**. Pour un besoin d'accueil particulier, contactez l'équipe avant la visite. [Consulter les informations d'accessibilité](https://forumdepartementaldessciences.fr/informations-pratiques/accessibilite/).
+
+## Un week-end à Villeneuve-d'Ascq ou à Lille ?
+
+Si vous venez de plus loin et souhaitez prolonger la sortie, deux types d'hébergement sont proposés sur Booking.com:
+
+- Pour un séjour à l'hôtel, le [B&B HOTEL Lille Villeneuve d'Ascq Grand Stade](https://www.booking.com/hotel/fr/b-amp-b-lille-grand-stade.fr.html) dispose notamment de chambres triples. Vérifiez la configuration nécessaire si vous voyagez à quatre.
+- Pour une famille de quatre personnes souhaitant cuisiner sur place, [L'Appart Lille Métropole Arena](https://www.booking.com/hotel/fr/appart-lille-metropole-arena.fr.html) propose un appartement de deux chambres avec cuisine équipée.
+
+Les capacités, tarifs et disponibilités dépendent des dates et de l'âge des enfants. Vous pouvez aussi préparer d'autres découvertes avec notre [guide de Lille en famille](https://www.fam-space.fr/destinations/hauts-de-france/nord/lille/), ou combiner avec [Noël d'autrefois à Villeneuve-d'Ascq](/articles/evenements/noel-d-autrefois-2026-au-musee-de-plein-air-quel-jour-venir-en-famille/), autre sortie de vacances dans la même ville.
 
 ## Article source exact à préserver et améliorer
 
