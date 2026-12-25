@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents
 subtitle: "Parcours au sol, filet suspendu ou baudrier: choisir selon la taille et les envies de chacun"
-summary: Au Parc Aventure Moriani, jeux au sol et parcours dans les arbres permettent de varier les plaisirs en famille. Tailles minimales, tarifs et horaires d’hiver.
+summary: Au Parc Aventure Moriani, jeux au sol et parcours dans les arbres permettent de varier les plaisirs en famille. Tailles minimales, tarifs et ouverture pendant les vacances scolaires.
 slug: a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents
 status: published
 publishedAt: 2026-12-10T11:09:00+01:00
@@ -104,13 +107,15 @@ sources:
     url: https://www.parc-aventure-moriani.corsica/preparer-visite/
   - title: Parc Aventure Moriani - Conditions générales de vente
     url: https://www.parc-aventure-moriani.corsica/conditions-generales-de-vente/
+  - title: Office de tourisme intercommunal de la Costa Verde - Parc Aventure Moriani
+    url: https://www.castagniccia-maremonti.com/en/-parc-aventure-moriani-665
 affiliate:
   enabled: true
   type: travel
   destination: San-Nicolao
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(12)/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/index.md
   targetSha: 7a4451a789da520f36801ee9aeb3df0a7275beb0
@@ -139,33 +144,79 @@ radar:
       - parcours filets suspendus en corse
 ---
 
-## Mission retenue
-Refresh de l'article sur le Parc Aventure Moriani à San-Nicolao (Haute-Corse): accrobranche, filet suspendu et parcours au sol pour une fratrie d'âges et de tailles différents.
+À Moriani-Plage, sur la commune de San-Nicolao en Haute-Corse, le Parc Aventure Moriani propose une sortie entre cabanes, ateliers suspendus et tyroliennes. Installé en Costa Verde, près de la plage, il permet de découvrir l’accrobranche dès 3 ans, comme le présente l’[Agence du tourisme de la Corse](https://www.visit-corsica.com/fr/Mon-sejour/Activites-Loisirs/Toutes-les-activites/PARC-AVENTURE-MORIANI).
 
-## Pourquoi cette mission
-Candidat rapidDrop du snapshot du jour, signal uncertain: 32 impressions sur le pic des 15 au 17 décembre, puis 6 sur les 21 au 23 décembre, sans requête comparable permettant d'établir la cause. La lacune indépendante est datée et immédiate: l'article, publié le 10 décembre, dit que les vacances de Noël n'ont pas de ligne spécifique dans la grille du parc, alors que nous sommes en pleines vacances scolaires. L'office de tourisme intercommunal de la Costa Verde annonce une ouverture 7 jours sur 7 pendant les vacances scolaires, et la page pratique du parc affiche aussi des ouvertures 7 jours sur 7 toutes zones pour les périodes de vacances. En revanche, l'heure d'ouverture d'hiver diverge: 10 h à 17 h côté office de tourisme, 11 h à 17 h le week-end d'octobre à mars côté parc. Le lecteur ne peut donc pas préparer sa venue de Noël avec l'article actuel.
+Pour une fratrie, l’intérêt tient à la variété des activités: tous les enfants n’ont pas besoin de rechercher la même hauteur. Le choix dépend toutefois de leur taille, de leurs envies et de l’accompagnement possible par les adultes.
 
-## Décision du lecteur
-Choisir le bon jour et la bonne heure d'arrivée pendant les vacances d'hiver, puis répartir les enfants entre parcours au sol, filet suspendu et parcours avec baudrier selon leur taille et l'accompagnement adulte possible.
+## Au sol, dans un filet ou avec un baudrier
 
-## Faits à traiter
-- Ajouter la règle des vacances scolaires: ouverture annoncée 7 jours sur 7 par l'office de tourisme de la Costa Verde, à recouper avec la page pratique du parc, sans affirmer une heure d'ouverture d'hiver unique tant que les deux sources divergent (10 h contre 11 h). Dire clairement de confirmer l'heure du jour par téléphone au 06 25 62 81 00 avant de partir, surtout un jour férié.
-- Hors vacances scolaires, conserver la règle déjà écrite: week-end d'octobre à mars de 11 h à 17 h selon le parc, mercredi uniquement sur réservation.
-- Conserver sans les affaiblir: les seuils de taille par parcours (jaune dès 3 ans, jaune + et orange dès 1 m, vert dès 1,20 m, bleu et tyrolienne dès 1,30 m, rouge dès 1,40 m, noir dès 1,45 m), la mesure à l'accueil, le filet suspendu dès 3 ans à six mètres, les tarifs affichés (15 € sans baudrier, 18 € pour les 3-5 ans, 20 € pour les 6-17 ans, 25 € adulte pratiquant), l'adulte responsable pour les moins de 14 ans, les gonflables 3-8 ans sous responsabilité des parents et fermables selon la météo, la tenue obligatoire et l'accès par la RT10 au lieu-dit Suarti.
-- Garder la prudence existante sur la durée de séance et sur les gants: la page activités du parc les dit obligatoires en tête puis non obligatoires mais fortement conseillés, vente sur place à 2 €. Ne pas trancher cette contradiction sans source nouvelle.
-- Ne rien supprimer d'encore vrai pour raccourcir; la longueur n'est pas un objectif.
+Le parc distingue trois expériences:
 
-## Sources de départ
-- Parc Aventure Moriani, préparer sa visite: https://www.parc-aventure-moriani.corsica/preparer-visite/
-- Parc Aventure Moriani, activités et tarifs: https://www.parc-aventure-moriani.corsica/activites-tarifs/
-- Office de tourisme intercommunal de la Costa Verde, fiche du parc: https://www.castagniccia-maremonti.com/en/-parc-aventure-moriani-665
-- Agence du tourisme de la Corse, fiche déjà citée dans l'article: https://www.visit-corsica.com/fr/Mon-sejour/Activites-Loisirs/Toutes-les-activites/PARC-AVENTURE-MORIANI
+- **Le parcours rose, dit Pichoune**, se déroule au sol, entre cabanes et filets, sans baudrier.
+- **Le filet suspendu**, accessible dès 3 ans, se pratique sans baudrier à six mètres de hauteur, avec trampoline et descente en toboggan.
+- **Les parcours avec baudrier** proposent des ateliers dans les arbres et des tyroliennes, avec des accès différents selon la taille.
 
-## Affiliation
-L'offre KKday du Parc Aventure Moriani déjà présente reste l'action principale à conserver. L'appartement Booking.com MORIANI Centre Lumineux T3 déjà présent doit être revérifié (même établissement, six personnes, deux chambres dont une avec deux lits simples, cuisine équipée, parking privé gratuit) par la fiche exacte ou, si l'accès direct est bloqué, par la recherche web du nom exact avec la ville. Ne pas affirmer tarifs par dates, disponibilités ni conditions d'annulation sans consultation actuelle qui les établisse; garder la formulation invitant à vérifier à la réservation. Si l'identité ou un critère familial indispensable reste invérifiable après le repli web, chercher une autre offre partenaire pertinente et vérifiable à Moriani plutôt que conserver une affirmation douteuse.
+Pour un enfant inquiet du vide, le filet suspendu mérite donc autant de réflexion qu’un parcours avec baudrier: l’absence d’équipement ne signifie pas que l’activité reste près du sol.
 
-## Continuations internes
-- L'article Mariana à Lucciana déjà lié en fin d'article reste le relais pour une autre journée; ne pas le redévelopper.
+## Quels parcours selon la taille?
+
+Chaque enfant est mesuré à l’accueil. Selon la fiche des activités publiée par l’exploitant, les seuils sont les suivants:
+
+- **Jaune**: dès 3 ans, avec baudrier.
+- **Jaune + et orange**: dès 3 ans et à partir de 1 m.
+- **Vert**: à partir de 1,20 m.
+- **Bleu et tyrolienne**: à partir de 1,30 m.
+- **Rouge**: à partir de 1,40 m.
+- **Noir**: à partir de 1,45 m.
+
+La mention «dès 3 ans» ne donne donc pas accès à tous les circuits. Si l’un des enfants mesure moins de 1,30 m, mieux vaut éviter de lui promettre le parcours tyrolienne avec son aîné. Choisissez ensemble parmi les possibilités qui lui sont ouvertes.
+
+## Prévoir l’accompagnement des enfants
+
+Les conditions générales de vente imposent un adulte responsable pour les moins de 14 ans dans les activités collectives. Elles ne détaillent pas, parcours par parcours, les situations où cet adulte doit grimper ou peut accompagner depuis le sol.
+
+**Avant de réserver, communiquez les âges, les tailles et le nombre d’adultes présents.** Faites préciser l’accompagnement attendu en hauteur et l’éventuel tarif d’un adulte qui reste au sol.
+
+Cette vérification compte particulièrement si vous venez seul avec plusieurs enfants souhaitant pratiquer dans des espaces différents. Les châteaux gonflables, destinés aux 3-8 ans, restent sous la responsabilité des parents.
+
+## Quel budget prévoir?
+
+Les tarifs affichés par le parc lors de notre vérification sont de:
+
+- **15 €** pour les activités sans baudrier: parcours rose, espace filet et gonflables;
+- **18 €** pour les 3-5 ans avec baudrier;
+- **20 €** pour les 6-17 ans;
+- **25 €** pour les adultes pratiquants.
+
+Les formules avec baudrier comprennent les parcours accessibles selon la taille et les espaces sans baudrier, dans les limites d’âge propres à chaque activité.
+
+Pour réserver l’accrobranche, vous pouvez consulter l’[offre du Parc Aventure Moriani sur KKday](https://tp.media/r?campaign_id=633&marker=728434&p=9074&sub_id=fam_space&trs=568297&u=https%3A%2F%2Fwww.kkday.com%2Ffr%2Fproduct%2F838975). Vérifiez la formule proposée, les espaces inclus, le prix pour chaque participant et les conditions d’annulation à votre date.
+
+## En hiver, confirmer le créneau avant de partir
+
+Pendant les vacances scolaires, le parc annonce une ouverture **7 jours sur 7, toutes zones**, sur sa page pratique; l’[office de tourisme intercommunal de la Costa Verde](https://www.castagniccia-maremonti.com/en/-parc-aventure-moriani-665) confirme cette ouverture 7 jours sur 7 pendant les vacances scolaires. En revanche, l’heure d’ouverture d’hiver n’est pas la même selon la source: l’office de tourisme affiche 10 h à 17 h en hiver, tandis que le parc annonce 11 h à 17 h le week-end d’octobre à mars. Ne partez donc pas sur une heure supposée, surtout un jour férié: confirmez l’heure du jour par téléphone avant de vous déplacer.
+
+Hors vacances scolaires, la grille de l’exploitant annonce une ouverture **le week-end de 11 h à 17 h d’octobre à mars**, et le mercredi uniquement sur réservation.
+
+La durée disponible reste à clarifier: la page pratique affiche aussi des créneaux génériques incompatibles avec ces horaires hivernaux, tandis que les conditions générales de vente évoquent deux heures d’activité.
+
+**Appelez le 06 25 62 81 00** pour confirmer votre date, la durée incluse, l’heure d’arrivée recommandée et la fermeture des parcours. Une arrivée en fin de journée ne garantit pas une séance complète.
+
+En cas de météo incertaine, demandez également quels espaces seront ouverts. Les gonflables peuvent fermer selon les conditions météorologiques. Les CGV distinguent une annulation par le parc d’une interruption après le début de l’activité, avec des modalités de remboursement ou d’avoir différentes.
+
+## Tenue et accès
+
+Le parc demande des chaussures fermées, un pantalon ou un short adapté à l’activité et les cheveux attachés.
+
+Pour les gants, sa page des activités donne deux indications contradictoires: elle les présente comme obligatoires, puis comme fortement conseillés. **Faites confirmer la consigne avant la visite.** Vous pouvez apporter les vôtres; une vente sur place est annoncée à 2 €.
+
+Le parc se situe au **lieu-dit Suarti, à San-Nicolao**. Depuis la RT10, suivez les panneaux Parc Aventure. Un parking se trouve à proximité immédiate de l’entrée.
+
+## Dormir à Moriani pour en faire un week-end
+
+Si vous prolongez la sortie par un séjour en Costa Verde, l’[appartement 6 pers centre de MORIANI](https://www.booking.com/hotel/fr/moriani-centre-lumineux-t3-a-deux-pas-de-la-mer-et-commerces.fr.html) est présenté pour six personnes, avec deux chambres, dont une équipée de deux lits simples, une cuisine équipée et un parking privé gratuit. Renseignez vos dates et les âges des enfants pour vérifier les disponibilités, le montant total et les conditions d’annulation.
+
+Pour une autre journée, notre article sur [Mariana en famille, à Lucciana](/articles/sorties/mariana-en-famille-du-musee-aux-vestiges-de-la-cite-antique/) propose de passer des mosaïques du musée aux vestiges de la cité antique.
 
 ## Article source exact à préserver et améliorer
 
