@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,79 +14,147 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Seine-et-Marne
 - Région: Île-de-France
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Titre de travail : « Navigo 2027 en Seine-et-Marne : ticket, Liberté+ ou forfait, que choisir en famille ? »
-Angle : à partir du 1er janvier 2027, les tarifs des transports franciliens augmentent de 2,8 %. Pour les familles de Seine-et-Marne, qui font souvent de longs trajets (Melun, Meaux, Marne-la-Vallée, Fontainebleau, Provins vers Paris ou entre communes), l'enjeu n'est pas seulement le prix du passe mensuel : c'est de choisir le bon titre selon le nombre de trajets, l'âge des enfants et les correspondances bus-train. Le ticket métro-train-RER coûte le même prix quelle que soit la distance en Île-de-France (hors aéroports), ce qui change le calcul pour un département étendu.
-
-## Besoin du lecteur
-Comprendre les nouveaux prix 2027 et décider concrètement : ticket à l'unité, Navigo Liberté+ payé le mois suivant, Navigo Jour, Semaine ou Mois. Savoir à partir de combien de trajets le forfait devient intéressant, ce que paient les enfants selon leur âge, qui a droit au tarif réduit, et le cas particulier des trajets vers les aéroports. Exemples chiffrés pour une famille seine-et-marnaise : sortie à Paris un samedi, trajets domicile-travail deux ou trois jours par semaine, journée avec plusieurs déplacements.
-
-## Valeur éditoriale
-Faits vérifiés sur les sources officielles Île-de-France Mobilités et Service-Public (tarifs votés pour le 1er janvier 2027) : ticket métro-train-RER 2,60 € (réduit 1,30 €), ticket bus-tram 2,10 € (réduit 1,05 €), Navigo Liberté+ 2,10 € le trajet train et 1,70 € le trajet bus-tram (réduits 1,05 € et 0,85 €), avec correspondances bus/tram et métro/train/RER offertes ; Navigo Jour toutes zones 12,60 € hors aéroports, Navigo Semaine 33,40 €, Navigo Mois toutes zones 93,40 € (réduit 46,70 €), ticket aéroports 14,90 € (réduit 7,45 €). Enfants : gratuité avant 4 ans, demi-tarif de 4 ans à moins de 10 ans, tarif réduit aussi pour les titulaires de la carte Familles nombreuses et les bénéficiaires de la tarification Solidarité Transport, sur justificatif. Seuils à calculer et présenter simplement : le Navigo Mois équivaut à environ 44 trajets train en Liberté+, le Navigo Jour à 6 trajets train en Liberté+ ; rappeler la prise en charge employeur d'au moins 50 % du forfait pour les salariés, qui change le seuil. Ne pas refaire l'article Scol'R ou imagine R déjà publié : mentionner imagine R seulement en renvoi, le sujet vise les parents et les trajets en famille. Distinguer clairement les prix 2026 encore en vigueur jusqu'au 31 décembre 2026 des prix 2027.
-
-## Affiliation
-Piste secondaire vérifiée, uniquement pour la partie aéroports : Welcome Pickups, transferts privés depuis les aéroports parisiens (CDG et Orly), page française https://www.welcomepickups.com/fr/paris/taxi-aeroport/ . À présenter comme comparaison porte-à-porte pour une famille avec bagages ou poussette, face au ticket aéroports à 14,90 € par adulte (7,45 € en tarif réduit) : pour deux adultes et deux enfants de 4 à 9 ans, le train coûte 44,70 € l'aller simple. Ne pas reprendre les prix affichés vers Paris centre comme s'ils valaient pour une adresse en Seine-et-Marne : inviter à vérifier le prix selon l'adresse exacte. Aucune autre offre partenaire pertinente pour les titres Navigo eux-mêmes, qui ne se vendent pas chez les partenaires ; ne pas forcer d'hébergement ni de billets sur ce sujet de vie pratique.
-
-## Sources de départ
-- Île-de-France Mobilités, communiqué tarifs 2027 : https://presse.iledefrance-mobilites.fr/?p=45747
-- Bonjour RATP, tarifs Navigo et tickets 2027 : https://www.bonjour-ratp.fr/actualites/articles/tarifs-forfaits-navigo-tickets-2027/
-- Île-de-France Mobilités, conditions du tarif réduit Navigo Liberté+ : https://www.iledefrance-mobilites.fr/aide-et-contacts/navigo-liberte-plus/quelles-sont-les-conditions-pour-beneficier-dun-tarif-reduit
-- Île-de-France Mobilités, tarifs 2026 encore en vigueur jusqu'au 31 décembre 2026 : https://www.iledefrance-mobilites.fr/tarifs-titre-de-transport-en-commun-2026
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "vie-pratique"
+title: "Navigo 2027 en Seine-et-Marne: ticket, Liberté+ ou forfait, que choisir en famille ?"
+subtitle: "Les nouveaux prix au 1er janvier 2027 et les seuils à partir desquels chaque titre devient intéressant"
+summary: "Prix Navigo 2027, seuils Liberté+, Mois et Semaine, tarif enfant et cas des aéroports: le calcul concret pour une famille de Seine-et-Marne."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Navigo 2027 Seine-et-Marne"
+  - "prix Navigo Liberté+ 2027"
+  - "tarifs transports Île-de-France 2027"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Seine-et-Marne"
+  region: "Île-de-France"
+reviewAt: "2027-11-30"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Île-de-France Mobilités, les nouveaux tarifs 2027"
+    url: "https://presse.iledefrance-mobilites.fr/?p=45747"
+  - title: "Bonjour RATP, tarifs Navigo et tickets 2027"
+    url: "https://www.bonjour-ratp.fr/actualites/articles/tarifs-forfaits-navigo-tickets-2027/"
+  - title: "Île-de-France Mobilités, avantages du contrat Navigo Liberté+"
+    url: "https://www.iledefrance-mobilites.fr/aide-et-contacts/navigo-liberte-plus/quels-sont-les-avantages-du-contrat-navigo-liberte-plus"
+  - title: "Île-de-France Mobilités, conditions du tarif réduit Navigo Liberté+"
+    url: "https://www.iledefrance-mobilites.fr/aide-et-contacts/navigo-liberte-plus/quelles-sont-les-conditions-pour-beneficier-dun-tarif-reduit"
+  - title: "Île-de-France Mobilités, attestation Navigo Liberté+ et remboursement employeur"
+    url: "https://www.iledefrance-mobilites.fr/aide-et-contacts/navigo-liberte-plus-sur-telephone/obtenir-une-attestation-ou-un-justificatif"
+  - title: "Île-de-France Mobilités, tarifs 2026"
+    url: "https://www.iledefrance-mobilites.fr/tarifs-titre-de-transport-en-commun-2026"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Depuis Melun, Meaux, Fontainebleau, Provins ou Marne-la-Vallée, un trajet vers Paris peut être long, mais il coûte le même prix qu'un trajet court: en Île-de-France, le ticket métro-train-RER vaut pour toute la région, quelle que soit la distance, hors aéroports. Pour une famille de Seine-et-Marne, le vrai choix n'est donc pas la distance, c'est le nombre de trajets dans le mois, l'âge des enfants et les correspondances entre bus et train.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Au 1er janvier 2027, les tarifs augmentent de 2,8 %, selon [Île-de-France Mobilités](https://presse.iledefrance-mobilites.fr/?p=45747). Jusqu'au 31 décembre 2026, ce sont encore les prix 2026 qui s'appliquent, par exemple 2,55 € le ticket métro-train-RER et 90,80 € le Navigo Mois toutes zones.
+
+## Les prix qui comptent en 2027
+
+- Ticket métro-train-RER: 2,60 €, ou 1,30 € en tarif réduit.
+- Ticket bus-tram: 2,10 €, ou 1,05 € en tarif réduit.
+- Navigo Liberté+: 2,10 € le trajet métro-train-RER et 1,70 € le trajet bus-tram, payés le mois suivant, uniquement pour les trajets réalisés. En tarif réduit: 1,05 € et 0,85 €.
+- Navigo Jour toutes zones, hors aéroports: 12,60 €, sans tarif réduit.
+- Navigo Semaine toutes zones, du lundi au dimanche: 33,40 €, ou 16,70 € en tarif réduit.
+- Navigo Mois toutes zones: 93,40 €, ou 46,70 € en tarif réduit.
+- Ticket aéroports: 14,90 €, ou 7,45 € en tarif réduit.
+
+Ces prix sont détaillés par [Bonjour RATP](https://www.bonjour-ratp.fr/actualites/articles/tarifs-forfaits-navigo-tickets-2027/), avec les anciens tarifs 2026 en regard.
+
+## Pour les sorties occasionnelles, Liberté+ gagne presque toujours
+
+Si vous prenez le train quelques fois par mois, Navigo Liberté+ est le titre le plus simple: chaque trajet coûte moins cher qu'un ticket à l'unité, vous ne payez que le mois suivant, et la correspondance bus ou tram avant ou après le métro, le train ou le RER est offerte sous conditions, dans un délai d'1 h 30, comme l'explique [Île-de-France Mobilités](https://www.iledefrance-mobilites.fr/aide-et-contacts/navigo-liberte-plus/quels-sont-les-avantages-du-contrat-navigo-liberte-plus). Avec des tickets à l'unité, ce même enchaînement bus puis train demande deux tickets.
+
+Autre point souvent ignoré: le total Liberté+ d'une journée est plafonné au prix du Navigo Jour, hors trajets aéroport. Si vous avez déjà Liberté+, acheter un Navigo Jour à 12,60 € n'apporte donc rien de plus. Le Navigo Jour garde un intérêt pour un visiteur sans Liberté+ qui enchaîne les trajets: dès 5 trajets en train dans la journée, il coûte moins cher que 5 tickets à 2,60 €.
+
+Exemple concret, un samedi à Paris pour deux adultes et deux enfants de 4 à 9 ans, en aller-retour train seul. En Liberté+, avec le tarif réduit des enfants: 12,60 € au total. Avec des tickets à l'unité: 15,60 €. Et si un bus est nécessaire pour rejoindre la gare, la correspondance offerte de Liberté+ creuse encore l'écart.
+
+Attention à un détail pour les enfants: le tarif réduit Liberté+ existe sur le passe, sur justificatif, mais [il n'existe pas pour Liberté+ sur téléphone](https://www.bonjour-ratp.fr/actualites/articles/tarifs-forfaits-navigo-tickets-2027/). Pour un enfant de 4 à 9 ans qui voyage régulièrement avec vous, le passe vaut donc mieux que le téléphone.
+
+## Le seuil du Navigo Mois dépend surtout de l'employeur
+
+Sans remboursement, le Navigo Mois à 93,40 € devient intéressant à partir de 45 trajets train dans le mois en Liberté+ à 2,10 €. C'est beaucoup: il faut voyager presque tous les jours.
+
+Pour un salarié, le calcul change complètement. L'employeur rembourse au moins 50 % du Navigo Mois, soit un reste à charge de 46,70 €, et parfois davantage. En revanche, [Liberté+ n'est pas éligible au remboursement employeur](https://www.iledefrance-mobilites.fr/aide-et-contacts/navigo-liberte-plus-sur-telephone/obtenir-une-attestation-ou-un-justificatif): seuls les abonnements hebdomadaires, mensuels et annuels le sont. Avec 50 % de remboursement, le Navigo Mois devient donc intéressant dès 23 trajets train dans le mois.
+
+En pratique, pour un parent qui va travailler à Paris en train: deux jours par semaine, soit environ 17 à 18 trajets par mois, Liberté+ reste moins cher, autour de 36 € à 38 €. Trois jours par semaine, soit environ 26 trajets, Liberté+ monte à environ 55 €, et le Navigo Mois remboursé à moitié, à 46,70 €, passe devant, avec en prime les trajets du week-end en famille sans coût supplémentaire.
+
+Le Navigo Semaine suit la même logique sur une semaine chargée: à 33,40 €, il faut 16 trajets train en Liberté+ pour l'égaler, mais seulement 8 trajets si l'employeur en rembourse la moitié. Il peut aussi servir pendant une semaine de vacances où les sorties s'enchaînent, à condition de le charger sur la bonne semaine, du lundi au dimanche.
+
+## Enfants et tarif réduit: qui paie quoi
+
+Avant 4 ans, les enfants voyagent gratuitement. De 4 ans à moins de 10 ans, ils paient le tarif réduit, c'est-à-dire la moitié du plein tarif sur les tickets et sur Liberté+. À partir de 10 ans, c'est le plein tarif, sauf si un autre droit s'applique.
+
+Le tarif réduit concerne aussi, sur justificatif, les titulaires de la carte Familles nombreuses et les bénéficiaires de la tarification Solidarité Transport. Pour Liberté+, Île-de-France Mobilités précise les [conditions et les justificatifs à fournir](https://www.iledefrance-mobilites.fr/aide-et-contacts/navigo-liberte-plus/quelles-sont-les-conditions-pour-beneficier-dun-tarif-reduit): le tarif réduit s'applique après validation du justificatif, et il prend fin à l'échéance de celui-ci, ou à la fin du mois des 10 ans pour un enfant. Pensez donc à renouveler le justificatif à temps, sinon le plein tarif reprend automatiquement.
+
+Pour les trajets scolaires du quotidien, ce n'est pas ce calcul qui s'applique: les forfaits imagine R et Scol'R restent les titres pensés pour les élèves, et ils méritent leur propre comparaison.
+
+## Le cas particulier des aéroports
+
+Les aéroports sont l'exception à la règle du prix unique. Le ticket aéroports coûte 14,90 € par adulte et 7,45 € en tarif réduit, que vous partiez de Seine-et-Marne ou de Paris. Pour deux adultes et deux enfants de 4 à 9 ans, l'aller simple en train revient donc à 44,70 €, et le Navigo Jour ne couvre pas ces trajets. C'est le poste à comparer avec les autres solutions de transfert quand on voyage en famille avec bagages et poussette, surtout pour un départ tôt le matin ou un retour tard le soir.
+
+En résumé du choix: Liberté+ pour les sorties et les rythmes irréguliers, Navigo Mois dès que le travail en train atteint trois jours par semaine avec remboursement employeur, Navigo Semaine pour une semaine dense, et le ticket à l'unité seulement pour le trajet vraiment exceptionnel, ou pour un enfant sans passe Liberté+ au tarif réduit.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,4 +183,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
