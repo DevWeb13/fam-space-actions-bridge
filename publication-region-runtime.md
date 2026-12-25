@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -16,7 +16,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "voyages"
@@ -55,7 +55,7 @@ Pour un week-end en famille, la formule 48 heures est la plus cohérente: elle c
 
 La carte existe en 24, 48, 72 ou 96 heures consécutives, avec ou sans l'option transports. Le compte à rebours démarre à la première utilisation, pas à l'achat: une carte 48 heures activée le samedi à 10 heures court jusqu'au lundi à 10 heures. Une seule entrée par musée et par activité est autorisée pendant toute la durée de validité.
 
-La saison change le contenu. Du 1er novembre au 31 mars, [le Lyon City Bus est inclus](https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/croisieres-et-tours-de-ville/lyon-city-bus), avec un tour en bus ou un tour en bateau au choix, sous réserve de disponibilité. Le reste de l'année, c'est la croisière-promenade qui est incluse et le bus qui bénéficie d'une remise. Pendant la Fête des Lumières, ni le bus ni les bateaux en soirée ne sont inclus.
+La saison change le contenu. Du 1er novembre au 31 mars, le Lyon City Bus est inclus, avec un tour en bus ou un tour en bateau au choix, sous réserve de disponibilité. Le reste de l'année, c'est la croisière-promenade qui est incluse et le bus qui bénéficie d'une remise. Pendant la Fête des Lumières, ni le bus ni les bateaux en soirée ne sont inclus.
 
 Plusieurs activités se réservent à l'avance: la visite guidée de l'office, les spectacles de Guignol auprès des théâtres concernés, le Planétarium et les toits de la basilique de Fourvière. La carte ne donne pas de coupe-file, sauf à Mini World. Le Rhônexpress vers l'aéroport Saint-Exupéry n'est pas inclus dans la carte de base: il existe une formule avec transfert aéroport, à partir de 57 euros en 24 heures. La navette fluviale Navigône n'est pas incluse non plus, et le réseau TCL ne circule pas le 1er mai. Enfin, ne comptez pas le musée des Tissus dans votre programme: il est fermé pour rénovation.
 
@@ -71,7 +71,7 @@ Montez ensuite à Fourvière en funiculaire, inclus dans l'option transports. La
 
 Le musée des Confluences, le grand bâtiment de verre et de métal au confluent du Rhône et de la Saône, est le musée lyonnais le plus adapté aux familles: sciences, animaux, sociétés, avec de grands espaces où les enfants ne se sentent pas enfermés. Prévoyez une demi-journée, pas une heure entre deux rendez-vous. Il est fermé le lundi.
 
-L'après-midi, remontez vers la Presqu'île, entre les deux fleuves: le musée des Beaux-Arts, place des Terreaux, pour les enfants qui aiment dessiner, ou la croisière-promenade au départ du quai des Célestins si la saison s'y prête. Si vos enfants sont plutôt planètes et maquettes, remplacez cette demi-journée par le Planétarium de Vaulx-en-Velin ou Mini World, tous deux inclus mais excentrés: c'est là que les transports illimités prennent leur sens.
+L'après-midi, remontez vers la Presqu'île, entre les deux fleuves: le musée des Beaux-Arts, place des Terreaux, pour les enfants qui aiment dessiner, ou la croisière-promenade au départ du quai des Célestins si la saison s'y prête. Si vos enfants sont plutôt planètes et maquettes, remplacez cette demi-journée par le Planétarium de Vaulx-en-Velin ou Mini World, tous deux inclus mais excentrés: c'est là que les transports illimités prennent leur sens. Pour préparer la suite du séjour, notre guide [Lyon en famille](https://www.fam-space.fr/destinations/auvergne-rhone-alpes/rhone/lyon/) détaille les quartiers à regrouper selon l'âge des enfants.
 
 ## Le budget réel: pour qui la carte vaut le coup
 
@@ -85,15 +85,39 @@ Deux remises changent le calcul familial, mais elles ne se cumulent pas. L'offre
 
 La règle pratique: prenez une carte pour chaque adulte. Pour un enfant de 4 à 17 ans, prenez la carte junior si le programme comprend au moins deux activités payantes hors musées, par exemple Guignol et la croisière, plus des trajets TCL chaque jour. Si votre week-end se limite aux musées et à la marche, laissez l'enfant sans carte: ses entrées sont gratuites et un titre TCL à la journée suffit. À titre de comparaison, [un ticket TCL zones 1 et 2 coûte 2,10 euros](https://www.mobi-lyon.fr/titres-et-tarifs) et le Pass Tribu, pour 2 à 5 personnes une journée, 7,30 euros.
 
+Une fois le calcul fait, vous pouvez [acheter la Lyon City Card sur Tiqets](https://www.tiqets.com/fr/les-choses-a-faire-a-lyon-c66838/billets-pour-lyon-city-card-p976069/) avant de partir, puis retirer la carte à l'office de tourisme place Bellecour ou à l'accueil du centre commercial Part-Dieu. Comparez le total avec les remises famille et bas carbone ci-dessus: selon votre composition, l'une ou l'autre voie peut revenir moins cher, et les conditions exactes s'affichent avant le paiement.
+
 ## Retrait et activation: le point qui fait perdre des heures
 
 Avec l'option transports, la carte est physique et se retire à l'office de tourisme, Le Rectangle, place Bellecour, ou aux accueils des centres commerciaux Westfield Part-Dieu et Westfield Confluence. Si vous arrivez en train à Part-Dieu, le retrait sur place vous évite un détour. Sans l'option transports, la carte est numérique et s'utilise depuis l'application.
 
 N'activez rien avant d'en avoir besoin: la première validation dans un transport ou la première activité lance le compte à rebours des heures consécutives. Validez ensuite à chaque montée et à chaque correspondance, comme un titre TCL classique. Et réservez dès l'achat les activités à places limitées, visite guidée, Guignol, Planétarium, toits de Fourvière: ce sont elles qui structurent le week-end, pas l'inverse.
 
-## Affiliation et parcours du lecteur
+## Dormir sur la Presqu'île, entre Bellecour et le Vieux Lyon
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Pour ce programme, dormir sur la Presqu'île évite de perdre du temps en trajets: le Vieux Lyon, Gadagne et le funiculaire de Fourvière sont à pied, et le métro relie Confluences et Part-Dieu. Le [Mercure Lyon Centre Plaza République, rue Stella à quelques minutes de la place Bellecour, sur Agoda](https://www.agoda.com/mercure-lyon-plaza-republique-hotel/hotel/lyon-fr.html) propose une chambre Privilège familiale avec un lit king size et un canapé-lit pour deux personnes, pour quatre personnes au maximum. Vérifiez à la réservation les tarifs selon vos dates, les conditions d'annulation et le montant de la caution éventuellement demandée à l'arrivée.
+
+## Lecture éditoriale
+
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -129,29 +153,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -176,18 +190,8 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
-Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
