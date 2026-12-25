@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,119 +14,80 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Département: Bas-Rhin
 - Région: Grand Est
 
-### Articles publiés récemment
-
-- 2026-12-10: Musée zoologique de Strasbourg en famille: à la découverte du monde animal
-- 2026-11-29: Château du Haut-Koenigsbourg en famille: explorer la vie au Moyen Âge
-- 2026-11-28: Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille
-- 2026-11-13: Lieux d'accueil enfants-parents dans le Bas-Rhin: où aller avec un tout-petit?
-- 2026-11-03: Ateliers de cuisine parent-enfant près de Strasbourg: où s'inscrire selon l'âge ?
-- 2026-11-03: Visite Disney à Strasbourg au 5e Lieu: dates et billets de Noël 2026
-- 2026-11-01: Cirque de Noël d’Alsace 2026 à Eckbolsheim: dates, horaires et accès en famille
-- 2026-11-01: Noël 2026 à Sélestat en famille: marchés, sapins et visites gratuites
-- 2026-10-26: Maison du Pain à Sélestat: découvrir la boulangerie en famille
-- 2026-10-19: Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants?
-- 2026-10-18: Rénover sa maison dans l’Eurométropole de Strasbourg: aides et démarches 2026
-- 2026-10-01: Parking-relais à Strasbourg en famille: comment choisir son P+R et son forfait
-- 2026-09-15: Le Vaisseau à Strasbourg: quel billet choisir pour une sortie avec des enfants
-- 2026-09-08: Course des Châteaux d'Ottrott 2026: quelles épreuves choisir pour les enfants?
-- 2026-09-01: Wissembourg sans voiture avec des enfants: que faire à pied sur une journée?
-- 2026-08-25: Château du Haut-Koenigsbourg en famille: tarifs 2026 et conseils de visite
-- 2026-08-14: Pass Strasbourg et Nord Alsace en famille: quand est-il vraiment rentable?
-- 2026-07-24: Arachnima 2026 à Strasbourg: dernier week-end gratuit au square Hasek
-
-Ne reproduis pas les mêmes sujets.
-
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour une affectation locale, choisis un sujet concernant tout le département ou une commune ou un lieu de ce département.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Cherche plusieurs sujets avant de choisir. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Penser aussi au potentiel d'affiliation
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-À qualité éditoriale comparable, privilégie clairement le sujet qui possède une piste d'affiliation naturelle et vérifiée. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Si un excellent sujet n'a réellement aucune offre partenaire pertinente après vérification, il peut rester publiable. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+Obernai en famille, dans le Bas-Rhin. Titre de travail : « Obernai en famille : vieille ville, Mont Sainte-Odile et parc de la Léonardsau le temps d'un week-end ». Angle principal : faire d'Obernai une base de séjour familial sur la route des vins d'Alsace, entre centre historique à taille d'enfant, nature proche et excursion au Mont Sainte-Odile, plutôt qu'une simple halte photo. Obernai est une cité médiévale et Renaissance au pied des Vosges, au sud-ouest de Strasbourg, avec place du Marché, beffroi, puits à six seaux, remparts et maisons à colombages. Le sujet se visite toute l'année, avec des nuances saisonnières à expliquer clairement.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+Le lecteur doit pouvoir décider combien de temps rester à Obernai avec des enfants, quoi voir dans la vieille ville sans courir, comment combiner Mont National, sentier de l'Ehn, parc de la Léonardsau et Mont Sainte-Odile, et ce qui reste possible selon la saison et la météo, y compris un plan pluie comme l'espace aquatique L'O. Il doit aussi comprendre les accès sans voiture ou avec, les limites avec poussette pour les sentiers et le mur païen, et où dormir dans le centre pour transformer la sortie en week-end. Ne pas réduire l'article au marché de Noël, déjà passé pour l'essentiel, ni à la seule dégustation de vin.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+La matière est riche et distincte des articles récents du Bas-Rhin, très centrés sur Strasbourg, Sélestat et le Haut-Koenigsbourg : aucun article récent ne traite Obernai. Fam Space peut apporter un vrai tri familial : centre historique libre et compact, parc de la Léonardsau de 8 hectares ouvert toute l'année et gratuit mais château ouvert seulement d'avril à octobre certains après-midis, Mont Sainte-Odile en accès libre avec terrasse, chapelles et mur païen de 11 km selon l'office de tourisme, et bus Fluo 257 Strasbourg - Obernai - Mont Sainte-Odile dont la saison et les horaires exacts doivent être revérifiés sur la source du réseau avant affirmation. Points de vigilance pour la rédaction : ne pas promettre le château de la Léonardsau en hiver, ne pas présenter la ligne 257 comme permanente sans preuve datée, distinguer visite libre du sanctuaire et respect des offices, et vérifier marché hebdomadaire, stationnement et tarifs datés sur les sources officielles.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+Hébergement pertinent et vérifié pour un week-end en famille dans le centre. Agoda, page Obernai listant notamment l'Hôtel Le Colombier et l'Hôtel La Diligence dans le centre historique : https://www.agoda.com/city/obernai-fr.html . Secours Trip.com, fiche de l'Hôtel La Cloche, 90 rue du Général Gouraud à Obernai, avec duplex familial pour 4 personnes indiqué sur la fiche : https://sg.trip.com/hotels/obernai-hotel-detail-4381520/htel-de-la-cloche/ . L'identité de La Cloche est corroborée par l'office de tourisme d'Obernai, qui indique aussi une chambre familiale ; les tarifs, disponibilités et conditions d'annulation ne sont pas affirmés ici et devront être revérifiés à la réservation. La fiche Booking.com exacte n'a pas été retrouvée par la recherche web de ce passage : ne pas inventer d'URL Booking ni Expedia, et revérifier la fiche partenaire exacte à la phase suivante avant tout lien. Excursion GetYourGuide « Trésors d'Alsace : Obernai, Barr, Mittelbergheim et Mont Sainte-Odile » vérifiée mais écartée comme recommandation principale : départ de Strasbourg, dégustation de vin au programme et note faible sur la fiche consultée, donc peu adaptée comme conseil familial central. URL consultée, à ne pas retenir sans nouvelle vérification : https://www.getyourguide.com/fr-fr/barr-l215927/visite-tresors-d-alsace-obernai-barr-mittelbergheim-et-mont-saint-odile-t1066942/
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
+- Office de tourisme d'Obernai, histoire et patrimoine du centre, dont beffroi et puits à six seaux : https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Obernai/History.html
+- Office de tourisme d'Obernai, Mont Sainte-Odile, tombeau, chapelles, terrasse et mur païen : https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Around-Obernai/Mont-Sainte-Odile.html
+- Sanctuaire du Mont Sainte-Odile, site officiel, à utiliser pour horaires et règles du lieu : http://www.mont-sainte-odile.com/
+- Domaine de la Léonardsau, questions fréquentes officielles, parc toute l'année et château d'avril à octobre : https://www.leonardsau.fr/informations-pratiques/faq/
+- Office de tourisme d'Obernai, réseau Fluo et ligne 257 vers Obernai et le Mont Sainte-Odile, saison et horaires à confirmer sur le réseau : https://www.tourisme-obernai.fr/En/Getting-around/Reseau-FLUO-Intercity-Buses.html
+- Office de tourisme d'Obernai, espace aquatique L'O, plan famille et pluie : https://www.tourisme-obernai.fr/Fr/Voir-faire/Loisirs-sports-detente/Bien-etre-spa.html?fiche=220002924&date_debut_fiche=&date_fin_fiche=&pdf=ok
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département assigné"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -139,30 +100,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
