@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Maison du Coco à Saint-Leu: faut-il réserver l'atelier ou visiter seulement le domaine?"
-subtitle: Durée, prix, repas et accès pour choisir la formule la plus simple avec des enfants
-summary: À Saint-Leu, choisissez entre l'atelier coco de deux heures dès 5 ans et la visite libre du domaine à 5 € dès 3 ans. Tarifs, réservation et accès en famille.
+subtitle: Fermeture du 23 décembre au 5 janvier, puis durée, prix, repas et accès pour choisir avec des enfants
+summary: La Maison du Coco à Saint-Leu annonce sa fermeture du 23 décembre 2026 au 5 janvier 2027 inclus. Ensuite, choisissez entre l'atelier dès 5 ans et la visite libre du domaine à 5 € dès 3 ans.
 slug: maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine
 status: published
 publishedAt: 2026-09-11T02:02:10+02:00
@@ -97,19 +100,22 @@ affiliate:
   type: travel
   destination: Saint-Leu
 sources:
-  - title: Maison du Coco - tarifs et informations pratiques
+  - title: Maison du Coco - fermeture, tarifs et informations pratiques
     url: https://www.maisonducocoreunion.com/
+    accessedAt: 2026-12-25
   - title: Domaine de la Pointe des Châteaux - visite libre
     url: https://www.domainepointedeschateaux.fr/
+    accessedAt: 2026-12-25
   - title: ILOHA - hébergements
     url: https://www.iloha.fr/hebergement/
+    accessedAt: 2026-12-25
   - title: Office de tourisme de l'Ouest - atelier et parcours
     url: https://www.ouest-lareunion.com/les-artisans/coco-la-vedette/la-maison-du-coco
   - title: Comité Réunionnais du Tourisme - parking et accès
     url: https://www.reunion.fr/offres/domaine-de-la-pointe-des-chateaux-la-maison-du-coco-saint-leu-fr-570732/
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/cuisine/(2026)/(09)/maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine/index.md
   targetSha: 2ace47220d176e18b7af0c9b437220470449ce17
@@ -133,33 +139,54 @@ radar:
     focusQueries:
       - Maison du Coco Saint-Leu
       - atelier coco La Réunion
+reviewAt: 2027-01-06
 ---
 
-## Mission retenue
-Refresh de l'article Maison du Coco à Saint-Leu (La Réunion) : choix entre l'atelier découverte de deux heures sur réservation, dès 5 ans, et la visite libre du domaine agricole à 5 € dès 3 ans.
+<!-- article-image-credit -->
+*Photo: [mwanasimba from La Réunion](https://commons.wikimedia.org/wiki/File:Noix_de_coco_sur_le_cocotier_(3476055384).jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Les articles en chute rapide ont été examinés en premier : aucun fait nouveau décisif n'y justifie une réécriture (horaires Fécamp inchangés, tarifs Deauville inchangés, fermeture LAEP Yonne déjà dans l'article). Ici, le signal Search Console est fort (257 impressions au pic, 95 récentes) et surtout un fait daté nouveau rend l'article trompeur pendant les vacances : l'exploitant annonce une fermeture du 23 décembre 2026 au 5 janvier 2027 inclus, alors que l'article dit le domaine ouvert tous les jours de 9 h 30 à 16 h 30 avec une simple mention générique de fermetures ponctuelles.
+**Fermeture de fin d'année : la Maison du Coco annonce sur son site officiel qu'elle sera fermée du 23 décembre 2026 au 5 janvier 2027 inclus.** Ne vous déplacez pas pendant cette période sans avoir vérifié directement auprès de l'exploitant, car l'annonce ne détaille pas séparément l'atelier, la visite du domaine, les boutiques et la restauration. Pour une autre sortie pendant les vacances, vous pouvez aussi [visiter la Cité du Volcan en famille](/articles/voyages/visiter-la-cite-du-volcan-en-famille-a-la-reunion/).
 
-## Décision du lecteur
-Ne pas se déplacer pour rien pendant les fêtes, puis, à la réouverture, choisir la formule adaptée à l'âge des enfants et réserver l'atelier à temps.
+En dehors de cette fermeture, à Saint-Leu, choisissez l'atelier de la Maison du Coco pour apprendre à transformer la noix de coco avec les enfants, ou la promenade dans le domaine agricole pour une halte plus souple. Les deux formules sont payantes, mais seuls les participants à l'atelier doivent réserver.
 
-## Faits à traiter
-- Ajouter en tête, de façon visible et datée, la fermeture annoncée par l'exploitant du 23 décembre 2026 au 5 janvier 2027 inclus ; préciser ce qu'elle couvre (atelier, domaine, boutiques, restauration) uniquement si la source le permet, sinon formuler prudemment et inviter à vérifier avant de partir. Ne pas présenter la réouverture du 6 janvier comme garantie si elle n'est pas écrite.
-- Préserver les faits encore vrais et revérifiés le 25 décembre 2026 sur le site de l'exploitant : atelier à 10 h et 14 h sur réservation, dès 5 ans, 19 € adulte, 16 € étudiants et seniors dès 60 ans, 14 € associations, enfants de 5 à 17 ans et personnes en situation de handicap ; visite libre du domaine 5 € dès 3 ans sans tarif réduit ; boutiques et snack 9 h 30 à 16 h 30 ; restauration 11 h 30 à 14 h ; adresse 134 rue Georges Pompidou, 97436 Saint-Leu ; bus et accessibilité déjà décrits.
-- Ne pas reprendre l'ancienne grille tarifaire encore visible dans certains résultats de recherche (12 € / 10 €) : la grille actuelle de l'exploitant fait foi.
-- Formuler la fermeture avec ses dates exactes pour qu'elle reste lisible après le 5 janvier, sans supprimer le reste du guide.
+## Atelier coco: à partir de 5 ans
 
-## Sources de départ
-- Maison du Coco, site de l'exploitant (fermeture, tarifs, horaires) : https://www.maisonducocoreunion.com/
-- Domaine de la Pointe des Châteaux, visite libre : https://www.domainepointedeschateaux.fr/
-- Comité Réunionnais du Tourisme, fiche du domaine : https://www.reunion.fr/offres/domaine-de-la-pointe-des-chateaux-la-maison-du-coco-saint-leu-fr-570732/
+<!-- article-image-body:01 -->
 
-## Affiliation
-Conserver les liens existants : Iloha Seaview Hotel sur Booking.com (bungalow familial avec kitchenette et chambres Guétali, identité et capacité familiale corroborées par la recherche web le 25 décembre 2026 ; prix, disponibilités et conditions d'annulation à vérifier à la réservation, sans les affirmer) et KAYAK pour la location de voiture à La Réunion. Ne pas ajouter de lien de réservation officiel concurrent dans le corps.
+![Contenants artisanaux fabriqués à partir de noix de coco à La Réunion](/images/articles/2026/09/maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine-body-01.webp)
 
-## Continuations internes
-- Si une page Saint-Leu ou La Réunion existante couvre déjà les sorties des vacances, y renvoyer plutôt que développer un programme de remplacement dans cet article.
+*Photo: [Marie-angele.joly](https://commons.wikimedia.org/wiki/File:Artisanat_de_la_R%C3%A9union.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Pendant environ deux heures, découvrez les usages du cocotier, manipulez la noix, participez aux préparations, au tressage des palmes et aux dégustations. Les séances commencent à 10 h ou 14 h.
+
+Les tarifs annoncés par l'exploitant sont de **19 € par adulte**, **14 € pour les 5-17 ans**, les associations et les personnes en situation de handicap, et 16 € pour les étudiants et les seniors dès 60 ans. Deux adultes et deux enfants de 5 à 17 ans paient ainsi 66 € au tarif ordinaire.
+
+[Réservez auprès de la Maison du Coco](https://www.maisonducocoreunion.com/) ou réservez par téléphone au 06 92 76 95 39, notamment pour payer avec des Chèques-Vacances ou le Pass Loisirs.
+
+## Visite libre du domaine: 5 € dès 3 ans
+
+Le [Domaine de la Pointe des Châteaux](https://www.domainepointedeschateaux.fr/) propose une promenade sans réservation dans le verger créole, le sentier botanique et la ferme pédagogique. Cette formule ne comprend pas les explications de l'atelier coco. L'entrée coûte 5 € par visiteur à partir de 3 ans, sans tarif réduit. Les boutiques seules restent accessibles gratuitement.
+
+Avec des enfants trop jeunes pour l'atelier, cette promenade permet d'adapter la durée à leur rythme. Hors fermeture annoncée, le domaine, les boutiques et le snack ouvrent habituellement tous les jours de 9 h 30 à 16 h 30. Vérifiez les éventuelles fermetures ponctuelles avant de partir.
+
+## Déjeuner sur place
+
+Le Coco Gourmand propose des plats chauds de 11 h 30 à 14 h, sans réservation, ainsi que des collations en dehors de ce créneau. Le pique-nique est interdit dans le domaine. Pour l'atelier du matin, déjeunez après la séance; pour celui de 14 h, mangez avant.
+
+## Accès et accessibilité
+
+Adresse: **134 rue Georges Pompidou, 97436 Saint-Leu**. Un parking privé est signalé par le Comité Réunionnais du Tourisme. En bus, l'exploitant indique la ligne Car Jaune O1 jusqu'à RDT Colimaçons, puis environ 600 m en descente, ou les lignes Kar'Ouest 30 et 37 jusqu'à Maison Mourouguin, à environ 200 m. Vérifiez les horaires aller et retour.
+
+L'atelier, la boutique et le snack accueillent les personnes à mobilité réduite, mais certaines pentes du domaine peuvent compliquer la promenade. Avec une poussette, renseignez-vous auprès de l'accueil sur les chemins adaptés. Seuls les chiens guides ou d'assistance sont admis parmi les animaux de compagnie.
+
+[Itinéraire Google Maps](https://www.google.com/maps/search/?api=1&query=134+rue+Georges+Pompidou+97436+Saint-Leu+La+Reunion). Contact: [06 92 76 95 39](tel:+262692769539) ou [06 92 03 82 04](tel:+262692038204), ou [contact@domainepointedeschateaux.fr](mailto:contact@domainepointedeschateaux.fr).
+
+## Prolonger le séjour à Saint-Leu
+
+À proximité, l'[Iloha Seaview Hotel sur Booking.com](https://www.booking.com/hotel/re/iloha-seaview-hotel.fr.html) propose notamment un bungalow Famille de 55 m² avec trois chambres, dont une chambre enfant avec deux lits simples. L'hôtel propose aussi des chambres Guétali avec deux lits doubles et kitchenette sur la terrasse, pensées pour quatre personnes. Vérifiez le prix, la disponibilité et la capacité selon vos dates et l'âge des enfants avant de réserver. Pour explorer plusieurs secteurs de l'île, vous pouvez également [comparer les locations de voiture sur KAYAK](https://www.kayak.fr/Reunion-Locations-de-voiture.200.crc.html).
 
 ## Article source exact à préserver et améliorer
 
