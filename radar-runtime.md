@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,491 +8,1120 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-## Candidat validé de la phase précédente
-
----
-title: "Aquarium de Touraine en famille: que voir avec les enfants ?"
-subtitle: Poissons de Loire, espèces tropicales et monde marin à Lussault-sur-Loire
-summary: Trois univers aquatiques à explorer près d'Amboise, avec des conseils par âge, les billets des vacances de Noël 2026 et de la saison 2027, et les équipements utiles aux familles.
-slug: aquarium-de-touraine-en-famille-que-voir-avec-les-enfants
-status: published
-publishedAt: 2026-11-04T17:00:39+01:00
-updatedAt: 2026-12-24T21:23:41.911Z
-category: activites
-readingTime: 7
-location:
-  city: Lussault-sur-Loire
-  department: Indre-et-Loire
-  region: Centre-Val de Loire
-topic:
-  key: activites|lussault-sur-loire|aquarium-de-touraine-en-famille-que-voir-avec-les-enfants|2026
-  keywords:
-    - Aquarium de Touraine en famille
-    - aquarium Lussault-sur-Loire enfants
-    - sortie famille Amboise
-image:
-  src: /images/articles/2026/11/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants.webp
-  alt: Silure glane photographié dans un bassin du Grand Aquarium de Touraine à Lussault-sur-Loire
-sources:
-  - title: Aquarium de Touraine - Visiter avec des enfants
-    url: https://www.aquariumdetouraine.com/ma-visite/visiter-laquarium-de-touraine-avec-des-enfants
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Billetterie 2027 ouverte
-    url: https://www.aquariumdetouraine.com/en/news-detail/billetterie-2027-ouverte
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Site officiel et offres 2027
-    url: https://www.aquariumdetouraine.com/
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Toutes les offres
-    url: https://www.aquariumdetouraine.com/informations-pratiques/tarifs-et-reservations/toutes-les-offres
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Un Noël scintillant
-    url: https://www.aquariumdetouraine.com/ma-visite/un-noel-scintillant
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Calendrier et horaires
-    url: https://www.aquariumdetouraine.com/informations-pratiques/calendrier-et-horaires
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Conditions générales de vente
-    url: https://www.aquariumdetouraine.com/cgv
-    accessedAt: 2026-12-24
-affiliate:
-  enabled: true
-  type: travel
-  destination: Lussault-sur-Loire
-reviewAt: 2027-01-04
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/activites/(2026)/(11)/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/index.md
-  targetSha: 08412c50343a95014e2b80c51a4022c2f030980f
-  targetUrl: /articles/activites/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/
-  decision: Savoir si l'Aquarium de Touraine est ouvert à sa date de visite fin décembre 2026 ou en 2027, et quel billet acheter selon l'âge des enfants sans confondre les tarifs 2026 et 2027
-  affiliationPotential: Conserver et revérifier les hébergements existants Clos Lussault et Novotel Amboise ; vérifier si un billet partenaire réel existe pour l'aquarium, sinon aucun lien billets ajouté
-  gsc:
-    retrievedAt: 2026-12-24T02:24:17.893Z
-    dataThrough: 2026-12-22
-    signal: needs_query_check
-    basis: Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.
-    peakStart: 2026-11-27
-    peakEnd: 2026-12-03
-    recentStart: 2026-12-16
-    recentEnd: 2026-12-22
-    peakImpressions: 33
-    recentImpressions: 9
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - Aquarium de Touraine en famille
-      - aquarium Lussault-sur-Loire enfants
-      - sortie famille Amboise
----
-
-<!-- article-image-credit -->
-*Photo: [Bernard DUPONT from FRANCE](https://commons.wikimedia.org/wiki/File:European_Catfish_(Silurus_glanis)_(13532617795).jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-À Lussault-sur-Loire, près d'Amboise, l'Aquarium de Touraine invite les familles à passer des poissons de la Loire aux eaux tropicales, puis aux océans. Cette sortie en intérieur permet aux jeunes enfants de s'émerveiller devant les bassins et aux plus grands de découvrir des animaux vivant dans des milieux très différents. Comptez environ **1 h 30 de visite**, à adapter à leur rythme.
-
-Le bon billet dépend de votre date. **Pour les vacances de Noël, jusqu'au 3 janvier 2027**, choisissez un billet daté de la saison 2026. **Pour une visite à partir du 6 février 2027**, la billetterie vend déjà le billet liberté et le billet duo de la saison 2027. Ne confondez pas les deux saisons au moment de l'achat.
-
-## Trois univers aquatiques à explorer
-
-<!-- article-image-body:01 -->
-
-![Goujons photographiés dans un bassin de l'Aquarium de Touraine](/images/articles/2026/11/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants-body-01.webp)
-
-*Photo: [Bernard DUPONT from FRANCE](https://commons.wikimedia.org/wiki/File:Gudgeons_(Gobio_gobio)_(13533313875).jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-**Les eaux douces de la Loire** permettent de découvrir les poissons du fleuve et leurs particularités. C'est une bonne occasion de reconnaître des espèces locales et de comparer leurs formes et leurs déplacements.
-
-**Les eaux tropicales** changent le décor avec des poissons aux couleurs, silhouettes et comportements variés. Les enfants peuvent observer ce qui distingue ces animaux de ceux de la Loire.
-
-**Les eaux marines** prolongent le parcours vers les océans. Plutôt que de s'arrêter devant chaque bassin, laissez les enfants choisir les animaux qu'ils souhaitent observer plus longtemps.
-
-## Des découvertes adaptées aux enfants
-
-<!-- article-image-body:02 -->
-
-![Discus rouge photographié dans un aquarium tropical à Lussault-sur-Loire](/images/articles/2026/11/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants-body-02.webp)
-
-*Photo: [Bernard DUPONT from FRANCE](https://commons.wikimedia.org/wiki/File:Discus_(Symphysodon_aequifasciatus)_red_hybrid_(13533123013).jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Pour les tout-petits, la plupart des bassins sont suffisamment bas pour permettre une observation facile. Les enfants de 4 à 6 ans peuvent s'amuser à retrouver des couleurs ou à comparer les façons de nager. Avec les plus grands, on peut s'intéresser aux différences entre les trois milieux aquatiques.
-
-L'audioguide gratuit **Aquabalade** est accessible grâce aux QR codes présents sur le parcours, sans application à installer. Un téléphone suffit pour écouter les explications choisies.
-
-L'aquarium propose aussi un **jeu de piste Mickey**, destiné aux enfants à partir de 6 ans, avec un support vendu 1,50 €. Vérifiez sa disponibilité le jour de la visite.
-
-## Poussette, biberons et repas: les équipements utiles
-
-Le parcours est **de plain-pied, sans escalier**, et accessible avec une poussette. Un micro-ondes près de l'accueil permet de réchauffer les biberons et les repas de bébé. Des espaces de change sont disponibles dans les toilettes hommes et femmes.
-
-Le parking est gratuit pendant les horaires d'ouverture. Une aire de pique-nique se trouve à l'extérieur, sur le parking: par temps froid ou pluvieux, prévoyez une autre solution pour déjeuner.
-
-## Quel billet choisir selon la date ?
-
-### Visite pendant les vacances de Noël 2026
-
-Jusqu'au **3 janvier 2027**, le **billet daté saison 2026** coûte 16 € à partir de 13 ans et 12 € pour les enfants de 3 à 12 ans inclus. Il s'utilise uniquement le jour choisi. Si votre jour n'est pas encore fixé, le **billet non daté saison 2026** reste proposé à 17,50 € à partir de 13 ans et 13 € pour les enfants de 3 à 12 ans inclus, utilisable jusqu'au 3 janvier 2027 selon le calendrier d'ouverture: ne le confondez pas avec le billet liberté 2027 ci-dessous, vendu au même prix mais valable seulement à partir du 6 février 2027.
-
-Pour une famille de **deux adultes et trois enfants de 3 à 12 ans**, le **pack Tribu daté à 65 €**, proposé en ligne, coûte moins cher que cinq billets datés séparés, qui reviendraient à 68 €. Le pack Tribu non daté de la saison 2026 est annoncé à 70 €, utilisable jusqu'au 3 janvier 2027 selon le calendrier d'ouverture. Pour la saison 2026, les tarifs famille nombreuse s'achètent sur place, sur présentation de la carte famille nombreuse ou du livret de famille: 15 € par adulte et 11 € par enfant de 3 à 12 ans.
-
-Attention au billet combiné de la saison 2026 avec le **Parc Mini-Châteaux**: sa partie Mini-Châteaux n'était valable que jusqu'au 1er novembre 2026. Pour combiner les deux visites en 2027, regardez plutôt le billet duo ci-dessous.
-
-### Visite à partir de février 2027
-
-Le **billet liberté saison 2027** est utilisable **du 6 février 2027 au 2 janvier 2028**, le jour de votre choix selon le calendrier d'ouverture. Il coûte 17,50 € à partir de 13 ans et 13 € pour les enfants de 3 à 12 ans inclus. C'est la formule à choisir pour offrir un billet ou préparer les vacances de février sans fixer la date tout de suite.
-
-Le **billet duo 2027** combine l'Aquarium de Touraine et le Parc Mini-Châteaux en formule liberté, à la date de votre choix selon le calendrier d'ouverture de la saison 2027. Il coûte 28 € à partir de 13 ans et 20 € pour les enfants de 3 à 12 ans inclus.
-
-L'entrée est **gratuite pour les moins de 3 ans**.
-
-Les billets liberté et duo sont annoncés comme **non échangeables, non modifiables et non remboursables**. Vérifiez la saison, les conditions et le jour d'ouverture sur le [calendrier d'ouverture officiel](https://www.aquariumdetouraine.com/informations-pratiques/calendrier-et-horaires) avant l'achat.
-
-## Dates et horaires
-
-Pendant les vacances de Noël, **du 19 décembre 2026 au 3 janvier 2027**, l'aquarium est ouvert **tous les jours de 10 h à 18 h, dernière entrée à 17 h**, avec un parcours illuminé de Noël, selon sa [page Noël scintillant](https://www.aquariumdetouraine.com/ma-visite/un-noel-scintillant). Il est **fermé le 25 décembre et le 1er janvier**.
-
-Pour la saison 2027, les billets sont valables à partir du 6 février 2027, mais tous les jours ne sont pas forcément ouverts: consultez le [calendrier d'ouverture officiel](https://www.aquariumdetouraine.com/informations-pratiques/calendrier-et-horaires) avant de fixer votre visite. La billetterie ferme une heure avant la fermeture du site.
-
-L'adresse est **lieu-dit Les Hauts Bœufs, 37400 Lussault-sur-Loire**, à proximité d'Amboise.
-
-## Prolonger la sortie autour d'Amboise
-
-Si vous souhaitez visiter la région sur deux jours, le [Clos Lussault à Lussault-sur-Loire](https://www.booking.com/hotel/fr/clos-lussault-troglogite.fr.html) propose des maisons de vacances avec cuisine équipée et plusieurs chambres, pratiques pour les repas en famille. Le [Novotel Amboise](https://www.booking.com/hotel/fr/amboise.fr.html) constitue une autre option, avec des chambres pouvant accueillir jusqu'à quatre personnes selon la configuration, un restaurant et une aire de jeux. Vérifiez la capacité du logement choisi et les disponibilités pour vos dates.
-
-Pour compléter votre séjour, découvrez aussi notre [guide d'Amboise en famille](https://www.fam-space.fr/destinations/centre-val-de-loire/indre-et-loire/amboise/) et notre article sur le [Clos Lucé en famille](https://www.fam-space.fr/articles/sorties/clos-luce-en-famille-decouvrir-les-idees-de-leonard-de-vinci-a-amboise/).
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/activites/(2026)/(11)/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/index.md
-
----
-title: "Aquarium de Touraine en famille: que voir avec les enfants ?"
-subtitle: Poissons de Loire, espèces tropicales et monde marin à Lussault-sur-Loire
-summary: Trois univers aquatiques à explorer près d'Amboise, avec des conseils par âge, les billets des vacances de Noël 2026 et de la saison 2027, et les équipements utiles aux familles.
-slug: aquarium-de-touraine-en-famille-que-voir-avec-les-enfants
-status: published
-publishedAt: 2026-11-04T17:00:39+01:00
-updatedAt: 2026-12-24T21:23:41.911Z
-category: activites
-readingTime: 7
-location:
-  city: Lussault-sur-Loire
-  department: Indre-et-Loire
-  region: Centre-Val de Loire
-topic:
-  key: activites|lussault-sur-loire|aquarium-de-touraine-en-famille-que-voir-avec-les-enfants|2026
-  keywords:
-    - Aquarium de Touraine en famille
-    - aquarium Lussault-sur-Loire enfants
-    - sortie famille Amboise
-image:
-  src: /images/articles/2026/11/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants.webp
-  alt: Silure glane photographié dans un bassin du Grand Aquarium de Touraine à Lussault-sur-Loire
-sources:
-  - title: Aquarium de Touraine - Visiter avec des enfants
-    url: https://www.aquariumdetouraine.com/ma-visite/visiter-laquarium-de-touraine-avec-des-enfants
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Billetterie 2027 ouverte
-    url: https://www.aquariumdetouraine.com/en/news-detail/billetterie-2027-ouverte
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Site officiel et offres 2027
-    url: https://www.aquariumdetouraine.com/
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Toutes les offres
-    url: https://www.aquariumdetouraine.com/informations-pratiques/tarifs-et-reservations/toutes-les-offres
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Un Noël scintillant
-    url: https://www.aquariumdetouraine.com/ma-visite/un-noel-scintillant
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Calendrier et horaires
-    url: https://www.aquariumdetouraine.com/informations-pratiques/calendrier-et-horaires
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Conditions générales de vente
-    url: https://www.aquariumdetouraine.com/cgv
-    accessedAt: 2026-12-24
-affiliate:
-  enabled: true
-  type: travel
-  destination: Lussault-sur-Loire
-reviewAt: 2027-01-04
----
-
-title: "Aquarium de Touraine en famille: que voir avec les enfants ?"
-subtitle: Poissons de Loire, espèces tropicales et monde marin à Lussault-sur-Loire
-summary: Trois univers aquatiques à explorer près d'Amboise, avec des conseils par âge, les billets des vacances de Noël 2026 et de la saison 2027, et les équipements utiles aux familles.
-slug: aquarium-de-touraine-en-famille-que-voir-avec-les-enfants
-status: published
-publishedAt: 2026-11-04T17:00:39+01:00
-updatedAt: 2026-11-23T10:30:48.934Z
-category: activites
-readingTime: 4
-location:
-  city: Lussault-sur-Loire
-  department: Indre-et-Loire
-  region: Centre-Val de Loire
-topic:
-  key: activites|lussault-sur-loire|aquarium-de-touraine-en-famille-que-voir-avec-les-enfants|2026
-  keywords:
-    - Aquarium de Touraine en famille
-    - aquarium Lussault-sur-Loire enfants
-    - sortie famille Amboise
-image:
-  src: /images/articles/2026/11/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants.webp
-  alt: Silure glane photographié dans un bassin du Grand Aquarium de Touraine à Lussault-sur-Loire
-sources:
-  - title: Aquarium de Touraine - Visiter avec des enfants
-    url: https://www.aquariumdetouraine.com/ma-visite/visiter-laquarium-de-touraine-avec-des-enfants
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Billetterie 2027 ouverte
-    url: https://www.aquariumdetouraine.com/en/news-detail/billetterie-2027-ouverte
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Site officiel et offres 2027
-    url: https://www.aquariumdetouraine.com/
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Un Noël scintillant
-    url: https://www.aquariumdetouraine.com/ma-visite/un-noel-scintillant
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Calendrier et horaires
-    url: https://www.aquariumdetouraine.com/informations-pratiques/calendrier-et-horaires
-    accessedAt: 2026-12-24
-  - title: Aquarium de Touraine - Conditions générales de vente
-    url: https://www.aquariumdetouraine.com/cgv
-    accessedAt: 2026-12-24
-affiliate:
-  enabled: true
-  type: travel
-  destination: Lussault-sur-Loire
-reviewAt: 2027-01-04
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/activites/(2026)/(11)/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/index.md
-  targetSha: ae4f2d36bcca14a8f8b0fd54c799b0201802afcf
-  targetUrl: /articles/activites/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/
-  decision: Choisir le bon billet pour visiter l'Aquarium de Touraine pendant les vacances de Noël 2026 ou préparer une visite de la saison 2027, sans acheter un billet de la mauvaise saison
-  affiliationPotential: Hébergements Booking.com existants à conserver après revérification de leur identité et de leur capacité familiale; aucune offre de billets partenaire vérifiée pour l'aquarium, les billets 2027 se vendent sur la billetterie officielle
-  gsc:
-    retrievedAt: 2026-12-24T02:24:17.893Z
-    dataThrough: 2026-12-22
-    signal: needs_query_check
-    basis: Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.
-    peakStart: 2026-11-27
-    peakEnd: 2026-12-03
-    recentStart: 2026-12-16
-    recentEnd: 2026-12-22
-    peakImpressions: 33
-    recentImpressions: 9
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - Aquarium de Touraine en famille
-      - aquarium Lussault-sur-Loire enfants
-      - sortie famille Amboise
----
-
-<!-- article-image-credit -->
-*Photo: [Bernard DUPONT from FRANCE](https://commons.wikimedia.org/wiki/File:European_Catfish_(Silurus_glanis)_(13532617795).jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-À Lussault-sur-Loire, près d'Amboise, l'Aquarium de Touraine invite les familles à passer des poissons de la Loire aux eaux tropicales, puis aux océans. Cette sortie en intérieur permet aux jeunes enfants de s'émerveiller devant les bassins et aux plus grands de découvrir des animaux vivant dans des milieux très différents. Comptez environ **1 h 30 de visite**, à adapter à leur rythme.
-
-Le bon billet dépend de votre date. **Pour les vacances de Noël, jusqu'au 3 janvier 2027**, choisissez un billet daté de la saison 2026. **Pour une visite à partir du 6 février 2027**, la billetterie vend déjà le billet liberté et le billet duo de la saison 2027. Ne confondez pas les deux saisons au moment de l'achat.
-
-## Trois univers aquatiques à explorer
-
-<!-- article-image-body:01 -->
-
-![Goujons photographiés dans un bassin de l'Aquarium de Touraine](/images/articles/2026/11/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants-body-01.webp)
-
-*Photo: [Bernard DUPONT from FRANCE](https://commons.wikimedia.org/wiki/File:Gudgeons_(Gobio_gobio)_(13533313875).jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-**Les eaux douces de la Loire** permettent de découvrir les poissons du fleuve et leurs particularités. C'est une bonne occasion de reconnaître des espèces locales et de comparer leurs formes et leurs déplacements.
-
-**Les eaux tropicales** changent le décor avec des poissons aux couleurs, silhouettes et comportements variés. Les enfants peuvent observer ce qui distingue ces animaux de ceux de la Loire.
-
-**Les eaux marines** prolongent le parcours vers les océans. Plutôt que de s'arrêter devant chaque bassin, laissez les enfants choisir les animaux qu'ils souhaitent observer plus longtemps.
-
-## Des découvertes adaptées aux enfants
-
-<!-- article-image-body:02 -->
-
-![Discus rouge photographié dans un aquarium tropical à Lussault-sur-Loire](/images/articles/2026/11/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants-body-02.webp)
-
-*Photo: [Bernard DUPONT from FRANCE](https://commons.wikimedia.org/wiki/File:Discus_(Symphysodon_aequifasciatus)_red_hybrid_(13533123013).jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Pour les tout-petits, la plupart des bassins sont suffisamment bas pour permettre une observation facile. Les enfants de 4 à 6 ans peuvent s'amuser à retrouver des couleurs ou à comparer les façons de nager. Avec les plus grands, on peut s'intéresser aux différences entre les trois milieux aquatiques.
-
-L'audioguide gratuit **Aquabalade** est accessible grâce aux QR codes présents sur le parcours, sans application à installer. Un téléphone suffit pour écouter les explications choisies.
-
-L'aquarium propose aussi un **jeu de piste Mickey**, destiné aux enfants à partir de 6 ans, avec un support vendu 1,50 €. Vérifiez sa disponibilité le jour de la visite.
-
-## Poussette, biberons et repas: les équipements utiles
-
-Le parcours est **de plain-pied, sans escalier**, et accessible avec une poussette. Un micro-ondes près de l'accueil permet de réchauffer les biberons et les repas de bébé. Des espaces de change sont disponibles dans les toilettes hommes et femmes.
-
-Le parking est gratuit pendant les horaires d'ouverture. Une aire de pique-nique se trouve à l'extérieur, sur le parking: par temps froid ou pluvieux, prévoyez une autre solution pour déjeuner.
-
-## Quel billet choisir selon la date ?
-
-### Visite pendant les vacances de Noël 2026
-
-Jusqu'au **3 janvier 2027**, le **billet daté saison 2026** coûte 16 € à partir de 13 ans et 12 € pour les enfants de 3 à 12 ans inclus. Il s'utilise uniquement le jour choisi. Si votre jour n'est pas encore fixé, le **billet non daté saison 2026** reste proposé à 17,50 € à partir de 13 ans et 13 € pour les enfants de 3 à 12 ans inclus, utilisable jusqu'au 3 janvier 2027 selon le calendrier d'ouverture: ne le confondez pas avec le billet liberté 2027 ci-dessous, vendu au même prix mais valable seulement à partir du 6 février 2027.
-
-Pour une famille de **deux adultes et trois enfants de 3 à 12 ans**, le **pack Tribu daté à 65 €**, proposé en ligne, coûte moins cher que cinq billets datés séparés, qui reviendraient à 68 €. Le pack Tribu non daté de la saison 2026 est annoncé à 70 €, utilisable jusqu'au 3 janvier 2027 selon le calendrier d'ouverture. Pour la saison 2026, les tarifs famille nombreuse s'achètent sur place, sur présentation de la carte famille nombreuse ou du livret de famille: 15 € par adulte et 11 € par enfant de 3 à 12 ans.
-
-Attention au billet combiné de la saison 2026 avec le **Parc Mini-Châteaux**: sa partie Mini-Châteaux n'était valable que jusqu'au 1er novembre 2026. Pour combiner les deux visites en 2027, regardez plutôt le billet duo ci-dessous.
-
-### Visite à partir de février 2027
-
-Le **billet liberté saison 2027** est utilisable **du 6 février 2027 au 2 janvier 2028**, le jour de votre choix selon le calendrier d'ouverture. Il coûte 17,50 € à partir de 13 ans et 13 € pour les enfants de 3 à 12 ans inclus. C'est la formule à choisir pour offrir un billet ou préparer les vacances de février sans fixer la date tout de suite.
-
-Le **billet duo 2027** combine l'Aquarium de Touraine et le Parc Mini-Châteaux en formule liberté, à la date de votre choix selon le calendrier d'ouverture de la saison 2027. Il coûte 28 € à partir de 13 ans et 20 € pour les enfants de 3 à 12 ans inclus.
-
-L'entrée est **gratuite pour les moins de 3 ans**.
-
-Les billets liberté et duo sont annoncés comme **non échangeables, non modifiables et non remboursables**. Vérifiez la saison, les conditions et le jour d'ouverture sur le [calendrier d'ouverture officiel](https://www.aquariumdetouraine.com/informations-pratiques/calendrier-et-horaires) avant l'achat.
-
-## Dates et horaires
-
-Pendant les vacances de Noël, **du 19 décembre 2026 au 3 janvier 2027**, l'aquarium est ouvert **tous les jours de 10 h à 18 h, dernière entrée à 17 h**, avec un parcours illuminé de Noël, selon sa [page Noël scintillant](https://www.aquariumdetouraine.com/ma-visite/un-noel-scintillant). Il est **fermé le 25 décembre et le 1er janvier**.
-
-Pour la saison 2027, les billets sont valables à partir du 6 février 2027, mais tous les jours ne sont pas forcément ouverts: consultez le [calendrier d'ouverture officiel](https://www.aquariumdetouraine.com/informations-pratiques/calendrier-et-horaires) avant de fixer votre visite. La billetterie ferme une heure avant la fermeture du site.
-
-L'adresse est **lieu-dit Les Hauts Bœufs, 37400 Lussault-sur-Loire**, à proximité d'Amboise.
-
-## Prolonger la sortie autour d'Amboise
-
-Si vous souhaitez visiter la région sur deux jours, le [Clos Lussault à Lussault-sur-Loire](https://www.booking.com/hotel/fr/clos-lussault-troglogite.fr.html) propose des maisons de vacances avec cuisine équipée et plusieurs chambres, pratiques pour les repas en famille. Le [Novotel Amboise](https://www.booking.com/hotel/fr/amboise.fr.html) constitue une autre option, avec des chambres pouvant accueillir jusqu'à quatre personnes selon la configuration, un restaurant et une aire de jeux. Vérifiez la capacité du logement choisi et les disponibilités pour vos dates.
-
-Pour compléter votre séjour, découvrez aussi notre [guide d'Amboise en famille](https://www.fam-space.fr/destinations/centre-val-de-loire/indre-et-loire/amboise/) et notre article sur le [Clos Lucé en famille](https://www.fam-space.fr/articles/sorties/clos-luce-en-famille-decouvrir-les-idees-de-leonard-de-vinci-a-amboise/).
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/parentalite/aide-a-domicile-en-indre-et-loire-quel-soutien-pour-les-parents/ | Aide à domicile en Indre-et-Loire: quel soutien pour les parents ? | parentalite | Indre-et-Loire, Centre-Val de Loire
-- /articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/ | Repair Cafés en Touraine: où faire réparer ses objets en famille ? | maison | Indre-et-Loire, Centre-Val de Loire
-- /articles/sorties/clos-luce-en-famille-decouvrir-les-idees-de-leonard-de-vinci-a-amboise/ | Clos Lucé en famille: découvrir les idées de Léonard de Vinci à Amboise | sorties | Amboise, Indre-et-Loire, Centre-Val de Loire
-- /articles/sorties/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants/ | Château de Sully-sur-Loire en famille: visites et activités pour les enfants | sorties | Sully-sur-Loire, Loiret, Centre-Val de Loire
-- /articles/cuisine/marche-d-amboise-composer-un-pique-nique-tourangeau-avec-des-enfants/ | Marché d'Amboise: composer un pique-nique tourangeau avec des enfants | cuisine | Amboise, Indre-et-Loire, Centre-Val de Loire
-- /articles/maison/maison-de-vacances-a-amboise-avec-des-enfants-7-criteres-pour-bien-choisir/ | Maison de vacances à Amboise avec des enfants: 7 critères pour bien choisir | maison | Amboise, Indre-et-Loire, Centre-Val de Loire
-- /articles/vie-pratique/transport-scolaire-remi-en-indre-et-loire-que-faire-apres-la-date-limite-2026/ | Transport scolaire Rémi en Indre-et-Loire: que faire après la date limite 2026 | vie-pratique | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/vie-pratique/montlouis-sur-loire-emprunter-jeux-liseuses-et-objets-a-la-mediatheque/ | Montlouis-sur-Loire: emprunter jeux, liseuses et objets à la médiathèque | vie-pratique | Montlouis-sur-Loire, Indre-et-Loire, Centre-Val de Loire
-- /articles/activites/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/ | Aquarium de Touraine en famille: que voir avec les enfants ? | activites | Lussault-sur-Loire, Indre-et-Loire, Centre-Val de Loire
-- /articles/cuisine/poires-tapees-de-rivarennes-deux-recettes-familiales-sans-alcool/ | Poires tapées de Rivarennes: deux recettes familiales sans alcool | cuisine | Rivarennes, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/noel-2026-a-loches-en-famille-la-belle-et-la-bete-au-logis-royal/ | Noël 2026 à Loches en famille: La Belle et la Bête au Logis royal | evenements | Loches, Indre-et-Loire, Centre-Val de Loire
-- /articles/sorties/forteresse-royale-de-chinon-en-famille-tours-histoire-et-jeux/ | Forteresse royale de Chinon en famille: tours, histoire et jeux | sorties | Chinon, Indre-et-Loire, Centre-Val de Loire
-- /articles/cuisine/halles-de-tours-en-famille-un-panier-d-automne-deux-repas-simples/ | Halles de Tours en famille: un panier d’automne, deux repas simples | cuisine | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/noel-2026-a-villandry-spectacles-et-ateliers-a-choisir-selon-l-age/ | Noël 2026 à Villandry: décors, spectacle d'ombres et ateliers en famille | evenements | Villandry, Indre-et-Loire, Centre-Val de Loire
-- /articles/vie-pratique/emprunter-des-jeux-a-tours-mirabeau-ou-la-maison-des-jeux/ | Emprunter des jeux à Tours: Mirabeau ou la Maison des Jeux? | vie-pratique | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/village-du-pere-noel-a-montbazon-2026-dates-activites-et-budget-en-famille/ | Village du Père Noël à Montbazon 2026: dates, activités et budget en famille | evenements | Montbazon, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/noel-2026-a-chenonceau-quel-jour-decouvrir-les-decors-en-famille/ | Noël à Chenonceau 2026: décors, nocturnes et tarifs en famille | evenements | Chenonceaux, Indre-et-Loire, Centre-Val de Loire
-- /articles/activites/phoques-en-baie-de-somme-en-famille-les-voir-au-hourdel-sans-les-deranger/ | Phoques en baie de Somme en famille: les voir au Hourdel sans les déranger | activites | Cayeux-sur-Mer, Somme, Hauts-de-France
-- /articles/activites/bonifacio-par-la-mer-en-hiver-la-balade-en-bateau-de-75-minutes-en-famille/ | Bonifacio par la mer en hiver: la balade en bateau de 75 minutes en famille | activites | Bonifacio, Corse-du-Sud, Corse
-- /articles/activites/avoriaz-en-famille-sans-skier-aquariaz-luge-patinoire-et-activites-hors-ski/ | Avoriaz en famille sans skier: Aquariaz, luge, patinoire et activités hors-ski | activites | Avoriaz, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/activites/les-franciscaines-a-deauville-en-famille-musee-mediatheque-et-cloitre-a-l-abri/ | Les Franciscaines à Deauville en famille: musée, médiathèque et cloître à l'abri | activites | Deauville, Calvados, Normandie
-
-### Historique Radar lié
-
-- refresh | /articles/activites/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/ | 2026-11-23T10:30:48.998Z
-- refresh | /articles/sorties/chateau-de-sully-sur-loire-en-famille-visites-et-activites-pour-les-enfants/ | 2026-12-12T23:27:58.348Z
-- opportunity | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-10-28T21:29:26.054Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
-- opportunity | /articles/evenements/noel-2026-a-chenonceau-quel-jour-decouvrir-les-decors-en-famille/ | 2026-10-24T12:31:27.784Z
-- refresh | /articles/evenements/noel-2026-a-chenonceau-quel-jour-decouvrir-les-decors-en-famille/ | 2026-11-13T22:32:33.388Z
-- refresh | /articles/evenements/noel-2026-a-loches-en-famille-la-belle-et-la-bete-au-logis-royal/ | 2026-12-19T20:49:00.847Z
-- opportunity | /articles/evenements/noel-2026-a-villandry-spectacles-et-ateliers-a-choisir-selon-l-age/ | 2026-10-27T10:35:41.254Z
-- refresh | /articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/ | 2026-12-17T13:28:34.491Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-24T02:24:17.893Z",
+  "dataThrough": "2026-12-22",
+  "from": "2026-11-25",
+  "refresh": [
+    {
+      "url": "/articles/bons-plans/sainte-chapelle-et-conciergerie-en-famille-a-paris-quels-billets-choisir/",
+      "title": "Sainte-Chapelle et Conciergerie en famille à Paris: quels billets choisir ?",
+      "category": "bons-plans",
+      "publishedAt": "2026-11-24T11:02:10+01:00",
+      "location": {
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
+      },
+      "ageDays": 30,
+      "rapidDrop": true,
+      "peakStart": "2026-11-30",
+      "peakEnd": "2026-12-02",
+      "recentStart": "2026-12-20",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 88,
+      "recentImpressions": 0,
+      "score": 264,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 88 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "sainte-chapelle billet gratuit",
+        "billet sainte chapelle",
+        "sainte chapelle billet gratuit",
+        "visite sainte chapelle et conciergerie",
+        "billet conciergerie et sainte chapelle"
+      ]
+    },
+    {
+      "url": "/articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/",
+      "title": "À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents",
+      "category": "sorties",
+      "publishedAt": "2026-12-10T11:09:00+01:00",
+      "location": {
+        "city": "San-Nicolao",
+        "department": "Haute-Corse",
+        "region": "Corse"
+      },
+      "ageDays": 14,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-20",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 32,
+      "recentImpressions": 3,
+      "score": 87,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.038,
+      "focusQueries": [
+        "accrobranche moriani",
+        "accrobranche haute-corse",
+        "parc aventure moriani",
+        "accrobranche haute corse",
+        "accrobranche bastia"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/week-end-gourmand-a-moissac-en-famille-marche-chasselas-et-bonnes-adresses/",
+      "title": "Week-end gourmand à Moissac en famille: marché, Chasselas et bonnes adresses",
+      "category": "cuisine",
+      "publishedAt": "2026-08-21T15:09:08+02:00",
+      "location": {
+        "city": "Moissac",
+        "department": "Tarn-et-Garonne",
+        "region": "Occitanie"
+      },
+      "ageDays": 125,
+      "rapidDrop": true,
+      "peakStart": "2026-12-16",
+      "peakEnd": "2026-12-18",
+      "recentStart": "2026-12-20",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 23,
+      "recentImpressions": 1,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "moissac",
+        "chocolatier moissac",
+        "moissac aujourd'hui",
+        "moissac centre ville",
+        "moissac magasin"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
+      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-12-14T12:03:27+01:00",
+      "location": {
+        "city": "",
+        "department": "Yonne",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 10,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-20",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 23,
+      "recentImpressions": 7,
+      "score": 48,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 1,
+      "focusQueries": [
+        "laep auxerre"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "location": {
+        "city": "Sarlat-la-Canéda",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 45,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 335,
+      "recentImpressions": 87,
+      "score": 248,
+      "signal": "coverage_loss",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer. Baisse d'exposition sur les requêtes visibles (ratio 0.173), sans recul de classement comparable établi.",
+      "commonQueries": 3,
+      "positionDelta": 1.534,
+      "impressionRatio": 0.173,
+      "focusQueries": [
+        "fete de la truffe sarlat 2027",
+        "fête de la truffe sarlat 2027",
+        "fete de la truffe 2027",
+        "fête de la truffe 2027",
+        "marché de la truffe sarlat 2027"
+      ]
+    },
+    {
+      "url": "/articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/",
+      "title": "Médiévales de Provins 2027 en famille: dates, billets et conseils",
+      "category": "evenements",
+      "publishedAt": "2026-11-28T22:58:03+01:00",
+      "location": {
+        "city": "Provins",
+        "department": "Seine-et-Marne",
+        "region": "Île-de-France"
+      },
+      "ageDays": 26,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 644,
+      "recentImpressions": 471,
+      "score": 173,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Médiévales de Provins 2027 en famille",
+        "fête médiévale Provins 2027",
+        "sortie enfants Seine-et-Marne mai 2027"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/",
+      "title": "Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons",
+      "category": "cuisine",
+      "publishedAt": "2026-11-05T18:00:52+01:00",
+      "location": {
+        "city": "",
+        "department": "Vendée",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 49,
+      "rapidDrop": false,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-11",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 348,
+      "recentImpressions": 194,
+      "score": 154,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "mogettes de Vendée en famille",
+        "cuisson mogettes sèches",
+        "recettes mogettes"
+      ]
+    },
+    {
+      "url": "/articles/activites/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/",
+      "title": "Aquarium de Touraine en famille: que voir avec les enfants ?",
+      "category": "activites",
+      "publishedAt": "2026-11-04T17:00:39+01:00",
+      "location": {
+        "city": "Lussault-sur-Loire",
+        "department": "Indre-et-Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 50,
+      "rapidDrop": false,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 33,
+      "recentImpressions": 9,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Aquarium de Touraine en famille",
+        "aquarium Lussault-sur-Loire enfants",
+        "sortie famille Amboise"
+      ]
+    },
+    {
+      "url": "/articles/activites/forum-des-sciences-a-villeneuve-d-ascq-en-famille-que-choisir-selon-l-age/",
+      "title": "Forum des Sciences à Villeneuve-d'Ascq en famille: que choisir selon l'âge ?",
+      "category": "activites",
+      "publishedAt": "2026-11-02T00:03:12+01:00",
+      "location": {
+        "city": "Villeneuve-d'Ascq",
+        "department": "Nord",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 52,
+      "rapidDrop": false,
+      "peakStart": "2026-12-01",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 15,
+      "recentImpressions": 12,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Forum des Sciences Villeneuve-d'Ascq en famille",
+        "planétarium Villeneuve-d'Ascq enfants",
+        "activités scientifiques enfants Nord"
+      ]
+    },
+    {
+      "url": "/articles/activites/snowworld-amneville-en-famille-luge-bouees-ou-ski/",
+      "title": "SnowWorld Amnéville en famille: luge, bouées ou ski ?",
+      "category": "activites",
+      "publishedAt": "2026-11-01T00:58:13+01:00",
+      "location": {
+        "city": "Amnéville",
+        "department": "Moselle",
+        "region": "Grand Est"
+      },
+      "ageDays": 53,
+      "rapidDrop": false,
+      "peakStart": "2026-11-30",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 90,
+      "recentImpressions": 111,
+      "score": 150,
+      "signal": "search_potential",
+      "basis": "Page visible avec 111 impressions, 1 clics et une position moyenne de 7.324 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "SnowWorld Amnéville en famille",
+        "luge Amnéville",
+        "tubing Amnéville",
+        "ski indoor Moselle"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/packs-sites-touristiques-ariege-2026/",
+      "title": "Packs Ariège 2026: jusqu'à cinq sites au prix de trois",
+      "category": "bons-plans",
+      "publishedAt": "2026-07-27T10:55:26+02:00",
+      "location": {
+        "city": "Tarascon-sur-Ariège",
+        "department": "Ariège",
+        "region": "Occitanie"
+      },
+      "ageDays": 150,
+      "rapidDrop": false,
+      "peakStart": "2026-11-25",
+      "peakEnd": "2026-12-01",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 0,
+      "recentImpressions": 0,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "packs sites touristiques Ariège",
+        "visites famille Ariège",
+        "tarifs réduits Ariège 2026"
+      ]
+    },
+    {
+      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
+      "title": "Lumières de Laval 2026 en famille: balade gratuite, marchés, roue et croisière",
+      "category": "evenements",
+      "publishedAt": "2026-10-30T09:27:15.012Z",
+      "location": {
+        "city": "Laval",
+        "department": "Mayenne",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 55,
+      "rapidDrop": false,
+      "peakStart": "2026-12-02",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 70,
+      "recentImpressions": 304,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Lumières de Laval 2026",
+        "Noël Laval 2026 famille",
+        "marchés de Noël Laval 2026",
+        "grande roue Laval enfants",
+        "croisière Lumières Laval tarif"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/",
+      "title": "Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T15:29:23.280Z",
+      "location": {
+        "city": "Avignon",
+        "department": "Vaucluse",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 57,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 139,
+      "recentImpressions": 247,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Avignon 2026",
+        "Noël Avignon place de l'Horloge",
+        "marché de Noël des commerçants Avignon horaires"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T11:32:05.183Z",
+      "location": {
+        "city": "Clermont-Ferrand",
+        "department": "Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 56,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 61,
+      "recentImpressions": 178,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Clermont-Ferrand 2026",
+        "marché de Noël place de Jaude horaires",
+        "Noël Clermont-Ferrand enfants",
+        "animations marché de Noël Clermont-Ferrand 2026"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/",
+      "title": "Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T00:28:19.615Z",
+      "location": {
+        "city": "Grenoble",
+        "department": "Isère",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 56,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-16",
+      "recentEnd": "2026-12-22",
+      "peakImpressions": 70,
+      "recentImpressions": 183,
+      "score": 150,
+      "signal": "search_potential",
+      "basis": "Page visible avec 183 impressions, 0 clics et une position moyenne de 6.836 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Grenoble 2026",
+        "Père Noël Grenoble 2026",
+        "marché de Noël Grenoble horaires famille"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 664,
+      "recentClicks": 53,
+      "recentPosition": 5.164,
+      "retention": 1
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 351,
+      "recentClicks": 22,
+      "recentPosition": 2.838,
+      "retention": 0.944
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 770,
+      "recentClicks": 15,
+      "recentPosition": 8.121,
+      "retention": 0.858
+    },
+    {
+      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
+      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
+      "category": "evenements",
+      "recentImpressions": 1183,
+      "recentClicks": 11,
+      "recentPosition": 6.924,
+      "retention": 9.171
+    },
+    {
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
+      "category": "evenements",
+      "recentImpressions": 133,
+      "recentClicks": 10,
+      "recentPosition": 5.414,
+      "retention": 1.177
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 861,
+      "recentClicks": 6,
+      "recentPosition": 8.15,
+      "retention": 0.701
+    },
+    {
+      "url": "/articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/",
+      "title": "Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement",
+      "category": "evenements",
+      "recentImpressions": 562,
+      "recentClicks": 6,
+      "recentPosition": 7.189,
+      "retention": 3.287
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 541,
+      "recentClicks": 6,
+      "recentPosition": 7.47,
+      "retention": 1.097
+    },
+    {
+      "url": "/articles/parentalite/laep-a-toulouse-ou-jouer-gratuitement-avec-son-enfant-de-moins-de-6-ans/",
+      "title": "LAEP à Toulouse: où jouer gratuitement avec son enfant de moins de 6 ans?",
+      "category": "parentalite",
+      "recentImpressions": 291,
+      "recentClicks": 6,
+      "recentPosition": 6.405,
+      "retention": 26.455
+    },
+    {
+      "url": "/articles/evenements/soleils-d-hiver-2026-a-angers-en-famille-marche-de-noel-ou-village-santa-claus/",
+      "title": "Soleils d'hiver 2026 à Angers en famille: horaires, manèges et Père Noël",
+      "category": "evenements",
+      "recentImpressions": 367,
+      "recentClicks": 5,
+      "recentPosition": 6.608,
+      "retention": 1.15
+    }
+  ],
+  "excluded": {
+    "expired": 247,
+    "cooling": 78
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const lastRefresh = history
+      .filter((item) => item.url === page && item.mode === "refresh")
+      .map((item) => item.publishedAt)
+      .sort()
+      .at(-1);
+    const cooling = Boolean(
+      lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+    );
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || (cooling && !reviewDue)
+        ? 0
+        : Math.max(
+            rapidScore,
+            weeklyDecline,
+            clickPotentialScore,
+            // Relecture échue : priorité réelle, pas un simple bonus.
+            reviewDue ? 150 : 0,
+          );
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
