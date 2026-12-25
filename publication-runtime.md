@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,82 +14,118 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Ardèche
 - Région: Auvergne-Rhône-Alpes
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-L'Aven d'Orgnac en famille, à Orgnac-l'Aven (Ardèche). Titre de travail : « Aven d'Orgnac en famille : grotte, Cité de la Préhistoire et les 700 marches à prévoir ». Angle : préparer une visite complète et réaliste avec des enfants, en distinguant ce qui se fait dans la grotte (visite guidée, descente d'environ 700 marches, remontée en ascenseur) et ce qui se fait à la Cité de la Préhistoire (visite libre), incluse dans le même pass. C'est un Grand Site de France du sud de l'Ardèche, différent de la Grotte Chauvet 2 déjà traitée : ici la cavité est naturelle et immense, et le musée prolonge la visite.
-
-## Besoin du lecteur
-Comprendre ce que comprend le billet, combien de temps prévoir (environ 1 h 15 de visite guidée de grotte et environ 1 h de Cité selon les offices de tourisme), si l'effort des marches convient à l'âge et à la forme de ses enfants, quelle température attendre sous terre, quand le site est ouvert (tous les jours du 1er février au 15 novembre et pendant les vacances de Noël, fermé le 25 décembre et le 1er janvier, horaires variables selon le mois), et comment réserver le créneau de visite guidée à l'avance. Le lecteur doit aussi savoir décider entre le pass complet et la Cité seule.
-
-## Valeur éditoriale
-- La distinction grotte naturelle / réplique (Chauvet 2) et le partenariat entre Aven d'Orgnac, Chauvet 2 et Pont du Gard (réduction de 1 € par personne sur les deux autres sites sous 7 jours, à revérifier à la rédaction).
-- Le vrai point de vigilance familial : environ 700 marches à descendre et 121 m de dénivelé, remontée en ascenseur, température fraîche toute l'année (petite veste, bonnes chaussures), animaux non acceptés selon les fiches touristiques.
-- Les tarifs du pass grotte + Cité : 16,50 € adulte, 11 € de 6 à 17 ans, gratuit pour les moins de 6 ans, tarif réduit 13 € notamment pour les familles nombreuses (2 adultes et au moins 3 enfants) ; Cité seule à vérifier sur la page officielle des tarifs.
-- Une sortie couverte utile par mauvais temps comme en pleine chaleur, à combiner avec les gorges de l'Ardèche toutes proches sans refaire l'article canoë ni celui de Vallon-Pont-d'Arc.
-
-## Affiliation
-- Billets : aucune offre partenaire vérifiée pour l'entrée de l'Aven d'Orgnac chez GetYourGuide ou Tiqets lors de cette recherche ; la billetterie du site officiel reste la voie d'achat, à citer en source, pas comme lien d'affiliation.
-- Hébergement secondaire pour un week-end dans le sud Ardèche : trip.com (secours hébergement), Le Mas du Terme à Barjac, hôtel avec chambres familiales, piscine extérieure, aire de jeux enfants et parking gratuit selon son site officiel, ouvert de mars à décembre. URL exacte vérifiée : https://www.trip.com/hotels/detail/?adult=2&checkIn=2027-02-13&checkOut=2027-02-17&crn=1&curr=USD&hotelId=4230761 . Ne pas affirmer de prix ni de disponibilité par dates sans consultation actuelle ; formuler en invitation à vérifier à la réservation. Vérifier à la rédaction qu'aucune offre booking.com, expedia.fr ou agoda.com plus proche et vérifiable ne remplace ce secours.
-
-## Sources de départ
-- Site officiel, heures et tarifs : https://www.orgnac.com/infos-pratiques/heures-et-tarifs
-- Office de tourisme Porte Sud Ardèche, fiche du site : https://www.sud-ardeche-tourisme.com/en/having-fun/sites-and-museums/caves-and-natural-sites/161114_aven-dorgnac-grand-site-de-france/
-- Office de tourisme Gorges de l'Ardèche Pont-d'Arc, fiche du site : https://www.gorges-ardeche-pontdarc.fr/equipement/aven-dorgnac-grand-site-de-france-orgnac-laven/
-- Hôtel Le Mas du Terme, site officiel (chambres familiales, équipements) : https://www.hotel-masduterme.com/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Aven d'Orgnac en famille: grotte, Cité de la Préhistoire et les 700 marches à prévoir"
+subtitle: "Un pass pour deux visites très différentes, dans le sud de l'Ardèche"
+summary: "Grotte naturelle immense, musée de Préhistoire, tarifs et effort des marches: préparer la visite de l'Aven d'Orgnac avec des enfants."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Aven d'Orgnac en famille"
+  - "grotte Ardèche enfants"
+  - "Cité de la Préhistoire Orgnac"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Orgnac-l'Aven"
+  department: "Ardèche"
+  region: "Auvergne-Rhône-Alpes"
+reviewAt: "2027-02-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Aven d'Orgnac, site officiel"
+    url: "https://www.orgnac.com/infos-pratiques/heures-et-tarifs"
+  - title: "Office de tourisme Porte Sud Ardèche, Aven d'Orgnac"
+    url: "https://www.sud-ardeche-tourisme.com/en/having-fun/sites-and-museums/caves-and-natural-sites/161114_aven-dorgnac-grand-site-de-france/"
+  - title: "Office de tourisme Gorges de l'Ardèche Pont-d'Arc, Aven d'Orgnac"
+    url: "https://www.gorges-ardeche-pontdarc.fr/equipement/aven-dorgnac-grand-site-de-france-orgnac-laven/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Orgnac-l'Aven, dans le sud de l'Ardèche, l'Aven d'Orgnac réunit deux visites en une: une grotte naturelle immense, découverte en 1935, et la Cité de la Préhistoire, un musée moderne installé à la surface. Le site est labellisé Grand Site de France et se trouve à quelques centaines de mètres des gorges de l'Ardèche. Pour une famille, l'intérêt est double: les enfants descendent dans de vraies salles souterraines, puis manipulent et observent des objets authentiques qui racontent 350 000 ans de présence humaine dans la région.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## La grotte: 700 marches à descendre, l'ascenseur pour remonter
+
+La visite de la grotte se fait uniquement avec un guide, sur réservation, et dure environ 1 h 15. Le parcours descend environ 700 marches pour 121 mètres de dénivelé, sous des plafonds qui atteignent près de 55 mètres de haut. On y croise stalactites en piles d'assiettes, draperies ocrées, colonnes et palmiers géants de calcite. La remontée, elle, se fait en ascenseur: l'effort est donc concentré sur la descente, ce qui change beaucoup de choses avec des enfants.
+
+Reste que 700 marches, même en descendant, demandent des jambes qui tiennent et une attention constante sur un sol parfois humide. Avec un tout-petit, mieux vaut un porte-bébé qu'une poussette, inutilisable dans l'escalier. Avec un enfant de 4 ou 5 ans qui marche bien, la descente passe généralement sans difficulté, à condition de ne pas le presser. La température reste fraîche toute l'année, autour de 12 °C: une petite veste et de bonnes chaussures fermées sont indispensables, même en plein été. C'est d'ailleurs ce qui rend la visite précieuse les jours de forte chaleur comme les jours de pluie.
+
+## La Cité de la Préhistoire: le musée qui prolonge la descente
+
+À la sortie, la Cité de la Préhistoire se visite librement, en environ 1 heure. Ce musée de France présente des objets authentiques issus de fouilles locales, avec des dispositifs interactifs et des reconstitutions qui parlent bien aux enfants. Selon la saison, des animateurs proposent en extérieur des ateliers et démonstrations: chasse préhistorique, secrets du feu, ateliers Créa-Magnon. Comptez au total une demi-journée pour profiter des deux visites sans courir, davantage si vous ajoutez les sentiers extérieurs et les aires de pique-nique ombragées du site.
+
+## Pass complet ou Cité seule: comment choisir
+
+Le Pass Grand Site comprend la grotte guidée et la Cité de la Préhistoire: 16,50 € par adulte, 11 € pour les 6 à 17 ans, gratuit pour les moins de 6 ans, avec un tarif réduit à 13 €. C'est le choix logique si vos enfants peuvent descendre les marches: la grotte est la pièce maîtresse du site, et le musée donne ensuite du sens à ce qu'ils viennent de voir sous terre.
+
+La Cité seule convient si un enfant est trop petit pour la descente, si quelqu'un redoute les escaliers ou l'obscurité partielle, ou si vous ne disposez que d'une heure. Vérifiez son tarif du moment sur la [page officielle des horaires et tarifs](https://www.orgnac.com/infos-pratiques/heures-et-tarifs), qui donne aussi les créneaux de visite guidée à réserver.
+
+Bon à savoir si vous restez plusieurs jours dans le secteur: l'Aven d'Orgnac, la Grotte Chauvet 2 et le Pont du Gard sont partenaires. La visite de l'un de ces trois sites donne droit, sous 7 jours, à une réduction de 1 € par personne sur l'entrée des deux autres, selon les [offices de tourisme du secteur](https://www.gorges-ardeche-pontdarc.fr/equipement/aven-dorgnac-grand-site-de-france-orgnac-laven/).
+
+## Quand venir et réserver
+
+Le site ouvre tous les jours du 1er février au 15 novembre, puis pendant les vacances de Noël, avec fermeture le 25 décembre et le 1er janvier. Les horaires varient selon le mois, et la visite de la grotte part à heure fixe avec le guide: réservez votre créneau à l'avance sur la billetterie officielle, surtout en été et pendant les vacances scolaires. Prévoyez d'arriver un peu en avance pour garer la voiture, passer aux caisses et commencer éventuellement par la Cité si votre départ de grotte est plus tard.
+
+L'adresse est le 2240 route de l'Aven, 07150 Orgnac-l'Aven. La visite se combine facilement avec une journée dans les gorges de l'Ardèche toutes proches: le matin sous terre au frais, l'après-midi au bord de la rivière.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -118,4 +154,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
