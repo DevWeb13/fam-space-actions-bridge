@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges"
-subtitle: "Au Peyrou du 27 novembre au 30 décembre: les fermetures à connaître et les attractions annoncées"
-summary: Dates et horaires du marché de Noël de Montpellier 2026, quatre journées fermées, manèges et tarifs annoncés à confirmer, accès en tramway et informations pratiques avec bébé.
+subtitle: "Au Peyrou jusqu'au 30 décembre: horaires des derniers jours, manèges à 3 € et animations restantes"
+summary: "Marché de Noël de Montpellier 2026 au Peyrou jusqu'au 30 décembre à 18 h : horaires des derniers jours, manèges à 3 €, animations restantes, accès en tramway et informations pratiques avec bébé."
 category: evenements
 location:
   city: Montpellier
@@ -83,16 +86,15 @@ image:
   src: /images/articles/2026/10/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions.webp
   alt: Décoration lumineuse en forme d'arbre au marché de Noël de Montpellier, photographiée lors d'une édition précédente
 sources:
-  - title: Ville de Montpellier - dossier de candidature du marché de Noël 2026, dates et fermetures
-    url: https://www.montpellier.fr/sites/default/files/2026-03/Dossier%20de%20candidature%20March%C3%A9%20de%20No%C3%ABl%20de%20Montpellier%202026%20-%20boissons.pdf
-  - title: Ville de Montpellier - appel à candidatures pour trois attractions enfants en 2026
-    url: https://medvallee.eolas-65.montpellier.fr/appels-a-projet/marche-de-noel-2026-attractions
-  - title: Office de tourisme de Montpellier - Montpellier fête Noël 2026
-    url: https://www.montpellier-tourisme.fr/decouvrir/festive/les-evenements-incontournables-a-montpellier/montpellier-fete-noel/
+  - title: Ville de Montpellier - Montpellier fête Noël, programme, horaires et animations du marché 2026
+    url: https://www.montpellier.fr/campagnes/montpellier-fete-noel
+    accessedAt: 2026-12-26
   - title: Office de tourisme de Montpellier - illuminations et marché de Noël 2026
     url: https://www.montpellier-tourisme.fr/decouvrir/festive/s-ambiancer-et-prendre-du-bon-temps/illuminations-et-marche-de-noel/
+    accessedAt: 2026-12-26
   - title: Hérault Tourisme - Appart'City Confort Montpellier Saint-Roch
     url: https://www.herault-tourisme.com/fr/fiche/residences/appart-city-confort-montpellier-saint-roch-montpellier_TFORETOULAR034V50XLHV/
+    accessedAt: 2026-12-26
 eventEndsAt: 2026-12-30
 reviewAt: 2026-11-20
 topic:
@@ -113,7 +115,7 @@ affiliate:
   destination: Montpellier
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/index.md
   targetSha: 89abba88d74d695e96276c0478104207b7f02001
@@ -141,37 +143,75 @@ radar:
       - marché Noël Montpellier jours fermés
 ---
 
-## Mission retenue
-Refresh de l'article sur le marché de Noël de Montpellier 2026, place royale du Peyrou, ouvert jusqu'au mercredi 30 décembre 2026 à 18 h.
+<!-- article-image-credit -->
+*Photo: [Lucas Tabary-Maujean](https://commons.wikimedia.org/wiki/File:D%C3%A9coration_en_forme_darbre_au_march%C3%A9_de_No%C3%ABl_de_Montpellier_(PTX1008).jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article a été écrit le 29 octobre à partir du dossier municipal de candidature : il dit encore que le programme définitif reste à confirmer, que les 3 € des manèges ne sont pas garantis et que les créneaux du Père Noël sont à vérifier. La Ville a depuis publié le programme complet. À quatre jours de la fermeture, les familles qui cherchent les horaires et les jours fermés ont besoin des informations confirmées et de ce qui reste réellement au programme, pas des incertitudes d'octobre. Les candidats en baisse rapide examinés avant lui n'offraient pas d'amélioration aussi nette : le programme complet d'À pas contés 2027 à Dijon n'est toujours pas publié par l'organisateur, et celui de la Fête de la Truffe de Sarlat non plus.
+Le **marché de Noël de Montpellier 2026**, sur la place royale du Peyrou, reste ouvert **jusqu'au mercredi 30 décembre à 18 h**. L'entrée est gratuite et aucun billet n'est nécessaire. Pour les derniers jours, le point à retenir est simple: le marché est ouvert **tous les jours restants, lundi 28 décembre compris**, mais les rencontres avec le Père Noël et les ateliers enfants sont terminés.
 
-## Décision du lecteur
-Savoir quel jour venir entre le 26 et le 30 décembre, à quelle heure, quelles animations familiales restent au programme ce jour-là, et combien prévoir pour les manèges, sans promettre une rencontre avec le Père Noël qui n'est plus programmée.
+## Horaires des derniers jours, du 26 au 30 décembre
 
-## Faits à traiter
-Vérifiés le 26 décembre sur la page officielle de la Ville de Montpellier :
-- 95 chalets (69 marchands, 14 de restauration salée, 4 de restauration sucrée, village occitan, CCI, Chambre de Métiers, chalet solidaire), 3 manèges (chaises volantes, petit train, carrousel) à 3 € le ticket, espace ludique la Forêt de Noël gratuit. Le tarif de 3 € est donc confirmé, retirer la mention « tarif non garanti » et l'appel à candidatures.
-- Horaires confirmés : tous les jours 10 h 30 à 21 h 30, jusqu'à 22 h 30 les vendredis et samedis. Fermetures passées à ne plus présenter comme à venir : lundis 30 novembre, 7 et 14 décembre, 25 décembre, fermeture à 18 h le 24. Le lundi 28 décembre n'est pas dans la liste des fermetures : le marché est ouvert ce jour-là. Fermeture définitive mercredi 30 décembre à 18 h.
-- Animations restantes : jeux en bois les mercredis, samedis et dimanches de 14 h à 17 h (donc 26, 27 et 30 décembre) ; samedi 26 décembre 19 h 30 soirée karaoké sous la tente La Pause Enchantée ; dimanche 27 décembre 11 h Morning Yoga sur réservation à la Pause Enchantée ; mardi 29 décembre 20 h Cabaret Freakshow ; mercredi 30 décembre 11 h à 11 h 45 chorale rétro Christmas Mademoiselles sur le parvis du Temple des eaux.
-- Rencontres avec le Père Noël et ateliers enfants : dernières dates les 24 et 23 décembre dans le programme officiel. Dire clairement qu'elles sont terminées, ne plus les annoncer comme possibles.
-- Illuminations du centre-ville allumées jusqu'au dimanche 3 janvier 2027, de 17 h à 23 h, toute la nuit le 31 décembre : utile pour les familles qui viennent après la fermeture du marché.
-- Chiens autorisés tenus en laisse, chiens catégorisés muselés ; circulation interdite aux vélos, trottinettes et skates sur le marché.
-- Accès : tramway lignes 4 et 5, arrêt Peyrou Arc de Triomphe ; bus 6, 7 et 10, arrêt Doria.
-À préserver : l'entrée gratuite, l'absence de billet, les conseils poussette et bébé non confirmés sur place, le lien vers le guide Montpellier ou Sète, et la mention de Cœur de Ville en Lumières seulement si elle reste utile (événement passé des 12 au 14 novembre, à retirer ou à présenter comme passé).
-Mettre à jour le résumé et le sous-titre : ils parlent encore d'attractions et de tarifs « à confirmer ».
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Ville de Montpellier, Montpellier fête Noël, programme complet, horaires et animations : https://www.montpellier.fr/campagnes/montpellier-fete-noel
-- Office de tourisme de Montpellier, illuminations et marché de Noël : https://www.montpellier-tourisme.fr/decouvrir/festive/s-ambiancer-et-prendre-du-bon-temps/illuminations-et-marche-de-noel/
+![Esplanade de la promenade du Peyrou à Montpellier hors marché de Noël](/images/articles/2026/10/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions-body-01.webp)
 
-## Affiliation
-Conserver le lien Booking.com existant vers l'Appart'City Confort Montpellier Saint-Roch, 29 boulevard Berthelot : identité, kitchenettes, appartements familiaux et caution de 250 € par carte à l'arrivée revérifiés par recherche web le 26 décembre. Le lit bébé varie selon le type d'appartement : garder une formulation conditionnelle, sans affirmer de disponibilité ni de tarif pour les dates restantes. Aucun billet partenaire pour le marché lui-même.
+*Photo: [VTP Photographie](https://commons.wikimedia.org/wiki/File:Promenade_du_Peyrou_%C3%A0_Montpellier.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-- Le guide Montpellier ou Sète sans voiture prend le relais sur le choix du quartier et les trajets : ne pas le redévelopper.
-- Planet Ocean Montpellier peut servir de sortie de repli en intérieur pendant les vacances, en une phrase seulement.
+<!-- /article-image-body:01 -->
+
+Selon le [programme officiel de la Ville de Montpellier](https://www.montpellier.fr/campagnes/montpellier-fete-noel), le marché ouvre **tous les jours de 10 h 30 à 21 h 30**, et **jusqu'à 22 h 30 les vendredis et samedis**. Concrètement, pour la fin de l'édition:
+
+- **Samedi 26 décembre:** 10 h 30 à 22 h 30.
+- **Dimanche 27, lundi 28 et mardi 29 décembre:** 10 h 30 à 21 h 30.
+- **Mercredi 30 décembre:** 10 h 30 à **18 h**, fermeture définitive.
+
+Les fermetures des lundis 30 novembre, 7 et 14 décembre, du 25 décembre et la fermeture à 18 h du 24 décembre sont passées. Le lundi 28 décembre ne figure pas dans la liste des fermetures: c'est un jour d'ouverture normal, souvent plus calme qu'un week-end pour venir avec de jeunes enfants.
+
+Si vous venez pour les illuminations, une visite en fin d'après-midi permet de profiter des décors sans devoir rester jusqu'à la fermeture. Les illuminations du centre-ville restent d'ailleurs allumées **jusqu'au dimanche 3 janvier 2027, de 17 h à 23 h**, et toute la nuit du 31 décembre: utile si vous passez à Montpellier après la fermeture du marché.
+
+## Chalets, manèges à 3 € et animations restantes
+
+Le marché compte **95 chalets**: 69 chalets marchands, 14 de restauration salée, 4 de restauration sucrée, un village occitan, les chalets de la CCI et de la Chambre de Métiers, et un chalet solidaire. Les achats et les attractions sont à prévoir séparément, l'entrée restant gratuite.
+
+Pour les enfants, trois manèges sont en place: **chaises volantes, petit train et carrousel, à 3 € le ticket**. L'espace ludique **la Forêt de Noël** est gratuit. Prévoyez donc le budget manèges à l'avance: à 3 € le tour, une famille avec deux enfants qui font deux tours chacun arrive vite à 12 €.
+
+Côté animations, voici ce qui reste au programme:
+
+- **Jeux en bois** de 14 h à 17 h les samedi 26, dimanche 27 et mercredi 30 décembre, sur le parvis du Temple des eaux.
+- **Samedi 26 décembre à 19 h 30:** soirée karaoké sous la tente La Pause Enchantée.
+- **Dimanche 27 décembre à 11 h:** Morning Yoga, sur réservation à la Pause Enchantée.
+- **Mardi 29 décembre à 20 h:** Cabaret Freakshow.
+- **Mercredi 30 décembre de 11 h à 11 h 45:** chorale rétro Christmas Mademoiselles, sur le parvis du Temple des eaux.
+
+En revanche, **les rencontres avec le Père Noël se sont terminées le 24 décembre et le dernier atelier enfants a eu lieu le 23 décembre**. Ne promettez donc plus de photo avec le Père Noël sur le marché: pour les enfants, ce sont les manèges, la Forêt de Noël et les jeux en bois qui font la visite des derniers jours.
+
+Les chiens sont autorisés tenus en laisse, et les chiens catégorisés doivent être muselés. La circulation est interdite aux vélos, trottinettes et skates dans le marché.
+
+## Accès au Peyrou, poussette et repas de bébé
+
+<!-- article-image-body:02 -->
+
+![Station de tramway Peyrou Arc de Triomphe à Montpellier en juillet 2021](/images/articles/2026/10/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions-body-02.webp)
+
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Station_Tramway_Montpellier_Peyrou_Arc_Triomphe_-_Montpellier_(FR34)_-_2021-07-12_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Le marché se tient près de l'**Arc de Triomphe**, sur la promenade royale du Peyrou. En tramway, descendez à **Peyrou Arc de Triomphe, lignes 4 et 5**; en bus, les lignes **6, 7 et 10** s'arrêtent à **Doria**. Vérifiez les circulations le jour de votre visite, surtout le 30 décembre.
+
+Le parcours est en extérieur. Avec une poussette, les passages entre chalets peuvent être moins fluides aux heures d'affluence; un porte-bébé peut être plus pratique dans la foule. Prévoyez une protection contre la pluie et le froid.
+
+**Toilettes, table à langer, micro-ondes et espace pour donner un biberon ou allaiter:** les équipements disponibles précisément sur le marché ne sont pas confirmés. Les chalets de restauration ne garantissent ni chaise haute ni réchauffage des repas bébé. Emportez le nécessaire ou repérez une pause en intérieur.
+
+Si la météo gâche la sortie, [Planet Ocean Montpellier](/articles/sorties/planet-ocean-montpellier-en-famille-des-requins-aux-etoiles-en-une-visite/) peut servir de repli en intérieur pendant les vacances.
+
+## Passer une nuit à Montpellier avec les enfants
+
+Pour un séjour incluant le marché, [l'Appart'City Confort Montpellier Saint-Roch sur Booking.com](https://www.booking.com/hotel/fr/appart-city-montpellier.fr.html), 29 boulevard Berthelot, propose des appartements familiaux avec kitchenette et micro-ondes, desservis par ascenseur. L'Arc de Triomphe est indiqué à environ **20 minutes à pied**. Le lit bébé varie selon le type d'appartement: vérifiez-le au moment de réserver, ainsi que la capacité exacte du logement pour votre famille et le prix total de vos dates.
+
+**À vérifier avant de réserver:** un **dépôt de garantie de 250 € à l'arrivée, par carte bancaire**, est indiqué, avec des restrictions sur certaines cartes.
+
+Pour comparer les quartiers et les trajets sans voiture, notre guide [Montpellier ou Sète avec des enfants: où poser ses valises ?](/articles/voyages/montpellier-ou-sete-sans-voiture-avec-des-enfants-ou-poser-ses-valises/) détaille les options.
 
 ## Article source exact à préserver et améliorer
 
