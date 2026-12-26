@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261226-0254-festival-international-victor-hugo-a-besancon-doubs-bourgogne-franche-",
+  "lastProcessedCommit": "8bb57c7baeee786c84259183d3cdca0d5dc1dd59"
 }
