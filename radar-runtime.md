@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois"
 subtitle: Des jeux pour les 3-6 ans aux parcours en hauteur, les repères pour organiser une sortie avec des enfants d’âges différents.
-summary: À Saint-Paul, Enlèr Pied’Bois propose jeux et accrobranche en forêt. Tarifs, âges, accompagnement et horaires pour préparer la sortie en famille.
+summary: À Saint-Paul, Enlèr Pied’Bois propose jeux et accrobranche en forêt. Durée de 3 h sur les parcours, tarifs, âges, accompagnement et horaires des vacances pour préparer la sortie en famille.
 slug: accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois
 status: published
 publishedAt: 2026-11-26T00:52:26+01:00
@@ -109,6 +112,10 @@ sources:
     url: https://www.enler-pied-bois.re/a-propos
   - title: "Comité réunionnais du tourisme: accrobranche du Maïdo"
     url: https://www.reunion.fr/offres/enler-pied-bois-accrobranche-du-maido-saint-paul-fr-4854395/
+  - title: "Office de tourisme de l’Ouest de La Réunion: test du parc Enlèr Pied’Bois"
+    url: https://www.ouest-lareunion.com/on-a-teste-le-nouveau-parc-accrobranche-de-la-reunion
+  - title: "Service-public.gouv.fr: calendrier des vacances scolaires 2026-2027"
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F31952
   - title: "Météo-France: prévisions pour Petite France"
     url: https://meteofrance.re/fr/meteo/petite-france/15jours
 affiliate:
@@ -117,7 +124,7 @@ affiliate:
   destination: Saint-Paul
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/activites/(2026)/(11)/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/index.md
   targetSha: e51ee0f42b7eb36b2db97b80bfd977ce0081a1fc
@@ -144,35 +151,70 @@ radar:
       - accrobranche maido 974
       - acrobranche maido
       - maido accrobranche
+reviewAt: 2027-02-01
 ---
 
-## Mission retenue
-Refresh de l'article sur l'accrobranche Enlèr Pied'Bois au Maïdo, à Saint-Paul : formules Marmay (3-6 ans), Jeun' Jen (7-11 ans) et Gran Moun' (12 ans et plus), accompagnement obligatoire, horaires d'ouverture et de départ, accès par la route forestière des Cryptomérias, snack et nuit à Saint-Paul.
+<!-- article-image-credit -->
+*Photo: [© Geolina](https://commons.wikimedia.org/wiki/File:Tamarindenwald_Route_Forestaire_Maido_2.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-L'article est le premier candidat en baisse rapide du snapshot du jour : 47 impressions sur trois jours au pic (11 au 13 décembre), puis 16 sur les trois derniers jours consolidés (22 au 24 décembre), cause non établie, sur les requêtes « accrobranche maido », « accrobranche saint paul » et variantes. Son dernier refresh date du 9 décembre, donc hors refroidissement. Deux lacunes précises et vérifiables justifient l'amélioration : l'article ne dit pas combien de temps dure l'activité sur place, alors que c'est la première question pour caler la sortie dans une journée, et il parle des « vacances scolaires de La Réunion » sans donner les dates de la période en cours, alors que les familles sont justement en vacances d'été austral et que l'ouverture quotidienne s'applique maintenant. Les autres candidats examinés ce passage n'offraient pas d'amélioration aussi nette : LAEP du Loir-et-Cher et de l'Yonne à jour (annuaire Caf et calendrier 2026-2027 déjà intégrés), musée du chocolat de Fécamp complet (horaires, dernière admission, dégustation payante signalée), festival de l'illusion de Deauville sans durée ni âge confirmés par l'organisateur, fête de la truffe de Sarlat dont le programme détaillé 2027 n'est toujours pas publié, gaufres de Dunkerque déjà complètes, marché de Noël de Montpellier déjà rafraîchi ce matin.
+Sur la route du Maïdo, dans les hauteurs de Saint-Paul, à l’ouest de La Réunion, Enlèr Pied’Bois propose une sortie en forêt entre jeux et accrobranche. Ponts suspendus, tyroliennes et parcours de difficulté progressive attendent les plus grands, tandis que les enfants de 3 à 6 ans disposent d’une aire de jeux distincte.
 
-## Décision du lecteur
-Le lecteur doit pouvoir décider quel jour venir pendant les vacances en cours, à quelle heure arriver pour un départ sur les parcours, combien de temps bloquer sur place, et quelle formule prendre pour chaque enfant d'une fratrie, avec le nombre d'adultes qui doivent grimper.
+Cette diversité permet d’envisager la sortie avec une fratrie. Deux points à régler avant de réserver: qui accompagne chaque enfant, au sol ou dans les arbres, et quel créneau choisir pour bloquer environ trois heures sur les parcours.
 
-## Faits à traiter
-- Ajouter la durée de l'activité, absente de l'article : l'office de tourisme de l'Ouest de La Réunion indique que l'on peut arpenter les différents parcours pendant 3 h et refaire le même parcours avant de passer au niveau supérieur. En tirer la conséquence pratique : un départ à 13 h, dernier créneau des vacances, occupe l'après-midi jusqu'à la fermeture de 16 h ; un départ du matin laisse la place au repas sur place. Revérifier cette durée en phase 2 auprès du parc ou de l'office de tourisme avant de l'affirmer.
-- Donner les dates des vacances d'été austral en cours à La Réunion, relevées le 26 décembre 2026 sur service-public.gouv.fr : du samedi 19 décembre 2026, reprise des cours le lundi 1er février 2027. Dire clairement que l'ouverture quotidienne de 9 h à 16 h, départs de 9 h à 13 h, s'applique pendant cette période, puis rappeler le rythme hors vacances (mercredi matin, week-end) et les prochaines vacances après la 3e période, du mardi 16 au mardi 30 mars 2027, si la place le permet.
-- Trancher le nombre de parcours, sur lequel les sources divergent : l'article annonce sept parcours Jeun' Jen plus un parcours sportif Gran Moun', l'offre KKday parle de 8 parcours plus le sportif, tandis que le Comité réunionnais du tourisme et l'office de tourisme de l'Ouest décrivent 5 parcours de difficulté évolutive pour les 7 ans et plus. Ne pas recopier un chiffre sans le confirmer auprès du parc ; si la confirmation est impossible, décrire les parcours sans nombre plutôt que d'affirmer un total douteux.
-- Préserver tout ce qui reste vrai et utile : tarifs des trois formules (13 €, 17 €, 23 €) et tarifs de groupe dès dix places, accompagnement obligatoire d'un adulte Gran Moun' pour les 7-11 ans, organisation à deux adultes pour une fratrie Marmay et Jeun' Jen, carte bancaire non acceptée sur place, casque et harnais fournis avec initiation, accueil handicap avec structure agréée mais site non accessible aux personnes à mobilité réduite, snack La Kabane des Cryptomérias et aire de pique-nique, itinéraire par Le Guillaume et Petite France, conseils chaussures fermées, eau, couche chaude et météo des Hauts.
+## Trois formules selon l’âge et les parcours
 
-## Sources de départ
-- Office de tourisme de l'Ouest de La Réunion, test du parc Enlèr Pied'Bois (durée de 3 h sur les parcours, 5 parcours, tyroliennes, aire des petits) : https://www.ouest-lareunion.com/on-a-teste-le-nouveau-parc-accrobranche-de-la-reunion
-- Île de la Réunion Tourisme, fiche Enlèr Pied Bois (adresse route forestière n° 68 des Cryptomérias, 97460 Saint-Paul, accès dès 3 ans, sanitaires communs) : https://en.reunion.fr/offers/enler-pied-bois-accrobranche-du-maido-saint-paul-en-4854395/
-- Service-public.gouv.fr, calendrier des vacances scolaires 2026-2027, tableau Réunion (été austral du 19 décembre 2026, reprise le 1er février 2027) : https://www.service-public.gouv.fr/particuliers/vosdroits/F31952
-- Site officiel du parc Enlèr Pied'Bois : https://enler-pied-bois.re/
+**De 3 à 6 ans, Marmay donne accès à une aire de jeux pour 13 € par enfant.** Les accompagnateurs entrent gratuitement dans cette zone. C’est l’espace des plus jeunes, distinct des parcours d’accrobranche des aînés.
 
-## Affiliation
-Conserver les deux offres déjà présentes et pertinentes : l'offre KKday Gran Moun' pour les participants de 12 ans et plus (prix et réduction de groupe à vérifier à la réservation, compatibilité des créneaux à faire confirmer pour les plus jeunes) et l'hébergement L'Escale des Bambous à Saint-Paul sur Booking.com, présenté avec deux chambres et jusqu'à quatre couchages. Revérifier la fiche de cet hébergement (identité et adresse à Saint-Paul, capacité et couchages, équipements utiles aux familles) par la recherche web si l'accès direct à Booking.com est bloqué ; la recherche de ce passage a retrouvé l'établissement à Saint-Paul mais pas la confirmation des couchages, à obtenir en phase 2, faute de quoi remplacer par une autre offre partenaire vérifiable à Saint-Paul. Ne pas affirmer prix, disponibilités ni conditions d'annulation, et ne pas ajouter de lien de réservation officiel concurrent dans le corps.
+**De 7 à 11 ans, Jeun’ Jen coûte 17 € et comprend sept parcours de niveaux progressifs**, selon la formule publiée par le parc. Un adulte disposant de la formule Gran Moun’ doit obligatoirement accompagner les enfants. Il faut donc prévoir un adulte qui participe à l’activité.
 
-## Continuations internes
-- Le kayak transparent à Trou d'Eau, pour une autre sortie nature dans l'Ouest de La Réunion pendant le même séjour.
-- Le guide bus ou voiture à La Réunion en famille, déjà lié, pour organiser le trajet jusqu'au Maïdo.
+**Pour les plus grands et les adultes, Gran Moun’ coûte 23 €.** Le parc indique un accès à huit parcours, incluant ceux de Jeun’ Jen, ainsi qu’un parcours sportif supplémentaire accessible dès 12 ans.
+
+Pour les participants de 12 ans et plus, vous pouvez [consulter l’offre Gran Moun’ d’Enlèr Pied’Bois sur KKday](https://tp.media/r?campaign_id=633&marker=728434&p=9074&sub_id=fam_space&trs=568297&u=https%3A%2F%2Fwww.kkday.com%2Ffr%2Fproduct%2F784198). Cette offre est indiquée comme ne convenant pas aux moins de 12 ans. Avec des enfants plus jeunes, faites confirmer par le parc la compatibilité des créneaux et les modalités d’accompagnement avant de payer.
+
+Le parc affiche aussi des **tarifs de groupe à partir de dix places achetées**: 11 € par enfant pour Marmay, 15 € par enfant pour Jeun’ Jen et 20 € par participant pour Gran Moun’. Avant de réserver, faites confirmer si les différentes formules peuvent être cumulées pour atteindre ce seuil, ainsi que les conditions applicables aux accompagnateurs. Pour Gran Moun’, KKday annonce également une réduction de groupe, dont le montant est à vérifier lors de la réservation.
+
+Les tarifs indiqués sont ceux du parc; le prix KKday est à vérifier séparément. **La carte bancaire n’est pas acceptée sur place**: prévoyez un autre moyen de paiement pour les achats à régler au parc.
+
+## Avec une fratrie, prévoir les accompagnateurs
+
+Si un enfant relève de Marmay et un autre de Jeun’ Jen, prévoyez de préférence deux adultes: l’un auprès du petit, l’autre sur les parcours avec le plus grand. Avec un seul adulte, demandez au parc quelle organisation est possible avant d’acheter les entrées. Pour plusieurs enfants de 7 à 11 ans, faites également préciser le nombre d’adultes nécessaire.
+
+L’envie de prendre de la hauteur varie d’un enfant à l’autre. Présentez les parcours comme une occasion d’essayer et de progresser à son rythme. Le parc fournit casque et harnais, ajustés par son équipe, et inclut une initiation à l’utilisation du matériel. Cette préparation fait partie du temps à prévoir sur place.
+
+Pour les personnes en situation de handicap, le parc indique un accueil **avec une structure agréée**, selon les capacités de la personne et le type de handicap. Le Comité réunionnais du tourisme classe toutefois le site comme **non accessible aux personnes à mobilité réduite**. Avant de réserver, contactez le parc pour savoir précisément quels espaces et parcours conviennent à votre situation. Ne présumez pas de l'accessibilité de l'ensemble des installations.
+
+## Quel jour venir, et combien de temps prévoir
+
+À La Réunion, les vacances d’été austral ont commencé le samedi 19 décembre 2026 et les cours reprennent le lundi 1er février 2027, selon le [calendrier officiel des vacances scolaires](https://www.service-public.gouv.fr/particuliers/vosdroits/F31952). Pendant cette période, le parc ouvre tous les jours. Les prochaines vacances après la 3e période courront du mardi 16 au mardi 30 mars 2027.
+
+Les horaires publiés par le parc distinguent l’ouverture du site et les départs sur les parcours:
+
+- **Pendant les vacances scolaires de La Réunion:** ouverture quotidienne de 9 h à 16 h, avec des départs entre 9 h et 13 h.
+- **Hors vacances scolaires, le mercredi:** ouverture de 9 h à 13 h, avec des départs entre 9 h et 10 h.
+- **Hors vacances scolaires, le samedi et le dimanche:** ouverture de 9 h à 16 h, avec des départs entre 9 h et 13 h.
+
+Sur place, comptez environ **trois heures sur les parcours**: l’[office de tourisme de l’Ouest de La Réunion](https://www.ouest-lareunion.com/on-a-teste-le-nouveau-parc-accrobranche-de-la-reunion) indique que l’on peut arpenter les différents parcours pendant 3 h et refaire le même parcours avant de passer au niveau supérieur. Un départ à 13 h, dernier créneau des vacances et des week-ends, occupe donc l’après-midi jusqu’à la fermeture de 16 h. Un départ le matin laisse au contraire la place au repas sur place après l’activité. Une ouverture jusqu’à 16 h ne permet pas de commencer l’activité en milieu d’après-midi.
+
+Pour préparer votre venue, contactez le parc au **06 92 32 53 86** ou à **resa.ELPB@gmail.com**. Indiquez l’âge des enfants et le nombre d’adultes prêts à grimper, puis faites confirmer le créneau et l’heure d’arrivée demandée pour l’équipement.
+
+Le parc annonce le snack **La Kabane des Cryptomérias** et une aire de pique-nique ombragée. Le Comité réunionnais du tourisme signale également des **sanitaires communs**. Vérifiez l’ouverture du snack si vous comptez y déjeuner.
+
+## Rejoindre le parc et préparer les affaires
+
+Le parc se trouve sur la **route forestière n° 68 des Cryptomérias**, à Saint-Paul. L’itinéraire indiqué par le Comité réunionnais du tourisme suit la route du Maïdo depuis Saint-Paul, traverse Le Guillaume puis Petite France, et bifurque à gauche après le restaurant Chez Doudou, vers la forêt de Sans Soucis. Cette route forestière mène à l’entrée du parc, sans monter jusqu’au belvédère du Maïdo.
+
+Pour organiser le trajet pendant un séjour, notre guide [bus ou voiture à La Réunion en famille](/articles/vie-pratique/bus-ou-voiture-a-la-reunion-organiser-ses-deplacements-en-famille/) aide à comparer les déplacements jusqu’à l’adresse de l’activité.
+
+Prévoyez des chaussures fermées qui tiennent bien au pied, des vêtements permettant de bouger, de l’eau et une couche chaude pour les pauses. Une protection contre la pluie peut aussi être utile.
+
+Avant de quitter le littoral, consultez les [prévisions de Météo-France pour Petite France](https://meteofrance.re/fr/meteo/petite-france/15jours), sur l’itinéraire de montée. Le temps dans les Hauts peut différer de celui de la côte. En cas de météo incertaine, appelez le parc pour confirmer le maintien de l’activité avant de prendre la route.
+
+## Prolonger la sortie dans l’Ouest
+
+Pendant le même séjour, le [kayak transparent à Trou d’Eau](/articles/activites/kayak-transparent-a-trou-d-eau-decouvrir-le-lagon-en-famille/) offre une autre sortie nature dans l’Ouest de La Réunion, cette fois sur le lagon.
+
+Si cette sortie s’intègre à un week-end dans l’Ouest, [L’Escale des Bambous à Saint-Paul](https://www.booking.com/hotel/re/escale-des-bambous.fr.html) peut servir de base pour la nuit. Renseignez vos dates et l’âge des enfants pour vérifier sur la fiche la capacité, les couchages, les disponibilités et le prix total. Regardez aussi le trajet entre l’hébergement et le parc pour organiser votre arrivée au créneau choisi.
 
 ## Article source exact à préserver et améliorer
 
