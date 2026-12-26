@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,80 +16,124 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Visiter la biscuiterie Fossier à Reims en famille : voir fabriquer le biscuit rose, goûter et repartir avec des biscuits. Titre de travail : « Biscuiterie Fossier à Reims en famille : la visite du biscuit rose, en semaine seulement ». La Maison Fossier, présentée comme la plus ancienne biscuiterie de France (1756), ouvre son site de production de La Neuvillette à Reims à une visite guidée d'environ une heure : film sur l'histoire de la maison, galerie vitrée au-dessus des ateliers, dégustation, puis magasin d'usine. Angle : une sortie gourmande et courte à intégrer à un séjour à Reims, avec la limite décisive à dire dès le départ : la visite se fait en semaine, sur réservation, pas le week-end comme une attraction classique.
-
-## Besoin du lecteur
-Comprendre ce que l'on voit vraiment pendant la visite (on observe la fabrication derrière une vitre, on ne met pas la main à la pâte), pour quels âges elle convient, combien de temps prévoir, comment réserver, quels jours et horaires sont possibles, combien coûte l'entrée pour les adultes et les enfants, comment venir jusqu'à La Neuvillette (20 rue Maurice Prévoteau, parking, distance depuis le centre et la gare), et comment combiner la visite avec le reste d'une journée ou d'un week-end à Reims en famille. Le lecteur doit aussi savoir ce qui peut le décevoir : galerie à l'étage, site en périphérie, pas de visite le samedi ni le dimanche.
-
-## Valeur éditoriale
-Le sujet n'apparaît pas dans les articles récents du Grand Est fournis par le runtime. Il apporte autre chose que les caves de champagne, peu adaptées aux jeunes enfants : une fabrication que les enfants peuvent suivre visuellement, une histoire simple à raconter (le biscuit rose, sa couleur, le sacre de Louis XVI, le label Entreprise du patrimoine vivant), une dégustation et un magasin d'usine. Fam Space doit apporter le tri familial que les pages officielles ne font pas : âge réaliste, durée, accès poussette et fauteuil à revérifier, allergènes de la dégustation à signaler prudemment, budget complet pour une famille, et la bonne place de la visite dans un séjour à Reims sans promettre une activité de week-end.
-
-## Affiliation
-- GetYourGuide (billets, partenaire prioritaire) : offre « Reims : Visite de la biscuiterie Fossier » vérifiée le 26 décembre 2026 sur la page GetYourGuide de Reims, avec un créneau affiché le 18 janvier 2027 à 11 h et un prix affiché de 5,50 € sur la page Marne en français. URL exacte de la page où l'offre est vérifiée : https://www.getyourguide.fr/marne-l185378/visites-guidees-tc1144/ . L'URL directe de la fiche activité n'a pas été exposée par la recherche : la phase suivante doit la retrouver sur GetYourGuide avant tout lien, sans inventer d'URL. Ne pas confondre la durée affichée par le partenaire (1 h 30 sur certaines pages) avec la durée d'une heure annoncée par les sources touristiques : revérifier.
-- Hébergement secondaire pertinent pour un séjour à Reims en famille : à sélectionner et vérifier en phase suivante chez booking.com ou expedia.fr (toujours expedia.fr), avec chambre familiale réelle. Aucune fiche précise n'a été vérifiée de façon fiable à ce stade : ne pas inventer d'hôtel ni d'URL.
-- Écartés : caves et dégustations de champagne (adultes, déjà très présentes), cathédrale de Reims en visite guidée seule (matière familiale plus mince), musée du Jouet de Colmar (Colmar déjà très couvert récemment et sujet déjà traité dans l'article Pass'Alsace du 11 décembre 2026), Nigloland (article Nigloween récent), Pressoria et Haut-Koenigsbourg (déjà publiés récemment).
-
-## Sources de départ
-- Tourisme en Champagne, fiche Maison Fossier Reims La Neuvillette (adresse, tarifs 5,50 € adulte et 3,50 € enfant, durée 60 minutes, visites sur rendez-vous) : https://tourisme-en-champagne.com/?p=7099
-- Office de tourisme de Reims, incontournables avec la visite guidée de la biscuiterie Fossier et tarif adulte 5,50 € : https://www.reims-tourisme.com/parcourir-la-ville/top-incontournables-reims/
-- Page GetYourGuide Marne où l'offre Fossier est listée, uniquement pour vérifier l'offre partenaire, jamais pour les faits éditoriaux : https://www.getyourguide.fr/marne-l185378/visites-guidees-tc1144/
-- À ouvrir en phase suivante : le site officiel de la Maison Fossier pour les jours, horaires de départ, âges, gratuité éventuelle des plus jeunes, accessibilité de la galerie et conditions de réservation, car les sources touristiques divergent sur les créneaux individuels. Ne pas affirmer les horaires 9 h, 10 h, 11 h, 14 h et 15 h sans la source officielle de la maison.
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Biscuiterie Fossier à Reims en famille: la visite du biscuit rose, en semaine seulement"
+subtitle: "Une heure pour voir fabriquer le biscuit rose, goûter et passer au magasin d'usine"
+summary: "À Reims, la visite Fossier montre la fabrication du biscuit rose en une heure, sur réservation en semaine. Tarifs, accès et limites pour les familles."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "biscuiterie Fossier Reims famille"
+  - "visite biscuit rose Reims"
+  - "que faire à Reims avec des enfants"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Reims"
+  department: "Marne"
+  region: "Grand Est"
+reviewAt: "2027-06-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Tourisme en Champagne, Maison Fossier Reims La Neuvillette"
+    url: "https://tourisme-en-champagne.com/?p=7099"
+  - title: "Office de tourisme de Reims, visites incontournables"
+    url: "https://www.reims-tourisme.com/parcourir-la-ville/top-incontournables-reims/"
+  - title: "Maison Fossier, site officiel"
+    url: "http://www.fossier.fr/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Reims, tout le monde connaît le biscuit rose, ce biscuit croquant, légèrement vanillé, que l'on trempe traditionnellement dans une boisson avant de le croquer. La Maison Fossier, qui le fabrique depuis 1756 et se présente comme la plus ancienne biscuiterie de France, ouvre son site de production de La Neuvillette, au nord de la ville, à une visite guidée d'environ une heure. Pour une famille, c'est une sortie courte et gourmande, très différente des caves de champagne. Mais il faut le savoir avant de construire un séjour autour: ce n'est pas une attraction de week-end. La visite se fait en semaine, sur réservation.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Ce que l'on voit vraiment
+
+La visite commence par un film sur l'histoire de la maison, depuis le temps des rois, puis suit un parcours qui dévoile les secrets de fabrication des biscuits. On observe le travail des ateliers depuis une galerie, derrière une vitre: les enfants voient la fabrication se dérouler sous leurs yeux, mais ils ne mettent pas la main à la pâte et ne fabriquent pas leur propre biscuit. C'est le point à leur dire avant de venir, pour éviter une déception à l'arrivée.
+
+Le parcours se termine par une dégustation de produits de la maison, puis par le magasin d'usine, où l'on retrouve la gamme complète: biscuits roses, mais aussi les autres spécialités rémoises de la maison. Comptez la visite elle-même pour environ une heure, et gardez un peu de temps en plus pour le magasin, surtout si les enfants veulent choisir leurs biscuits pour le retour.
+
+L'histoire racontée pendant la visite tient en quelques repères faciles à suivre pour un enfant: une maison née en 1756, un biscuit devenu l'emblème gourmand de Reims, et une couleur rose qui, selon l'[office de tourisme de Reims](https://www.reims-tourisme.com/parcourir-la-ville/top-incontournables-reims/), servait à l'origine à masquer les particules noires de la vanille qui parfume le biscuit. La maison porte aussi le label Entreprise du patrimoine vivant, gage d'un savoir-faire reconnu.
+
+## Pour quels enfants
+
+La visite convient surtout aux enfants capables de suivre une heure de visite guidée en restant derrière une vitre: regarder des machines et des gestes de fabrication, écouter un guide, puis goûter. Pour un tout-petit, l'intérêt risque d'être limité, d'autant que le parcours passe par une galerie en hauteur. Les sources touristiques ne disent pas toutes la même chose sur l'âge minimum et sur la gratuité des plus jeunes: [Tourisme en Champagne](https://tourisme-en-champagne.com/?p=7099) indique un tarif enfant de 3,50 € jusqu'à 18 ans, sans préciser d'âge plancher. Avant de réserver avec un enfant de moins de 7 ans, ou avec une poussette, vérifiez directement auprès de la maison ce qui est accepté, ainsi que l'accessibilité de la galerie pour un fauteuil roulant. Mieux vaut un coup de fil que de découvrir le problème sur place.
+
+Pensez aussi aux allergies alimentaires: la dégustation fait partie de la visite. Si un enfant ne peut pas manger certains biscuits, signalez-le au moment de la réservation et demandez ce qui sera proposé.
+
+## Jours, réservation et tarifs
+
+Les visites de l'usine se font sur rendez-vous, du lundi au vendredi. Il n'y a donc pas de visite guidée le samedi ni le dimanche, même si le magasin d'usine, lui, ouvre aussi le samedi. Les créneaux précis varient selon les sources, et la maison peut les ajuster: le bon réflexe est de réserver à l'avance et de confirmer l'heure de départ au moment de la réservation, plutôt que de se présenter sur place en espérant une place.
+
+Côté budget, les tarifs relevés fin 2026 sont doux: 5,50 € par adulte et 3,50 € par enfant jusqu'à 18 ans, dégustation comprise dans le parcours. Pour deux adultes et deux enfants, cela fait 18 €, ce qui en fait une des visites payantes les plus accessibles de Reims. Ces prix peuvent évoluer, vérifiez-les lors de la réservation.
+
+## Venir à La Neuvillette
+
+L'adresse est le 20 rue Maurice Prévoteau, à Reims, dans le quartier de La Neuvillette, au nord de la ville. Ce n'est pas le centre historique: depuis la cathédrale ou la gare, il faut prévoir un trajet en voiture ou en bus, et ne pas caler la visite entre deux rendez-vous serrés en centre-ville. Un parking est prévu sur place pour les visiteurs, ce qui rend l'accès en voiture simple. Si vous êtes à pied ou en train, regardez les bus avant de réserver votre créneau, et gardez une marge pour l'aller comme pour le retour.
+
+## La bonne place dans un séjour à Reims
+
+La visite Fossier fonctionne bien en début de journée de semaine, ou en fin d'après-midi avant de reprendre la route, à condition d'avoir réservé. Elle se combine facilement avec une journée à Reims: cathédrale le matin, biscuiterie dans la journée, puis retour vers le centre. En revanche, si votre séjour ne dure qu'un week-end, du samedi au dimanche, vous ne pourrez pas faire la visite guidée: il vous restera la boutique Fossier près de la cathédrale pour acheter les biscuits, ce qui n'est déjà pas si mal, mais ce n'est pas la même expérience.
+
+C'est donc une sortie à réserver aux familles qui passent par Reims en semaine, pendant les vacances scolaires ou sur la route des vacances. Une heure, un petit budget, des biscuits à goûter et à rapporter: à condition d'accepter la règle du jeu, la visite tient ses promesses.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,8 +158,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
