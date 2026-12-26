@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès"
-subtitle: Place de Jaude du 27 novembre au 27 décembre, jours de fermeture et sorties avec les enfants
-summary: Horaires et fermeture du 25 décembre, animations pour enfants, accès en tramway, gratuité et informations utiles pour les bébés au marché de Noël de Clermont-Ferrand 2026.
+title: "Marché de Noël de Clermont-Ferrand 2026: derniers jours les 26 et 27 décembre en famille"
+subtitle: Place de Jaude, samedi jusqu'à 22 h, dimanche jusqu'à 20 h, fanfare le dimanche après-midi et accès en tramway
+summary: Horaires des deux derniers jours du marché de Noël de Clermont-Ferrand, seule animation restante le dimanche 27 décembre, absence de séance photo avec le Père Noël ce week-end, accès et informations utiles avec un bébé.
 category: evenements
 location:
   city: Clermont-Ferrand
@@ -83,18 +86,23 @@ image:
   src: /images/articles/2026/10/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces.webp
   alt: Place de Jaude illuminée pour Noël en 2018, vue depuis la grande roue à Clermont-Ferrand
 sources:
-  - title: Marché de Noël de Clermont-Ferrand - programme et animations 2026
-    url: https://www.marche-noel-clermont.com/
   - title: Marché de Noël de Clermont-Ferrand - horaires et fermetures 2026
     url: https://www.marche-noel-clermont.com/les-horaires-douverture-du-marche-de-noel/
+    accessedAt: 2026-12-26
   - title: Marché de Noël de Clermont-Ferrand - calendrier des animations 2026
     url: https://www.marche-noel-clermont.com/animations/
+    accessedAt: 2026-12-26
+  - title: Ville de Clermont-Ferrand - marché de Noël, dates et horaires
+    url: https://clermont-ferrand.fr/agenda/marche-de-noel
+    accessedAt: 2026-12-26
   - title: Marché de Noël de Clermont-Ferrand - accès et transports
     url: https://www.marche-noel-clermont.com/comment-venir-au-marche-de-noel-de-clermont-ferrand/
+    accessedAt: 2026-12-26
   - title: Marché de Noël de Clermont-Ferrand - FAQ, gratuité et accessibilité
     url: https://www.marche-noel-clermont.com/faq/
+    accessedAt: 2026-12-26
 eventEndsAt: 2026-12-27
-reviewAt: 2026-11-20
+reviewAt: 2026-12-27
 topic:
   key: evenements|clermont-ferrand|marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces|2026
   keywords:
@@ -113,7 +121,7 @@ affiliate:
   destination: Clermont-Ferrand
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(10)/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/index.md
   targetSha: 3c36bc201e6d9aba528a55f40da0c5cebafffdbd
@@ -141,35 +149,57 @@ radar:
       - animations marché de Noël Clermont-Ferrand 2026
 ---
 
-## Mission retenue
-Refresh de l'article du marché de Noël de Clermont-Ferrand 2026, place de Jaude, pour ses deux derniers jours: samedi 26 et dimanche 27 décembre 2026.
+<!-- article-image-credit -->
+*Photo: [Florian Pépellin](https://commons.wikimedia.org/wiki/File:Place_de_Jaude_de_Clermont-Ferrand_illumin%C3%A9e_vue_de_la_Grande_Roue_(2018)_1.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Les candidats en chute rapide examinés en premier n'ont pas montré de lacune indépendante vérifiée: accrobranche du Maïdo déjà actualisé le 9 décembre avec tarifs et horaires conformes aux sources, musée du chocolat de Fécamp publié le 7 décembre sans changement officiel, festival de l'illusion de Deauville sans nouveauté sur la date du 28 mars 2027 ni les tarifs, bonus réparation de l'Hérault sans nouveau barème officiel. Le marché de Clermont-Ferrand est en revanche visible en recherche sur les horaires, et son article, actualisé le 17 novembre, met encore en avant l'ouverture du 27 novembre, la fermeture du 25 décembre et une liste d'animations presque toutes passées. Le lecteur qui arrive maintenant a besoin de la réponse inverse: ce qui reste ce week-end, et ce qui n'a plus lieu.
+Le **marché de Noël de Clermont-Ferrand 2026** vit ses **deux derniers jours place de Jaude**: **samedi 26 décembre de 10 h 30 à 22 h** et **dimanche 27 décembre de 10 h 30 à 20 h**, jour de clôture. L'entrée est gratuite. Si vous hésitez encore, le dimanche offre la seule animation restante annoncée, une fanfare en fin d'après-midi; le samedi laisse en revanche plus de temps en soirée pour les chalets et les lumières.
 
-## Décision du lecteur
-Choisir entre samedi 26 et dimanche 27 décembre, ou renoncer, en sachant les horaires exacts de chaque jour, la seule animation restante annoncée et l'absence de séance photo avec le Père Noël au calendrier officiel pour ces deux jours.
+## Samedi 26 ou dimanche 27 décembre: que reste-t-il ?
 
-## Faits à traiter
-- Mettre en tête les deux derniers jours, vérifiés le 26 décembre sur le site de l'organisateur: samedi 26 décembre de 10 h 30 à 22 h, dimanche 27 décembre de 10 h 30 à 20 h, place de Jaude, entrée libre.
-- Seule animation restante au calendrier officiel: fanfare Ktipietok Orkestar le dimanche 27 décembre de 16 h à 19 h. Le samedi 26, aucune animation datée n'est listée.
-- Corriger le passage sur le Père Noël: le calendrier officiel liste des séances photo jusqu'au mercredi 23 décembre de 15 h 30 à 18 h 30, et aucune séance les 26 et 27 décembre. Ne pas promettre de rencontre ce week-end.
-- Retirer ou réduire fortement la liste des animations passées (27 novembre au 23 décembre) pour ne pas faire croire qu'elles restent à venir; conserver seulement ce qui aide encore la visite.
-- Préserver ce qui reste vrai et utile: tramway A arrêt Jaude, parcs relais Les Pistes et Henri Dunant, parkings Cathédrale, Saint-Pierre et Vercingétorix payants, accessibilité annoncée aux personnes à mobilité réduite avec affluence possible en poussette, goûter sur place, équipements bébé non confirmés donc solution autonome à prévoir, gratuité de l'entrée et des animations annoncées sans étendre cette gratuité à la grande roue, aux achats ni à la restauration.
-- Adapter le titre, le sous-titre et le résumé au week-end de clôture sans changer l'URL; ne pas présenter le marché comme encore ouvert après le 27 décembre.
+Selon [les horaires de l'organisateur](https://www.marche-noel-clermont.com/les-horaires-douverture-du-marche-de-noel/), confirmés par [la Ville de Clermont-Ferrand](https://clermont-ferrand.fr/agenda/marche-de-noel), le marché ferme définitivement le **dimanche 27 décembre à 20 h**. Il ne sera plus ouvert après cette date.
 
-## Sources de départ
-- Organisateur, horaires: https://www.marche-noel-clermont.com/les-horaires-douverture-du-marche-de-noel/
-- Organisateur, calendrier des animations: https://www.marche-noel-clermont.com/animations/
-- Ville de Clermont-Ferrand, marché de Noël: https://clermont-ferrand.fr/agenda/marche-de-noel
-- Organisateur, accès et FAQ, déjà en sources de l'article: https://www.marche-noel-clermont.com/comment-venir-au-marche-de-noel-de-clermont-ferrand/ et https://www.marche-noel-clermont.com/faq/
+Au [calendrier officiel des animations](https://www.marche-noel-clermont.com/animations/), une seule animation reste annoncée pour ce week-end de clôture: la **fanfare Ktipietok Orkestar, dimanche 27 décembre de 16 h à 19 h**. Aucune animation datée n'est listée le samedi 26 décembre.
 
-## Affiliation
-Conserver l'hébergement existant près de la place de Jaude, le CIT'HÔTEL LE DAV au 10 rue des Minimes, rue piétonne: identité et adresse confirmées par repli web sur le site de l'hôtel et l'annuaire de l'office de tourisme. Revérifier la fiche Booking.com exacte par le repli prévu au runtime, notamment les chambres familiales et le lit bébé annoncé gratuit jusqu'à 2 ans dans l'article actuel, point que les résultats web ne confirment pas tous. Si ce point reste ambigu, garder une formulation conditionnelle invitant à vérifier capacité, couchages, prix et annulation à la réservation, sans supprimer l'hébergement pour un simple refus d'accès direct. Aucun lien de réservation officiel concurrent dans le corps.
+Point important avec de jeunes enfants: les **séances photo avec le Père Noël** du calendrier officiel se sont terminées le **mercredi 23 décembre, de 15 h 30 à 18 h 30**. Aucune séance n'est annoncée les 26 et 27 décembre: ne promettez donc pas cette rencontre à vos enfants ce week-end. Les animations des semaines précédentes, parade, maquillage, jeux géants en bois ou Mascotte Party, sont également terminées.
 
-## Continuations internes
-- Garder le renvoi existant vers le guide Clermont-Ferrand en famille pour prolonger le séjour, et celui vers le puy de Dôme en famille en vérifiant les horaires d'hiver.
-- L'Aventure Michelin à Clermont-Ferrand peut servir de repli en intérieur le dimanche, sans la redévelopper ici.
+Autour du sapin et de la grande roue, les chalets proposent artisanat, cadeaux et spécialités gourmandes. **L'entrée du marché est gratuite**, mais les tours de grande roue, les achats et la restauration ne sont pas annoncés gratuits; leurs tarifs ne sont pas établis par la programmation officielle.
+
+Avec de jeunes enfants, une visite en journée peut être plus confortable que le soir; la fin d'après-midi permet aussi de voir les lumières. **Une à deux heures** peuvent suffire pour parcourir les chalets et prendre un goûter. Le dimanche, arriver avant 16 h permet de profiter des chalets puis de la fanfare sans attendre la fermeture de 20 h.
+
+<!-- article-image-body:01 -->
+
+![Chalets du marché de Noël de Clermont-Ferrand et cathédrale illuminés en 2018](/images/articles/2026/10/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces-body-01.webp)
+
+*Photo: [Florian Pépellin](https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl_et_cath%C3%A9drale_de_Clermont-Ferrand_de_nuit_(2018).JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+## Accès, poussette et stationnement place de Jaude
+
+<!-- article-image-body:02 -->
+
+![Rame de tramway sur la place de Jaude à Clermont-Ferrand en 2007](/images/articles/2026/10/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces-body-02.webp)
+
+*Photo: [Fabien1309](https://commons.wikimedia.org/wiki/File:Clermont-tram-place-de-jaude.jpg) - [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Le plus direct en transports est le **tramway A, arrêt Jaude**. En voiture, l'organisateur mentionne les parcs relais **Les Pistes** et **Henri Dunant**, puis le tramway, ainsi que les parkings centraux **Cathédrale, Saint-Pierre et Vercingétorix**. Le stationnement automobile est payant. Pour les correspondances et perturbations de ce week-end, consultez [T2C](https://www.t2c.fr/).
+
+Le marché est annoncé **accessible aux personnes à mobilité réduite**. Avec une poussette, la circulation entre les chalets peut néanmoins être moins confortable en période d'affluence, notamment le dimanche pendant la fanfare.
+
+## Goûter et besoins des bébés
+
+Les stands proposent des plats salés, dont des spécialités auvergnates comme la truffade et l'aligot, ainsi que crêpes, gaufres et autres gourmandises.
+
+**Toilettes, table à langer, micro-ondes, chauffe-biberon et espace bébé:** leur disponibilité précise n'est pas confirmée par l'organisateur. Prévoyez le nécessaire de change et une solution autonome pour le repas ou le biberon. Un porte-bébé peut compléter la poussette en cas d'affluence. La visite étant en extérieur, prévoyez des vêtements chauds et de quoi vous protéger de la pluie.
+
+## Passer une nuit à Clermont-Ferrand
+
+Pour transformer la sortie en week-end, le [CIT'HÔTEL LE DAV sur Booking.com](https://www.booking.com/hotel/fr/dav-39-jaude.html), au **10 rue des Minimes**, se trouve à environ **120 mètres de la place de Jaude**, dans une **rue piétonne inaccessible directement en voiture**. Avant de réserver, vérifiez la capacité et les couchages de la chambre proposée en indiquant l'âge de chaque enfant, la possibilité d'un lit bébé, ainsi que le tarif et les conditions d'annulation pour vos dates.
+
+Pour organiser un séjour plus long, consultez [Clermont-Ferrand en famille](/destinations/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/). Si le temps se dégrade, [L'Aventure Michelin en famille à Clermont-Ferrand](/articles/activites/l-aventure-michelin-en-famille-a-clermont-ferrand/) peut servir de repli en intérieur. Une deuxième journée peut aussi être consacrée au [puy de Dôme en famille: train ou randonnée ?](/articles/sorties/puy-de-dome-en-famille-train-randonnee-ou-les-deux/), en vérifiant les horaires d'hiver et les conditions météorologiques.
 
 ## Article source exact à préserver et améliorer
 
@@ -292,16 +322,14 @@ Pour organiser un séjour plus long, consultez [Clermont-Ferrand en famille](/de
 ### Articles proches préparés mécaniquement
 
 - /articles/parentalite/creche-a-clermont-ferrand-quand-deposer-la-pre-inscription-et-comment-la-faire/ | Crèche à Clermont-Ferrand: quand déposer la pré-inscription et comment la faire | parentalite | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
 - /articles/activites/l-aventure-michelin-en-famille-a-clermont-ferrand/ | L’Aventure Michelin en famille à Clermont-Ferrand | activites | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
 - /articles/maison/encombrants-a-clermont-ferrand-collecte-a-domicile-ou-dechetterie/ | Encombrants à Clermont-Ferrand: collecte à domicile ou déchetterie? | maison | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/evenements/marche-de-noel-de-bordeaux-2026-en-famille-dates-animations-et-acces/ | Marché de Noël de Bordeaux 2026 en famille: horaires, animations et budget | evenements | Bordeaux, Gironde, Nouvelle-Aquitaine
-- /articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations | evenements | Reims, Marne, Grand Est
-- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
 - /articles/evenements/festival-du-court-metrage-de-clermont-ferrand-2027-en-famille-quelles-seances-choisir/ | Festival du court métrage de Clermont-Ferrand 2027 en famille: quelles séances choisir? | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/location-de-voiture-a-clermont-ferrand-avec-des-enfants-quoi-verifier-avant-de-reserver/ | Location de voiture à Clermont-Ferrand avec des enfants: quoi vérifier avant de réserver | vie-pratique | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
 - /articles/maison/radon-a-clermont-ferrand-comment-reduire-l-exposition-dans-son-logement/ | Radon à Clermont-Ferrand: comment réduire l'exposition dans son logement | maison | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/vie-pratique/location-de-voiture-a-clermont-ferrand-avec-des-enfants-quoi-verifier-avant-de-reserver/ | Location de voiture à Clermont-Ferrand avec des enfants: quoi vérifier avant de réserver | vie-pratique | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/evenements/marche-de-noel-de-bordeaux-2026-en-famille-dates-animations-et-acces/ | Marché de Noël de Bordeaux 2026 en famille: horaires, animations et budget | evenements | Bordeaux, Gironde, Nouvelle-Aquitaine
+- /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
 - /articles/maison/renover-sa-maison-dans-le-puy-de-dome-le-conseil-gratuit-a-appeler-avant-de-signer-un-devis/ | Rénover sa maison dans le Puy-de-Dôme: le conseil gratuit à appeler avant de signer un devis | maison | Puy-de-Dôme, Auvergne-Rhône-Alpes
 - /articles/vie-pratique/transport-scolaire-dans-le-puy-de-dome-voyager-aussi-pendant-les-vacances-avec-scolaire/ | Transport scolaire dans le Puy-de-Dôme: voyager aussi pendant les vacances avec Scolaire+ | vie-pratique | Puy-de-Dôme, Auvergne-Rhône-Alpes
 - /articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/ | Parc animalier d'Auvergne en famille: billets, animaux et conseils de visite | activites | Ardes, Puy-de-Dôme, Auvergne-Rhône-Alpes
@@ -309,6 +337,8 @@ Pour organiser un séjour plus long, consultez [Clermont-Ferrand en famille](/de
 - /articles/sorties/puy-de-dome-en-famille-train-randonnee-ou-les-deux/ | Puy de Dôme en famille: train, randonnée ou les deux? | sorties | Orcines, Puy-de-Dôme, Auvergne-Rhône-Alpes
 - /articles/bons-plans/mont-dore-en-famille-telepherique-funiculaire-et-bons-billets-en-2026/ | Mont-Dore en famille cet hiver: téléphérique du Sancy ouvert, funiculaire fermé | bons-plans | Mont-Dore, Puy-de-Dôme, Auvergne-Rhône-Alpes
 - /articles/cuisine/maison-de-la-fourme-d-ambert-visite-libre-ou-guidee-avec-des-enfants/ | Maison de la Fourme d'Ambert: visite libre ou guidée avec des enfants? | cuisine | Ambert, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/voyages/vulcania-a-la-toussaint-2026-1-ou-2-jours-billets-et-ou-dormir/ | Vulcania à la Toussaint 2026: 1 ou 2 jours, billets et où dormir | voyages | Saint-Ours-les-Roches, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/voyages/vulcania-en-famille-en-2026-un-ou-deux-jours-ou-dormir-et-quel-budget-prevoir/ | Vulcania en famille: 1 ou 2 jours, tarifs et hébergements 2026 | voyages | Saint-Ours-les-Roches, Puy-de-Dôme, Auvergne-Rhône-Alpes
 - /articles/evenements/chateau-des-ducs-de-bretagne-en-famille-a-nantes-remparts-gratuits-et-musee-gratuit-pour-les-enfants/ | Château des ducs de Bretagne en famille à Nantes: remparts gratuits et musée gratuit pour les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
 - /articles/evenements/a-dembeni-courir-marcher-et-faire-la-fete-en-famille-a-la-plage-d-iloni/ | À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni | evenements | Dembéni, Mayotte, Mayotte
 - /articles/evenements/oceanman-martinique-2027-en-famille-la-course-enfants-de-500-m-et-les-formats-pour-les-parents/ | OCEANMAN Martinique 2027 en famille: la course enfants de 500 m et les formats pour les parents | evenements | Martinique
@@ -320,7 +350,6 @@ Pour organiser un séjour plus long, consultez [Clermont-Ferrand en famille](/de
 - refresh | /articles/evenements/festival-du-court-metrage-de-clermont-ferrand-2027-en-famille-quelles-seances-choisir/ | 2026-12-21T23:23:31.359Z
 - refresh | /articles/vie-pratique/transport-scolaire-dans-le-puy-de-dome-voyager-aussi-pendant-les-vacances-avec-scolaire/ | 2026-12-19T14:27:42.399Z
 - refresh | /articles/activites/parc-animalier-d-auvergne-en-famille-billets-animaux-et-conseils-de-visite/ | 2026-12-09T14:27:04.596Z
-- refresh | /articles/evenements/marche-de-noel-de-reims-2026-en-famille-horaires-animations-et-acces/ | 2026-12-01T21:35:21.104Z
 - refresh | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-11-17T22:37:09.520Z
 - refresh | /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | 2026-11-17T16:35:11.281Z
 - opportunity | /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | 2026-10-29T11:32:05.289Z
