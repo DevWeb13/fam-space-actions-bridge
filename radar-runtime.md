@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "À pas contés 2027 à Dijon: quels spectacles choisir en famille?"
-subtitle: Du 5 au 19 février, le spectacle vivant à découvrir dès le plus jeune âge
-summary: Le festival À pas contés revient à Dijon du 5 au 19 février 2027. Découvrez comment choisir une séance adaptée à vos enfants et préparer votre sortie.
+subtitle: Du 5 au 19 février 2027, des spectacles dès le plus jeune âge, à choisir selon chaque enfant
+summary: Le festival À pas contés revient à Dijon du 5 au 19 février 2027. Programme dévoilé, spectacles par âge, dates, durées et réservation pour préparer votre sortie en famille.
 slug: a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille
 status: published
 publishedAt: 2026-11-29T07:04:07+01:00
@@ -97,10 +100,18 @@ image:
 sources:
   - title: "Ville de Dijon: festival À pas contés"
     url: https://www.dijon.fr/agenda/festival-a-pas-contes/
-  - title: "Association Bourguignonne Culturelle: festival"
+  - title: "Association Bourguignonne Culturelle: festival À pas contés"
     url: https://abcdijon.org/a-pas-contes/
   - title: "ABC: informations et tarifs du festival"
     url: https://abcdijon.org/a-pas-contes/tarifs-a-pas-contes/
+  - title: "ABC: À quoi rêvent les méduses"
+    url: https://abcdijon.org/events/event/a-quoi-revent-les-meduses/
+  - title: "ABC: Keur Mame Boye"
+    url: https://abcdijon.org/events/event/keur-mame-boye/
+  - title: "ABC: L'ours"
+    url: https://abcdijon.org/events/event/lours-2/
+  - title: "ABC: Mon ami·e"
+    url: https://abcdijon.org/events/event/mon-ami%c2%b7e/
   - title: "La Minoterie: programme de saison 2026-2027"
     url: https://www.laminoterie-jeunepublic.fr/sites/product/files/2026-09/Programme%20de%20saison%2026-27%20VD%C3%A9f-avec%20compression.pdf
   - title: "La Minoterie: informations pratiques"
@@ -111,7 +122,7 @@ affiliate:
   destination: Dijon
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(11)/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/index.md
   targetSha: db7866ec8d0d53e42912a79abc41c1ef1f8277f6
@@ -138,31 +149,43 @@ radar:
       - sortie famille Côte-d'Or février
 ---
 
-## Mission retenue
-Refresh de l'article sur le festival À pas contés 2027 à Dijon, 27e édition du 5 au 19 février 2027 à Dijon et en Côte-d'Or, organisé par l'Association Bourguignonne Culturelle (abc).
+Un premier spectacle avec un tout-petit, des marionnettes avec un enfant de maternelle ou du cirque avec un élève de primaire : le festival **À pas contés** permet de partager des expériences artistiques à différents âges. Sa 27e édition se tiendra **du 5 au 19 février 2027 à Dijon et en Côte-d'Or**, comme le confirme la [ville de Dijon](https://www.dijon.fr/agenda/festival-a-pas-contes/).
 
-## Pourquoi cette mission
-L'article, publié le 29 novembre 2026, dit encore que le programme complet reste à confirmer, ne cite qu'un seul spectacle annoncé (Mon ami·e à La Minoterie) et indique que les prix et l'ouverture des ventes restent à confirmer. Or l'abc a dévoilé la 27e édition lors de son marché d'hiver des 11 et 12 décembre 2026, avec des places de spectacles dès 6 mois, et les fiches spectacles de février 2027 sont désormais en ligne avec bouton de réservation, âges et durées. Le lecteur qui arrive aujourd'hui ne peut donc pas choisir concrètement, alors que les séances familiales du week-end se réservent tôt.
+Organisé par l'Association Bourguignonne Culturelle (abc), ce rendez-vous international mêle théâtre, danse, musique, cirque et arts visuels. Le programme est désormais dévoilé et les fiches des spectacles permettent de réserver en ligne. C'est le moment de choisir les séances adaptées à vos enfants, surtout pour le week-end.
 
-## Décision du lecteur
-Choisir, selon l'âge de ses enfants, une ou deux séances précises du festival, avec leurs dates, durées et lieux, et savoir comment et quand réserver.
+## Choisir selon l'âge de vos enfants
 
-## Faits à traiter
-- Remplacer l'état « programme à confirmer » par le programme dévoilé : retenir une sélection familiale par âge à partir des fiches officielles abc, par exemple À quoi rêvent les méduses dès 2 ans (25 minutes, 9 et 10 février), Keur Mame Boye dès 5 ans (35 minutes, 6 et 7 février), L'ours dès 5 ans (30 minutes, 16 et 17 février), et conserver Mon ami·e dès 6 ans à La Minoterie (12, 14 et 15 février, dimanche 14 février à 16 h, 50 minutes, 7 à 10 € selon la brochure de la salle). Vérifier chaque date, âge, durée, lieu et caractère tout public ou scolaire sur la fiche abc avant écriture ; ne pas présenter une séance scolaire comme ouverte aux familles.
-- Actualiser la billetterie : les fiches abc affichent la réservation en ligne ; vérifier les tarifs 2027 par spectacle, l'existence ou non d'un pass, les billets suspendus et les conditions d'achat auprès de l'accueil de l'abc, 4 passage Darcy, sans reprendre les tarifs d'une édition précédente.
-- Préserver ce qui reste vrai et utile : choix selon l'âge et la durée, adresse et accès de La Minoterie (75 avenue Jean Jaurès, tram T2 arrêt Jaurès), guichet 30 minutes avant sous réserve de places, signaler un emplacement fauteuil roulant à la réservation, vérifier l'adresse exacte de chaque salle sur le billet.
-- Corriger toute formulation qui laisserait croire que chaque spectacle convient dès la naissance : l'âge de référence est celui de la fiche du spectacle choisi.
+L'[organisateur du festival](https://abcdijon.org/a-pas-contes/) annonce des spectacles et activités pour chaque âge dès la naissance. Cela ne signifie pas que chaque représentation convient aux bébés : l'âge de référence est celui indiqué sur la fiche du spectacle choisi. Avec des frères et sœurs d'âges différents, retenez une proposition accessible au plus jeune, et regardez aussi la durée : une séance courte, hors sieste, convient souvent mieux aux tout-petits.
 
-## Sources de départ
-- Association Bourguignonne Culturelle, dévoilement de la 27e édition et places dès 6 mois : https://abcdijon.org/events/event/marche-dhiver-agriculturel/
-- Association Bourguignonne Culturelle, fiches spectacles de février 2027, par exemple https://abcdijon.org/events/event/keur-mame-boye/ , https://abcdijon.org/events/event/a-quoi-revent-les-meduses/ , https://abcdijon.org/events/event/lours-2/ et https://abcdijon.org/events/event/mon-ami%c2%b7e/
-- Ville de Dijon, fiche du festival, dates du 5 au 19 février 2027 : https://www.dijon.fr/agenda/festival-a-pas-contes/
+### Dès 2 ans : À quoi rêvent les méduses
 
-## Affiliation
-Conserver la carte hébergement existante pour l'ibis Styles Dijon Central, place Grangier, utile aux familles qui restent un week-end entre deux spectacles. Identité et adresse confirmées par la fiche Accor (3 place Grangier, 21000 Dijon), qui annonce une suite famille avec chambres communicantes et une suite avec lits superposés, chacune jusqu'à 4 personnes. Ne pas ajouter de lien de réservation officiel concurrent dans le corps, et garder une formulation conditionnelle sur capacité exacte, âge admis pour le couchage supérieur, tarifs et disponibilités. Aucune offre billet partenaire n'est nécessaire : la billetterie du festival reste la voie de réservation des spectacles.
+Le **mardi 9 février 2027 à 11 h**, [À quoi rêvent les méduses](https://abcdijon.org/events/event/a-quoi-revent-les-meduses/) invite les tout-petits à suivre un dormeur qui explore, sur une immense page blanche, des paysages colorés et des mondes disparus. Ce spectacle de théâtre de la Compagnie en attendant… dure **25 minutes** et s'adresse aux enfants **dès 2 ans** : un format adapté à une première sortie.
 
-## Continuations internes
-- Le guide des visites et sorties à Dijon en famille déjà lié dans l'article prend le relais pour compléter le week-end entre deux séances ; ne pas redévelopper ce sujet ici.
+### Dès 5 ans : Keur Mame Boye et L'ours
+
+Le **samedi 6 et le dimanche 7 février 2027 à 11 h**, [Keur Mame Boye](https://abcdijon.org/events/event/keur-mame-boye/) raconte, en marionnettes sans paroles, l'échoppe d'une vieille dame et de son acolyte. La fiche de l'abc indique **35 minutes** et un âge **dès 5 ans**. Le créneau du week-end en fin de matinée facilite une sortie en famille.
+
+Les **mardi 16 et mercredi 17 février 2027 à 15 h**, [L'ours](https://abcdijon.org/events/event/lours-2/) adapte l'album de Frank Tashlin en dessin et marionnettes : un ours réveillé après l'hiver découvre une usine à la place de sa forêt. Comptez **30 minutes**, **dès 5 ans**. Le mercredi après-midi peut convenir aux enfants qui n'ont pas école, selon leur emploi du temps.
+
+### Dès 6 ans : Mon ami·e à La Minoterie
+
+À La Minoterie, lieu dédié à la jeunesse à Dijon, [Mon ami·e](https://abcdijon.org/events/event/mon-ami%c2%b7e/) explore l'amitié à l'école en cirque, acrobatie et jonglage, dans une salle de classe transformée en cour de récréation. Le [programme de saison 2026-2027 de La Minoterie](https://www.laminoterie-jeunepublic.fr/sites/product/files/2026-09/Programme%20de%20saison%2026-27%20VD%C3%A9f-avec%20compression.pdf) indique un âge conseillé **dès 6 ans**, des représentations les **12, 14 et 15 février**, une durée de **50 minutes** et des places de **7 à 10 €**. Le **dimanche 14 février à 16 h** est le créneau le plus simple en famille ; pour les séances en semaine, vérifiez sur la billetterie lesquelles sont ouvertes au public individuel avant de réserver.
+
+La Minoterie se trouve au 75 avenue Jean Jaurès. Le tram T2, arrêt Jaurès, est une solution pratique car les places de stationnement sont peu nombreuses à proximité. Un espace d'attente accueille les familles avant les représentations. Retrouvez les [conditions d'accueil de La Minoterie](https://www.laminoterie-jeunepublic.fr/infos-pratiques/), notamment pour les besoins liés au handicap.
+
+## Réserver ses places et prévoir son budget
+
+Les représentations se choisissent individuellement et les fiches des spectacles affichent désormais la réservation en ligne. Selon les [informations de billetterie de l'abc](https://abcdijon.org/a-pas-contes/tarifs-a-pas-contes/), vous pouvez aussi acheter vos billets à l'accueil de l'abc, 4 passage Darcy à Dijon, du mardi au samedi de 14 h à 18 h, ou par courriel à accueil@abcdijon.org. Vérifiez le tarif de chaque spectacle au moment de la réservation, car il peut varier selon la séance et les réductions applicables.
+
+Le guichet sur le lieu du spectacle ouvre 30 minutes avant la séance, dans la limite des places disponibles. L'abc annonce aussi des billets suspendus : des places gratuites sont disponibles à son accueil, renseignez-vous sur place ou par courriel pour connaître les disponibilités. Si vous avez besoin d'un emplacement accessible en fauteuil roulant, signalez votre venue lors de la réservation afin que des places vous soient réservées.
+
+Toutes les représentations ne se déroulent pas au même endroit : la salle Devosge, au 7 rue Devosge, figure sur la fiche municipale du festival, mais d'autres lieux accueillent des spectacles à Dijon et en Côte-d'Or. Repérez l'adresse exacte sur chaque billet avant d'organiser vos déplacements.
+
+## Organiser une journée ou un week-end à Dijon
+
+Pour un week-end, répartir les spectacles sur deux journées permet de varier les disciplines et de découvrir le centre historique entre les séances. Pour dormir dans le centre entre deux représentations, l'[ibis Styles Dijon Central](https://www.booking.com/hotel/fr/ibis-central.fr.html), 3 place Grangier, propose une suite famille avec chambres communicantes et une suite avec lits superposés, chacune annoncée jusqu'à 4 personnes. Si vous choisissez la chambre avec lits superposés, attention : le couchage supérieur est réservé aux enfants de 6 à 10 ans. Vérifiez la capacité selon l'âge de vos enfants, les tarifs et les disponibilités avant de réserver.
+
+Pour compléter le séjour entre les spectacles, retrouvez nos idées de [visites et sorties à Dijon en famille](https://www.fam-space.fr/destinations/bourgogne-franche-comte/cote-d-or/dijon/).
 
 ## Article source exact à préserver et améliorer
 
