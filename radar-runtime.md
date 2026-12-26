@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -63,747 +62,269 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois"
+subtitle: Des jeux pour les 3-6 ans aux parcours en hauteur, les repères pour organiser une sortie avec des enfants d’âges différents.
+summary: À Saint-Paul, Enlèr Pied’Bois propose jeux et accrobranche en forêt. Tarifs, âges, accompagnement et horaires pour préparer la sortie en famille.
+slug: accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois
+status: published
+publishedAt: 2026-11-26T00:52:26+01:00
+updatedAt: 2026-12-09T17:32:05.855Z
+category: activites
+readingTime: 5
+publicationOrigin: region
+location:
+  city: Saint-Paul
+  department: La Réunion
+  region: La Réunion
+topic:
+  key: activites|saint-paul|accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois|2026
+  keywords:
+    - accrobranche Maïdo en famille
+    - Enlèr Pied’Bois
+    - activité enfants La Réunion
+image:
+  src: /images/articles/2026/11/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois.webp
+  alt: Forêt des Hauts-sous-le-Vent le long de la route forestière du Maïdo à La Réunion
+sources:
+  - title: "Enlèr Pied’Bois: présentation du parc"
+    url: https://www.enler-pied-bois.re/
+  - title: "Enlèr Pied’Bois: formule Marmay"
+    url: https://www.enler-pied-bois.re/formules/formule-marmay
+  - title: "Enlèr Pied’Bois: formule Jeun’ Jen"
+    url: https://www.enler-pied-bois.re/formules/formule-jeun-jen
+  - title: "Enlèr Pied’Bois: formule Gran Moun’"
+    url: https://www.enler-pied-bois.re/formules/formule-gran-moun
+  - title: "Enlèr Pied’Bois: horaires et contact"
+    url: https://www.enler-pied-bois.re/contact
+  - title: "Enlèr Pied’Bois: équipements et services sur place"
+    url: https://www.enler-pied-bois.re/a-propos
+  - title: "Comité réunionnais du tourisme: accrobranche du Maïdo"
+    url: https://www.reunion.fr/offres/enler-pied-bois-accrobranche-du-maido-saint-paul-fr-4854395/
+  - title: "Météo-France: prévisions pour Petite France"
+    url: https://meteofrance.re/fr/meteo/petite-france/15jours
+affiliate:
+  enabled: true
+  type: travel
+  destination: Saint-Paul
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/activites/(2026)/(11)/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/index.md
+  targetSha: e51ee0f42b7eb36b2db97b80bfd977ce0081a1fc
+  targetUrl: /articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/
+  decision: Savoir, pendant les vacances d'été austral en cours à La Réunion, quel jour venir à Enlèr Pied'Bois, combien de temps prévoir sur place selon l'âge des enfants, et quelle formule choisir pour une fratrie
+  affiliationPotential: Conserver l'offre KKday Gran Moun' (12 ans et plus) et l'hébergement Booking.com L'Escale des Bambous à Saint-Paul déjà présents, en revérifiant la fiche de l'hébergement (identité, deux chambres, couchages) par la recherche web si l'accès direct est bloqué, sans affirmer prix ni disponibilités
+  gsc:
+    retrievedAt: 2026-12-26T02:22:54.388Z
+    dataThrough: 2026-12-24
+    signal: uncertain
+    basis: "Visibilité récente : 47 impressions sur trois jours, puis 16 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante."
+    peakStart: 2026-12-11
+    peakEnd: 2026-12-13
+    recentStart: 2026-12-22
+    recentEnd: 2026-12-24
+    peakImpressions: 47
+    recentImpressions: 16
+    commonQueries: 0
+    positionDelta: null
+    impressionRatio: 0.063
+    focusQueries:
+      - accrobranche saint paul
+      - accrobranche maido
+      - accrobranche maido 974
+      - acrobranche maido
+      - maido accrobranche
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+Refresh de l'article sur l'accrobranche Enlèr Pied'Bois au Maïdo, à Saint-Paul : formules Marmay (3-6 ans), Jeun' Jen (7-11 ans) et Gran Moun' (12 ans et plus), accompagnement obligatoire, horaires d'ouverture et de départ, accès par la route forestière des Cryptomérias, snack et nuit à Saint-Paul.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+L'article est le premier candidat en baisse rapide du snapshot du jour : 47 impressions sur trois jours au pic (11 au 13 décembre), puis 16 sur les trois derniers jours consolidés (22 au 24 décembre), cause non établie, sur les requêtes « accrobranche maido », « accrobranche saint paul » et variantes. Son dernier refresh date du 9 décembre, donc hors refroidissement. Deux lacunes précises et vérifiables justifient l'amélioration : l'article ne dit pas combien de temps dure l'activité sur place, alors que c'est la première question pour caler la sortie dans une journée, et il parle des « vacances scolaires de La Réunion » sans donner les dates de la période en cours, alors que les familles sont justement en vacances d'été austral et que l'ouverture quotidienne s'applique maintenant. Les autres candidats examinés ce passage n'offraient pas d'amélioration aussi nette : LAEP du Loir-et-Cher et de l'Yonne à jour (annuaire Caf et calendrier 2026-2027 déjà intégrés), musée du chocolat de Fécamp complet (horaires, dernière admission, dégustation payante signalée), festival de l'illusion de Deauville sans durée ni âge confirmés par l'organisateur, fête de la truffe de Sarlat dont le programme détaillé 2027 n'est toujours pas publié, gaufres de Dunkerque déjà complètes, marché de Noël de Montpellier déjà rafraîchi ce matin.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+Le lecteur doit pouvoir décider quel jour venir pendant les vacances en cours, à quelle heure arriver pour un départ sur les parcours, combien de temps bloquer sur place, et quelle formule prendre pour chaque enfant d'une fratrie, avec le nombre d'adultes qui doivent grimper.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+- Ajouter la durée de l'activité, absente de l'article : l'office de tourisme de l'Ouest de La Réunion indique que l'on peut arpenter les différents parcours pendant 3 h et refaire le même parcours avant de passer au niveau supérieur. En tirer la conséquence pratique : un départ à 13 h, dernier créneau des vacances, occupe l'après-midi jusqu'à la fermeture de 16 h ; un départ du matin laisse la place au repas sur place. Revérifier cette durée en phase 2 auprès du parc ou de l'office de tourisme avant de l'affirmer.
+- Donner les dates des vacances d'été austral en cours à La Réunion, relevées le 26 décembre 2026 sur service-public.gouv.fr : du samedi 19 décembre 2026, reprise des cours le lundi 1er février 2027. Dire clairement que l'ouverture quotidienne de 9 h à 16 h, départs de 9 h à 13 h, s'applique pendant cette période, puis rappeler le rythme hors vacances (mercredi matin, week-end) et les prochaines vacances après la 3e période, du mardi 16 au mardi 30 mars 2027, si la place le permet.
+- Trancher le nombre de parcours, sur lequel les sources divergent : l'article annonce sept parcours Jeun' Jen plus un parcours sportif Gran Moun', l'offre KKday parle de 8 parcours plus le sportif, tandis que le Comité réunionnais du tourisme et l'office de tourisme de l'Ouest décrivent 5 parcours de difficulté évolutive pour les 7 ans et plus. Ne pas recopier un chiffre sans le confirmer auprès du parc ; si la confirmation est impossible, décrire les parcours sans nombre plutôt que d'affirmer un total douteux.
+- Préserver tout ce qui reste vrai et utile : tarifs des trois formules (13 €, 17 €, 23 €) et tarifs de groupe dès dix places, accompagnement obligatoire d'un adulte Gran Moun' pour les 7-11 ans, organisation à deux adultes pour une fratrie Marmay et Jeun' Jen, carte bancaire non acceptée sur place, casque et harnais fournis avec initiation, accueil handicap avec structure agréée mais site non accessible aux personnes à mobilité réduite, snack La Kabane des Cryptomérias et aire de pique-nique, itinéraire par Le Guillaume et Petite France, conseils chaussures fermées, eau, couche chaude et météo des Hauts.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+- Office de tourisme de l'Ouest de La Réunion, test du parc Enlèr Pied'Bois (durée de 3 h sur les parcours, 5 parcours, tyroliennes, aire des petits) : https://www.ouest-lareunion.com/on-a-teste-le-nouveau-parc-accrobranche-de-la-reunion
+- Île de la Réunion Tourisme, fiche Enlèr Pied Bois (adresse route forestière n° 68 des Cryptomérias, 97460 Saint-Paul, accès dès 3 ans, sanitaires communs) : https://en.reunion.fr/offers/enler-pied-bois-accrobranche-du-maido-saint-paul-en-4854395/
+- Service-public.gouv.fr, calendrier des vacances scolaires 2026-2027, tableau Réunion (été austral du 19 décembre 2026, reprise le 1er février 2027) : https://www.service-public.gouv.fr/particuliers/vosdroits/F31952
+- Site officiel du parc Enlèr Pied'Bois : https://enler-pied-bois.re/
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+Conserver les deux offres déjà présentes et pertinentes : l'offre KKday Gran Moun' pour les participants de 12 ans et plus (prix et réduction de groupe à vérifier à la réservation, compatibilité des créneaux à faire confirmer pour les plus jeunes) et l'hébergement L'Escale des Bambous à Saint-Paul sur Booking.com, présenté avec deux chambres et jusqu'à quatre couchages. Revérifier la fiche de cet hébergement (identité et adresse à Saint-Paul, capacité et couchages, équipements utiles aux familles) par la recherche web si l'accès direct à Booking.com est bloqué ; la recherche de ce passage a retrouvé l'établissement à Saint-Paul mais pas la confirmation des couchages, à obtenir en phase 2, faute de quoi remplacer par une autre offre partenaire vérifiable à Saint-Paul. Ne pas affirmer prix, disponibilités ni conditions d'annulation, et ne pas ajouter de lien de réservation officiel concurrent dans le corps.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+- Le kayak transparent à Trou d'Eau, pour une autre sortie nature dans l'Ouest de La Réunion pendant le même séjour.
+- Le guide bus ou voiture à La Réunion en famille, déjà lié, pour organiser le trajet jusqu'au Maïdo.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+## Article source exact à préserver et améliorer
 
-## Catégories éditoriales autorisées
+Chemin: src/routes/articles/activites/(2026)/(11)/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/index.md
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+---
+title: "Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois"
+subtitle: Des jeux pour les 3-6 ans aux parcours en hauteur, les repères pour organiser une sortie avec des enfants d’âges différents.
+summary: À Saint-Paul, Enlèr Pied’Bois propose jeux et accrobranche en forêt. Tarifs, âges, accompagnement et horaires pour préparer la sortie en famille.
+slug: accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois
+status: published
+publishedAt: 2026-11-26T00:52:26+01:00
+updatedAt: 2026-12-09T17:32:05.855Z
+category: activites
+readingTime: 5
+publicationOrigin: region
+location:
+  city: Saint-Paul
+  department: La Réunion
+  region: La Réunion
+topic:
+  key: activites|saint-paul|accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois|2026
+  keywords:
+    - accrobranche Maïdo en famille
+    - Enlèr Pied’Bois
+    - activité enfants La Réunion
+image:
+  src: /images/articles/2026/11/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois.webp
+  alt: Forêt des Hauts-sous-le-Vent le long de la route forestière du Maïdo à La Réunion
+sources:
+  - title: "Enlèr Pied’Bois: présentation du parc"
+    url: https://www.enler-pied-bois.re/
+  - title: "Enlèr Pied’Bois: formule Marmay"
+    url: https://www.enler-pied-bois.re/formules/formule-marmay
+  - title: "Enlèr Pied’Bois: formule Jeun’ Jen"
+    url: https://www.enler-pied-bois.re/formules/formule-jeun-jen
+  - title: "Enlèr Pied’Bois: formule Gran Moun’"
+    url: https://www.enler-pied-bois.re/formules/formule-gran-moun
+  - title: "Enlèr Pied’Bois: horaires et contact"
+    url: https://www.enler-pied-bois.re/contact
+  - title: "Enlèr Pied’Bois: équipements et services sur place"
+    url: https://www.enler-pied-bois.re/a-propos
+  - title: "Comité réunionnais du tourisme: accrobranche du Maïdo"
+    url: https://www.reunion.fr/offres/enler-pied-bois-accrobranche-du-maido-saint-paul-fr-4854395/
+  - title: "Météo-France: prévisions pour Petite France"
+    url: https://meteofrance.re/fr/meteo/petite-france/15jours
+affiliate:
+  enabled: true
+  type: travel
+  destination: Saint-Paul
+---
 
-## Snapshot GSC préparé
+<!-- article-image-credit -->
+*Photo: [© Geolina](https://commons.wikimedia.org/wiki/File:Tamarindenwald_Route_Forestaire_Maido_2.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-26T02:22:54.388Z",
-  "dataThrough": "2026-12-24",
-  "from": "2026-11-27",
-  "refresh": [
-    {
-      "url": "/articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/",
-      "title": "Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois",
-      "category": "activites",
-      "publishedAt": "2026-11-26T00:52:26+01:00",
-      "location": {
-        "city": "Saint-Paul",
-        "department": "La Réunion",
-        "region": "La Réunion"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-12-11",
-      "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-22",
-      "recentEnd": "2026-12-24",
-      "peakImpressions": 47,
-      "recentImpressions": 16,
-      "score": 93,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 47 impressions sur trois jours, puis 16 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.063,
-      "focusQueries": [
-        "accrobranche saint paul",
-        "accrobranche maido",
-        "accrobranche maido 974",
-        "acrobranche maido",
-        "maido accrobranche"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/",
-      "title": "LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ?",
-      "category": "parentalite",
-      "publishedAt": "2026-11-05T22:04:17+01:00",
-      "location": {
-        "city": "",
-        "department": "Loir-et-Cher",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 51,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-22",
-      "recentEnd": "2026-12-24",
-      "peakImpressions": 27,
-      "recentImpressions": 3,
-      "score": 72,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 27 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "lieu d'accueil enfants-parents",
-        "laep",
-        "laep autour de moi",
-        "mer 41500"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/musee-du-chocolat-a-fecamp-decouvrir-la-fabrication-du-chocolat-en-famille/",
-      "title": "Musée du chocolat à Fécamp: découvrir la fabrication du chocolat en famille",
-      "category": "cuisine",
-      "publishedAt": "2026-12-07T21:00:29+01:00",
-      "location": {
-        "city": "Fécamp",
-        "department": "Seine-Maritime",
-        "region": "Normandie"
-      },
-      "ageDays": 19,
-      "rapidDrop": true,
-      "peakStart": "2026-12-11",
-      "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-22",
-      "recentEnd": "2026-12-24",
-      "peakImpressions": 32,
-      "recentImpressions": 10,
-      "score": 66,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.556,
-      "focusQueries": [
-        "musée du chocolat fécamp",
-        "l'extraordinaire voyage du chocolat",
-        "chocolat fecamp",
-        "chocolaterie fecamp"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
-      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
-      "category": "vie-pratique",
-      "publishedAt": "2026-12-14T12:03:27+01:00",
-      "location": {
-        "city": "",
-        "department": "Yonne",
-        "region": "Bourgogne-Franche-Comté"
-      },
-      "ageDays": 12,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-22",
-      "recentEnd": "2026-12-24",
-      "peakImpressions": 23,
-      "recentImpressions": 2,
-      "score": 63,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "laep auxerre"
-      ]
-    },
-    {
-      "url": "/articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/",
-      "title": "Festival de l'illusion à Deauville 2027: le spectacle de magie en famille",
-      "category": "evenements",
-      "publishedAt": "2026-12-02T01:35:15+01:00",
-      "location": {
-        "city": "Deauville",
-        "department": "Calvados",
-        "region": "Normandie"
-      },
-      "ageDays": 24,
-      "rapidDrop": true,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-07",
-      "recentStart": "2026-12-22",
-      "recentEnd": "2026-12-24",
-      "peakImpressions": 23,
-      "recentImpressions": 0,
-      "score": 69,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "festival international de l'illusion Deauville 2027",
-        "Mandrake Tour",
-        "spectacle magie famille Calvados"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
-      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
-      "category": "cuisine",
-      "publishedAt": "2026-11-09T02:03:08+01:00",
-      "location": {
-        "city": "Sarlat-la-Canéda",
-        "department": "Dordogne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 47,
-      "rapidDrop": false,
-      "peakStart": "2026-12-09",
-      "peakEnd": "2026-12-15",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-24",
-      "peakImpressions": 335,
-      "recentImpressions": 62,
-      "score": 273,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Fête de la Truffe Sarlat 2027",
-        "Sarlat en famille janvier",
-        "truffe noire du Périgord"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "publishedAt": "2026-12-02T18:01:03+01:00",
-      "location": {
-        "city": "Dunkerque",
-        "department": "Nord",
-        "region": "Hauts-de-France"
-      },
-      "ageDays": 24,
-      "rapidDrop": false,
-      "peakStart": "2026-12-11",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-24",
-      "peakImpressions": 950,
-      "recentImpressions": 755,
-      "score": 195,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "gaufres sèches de Dunkerque",
-        "recette gaufres dunkerquoises sans alcool",
-        "gaufres d'étrennes du Nord"
-      ]
-    },
-    {
-      "url": "/articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/",
-      "title": "Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges",
-      "category": "evenements",
-      "publishedAt": "2026-10-29T08:29:37.657Z",
-      "location": {
-        "city": "Montpellier",
-        "department": "Hérault",
-        "region": "Occitanie"
-      },
-      "ageDays": 58,
-      "rapidDrop": false,
-      "peakStart": "2026-11-28",
-      "peakEnd": "2026-12-04",
-      "recentStart": "2026-12-18",
-      "recentEnd": "2026-12-24",
-      "peakImpressions": 93,
-      "recentImpressions": 75,
-      "score": 150,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "marché de Noël Montpellier 2026",
-        "marché de Noël Peyrou enfants",
-        "horaires marché Noël Montpellier",
-        "marché Noël Montpellier jours fermés"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
-      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
-      "category": "maison",
-      "recentImpressions": 512,
-      "recentClicks": 28,
-      "recentPosition": 5.646,
-      "retention": 0.613
-    },
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 326,
-      "recentClicks": 23,
-      "recentPosition": 2.693,
-      "retention": 0.876
-    },
-    {
-      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
-      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
-      "category": "evenements",
-      "recentImpressions": 125,
-      "recentClicks": 14,
-      "recentPosition": 5.16,
-      "retention": 0.899
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "recentImpressions": 755,
-      "recentClicks": 11,
-      "recentPosition": 8.404,
-      "retention": 0.795
-    },
-    {
-      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
-      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
-      "category": "vie-pratique",
-      "recentImpressions": 362,
-      "recentClicks": 8,
-      "recentPosition": 5.76,
-      "retention": 9.526
-    },
-    {
-      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
-      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
-      "category": "evenements",
-      "recentImpressions": 1184,
-      "recentClicks": 7,
-      "recentPosition": 7.062,
-      "retention": 6.265
-    },
-    {
-      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
-      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
-      "category": "evenements",
-      "recentImpressions": 626,
-      "recentClicks": 7,
-      "recentPosition": 8.858,
-      "retention": 1.14
-    },
-    {
-      "url": "/articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/",
-      "title": "Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement",
-      "category": "evenements",
-      "recentImpressions": 566,
-      "recentClicks": 6,
-      "recentPosition": 7.327,
-      "retention": 2.31
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 530,
-      "recentClicks": 6,
-      "recentPosition": 7.536,
-      "retention": 1.075
-    },
-    {
-      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
-      "title": "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier",
-      "category": "evenements",
-      "recentImpressions": 323,
-      "recentClicks": 6,
-      "recentPosition": 6.755,
-      "retention": 2.669
-    }
-  ],
-  "excluded": {
-    "expired": 249,
-    "cooling": 86
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+Sur la route du Maïdo, dans les hauteurs de Saint-Paul, à l’ouest de La Réunion, Enlèr Pied’Bois propose une sortie en forêt entre jeux et accrobranche. Ponts suspendus, tyroliennes et parcours de difficulté progressive attendent les plus grands, tandis que les enfants de 3 à 6 ans disposent d’une aire de jeux distincte.
 
-## Catalogue ciblé (doublons et publications récentes)
+Cette diversité permet d’envisager la sortie avec une fratrie. Le point à régler avant de réserver: qui accompagne chaque enfant, au sol ou dans les arbres?
 
-### Articles comparables et publications récentes
+## Trois formules selon l’âge et les parcours
 
-- /articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/ | Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois | activites | Saint-Paul, La Réunion, La Réunion
+**De 3 à 6 ans, Marmay donne accès à une aire de jeux pour 13 € par enfant.** Les accompagnateurs entrent gratuitement dans cette zone. C’est l’espace des plus jeunes, distinct des parcours d’accrobranche des aînés.
+
+**De 7 à 11 ans, Jeun’ Jen coûte 17 € et comprend sept parcours de niveaux progressifs.** Un adulte disposant de la formule Gran Moun’ doit obligatoirement accompagner les enfants. Il faut donc prévoir un adulte qui participe à l’activité.
+
+**Pour les plus grands et les adultes, Gran Moun’ coûte 23 €.** Elle inclut les parcours de Jeun’ Jen ainsi qu’un parcours sportif supplémentaire accessible dès 12 ans.
+
+Pour les participants de 12 ans et plus, vous pouvez [consulter l’offre Gran Moun’ d’Enlèr Pied’Bois sur KKday](https://tp.media/r?campaign_id=633&marker=728434&p=9074&sub_id=fam_space&trs=568297&u=https%3A%2F%2Fwww.kkday.com%2Ffr%2Fproduct%2F784198). Cette offre est indiquée comme ne convenant pas aux moins de 12 ans. Avec des enfants plus jeunes, faites confirmer par le parc la compatibilité des créneaux et les modalités d’accompagnement avant de payer.
+
+Le parc affiche aussi des **tarifs de groupe à partir de dix places achetées**: 11 € par enfant pour Marmay, 15 € par enfant pour Jeun’ Jen et 20 € par participant pour Gran Moun’. Avant de réserver, faites confirmer si les différentes formules peuvent être cumulées pour atteindre ce seuil, ainsi que les conditions applicables aux accompagnateurs. Pour Gran Moun’, KKday annonce également une réduction de groupe, dont le montant est à vérifier lors de la réservation.
+
+Les tarifs indiqués sont ceux du parc; le prix KKday est à vérifier séparément. **La carte bancaire n’est pas acceptée sur place**: prévoyez un autre moyen de paiement pour les achats à régler au parc.
+
+## Avec une fratrie, prévoir les accompagnateurs
+
+Si un enfant relève de Marmay et un autre de Jeun’ Jen, prévoyez de préférence deux adultes: l’un auprès du petit, l’autre sur les parcours avec le plus grand. Avec un seul adulte, demandez au parc quelle organisation est possible avant d’acheter les entrées. Pour plusieurs enfants de 7 à 11 ans, faites également préciser le nombre d’adultes nécessaire.
+
+L’envie de prendre de la hauteur varie d’un enfant à l’autre. Présentez les parcours comme une occasion d’essayer et de progresser à son rythme. Le parc fournit casque et harnais, ajustés par son équipe, et inclut une initiation à l’utilisation du matériel. Cette préparation fait partie du temps à prévoir sur place.
+
+Pour les personnes en situation de handicap, le parc indique un accueil **avec une structure agréée**, selon les capacités de la personne et le type de handicap. Le Comité réunionnais du tourisme classe toutefois le site comme **non accessible aux personnes à mobilité réduite**. Avant de réserver, contactez le parc pour savoir précisément quels espaces et parcours conviennent à votre situation. Ne présumez pas de l'accessibilité de l'ensemble des installations.
+
+## Arriver à temps pour le départ
+
+Les horaires publiés par le parc distinguent l’ouverture du site et les départs sur les parcours:
+
+- **Hors vacances scolaires, le mercredi:** ouverture de 9 h à 13 h, avec des départs entre 9 h et 10 h.
+- **Hors vacances scolaires, le samedi et le dimanche:** ouverture de 9 h à 16 h, avec des départs entre 9 h et 13 h.
+- **Pendant les vacances scolaires de La Réunion:** ouverture quotidienne de 9 h à 16 h, avec des départs entre 9 h et 13 h.
+
+Une ouverture jusqu’à 16 h ne permet donc pas de commencer l’activité en milieu d’après-midi.
+
+Pour préparer votre venue, contactez le parc au **06 92 32 53 86** ou à **resa.ELPB@gmail.com**. Indiquez l’âge des enfants et le nombre d’adultes prêts à grimper, puis faites confirmer le créneau et l’heure d’arrivée demandée pour l’équipement.
+
+Un départ le matin permet d’envisager un repas sur place après l’activité. Le parc annonce le snack **La Kabane des Cryptomérias** et une aire de pique-nique ombragée. Le Comité réunionnais du tourisme signale également des **sanitaires communs**. Vérifiez l’ouverture du snack si vous comptez y déjeuner.
+
+## Rejoindre le parc et préparer les affaires
+
+Le parc se trouve sur la **route forestière n° 68 des Cryptomérias**, à Saint-Paul. L’itinéraire indiqué par le Comité réunionnais du tourisme suit la route du Maïdo depuis Saint-Paul, traverse Le Guillaume puis Petite France, et bifurque à gauche après le restaurant Chez Doudou, vers la forêt de Sans Soucis. Cette route forestière mène à l’entrée du parc, sans monter jusqu’au belvédère du Maïdo.
+
+Pour organiser le trajet pendant un séjour, notre guide [bus ou voiture à La Réunion en famille](/articles/vie-pratique/bus-ou-voiture-a-la-reunion-organiser-ses-deplacements-en-famille/) aide à comparer les déplacements jusqu’à l’adresse de l’activité.
+
+Prévoyez des chaussures fermées qui tiennent bien au pied, des vêtements permettant de bouger, de l’eau et une couche chaude pour les pauses. Une protection contre la pluie peut aussi être utile.
+
+Avant de quitter le littoral, consultez les [prévisions de Météo-France pour Petite France](https://meteofrance.re/fr/meteo/petite-france/15jours), sur l’itinéraire de montée. Le temps dans les Hauts peut différer de celui de la côte. En cas de météo incertaine, appelez le parc pour confirmer le maintien de l’activité avant de prendre la route.
+
+## Prolonger la sortie par une nuit à Saint-Paul
+
+Si cette sortie s’intègre à un week-end dans l’Ouest, [L’Escale des Bambous à Saint-Paul](https://www.booking.com/hotel/re/escale-des-bambous.fr.html) est une maison de vacances présentée sur Booking.com avec **deux chambres et jusqu’à quatre couchages**. Renseignez vos dates et l’âge des enfants pour vérifier les disponibilités et le prix total. Regardez aussi le trajet entre l’hébergement et le parc pour organiser votre arrivée au créneau choisi.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/activites/kayak-transparent-a-trou-d-eau-decouvrir-le-lagon-en-famille/ | Kayak transparent à Trou d’Eau: découvrir le lagon en famille | activites | Saint-Paul, La Réunion, La Réunion
 - /articles/bons-plans/musees-a-la-reunion-en-famille-quel-pass-choisir-pour-economiser/ | Musées à La Réunion en famille: quel pass choisir pour économiser ? | bons-plans | La Réunion, La Réunion
 - /articles/voyages/visiter-la-cite-du-volcan-en-famille-a-la-reunion/ | Visiter la Cité du Volcan en famille à La Réunion | voyages | Le Tampon, La Réunion, La Réunion
-- /articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/ | LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ? | parentalite | Loir-et-Cher, Centre-Val de Loire
-- /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents | parentalite | Martinique
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-cher-ou-aller-avec-son-tout-petit/ | Lieux d’accueil enfants-parents dans le Cher: où aller avec son tout-petit ? | parentalite | Cher, Centre-Val de Loire
-- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
-- /articles/cuisine/musee-du-chocolat-a-fecamp-decouvrir-la-fabrication-du-chocolat-en-famille/ | Musée du chocolat à Fécamp: découvrir la fabrication du chocolat en famille | cuisine | Fécamp, Seine-Maritime, Normandie
-- /articles/activites/musee-de-la-gendarmerie-nationale-a-melun-que-decouvrir-en-famille/ | Musée de la Gendarmerie nationale à Melun: que découvrir en famille? | activites | Melun, Seine-et-Marne, Île-de-France
-- /articles/maison/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin/ | Composter au Havre Seine Métropole: les solutions avec ou sans jardin | maison | Seine-Maritime, Normandie
-- /articles/parentalite/creche-ou-assistante-maternelle-en-seine-maritime-par-ou-commencer-pour-trouver-une-place/ | Crèche ou assistante maternelle en Seine-Maritime: par où commencer pour trouver une place ? | parentalite | Seine-Maritime, Normandie
-- /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
-- /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Nantes: où aller avec un enfant de moins de 6 ans ? | parentalite | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/parentalite/laep-a-grenoble-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Grenoble: où aller avec un enfant de moins de 6 ans? | parentalite | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/parentalite/laep-en-indre-et-loire-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP en Indre-et-Loire: où aller avec un enfant de moins de 6 ans | parentalite | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
-- /articles/activites/les-franciscaines-a-deauville-en-famille-musee-mediatheque-et-cloitre-a-l-abri/ | Les Franciscaines à Deauville en famille: musée, médiathèque et cloître à l'abri | activites | Deauville, Calvados, Normandie
-- /articles/evenements/equidays-2026-en-famille-dans-le-calvados-villages-gratuits-parade-et-animations/ | Équidays 2026 en famille dans le Calvados: villages gratuits, parade et animations | evenements | Caen, Calvados, Normandie
-- /articles/voyages/bayeux-en-famille-1-ou-2-jours-et-quel-budget-prevoir/ | Bayeux en famille: 1 ou 2 jours et quel budget prévoir | voyages | Bayeux, Calvados, Normandie
-- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
-- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
-- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
-- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
-- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
-- /articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/ | Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges | evenements | Montpellier, Hérault, Occitanie
-- /articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/ | Marché de Noël d’Orléans 2026 en famille: horaires, lieux et manèges | evenements | Orléans, Loiret, Centre-Val de Loire
-- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/voyages/montpellier-ou-sete-sans-voiture-avec-des-enfants-ou-poser-ses-valises/ | Montpellier ou Sète sans voiture avec des enfants: où poser ses valises ? | voyages | Montpellier, Hérault, Occitanie
-- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
-- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
-- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
-- /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
 - /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
+- /articles/activites/catamaran-en-famille-a-la-reunion-preparer-sa-premiere-sortie/ | Catamaran en famille à La Réunion: préparer sa première sortie | activites | La Réunion
+- /articles/cuisine/maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine/ | Maison du Coco à Saint-Leu: faut-il réserver l'atelier ou visiter seulement le domaine? | cuisine | Saint-Leu, La Réunion, La Réunion
 - /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
-- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/ | Quel ticket Twisto choisir à Caen avec des enfants? | vie-pratique | Caen, Calvados, Normandie
-- /articles/cuisine/ateliers-cuisine-a-caen-avec-des-enfants-quelle-formule-choisir/ | Bien Dans Son Assiette à Caen: quel atelier cuisine choisir avec un enfant ? | cuisine | Caen, Calvados, Normandie
-- /articles/cuisine/anchois-de-collioure-quelle-visite-choisir-avec-des-enfants/ | Anchois de Collioure: quelle visite choisir avec des enfants? | cuisine | Collioure, Pyrénées-Orientales, Occitanie
-- /articles/vie-pratique/bus-a-annecy-avec-des-enfants-quel-ticket-choisir-et-comment-eviter-les-galeres/ | Bus à Annecy avec des enfants: quel ticket choisir et comment éviter les galères | vie-pratique | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
-- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
-- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
-- /articles/maison/composteur-gratuit-a-metz-le-bon-modele-selon-votre-logement/ | Composteur gratuit à Metz: le bon modèle selon votre logement | maison | Metz, Moselle, Grand Est
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier | evenements | Laval, Mayenne, Pays de la Loire
-- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
-- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/marche-de-noel-de-lille-2026-en-famille-village-grande-roue-et-infos-pratiques/ | Marché de Noël de Lille 2026 en famille: village, Grande Roue et infos pratiques | evenements | Lille, Nord, Hauts-de-France
-- /articles/activites/chateau-de-langeais-en-famille-pont-levis-mariage-royal-et-parc-au-bord-de-la-loire/ | Château de Langeais en famille: pont-levis, mariage royal et parc au bord de la Loire | activites | Langeais, Indre-et-Loire, Centre-Val de Loire
-- /articles/cuisine/atelier-chocolat-a-arras-en-famille-deguster-ou-fabriquer-sa-tablette-aux-douceurs-de-louis/ | Atelier chocolat à Arras en famille: déguster ou fabriquer sa tablette aux Douceurs de Louis ? | cuisine | Arras, Pas-de-Calais, Hauts-de-France
-- /articles/evenements/longueur-d-ondes-2027-a-brest-en-famille-atelier-micro-des-5-ans-ecoutes-3-6-ans-et-mineurs-gratuits/ | Longueur d'ondes 2027 à Brest en famille: atelier micro dès 5 ans, écoutes 3-6 ans et mineurs gratuits | evenements | Brest, Finistère, Bretagne
-- /articles/activites/terre-de-dragons-a-civaux-en-famille-crocodiles-sous-dome-tropical-duree-et-budget/ | Terre de Dragons à Civaux en famille: crocodiles sous dôme tropical, durée et budget | activites | Civaux, Vienne, Nouvelle-Aquitaine
-- /articles/evenements/festival-victor-hugo-2027-a-besancon-quels-rendez-vous-choisir-en-famille/ | Festival Victor Hugo 2027 à Besançon: quels rendez-vous choisir en famille ? | evenements | Besançon, Doubs, Bourgogne-Franche-Comté
-- /articles/parentalite/relais-petite-enfance-en-indre-et-loire-a-quoi-il-sert-quand-on-cherche-un-mode-d-accueil/ | Relais petite enfance en Indre-et-Loire: à quoi il sert quand on cherche un mode d'accueil | parentalite | Indre-et-Loire, Centre-Val de Loire
-- /articles/voyages/week-end-a-lyon-en-famille-avec-la-lyon-city-card-le-programme-de-48-heures-et-le-vrai-budget/ | Week-end à Lyon en famille avec la Lyon City Card: le programme de 48 heures et le vrai budget | voyages | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/activites/visite-du-velodrome-en-famille-quelle-formule-choisir-avec-des-enfants/ | Visite du Vélodrome en famille: quelle formule choisir avec des enfants ? | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/vie-pratique/carte-avantages-jeunes-a-dijon-10-pour-des-reductions-culture-sport-et-vie-pratique-jusqu-en-aout-2027/ | Carte Avantages Jeunes à Dijon: 10 € pour des réductions culture, sport et vie pratique jusqu'en août 2027 | vie-pratique | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/chateau-des-ducs-de-bretagne-en-famille-a-nantes-remparts-gratuits-et-musee-gratuit-pour-les-enfants/ | Château des ducs de Bretagne en famille à Nantes: remparts gratuits et musée gratuit pour les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/voyages/aven-d-orgnac-en-famille-grotte-cite-de-la-prehistoire-et-les-700-marches-a-prevoir/ | Aven d'Orgnac en famille: grotte, Cité de la Préhistoire et les 700 marches à prévoir | voyages | Orgnac-l'Aven, Ardèche, Auvergne-Rhône-Alpes
-- /articles/voyages/oniria-a-canet-en-roussillon-en-famille-la-nouvelle-immersive-aventure-change-t-elle-la-visite/ | Oniria à Canet-en-Roussillon en famille: la nouvelle Immersive Aventure change-t-elle la visite ? | voyages | Canet-en-Roussillon, Pyrénées-Orientales, Occitanie
-- /articles/vie-pratique/navigo-2027-en-seine-et-marne-ticket-liberte-ou-forfait-que-choisir-en-famille/ | Navigo 2027 en Seine-et-Marne: ticket, Liberté+ ou forfait, que choisir en famille ? | vie-pratique | Seine-et-Marne, Île-de-France
-- /articles/sorties/chateau-de-beynac-en-famille-gratuit-avant-10-ans-mais-pas-sans-monter/ | Château de Beynac en famille: gratuit avant 10 ans, mais pas sans monter | sorties | Beynac-et-Cazenac, Dordogne, Nouvelle-Aquitaine
-- /articles/maison/debroussailler-sa-maison-en-corse-du-sud-les-50-metres-le-voisin-et-le-bon-moment/ | Débroussailler sa maison en Corse-du-Sud: les 50 mètres, le voisin et le bon moment | maison | Corse-du-Sud, Corse
-- /articles/activites/muma-au-havre-en-famille-monet-boudin-et-un-musee-entierement-reaccroche-face-a-la-mer/ | MuMa au Havre en famille: Monet, Boudin et un musée entièrement réaccroché face à la mer | activites | Le Havre, Seine-Maritime, Normandie
-- /articles/voyages/obernai-en-famille-vieille-ville-mont-sainte-odile-et-parc-de-la-leonardsau-le-temps-d-un-week-end/ | Obernai en famille: vieille ville, Mont Sainte-Odile et parc de la Léonardsau le temps d'un week-end | voyages | Obernai, Bas-Rhin, Grand Est
-- /articles/evenements/a-dembeni-courir-marcher-et-faire-la-fete-en-famille-a-la-plage-d-iloni/ | À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni | evenements | Dembéni, Mayotte, Mayotte
-- /articles/parentalite/relais-petite-enfance-dans-les-pyrenees-atlantiques-le-service-gratuit-a-contacter-avant-de-choisir-un-mode-d-accueil/ | Relais Petite Enfance dans les Pyrénées-Atlantiques: le service gratuit à contacter avant de choisir un mode d'accueil | parentalite | Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/evenements/oceanman-martinique-2027-en-famille-la-course-enfants-de-500-m-et-les-formats-pour-les-parents/ | OCEANMAN Martinique 2027 en famille: la course enfants de 500 m et les formats pour les parents | evenements | Martinique
-- /articles/maison/renover-sa-maison-dans-l-oise-par-ou-commencer-pour-ne-pas-perdre-les-aides/ | Rénover sa maison dans l'Oise: par où commencer pour ne pas perdre les aides | maison | Oise, Hauts-de-France
+- /articles/maison/ameliorer-son-logement-a-la-reunion-qui-peut-demander-l-aide-departementale/ | Améliorer son logement à La Réunion: qui peut demander l'aide départementale? | maison | Saint-Denis, La Réunion, La Réunion
+- /articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/ | Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois | activites | Saint-Paul, La Réunion, La Réunion
 - /articles/voyages/canyoning-a-langevin-en-famille-le-petit-galet-une-premiere-descente-sans-saut-obligatoire/ | Canyoning à Langevin en famille: le Petit Galet, une première descente sans saut obligatoire | voyages | Saint-Joseph, La Réunion, La Réunion
-- /articles/vie-pratique/velo-cargo-ou-longtail-a-nantes-en-famille-louer-avec-naolib-avant-d-acheter/ | Vélo cargo ou longtail à Nantes en famille: louer avec Naolib avant d'acheter | vie-pratique | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/maison/maison-en-pise-dans-l-ain-la-renover-sans-etouffer-ses-murs-en-terre/ | Maison en pisé dans l'Ain: la rénover sans étouffer ses murs en terre | maison | Ain, Auvergne-Rhône-Alpes
+- /articles/sorties/canoe-raft-sur-la-riviere-des-marsouins-une-premiere-descente-en-famille-a-saint-benoit/ | Canoë raft sur la rivière des Marsouins: une première descente en famille à Saint-Benoît | sorties | Saint-Benoît, La Réunion, La Réunion
+- /articles/voyages/cilaos-en-famille-que-voir-en-une-journee-ou-avec-une-nuit-sur-place/ | Cilaos en famille: que voir en une journée ou avec une nuit sur place | voyages | Cilaos, La Réunion, La Réunion
+- /articles/sorties/tunnels-de-lave-a-sainte-rose-quelle-exploration-choisir-avec-des-enfants/ | Tunnels de lave à Sainte-Rose: quelle exploration choisir avec des enfants ? | sorties | Sainte-Rose, La Réunion, La Réunion
+- /articles/sorties/hell-bourg-en-famille-decouvrir-les-cases-creoles-avec-un-guide/ | Hell-Bourg en famille: découvrir les cases créoles avec un guide | sorties | Salazie, La Réunion, La Réunion
+- /articles/parentalite/kaz-1000-jours-au-port-ateliers-gratuits-pour-les-futurs-et-jeunes-parents/ | Kaz’1000 jours au Port: ateliers gratuits pour les futurs et jeunes parents | parentalite | Le Port, La Réunion, La Réunion
+- /articles/sorties/aquarium-reunion-fermeture-2026-visite-famille/ | Aquarium de La Réunion fermé depuis le 17 août 2026: quand pourra-t-on revenir en famille ? | sorties | Saint-Gilles-les-Bains, La Réunion, La Réunion
+- /articles/activites/chateau-de-langeais-en-famille-pont-levis-mariage-royal-et-parc-au-bord-de-la-loire/ | Château de Langeais en famille: pont-levis, mariage royal et parc au bord de la Loire | activites | Langeais, Indre-et-Loire, Centre-Val de Loire
+- /articles/activites/terre-de-dragons-a-civaux-en-famille-crocodiles-sous-dome-tropical-duree-et-budget/ | Terre de Dragons à Civaux en famille: crocodiles sous dôme tropical, durée et budget | activites | Civaux, Vienne, Nouvelle-Aquitaine
+- /articles/activites/visite-du-velodrome-en-famille-quelle-formule-choisir-avec-des-enfants/ | Visite du Vélodrome en famille: quelle formule choisir avec des enfants ? | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/activites/muma-au-havre-en-famille-monet-boudin-et-un-musee-entierement-reaccroche-face-a-la-mer/ | MuMa au Havre en famille: Monet, Boudin et un musée entièrement réaccroché face à la mer | activites | Le Havre, Seine-Maritime, Normandie
 - /articles/activites/phoques-en-baie-de-somme-en-famille-les-voir-au-hourdel-sans-les-deranger/ | Phoques en baie de Somme en famille: les voir au Hourdel sans les déranger | activites | Cayeux-sur-Mer, Somme, Hauts-de-France
-- /articles/sorties/planet-ocean-montpellier-en-famille-des-requins-aux-etoiles-en-une-visite/ | Planet Ocean Montpellier en famille: des requins aux étoiles en une visite | sorties | Montpellier, Hérault, Occitanie
-- /articles/evenements/cayana-recuperata-a-remire-montjoly-raconter-aux-enfants-la-guyane-de-1676/ | Cayana Recuperata à Rémire-Montjoly: raconter aux enfants la Guyane de 1676 | evenements | Rémire-Montjoly, Guyane, Guyane
-- /articles/maison/renover-sa-maison-dans-le-territoire-de-belfort-par-ou-commencer-sans-se-tromper-d-aide/ | Rénover sa maison dans le Territoire de Belfort: par où commencer sans se tromper d'aide | maison | Territoire de Belfort, Bourgogne-Franche-Comté
-- /articles/voyages/observer-les-baleines-et-les-dauphins-au-depart-de-deshaies-en-guadeloupe/ | Observer les baleines et les dauphins au départ de Deshaies, en Guadeloupe | voyages | Deshaies, Guadeloupe, Guadeloupe
+- /articles/activites/bonifacio-par-la-mer-en-hiver-la-balade-en-bateau-de-75-minutes-en-famille/ | Bonifacio par la mer en hiver: la balade en bateau de 75 minutes en famille | activites | Bonifacio, Corse-du-Sud, Corse
 
 ### Historique Radar lié
 
-- refresh | /articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/ | 2026-12-26T05:22:51.950Z
-- refresh | /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | 2026-12-25T13:22:03.443Z
-- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-12-24T05:26:27.791Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-12-23T04:22:31.360Z
-- refresh | /articles/maison/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin/ | 2026-12-19T17:34:43.041Z
-- refresh | /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | 2026-12-19T08:56:06.257Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-12-17T19:54:31.454Z
+- refresh | /articles/cuisine/maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine/ | 2026-12-25T22:21:47.256Z
+- refresh | /articles/cuisine/maison-du-coco-a-saint-leu-faut-il-reserver-l-atelier-ou-visiter-seulement-le-domaine/ | 2026-12-10T23:26:22.968Z
 - refresh | /articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/ | 2026-12-09T17:32:05.922Z
-- refresh | /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | 2026-12-04T06:31:35.038Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
-- refresh | /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | 2026-12-01T12:33:11.563Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
-- refresh | /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | 2026-11-28T20:12:14.746Z
-- refresh | /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | 2026-11-27T12:46:19.830Z
-- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-27T11:45:03.664Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
-- refresh | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-11-17T19:34:24.194Z
 - refresh | /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | 2026-11-16T22:34:32.585Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
-- refresh | /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | 2026-11-16T00:35:10.814Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-11-14T01:32:47.055Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
-- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-13T07:36:29.975Z
 - refresh | /articles/voyages/visiter-la-cite-du-volcan-en-famille-a-la-reunion/ | 2026-11-12T22:37:09.211Z
-- refresh | /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | 2026-11-08T04:30:49.530Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-07T00:30:17.397Z
-- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-region-20261226-1855-visiter-la-biscuiterie-fossier-a-reims-en-famille-voir-fabriquer-le-bi
-- HEAD: publication: phase 3 region-20261226-1855-visiter-la-biscuiterie-fossier-a-reims-en-famille-voir-fabriquer-le-bi
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
----
-category: "voyages"
-title: "Biscuiterie Fossier à Reims en famille: la visite du biscuit rose, en semaine seulement"
-subtitle: "Une heure pour voir fabriquer le biscuit rose, goûter et passer au magasin d'usine"
-summary: "À Reims, la visite Fossier montre la fabrication du biscuit rose en une heure, sur réservation en semaine. Tarifs, accès et limites pour les familles."
-keywords:
-  - "biscuiterie Fossier Reims famille"
-  - "visite biscuit rose Reims"
-  - "que faire à Reims avec des enfants"
-location:
-  city: "Reims"
-  department: "Marne"
-  region: "Grand Est"
-reviewAt: "2027-06-01"
-sources:
-  - title: "Tourisme en Champagne, Maison Fossier Reims La Neuvillette"
-    url: "https://tourisme-en-champagne.com/?p=7099"
-  - title: "Office de tourisme de Reims, visites incontournables"
-    url: "https://www.reims-tourisme.com/parcourir-la-ville/top-incontournables-reims/"
-  - title: "Maison Fossier, site officiel"
-    url: "http://www.fossier.fr/"
----
-
-À Reims, tout le monde connaît le biscuit rose, ce biscuit croquant, légèrement vanillé, que l'on trempe traditionnellement dans une boisson avant de le croquer. La Maison Fossier, qui le fabrique depuis 1756 et se présente comme la plus ancienne biscuiterie de France, ouvre son site de production de La Neuvillette, au nord de la ville, à une visite guidée d'environ une heure. Pour une famille, c'est une sortie courte et gourmande, très différente des caves de champagne. Mais il faut le savoir avant de construire un séjour autour: ce n'est pas une attraction de week-end. La visite se fait en semaine, sur réservation.
-
-## Ce que l'on voit vraiment
-
-La visite commence par un film sur l'histoire de la maison, depuis le temps des rois, puis suit un parcours qui dévoile les secrets de fabrication des biscuits. On observe le travail des ateliers depuis une galerie, derrière une vitre: les enfants voient la fabrication se dérouler sous leurs yeux, mais ils ne mettent pas la main à la pâte et ne fabriquent pas leur propre biscuit. C'est le point à leur dire avant de venir, pour éviter une déception à l'arrivée.
-
-Le parcours se termine par une dégustation de produits de la maison, puis par le magasin d'usine, où l'on retrouve la gamme complète: biscuits roses, mais aussi les autres spécialités rémoises de la maison. Comptez la visite elle-même pour environ une heure, et gardez un peu de temps en plus pour le magasin, surtout si les enfants veulent choisir leurs biscuits pour le retour.
-
-L'histoire racontée pendant la visite tient en quelques repères faciles à suivre pour un enfant: une maison née en 1756, un biscuit devenu l'emblème gourmand de Reims, et une couleur rose qui, selon l'office de tourisme de Reims, servait à l'origine à masquer les particules noires de la vanille qui parfume le biscuit. La maison porte aussi le label Entreprise du patrimoine vivant, gage d'un savoir-faire reconnu.
-
-## Pour quels enfants
-
-La visite convient surtout aux enfants capables de suivre une heure de visite guidée en restant derrière une vitre: regarder des machines et des gestes de fabrication, écouter un guide, puis goûter. Pour un tout-petit, l'intérêt risque d'être limité, d'autant que le parcours passe par une galerie en hauteur. Les sources touristiques ne disent pas toutes la même chose sur l'âge minimum et sur la gratuité des plus jeunes: Tourisme en Champagne indique un tarif enfant de 3,50 € jusqu'à 18 ans, sans préciser d'âge plancher. Avant de réserver avec un enfant de moins de 7 ans, ou avec une poussette, vérifiez directement auprès de la maison ce qui est accepté, ainsi que l'accessibilité de la galerie pour un fauteuil roulant. Mieux vaut un coup de fil que de découvrir le problème sur place.
-
-Pensez aussi aux allergies alimentaires: la dégustation fait partie de la visite. Si un enfant ne peut pas manger certains biscuits, signalez-le au moment de la réservation et demandez ce qui sera proposé.
-
-## Jours, réservation et tarifs
-
-Les visites de l'usine se font sur rendez-vous, du lundi au vendredi. Il n'y a donc pas de visite guidée le samedi ni le dimanche, même si le magasin d'usine, lui, ouvre aussi le samedi. Les créneaux précis varient selon les sources, et la maison peut les ajuster: le bon réflexe est de [réserver la visite de la biscuiterie Fossier sur GetYourGuide](https://www.getyourguide.com/reims-l365/) à l'avance et de confirmer l'heure de départ au moment de la réservation, plutôt que de se présenter sur place en espérant une place.
-
-Côté budget, les tarifs relevés fin 2026 sont doux: 5,50 € par adulte et 3,50 € par enfant jusqu'à 18 ans, dégustation comprise dans le parcours. Pour deux adultes et deux enfants, cela fait 18 €, ce qui en fait une des visites payantes les plus accessibles de Reims. Ces prix peuvent évoluer, vérifiez-les lors de la réservation.
-
-## Venir à La Neuvillette
-
-L'adresse est le 20 rue Maurice Prévoteau, à Reims, dans le quartier de La Neuvillette, au nord de la ville. Ce n'est pas le centre historique: depuis la cathédrale ou la gare, il faut prévoir un trajet en voiture ou en bus, et ne pas caler la visite entre deux rendez-vous serrés en centre-ville. Un parking est prévu sur place pour les visiteurs, ce qui rend l'accès en voiture simple. Si vous êtes à pied ou en train, regardez les bus avant de réserver votre créneau, et gardez une marge pour l'aller comme pour le retour.
-
-## La bonne place dans un séjour à Reims
-
-La visite Fossier fonctionne bien en début de journée de semaine, ou en fin d'après-midi avant de reprendre la route, à condition d'avoir réservé. Elle se combine facilement avec une journée à Reims: cathédrale le matin, biscuiterie dans la journée, puis retour vers le centre. En revanche, si votre séjour ne dure qu'un week-end, du samedi au dimanche, vous ne pourrez pas faire la visite guidée: il vous restera la boutique Fossier près de la cathédrale pour acheter les biscuits, ce qui n'est déjà pas si mal, mais ce n'est pas la même expérience.
-
-C'est donc une sortie à réserver aux familles qui passent par Reims en semaine, pendant les vacances scolaires ou sur la route des vacances. Une heure, un petit budget, des biscuits à goûter et à rapporter: à condition d'accepter la règle du jeu, la visite tient ses promesses.
-
-Si la visite s'inscrit dans une nuit sur place, surtout en voiture, le [Novotel Reims Tinqueux, avec ses chambres familiales pour quatre, son parking gratuit et sa piscine extérieure, sur Expedia.fr](https://www.expedia.fr/Tinqueux-Hotel-Novotel-Reims-Tinqueux.h1160.Description-Hotel) est une base simple à l'ouest de Reims, près des autoroutes. Vérifiez le couchage exact et les conditions à vos dates avant de réserver. Pour compléter la journée, voyez aussi [notre guide de Reims en famille](https://www.fam-space.fr/destinations/grand-est/marne/reims/).
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
