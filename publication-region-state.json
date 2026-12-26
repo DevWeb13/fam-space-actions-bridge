@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261226-2255-la-pointe-des-chateaux-a-saint-francois-en-famille-choisir-le-bon-form",
+  "lastProcessedCommit": "1fa0ac007463a759fc33cbdfbbdf7bc91f70a18b"
 }
