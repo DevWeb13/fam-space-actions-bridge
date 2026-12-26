@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261226-0654-festival-longueur-d-ondes-2027-a-brest-finistere-bretagne-categorie-ev",
+  "lastProcessedCommit": "d67e095ff7fbe961b430da97625bf143a879f5e0"
 }
