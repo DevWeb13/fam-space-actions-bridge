@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - Phase 1/3
 
 ## Mission
 
@@ -8,34 +8,25 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
+# Radar - Phase 1/3
 
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
+Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
 
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
+Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
 
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
+Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
 
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
+Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
+- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
+- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
+- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
+- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
 
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
+**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
 
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
 
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
+Applique directement les règles partenaires ci-dessous.
 
 ### Partenaires disponibles
 
@@ -71,283 +62,791 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-## Candidat validé de la phase précédente
 
----
-title: "Réparer ses objets dans l’Hérault: Repair Cafés et bonus réparation"
-subtitle: À Montpellier, Frontignan et ailleurs dans le département, où faire réparer un objet et comment réduire la facture
-summary: Jouet, aspirateur ou lave-linge en panne? Découvrez les Repair Cafés de l'Hérault, les dates 2027 à Frontignan, les réparateurs QualiRépar et les montants du bonus réparation.
-slug: reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation
-status: published
-publishedAt: 2026-11-02T21:01:53+01:00
-updatedAt: null
-category: maison
-readingTime: 4
-location:
-  city: ""
-  department: Hérault
-  region: Occitanie
-topic:
-  key: maison|herault|reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation|2026
-  keywords:
-    - réparer objets Hérault
-    - Repair Café Montpellier
-    - Repair Café Frontignan
-    - bonus réparation 2026
-    - réparateur QualiRépar
-image:
-  src: /images/articles/2026/11/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation.webp
-  alt: Bâtiments éclairés de la place de la Comédie à Montpellier, dans l’Hérault, de nuit; vue géographique illustrative, sans atelier de réparation.
-sources:
-  - title: Repair Café Montpellier - ateliers et fonctionnement
-    url: https://repaircafemontpellier.com/ateliers/
-  - title: Repair Café Montpellier - questions pratiques
-    url: https://repaircafemontpellier.com/faq/
-  - title: Repair Café Montpellier - conditions d'accueil
-    url: https://repaircafemontpellier.com/contact/
-  - title: Ville de Frontignan - ateliers Repair Café de L'Établi des Bleus, janvier 2027
-    url: https://www.frontignan.fr/evenement/atelier-repair-cafe-2027-semaine-03/
-  - title: Ville de Frontignan - fermeture de fin d'année et atelier du 4 janvier maintenu
-    url: https://www.frontignan.fr/fermeture-de-la-maison-des-projets-et-de-la-citoyennet-du-24-dcembre-au-4-janvier/
-  - title: ecosystem - montants et conditions du Bonus Réparation
-    url: https://www.ecosystem.eco/comprendre/bonus-reparation
-  - title: ecosystem - trouver un réparateur QualiRépar
-    url: https://www.ecosystem.eco/reparer/
-  - title: Ministère de l'Économie - fonctionnement du bonus réparation
-    url: https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/bonus-reparation-comment-ca-marche
-  - title: Montpellier Méditerranée Métropole - réparer, réutiliser et donner
-    url: https://www.montpellier.fr/vie-quotidienne/vivre-ici/gerer-ses-dechets/reparer-reutiliser-reduire-mes-dechets
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/maison/(2026)/(11)/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation/index.md
-  targetSha: 167ead13008e278527461e659a1752a7c0c2410f
-  targetUrl: /articles/maison/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation/
-  decision: Savoir, pour un objet en panne dans l'Hérault, s'il vaut mieux attendre un Repair Café daté à Frontignan ou à Montpellier, ou passer par un réparateur QualiRépar avec le bonus déduit de la facture, et ce qu'il faut vérifier avant de se déplacer ou d'accepter un devis.
-  affiliationPotential: "Absence d'affiliation naturelle: service local de réparation et aide publique, aucun achat ni hébergement lié au sujet."
-  gsc:
-    retrievedAt: 2026-12-26T02:22:54.388Z
-    dataThrough: 2026-12-24
-    signal: needs_query_check
-    basis: "Visibilité récente : 21 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie."
-    peakStart: 2026-12-11
-    peakEnd: 2026-12-13
-    recentStart: 2026-12-22
-    recentEnd: 2026-12-24
-    peakImpressions: 21
-    recentImpressions: 6
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - réparer objets Hérault
-      - Repair Café Montpellier
-      - Repair Café Frontignan
-      - bonus réparation 2026
-      - réparateur QualiRépar
-reviewAt: 2027-03-06
----
+Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
 
-Une cafetière qui ne chauffe plus, un jouet électronique en panne ou un lave-linge à l'arrêt: dans l'Hérault, il existe plusieurs solutions avant de remplacer l'appareil. Pour un petit objet transportable, un Repair Café peut aider à rechercher la panne. Pour un gros électroménager ou une panne éligible, un professionnel labellisé peut parfois appliquer le bonus réparation directement sur la facture.
+## Mission retenue
+Le sujet et ce que c'est réellement.
 
-## Faire réparer un petit objet dans un Repair Café
+## Pourquoi cette mission
+Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
 
-<!-- article-image-body:01 -->
+## Décision du lecteur
+Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
 
-![Atelier de réparation participatif dans un Repair Café à Amsterdam, photographie illustrative hors Hérault.](/images/articles/2026/11/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation-body-01.webp)
+## Faits à traiter
+Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
 
-*Photo: [Ilvy Njiokiktjien](https://commons.wikimedia.org/wiki/File:Repair_Cafe_by_Ilvy_Njiokiktjien.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+## Sources de départ
+Les meilleures sources officielles ou directement responsables.
 
-<!-- /article-image-body:01 -->
+## Affiliation
+Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
 
-Dans un Repair Café, des bénévoles vous aident à comprendre et, si possible, à réparer votre objet. Vous participez à la démarche: il ne s'agit pas d'un service où l'on dépose un appareil pour le récupérer plus tard. La réparation n'est pas garantie, notamment lorsqu'une pièce manque ou que la panne dépasse les compétences disponibles.
+## Continuations internes
+Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
 
-### Montpellier: des ateliers gratuits dans différents lieux
+Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
 
-[Repair Café Montpellier](https://repaircafemontpellier.com/ateliers/) organise en moyenne deux ateliers par mois, à des adresses qui changent selon les dates. L'accès est gratuit, sans rendez-vous ni inscription préalable. Une participation libre peut soutenir l'association.
+## Catégories éditoriales autorisées
 
-Selon les bénévoles présents, les ateliers peuvent accueillir du petit électroménager, des jouets, des appareils électroniques ou des textiles. Les [conditions d'accueil](https://repaircafemontpellier.com/faq/) limitent toutefois les interventions aux objets que l'on peut porter dans les bras. L'association ne prend pas en charge les lave-linge, les réfrigérateurs, les téléviseurs ni les imprimantes.
+- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
+- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
+- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
+- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
+- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
+- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
+- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
+- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
+- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
 
-Un seul objet est accepté par personne au début de l'atelier; un deuxième peut éventuellement être examiné s'il reste du temps. Consultez les prochaines dates avant de vous déplacer et venez plutôt en début de séance. L'association ne propose ni accueil permanent pour les réparations ni intervention à domicile.
+## Snapshot GSC préparé
 
-### Frontignan: les dates 2027 de L'Établi des Bleus
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T02:22:54.388Z",
+  "dataThrough": "2026-12-24",
+  "from": "2026-11-27",
+  "refresh": [
+    {
+      "url": "/articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/",
+      "title": "Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois",
+      "category": "activites",
+      "publishedAt": "2026-11-26T00:52:26+01:00",
+      "location": {
+        "city": "Saint-Paul",
+        "department": "La Réunion",
+        "region": "La Réunion"
+      },
+      "ageDays": 30,
+      "rapidDrop": true,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 47,
+      "recentImpressions": 16,
+      "score": 93,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 47 impressions sur trois jours, puis 16 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.063,
+      "focusQueries": [
+        "accrobranche saint paul",
+        "accrobranche maido",
+        "accrobranche maido 974",
+        "acrobranche maido",
+        "maido accrobranche"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/",
+      "title": "LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ?",
+      "category": "parentalite",
+      "publishedAt": "2026-11-05T22:04:17+01:00",
+      "location": {
+        "city": "",
+        "department": "Loir-et-Cher",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 51,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 27,
+      "recentImpressions": 3,
+      "score": 72,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 27 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "lieu d'accueil enfants-parents",
+        "laep",
+        "laep autour de moi",
+        "mer 41500"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/musee-du-chocolat-a-fecamp-decouvrir-la-fabrication-du-chocolat-en-famille/",
+      "title": "Musée du chocolat à Fécamp: découvrir la fabrication du chocolat en famille",
+      "category": "cuisine",
+      "publishedAt": "2026-12-07T21:00:29+01:00",
+      "location": {
+        "city": "Fécamp",
+        "department": "Seine-Maritime",
+        "region": "Normandie"
+      },
+      "ageDays": 19,
+      "rapidDrop": true,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 32,
+      "recentImpressions": 10,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.556,
+      "focusQueries": [
+        "musée du chocolat fécamp",
+        "l'extraordinaire voyage du chocolat",
+        "chocolat fecamp",
+        "chocolaterie fecamp"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/",
+      "title": "Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-30T11:01:44+01:00",
+      "location": {
+        "city": "Vannes",
+        "department": "Morbihan",
+        "region": "Bretagne"
+      },
+      "ageDays": 26,
+      "rapidDrop": true,
+      "peakStart": "2026-12-02",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 32,
+      "recentImpressions": 10,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.111,
+      "focusQueries": [
+        "gare vannes",
+        "avenue favrel et lincy vannes",
+        "gare de vannes",
+        "gare sncf sud vannes",
+        "horaires ouverture guichet gare de vannes"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
+      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-12-14T12:03:27+01:00",
+      "location": {
+        "city": "",
+        "department": "Yonne",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 23,
+      "recentImpressions": 2,
+      "score": 63,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "laep auxerre"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/",
+      "title": "Festival de l'illusion à Deauville 2027: le spectacle de magie en famille",
+      "category": "evenements",
+      "publishedAt": "2026-12-02T01:35:15+01:00",
+      "location": {
+        "city": "Deauville",
+        "department": "Calvados",
+        "region": "Normandie"
+      },
+      "ageDays": 24,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival international de l'illusion Deauville 2027",
+        "Mandrake Tour",
+        "spectacle magie famille Calvados"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "location": {
+        "city": "Sarlat-la-Canéda",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 47,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 335,
+      "recentImpressions": 62,
+      "score": 273,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Fête de la Truffe Sarlat 2027",
+        "Sarlat en famille janvier",
+        "truffe noire du Périgord"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "publishedAt": "2026-12-02T18:01:03+01:00",
+      "location": {
+        "city": "Dunkerque",
+        "department": "Nord",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 24,
+      "rapidDrop": false,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 950,
+      "recentImpressions": 755,
+      "score": 195,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "gaufres sèches de Dunkerque",
+        "recette gaufres dunkerquoises sans alcool",
+        "gaufres d'étrennes du Nord"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T11:32:05.183Z",
+      "location": {
+        "city": "Clermont-Ferrand",
+        "department": "Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 58,
+      "rapidDrop": false,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 97,
+      "recentImpressions": 244,
+      "score": 150,
+      "signal": "search_potential",
+      "basis": "Page visible avec 244 impressions, 2 clics et une position moyenne de 8.459 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Clermont-Ferrand 2026",
+        "marché de Noël place de Jaude horaires",
+        "Noël Clermont-Ferrand enfants",
+        "animations marché de Noël Clermont-Ferrand 2026"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/",
+      "title": "Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T08:29:37.657Z",
+      "location": {
+        "city": "Montpellier",
+        "department": "Hérault",
+        "region": "Occitanie"
+      },
+      "ageDays": 58,
+      "rapidDrop": false,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 93,
+      "recentImpressions": 75,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Montpellier 2026",
+        "marché de Noël Peyrou enfants",
+        "horaires marché Noël Montpellier",
+        "marché Noël Montpellier jours fermés"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 512,
+      "recentClicks": 28,
+      "recentPosition": 5.646,
+      "retention": 0.613
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 326,
+      "recentClicks": 23,
+      "recentPosition": 2.693,
+      "retention": 0.876
+    },
+    {
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
+      "category": "evenements",
+      "recentImpressions": 125,
+      "recentClicks": 14,
+      "recentPosition": 5.16,
+      "retention": 0.899
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 755,
+      "recentClicks": 11,
+      "recentPosition": 8.404,
+      "retention": 0.795
+    },
+    {
+      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
+      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
+      "category": "vie-pratique",
+      "recentImpressions": 362,
+      "recentClicks": 8,
+      "recentPosition": 5.76,
+      "retention": 9.526
+    },
+    {
+      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
+      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
+      "category": "evenements",
+      "recentImpressions": 1184,
+      "recentClicks": 7,
+      "recentPosition": 7.062,
+      "retention": 6.265
+    },
+    {
+      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
+      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
+      "category": "evenements",
+      "recentImpressions": 626,
+      "recentClicks": 7,
+      "recentPosition": 8.858,
+      "retention": 1.14
+    },
+    {
+      "url": "/articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/",
+      "title": "Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement",
+      "category": "evenements",
+      "recentImpressions": 566,
+      "recentClicks": 6,
+      "recentPosition": 7.327,
+      "retention": 2.31
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 530,
+      "recentClicks": 6,
+      "recentPosition": 7.536,
+      "retention": 1.075
+    },
+    {
+      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
+      "title": "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier",
+      "category": "evenements",
+      "recentImpressions": 323,
+      "recentClicks": 6,
+      "recentPosition": 6.755,
+      "retention": 2.669
+    }
+  ],
+  "excluded": {
+    "expired": 249,
+    "cooling": 84
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
 
-À Frontignan, près de Sète, L'Établi des Bleus accompagne les habitants dans la réparation d'objets facilement transportables. Les outils et consommables sont mis à disposition, et les participants réalisent les gestes avec les conseils d'un membre de l'association.
+## Catalogue ciblé (doublons et publications récentes)
 
-En 2027, les ateliers ont lieu le lundi de 17 h à 19 h 30 à la Maison des projets et de la citoyenneté, et le vendredi de 16 h à 18 h 30 au 14, rue Brossolette. Les prochaines dates annoncées par la ville sont les lundi 4 et vendredi 8 janvier, lundi 18 et vendredi 22 janvier, lundi 1er et vendredi 5 février, lundi 22 et vendredi 26 février, puis lundi 1er et vendredi 5 mars 2027.
+### Articles comparables et publications récentes
 
-Petite exception de fin d'année: la Maison des projets et de la citoyenneté est fermée du 24 décembre 2026 après-midi au 4 janvier 2027 inclus, mais [l'atelier Repair Café du lundi 4 janvier est maintenu](https://www.frontignan.fr/fermeture-de-la-maison-des-projets-et-de-la-citoyennet-du-24-dcembre-au-4-janvier/), d'après la ville.
-
-Pour les renseignements et l'inscription, contactez l'association à contact@etablidesbleus.fr ou au 07 61 04 06 24. La [page des ateliers de janvier 2027 de la ville de Frontignan](https://www.frontignan.fr/evenement/atelier-repair-cafe-2027-semaine-03/) confirme les lieux, les horaires et ce contact.
-
-## Aspirateur, micro-ondes, lave-linge: trouver un réparateur
-
-Pour un appareil volumineux ou une panne qu'un atelier bénévole ne peut pas traiter, tournez-vous vers un professionnel. Si l'appareil est encore sous garantie, contactez d'abord le vendeur ou le service après-vente.
-
-Pour un appareil hors garantie, l'[annuaire des réparateurs QualiRépar d'ecosystem](https://www.ecosystem.eco/reparer/) permet de chercher un professionnel selon votre commune et le type d'équipement. Avant de prendre rendez-vous, demandez si la réparation est possible à domicile pour un gros appareil et quels frais de diagnostic ou de déplacement peuvent s'ajouter.
-
-### Bonus réparation: quels montants?
-
-Le bonus réparation est une réduction directement déduite de la facture par un réparateur labellisé QualiRépar. Selon le [barème officiel d'ecosystem en vigueur depuis le 1er janvier 2026](https://www.ecosystem.eco/comprendre/bonus-reparation), toujours affiché ainsi fin décembre 2026, il atteint notamment **40 € pour un aspirateur**, **50 € pour un lave-linge** et **20 € pour un four micro-ondes**. Le dispositif couvre 261 objets éligibles; la recherche par objet sur jerepare.fr aide à vérifier le vôtre avant de demander un devis.
-
-Ces montants ne sont pas accordés pour n'importe quelle intervention. L'appareil doit être détenu par un ménage, hors garantie, non couvert par une assurance, et disposer d'une plaque signalétique ou d'un numéro d'identification. Une casse qui empêche le fonctionnement et le remplacement d'une batterie inamovible peuvent être éligibles. L'entretien courant, le remplacement de consommables ou de batteries amovibles et les dommages seulement esthétiques sont notamment exclus.
-
-Chez un réparateur labellisé, la réparation bénéficie d'une garantie commerciale de 3 mois minimum. Faites confirmer l'éligibilité et le montant de la réduction avant d'accepter la réparation. Le [ministère de l'Économie explique également les conditions du dispositif](https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/bonus-reparation-comment-ca-marche).
-
-## Avant l'atelier ou le rendez-vous
-
-Décrivez la panne et les circonstances dans lesquelles elle se produit. Pour un petit objet, apportez les accessoires utiles au diagnostic: cordon, chargeur, batterie amovible ou télécommande. L'objet doit être propre.
-
-N'essayez pas de démonter un appareil électrique sous tension. Si un câble est abîmé ou si l'appareil a chauffé anormalement, signalez-le avant toute intervention.
-
-## Si l'objet ne peut pas être réparé
-
-Pour un appareil dont la réparation coûterait trop cher, comparez le devis au prix d'un remplacement équivalent. Un objet encore utilisable peut être donné ou orienté vers le réemploi plutôt que jeté. [Montpellier Méditerranée Métropole présente des solutions locales de don, de réparation et de seconde main](https://www.montpellier.fr/vie-quotidienne/vivre-ici/gerer-ses-dechets/reparer-reutiliser-reduire-mes-dechets), ainsi que des points de réemploi dans certaines déchèteries. Pour un appareil électrique hors d'usage, utilisez une filière de collecte adaptée.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/maison/(2026)/(11)/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation/index.md
-
----
-title: "Réparer ses objets dans l’Hérault: Repair Cafés et bonus réparation"
-subtitle: À Montpellier, Frontignan et ailleurs dans le département, où faire réparer un objet et comment réduire la facture
-summary: Jouet, aspirateur ou lave-linge en panne? Découvrez les Repair Cafés de l’Hérault, les réparateurs QualiRépar et les montants du bonus réparation en 2026.
-slug: reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation
-status: published
-publishedAt: 2026-11-02T21:01:53+01:00
-updatedAt: null
-category: maison
-readingTime: 4
-location:
-  city: ""
-  department: Hérault
-  region: Occitanie
-topic:
-  key: maison|herault|reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation|2026
-  keywords:
-    - réparer objets Hérault
-    - Repair Café Montpellier
-    - Repair Café Frontignan
-    - bonus réparation 2026
-    - réparateur QualiRépar
-image:
-  src: "/images/articles/2026/11/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation.webp"
-  alt: "Bâtiments éclairés de la place de la Comédie à Montpellier, dans l’Hérault, de nuit; vue géographique illustrative, sans atelier de réparation."
-sources:
-  - title: Repair Café Montpellier - ateliers et fonctionnement
-    url: https://repaircafemontpellier.com/ateliers/
-  - title: Repair Café Montpellier - questions pratiques
-    url: https://repaircafemontpellier.com/faq/
-  - title: Repair Café Montpellier - conditions d'accueil
-    url: https://repaircafemontpellier.com/contact/
-  - title: Ville de Frontignan - ateliers Repair Café de L’Établi des Bleus
-    url: https://www.frontignan.fr/evenement/atelier-repair-cafe-2026-semaine-50/
-  - title: ecosystem - montants et conditions du Bonus Réparation
-    url: https://www.ecosystem.eco/comprendre/bonus-reparation
-  - title: ecosystem - trouver un réparateur QualiRépar
-    url: https://www.ecosystem.eco/reparer/
-  - title: Ministère de l’Économie - fonctionnement du bonus réparation
-    url: https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/bonus-reparation-comment-ca-marche
-  - title: Montpellier Méditerranée Métropole - réparer, réutiliser et donner
-    url: https://www.montpellier.fr/vie-quotidienne/vivre-ici/gerer-ses-dechets/reparer-reutiliser-reduire-mes-dechets
----
-
-Une cafetière qui ne chauffe plus, un jouet électronique en panne ou un lave-linge à l’arrêt: dans l’Hérault, il existe plusieurs solutions avant de remplacer l’appareil. Pour un petit objet, un Repair Café peut aider à rechercher la panne. Pour l’électroménager, un professionnel labellisé peut parfois appliquer le bonus réparation directement sur la facture.
-
-## Faire réparer un petit objet dans un Repair Café
-
-<!-- article-image-body:01 -->
-
-![Atelier de réparation participatif dans un Repair Café à Amsterdam, photographie illustrative hors Hérault.](/images/articles/2026/11/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation-body-01.webp)
-
-*Photo: [Ilvy Njiokiktjien](https://commons.wikimedia.org/wiki/File:Repair_Cafe_by_Ilvy_Njiokiktjien.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Dans un Repair Café, des bénévoles vous aident à comprendre et, si possible, à réparer votre objet. Vous participez à la démarche: il ne s’agit pas d’un service où l’on dépose un appareil pour le récupérer plus tard. La réparation n’est pas garantie, notamment lorsqu’une pièce manque ou que la panne dépasse les compétences disponibles.
-
-### Montpellier: des ateliers gratuits dans différents lieux
-
-[Repair Café Montpellier](https://repaircafemontpellier.com/ateliers/) organise en moyenne deux ateliers par mois, à des adresses qui changent selon les dates. L’accès est gratuit, sans rendez-vous ni inscription préalable. Une participation libre peut soutenir l’association.
-
-Selon les bénévoles présents, les ateliers peuvent accueillir du petit électroménager, des jouets, des appareils électroniques ou des textiles. Les [conditions d’accueil](https://repaircafemontpellier.com/faq/) limitent toutefois les interventions aux objets que l’on peut porter dans les bras. L’association ne prend pas en charge les lave-linge, les réfrigérateurs, les téléviseurs ni les imprimantes.
-
-Un seul objet est accepté par personne au début de l’atelier; un deuxième peut éventuellement être examiné s’il reste du temps. Consultez les prochaines dates avant de vous déplacer et venez plutôt en début de séance. L’association ne propose ni accueil permanent pour les réparations ni intervention à domicile.
-
-### Frontignan: les ateliers de L’Établi des Bleus
-
-À Frontignan, près de Sète, L’Établi des Bleus accompagne les habitants dans la réparation d’objets facilement transportables. Les outils et consommables sont mis à disposition, et les participants réalisent les gestes avec les conseils d’un membre de l’association.
-
-La [ville de Frontignan annonce les séances](https://www.frontignan.fr/evenement/atelier-repair-cafe-2026-semaine-50/), notamment à la Maison des projets et de la citoyenneté et au 14, rue Brossolette. Les jours, les horaires et les modalités d’inscription dépendent de la séance: vérifiez l’annonce correspondante et utilisez le contact indiqué pour vous renseigner.
-
-## Aspirateur, micro-ondes, lave-linge: trouver un réparateur
-
-Pour un appareil volumineux ou une panne qu’un atelier bénévole ne peut pas traiter, tournez-vous vers un professionnel. Si l’appareil est encore sous garantie, contactez d’abord le vendeur ou le service après-vente.
-
-Pour un appareil hors garantie, l’[annuaire des réparateurs QualiRépar d’ecosystem](https://www.ecosystem.eco/reparer/) permet de chercher un professionnel selon votre commune et le type d’équipement. Avant de prendre rendez-vous, demandez si la réparation est possible à domicile pour un gros appareil et quels frais de diagnostic ou de déplacement peuvent s’ajouter.
-
-### Bonus Réparation 2026: quels montants?
-
-Le bonus réparation est une réduction directement déduite de la facture par un réparateur labellisé QualiRépar. Selon le [barème officiel d’ecosystem en vigueur depuis le 1er janvier 2026](https://www.ecosystem.eco/comprendre/bonus-reparation), il atteint notamment **40 € pour un aspirateur**, **50 € pour un lave-linge** et **20 € pour un four micro-ondes**.
-
-Ces montants ne sont pas accordés pour n’importe quelle intervention. L’appareil doit être hors garantie, ne pas être couvert par une assurance et présenter une panne éligible. L’entretien courant, le remplacement de consommables et les dommages seulement esthétiques sont notamment exclus. Faites confirmer l’éligibilité et le montant de la réduction avant d’accepter la réparation. Le [ministère de l’Économie explique également les conditions du dispositif](https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/bonus-reparation-comment-ca-marche).
-
-## Avant l’atelier ou le rendez-vous
-
-Décrivez la panne et les circonstances dans lesquelles elle se produit. Pour un petit objet, apportez les accessoires utiles au diagnostic: cordon, chargeur, batterie amovible ou télécommande. L’objet doit être propre.
-
-N’essayez pas de démonter un appareil électrique sous tension. Si un câble est abîmé ou si l’appareil a chauffé anormalement, signalez-le avant toute intervention.
-
-## Si l’objet ne peut pas être réparé
-
-Pour un appareil dont la réparation coûterait trop cher, comparez le devis au prix d’un remplacement équivalent. Un objet encore utilisable peut être donné ou orienté vers le réemploi plutôt que jeté. [Montpellier Méditerranée Métropole présente des solutions locales de don, de réparation et de seconde main](https://www.montpellier.fr/vie-quotidienne/vivre-ici/gerer-ses-dechets/reparer-reutiliser-reduire-mes-dechets), ainsi que des points de réemploi dans certaines déchèteries. Pour un appareil électrique hors d’usage, utilisez une filière de collecte adaptée.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/ | Repair Cafés en Touraine: où faire réparer ses objets en famille ? | maison | Indre-et-Loire, Centre-Val de Loire
-- /articles/voyages/montpellier-ou-sete-sans-voiture-avec-des-enfants-ou-poser-ses-valises/ | Montpellier ou Sète sans voiture avec des enfants: où poser ses valises ? | voyages | Montpellier, Hérault, Occitanie
-- /articles/sorties/planet-ocean-montpellier-en-famille-des-requins-aux-etoiles-en-une-visite/ | Planet Ocean Montpellier en famille: des requins aux étoiles en une visite | sorties | Montpellier, Hérault, Occitanie
-- /articles/cuisine/ateliers-de-cuisine-pour-enfants-a-montpellier-ou-aller-selon-leur-age/ | Ateliers de cuisine pour enfants à Montpellier: où aller selon leur âge? | cuisine | Montpellier, Hérault, Occitanie
-- /articles/maison/donner-acheter-d-occasion-ou-reparer-dans-le-val-d-oise-cinq-adresses-utiles/ | Donner, acheter d’occasion ou réparer dans le Val-d’Oise: cinq adresses utiles | maison | Cergy, Val-d'Oise, Île-de-France
-- /articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/ | Électroménager en panne à Dijon: réparer ou acheter reconditionné | maison | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/activites/musee-parc-des-dinosaures-de-meze-en-famille-fossiles-visite-et-conseils/ | Musée-Parc des Dinosaures de Mèze en famille: fossiles, visite et conseils | activites | Mèze, Hérault, Occitanie
-- /articles/sorties/grotte-des-demoiselles-avec-des-enfants-visite-guidee-contee-ou-lanterne/ | Grotte des Demoiselles avec des enfants: visite guidée, contée ou lanterne? | sorties | Saint-Bauzille-de-Putois, Hérault, Occitanie
-- /articles/bons-plans/musees-de-sete-en-famille-gratuites-tarifs-reduits-et-pass/ | Musées de Sète en famille: gratuités, tarifs réduits et pass | bons-plans | Sète, Hérault, Occitanie
-- /articles/parentalite/accompagnement-a-la-scolarite-dans-l-herault-comment-le-clas-aide-les-familles/ | Accompagnement à la scolarité dans l'Hérault: comment le CLAS aide les familles | parentalite | Hérault, Occitanie
-- /articles/maison/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation/ | Réparer ses objets dans l’Hérault: Repair Cafés et bonus réparation | maison | Hérault, Occitanie
+- /articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/ | Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois | activites | Saint-Paul, La Réunion, La Réunion
+- /articles/activites/kayak-transparent-a-trou-d-eau-decouvrir-le-lagon-en-famille/ | Kayak transparent à Trou d’Eau: découvrir le lagon en famille | activites | Saint-Paul, La Réunion, La Réunion
+- /articles/bons-plans/musees-a-la-reunion-en-famille-quel-pass-choisir-pour-economiser/ | Musées à La Réunion en famille: quel pass choisir pour économiser ? | bons-plans | La Réunion, La Réunion
+- /articles/voyages/visiter-la-cite-du-volcan-en-famille-a-la-reunion/ | Visiter la Cité du Volcan en famille à La Réunion | voyages | Le Tampon, La Réunion, La Réunion
+- /articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/ | LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ? | parentalite | Loir-et-Cher, Centre-Val de Loire
+- /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents | parentalite | Martinique
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-cher-ou-aller-avec-son-tout-petit/ | Lieux d’accueil enfants-parents dans le Cher: où aller avec son tout-petit ? | parentalite | Cher, Centre-Val de Loire
+- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/cuisine/musee-du-chocolat-a-fecamp-decouvrir-la-fabrication-du-chocolat-en-famille/ | Musée du chocolat à Fécamp: découvrir la fabrication du chocolat en famille | cuisine | Fécamp, Seine-Maritime, Normandie
+- /articles/activites/musee-de-la-gendarmerie-nationale-a-melun-que-decouvrir-en-famille/ | Musée de la Gendarmerie nationale à Melun: que découvrir en famille? | activites | Melun, Seine-et-Marne, Île-de-France
+- /articles/maison/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin/ | Composter au Havre Seine Métropole: les solutions avec ou sans jardin | maison | Seine-Maritime, Normandie
+- /articles/parentalite/creche-ou-assistante-maternelle-en-seine-maritime-par-ou-commencer-pour-trouver-une-place/ | Crèche ou assistante maternelle en Seine-Maritime: par où commencer pour trouver une place ? | parentalite | Seine-Maritime, Normandie
+- /articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/ | Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances | vie-pratique | Vannes, Morbihan, Bretagne
+- /articles/parentalite/mode-de-garde-a-vannes-quand-contacter-le-relais-petite-enfance/ | Mode de garde à Vannes: quand contacter le Relais Petite Enfance ? | parentalite | Vannes, Morbihan, Bretagne
+- /articles/cuisine/gouter-breton-aux-halles-des-lices-a-vannes-quoi-acheter-et-quand-venir/ | Goûter breton aux Halles des Lices à Vannes: quoi acheter et quand venir? | cuisine | Vannes, Morbihan, Bretagne
+- /articles/vie-pratique/consigne-a-bagages-a-paris-en-famille-gare-ou-depot-en-ville/ | Consigne à bagages à Paris en famille: gare ou dépôt en ville? | vie-pratique | Paris, Paris, Île-de-France
+- /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
+- /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Nantes: où aller avec un enfant de moins de 6 ans ? | parentalite | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/parentalite/laep-a-grenoble-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Grenoble: où aller avec un enfant de moins de 6 ans? | parentalite | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/parentalite/laep-en-indre-et-loire-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP en Indre-et-Loire: où aller avec un enfant de moins de 6 ans | parentalite | Tours, Indre-et-Loire, Centre-Val de Loire
+- /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
+- /articles/activites/les-franciscaines-a-deauville-en-famille-musee-mediatheque-et-cloitre-a-l-abri/ | Les Franciscaines à Deauville en famille: musée, médiathèque et cloître à l'abri | activites | Deauville, Calvados, Normandie
+- /articles/evenements/equidays-2026-en-famille-dans-le-calvados-villages-gratuits-parade-et-animations/ | Équidays 2026 en famille dans le Calvados: villages gratuits, parade et animations | evenements | Caen, Calvados, Normandie
+- /articles/voyages/bayeux-en-famille-1-ou-2-jours-et-quel-budget-prevoir/ | Bayeux en famille: 1 ou 2 jours et quel budget prévoir | voyages | Bayeux, Calvados, Normandie
+- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
+- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
+- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
+- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
+- /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/parentalite/creche-a-clermont-ferrand-quand-deposer-la-pre-inscription-et-comment-la-faire/ | Crèche à Clermont-Ferrand: quand déposer la pré-inscription et comment la faire | parentalite | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/activites/l-aventure-michelin-en-famille-a-clermont-ferrand/ | L’Aventure Michelin en famille à Clermont-Ferrand | activites | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
 - /articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/ | Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges | evenements | Montpellier, Hérault, Occitanie
-- /articles/parentalite/laep-dans-l-herault-jouer-avec-son-enfant-et-rencontrer-d-autres-parents/ | LAEP dans l'Hérault: jouer avec son enfant et rencontrer d'autres parents | parentalite | Hérault, Occitanie
-- /articles/cuisine/moulin-du-mont-ramus-a-bessan-choisir-son-huile-d-olive-en-famille/ | Moulin du Mont Ramus à Bessan: choisir son huile d’olive en famille | cuisine | Bessan, Hérault, Occitanie
-- /articles/vie-pratique/cars-lio-dans-l-herault-en-famille-billets-tram-et-poussettes/ | Cars liO dans l'Hérault en famille: billets, tram et poussettes | vie-pratique | Montpellier, Hérault, Occitanie
-- /articles/evenements/grands-zyeux-p-tites-zoreilles-2026-quelles-seances-gratuites-avec-les-tout-petits/ | Grands Zyeux P'tites Zoreilles 2026: spectacles gratuits avec les tout-petits autour de Béziers | evenements | Béziers, Hérault, Occitanie
-- /articles/evenements/abracada-bouh-2026-a-montpellier-animations-et-billets-en-famille/ | Abracada BOUH 2026 à Montpellier: programme et tarifs au château de Flaugergues | evenements | Montpellier, Hérault, Occitanie
-- /articles/evenements/coeur-de-ville-en-lumieres-2026-avec-des-enfants-comment-preparer-la-soiree-sans-voiture/ | Cœur de Ville en Lumières 2026 avec des enfants: comment préparer la soirée sans voiture? | evenements | Montpellier, Hérault, Occitanie
+- /articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/ | Marché de Noël d’Orléans 2026 en famille: horaires, lieux et manèges | evenements | Orléans, Loiret, Centre-Val de Loire
+- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/voyages/montpellier-ou-sete-sans-voiture-avec-des-enfants-ou-poser-ses-valises/ | Montpellier ou Sète sans voiture avec des enfants: où poser ses valises ? | voyages | Montpellier, Hérault, Occitanie
+- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
+- /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
+- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
+- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
+- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
+- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
+- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
+- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
+- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
+- /articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/ | Quel ticket Twisto choisir à Caen avec des enfants? | vie-pratique | Caen, Calvados, Normandie
+- /articles/cuisine/ateliers-cuisine-a-caen-avec-des-enfants-quelle-formule-choisir/ | Bien Dans Son Assiette à Caen: quel atelier cuisine choisir avec un enfant ? | cuisine | Caen, Calvados, Normandie
+- /articles/cuisine/anchois-de-collioure-quelle-visite-choisir-avec-des-enfants/ | Anchois de Collioure: quelle visite choisir avec des enfants? | cuisine | Collioure, Pyrénées-Orientales, Occitanie
+- /articles/vie-pratique/bus-a-annecy-avec-des-enfants-quel-ticket-choisir-et-comment-eviter-les-galeres/ | Bus à Annecy avec des enfants: quel ticket choisir et comment éviter les galères | vie-pratique | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
+- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
+- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
+- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
+- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
+- /articles/maison/composteur-gratuit-a-metz-le-bon-modele-selon-votre-logement/ | Composteur gratuit à Metz: le bon modèle selon votre logement | maison | Metz, Moselle, Grand Est
+- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
+- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
+- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
+- /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier | evenements | Laval, Mayenne, Pays de la Loire
+- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
+- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
+- /articles/evenements/marche-de-noel-de-lille-2026-en-famille-village-grande-roue-et-infos-pratiques/ | Marché de Noël de Lille 2026 en famille: village, Grande Roue et infos pratiques | evenements | Lille, Nord, Hauts-de-France
+- /articles/voyages/week-end-a-lyon-en-famille-avec-la-lyon-city-card-le-programme-de-48-heures-et-le-vrai-budget/ | Week-end à Lyon en famille avec la Lyon City Card: le programme de 48 heures et le vrai budget | voyages | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/activites/visite-du-velodrome-en-famille-quelle-formule-choisir-avec-des-enfants/ | Visite du Vélodrome en famille: quelle formule choisir avec des enfants ? | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
+- /articles/vie-pratique/carte-avantages-jeunes-a-dijon-10-pour-des-reductions-culture-sport-et-vie-pratique-jusqu-en-aout-2027/ | Carte Avantages Jeunes à Dijon: 10 € pour des réductions culture, sport et vie pratique jusqu'en août 2027 | vie-pratique | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/evenements/chateau-des-ducs-de-bretagne-en-famille-a-nantes-remparts-gratuits-et-musee-gratuit-pour-les-enfants/ | Château des ducs de Bretagne en famille à Nantes: remparts gratuits et musée gratuit pour les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/voyages/aven-d-orgnac-en-famille-grotte-cite-de-la-prehistoire-et-les-700-marches-a-prevoir/ | Aven d'Orgnac en famille: grotte, Cité de la Préhistoire et les 700 marches à prévoir | voyages | Orgnac-l'Aven, Ardèche, Auvergne-Rhône-Alpes
+- /articles/voyages/oniria-a-canet-en-roussillon-en-famille-la-nouvelle-immersive-aventure-change-t-elle-la-visite/ | Oniria à Canet-en-Roussillon en famille: la nouvelle Immersive Aventure change-t-elle la visite ? | voyages | Canet-en-Roussillon, Pyrénées-Orientales, Occitanie
+- /articles/vie-pratique/navigo-2027-en-seine-et-marne-ticket-liberte-ou-forfait-que-choisir-en-famille/ | Navigo 2027 en Seine-et-Marne: ticket, Liberté+ ou forfait, que choisir en famille ? | vie-pratique | Seine-et-Marne, Île-de-France
+- /articles/sorties/chateau-de-beynac-en-famille-gratuit-avant-10-ans-mais-pas-sans-monter/ | Château de Beynac en famille: gratuit avant 10 ans, mais pas sans monter | sorties | Beynac-et-Cazenac, Dordogne, Nouvelle-Aquitaine
 - /articles/maison/debroussailler-sa-maison-en-corse-du-sud-les-50-metres-le-voisin-et-le-bon-moment/ | Débroussailler sa maison en Corse-du-Sud: les 50 mètres, le voisin et le bon moment | maison | Corse-du-Sud, Corse
+- /articles/activites/muma-au-havre-en-famille-monet-boudin-et-un-musee-entierement-reaccroche-face-a-la-mer/ | MuMa au Havre en famille: Monet, Boudin et un musée entièrement réaccroché face à la mer | activites | Le Havre, Seine-Maritime, Normandie
+- /articles/voyages/obernai-en-famille-vieille-ville-mont-sainte-odile-et-parc-de-la-leonardsau-le-temps-d-un-week-end/ | Obernai en famille: vieille ville, Mont Sainte-Odile et parc de la Léonardsau le temps d'un week-end | voyages | Obernai, Bas-Rhin, Grand Est
+- /articles/evenements/a-dembeni-courir-marcher-et-faire-la-fete-en-famille-a-la-plage-d-iloni/ | À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni | evenements | Dembéni, Mayotte, Mayotte
+- /articles/parentalite/relais-petite-enfance-dans-les-pyrenees-atlantiques-le-service-gratuit-a-contacter-avant-de-choisir-un-mode-d-accueil/ | Relais Petite Enfance dans les Pyrénées-Atlantiques: le service gratuit à contacter avant de choisir un mode d'accueil | parentalite | Pyrénées-Atlantiques, Nouvelle-Aquitaine
+- /articles/evenements/oceanman-martinique-2027-en-famille-la-course-enfants-de-500-m-et-les-formats-pour-les-parents/ | OCEANMAN Martinique 2027 en famille: la course enfants de 500 m et les formats pour les parents | evenements | Martinique
 - /articles/maison/renover-sa-maison-dans-l-oise-par-ou-commencer-pour-ne-pas-perdre-les-aides/ | Rénover sa maison dans l'Oise: par où commencer pour ne pas perdre les aides | maison | Oise, Hauts-de-France
+- /articles/voyages/canyoning-a-langevin-en-famille-le-petit-galet-une-premiere-descente-sans-saut-obligatoire/ | Canyoning à Langevin en famille: le Petit Galet, une première descente sans saut obligatoire | voyages | Saint-Joseph, La Réunion, La Réunion
+- /articles/vie-pratique/velo-cargo-ou-longtail-a-nantes-en-famille-louer-avec-naolib-avant-d-acheter/ | Vélo cargo ou longtail à Nantes en famille: louer avec Naolib avant d'acheter | vie-pratique | Nantes, Loire-Atlantique, Pays de la Loire
 - /articles/maison/maison-en-pise-dans-l-ain-la-renover-sans-etouffer-ses-murs-en-terre/ | Maison en pisé dans l'Ain: la rénover sans étouffer ses murs en terre | maison | Ain, Auvergne-Rhône-Alpes
+- /articles/activites/phoques-en-baie-de-somme-en-famille-les-voir-au-hourdel-sans-les-deranger/ | Phoques en baie de Somme en famille: les voir au Hourdel sans les déranger | activites | Cayeux-sur-Mer, Somme, Hauts-de-France
+- /articles/sorties/planet-ocean-montpellier-en-famille-des-requins-aux-etoiles-en-une-visite/ | Planet Ocean Montpellier en famille: des requins aux étoiles en une visite | sorties | Montpellier, Hérault, Occitanie
+- /articles/evenements/cayana-recuperata-a-remire-montjoly-raconter-aux-enfants-la-guyane-de-1676/ | Cayana Recuperata à Rémire-Montjoly: raconter aux enfants la Guyane de 1676 | evenements | Rémire-Montjoly, Guyane, Guyane
 - /articles/maison/renover-sa-maison-dans-le-territoire-de-belfort-par-ou-commencer-sans-se-tromper-d-aide/ | Rénover sa maison dans le Territoire de Belfort: par où commencer sans se tromper d'aide | maison | Territoire de Belfort, Bourgogne-Franche-Comté
+- /articles/voyages/observer-les-baleines-et-les-dauphins-au-depart-de-deshaies-en-guadeloupe/ | Observer les baleines et les dauphins au départ de Deshaies, en Guadeloupe | voyages | Deshaies, Guadeloupe, Guadeloupe
+- /articles/maison/electromenager-en-panne-a-epinal-faire-reparer-par-ami-en-atelier-ou-a-domicile/ | Électroménager en panne à Épinal: faire réparer par AMI, en atelier ou à domicile | maison | Épinal, Vosges, Grand Est
+- /articles/sorties/nancy-en-famille-aquarium-parc-animalier-gratuit-et-musees-offerts-aux-moins-de-26-ans/ | Nancy en famille: aquarium, parc animalier gratuit et musées offerts aux moins de 26 ans | sorties | Nancy, Meurthe-et-Moselle, Grand Est
+- /articles/voyages/domaine-du-rayol-en-famille-le-jardin-des-mediterranees-vaut-il-le-detour-toute-l-annee/ | Domaine du Rayol en famille: le Jardin des Méditerranées vaut-il le détour toute l'année ? | voyages | Rayol-Canadel-sur-Mer, Var, Provence-Alpes-Côte d’Azur
+- /articles/evenements/festival-momix-2027-a-kingersheim-quels-spectacles-choisir-selon-l-age-des-enfants/ | Festival Momix 2027 à Kingersheim: quels spectacles choisir selon l'âge des enfants | evenements | Kingersheim, Haut-Rhin, Grand Est
+- /articles/activites/bonifacio-par-la-mer-en-hiver-la-balade-en-bateau-de-75-minutes-en-famille/ | Bonifacio par la mer en hiver: la balade en bateau de 75 minutes en famille | activites | Bonifacio, Corse-du-Sud, Corse
+- /articles/bons-plans/grues-cendrees-a-arjuzanx-en-famille-les-voir-gratuitement-ou-reserver-la-tour/ | Grues cendrées à Arjuzanx en famille: les voir gratuitement ou réserver la tour | bons-plans | Morcenx-la-Nouvelle, Landes, Nouvelle-Aquitaine
 
 ### Historique Radar lié
 
+- refresh | /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | 2026-12-26T11:22:32.899Z
 - refresh | /articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/ | 2026-12-26T05:22:51.950Z
-- refresh | /articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/ | 2026-12-17T13:28:34.491Z
-- refresh | /articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/ | 2026-12-08T22:28:20.074Z
-- refresh | /articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/ | 2026-11-22T15:52:27.624Z
-- refresh | /articles/cuisine/moulin-du-mont-ramus-a-bessan-choisir-son-huile-d-olive-en-famille/ | 2026-11-09T23:32:58.789Z
-- opportunity | /articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/ | 2026-10-29T08:29:37.767Z
-- opportunity | /articles/evenements/grands-zyeux-p-tites-zoreilles-2026-quelles-seances-gratuites-avec-les-tout-petits/ | 2026-10-14T07:31:28.976Z
-- opportunity | /articles/evenements/abracada-bouh-2026-a-montpellier-animations-et-billets-en-famille/ | 2026-10-13T20:41:25.500Z
+- refresh | /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | 2026-12-25T13:22:03.443Z
+- refresh | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-12-24T08:23:34.448Z
+- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-12-24T05:26:27.791Z
+- opportunity | /articles/evenements/festival-momix-2027-a-kingersheim-quels-spectacles-choisir-selon-l-age-des-enfants/ | 2026-12-23T19:24:17.724Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-12-23T04:22:31.360Z
+- refresh | /articles/maison/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin/ | 2026-12-19T17:34:43.041Z
+- refresh | /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | 2026-12-19T08:56:06.257Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-12-17T19:54:31.454Z
+- refresh | /articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/ | 2026-12-09T17:32:05.922Z
+- refresh | /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | 2026-12-04T06:31:35.038Z
+- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
+- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
+- refresh | /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | 2026-12-01T12:33:11.563Z
+- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
+- refresh | /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | 2026-11-28T20:12:14.746Z
+- refresh | /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | 2026-11-27T12:46:19.830Z
+- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-27T11:45:03.664Z
+- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
+- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
+- refresh | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-11-17T22:37:09.520Z
+- refresh | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-11-17T19:34:24.194Z
+- refresh | /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | 2026-11-17T16:35:11.281Z
+- refresh | /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | 2026-11-16T22:34:32.585Z
+- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
+- refresh | /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | 2026-11-16T00:35:10.814Z
+- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-11-14T01:32:47.055Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
 
-### Phases 2 et 3
+## Travaux éditoriaux en cours
 
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
+### Publication en cours
 
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
+- Branche: automation/publication-20261226-1819-titre-de-travail-huitres-du-morbihan-en-famille-les-decouvrir-a-ostrea
+- HEAD: publication: phase 1 titre-de-travail-huitres-du-morbihan-en-famille-les-decouvrir-a-ostrea
 
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
+## Sujet retenu
+Titre de travail : « Huîtres du Morbihan en famille : les découvrir à Ostréapolis, les goûter chez l'ostréiculteur et les cuisiner chaudes à la maison ».
+
+Angle principal : aider les familles qui hésitent devant une huître crue à faire une première découverte progressive et concrète dans le Morbihan. Ostréapolis, au Tour-du-Parc, est le centre d'interprétation dédié à l'ostréiculture et aux produits de la mer : parcours interactif sur le cycle de l'huître, manipulation des poches, conduite d'une barge et apprentissage de l'ouverture. Le centre propose aussi des ateliers cuisine animés par un chef, mais leur programmation, leurs dates, leurs âges et leurs prix varient : les vérifier avant de les présenter, et ne pas en faire le coeur familial de l'article sans confirmation. L'article enchaîne ensuite sur une dégustation ou un achat chez un ostréiculteur proche, puis sur une préparation chaude simple à la maison, par exemple des huîtres gratinées au beurre demi-sel, à l'échalote et à la chapelure, pour les enfants et les adultes qui ne veulent pas les manger crues.
+
+Faits de départ vérifiés le 26 décembre 2026 : de mi-novembre à fin mars, Ostréapolis ouvre du mercredi au dimanche de 14 h à 18 h, avec fermeture les 25 décembre, 1er janvier et 1er mai ; le parking gratuit est à environ 150 m ; la visite complète est accessible en fauteuil roulant. La fiche de Golfe du Morbihan Vannes Tourisme indique 7 € adulte et 5 € enfant de 10 à 17 ans pour l'exposition permanente, 10 € et 8 € pour le billet couplé, et la gratuité pour les moins de 10 ans : tarifs à revérifier en phase 2 avant publication. Les Viviers de Banastère, au Tour-du-Parc, sont à 1,3 km selon Ostréapolis ; l'office de tourisme indique une vente directe et une dégustation ouvertes toute l'année, six jours sur sept d'octobre à mars, et des visites de chantier suivies d'une dégustation sur réservation auprès de l'office.
+
+## Besoin du lecteur
+Le lecteur doit pouvoir organiser une demi-journée gourmande d'hiver ou de mi-saison sans improviser : savoir ce que les enfants vont réellement faire à Ostréapolis, quels jours venir, combien prévoir, où goûter ou acheter des huîtres ensuite, et comment choisir un calibre selon l'usage, petit calibre pour une première dégustation crue et calibre plus gros pour une recette chaude. Il doit aussi comprendre les gestes qui comptent à la maison : conserver les huîtres au frais en respectant l'étiquette et la chaîne du froid, écarter une huître qui ne réagit pas, réserver l'ouverture au couteau à un adulte, et proposer une version chaude simple sans forcer les enfants à manger cru. L'article doit donner une alternative claire pour les enfants qui ne goûteront pas : observer, toucher, apprendre, puis participer à la garniture du gratin ou choisir un autre produit de la mer chez l'ostréiculteur.
+
+## Valeur éditoriale
+Fam Space peut relier trois moments que les sources traitent séparément : comprendre le métier et le produit, goûter au plus près des parcs, puis cuisiner simplement à la maison. C'est un sujet local du Morbihan, utile en hiver quand les huîtres sont au centre des tables, et différent du goûter breton aux Halles des Lices à Vannes déjà publié. La valeur tient aux distinctions pratiques : cru ou chaud, calibre selon l'usage, visite libre ou atelier, dégustation sur place ou bourriche à emporter, et ce que les enfants peuvent faire à chaque étape. Ne pas transformer l'article en simple fiche Ostréapolis ni en recette isolée : garder le fil famille, du chantier ostréicole à l'assiette.
+
+## Affiliation
+Aucune offre de billet partenaire vérifiée pour Ostréapolis : la billetterie reste celle du centre et de l'office de tourisme. Ne pas inventer de billet partenaire.
+
+Hébergement secondaire, pour transformer la sortie en week-end sur la presqu'île de Rhuys et cuisiner les huîtres achetées sur place :
+- Trip.com (secours hébergement) : Logis Hôtel la Croix du Sud, 6 rue de Pencadenic, 56370 Le Tour-du-Parc, dans la même commune qu'Ostréapolis. La fiche consultée mentionne notamment une suite familiale de 2 chambres. URL exacte : https://fr.trip.com/hotels/le-tour-du-parc-hotel-detail-23016802/la-croix-du-sud/ . Prix, disponibilités et conditions d'annulation à revérifier à la réservation, sans les affirmer dans l'article.
+- Abritel : locations de vacances à Sarzeau, à environ 15 minutes du Tour-du-Parc selon Ostréapolis, pour les familles qui veulent une cuisine équipée. URL exacte : https://www.abritel.fr/d/22755/sarzeau . Choisir en phase suivante une annonce précise adaptée aux familles si le lien est retenu, avec capacité, couchages et cuisine vérifiés sur la fiche.
+
+Ne pas ajouter de croisière ni d'activité sans rapport direct avec la découverte des huîtres.
+
+## Sources de départ
+- Ostréapolis, page d'accueil officielle : parcours, ouverture d'une huître et ateliers cuisine animés par un chef. https://www.ostreapolis.bzh/
+- Ostréapolis, informations pratiques officielles : horaires par saison, accès, parking, accessibilité et dégustations proches. https://ostreapolis.bzh/informations-pratiques/
+- Golfe du Morbihan Vannes Tourisme, fiche Ostréapolis : contenu du parcours, horaires et tarifs, dont gratuité des moins de 10 ans, à revérifier. https://www.golfedumorbihan.co.uk/fiche/ostreapolis-centre-d-interpretation-de-l-huitre-en/
+- Golfe du Morbihan Vannes Tourisme, Les Viviers de Banastère : vente directe, dégustation et visites de chantier sur réservation. https://www.golfedumorbihan.bzh/fiche/les-viviers-de-banastere-degustation-huitres/
+- DGCCRF, dépliant sur la chaîne du froid : conservation des poissons, crustacés et mollusques. https://www.economie.gouv.fr/files/files/directions_services/dgccrf/documentation/publications/depliants/depliant-chaine-du-froid-07-2018.pdf
+
+
+### Destination en cours
+
+- Branche: automation/destination-20261010-0720-vincennes
+- HEAD: content: destination candidate Vincennes
+
+---
+result: enriched
+kind: city
+name: "Vincennes"
+url: "/destinations/ile-de-france/val-de-marne/vincennes/"
+intro:
+  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
+sections:
+  - title: "Une journée sur place : associer le château au Parc floral"
+    paragraphs:
+      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
+      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
+  - title: "Sur deux jours, garder le zoo pour une autre sortie"
+    paragraphs:
+      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
+      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
+  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
+    paragraphs:
+      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
+accommodation:
+  title: "Où dormir selon les sorties prévues ?"
+  paragraphs:
+    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
+sources:
+  - title: "Fam Space - Destination Vincennes et ses deux articles"
+    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Château de Vincennes en famille"
+    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
+    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
+    accessedAt: "2026-10-10"
+  - title: "Ville de Paris - Parc floral de Paris"
+    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Informations pratiques"
+    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
+    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
+    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Services et conseils de visite"
+    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
+    accessedAt: "2026-10-10"
+---
+
+### Destination en cours
+
+- Branche: automation/destination-20261013-0112-haut-rhin
+- HEAD: content: destination Haut-Rhin enrichment candidate
+
+---
+result: enriched
+kind: department
+name: "Haut-Rhin"
+url: "/destinations/grand-est/haut-rhin/"
+intro:
+  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
+sections:
+  - title: "Colmar pour les villages, Mulhouse pour les musées"
+    paragraphs:
+      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
+      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
+  - title: "Deux parcs à Ungersheim : prévoir deux journées"
+    paragraphs:
+      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
+      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
+  - title: "Ne pas confondre train et bus touristique"
+    paragraphs:
+      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
+accommodation:
+  title: "Où se baser dans le Haut-Rhin ?"
+  paragraphs:
+    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
+sources:
+  - title: "Fam Space - Haut-Rhin"
+    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
+    accessedAt: "2026-10-13"
+  - title: "Mulhouse Tourisme - Transports en commun"
+    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
+    accessedAt: "2026-10-13"
+  - title: "Parc du Petit Prince - Informations pratiques"
+    url: "https://parcdupetitprince.com/infos-pratiques"
+    accessedAt: "2026-10-13"
+  - title: "Écomusée d'Alsace - Accès"
+    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
+    accessedAt: "2026-10-13"
+  - title: "Ville de Turckheim - Accès"
+    url: "https://www.turckheim.fr/acces-et-plan/"
+    accessedAt: "2026-10-13"
+  - title: "Office de tourisme de Colmar - Kut'zig"
+    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
+    accessedAt: "2026-10-13"
+---
+
+### Phase 1 - refresh
+
+Écris `radar-request.md` avec seulement la décision éditoriale:
+
+```yaml
+---
+action: start
+mode: refresh
+targetUrl: "/articles/categorie/slug/"
+decision: "Décision précise du lecteur à mieux servir"
+affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
+
+### Phase 1 - opportunity
+
+Écris le minimum éditorial nécessaire au futur article:
+
+```yaml
+---
+action: start
+mode: opportunity
+title: "Titre de travail"
+subtitle: "Sous-titre utile"
+summary: "Résumé"
+category: sorties
+location:
+  city: "Ville"
+  department: "Département"
+  region: "Région"
+keywords:
+  - "mot-clé utile"
+sources:
+  - title: "Source officielle"
+    url: "https://..."
+gscSignal: strong_page
+gscSourceUrl: "/articles/categorie/page-forte/"
+decision: "Décision précise du lecteur"
+affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
 
 ## Écriture autorisée
 
