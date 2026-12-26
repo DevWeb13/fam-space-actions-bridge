@@ -1,71 +1,70 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T01:23:21.435Z",
-  "dataThrough": "2026-12-23",
-  "from": "2026-11-26",
+  "generatedAt": "2026-12-26T02:22:54.388Z",
+  "dataThrough": "2026-12-24",
+  "from": "2026-11-27",
   "refresh": [
     {
-      "url": "/articles/voyages/samoens-en-famille-cet-hiver-un-premier-sejour-a-la-neige-avec-ou-sans-ski/",
-      "title": "Samoëns en famille cet hiver: un premier séjour à la neige avec ou sans ski",
-      "category": "voyages",
-      "publishedAt": "2026-11-26T14:00:03+01:00",
+      "url": "/articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/",
+      "title": "Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois",
+      "category": "activites",
+      "publishedAt": "2026-11-26T00:52:26+01:00",
       "location": {
-        "city": "Samoëns",
-        "department": "Haute-Savoie",
-        "region": "Auvergne-Rhône-Alpes"
+        "city": "Saint-Paul",
+        "department": "La Réunion",
+        "region": "La Réunion"
       },
-      "ageDays": 29,
+      "ageDays": 30,
       "rapidDrop": true,
-      "peakStart": "2026-11-30",
-      "peakEnd": "2026-12-02",
-      "recentStart": "2026-12-21",
-      "recentEnd": "2026-12-23",
-      "peakImpressions": 23,
-      "recentImpressions": 8,
-      "score": 150,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 47,
+      "recentImpressions": 16,
+      "score": 93,
       "signal": "uncertain",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "basis": "Visibilité récente : 47 impressions sur trois jours, puis 16 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": 0.667,
+      "impressionRatio": 0.063,
       "focusQueries": [
-        "dates d'ouverture hivernale",
-        "samoens hiver",
-        "samoëns hiver",
-        "bon plan voyage samoens",
-        "premiere minute samoens"
+        "accrobranche saint paul",
+        "accrobranche maido",
+        "accrobranche maido 974",
+        "acrobranche maido",
+        "maido accrobranche"
       ]
     },
     {
-      "url": "/articles/sorties/a-moriani-preparer-une-sortie-accrobranche-avec-des-enfants-d-ages-differents/",
-      "title": "À Moriani, préparer une sortie accrobranche avec des enfants d’âges différents",
-      "category": "sorties",
-      "publishedAt": "2026-12-10T11:09:00+01:00",
+      "url": "/articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/",
+      "title": "LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ?",
+      "category": "parentalite",
+      "publishedAt": "2026-11-05T22:04:17+01:00",
       "location": {
-        "city": "San-Nicolao",
-        "department": "Haute-Corse",
-        "region": "Corse"
+        "city": "",
+        "department": "Loir-et-Cher",
+        "region": "Centre-Val de Loire"
       },
-      "ageDays": 15,
+      "ageDays": 51,
       "rapidDrop": true,
       "peakStart": "2026-12-15",
       "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-21",
-      "recentEnd": "2026-12-23",
-      "peakImpressions": 32,
-      "recentImpressions": 6,
-      "score": 78,
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 27,
+      "recentImpressions": 3,
+      "score": 72,
       "signal": "uncertain",
-      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "basis": "Visibilité récente : 27 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": 0.154,
+      "impressionRatio": 0,
       "focusQueries": [
-        "accrobranche moriani",
-        "accrobranche haute-corse",
-        "parc aventure moriani",
-        "accrobranche haute corse",
-        "parcours filets suspendus en corse"
+        "lieu d'accueil enfants-parents",
+        "laep",
+        "laep autour de moi",
+        "mer 41500"
       ]
     },
     {
@@ -78,12 +77,12 @@
         "department": "Seine-Maritime",
         "region": "Normandie"
       },
-      "ageDays": 18,
+      "ageDays": 19,
       "rapidDrop": true,
       "peakStart": "2026-12-11",
       "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-21",
-      "recentEnd": "2026-12-23",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
       "peakImpressions": 32,
       "recentImpressions": 10,
       "score": 66,
@@ -91,11 +90,44 @@
       "basis": "Visibilité récente : 32 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": 0.222,
+      "impressionRatio": 0.556,
       "focusQueries": [
         "musée du chocolat fécamp",
         "l'extraordinaire voyage du chocolat",
-        "musee chocolat fecamp"
+        "chocolat fecamp",
+        "chocolaterie fecamp"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/",
+      "title": "Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-30T11:01:44+01:00",
+      "location": {
+        "city": "Vannes",
+        "department": "Morbihan",
+        "region": "Bretagne"
+      },
+      "ageDays": 26,
+      "rapidDrop": true,
+      "peakStart": "2026-12-02",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 32,
+      "recentImpressions": 10,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.111,
+      "focusQueries": [
+        "gare vannes",
+        "avenue favrel et lincy vannes",
+        "gare de vannes",
+        "gare sncf sud vannes",
+        "horaires ouverture guichet gare de vannes"
       ]
     },
     {
@@ -108,17 +140,17 @@
         "department": "Yonne",
         "region": "Bourgogne-Franche-Comté"
       },
-      "ageDays": 11,
+      "ageDays": 12,
       "rapidDrop": true,
       "peakStart": "2026-12-15",
       "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-21",
-      "recentEnd": "2026-12-23",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
       "peakImpressions": 23,
-      "recentImpressions": 6,
-      "score": 51,
+      "recentImpressions": 2,
+      "score": 63,
       "signal": "uncertain",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
       "impressionRatio": 0,
@@ -127,33 +159,65 @@
       ]
     },
     {
-      "url": "/articles/bons-plans/trois-musees-gratuits-a-avignon-en-famille-lequel-choisir-avec-les-enfants/",
-      "title": "Trois musées gratuits à Avignon en famille: lequel choisir avec les enfants?",
-      "category": "bons-plans",
-      "publishedAt": "2026-12-14T08:02:38+01:00",
+      "url": "/articles/maison/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation/",
+      "title": "Réparer ses objets dans l’Hérault: Repair Cafés et bonus réparation",
+      "category": "maison",
+      "publishedAt": "2026-11-02T21:01:53+01:00",
       "location": {
-        "city": "Avignon",
-        "department": "Vaucluse",
-        "region": "Provence-Alpes-Côte d’Azur"
+        "city": "",
+        "department": "Hérault",
+        "region": "Occitanie"
       },
-      "ageDays": 11,
+      "ageDays": 54,
       "rapidDrop": true,
-      "peakStart": "2026-12-16",
-      "peakEnd": "2026-12-18",
-      "recentStart": "2026-12-21",
-      "recentEnd": "2026-12-23",
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
       "peakImpressions": 21,
       "recentImpressions": 6,
       "score": 45,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
       "positionDelta": null,
-      "impressionRatio": 0,
+      "impressionRatio": null,
       "focusQueries": [
-        "et s'il pleut ?",
-        "muse gratuit",
-        "musee avignon centre"
+        "réparer objets Hérault",
+        "Repair Café Montpellier",
+        "Repair Café Frontignan",
+        "bonus réparation 2026",
+        "réparateur QualiRépar"
+      ]
+    },
+    {
+      "url": "/articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/",
+      "title": "À pas contés 2027 à Dijon: quels spectacles choisir en famille?",
+      "category": "evenements",
+      "publishedAt": "2026-11-29T07:04:07+01:00",
+      "location": {
+        "city": "Dijon",
+        "department": "Côte-d'Or",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 27,
+      "rapidDrop": true,
+      "peakStart": "2026-12-01",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 80,
+      "recentImpressions": 20,
+      "score": 180,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 80 impressions sur trois jours, puis 20 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival À pas contés 2027",
+        "spectacles enfants Dijon",
+        "sortie famille Côte-d'Or février"
       ]
     },
     {
@@ -166,17 +230,17 @@
         "department": "Calvados",
         "region": "Normandie"
       },
-      "ageDays": 23,
+      "ageDays": 24,
       "rapidDrop": true,
       "peakStart": "2026-12-05",
       "peakEnd": "2026-12-07",
-      "recentStart": "2026-12-21",
-      "recentEnd": "2026-12-23",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
       "peakImpressions": 23,
-      "recentImpressions": 5,
-      "score": 54,
+      "recentImpressions": 0,
+      "score": 69,
       "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie.",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
       "commonQueries": null,
       "positionDelta": null,
       "impressionRatio": null,
@@ -184,36 +248,6 @@
         "festival international de l'illusion Deauville 2027",
         "Mandrake Tour",
         "spectacle magie famille Calvados"
-      ]
-    },
-    {
-      "url": "/articles/evenements/nevers-en-fete-2026-quand-voir-les-illuminations-et-le-marche-de-noel-en-famille/",
-      "title": "Nevers en fête 2026: illuminations, marché de Noël et animations en famille",
-      "category": "evenements",
-      "publishedAt": "2026-10-20T08:47:24+02:00",
-      "location": {
-        "city": "Nevers",
-        "department": "Nièvre",
-        "region": "Bourgogne-Franche-Comté"
-      },
-      "ageDays": 66,
-      "rapidDrop": false,
-      "peakStart": "2026-11-27",
-      "peakEnd": "2026-12-03",
-      "recentStart": "2026-12-17",
-      "recentEnd": "2026-12-23",
-      "peakImpressions": 1688,
-      "recentImpressions": 169,
-      "score": 1519,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Nevers en fête 2026",
-        "marché de Noël Nevers 2026",
-        "illuminations Nevers"
       ]
     },
     {
@@ -226,15 +260,15 @@
         "department": "Dordogne",
         "region": "Nouvelle-Aquitaine"
       },
-      "ageDays": 46,
+      "ageDays": 47,
       "rapidDrop": false,
       "peakStart": "2026-12-09",
       "peakEnd": "2026-12-15",
-      "recentStart": "2026-12-17",
-      "recentEnd": "2026-12-23",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
       "peakImpressions": 335,
-      "recentImpressions": 68,
-      "score": 267,
+      "recentImpressions": 62,
+      "score": 273,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
@@ -247,63 +281,33 @@
       ]
     },
     {
-      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
-      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
-      "category": "maison",
-      "publishedAt": "2026-10-15T19:13:56+02:00",
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "publishedAt": "2026-12-02T18:01:03+01:00",
       "location": {
-        "city": "Toulouse",
-        "department": "Haute-Garonne",
-        "region": "Occitanie"
+        "city": "Dunkerque",
+        "department": "Nord",
+        "region": "Hauts-de-France"
       },
-      "ageDays": 71,
+      "ageDays": 24,
       "rapidDrop": false,
-      "peakStart": "2026-12-10",
-      "peakEnd": "2026-12-16",
-      "recentStart": "2026-12-17",
-      "recentEnd": "2026-12-23",
-      "peakImpressions": 768,
-      "recentImpressions": 582,
-      "score": 186,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 950,
+      "recentImpressions": 755,
+      "score": 195,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
       "positionDelta": null,
       "impressionRatio": null,
       "focusQueries": [
-        "déchets verts Toulouse Métropole 2027",
-        "collecte déchets végétaux Toulouse",
-        "broyage gratuit Toulouse Métropole"
-      ]
-    },
-    {
-      "url": "/articles/evenements/medievales-de-provins-2027-en-famille-dates-billets-et-conseils/",
-      "title": "Médiévales de Provins 2027 en famille: dates, billets et conseils",
-      "category": "evenements",
-      "publishedAt": "2026-11-28T22:58:03+01:00",
-      "location": {
-        "city": "Provins",
-        "department": "Seine-et-Marne",
-        "region": "Île-de-France"
-      },
-      "ageDays": 27,
-      "rapidDrop": false,
-      "peakStart": "2026-12-10",
-      "peakEnd": "2026-12-16",
-      "recentStart": "2026-12-17",
-      "recentEnd": "2026-12-23",
-      "peakImpressions": 652,
-      "recentImpressions": 467,
-      "score": 185,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Médiévales de Provins 2027 en famille",
-        "fête médiévale Provins 2027",
-        "sortie enfants Seine-et-Marne mai 2027"
+        "gaufres sèches de Dunkerque",
+        "recette gaufres dunkerquoises sans alcool",
+        "gaufres d'étrennes du Nord"
       ]
     },
     {
@@ -316,15 +320,15 @@
         "department": "La Réunion",
         "region": "La Réunion"
       },
-      "ageDays": 105,
+      "ageDays": 106,
       "rapidDrop": false,
-      "peakStart": "2026-11-26",
-      "peakEnd": "2026-12-02",
-      "recentStart": "2026-12-17",
-      "recentEnd": "2026-12-23",
-      "peakImpressions": 257,
-      "recentImpressions": 95,
-      "score": 162,
+      "peakStart": "2026-11-27",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 255,
+      "recentImpressions": 79,
+      "score": 176,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
@@ -333,95 +337,6 @@
       "focusQueries": [
         "Maison du Coco Saint-Leu",
         "atelier coco La Réunion"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/garbure-landaise-la-recette-familiale-traditionnelle/",
-      "title": "Garbure landaise: la recette familiale traditionnelle",
-      "category": "cuisine",
-      "publishedAt": "2026-08-14T06:00:52+02:00",
-      "location": {
-        "city": "Mont-de-Marsan",
-        "department": "Landes",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 133,
-      "rapidDrop": false,
-      "peakStart": "2026-12-09",
-      "peakEnd": "2026-12-15",
-      "recentStart": "2026-12-17",
-      "recentEnd": "2026-12-23",
-      "peakImpressions": 221,
-      "recentImpressions": 63,
-      "score": 158,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "garbure landaise recette",
-        "cuisine traditionnelle Landes"
-      ]
-    },
-    {
-      "url": "/articles/activites/aquarium-de-touraine-en-famille-que-voir-avec-les-enfants/",
-      "title": "Aquarium de Touraine en famille: que voir avec les enfants ?",
-      "category": "activites",
-      "publishedAt": "2026-11-04T17:00:39+01:00",
-      "location": {
-        "city": "Lussault-sur-Loire",
-        "department": "Indre-et-Loire",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 51,
-      "rapidDrop": false,
-      "peakStart": "2026-11-27",
-      "peakEnd": "2026-12-03",
-      "recentStart": "2026-12-17",
-      "recentEnd": "2026-12-23",
-      "peakImpressions": 33,
-      "recentImpressions": 9,
-      "score": 150,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Aquarium de Touraine en famille",
-        "aquarium Lussault-sur-Loire enfants",
-        "sortie famille Amboise"
-      ]
-    },
-    {
-      "url": "/articles/activites/forum-des-sciences-a-villeneuve-d-ascq-en-famille-que-choisir-selon-l-age/",
-      "title": "Forum des Sciences à Villeneuve-d'Ascq en famille: que choisir selon l'âge ?",
-      "category": "activites",
-      "publishedAt": "2026-11-02T00:03:12+01:00",
-      "location": {
-        "city": "Villeneuve-d'Ascq",
-        "department": "Nord",
-        "region": "Hauts-de-France"
-      },
-      "ageDays": 53,
-      "rapidDrop": false,
-      "peakStart": "2026-12-01",
-      "peakEnd": "2026-12-07",
-      "recentStart": "2026-12-17",
-      "recentEnd": "2026-12-23",
-      "peakImpressions": 15,
-      "recentImpressions": 13,
-      "score": 150,
-      "signal": "search_potential",
-      "basis": "Page visible avec 13 impressions, 0 clics et une position moyenne de 6.923 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Forum des Sciences Villeneuve-d'Ascq en famille",
-        "planétarium Villeneuve-d'Ascq enfants",
-        "activités scientifiques enfants Nord"
       ]
     },
     {
@@ -434,15 +349,15 @@
         "department": "Isère",
         "region": "Auvergne-Rhône-Alpes"
       },
-      "ageDays": 104,
+      "ageDays": 105,
       "rapidDrop": false,
       "peakStart": "2026-12-07",
       "peakEnd": "2026-12-13",
-      "recentStart": "2026-12-17",
-      "recentEnd": "2026-12-23",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
       "peakImpressions": 236,
-      "recentImpressions": 86,
-      "score": 150,
+      "recentImpressions": 71,
+      "score": 165,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
@@ -452,6 +367,97 @@
         "carte Tattoo Isère 2026 2027",
         "aide activités collégien Isère"
       ]
+    },
+    {
+      "url": "/articles/cuisine/garbure-landaise-la-recette-familiale-traditionnelle/",
+      "title": "Garbure landaise: la recette familiale traditionnelle",
+      "category": "cuisine",
+      "publishedAt": "2026-08-14T06:00:52+02:00",
+      "location": {
+        "city": "Mont-de-Marsan",
+        "department": "Landes",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 134,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 221,
+      "recentImpressions": 60,
+      "score": 161,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "garbure landaise recette",
+        "cuisine traditionnelle Landes"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T11:32:05.183Z",
+      "location": {
+        "city": "Clermont-Ferrand",
+        "department": "Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 58,
+      "rapidDrop": false,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 97,
+      "recentImpressions": 244,
+      "score": 150,
+      "signal": "search_potential",
+      "basis": "Page visible avec 244 impressions, 2 clics et une position moyenne de 8.459 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Clermont-Ferrand 2026",
+        "marché de Noël place de Jaude horaires",
+        "Noël Clermont-Ferrand enfants",
+        "animations marché de Noël Clermont-Ferrand 2026"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/",
+      "title": "Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T08:29:37.657Z",
+      "location": {
+        "city": "Montpellier",
+        "department": "Hérault",
+        "region": "Occitanie"
+      },
+      "ageDays": 58,
+      "rapidDrop": false,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 93,
+      "recentImpressions": 75,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Montpellier 2026",
+        "marché de Noël Peyrou enfants",
+        "horaires marché Noël Montpellier",
+        "marché Noël Montpellier jours fermés"
+      ]
     }
   ],
   "strongPages": [
@@ -459,64 +465,82 @@
       "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
       "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
       "category": "maison",
-      "recentImpressions": 582,
-      "recentClicks": 39,
-      "recentPosition": 5.323,
-      "retention": 0.758
+      "recentImpressions": 512,
+      "recentClicks": 28,
+      "recentPosition": 5.646,
+      "retention": 0.613
     },
     {
       "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
       "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
       "category": "evenements",
-      "recentImpressions": 335,
-      "recentClicks": 21,
-      "recentPosition": 2.797,
-      "retention": 0.901
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "recentImpressions": 804,
-      "recentClicks": 14,
-      "recentPosition": 8.285,
-      "retention": 0.864
+      "recentImpressions": 326,
+      "recentClicks": 23,
+      "recentPosition": 2.693,
+      "retention": 0.876
     },
     {
       "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
       "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
       "category": "evenements",
-      "recentImpressions": 137,
-      "recentClicks": 13,
-      "recentPosition": 5.255,
-      "retention": 1.096
+      "recentImpressions": 125,
+      "recentClicks": 14,
+      "recentPosition": 5.16,
+      "retention": 0.899
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 755,
+      "recentClicks": 11,
+      "recentPosition": 8.404,
+      "retention": 0.795
+    },
+    {
+      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
+      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
+      "category": "vie-pratique",
+      "recentImpressions": 362,
+      "recentClicks": 8,
+      "recentPosition": 5.76,
+      "retention": 9.526
     },
     {
       "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
       "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
       "category": "evenements",
-      "recentImpressions": 1197,
-      "recentClicks": 9,
-      "recentPosition": 7.002,
-      "retention": 7.389
+      "recentImpressions": 1184,
+      "recentClicks": 7,
+      "recentPosition": 7.062,
+      "retention": 6.265
+    },
+    {
+      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
+      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
+      "category": "evenements",
+      "recentImpressions": 626,
+      "recentClicks": 7,
+      "recentPosition": 8.858,
+      "retention": 1.14
     },
     {
       "url": "/articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/",
       "title": "Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement",
       "category": "evenements",
-      "recentImpressions": 591,
+      "recentImpressions": 566,
       "recentClicks": 6,
-      "recentPosition": 7.293,
-      "retention": 2.911
+      "recentPosition": 7.327,
+      "retention": 2.31
     },
     {
       "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
       "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
       "category": "evenements",
-      "recentImpressions": 556,
+      "recentImpressions": 530,
       "recentClicks": 6,
-      "recentPosition": 7.516,
-      "retention": 1.128
+      "recentPosition": 7.536,
+      "retention": 1.075
     },
     {
       "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
@@ -524,31 +548,13 @@
       "category": "evenements",
       "recentImpressions": 323,
       "recentClicks": 6,
-      "recentPosition": 6.901,
-      "retention": 3.629
-    },
-    {
-      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
-      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
-      "category": "vie-pratique",
-      "recentImpressions": 304,
-      "recentClicks": 6,
-      "recentPosition": 5.576,
-      "retention": 8
-    },
-    {
-      "url": "/articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/",
-      "title": "Luminéales du Thabor 2026 à Rennes: tarifs, horaires et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 271,
-      "recentClicks": 6,
-      "recentPosition": 7.299,
-      "retention": 1.26
+      "recentPosition": 6.755,
+      "retention": 2.669
     }
   ],
   "excluded": {
     "expired": 249,
-    "cooling": 78
+    "cooling": 79
   },
   "warnings": [
     "Diagnostics par requêtes : 5/5.",
