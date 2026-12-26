@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261226-1053-chateau-de-langeais-en-famille-indre-et-loire-centre-val-de-loire-cate",
+  "lastProcessedCommit": "e5e3190bcd56ab6e60c6b70553aad44796dcc8b8"
 }
