@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - Phase 1/3
 
 ## Mission
 
@@ -8,34 +8,25 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
+# Radar - Phase 1/3
 
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
+Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
 
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
+Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
 
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
+Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
 
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
+Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
+- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
+- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
+- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
+- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
 
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
+**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
 
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
 
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
+Applique directement les règles partenaires ci-dessous.
 
 ### Partenaires disponibles
 
@@ -71,254 +62,891 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-## Candidat validé de la phase précédente
 
----
-title: "À pas contés 2027 à Dijon: quels spectacles choisir en famille?"
-subtitle: Du 5 au 19 février 2027, des spectacles dès le plus jeune âge, à choisir selon chaque enfant
-summary: Le festival À pas contés revient à Dijon du 5 au 19 février 2027. Programme dévoilé, spectacles par âge, dates, durées et réservation pour préparer votre sortie en famille.
-slug: a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille
-status: published
-publishedAt: 2026-11-29T07:04:07+01:00
-updatedAt: null
-eventEndsAt: 2027-02-19
-category: evenements
-readingTime: 4
-location:
-  city: Dijon
-  department: Côte-d'Or
-  region: Bourgogne-Franche-Comté
-topic:
-  key: evenements|dijon|a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille|2026
-  keywords:
-    - festival À pas contés 2027
-    - spectacles enfants Dijon
-    - sortie famille Côte-d'Or février
-image:
-  src: /images/articles/2026/11/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille.webp
-  alt: Porte Guillaume et place Darcy à Dijon en février 2021
-sources:
-  - title: "Ville de Dijon: festival À pas contés"
-    url: https://www.dijon.fr/agenda/festival-a-pas-contes/
-  - title: "Association Bourguignonne Culturelle: festival À pas contés"
-    url: https://abcdijon.org/a-pas-contes/
-  - title: "ABC: informations et tarifs du festival"
-    url: https://abcdijon.org/a-pas-contes/tarifs-a-pas-contes/
-  - title: "ABC: À quoi rêvent les méduses"
-    url: https://abcdijon.org/events/event/a-quoi-revent-les-meduses/
-  - title: "ABC: Keur Mame Boye"
-    url: https://abcdijon.org/events/event/keur-mame-boye/
-  - title: "ABC: L'ours"
-    url: https://abcdijon.org/events/event/lours-2/
-  - title: "ABC: Mon ami·e"
-    url: https://abcdijon.org/events/event/mon-ami%c2%b7e/
-  - title: "La Minoterie: programme de saison 2026-2027"
-    url: https://www.laminoterie-jeunepublic.fr/sites/product/files/2026-09/Programme%20de%20saison%2026-27%20VD%C3%A9f-avec%20compression.pdf
-  - title: "La Minoterie: informations pratiques"
-    url: https://www.laminoterie-jeunepublic.fr/infos-pratiques
-affiliate:
-  enabled: true
-  type: travel
-  destination: Dijon
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/evenements/(2026)/(11)/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/index.md
-  targetSha: db7866ec8d0d53e42912a79abc41c1ef1f8277f6
-  targetUrl: /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/
-  decision: Choisir un spectacle du festival À pas contés 2027 adapté à l'âge de chaque enfant, parmi le programme désormais dévoilé, et réserver les bonnes séances en famille
-  affiliationPotential: Conserver la carte hébergement Booking existante via Stay22 pour l'ibis Styles Dijon Central, 3 place Grangier, dont la suite famille communicante et la suite avec lits superposés accueillent jusqu'à 4 personnes selon Accor ; vérifier capacité, âge du couchage supérieur, tarifs et disponibilités à la réservation, sans affirmer de prix daté
-  gsc:
-    retrievedAt: 2026-12-26T02:22:54.388Z
-    dataThrough: 2026-12-24
-    signal: needs_query_check
-    basis: "Visibilité récente : 80 impressions sur trois jours, puis 20 sur les trois derniers jours consolidés; cause non établie."
-    peakStart: 2026-12-01
-    peakEnd: 2026-12-03
-    recentStart: 2026-12-22
-    recentEnd: 2026-12-24
-    peakImpressions: 80
-    recentImpressions: 20
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - festival À pas contés 2027
-      - spectacles enfants Dijon
-      - sortie famille Côte-d'Or février
----
+Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
 
-Un premier spectacle avec un tout-petit, des marionnettes avec un enfant de maternelle ou du cirque avec un élève de primaire : le festival **À pas contés** permet de partager des expériences artistiques à différents âges. Sa 27e édition se tiendra **du 5 au 19 février 2027 à Dijon et en Côte-d'Or**, comme le confirme la [ville de Dijon](https://www.dijon.fr/agenda/festival-a-pas-contes/).
+## Mission retenue
+Le sujet et ce que c'est réellement.
 
-Organisé par l'Association Bourguignonne Culturelle (abc), ce rendez-vous international mêle théâtre, danse, musique, cirque et arts visuels. Le programme est désormais dévoilé et les fiches des spectacles permettent de réserver en ligne. C'est le moment de choisir les séances adaptées à vos enfants, surtout pour le week-end.
+## Pourquoi cette mission
+Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
 
-## Choisir selon l'âge de vos enfants
+## Décision du lecteur
+Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
 
-L'[organisateur du festival](https://abcdijon.org/a-pas-contes/) annonce des spectacles et activités pour chaque âge dès la naissance. Cela ne signifie pas que chaque représentation convient aux bébés : l'âge de référence est celui indiqué sur la fiche du spectacle choisi. Avec des frères et sœurs d'âges différents, retenez une proposition accessible au plus jeune, et regardez aussi la durée : une séance courte, hors sieste, convient souvent mieux aux tout-petits.
+## Faits à traiter
+Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
 
-### Dès 2 ans : À quoi rêvent les méduses
+## Sources de départ
+Les meilleures sources officielles ou directement responsables.
 
-Le **mardi 9 février 2027 à 11 h**, [À quoi rêvent les méduses](https://abcdijon.org/events/event/a-quoi-revent-les-meduses/) invite les tout-petits à suivre un dormeur qui explore, sur une immense page blanche, des paysages colorés et des mondes disparus. Ce spectacle de théâtre de la Compagnie en attendant… dure **25 minutes** et s'adresse aux enfants **dès 2 ans** : un format adapté à une première sortie.
+## Affiliation
+Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
 
-### Dès 5 ans : Keur Mame Boye et L'ours
+## Continuations internes
+Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
 
-Le **samedi 6 et le dimanche 7 février 2027 à 11 h**, [Keur Mame Boye](https://abcdijon.org/events/event/keur-mame-boye/) raconte, en marionnettes sans paroles, l'échoppe d'une vieille dame et de son acolyte. La fiche de l'abc indique **35 minutes** et un âge **dès 5 ans**. Le créneau du week-end en fin de matinée facilite une sortie en famille.
+Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
 
-Les **mardi 16 et mercredi 17 février 2027 à 15 h**, [L'ours](https://abcdijon.org/events/event/lours-2/) adapte l'album de Frank Tashlin en dessin et marionnettes : un ours réveillé après l'hiver découvre une usine à la place de sa forêt. Comptez **30 minutes**, **dès 5 ans**. Le mercredi après-midi peut convenir aux enfants qui n'ont pas école, selon leur emploi du temps.
+## Catégories éditoriales autorisées
 
-### Dès 6 ans : Mon ami·e à La Minoterie
+- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
+- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
+- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
+- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
+- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
+- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
+- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
+- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
+- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
 
-À La Minoterie, lieu dédié à la jeunesse à Dijon, [Mon ami·e](https://abcdijon.org/events/event/mon-ami%c2%b7e/) explore l'amitié à l'école en cirque, acrobatie et jonglage, dans une salle de classe transformée en cour de récréation. Le [programme de saison 2026-2027 de La Minoterie](https://www.laminoterie-jeunepublic.fr/sites/product/files/2026-09/Programme%20de%20saison%2026-27%20VD%C3%A9f-avec%20compression.pdf) indique un âge conseillé **dès 6 ans**, des représentations les **12, 14 et 15 février**, une durée de **50 minutes** et des places de **7 à 10 €**. Le **dimanche 14 février à 16 h** est le créneau le plus simple en famille ; pour les séances en semaine, vérifiez sur la billetterie lesquelles sont ouvertes au public individuel avant de réserver.
+## Snapshot GSC préparé
 
-La Minoterie se trouve au 75 avenue Jean Jaurès. Le tram T2, arrêt Jaurès, est une solution pratique car les places de stationnement sont peu nombreuses à proximité. Un espace d'attente accueille les familles avant les représentations. Retrouvez les [conditions d'accueil de La Minoterie](https://www.laminoterie-jeunepublic.fr/infos-pratiques/), notamment pour les besoins liés au handicap.
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T02:22:54.388Z",
+  "dataThrough": "2026-12-24",
+  "from": "2026-11-27",
+  "refresh": [
+    {
+      "url": "/articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/",
+      "title": "Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois",
+      "category": "activites",
+      "publishedAt": "2026-11-26T00:52:26+01:00",
+      "location": {
+        "city": "Saint-Paul",
+        "department": "La Réunion",
+        "region": "La Réunion"
+      },
+      "ageDays": 30,
+      "rapidDrop": true,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 47,
+      "recentImpressions": 16,
+      "score": 93,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 47 impressions sur trois jours, puis 16 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.063,
+      "focusQueries": [
+        "accrobranche saint paul",
+        "accrobranche maido",
+        "accrobranche maido 974",
+        "acrobranche maido",
+        "maido accrobranche"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/",
+      "title": "LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ?",
+      "category": "parentalite",
+      "publishedAt": "2026-11-05T22:04:17+01:00",
+      "location": {
+        "city": "",
+        "department": "Loir-et-Cher",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 51,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 27,
+      "recentImpressions": 3,
+      "score": 72,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 27 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "lieu d'accueil enfants-parents",
+        "laep",
+        "laep autour de moi",
+        "mer 41500"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/musee-du-chocolat-a-fecamp-decouvrir-la-fabrication-du-chocolat-en-famille/",
+      "title": "Musée du chocolat à Fécamp: découvrir la fabrication du chocolat en famille",
+      "category": "cuisine",
+      "publishedAt": "2026-12-07T21:00:29+01:00",
+      "location": {
+        "city": "Fécamp",
+        "department": "Seine-Maritime",
+        "region": "Normandie"
+      },
+      "ageDays": 19,
+      "rapidDrop": true,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 32,
+      "recentImpressions": 10,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.556,
+      "focusQueries": [
+        "musée du chocolat fécamp",
+        "l'extraordinaire voyage du chocolat",
+        "chocolat fecamp",
+        "chocolaterie fecamp"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/",
+      "title": "Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-30T11:01:44+01:00",
+      "location": {
+        "city": "Vannes",
+        "department": "Morbihan",
+        "region": "Bretagne"
+      },
+      "ageDays": 26,
+      "rapidDrop": true,
+      "peakStart": "2026-12-02",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 32,
+      "recentImpressions": 10,
+      "score": 66,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 32 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.111,
+      "focusQueries": [
+        "gare vannes",
+        "avenue favrel et lincy vannes",
+        "gare de vannes",
+        "gare sncf sud vannes",
+        "horaires ouverture guichet gare de vannes"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
+      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-12-14T12:03:27+01:00",
+      "location": {
+        "city": "",
+        "department": "Yonne",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 23,
+      "recentImpressions": 2,
+      "score": 63,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "laep auxerre"
+      ]
+    },
+    {
+      "url": "/articles/maison/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation/",
+      "title": "Réparer ses objets dans l’Hérault: Repair Cafés et bonus réparation",
+      "category": "maison",
+      "publishedAt": "2026-11-02T21:01:53+01:00",
+      "location": {
+        "city": "",
+        "department": "Hérault",
+        "region": "Occitanie"
+      },
+      "ageDays": 54,
+      "rapidDrop": true,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 21,
+      "recentImpressions": 6,
+      "score": 45,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "réparer objets Hérault",
+        "Repair Café Montpellier",
+        "Repair Café Frontignan",
+        "bonus réparation 2026",
+        "réparateur QualiRépar"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/",
+      "title": "Festival de l'illusion à Deauville 2027: le spectacle de magie en famille",
+      "category": "evenements",
+      "publishedAt": "2026-12-02T01:35:15+01:00",
+      "location": {
+        "city": "Deauville",
+        "department": "Calvados",
+        "region": "Normandie"
+      },
+      "ageDays": 24,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-22",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 23,
+      "recentImpressions": 0,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 0 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival international de l'illusion Deauville 2027",
+        "Mandrake Tour",
+        "spectacle magie famille Calvados"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "location": {
+        "city": "Sarlat-la-Canéda",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 47,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 335,
+      "recentImpressions": 62,
+      "score": 273,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Fête de la Truffe Sarlat 2027",
+        "Sarlat en famille janvier",
+        "truffe noire du Périgord"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "publishedAt": "2026-12-02T18:01:03+01:00",
+      "location": {
+        "city": "Dunkerque",
+        "department": "Nord",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 24,
+      "rapidDrop": false,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 950,
+      "recentImpressions": 755,
+      "score": 195,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "gaufres sèches de Dunkerque",
+        "recette gaufres dunkerquoises sans alcool",
+        "gaufres d'étrennes du Nord"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/carte-tattoo-isere-2026-2027-comment-obtenir-60-a-120-pour-les-activites-d-un-collegien/",
+      "title": "Carte Tattoo Isère 2026-2027: comment obtenir 60 à 120 € pour les activités d'un collégien",
+      "category": "bons-plans",
+      "publishedAt": "2026-09-12T18:04:35+02:00",
+      "location": {
+        "city": "Grenoble",
+        "department": "Isère",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 105,
+      "rapidDrop": false,
+      "peakStart": "2026-12-07",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 236,
+      "recentImpressions": 71,
+      "score": 165,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "carte Tattoo Isère 2026 2027",
+        "aide activités collégien Isère"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T11:32:05.183Z",
+      "location": {
+        "city": "Clermont-Ferrand",
+        "department": "Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 58,
+      "rapidDrop": false,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 97,
+      "recentImpressions": 244,
+      "score": 150,
+      "signal": "search_potential",
+      "basis": "Page visible avec 244 impressions, 2 clics et une position moyenne de 8.459 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Clermont-Ferrand 2026",
+        "marché de Noël place de Jaude horaires",
+        "Noël Clermont-Ferrand enfants",
+        "animations marché de Noël Clermont-Ferrand 2026"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/",
+      "title": "Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T08:29:37.657Z",
+      "location": {
+        "city": "Montpellier",
+        "department": "Hérault",
+        "region": "Occitanie"
+      },
+      "ageDays": 58,
+      "rapidDrop": false,
+      "peakStart": "2026-11-28",
+      "peakEnd": "2026-12-04",
+      "recentStart": "2026-12-18",
+      "recentEnd": "2026-12-24",
+      "peakImpressions": 93,
+      "recentImpressions": 75,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Montpellier 2026",
+        "marché de Noël Peyrou enfants",
+        "horaires marché Noël Montpellier",
+        "marché Noël Montpellier jours fermés"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 512,
+      "recentClicks": 28,
+      "recentPosition": 5.646,
+      "retention": 0.613
+    },
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 326,
+      "recentClicks": 23,
+      "recentPosition": 2.693,
+      "retention": 0.876
+    },
+    {
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
+      "category": "evenements",
+      "recentImpressions": 125,
+      "recentClicks": 14,
+      "recentPosition": 5.16,
+      "retention": 0.899
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 755,
+      "recentClicks": 11,
+      "recentPosition": 8.404,
+      "retention": 0.795
+    },
+    {
+      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
+      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
+      "category": "vie-pratique",
+      "recentImpressions": 362,
+      "recentClicks": 8,
+      "recentPosition": 5.76,
+      "retention": 9.526
+    },
+    {
+      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
+      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
+      "category": "evenements",
+      "recentImpressions": 1184,
+      "recentClicks": 7,
+      "recentPosition": 7.062,
+      "retention": 6.265
+    },
+    {
+      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
+      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
+      "category": "evenements",
+      "recentImpressions": 626,
+      "recentClicks": 7,
+      "recentPosition": 8.858,
+      "retention": 1.14
+    },
+    {
+      "url": "/articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/",
+      "title": "Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement",
+      "category": "evenements",
+      "recentImpressions": 566,
+      "recentClicks": 6,
+      "recentPosition": 7.327,
+      "retention": 2.31
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 530,
+      "recentClicks": 6,
+      "recentPosition": 7.536,
+      "retention": 1.075
+    },
+    {
+      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
+      "title": "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier",
+      "category": "evenements",
+      "recentImpressions": 323,
+      "recentClicks": 6,
+      "recentPosition": 6.755,
+      "retention": 2.669
+    }
+  ],
+  "excluded": {
+    "expired": 249,
+    "cooling": 82
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
 
-## Réserver ses places et prévoir son budget
+## Catalogue ciblé (doublons et publications récentes)
 
-Les représentations se choisissent individuellement et les fiches des spectacles affichent désormais la réservation en ligne. Selon les [informations de billetterie de l'abc](https://abcdijon.org/a-pas-contes/tarifs-a-pas-contes/), vous pouvez aussi acheter vos billets à l'accueil de l'abc, 4 passage Darcy à Dijon, du mardi au samedi de 14 h à 18 h, ou par courriel à accueil@abcdijon.org. Vérifiez le tarif de chaque spectacle au moment de la réservation, car il peut varier selon la séance et les réductions applicables.
+### Articles comparables et publications récentes
 
-Le guichet sur le lieu du spectacle ouvre 30 minutes avant la séance, dans la limite des places disponibles. L'abc annonce aussi des billets suspendus : des places gratuites sont disponibles à son accueil, renseignez-vous sur place ou par courriel pour connaître les disponibilités. Si vous avez besoin d'un emplacement accessible en fauteuil roulant, signalez votre venue lors de la réservation afin que des places vous soient réservées.
-
-Toutes les représentations ne se déroulent pas au même endroit : la salle Devosge, au 7 rue Devosge, figure sur la fiche municipale du festival, mais d'autres lieux accueillent des spectacles à Dijon et en Côte-d'Or. Repérez l'adresse exacte sur chaque billet avant d'organiser vos déplacements.
-
-## Organiser une journée ou un week-end à Dijon
-
-Pour un week-end, répartir les spectacles sur deux journées permet de varier les disciplines et de découvrir le centre historique entre les séances. Pour dormir dans le centre entre deux représentations, l'[ibis Styles Dijon Central](https://www.booking.com/hotel/fr/ibis-central.fr.html), 3 place Grangier, propose une suite famille avec chambres communicantes et une suite avec lits superposés, chacune annoncée jusqu'à 4 personnes. Si vous choisissez la chambre avec lits superposés, attention : le couchage supérieur est réservé aux enfants de 6 à 10 ans. Vérifiez la capacité selon l'âge de vos enfants, les tarifs et les disponibilités avant de réserver.
-
-Pour compléter le séjour entre les spectacles, retrouvez nos idées de [visites et sorties à Dijon en famille](https://www.fam-space.fr/destinations/bourgogne-franche-comte/cote-d-or/dijon/).
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/evenements/(2026)/(11)/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/index.md
-
----
-title: "À pas contés 2027 à Dijon: quels spectacles choisir en famille?"
-subtitle: Du 5 au 19 février, le spectacle vivant à découvrir dès le plus jeune âge
-summary: Le festival À pas contés revient à Dijon du 5 au 19 février 2027. Découvrez comment choisir une séance adaptée à vos enfants et préparer votre sortie.
-slug: a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille
-status: published
-publishedAt: 2026-11-29T07:04:07+01:00
-updatedAt: null
-eventEndsAt: 2027-02-19
-category: evenements
-readingTime: 4
-location:
-  city: Dijon
-  department: Côte-d'Or
-  region: Bourgogne-Franche-Comté
-topic:
-  key: evenements|dijon|a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille|2026
-  keywords:
-    - festival À pas contés 2027
-    - spectacles enfants Dijon
-    - sortie famille Côte-d'Or février
-image:
-  src: "/images/articles/2026/11/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille.webp"
-  alt: "Porte Guillaume et place Darcy à Dijon en février 2021"
-sources:
-  - title: "Ville de Dijon: festival À pas contés"
-    url: https://www.dijon.fr/agenda/festival-a-pas-contes/
-  - title: "Association Bourguignonne Culturelle: festival"
-    url: https://abcdijon.org/a-pas-contes/
-  - title: "ABC: informations et tarifs du festival"
-    url: https://abcdijon.org/a-pas-contes/tarifs-a-pas-contes/
-  - title: "La Minoterie: programme de saison 2026-2027"
-    url: https://www.laminoterie-jeunepublic.fr/sites/product/files/2026-09/Programme%20de%20saison%2026-27%20VD%C3%A9f-avec%20compression.pdf
-  - title: "La Minoterie: informations pratiques"
-    url: https://www.laminoterie-jeunepublic.fr/infos-pratiques
-affiliate:
-  enabled: true
-  type: travel
-  destination: Dijon
----
-
-Un premier spectacle avec un bébé, une découverte du cirque avec un enfant de primaire ou une sortie au théâtre avec un adolescent: le festival **À pas contés** permet de partager des expériences artistiques à différents âges. Sa 27e édition se tiendra **du 5 au 19 février 2027 à Dijon et en Côte-d'Or**, comme le confirme la [ville de Dijon](https://www.dijon.fr/agenda/festival-a-pas-contes/).
-
-Organisé par l'Association Bourguignonne Culturelle (ABC), ce rendez-vous international mêle plusieurs disciplines, du théâtre aux arts visuels en passant par la danse et la musique. Au 29 novembre 2026, le programme complet de 2027 reste à confirmer. Certaines salles ont toutefois déjà annoncé leurs rendez-vous.
-
-## Choisir un spectacle selon l'âge de ses enfants
-
-Le festival ne se limite pas aux histoires racontées sur scène. Une création sans paroles, une chorégraphie ou un spectacle de cirque peuvent aussi offrir une belle première rencontre avec le spectacle vivant.
-
-- **Avec un bébé ou un tout-petit:** recherchez les créations expressément destinées à son âge, puis regardez leur durée et leurs conditions d'accueil. Une séance courte en dehors de la sieste est souvent préférable à une longue sortie.
-- **En maternelle:** les propositions visuelles ou musicales peuvent être particulièrement intéressantes, selon les goûts de l'enfant. Vérifiez l'âge minimum indiqué pour chaque représentation.
-- **À partir de l'école primaire:** les histoires plus développées et les créations abordant des sujets comme l'amitié peuvent ouvrir une discussion après la séance. Avec des frères et sœurs d'âges différents, choisissez une proposition accessible au plus jeune.
-
-L'[organisateur du festival](https://abcdijon.org/a-pas-contes/) annonce des créations destinées à tous les âges, y compris dès la naissance. Cela ne signifie pas que chaque spectacle convient aux nourrissons: fiez-vous à la fiche de la représentation choisie.
-
-## Un rendez-vous déjà annoncé pour les 6 ans et plus
-
-La Minoterie, lieu culturel dédié à la jeunesse à Dijon, accueillera **Mon ami·e**, une création de cirque autour des relations entre enfants. Son [programme de saison 2026-2027](https://www.laminoterie-jeunepublic.fr/sites/product/files/2026-09/Programme%20de%20saison%2026-27%20VD%C3%A9f-avec%20compression.pdf) indique un âge conseillé à partir de 6 ans et des représentations les 12, 14 et 15 février.
-
-Le **dimanche 14 février à 16 h** constitue un créneau pratique pour une sortie familiale. Le spectacle dure 50 minutes et la brochure annonce des places de 7 à 10 €. La halle accueillera également un espace de jeux inspiré d'une cour de récréation. Les autres représentations ont lieu en semaine: vérifiez auprès de la salle lesquelles sont accessibles au public individuel avant de réserver.
-
-La Minoterie se trouve au 75 avenue Jean Jaurès. Le tram T2, arrêt Jaurès, est une solution pratique car les places de stationnement sont peu nombreuses à proximité. Un espace d'attente accueille les familles avant les représentations. Retrouvez les [conditions d'accueil de La Minoterie](https://www.laminoterie-jeunepublic.fr/infos-pratiques/), notamment pour les besoins liés au handicap.
-
-## Réserver ses places et prévoir son budget
-
-Les représentations se choisissent individuellement. Aucun forfait donnant accès à l'ensemble du festival n'a été confirmé pour 2027. En dehors du tarif annoncé pour Mon ami·e, les prix de cette édition et la date d'ouverture des ventes restent à confirmer.
-
-L'ABC indique plusieurs possibilités pour acheter ses places dans ses [informations de billetterie](https://abcdijon.org/a-pas-contes/tarifs-a-pas-contes/): en ligne, auprès de son accueil au 4 passage Darcy à Dijon ou par courriel à accueil@abcdijon.org. Le numéro de la billetterie est le 03 80 30 98 99.
-
-Le guichet sur le lieu du spectacle ouvre 30 minutes avant la séance, sous réserve de places disponibles. L'organisateur annonce également un dispositif de billets suspendus permettant de bénéficier de places gratuites: renseignez-vous auprès de l'accueil de l'ABC pour connaître les disponibilités. Pour une séance adaptée à un âge précis, surtout le week-end, privilégiez la réservation dès que les ventes ouvrent. Si vous avez besoin d'un emplacement accessible en fauteuil roulant, signalez-le lors de votre réservation.
-
-## Organiser une journée ou un week-end à Dijon
-
-La salle Devosge, au 7 rue Devosge, figure sur la fiche municipale du festival, mais toutes les représentations ne s'y déroulent pas. Repérez l'adresse exacte sur chaque billet avant d'organiser vos déplacements.
-
-Pour un week-end, répartir les spectacles sur deux journées permet de varier les disciplines et de découvrir le centre historique entre les séances.
-
-Pour dormir dans le centre entre deux représentations, l'[ibis Styles Dijon Central](https://www.booking.com/hotel/fr/ibis-central.fr.html), place Grangier, propose des chambres familiales. Si vous choisissez une chambre avec lits superposés, attention: le couchage supérieur est réservé aux enfants de 6 à 10 ans. Vérifiez les disponibilités et la capacité selon l'âge de vos enfants avant de réserver.
-
-Pour compléter le séjour entre les spectacles, retrouvez nos idées de [visites et sorties à Dijon en famille](https://www.fam-space.fr/destinations/bourgogne-franche-comte/cote-d-or/dijon/).
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/evenements/marche-de-noel-100-cote-d-or-2026-a-dijon-samedi-ou-dimanche-avec-les-enfants/ | Marché de Noël 100 % Côte-d’Or à Dijon 2026: horaires, spectacles et Père Noël | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/ | Festival Contes et Rencontres 2027 en Lozère: quels spectacles voir en famille ? | evenements | Lozère, Occitanie
-- /articles/evenements/festival-des-petits-explorateurs-2026-a-dijon-quels-ateliers-choisir-en-famille/ | Festival des Petits Explorateurs 2026 à Dijon: ateliers, horaires et tarifs | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/ | Accrobranche au Maïdo en famille: préparer sa sortie à Enlèr Pied’Bois | activites | Saint-Paul, La Réunion, La Réunion
+- /articles/activites/kayak-transparent-a-trou-d-eau-decouvrir-le-lagon-en-famille/ | Kayak transparent à Trou d’Eau: découvrir le lagon en famille | activites | Saint-Paul, La Réunion, La Réunion
+- /articles/bons-plans/musees-a-la-reunion-en-famille-quel-pass-choisir-pour-economiser/ | Musées à La Réunion en famille: quel pass choisir pour économiser ? | bons-plans | La Réunion, La Réunion
+- /articles/voyages/visiter-la-cite-du-volcan-en-famille-a-la-reunion/ | Visiter la Cité du Volcan en famille à La Réunion | voyages | Le Tampon, La Réunion, La Réunion
+- /articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/ | LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ? | parentalite | Loir-et-Cher, Centre-Val de Loire
+- /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents | parentalite | Martinique
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-cher-ou-aller-avec-son-tout-petit/ | Lieux d’accueil enfants-parents dans le Cher: où aller avec son tout-petit ? | parentalite | Cher, Centre-Val de Loire
+- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/cuisine/musee-du-chocolat-a-fecamp-decouvrir-la-fabrication-du-chocolat-en-famille/ | Musée du chocolat à Fécamp: découvrir la fabrication du chocolat en famille | cuisine | Fécamp, Seine-Maritime, Normandie
+- /articles/activites/musee-de-la-gendarmerie-nationale-a-melun-que-decouvrir-en-famille/ | Musée de la Gendarmerie nationale à Melun: que découvrir en famille? | activites | Melun, Seine-et-Marne, Île-de-France
+- /articles/maison/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin/ | Composter au Havre Seine Métropole: les solutions avec ou sans jardin | maison | Seine-Maritime, Normandie
+- /articles/activites/visiter-le-museum-du-havre-avec-des-enfants-que-decouvrir/ | Visiter le Muséum du Havre avec des enfants: que découvrir ? | activites | Le Havre, Seine-Maritime, Normandie
+- /articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/ | Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances | vie-pratique | Vannes, Morbihan, Bretagne
+- /articles/parentalite/mode-de-garde-a-vannes-quand-contacter-le-relais-petite-enfance/ | Mode de garde à Vannes: quand contacter le Relais Petite Enfance ? | parentalite | Vannes, Morbihan, Bretagne
+- /articles/cuisine/gouter-breton-aux-halles-des-lices-a-vannes-quoi-acheter-et-quand-venir/ | Goûter breton aux Halles des Lices à Vannes: quoi acheter et quand venir? | cuisine | Vannes, Morbihan, Bretagne
+- /articles/vie-pratique/consigne-a-bagages-a-paris-en-famille-gare-ou-depot-en-ville/ | Consigne à bagages à Paris en famille: gare ou dépôt en ville? | vie-pratique | Paris, Paris, Île-de-France
+- /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
+- /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Nantes: où aller avec un enfant de moins de 6 ans ? | parentalite | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/parentalite/laep-a-grenoble-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Grenoble: où aller avec un enfant de moins de 6 ans? | parentalite | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/parentalite/laep-en-indre-et-loire-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP en Indre-et-Loire: où aller avec un enfant de moins de 6 ans | parentalite | Tours, Indre-et-Loire, Centre-Val de Loire
+- /articles/maison/reparer-ses-objets-dans-l-herault-repair-cafes-et-bonus-reparation/ | Réparer ses objets dans l’Hérault: Repair Cafés et bonus réparation | maison | Hérault, Occitanie
+- /articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/ | Repair Cafés en Touraine: où faire réparer ses objets en famille ? | maison | Indre-et-Loire, Centre-Val de Loire
+- /articles/voyages/montpellier-ou-sete-sans-voiture-avec-des-enfants-ou-poser-ses-valises/ | Montpellier ou Sète sans voiture avec des enfants: où poser ses valises ? | voyages | Montpellier, Hérault, Occitanie
+- /articles/sorties/planet-ocean-montpellier-en-famille-des-requins-aux-etoiles-en-une-visite/ | Planet Ocean Montpellier en famille: des requins aux étoiles en une visite | sorties | Montpellier, Hérault, Occitanie
+- /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
+- /articles/activites/les-franciscaines-a-deauville-en-famille-musee-mediatheque-et-cloitre-a-l-abri/ | Les Franciscaines à Deauville en famille: musée, médiathèque et cloître à l'abri | activites | Deauville, Calvados, Normandie
+- /articles/evenements/equidays-2026-en-famille-dans-le-calvados-villages-gratuits-parade-et-animations/ | Équidays 2026 en famille dans le Calvados: villages gratuits, parade et animations | evenements | Caen, Calvados, Normandie
+- /articles/voyages/bayeux-en-famille-1-ou-2-jours-et-quel-budget-prevoir/ | Bayeux en famille: 1 ou 2 jours et quel budget prévoir | voyages | Bayeux, Calvados, Normandie
+- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
+- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
+- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
+- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
+- /articles/bons-plans/carte-tattoo-isere-2026-2027-comment-obtenir-60-a-120-pour-les-activites-d-un-collegien/ | Carte Tattoo Isère 2026-2027: comment obtenir 60 à 120 € pour les activités d'un collégien | bons-plans | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/vie-pratique/carte-okay-savoie-2026-2027-comment-obtenir-et-utiliser-les-80-du-collegien/ | Carte OKAY Savoie 2026-2027: comment obtenir et utiliser les 80 € du collégien | vie-pratique | Chambéry, Savoie, Auvergne-Rhône-Alpes
+- /articles/bons-plans/carte-top-dep-art-comment-utiliser-les-45-et-les-4-sorties-offertes-dans-la-drome/ | Carte Top Dép'Art: comment utiliser les 45 € et les 4 sorties offertes dans la Drôme | bons-plans | Valence, Drôme, Auvergne-Rhône-Alpes
+- /articles/cuisine/ravioles-du-dauphine-en-isere-bien-les-choisir-et-reussir-leur-cuisson/ | Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson | cuisine | Isère, Auvergne-Rhône-Alpes
+- /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Clermont-Ferrand 2026 en famille: horaires, animations et accès | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/parentalite/creche-a-clermont-ferrand-quand-deposer-la-pre-inscription-et-comment-la-faire/ | Crèche à Clermont-Ferrand: quand déposer la pré-inscription et comment la faire | parentalite | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations | evenements | Avignon, Vaucluse, Provence-Alpes-Côte d’Azur
+- /articles/activites/l-aventure-michelin-en-famille-a-clermont-ferrand/ | L’Aventure Michelin en famille à Clermont-Ferrand | activites | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/ | Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges | evenements | Montpellier, Hérault, Occitanie
+- /articles/evenements/noel-a-orleans-2026-en-famille-marches-horaires-et-maneges-apres-noel/ | Marché de Noël d’Orléans 2026 en famille: horaires, lieux et manèges | evenements | Orléans, Loiret, Centre-Val de Loire
+- /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | Marché de Noël de Grenoble 2026 en famille: horaires et Père Noël | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
+- /articles/voyages/cite-de-l-espace-a-toulouse-en-famille-en-2026-une-journee-suffit-elle-et-ou-dormir/ | Cité de l'espace à Toulouse en famille en 2026: une journée suffit-elle et où dormir | voyages | Toulouse, Haute-Garonne, Occitanie
+- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
+- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
+- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
+- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
+- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
+- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
+- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
+- /articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/ | Quel ticket Twisto choisir à Caen avec des enfants? | vie-pratique | Caen, Calvados, Normandie
+- /articles/cuisine/ateliers-cuisine-a-caen-avec-des-enfants-quelle-formule-choisir/ | Bien Dans Son Assiette à Caen: quel atelier cuisine choisir avec un enfant ? | cuisine | Caen, Calvados, Normandie
+- /articles/cuisine/anchois-de-collioure-quelle-visite-choisir-avec-des-enfants/ | Anchois de Collioure: quelle visite choisir avec des enfants? | cuisine | Collioure, Pyrénées-Orientales, Occitanie
+- /articles/vie-pratique/bus-a-annecy-avec-des-enfants-quel-ticket-choisir-et-comment-eviter-les-galeres/ | Bus à Annecy avec des enfants: quel ticket choisir et comment éviter les galères | vie-pratique | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
+- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
+- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
+- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
+- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
+- /articles/maison/composteur-gratuit-a-metz-le-bon-modele-selon-votre-logement/ | Composteur gratuit à Metz: le bon modèle selon votre logement | maison | Metz, Moselle, Grand Est
+- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
+- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
+- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
+- /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier | evenements | Laval, Mayenne, Pays de la Loire
+- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
+- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
+- /articles/evenements/marche-de-noel-de-lille-2026-en-famille-village-grande-roue-et-infos-pratiques/ | Marché de Noël de Lille 2026 en famille: village, Grande Roue et infos pratiques | evenements | Lille, Nord, Hauts-de-France
 - /articles/vie-pratique/carte-avantages-jeunes-a-dijon-10-pour-des-reductions-culture-sport-et-vie-pratique-jusqu-en-aout-2027/ | Carte Avantages Jeunes à Dijon: 10 € pour des réductions culture, sport et vie pratique jusqu'en août 2027 | vie-pratique | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/foire-de-dijon-2026-en-famille-dates-ateliers-animaux-et-gratuites/ | Foire de Dijon 2026 avec les enfants: gratuités, ateliers et Ferme Côte-d'Or | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/parentalite/cercles-de-parents-en-cote-d-or-trois-seances-gratuites-pour-echanger-pendant-les-premieres-annees/ | Cercles de Parents en Côte-d'Or: trois séances gratuites pour échanger pendant les premières années | parentalite | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/festival-plein-sens-a-charleville-mezieres-quels-spectacles-voir-en-famille-en-fevrier-2027/ | Festival Plein sens à Charleville-Mézières: quels spectacles voir en famille en février 2027 ? | evenements | Charleville-Mézières, Ardennes, Grand Est
-- /articles/evenements/festival-tete-de-mioche-2027-a-l-horme-quels-spectacles-choisir-avec-les-enfants/ | Festival Tête de mioche 2027 à L'Horme: quels spectacles choisir avec les enfants ? | evenements | L'Horme, Loire, Auvergne-Rhône-Alpes
-- /articles/sorties/a-dijon-decouvrir-la-gastronomie-en-famille-a-la-cite/ | À Dijon, découvrir la gastronomie en famille à la Cité | sorties | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/ | Jeux de piste à Dijon en famille: de la Chouette aux enquêtes grandeur nature | activites | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/a-pas-contes-2027-a-dijon-quels-spectacles-choisir-en-famille/ | À pas contés 2027 à Dijon: quels spectacles choisir en famille? | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/ | Électroménager en panne à Dijon: réparer ou acheter reconditionné | maison | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/fete-foraine-de-dijon-2026-en-famille-horaires-maneges-et-budget/ | Fête foraine de Dijon 2026: dates, horaires et budget avec les enfants | evenements | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/bons-plans/vacaf-2026-en-cote-d-or-jusqu-a-80-du-sejour-pris-en-charge/ | VACAF 2026 en Côte-d'Or: jusqu'à 80 % du séjour pris en charge | bons-plans | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/activites/chateau-de-savigny-les-beaune-en-famille-avions-voitures-et-pompiers/ | Château de Savigny-lès-Beaune en famille: avions, voitures et pompiers | activites | Savigny-lès-Beaune, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/cuisine/a-beaune-fabriquer-sa-moutarde-en-famille-et-l-utiliser-en-cuisine/ | À Beaune, fabriquer sa moutarde en famille et l’utiliser en cuisine | cuisine | Beaune, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/voyages/week-end-dans-l-auxois-en-famille-chateau-de-bussy-rabutin-et-semur-en-auxois/ | Week-end dans l'Auxois en famille: château de Bussy-Rabutin et Semur-en-Auxois | voyages | Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/sorties/visiter-l-abbaye-de-fontenay-avec-des-enfants-meme-en-hiver/ | Visiter l'abbaye de Fontenay avec des enfants, même en hiver | sorties | Marmagne, Côte-d'Or, Bourgogne-Franche-Comté
 - /articles/evenements/chateau-des-ducs-de-bretagne-en-famille-a-nantes-remparts-gratuits-et-musee-gratuit-pour-les-enfants/ | Château des ducs de Bretagne en famille à Nantes: remparts gratuits et musée gratuit pour les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/voyages/aven-d-orgnac-en-famille-grotte-cite-de-la-prehistoire-et-les-700-marches-a-prevoir/ | Aven d'Orgnac en famille: grotte, Cité de la Préhistoire et les 700 marches à prévoir | voyages | Orgnac-l'Aven, Ardèche, Auvergne-Rhône-Alpes
+- /articles/voyages/oniria-a-canet-en-roussillon-en-famille-la-nouvelle-immersive-aventure-change-t-elle-la-visite/ | Oniria à Canet-en-Roussillon en famille: la nouvelle Immersive Aventure change-t-elle la visite ? | voyages | Canet-en-Roussillon, Pyrénées-Orientales, Occitanie
+- /articles/vie-pratique/navigo-2027-en-seine-et-marne-ticket-liberte-ou-forfait-que-choisir-en-famille/ | Navigo 2027 en Seine-et-Marne: ticket, Liberté+ ou forfait, que choisir en famille ? | vie-pratique | Seine-et-Marne, Île-de-France
+- /articles/sorties/chateau-de-beynac-en-famille-gratuit-avant-10-ans-mais-pas-sans-monter/ | Château de Beynac en famille: gratuit avant 10 ans, mais pas sans monter | sorties | Beynac-et-Cazenac, Dordogne, Nouvelle-Aquitaine
+- /articles/maison/debroussailler-sa-maison-en-corse-du-sud-les-50-metres-le-voisin-et-le-bon-moment/ | Débroussailler sa maison en Corse-du-Sud: les 50 mètres, le voisin et le bon moment | maison | Corse-du-Sud, Corse
+- /articles/activites/muma-au-havre-en-famille-monet-boudin-et-un-musee-entierement-reaccroche-face-a-la-mer/ | MuMa au Havre en famille: Monet, Boudin et un musée entièrement réaccroché face à la mer | activites | Le Havre, Seine-Maritime, Normandie
+- /articles/voyages/obernai-en-famille-vieille-ville-mont-sainte-odile-et-parc-de-la-leonardsau-le-temps-d-un-week-end/ | Obernai en famille: vieille ville, Mont Sainte-Odile et parc de la Léonardsau le temps d'un week-end | voyages | Obernai, Bas-Rhin, Grand Est
 - /articles/evenements/a-dembeni-courir-marcher-et-faire-la-fete-en-famille-a-la-plage-d-iloni/ | À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni | evenements | Dembéni, Mayotte, Mayotte
+- /articles/parentalite/relais-petite-enfance-dans-les-pyrenees-atlantiques-le-service-gratuit-a-contacter-avant-de-choisir-un-mode-d-accueil/ | Relais Petite Enfance dans les Pyrénées-Atlantiques: le service gratuit à contacter avant de choisir un mode d'accueil | parentalite | Pyrénées-Atlantiques, Nouvelle-Aquitaine
 - /articles/evenements/oceanman-martinique-2027-en-famille-la-course-enfants-de-500-m-et-les-formats-pour-les-parents/ | OCEANMAN Martinique 2027 en famille: la course enfants de 500 m et les formats pour les parents | evenements | Martinique
+- /articles/maison/renover-sa-maison-dans-l-oise-par-ou-commencer-pour-ne-pas-perdre-les-aides/ | Rénover sa maison dans l'Oise: par où commencer pour ne pas perdre les aides | maison | Oise, Hauts-de-France
+- /articles/voyages/canyoning-a-langevin-en-famille-le-petit-galet-une-premiere-descente-sans-saut-obligatoire/ | Canyoning à Langevin en famille: le Petit Galet, une première descente sans saut obligatoire | voyages | Saint-Joseph, La Réunion, La Réunion
+- /articles/vie-pratique/velo-cargo-ou-longtail-a-nantes-en-famille-louer-avec-naolib-avant-d-acheter/ | Vélo cargo ou longtail à Nantes en famille: louer avec Naolib avant d'acheter | vie-pratique | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/maison/maison-en-pise-dans-l-ain-la-renover-sans-etouffer-ses-murs-en-terre/ | Maison en pisé dans l'Ain: la rénover sans étouffer ses murs en terre | maison | Ain, Auvergne-Rhône-Alpes
+- /articles/activites/phoques-en-baie-de-somme-en-famille-les-voir-au-hourdel-sans-les-deranger/ | Phoques en baie de Somme en famille: les voir au Hourdel sans les déranger | activites | Cayeux-sur-Mer, Somme, Hauts-de-France
 - /articles/evenements/cayana-recuperata-a-remire-montjoly-raconter-aux-enfants-la-guyane-de-1676/ | Cayana Recuperata à Rémire-Montjoly: raconter aux enfants la Guyane de 1676 | evenements | Rémire-Montjoly, Guyane, Guyane
+- /articles/maison/renover-sa-maison-dans-le-territoire-de-belfort-par-ou-commencer-sans-se-tromper-d-aide/ | Rénover sa maison dans le Territoire de Belfort: par où commencer sans se tromper d'aide | maison | Territoire de Belfort, Bourgogne-Franche-Comté
+- /articles/voyages/observer-les-baleines-et-les-dauphins-au-depart-de-deshaies-en-guadeloupe/ | Observer les baleines et les dauphins au départ de Deshaies, en Guadeloupe | voyages | Deshaies, Guadeloupe, Guadeloupe
+- /articles/maison/electromenager-en-panne-a-epinal-faire-reparer-par-ami-en-atelier-ou-a-domicile/ | Électroménager en panne à Épinal: faire réparer par AMI, en atelier ou à domicile | maison | Épinal, Vosges, Grand Est
+- /articles/sorties/nancy-en-famille-aquarium-parc-animalier-gratuit-et-musees-offerts-aux-moins-de-26-ans/ | Nancy en famille: aquarium, parc animalier gratuit et musées offerts aux moins de 26 ans | sorties | Nancy, Meurthe-et-Moselle, Grand Est
+- /articles/voyages/domaine-du-rayol-en-famille-le-jardin-des-mediterranees-vaut-il-le-detour-toute-l-annee/ | Domaine du Rayol en famille: le Jardin des Méditerranées vaut-il le détour toute l'année ? | voyages | Rayol-Canadel-sur-Mer, Var, Provence-Alpes-Côte d’Azur
+- /articles/evenements/festival-momix-2027-a-kingersheim-quels-spectacles-choisir-selon-l-age-des-enfants/ | Festival Momix 2027 à Kingersheim: quels spectacles choisir selon l'âge des enfants | evenements | Kingersheim, Haut-Rhin, Grand Est
+- /articles/activites/bonifacio-par-la-mer-en-hiver-la-balade-en-bateau-de-75-minutes-en-famille/ | Bonifacio par la mer en hiver: la balade en bateau de 75 minutes en famille | activites | Bonifacio, Corse-du-Sud, Corse
+- /articles/bons-plans/grues-cendrees-a-arjuzanx-en-famille-les-voir-gratuitement-ou-reserver-la-tour/ | Grues cendrées à Arjuzanx en famille: les voir gratuitement ou réserver la tour | bons-plans | Morcenx-la-Nouvelle, Landes, Nouvelle-Aquitaine
+- /articles/evenements/son-et-lumiere-de-blois-en-famille-a-quel-age-y-aller-et-comment-organiser-la-soiree/ | Son et lumière de Blois en famille: à quel âge y aller et comment organiser la soirée ? | evenements | Blois, Loir-et-Cher, Centre-Val de Loire
+- /articles/parentalite/pmi-dans-le-nord-consultations-gratuites-ateliers-et-visites-a-domicile/ | PMI dans le Nord: consultations gratuites, ateliers et visites à domicile | parentalite | Nord, Hauts-de-France
+- /articles/voyages/ile-de-groix-en-famille-depuis-lorient-traversee-velo-et-plages-sans-se-presser/ | Île de Groix en famille depuis Lorient: traversée, vélo et plages sans se presser | voyages | Groix, Morbihan, Bretagne
 
 ### Historique Radar lié
 
-- refresh | /articles/evenements/festival-contes-et-rencontres-2027-en-lozere-quels-spectacles-voir-en-famille/ | 2026-12-16T07:29:10.731Z
-- refresh | /articles/activites/jeux-de-piste-a-dijon-en-famille-de-la-chouette-aux-enquetes-grandeur-nature/ | 2026-12-14T09:35:55.439Z
-- refresh | /articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/ | 2026-12-08T22:28:20.074Z
-- refresh | /articles/evenements/marche-de-noel-100-cote-d-or-2026-a-dijon-samedi-ou-dimanche-avec-les-enfants/ | 2026-11-28T09:34:30.839Z
-- refresh | /articles/maison/electromenager-en-panne-a-dijon-reparer-ou-acheter-reconditionne/ | 2026-11-22T15:52:27.624Z
-- refresh | /articles/evenements/fete-foraine-de-dijon-2026-en-famille-horaires-maneges-et-budget/ | 2026-11-12T12:32:06.313Z
-- opportunity | /articles/evenements/festival-des-petits-explorateurs-2026-a-dijon-quels-ateliers-choisir-en-famille/ | 2026-10-30T03:27:02.483Z
-- opportunity | /articles/evenements/marche-de-noel-100-cote-d-or-2026-a-dijon-samedi-ou-dimanche-avec-les-enfants/ | 2026-10-29T14:26:32.277Z
-- opportunity | /articles/evenements/fete-foraine-de-dijon-2026-en-famille-horaires-maneges-et-budget/ | 2026-10-25T17:34:53.718Z
-- opportunity | /articles/evenements/foire-de-dijon-2026-en-famille-dates-ateliers-animaux-et-gratuites/ | 2026-10-21T16:31:41.000Z
+- refresh | /articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/ | 2026-12-26T05:22:51.950Z
+- refresh | /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | 2026-12-25T13:22:03.443Z
+- refresh | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-12-24T08:23:34.448Z
+- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-12-24T05:26:27.791Z
+- opportunity | /articles/evenements/festival-momix-2027-a-kingersheim-quels-spectacles-choisir-selon-l-age-des-enfants/ | 2026-12-23T19:24:17.724Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-12-23T04:22:31.360Z
+- refresh | /articles/maison/composter-au-havre-seine-metropole-les-solutions-avec-ou-sans-jardin/ | 2026-12-19T17:34:43.041Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-12-17T19:54:31.454Z
+- refresh | /articles/maison/repair-cafes-en-touraine-ou-faire-reparer-ses-objets-en-famille/ | 2026-12-17T13:28:34.491Z
+- refresh | /articles/activites/accrobranche-au-maido-en-famille-preparer-sa-sortie-a-enler-pied-bois/ | 2026-12-09T17:32:05.922Z
+- refresh | /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | 2026-12-04T06:31:35.038Z
+- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
+- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
+- refresh | /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | 2026-12-01T12:33:11.563Z
+- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
+- refresh | /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | 2026-11-28T20:12:14.746Z
+- refresh | /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | 2026-11-27T12:46:19.830Z
+- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-27T11:45:03.664Z
+- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
+- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
+- refresh | /articles/evenements/marche-de-noel-d-avignon-2026-en-famille-dates-horaires-et-acces/ | 2026-11-17T22:37:09.520Z
+- refresh | /articles/evenements/marche-de-noel-de-grenoble-2026-en-famille-quand-voir-le-pere-noel/ | 2026-11-17T19:34:24.194Z
+- refresh | /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | 2026-11-17T16:35:11.281Z
+- refresh | /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | 2026-11-16T22:34:32.585Z
+- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
+- refresh | /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | 2026-11-16T00:35:10.814Z
+- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-11-14T01:32:47.055Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
+- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-13T07:36:29.975Z
 
-### Phases 2 et 3
+## Travaux éditoriaux en cours
 
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
+### Publication en cours
 
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
+- Branche: automation/publication-region-20261226-0654-festival-longueur-d-ondes-2027-a-brest-finistere-bretagne-categorie-ev
+- HEAD: publication: phase 3 region-20261226-0654-festival-longueur-d-ondes-2027-a-brest-finistere-bretagne-categorie-ev
 
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
+---
+category: "evenements"
+title: "Longueur d'ondes 2027 à Brest en famille: atelier micro, écoutes pour enfants et pass à petit prix"
+subtitle: "Du 27 au 31 janvier 2027, le festival de la radio et de l'écoute propose un samedi et un dimanche pensés aussi pour les 3-12 ans"
+summary: "À Brest, Longueur d'ondes 2027 mêle écoutes, atelier micro dès 5 ans et séance pour les 3-6 ans. Âges, tarifs et choix du pass pour venir en famille."
+keywords:
+  - "Longueur d'ondes 2027 Brest"
+  - "festival radio enfants Brest"
+  - "sortie famille Brest janvier 2027"
+location:
+  city: "Brest"
+  department: "Finistère"
+  region: "Bretagne"
+eventEndsAt: "2027-01-31"
+sources:
+  - title: "Longueur d'ondes, présentation de l'association et du festival"
+    url: "https://www.longueur-ondes.fr/association"
+  - title: "Longueur d'ondes, programmation 2027"
+    url: "https://www.longueur-ondes.fr/festival/edition-2027"
+  - title: "Longueur d'ondes, billetterie officielle et tarifs"
+    url: "https://billetterie.longueur-ondes.fr/"
+  - title: "Longueur d'ondes, atelier Au micro en famille"
+    url: "https://www.longueur-ondes.fr/festival-2027/atelier-au-micro-en-famille-294"
+  - title: "Longueur d'ondes, La Kermesse Polissons"
+    url: "https://www.longueur-ondes.fr/festival-2027/la-kermesse-polissons-227"
+  - title: "Longueur d'ondes, les coups de cœur du Prix Jeunesse 3-6 ans"
+    url: "https://www.longueur-ondes.fr/festival-2027/les-coups-de-coeur-du-prix-jeunesse-3-6-ans-351"
+---
+
+Écouter une histoire les yeux fermés, assister à une émission de radio en direct, voir un dessin naître au rythme des sons: c'est le principe de [Longueur d'ondes](https://www.longueur-ondes.fr/association), festival de la radio et de l'écoute organisé à Brest. Sa 23e édition se tient du 27 au 31 janvier 2027, avec des écoutes collectives, des fictions et documentaires sonores, des émissions en public, des rencontres et des ateliers. Nul besoin d'être spécialiste du podcast pour y venir en famille, à condition de viser les bons rendez-vous: le jeudi est tourné vers les professionnels, tandis que les pass grand public couvrent du vendredi au dimanche. C'est le week-end qui concentre les propositions pour les enfants, presque toutes au Quartz, la scène nationale de Brest.
+
+## Trois rendez-vous selon l'âge des enfants
+
+Pour les plus petits, le rendez-vous est le dimanche 31 janvier de 16 h à 17 h au Quartz: [les coups de cœur du Prix Jeunesse](https://www.longueur-ondes.fr/festival-2027/les-coups-de-coeur-du-prix-jeunesse-3-6-ans-351) font écouter aux 3-6 ans une sélection de créations sonores jeunesse, dans la Chambre d'écoute. Les séances de cette salle sont en entrée libre dans la limite des places disponibles, donc sans billet, mais mieux vaut arriver un peu en avance.
+
+Le samedi 30 janvier s'adresse aux 5 ans et plus, avec deux rendez-vous qui s'enchaînent au Quartz. De 14 h à 16 h 30, l'atelier [Au micro en famille](https://www.longueur-ondes.fr/festival-2027/atelier-au-micro-en-famille-294) accueille les enfants de 5 à 12 ans accompagnés d'un adulte, pour passer de l'autre côté du micro et découvrir comment se fabrique un son de radio. Comptez 10 € par adulte et 5 € par enfant. Après une pause d'une demi-heure, place de 17 h à 18 h à [La Kermesse Polissons](https://www.longueur-ondes.fr/festival-2027/la-kermesse-polissons-227), spectacle dès 5 ans tiré du podcast jeunesse d'ARTE Radio: pêche aux canards, chamboule-tout et roue de la fortune servent de fil rouge à une heure de comptines, fictions et dessins réalisés en direct. Le billet est à 8 €, hors pass.
+
+Les enfants plus grands et les adolescents peuvent aussi piocher dans le reste de la [programmation 2027](https://www.longueur-ondes.fr/festival/edition-2027): émissions en public, fictions sonores et rencontres jalonnent le week-end, et la plupart des séances ordinaires leur sont ouvertes gratuitement avec un pass journée, comme expliqué ci-dessous.
+
+## Pass ou séances à l'unité: le calcul pour une famille
+
+La billetterie affiche trois formules principales. Le pass journée, valable le vendredi, le samedi ou le dimanche, coûte 15 € en plein tarif et 12 € en tarif réduit, et il est gratuit pour les mineurs. Le pass 3 jours, du vendredi au dimanche, coûte 40 €, ou 35 € en tarif réduit. Le tarif réduit concerne les étudiants, les demandeurs d'emploi, les bénéficiaires des minima sociaux et les adhérents de l'association, sur présentation d'un justificatif. Enfin, les séances ordinaires sont accessibles à l'unité à 5 €, du jeudi après 19 h au dimanche, avec des billets à la séance ouverts à tous à partir du 15 janvier.
+
+Le point à bien comprendre avant de payer: la gratuité des mineurs vaut avec le pass journée pour les séances ordinaires, mais les rendez-vous famille du samedi sont tarifés à part, hors pass. L'atelier Au micro en famille (10 € par adulte, 5 € par enfant) et La Kermesse Polissons (8 € par personne) se paient donc en plus, même avec un pass. Pour deux adultes et deux enfants qui ne viendraient que pour ces deux rendez-vous du samedi, la facture est de 30 € pour l'atelier et 32 € pour la kermesse, soit 62 €, et un pass journée n'apporterait rien.
+
+Le pass journée devient intéressant si les adultes enchaînent les séances ordinaires: à 5 € la séance, il est rentabilisé dès la troisième de la journée, pendant que les enfants entrent gratuitement avec leur pass mineur. Pour un seul adulte curieux qui veut tester une ou deux écoutes entre l'atelier et la kermesse, les billets à l'unité suffisent. Quant au pass 3 jours, il ne se justifie que si les adultes comptent suivre le festival du vendredi au dimanche: pour le seul week-end, deux pass journée reviennent au même prix plein tarif, 30 €, contre 40 € le pass 3 jours qui inclut le vendredi.
+
+Quelques séances échappent aussi au tarif unique de 5 €, comme certaines formes scéniques et la soirée au Cabaret Vauban, tarifées hors pass. À l'inverse, les séances en Chambre d'écoute, à la Tour Tanguy et les déambulations sont en entrée libre dans la limite des places. Le détail figure dans la fenêtre « Infos et tarifs » de la [billetterie officielle](https://billetterie.longueur-ondes.fr/), où se réservent aussi les pass et les ateliers.
+
+## Se repérer entre les lieux du festival
+
+Le festival se répartit dans Brest: le Quartz, les Ateliers des Capucins, la Tour Tanguy, le Cabaret Vauban et La Carène, auxquels le programme ajoute Le Fourneau pour certaines séances. Pour une famille, la bonne nouvelle est que les trois rendez-vous enfants du week-end ont lieu au Quartz, en centre-ville: pas de trajet entre l'atelier et la kermesse du samedi, et le dimanche des 3-6 ans se joue au même endroit. Les autres lieux concernent surtout les séances adultes et les soirées, à choisir en fonction du programme du jour.
+
+En pratique, une famille qui découvre le festival peut s'en tenir à un plan simple: le samedi après-midi au Quartz pour les 5-12 ans, atelier puis kermesse, et le dimanche à 16 h pour les 3-6 ans, en entrée libre. Les parents qui veulent prolonger par leurs propres écoutes ajouteront un pass journée ou quelques billets à 5 €, en réservant l'atelier et la kermesse à part, car ce sont les places les plus susceptibles de partir vite.
+
+## Dormir à Brest le week-end du festival
+
+Pour les familles qui viennent de plus loin et enchaînent le samedi au Quartz et le dimanche après-midi, un appart'hôtel évite de courir entre deux journées. L'[Appart'City Confort Brest](https://fr.trip.com/hotels/brest-hotel-detail-2534425/appart-city-brest/), rue du Vercors près de la place de Strasbourg, propose des studios et des appartements avec kitchenette, dont des formats pouvant accueillir jusqu'à six personnes, un parking payant sur place et l'arrêt de tramway Place de Strasbourg à quelques minutes à pied pour rejoindre le centre. Vérifiez le couchage exact, le tarif et les conditions d'annulation pour vos dates avant de réserver, car ils varient selon le type d'appartement choisi.
+
+Le dimanche matin, avant la séance des 3-6 ans à 16 h, les familles qui restent sur place peuvent aussi prolonger le week-end par [Océanopolis à Brest en famille](https://www.fam-space.fr/articles/sorties/oceanopolis-a-brest-en-famille-quels-espaces-visiter-et-comment-s-organiser/), en gardant une marge confortable pour revenir au Quartz.
+
+
+### Destination en cours
+
+- Branche: automation/destination-20261010-0720-vincennes
+- HEAD: content: destination candidate Vincennes
+
+---
+result: enriched
+kind: city
+name: "Vincennes"
+url: "/destinations/ile-de-france/val-de-marne/vincennes/"
+intro:
+  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
+sections:
+  - title: "Une journée sur place : associer le château au Parc floral"
+    paragraphs:
+      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
+      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
+  - title: "Sur deux jours, garder le zoo pour une autre sortie"
+    paragraphs:
+      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
+      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
+  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
+    paragraphs:
+      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
+accommodation:
+  title: "Où dormir selon les sorties prévues ?"
+  paragraphs:
+    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
+sources:
+  - title: "Fam Space - Destination Vincennes et ses deux articles"
+    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Château de Vincennes en famille"
+    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
+    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
+    accessedAt: "2026-10-10"
+  - title: "Ville de Paris - Parc floral de Paris"
+    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Informations pratiques"
+    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
+    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
+    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Services et conseils de visite"
+    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
+    accessedAt: "2026-10-10"
+---
+
+### Destination en cours
+
+- Branche: automation/destination-20261013-0112-haut-rhin
+- HEAD: content: destination Haut-Rhin enrichment candidate
+
+---
+result: enriched
+kind: department
+name: "Haut-Rhin"
+url: "/destinations/grand-est/haut-rhin/"
+intro:
+  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
+sections:
+  - title: "Colmar pour les villages, Mulhouse pour les musées"
+    paragraphs:
+      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
+      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
+  - title: "Deux parcs à Ungersheim : prévoir deux journées"
+    paragraphs:
+      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
+      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
+  - title: "Ne pas confondre train et bus touristique"
+    paragraphs:
+      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
+accommodation:
+  title: "Où se baser dans le Haut-Rhin ?"
+  paragraphs:
+    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
+sources:
+  - title: "Fam Space - Haut-Rhin"
+    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
+    accessedAt: "2026-10-13"
+  - title: "Mulhouse Tourisme - Transports en commun"
+    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
+    accessedAt: "2026-10-13"
+  - title: "Parc du Petit Prince - Informations pratiques"
+    url: "https://parcdupetitprince.com/infos-pratiques"
+    accessedAt: "2026-10-13"
+  - title: "Écomusée d'Alsace - Accès"
+    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
+    accessedAt: "2026-10-13"
+  - title: "Ville de Turckheim - Accès"
+    url: "https://www.turckheim.fr/acces-et-plan/"
+    accessedAt: "2026-10-13"
+  - title: "Office de tourisme de Colmar - Kut'zig"
+    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
+    accessedAt: "2026-10-13"
+---
+
+### Phase 1 - refresh
+
+Écris `radar-request.md` avec seulement la décision éditoriale:
+
+```yaml
+---
+action: start
+mode: refresh
+targetUrl: "/articles/categorie/slug/"
+decision: "Décision précise du lecteur à mieux servir"
+affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
+
+### Phase 1 - opportunity
+
+Écris le minimum éditorial nécessaire au futur article:
+
+```yaml
+---
+action: start
+mode: opportunity
+title: "Titre de travail"
+subtitle: "Sous-titre utile"
+summary: "Résumé"
+category: sorties
+location:
+  city: "Ville"
+  department: "Département"
+  region: "Région"
+keywords:
+  - "mot-clé utile"
+sources:
+  - title: "Source officielle"
+    url: "https://..."
+gscSignal: strong_page
+gscSourceUrl: "/articles/categorie/page-forte/"
+decision: "Décision précise du lecteur"
+affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
 
 ## Écriture autorisée
 
