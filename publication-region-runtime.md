@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,78 +16,134 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Château de Langeais en famille (Indre-et-Loire, Centre-Val de Loire), catégorie activites. Titre de travail : « Château de Langeais en famille : pont-levis, mariage royal et parc au bord de la Loire ». Angle : une forteresse médiévale très meublée, lisible pour les enfants, qui se visite en une demi-journée sans la foule des très grands châteaux, avec un vrai parc pour souffler. Le château, au centre de Langeais, présente des appartements de la fin du XVe siècle, la reconstitution du mariage de Charles VIII et d'Anne de Bretagne avec des personnages de cire, un pont-levis encore en fonctionnement et un parc avec aire de jeux, cabane perchée et belvédère sur la Loire.
-
-## Besoin du lecteur
-Savoir ce que les enfants vont réellement voir et comprendre, combien de temps prévoir (environ 1 h 30 pour le château et le parc selon l'offre de visite libre), à partir de quel âge la visite accroche, comment gérer poussette et bébé, quoi faire dans le parc, et comment organiser la sortie depuis Tours ou en train (gare de Langeais à 5 minutes à pied selon le site officiel). Le lecteur doit aussi pouvoir comparer le tarif famille officiel et le billet partenaire, et savoir que le château est ouvert en décembre (tous les jours de 10 h à 17 h en 2026, dernier accès une heure avant la fermeture), ce qui en fait une sortie d'hiver crédible.
-
-## Valeur éditoriale
-Distinguer Langeais des châteaux Renaissance déjà très couverts par Fam Space (Chambord, Chenonceau, Azay-le-Rideau, Villandry, Amboise, Clos Lucé) : ici, l'intérêt familial est la vie quotidienne d'un grand seigneur à la fin du Moyen Âge, racontée salle par salle avec des fiches explicatives, plus le mariage royal reconstitué qui donne un récit concret aux enfants. Ajouter les arbitrages pratiques que les pages officielles dispersent : poussettes interdites dans les salles mais dépôt à l'entrée et espace bébé, pique-nique possible dans le parc, chiens en laisse acceptés hors nocturnes, tarif famille 2026 de 32 € pour 2 parents et 2 enfants, gratuit pour les moins de 6 ans, enfant 6-17 ans à 7 € et adulte à 12 €. Ne pas présenter le château comme « le plus meublé » sans source officielle vérifiée en phase 2.
-
-## Affiliation
-- Billets, offre principale vérifiée le 26 décembre 2026 : GetYourGuide, « Langeais : Visite libre du Château de Langeais », billet valable 1 jour, visite libre du château avec fiches explicatives et application de visite, parc inclus, durée annoncée 1 h 30, à partir de 12 €, billet à échanger à l'accueil du château, annulation gratuite jusqu'à 24 heures avant selon la page. URL exacte : https://www.getyourguide.com/fr-fr/langeais-l207359/langeais-visite-libre-du-chateau-de-langeais-t1502925/
-- Hébergement secondaire, pour transformer la sortie en week-end : page Expedia.fr des hôtels à Langeais vérifiée existante, https://www.expedia.fr/Langeais-Hotel.d6023381.Voyage-Guide-Hotels ; en phase 2, ne retenir un établissement précis que si sa capacité familiale (chambre pour 4, couchages, parking) est vérifiée sur sa fiche, sinon garder une recommandation conditionnelle sans affirmation de tarif ni de disponibilité.
-
-## Sources de départ
-- Site officiel du château, informations pratiques (tarifs 2026, horaires 2026, accès, services familles, poussettes, parc) : https://chateau-de-langeais.com/informations-pratiques/
-- Site officiel du château, page d'accueil (présentation du château et du parc) : https://chateau-de-langeais.com/
-- Institut de France, propriétaire du château (présentation et horaires, à recouper avec le site officiel car ses tarifs affichés diffèrent) : https://www.institutdefrance.fr/lepatrimoine/chateau-de-langeais/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Château de Langeais en famille: pont-levis, mariage royal et parc au bord de la Loire"
+subtitle: "Une forteresse meublée de la fin du Moyen Âge, à visiter en une demi-journée depuis Tours"
+summary: "À Langeais, les enfants traversent un vrai pont-levis, découvrent des salles meublées et le mariage de Charles VIII, puis soufflent dans le parc."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "château de Langeais en famille"
+  - "visiter le château de Langeais avec des enfants"
+  - "château de la Loire en famille"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Langeais"
+  department: "Indre-et-Loire"
+  region: "Centre-Val de Loire"
+reviewAt: "2027-01-02"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Château de Langeais, informations pratiques: tarifs et horaires 2026, accès et services"
+    url: "https://chateau-de-langeais.com/informations-pratiques/"
+  - title: "Château de Langeais, visiteurs individuels: visite, mariage royal et pont-levis"
+    url: "https://chateau-de-langeais.com/visiteurs-individuels/"
+  - title: "Château de Langeais, site officiel"
+    url: "https://chateau-de-langeais.com/"
+  - title: "Institut de France, château de Langeais: présentation et historique"
+    url: "https://www.institutdefrance.fr/lepatrimoine/chateau-de-langeais/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Le château de Langeais se dresse au centre de Langeais, en Indre-et-Loire, sur un promontoire au-dessus de la Loire, entre Tours et Saumur. C'est un château fort de la fin du Moyen Âge, reconstruit au XVe siècle, dont les salles sont meublées comme une demeure seigneuriale de l'époque. Pour une famille, son intérêt tient à cette lisibilité: les enfants ne traversent pas des pièces vides, ils voient comment on dormait, mangeait et recevait chez un grand seigneur, avant de ressortir dans un parc arboré.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+La visite libre du château et du parc dure environ 1 h 30 selon le [site officiel](https://chateau-de-langeais.com/visiteurs-individuels/). C'est un format de demi-journée tranquille, qui se combine bien avec une balade dans Langeais ou une autre étape de la Loire, sans exiger l'endurance des très grands domaines.
+
+## Ce que les enfants voient vraiment
+
+L'entrée donne le ton: le pont-levis est encore actionné manuellement à l'ouverture et à la fermeture du château. Le site officiel le présente comme l'un des derniers dans ce cas. Arriver tôt ou repartir en fin de journée permet donc, avec un peu de chance sur l'horaire, de voir la manœuvre plutôt que de seulement traverser le pont.
+
+À l'intérieur, une quinzaine de salles sont aménagées avec du mobilier sculpté, des coffres, des lits, des tapisseries des XVe et XVIe siècles et des objets du quotidien reconstitués. Des fiches de visite sont disponibles dans chaque salle, et une application sert d'audioguide. Pour les enfants, ce sont les détails concrets qui accrochent: la taille des lits, les serrures ouvragées des coffres, la vaisselle et les mets sur les tables.
+
+Le moment fort reste la reconstitution du mariage de Charles VIII et d'Anne de Bretagne, célébré à Langeais le 6 décembre 1491, comme le rappelle l'[Institut de France](https://www.institutdefrance.fr/lepatrimoine/chateau-de-langeais/), propriétaire du château. La cérémonie est mise en scène avec des personnages en cire, en son et lumière, pour une durée de 10 minutes. Ce récit donne aux enfants une histoire précise à retenir, bien plus parlante qu'une date apprise dans un couloir.
+
+Le parcours passe aussi par le chemin de ronde sur mâchicoulis, ces ouvertures qui permettaient de défendre le pied des murs. Côté parc, on découvre les jardins d'inspiration médiévale et le chantier du donjon reconstitué au temps des bâtisseurs de l'an Mil, avec échafaudage et engins de levage: une façon très visuelle de comprendre comment on construisait une forteresse il y a mille ans.
+
+## Le parc, pour souffler après les salles
+
+Le parc, planté de cèdres et de séquoias, fait partie de la visite. Il compte une aire de jeux, une cabane perchée et un belvédère sur la Loire. Le pique-nique y est possible, ce qui évite de ressortir chercher un restaurant si les enfants ont faim juste après les salles. En cas de pluie, le site officiel indique aussi la halle du centre-ville, à 2 minutes à pied.
+
+C'est cet enchaînement qui rend Langeais adapté aux plus jeunes: un intérieur dense mais pas interminable, puis de l'espace pour courir. Les chiens en laisse sont acceptés sur tout le site, sauf pendant les nocturnes.
+
+## Avec un bébé ou une poussette
+
+Les poussettes sont interdites dans les salles du château. Prévoyez un porte-bébé pour la visite intérieure: la poussette et les bagages peuvent être déposés à l'entrée. Une table à langer est à disposition dans les toilettes du château.
+
+Le bâtiment reste un édifice médiéval classé: l'accès en fauteuil roulant n'est possible qu'au rez-de-chaussée, sur rendez-vous, avec un accompagnant, et une tablette remise à l'accueil permet de visiter virtuellement le reste. Les [informations pratiques officielles](https://chateau-de-langeais.com/informations-pratiques/) détaillent ces conditions, à lire avant de venir si c'est votre situation.
+
+## Tarifs et horaires en 2026
+
+En 2026, l'entrée coûte 12 € pour un adulte et 7 € pour un enfant de 6 à 17 ans. L'entrée est gratuite pour les moins de 6 ans. Le tarif famille, pour 2 parents et 2 enfants, est de 32 €: il vaut le coup dès que vos deux enfants ont plus de 6 ans, puisque les entrées séparées reviendraient à 38 €. Le supplément pour une visite guidée est de 2 € par personne, dans la limite des places.
+
+Les horaires varient selon la saison. En décembre 2026, le château ouvre tous les jours de 10 h à 17 h, avec des horaires élargis pendant les vacances de Noël: le site officiel annonce, du 19 décembre au 3 janvier, une ouverture de 9 h 30 à 18 h 30, sauf le 25 décembre et le 1er janvier, de 14 h à 17 h. Le dernier accès se fait une heure avant la fermeture. En juillet et août, l'ouverture va jusqu'à 19 h. Vérifiez l'horaire du jour de votre visite sur le [site officiel](https://chateau-de-langeais.com/), car janvier, par exemple, n'ouvre que les week-ends.
+
+Cette ouverture hivernale fait de Langeais une sortie crédible en plein hiver, quand beaucoup de sites de plein air sont fermés ou peu agréables avec des enfants.
+
+## Venir depuis Tours, en voiture ou en train
+
+Langeais est à 25 minutes de Tours par l'A85, direction Saumur, sortie n° 7. Un parking visiteurs gratuit se trouve rue Foulque Nerra, à proximité du château, avec aussi un parking à vélos le long du château pour ceux qui suivent l'itinéraire de la Loire à vélo.
+
+En train, la gare de Langeais est à 5 minutes à pied du château, avec des correspondances régulières vers Tours et Saumur. C'est une option simple pour une sortie sans voiture depuis Tours, et le site officiel signale une réduction sur présentation du titre de transport TER Centre-Val de Loire: renseignez-vous à l'accueil avant de payer vos entrées.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -112,8 +168,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
