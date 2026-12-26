@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,89 +14,136 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Morbihan
 - Région: Bretagne
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Titre de travail : « Huîtres du Morbihan en famille : les découvrir à Ostréapolis, les goûter chez l'ostréiculteur et les cuisiner chaudes à la maison ».
-
-Angle principal : aider les familles qui hésitent devant une huître crue à faire une première découverte progressive et concrète dans le Morbihan. Ostréapolis, au Tour-du-Parc, est le centre d'interprétation dédié à l'ostréiculture et aux produits de la mer : parcours interactif sur le cycle de l'huître, manipulation des poches, conduite d'une barge et apprentissage de l'ouverture. Le centre propose aussi des ateliers cuisine animés par un chef, mais leur programmation, leurs dates, leurs âges et leurs prix varient : les vérifier avant de les présenter, et ne pas en faire le coeur familial de l'article sans confirmation. L'article enchaîne ensuite sur une dégustation ou un achat chez un ostréiculteur proche, puis sur une préparation chaude simple à la maison, par exemple des huîtres gratinées au beurre demi-sel, à l'échalote et à la chapelure, pour les enfants et les adultes qui ne veulent pas les manger crues.
-
-Faits de départ vérifiés le 26 décembre 2026 : de mi-novembre à fin mars, Ostréapolis ouvre du mercredi au dimanche de 14 h à 18 h, avec fermeture les 25 décembre, 1er janvier et 1er mai ; le parking gratuit est à environ 150 m ; la visite complète est accessible en fauteuil roulant. La fiche de Golfe du Morbihan Vannes Tourisme indique 7 € adulte et 5 € enfant de 10 à 17 ans pour l'exposition permanente, 10 € et 8 € pour le billet couplé, et la gratuité pour les moins de 10 ans : tarifs à revérifier en phase 2 avant publication. Les Viviers de Banastère, au Tour-du-Parc, sont à 1,3 km selon Ostréapolis ; l'office de tourisme indique une vente directe et une dégustation ouvertes toute l'année, six jours sur sept d'octobre à mars, et des visites de chantier suivies d'une dégustation sur réservation auprès de l'office.
-
-## Besoin du lecteur
-Le lecteur doit pouvoir organiser une demi-journée gourmande d'hiver ou de mi-saison sans improviser : savoir ce que les enfants vont réellement faire à Ostréapolis, quels jours venir, combien prévoir, où goûter ou acheter des huîtres ensuite, et comment choisir un calibre selon l'usage, petit calibre pour une première dégustation crue et calibre plus gros pour une recette chaude. Il doit aussi comprendre les gestes qui comptent à la maison : conserver les huîtres au frais en respectant l'étiquette et la chaîne du froid, écarter une huître qui ne réagit pas, réserver l'ouverture au couteau à un adulte, et proposer une version chaude simple sans forcer les enfants à manger cru. L'article doit donner une alternative claire pour les enfants qui ne goûteront pas : observer, toucher, apprendre, puis participer à la garniture du gratin ou choisir un autre produit de la mer chez l'ostréiculteur.
-
-## Valeur éditoriale
-Fam Space peut relier trois moments que les sources traitent séparément : comprendre le métier et le produit, goûter au plus près des parcs, puis cuisiner simplement à la maison. C'est un sujet local du Morbihan, utile en hiver quand les huîtres sont au centre des tables, et différent du goûter breton aux Halles des Lices à Vannes déjà publié. La valeur tient aux distinctions pratiques : cru ou chaud, calibre selon l'usage, visite libre ou atelier, dégustation sur place ou bourriche à emporter, et ce que les enfants peuvent faire à chaque étape. Ne pas transformer l'article en simple fiche Ostréapolis ni en recette isolée : garder le fil famille, du chantier ostréicole à l'assiette.
-
-## Affiliation
-Aucune offre de billet partenaire vérifiée pour Ostréapolis : la billetterie reste celle du centre et de l'office de tourisme. Ne pas inventer de billet partenaire.
-
-Hébergement secondaire, pour transformer la sortie en week-end sur la presqu'île de Rhuys et cuisiner les huîtres achetées sur place :
-- Trip.com (secours hébergement) : Logis Hôtel la Croix du Sud, 6 rue de Pencadenic, 56370 Le Tour-du-Parc, dans la même commune qu'Ostréapolis. La fiche consultée mentionne notamment une suite familiale de 2 chambres. URL exacte : https://fr.trip.com/hotels/le-tour-du-parc-hotel-detail-23016802/la-croix-du-sud/ . Prix, disponibilités et conditions d'annulation à revérifier à la réservation, sans les affirmer dans l'article.
-- Abritel : locations de vacances à Sarzeau, à environ 15 minutes du Tour-du-Parc selon Ostréapolis, pour les familles qui veulent une cuisine équipée. URL exacte : https://www.abritel.fr/d/22755/sarzeau . Choisir en phase suivante une annonce précise adaptée aux familles si le lien est retenu, avec capacité, couchages et cuisine vérifiés sur la fiche.
-
-Ne pas ajouter de croisière ni d'activité sans rapport direct avec la découverte des huîtres.
-
-## Sources de départ
-- Ostréapolis, page d'accueil officielle : parcours, ouverture d'une huître et ateliers cuisine animés par un chef. https://www.ostreapolis.bzh/
-- Ostréapolis, informations pratiques officielles : horaires par saison, accès, parking, accessibilité et dégustations proches. https://ostreapolis.bzh/informations-pratiques/
-- Golfe du Morbihan Vannes Tourisme, fiche Ostréapolis : contenu du parcours, horaires et tarifs, dont gratuité des moins de 10 ans, à revérifier. https://www.golfedumorbihan.co.uk/fiche/ostreapolis-centre-d-interpretation-de-l-huitre-en/
-- Golfe du Morbihan Vannes Tourisme, Les Viviers de Banastère : vente directe, dégustation et visites de chantier sur réservation. https://www.golfedumorbihan.bzh/fiche/les-viviers-de-banastere-degustation-huitres/
-- DGCCRF, dépliant sur la chaîne du froid : conservation des poissons, crustacés et mollusques. https://www.economie.gouv.fr/files/files/directions_services/dgccrf/documentation/publications/depliants/depliant-chaine-du-froid-07-2018.pdf
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "cuisine"
+title: "Huîtres du Morbihan en famille: Ostréapolis, dégustation et version gratinée"
+subtitle: "Au Tour-du-Parc, découvrir le métier avant de goûter cru ou de cuisiner chaud à la maison"
+summary: "À Ostréapolis, les enfants manipulent et comprennent l'huître, puis la famille choisit: dégustation chez l'ostréiculteur ou gratin simple à la maison."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "huîtres Morbihan famille"
+  - "Ostréapolis Tour-du-Parc"
+  - "huîtres gratinées enfants"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Le Tour-du-Parc"
+  department: "Morbihan"
+  region: "Bretagne"
+reviewAt: "2027-04-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Ostréapolis, centre d'interprétation de l'huître"
+    url: "https://www.ostreapolis.bzh/"
+  - title: "Ostréapolis, informations pratiques"
+    url: "https://ostreapolis.bzh/informations-pratiques/"
+  - title: "Golfe du Morbihan Vannes Tourisme, fiche Ostréapolis"
+    url: "https://www.golfedumorbihan.co.uk/fiche/ostreapolis-centre-d-interpretation-de-l-huitre-en/"
+  - title: "Golfe du Morbihan Vannes Tourisme, Les Viviers de Banastère"
+    url: "https://www.golfedumorbihan.bzh/fiche/les-viviers-de-banastere-degustation-huitres/"
+  - title: "DGCCRF, les huîtres: comment les choisir et les conserver"
+    url: "https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Huitres"
+  - title: "Comité national de la conchyliculture, dénomination et classification des huîtres creuses"
+    url: "https://pro.crc-charentemaritime.com/sites/src-poitoucharentes.com/files/pdf/deliberation_ndeg227_du_14.06.2024_accord_interpro_denomination_classification_0.pdf"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Une huître crue peut impressionner un enfant, et pas seulement lui. Au Tour-du-Parc, commune ostréicole de la presqu'île de Rhuys, Ostréapolis permet de commencer autrement: comprendre comment l'huître grandit et comment on l'élève, avant de décider si on la goûte, et sous quelle forme. La sortie se prolonge facilement chez un ostréiculteur proche, puis à la maison avec une version chaude pour ceux qui ne veulent pas du cru.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## À Ostréapolis, on touche avant de goûter
+
+[Ostréapolis](https://www.ostreapolis.bzh/) est un centre d'interprétation dédié à l'ostréiculture et aux produits de la mer. Dans l'exposition permanente, les enfants suivent le parcours de l'huître, de la larve au naissain, manipulent des poches comme celles que les ostréiculteurs posent sur les parcs, barrent une barge au milieu des parcs et apprennent même le geste d'ouverture. C'est ce côté concret qui rend la visite intéressante pour une famille hésitante: on voit le travail, les outils et le temps qu'il faut, trois à quatre années de culture avant la douzaine dans l'assiette selon la DGCCRF, avant de parler goût.
+
+Le centre propose aussi des ateliers cuisine animés par un chef et des ateliers pour petits et grands. Leur programmation varie selon les dates, les âges et les prix: regardez l'agenda du moment avant de promettre un atelier aux enfants, et considérez la visite libre comme le socle de la sortie.
+
+## Jours, horaires et budget
+
+D'après les [informations pratiques officielles](https://ostreapolis.bzh/informations-pratiques/), de mi-novembre à fin mars, Ostréapolis ouvre du mercredi au dimanche de 14 h à 18 h. D'avril à juin et de septembre à mi-novembre, les horaires sont de 10 h à 13 h et de 14 h à 18 h, toujours du mercredi au dimanche. En juillet et août, le centre ouvre tous les jours de 10 h à 18 h. Il ferme les 25 décembre, 1er janvier et 1er mai.
+
+Côté tarifs, la [fiche de Golfe du Morbihan Vannes Tourisme](https://www.golfedumorbihan.co.uk/fiche/ostreapolis-centre-d-interpretation-de-l-huitre-en/) indique 7 € par adulte et 5 € par enfant de 10 à 17 ans pour l'exposition permanente, 10 € et 8 € pour le billet couplé avec l'exposition temporaire, et la gratuité pour les moins de 10 ans. Pour une famille avec de jeunes enfants, l'exposition permanente suffit souvent à occuper l'après-midi, surtout si la suite de la sortie se joue chez l'ostréiculteur.
+
+Le parking gratuit se trouve à environ 150 m, à l'espace Derennes. La visite complète est accessible en fauteuil roulant, avec un parking PMR gratuit. Un espace pique-nique se trouve à quelques mètres de l'entrée, pratique si vous arrivez avant l'ouverture de 14 h en saison froide.
+
+## Ensuite, goûter ou acheter chez l'ostréiculteur
+
+Ostréapolis signale les [Viviers de Banastère](https://www.golfedumorbihan.bzh/fiche/les-viviers-de-banastere-degustation-huitres/) à 1,3 km, et d'autres dégustations chez les ostréiculteurs à la cale de Pencadénic, à 2,4 km. Aux Viviers de Banastère, chantier ostréicole du Tour-du-Parc, la vente directe et la dégustation en terrasse sont ouvertes toute l'année: tous les jours d'avril à septembre, et six jours sur sept, du mardi au dimanche, d'octobre à mars, selon l'office de tourisme. Des visites du chantier suivies d'une dégustation sont aussi proposées sur réservation auprès de l'office.
+
+Pour une première fois, la dégustation sur place a un avantage simple: chacun goûte une huître, sans s'engager sur une bourriche entière. Les enfants qui ne veulent pas goûter peuvent observer le chantier et choisir autre chose dans l'espace de vente, où l'on trouve aussi d'autres coquillages, poissons et crustacés de la pêche locale. Si la famille est convaincue, repartez avec une bourriche pour la version chaude du soir.
+
+## Choisir le calibre selon l'usage
+
+Le numéro d'une huître creuse indique son poids, à l'envers de ce qu'on imagine: plus le numéro est petit, plus l'huître est grosse. La [classification de la profession](https://pro.crc-charentemaritime.com/sites/src-poitoucharentes.com/files/pdf/deliberation_ndeg227_du_14.06.2024_accord_interpro_denomination_classification_0.pdf) va du n° 5, de 30 à 45 g, au n° 0, de plus de 150 g. Le n° 3, de 66 à 85 g, est le calibre courant.
+
+Pour une première dégustation crue, un petit calibre, n° 4 ou n° 5, donne une bouchée plus facile. Pour une recette chaude, prenez plus gros, n° 2 ou n° 1: la chair reste présente après le passage au four. Demandez conseil au vendeur en expliquant l'usage, cru ou cuit, plutôt que de choisir au seul prix de la douzaine.
+
+## À la maison: conserver, vérifier, puis gratiner
+
+Lisez l'étiquette sanitaire de la bourriche: elle indique la date de conditionnement, le nom du producteur et la mention que les coquillages doivent être vivants au moment de l'achat, ou une date limite de consommation. La [DGCCRF](https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Huitres) recommande de garder les huîtres bien à plat, sans jamais les retourner pour qu'elles ne se vident pas de leur eau, au frais entre 5 °C et 15 °C et à l'abri de la lumière, par exemple dans le bas du réfrigérateur. Elle indique une conservation de 4 à 5 jours dans ces conditions, et une ouverture juste avant la dégustation.
+
+L'ouverture au couteau reste un geste d'adulte, huître tenue dans un torchon. Écartez toute huître qui bâille, c'est-à-dire qui s'ouvre spontanément. Une fois ouverte, piquez légèrement le bord avec la pointe du couteau ou versez une goutte de citron: l'huître fraîche se rétracte un peu. Si elle ne réagit pas, elle est morte et ne se mange pas, crue ou cuite.
+
+Pour la version chaude, comptez 12 grosses huîtres. Ouvrez-les, jetez la première eau et détachez la chair sans la sortir de la coquille creuse. Posez les coquilles sur une plaque, calées sur du gros sel ou du papier aluminium froissé pour qu'elles restent droites. Sur chaque huître, déposez une noisette de beurre demi-sel ramolli mélangé à une échalote finement ciselée, puis une pincée de chapelure. C'est l'étape que les enfants peuvent faire, à la petite cuillère, une fois les huîtres ouvertes par un adulte. Enfournez à 200 °C pendant environ 8 à 10 minutes, jusqu'à ce que le beurre mousse et que la chapelure dore légèrement. Servez aussitôt, avec du pain et un quartier de citron pour ceux qui veulent.
+
+Le résultat change complètement l'expérience: le goût iodé reste, mais la texture crue qui bloque beaucoup d'enfants disparaît. Et si un enfant ne veut toujours pas, il aura au moins manipulé les poches, vu le chantier et préparé la garniture, ce qui fait déjà une vraie découverte du Morbihan ostréicole.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -125,4 +172,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
