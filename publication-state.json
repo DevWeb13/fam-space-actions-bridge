@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261226-1819-titre-de-travail-huitres-du-morbihan-en-famille-les-decouvrir-a-ostrea",
+  "lastProcessedCommit": "9dc6d7233ffb02fa35a28b40bc8a3e0c2bf028e4"
 }
