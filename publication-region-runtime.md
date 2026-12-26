@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,80 +16,130 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-La Pointe des Châteaux, à Saint-François, en famille : choisir le bon format selon l'âge des enfants. Titre de travail : « À Saint-François, découvrir la Pointe des Châteaux en famille, de la grande croix aux salines ». C'est l'extrémité est de la Grande-Terre, un site naturel classé au bout de la D118, à 11 km du bourg de Saint-François : falaises calcaires battues par l'Atlantique, grande croix du Morne Pavillon, salines et zones humides à oiseaux, anses de sable et vues sur La Désirade et Petite-Terre. L'article doit aider à choisir entre la montée courte à la croix, le sentier côtier complet et la grande boucle en vélo électrique depuis Sainte-Anne, plutôt que de présenter le site comme une simple halte photo.
-
-## Besoin du lecteur
-Comprendre ce qu'on voit réellement sur place et combien de temps y consacrer avec des enfants : montée à la croix en une quinzaine de minutes depuis le parking selon le Comité du tourisme, version Morne Pavillon d'environ 2 km, ou sentier complet de 10,9 km et 3 heures depuis l'Anse à la Gourde selon la fiche Rando Guadeloupe du Parc national. Savoir où se baigner et où ne pas le faire (baignade et parking non surveillés, courants à l'Anse des Châteaux), quoi prévoir contre le vent et le soleil (peu d'ombre, eau, chaussures fermées plutôt que tongs sur la roche), comment venir (voiture par la D118, bus Karu'lis ligne SF1 à revérifier), et quelles règles protègent le site : rester sur les sentiers balisés, berges des salines interdites du 1er avril au 15 août pendant la nidification, chiens et chats interdits même en laisse, mancenilliers à sève toxique signalés par un tronc marqué en rouge. Le lecteur doit aussi savoir que, de décembre à avril, on peut guetter les baleines à bosse depuis le Morne Pavillon, sans promesse d'observation.
-
-## Valeur éditoriale
-Le sujet n'a pas été traité dans les articles récents de la région, dominés par la mer côté Basse-Terre et les îles du sud. Fam Space peut apporter le tri que les pages touristiques ne font pas : trois formats de visite classés par âge et endurance, l'observatoire ornithologique inauguré en mars 2025 sur la Petite Saline (Conservatoire du littoral), la protection renforcée en mars 2026 de la dernière saline non protégée du site, le passé amérindien de l'Anse à la Gourde, et les erreurs à éviter avec des enfants (falaises sans barrière, baignade non surveillée, sentier complet trop long pour des petits). Distinguer clairement ce qui relève du site libre et gratuit et ce qui relève de l'offre vélo payante.
-
-## Affiliation
-- GetYourGuide, offre vérifiée ce jour : « Guadeloupe : Aventure à la Pointe des Châteaux en vélo électrique », produit t1105785, notée 4,4 sur 49 avis, à partir de 50 € relevés sur les pages GetYourGuide en français. Boucle autonome d'environ 50 km au départ de Sainte-Anne, avec itinéraire GPS sur téléphone, 13 km de pistes cyclables, arrêts baignade, moulin et artisans ; vélos disponibles à la journée de 9 h à 17 h, autonomie annoncée de 70 km, sièges enfants sur demande pour les 6 mois à 5 ans. URL exacte relevée : https://activities.icelandair.com/en-au/grande-anse-guadeloupe-l142969/guadeloupe-pointe-des-chateaux-discovery-tour-by-e-bike-t1105785/ . À revérifier avant rédaction : âge minimum pour conduire le vélo électrique, sort des enfants de 6 à 13 ans (ni siège ni conduite), tarif enfant, conditions d'annulation. Ne pas présenter les 50 km comme adaptés à tous les enfants.
-- Hébergement secondaire, piste identifiée mais fiche partenaire exacte non retrouvée à ce passage : Village Pierre & Vacances Sainte-Anne, pointe du Helleux à Sainte-Anne, appartements jusqu'à 6 personnes, clubs enfants, piscines et accès plage, base pratique pour la boucle vélo au départ de Sainte-Anne. Chercher la fiche exacte sur booking.com ou expedia.fr à la phase suivante ; ne jamais utiliser expedia.com. Si la fiche reste introuvable, choisir un autre hébergement familial vérifiable à Sainte-Anne ou Saint-François plutôt que d'affirmer sans preuve.
-
-## Sources de départ
-- Parc national de la Guadeloupe, Rando Guadeloupe, fiche du sentier de la Pointe des Châteaux : itinéraire depuis l'Anse à la Gourde, 10,9 km, 3 h, 129 m de dénivelé, balisage jaune, recommandations salines et nidification, ligne SF1 Karu'lis. https://www.randoguadeloupe.gp/trek/9097-Sentier-de-la-Pointe-des-Chateaux
-- Comité du tourisme des Îles de Guadeloupe, présentation de la Pointe des Châteaux : 11 km de Saint-François, grande croix, histoire et géologie. https://www.lesilesdeguadeloupe.com/decouvrir/espaces-naturels/la-pointe-des-chateaux/
-- Comité du tourisme des Îles de Guadeloupe, randonnées : formats courts Morne Pavillon et Anse à la Gourde, salines fermées d'avril à août, baleines de décembre à avril. https://www.lesilesdeguadeloupe.com/experiences/randonnees/
-- Conservatoire du littoral, rapport d'activité 2025 : observatoire ornithologique de la Pointe des Châteaux inauguré en mars 2025. https://www.conservatoire-du-littoral.fr/include/viewFilePublications.php?idtf=299&FICHIER=PUB_PDF
-- Conservatoire du littoral, communiqué du 20 mars 2026 : protection de la dernière saline non protégée de la Pointe des Châteaux. https://www.conservatoire-du-littoral.fr/include/viewFile.php?idtf=19258&path=e6%2F19258_162_2026-03-20_CP_affectations_Guadeloupe.pdf
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "À Saint-François, découvrir la Pointe des Châteaux en famille, de la grande croix aux salines"
+subtitle: "Montée courte, sentier côtier complet ou grande boucle à vélo: le bon format selon l'âge et l'endurance des enfants"
+summary: "À l'extrémité de la Grande-Terre, falaises, salines et grande croix se découvrent en quinze minutes ou en trois heures de marche."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Pointe des Châteaux en famille"
+  - "Saint-François Guadeloupe randonnée enfants"
+  - "sentier Pointe des Châteaux salines"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Saint-François"
+  department: "Guadeloupe"
+  region: "Guadeloupe"
+reviewAt: "2027-12-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Parc national de la Guadeloupe, Rando Guadeloupe, sentier de la Pointe des Châteaux"
+    url: "https://www.randoguadeloupe.gp/trek/9097-Sentier-de-la-Pointe-des-Chateaux"
+  - title: "Comité du tourisme des Îles de Guadeloupe, la Pointe des Châteaux"
+    url: "https://www.lesilesdeguadeloupe.com/decouvrir/espaces-naturels/la-pointe-des-chateaux/"
+  - title: "Comité du tourisme des Îles de Guadeloupe, randonnées"
+    url: "https://www.lesilesdeguadeloupe.com/experiences/randonnees/"
+  - title: "Conservatoire du littoral, rapport d'activité 2025"
+    url: "https://www.conservatoire-du-littoral.fr/include/viewFilePublications.php?idtf=299&FICHIER=PUB_PDF"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À l'extrémité est de la Grande-Terre, la Pointe des Châteaux termine la commune de Saint-François par une langue de calcaire battue par l'Atlantique. On y vient pour la grande croix du Morne Pavillon, les falaises découpées, les salines peuplées d'oiseaux et les vues sur La Désirade et Petite-Terre. Le site se trouve à 11 km du bourg de Saint-François, au bout de la D118, et le [Comité du tourisme des Îles de Guadeloupe](https://www.lesilesdeguadeloupe.com/decouvrir/espaces-naturels/la-pointe-des-chateaux/) le présente comme un site naturel classé. Avec des enfants, tout dépend du format choisi: la pointe se visite en une courte montée, en vraie randonnée côtière, ou comme étape d'une longue journée à vélo. Ce n'est pas le même effort, ni la même journée.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## La montée à la croix, le format des petits
+
+Depuis le parking au bout de la D118, l'itinéraire balisé grimpe au Morne Pavillon en une quinzaine de minutes. Là-haut, la croix actuelle, installée en 2002, mesure 10 mètres de haut; une première croix avait été érigée en 1951. Une table d'orientation aide à repérer La Désirade au nord-est, Petite-Terre au sud-est, et par temps clair Marie-Galante et les Saintes. Le [Comité du tourisme](https://www.lesilesdeguadeloupe.com/experiences/randonnees/) décrit aussi une version Morne Pavillon d'environ 2 km, qui donne une idée plus complète du promontoire sans s'engager dans le grand sentier.
+
+C'est le format à retenir avec de jeunes enfants ou en fin de journée: l'essentiel du paysage tient en une heure, pauses comprises. Deux précautions changent tout. La montée se fait sur de la roche, sans ombre: chaussures fermées plutôt que tongs, eau et protection solaire sont indispensables, et les heures du milieu de journée sont les moins agréables. Et près des falaises, exposées au vent et aux vagues, les enfants restent à portée de main.
+
+De décembre à avril, le sommet sert aussi de poste d'observation pour guetter les baleines à bosse au large, jumelles à l'appui. Sans aucune promesse: c'est un bonus possible, pas le programme de la visite.
+
+## Le sentier côtier complet, pour les bons marcheurs
+
+La [fiche Rando Guadeloupe du Parc national](https://www.randoguadeloupe.gp/trek/9097-Sentier-de-la-Pointe-des-Chateaux) décrit un aller-retour de 10,9 km, environ 3 heures, 129 m de dénivelé, balisage jaune, au départ de la plage de l'Anse à la Gourde. Le chemin passe par la Pointe à la Gourde, la Pointe Tarare, les falaises, l'Anse à Plume, contourne la Grande Saline, longe l'Anse des Salines, traverse la D118 au niveau du parking, puis monte au Morne Pavillon jusqu'à la croix. Le retour se fait par le même itinéraire.
+
+Le dénivelé est faible, mais la distance et l'exposition au soleil et aux embruns en font une sortie pour des enfants déjà habitués à marcher trois heures. Pour des petits, mieux vaut couper le parcours: partir de l'Anse à la Gourde, profiter de la plage et des premiers points de vue, puis faire demi-tour. L'Anse à la Gourde mérite d'ailleurs le détour pour elle-même: sable blanc, mer protégée par une barrière de corail, et un passé amérindien documenté par des fouilles, avec des implantations successives pendant plus d'un millénaire.
+
+## Les salines, le cœur fragile du site
+
+Entre les falaises et la route, les salines sont des zones humides où limicoles, sternes, goélands, canards et sarcelles trouvent refuge, repos et lieux de reproduction. Depuis mars 2025, un observatoire ornithologique installé sur la rive de la Petite Saline permet d'observer cette avifaune sans déranger les écosystèmes, comme le rapporte le [Conservatoire du littoral](https://www.conservatoire-du-littoral.fr/include/viewFilePublications.php?idtf=299&FICHIER=PUB_PDF). C'est souvent le moment qui accroche les enfants: jumelles, oiseaux à identifier, et le contraste entre l'eau calme des salines et l'Atlantique qui frappe les falaises quelques centaines de mètres plus loin.
+
+Ce milieu impose des règles strictes, rappelées par le Parc national: rester sur les sentiers balisés, accès aux berges des salines interdit du 1er avril au 15 août pendant la nidification, chiens et chats interdits sur tout le site, même en laisse, et nourrissage des animaux interdit. Une visite au printemps ou au début de l'été se prépare donc en sachant que l'observation se fera depuis les sentiers et la plateforme, pas au bord de l'eau.
+
+## Où se baigner, et où ne pas le faire
+
+Le Parc national prévient clairement: parking et baignade ne sont pas surveillés. La baignade directement à la pointe est déconseillée en raison des courants forts et des rochers, notamment à l'Anse des Châteaux, au pied du parking. Pour une baignade en famille, le Comité du tourisme cite la plage des Salines, aux eaux protégées par un récif corallien, accessible à pied depuis le parking, et l'Anse à la Gourde, plus au sud, au cadre plus paisible. Dans les deux cas, aucun poste de secours ne surveille le plan d'eau: la vigilance des parents fait office de surveillance.
+
+## La grande boucle à vélo, une autre journée
+
+Depuis Sainte-Anne, une boucle autonome en vélo électrique d'environ 50 km rejoint la Pointe des Châteaux, avec itinéraire GPS sur téléphone, pistes cyclables, arrêts baignade et étapes chez des artisans. C'est une offre payante, très différente de la visite libre et gratuite du site, et sa distance la réserve aux familles dont les enfants peuvent tenir une longue journée de vélo ou voyager en siège enfant. Elle se prépare comme une excursion à part entière, pas comme un moyen d'accès à la pointe.
+
+## Venir et préparer la visite
+
+En voiture, on suit la D118 depuis Saint-François jusqu'à son extrémité, où un parking gratuit accueille les visiteurs; pour le grand sentier, le départ se fait au parking de la plage de l'Anse à la Gourde, en tournant à gauche environ 5,5 km après l'aérodrome. Le réseau de bus Karu'lis dessert aussi le site par la ligne SF1, entre la gare routière de Saint-François, le bourg, la Coulée et la Pointe des Châteaux: horaires à vérifier avant de compter dessus avec des enfants.
+
+Le bon choix tient donc en une question simple: combien de temps vos enfants marchent-ils avec plaisir, sous le soleil et dans le vent ? Quinze minutes de montée pour la croix et le panorama, une heure pour le Morne Pavillon, trois heures pour le sentier complet et les salines. Dans tous les cas, partez tôt le matin ou en fin d'après-midi, emportez plus d'eau que prévu, et gardez la baignade pour les anses abritées.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,8 +164,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
