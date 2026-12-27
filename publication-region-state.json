@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261227-1855-la-baignoire-de-josephine-et-les-fonds-blancs-du-francois-en-famille-e",
+  "lastProcessedCommit": "968b31a5f55ec14f70da0d87cdf0458a3cc082fd"
 }
