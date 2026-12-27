@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Composteur en Charente: comment s'équiper gratuitement et composter à la maison"
-subtitle: Calitom, GrandAngoulême et Grand Cognac proposent des solutions selon votre commune et votre logement.
-summary: En Charente, comment demander un composteur gratuit, où le retirer et quelles solutions choisir sans jardin pour recycler ses déchets de cuisine ?
+subtitle: Composteur de jardin gratuit selon votre collectivité, et aide de 40 € pour un lombricomposteur si vous n'avez pas de jardin.
+summary: En Charente, comment demander un composteur gratuit auprès de Calitom, GrandAngoulême ou Grand Cognac, et comment obtenir l'aide de 40 € pour un lombricomposteur en appartement ?
 slug: composteur-en-charente-comment-s-equiper-gratuitement-et-composter-a-la-maison
 status: published
 publishedAt: 2026-12-15T23:04:12+01:00
 updatedAt: null
 category: maison
-readingTime: 3
+readingTime: 4
 location:
   city: ""
   department: Charente
@@ -96,16 +99,14 @@ image:
   src: /images/articles/2026/12/composteur-en-charente-comment-s-equiper-gratuitement-et-composter-a-la-maison.webp
   alt: Bac de compostage en bois ouvert, avec des déchets végétaux à l'intérieur
 sources:
-  - title: Calitom - Demande de composteurs
-    url: https://www.calitom.fr/mes-demarches/demande-composteurs
+  - title: Calitom - Évolution de la collecte des déchets (novembre 2025)
+    url: https://www.calitom.com/sites/default/files/media/2025-10/livret-chgt-j-col-nov25-bd.pdf
   - title: GrandAngoulême - Le compostage individuel
     url: https://ppmv.grandangouleme.fr/reduire/le-compostage-individuel/
   - title: Grand Cognac - Réduire ses déchets
     url: https://www.grand-cognac.fr/vivre-et-participer/gestion-des-dechets/reduire-ses-dechets-cest-possible
-  - title: Grand Cognac - Trier ses déchets
-    url: https://prod-v2.grand-cognac.fr/vivre-et-participer/gestion-des-dechets/trier-ses-dechets
-  - title: Calitom - Demande de subvention
-    url: https://www.calitom.fr/mes-demarches/demande-subvention
+  - title: J'agis pour Réduire - Soutiens financiers
+    url: https://www.jagispourreduire.com/actus-outils/soutiens-financiers/
   - title: GrandAngoulême - Les déchets alimentaires
     url: https://ppmv.grandangouleme.fr/trier/les-dechets-alimentaires/
   - title: ADEME - 5 règles pour réussir son compost
@@ -114,7 +115,7 @@ sources:
     url: https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/composter-dechets-appartement
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/maison/(2026)/(12)/composteur-en-charente-comment-s-equiper-gratuitement-et-composter-a-la-maison/index.md
   targetSha: 6109b53888433f217af31c6943fa9056aad8f365
@@ -143,32 +144,55 @@ radar:
       - lombricompostage appartement
 ---
 
-## Mission retenue
-Refresh de l'article « Composteur en Charente: comment s'équiper gratuitement et composter à la maison », publié le 15 décembre 2026, jamais mis à jour.
+En Charente, vous pouvez demander un composteur individuel auprès du service qui gère les déchets de votre commune. Calitom, GrandAngoulême et Grand Cognac annoncent chacun une offre de composteur gratuit, avec des modalités de retrait différentes. Et si vous vivez en appartement sans jardin, une aide départementale de 40 € peut financer l'achat d'un lombricomposteur. Voici comment trouver le bon interlocuteur selon votre logement.
 
-## Pourquoi cette mission
-Candidat rapidDrop du snapshot du jour (22 impressions au pic des 17 au 19 décembre, 6 sur les 23 au 25 décembre, signal needs_query_check: la baisse ne prouve pas la cause). L'amélioration repose sur une lacune indépendante vérifiée le 27 décembre: pour les familles sans jardin, l'article mentionne seulement qu'un soutien financier au lombricomposteur existe, sans montant, sans conditions et sans démarche, alors que le programme départemental J'agis pour Réduire publie des modalités précises et directement actionnables. Les candidats devant lui sont déjà traités ou complets (Strasbourg rafraîchi le 11 décembre, Pass'Alsace mis à jour le 26 décembre, LAEP Yonne déjà détaillé avec ses fermetures de fin d'année).
+## À qui demander un composteur gratuit ?
 
-## Décision du lecteur
-Choisir la bonne voie selon son logement: composteur de jardin gratuit auprès de sa collectivité, ou lombricomposteur en appartement avec l'aide financière départementale, en sachant combien elle rembourse, qui peut la demander et quelles pièces fournir dans quel délai.
+**Dans les communes desservies par Calitom**, rapprochez-vous de votre mairie : le [livret de Calitom de novembre 2025](https://www.calitom.com/sites/default/files/media/2025-10/livret-chgt-j-col-nov25-bd.pdf) invite les habitants pas encore équipés à demander à leur mairie les modalités d'obtention gratuite d'un composteur. La mairie vous indiquera le modèle remis, si un bioseau est fourni et comment récupérer le matériel. Pour toute question, le numéro vert de Calitom est le 0 800 500 429.
 
-## Faits à traiter
-- Ajouter les modalités vérifiées le 27 décembre sur la page officielle J'agis pour Réduire: subvention de 40 € maximum pour l'achat d'un lombricomposteur et des vers, un seul achat par foyer, réservée aux Charentais sans jardin (seaux à compost et petit matériel exclus), fournisseur libre, demande en ligne sur le portail dédié, facture d'achat à adresser dans les 3 mois, RIB au nom de l'acheteur et justificatif de domicile de moins de 3 mois.
-- Clarifier le périmètre: l'article attribue aujourd'hui un soutien à GrandAngoulême et une aide à Calitom comme deux dispositifs distincts, alors que J'agis pour Réduire est le programme départemental de prévention coordonné par Calitom. Vérifier si les habitants de GrandAngoulême et du Grand Cognac relèvent de la même aide de 40 €, et ne pas présenter deux aides si c'est la même.
-- Revérifier les liens sources Calitom de l'article (calitom.fr), injoignables lors du contrôle du 27 décembre, et les remplacer par les pages officielles actuelles (jagispourreduire.com, calitom.com) si le constat se confirme.
-- Préserver ce qui fonctionne: les trois voies gratuites par collectivité (Calitom via la mairie, GrandAngoulême 400 litres gratuit un par foyer tous les cinq ans avec retrait à La Couronne, Grand Cognac 340 litres et bioseau sur rendez-vous), la prudence sur les grilles tarifaires datées, et les conseils de démarrage ADEME.
+**Dans les 38 communes de GrandAngoulême**, le [service déchets de l'agglomération](https://ppmv.grandangouleme.fr/reduire/le-compostage-individuel/) indique un premier composteur en plastique de 400 litres gratuit, dans la limite d'une unité par foyer tous les cinq ans. La grille disponible affiche aussi 50 € pour un premier modèle en bois de 600 litres et 40 € pour un composteur plastique supplémentaire, à régler par chèque à l'ordre du Trésor public. Les montants étant datés, vérifiez le tarif actuel au 0 800 77 99 20 avant de vous déplacer. Le retrait est indiqué au 103 route de Saint-Michel, à La Couronne, avec une pièce d'identité et un justificatif de domicile. Les horaires affichés sont du lundi au vendredi, de 9 h à 12 h et de 13 h 30 à 16 h 30.
 
-## Sources de départ
-- J'agis pour Réduire, soutiens financiers (modalités lombricomposteur vérifiées le 27 décembre): https://www.jagispourreduire.com/actus-outils/soutiens-financiers/
-- GrandAngoulême, compostage individuel: https://ppmv.grandangouleme.fr/reduire/le-compostage-individuel/
-- Grand Cognac, réduire ses déchets: https://www.grand-cognac.fr/vivre-et-participer/gestion-des-dechets/reduire-ses-dechets-cest-possible
-- ADEME, composter en appartement, déjà citée dans l'article.
+**Dans le Grand Cognac**, [l'agglomération](https://www.grand-cognac.fr/vivre-et-participer/gestion-des-dechets/reduire-ses-dechets-cest-possible) propose gratuitement un composteur en plastique recyclé de 340 litres et un bioseau de 7 litres. Inscrivez-vous auprès du service Prévention des déchets au 05 86 19 00 95 ou à [collecte.dechets@grand-cognac.fr](mailto:collecte.dechets@grand-cognac.fr). Le retrait se fait sur rendez-vous, au dépôt situé allée des 3 Jeannettes à Jarnac. Demandez au service les justificatifs à prévoir lors de votre inscription.
 
-## Affiliation
-Aucune affiliation naturelle: équipement fourni ou aidé par les collectivités locales. Ne pas ajouter de lien marchand pour un lombricomposteur, l'aide suppose un achat libre mais l'article doit rester un guide de service public.
+## Sans jardin : l'aide de 40 € pour un lombricomposteur
 
-## Continuations internes
-- L'article compostage en Charente-Maritime peut prendre le relais pour les lecteurs du département voisin, sans redévelopper ses dispositifs ici.
+<!-- article-image-body:01 -->
+
+![Petit lombricomposteur utilisé pour transformer des déchets organiques avec des vers](/images/articles/2026/12/composteur-en-charente-comment-s-equiper-gratuitement-et-composter-a-la-maison-body-01.webp)
+
+*Photo: [FotoFree](https://commons.wikimedia.org/wiki/File:Worm_compost_bin.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Un lombricomposteur utilise des vers pour transformer une partie des déchets de cuisine. Si vous n'avez pas de jardin, le programme départemental [J'agis pour Réduire](https://www.jagispourreduire.com/actus-outils/soutiens-financiers/) accorde une subvention de 40 € maximum pour l'achat d'un lombricomposteur et des vers. C'est une seule aide pour tout le département : elle vaut pour les Charentais, y compris à GrandAngoulême et dans le Grand Cognac, dont les collectivités participent au même programme coordonné par Calitom. Inutile donc de déposer deux demandes.
+
+Les conditions à retenir :
+
+- un seul achat aidé par foyer, réservé aux personnes sans jardin ;
+- les seaux à compost et le petit matériel de jardinage ou de bricolage sont exclus ;
+- le fournisseur est libre, vous achetez où vous voulez ;
+- la demande se fait en ligne sur le [portail dédié](https://calitom.mgcloud.fr/), dans les 3 mois qui suivent l'achat ;
+- il faut fournir la facture d'achat à votre nom, un RIB à votre nom et un justificatif de domicile de moins de 3 mois.
+
+Conservez donc votre facture dès l'achat : passé le délai de 3 mois, la demande n'est plus recevable.
+
+Si vous préférez ne pas garder de vers chez vous, demandez à votre mairie où se trouve le point de compostage partagé ou de collecte des déchets alimentaires le plus proche. À GrandAngoulême, l'agglomération a installé plus de 630 bornes à déchets alimentaires dans ses 38 communes et présente ses [sites de compostage et ses bornes de collecte](https://ppmv.grandangouleme.fr/trier/les-dechets-alimentaires/). Les déchets acceptés peuvent varier selon le dispositif. Consultez les consignes affichées avant d'y déposer vos restes.
+
+## Bien démarrer dans le jardin
+
+<!-- article-image-body:02 -->
+
+![Matières végétales en décomposition à l'intérieur d'un bac de compostage](/images/articles/2026/12/composteur-en-charente-comment-s-equiper-gratuitement-et-composter-a-la-maison-body-02.webp)
+
+<!-- /article-image-body:02 -->
+
+Installez le composteur sur la terre, dans un endroit qui reçoit du soleil et de l'ombre. Ajoutez des épluchures et du marc de café, puis mélangez-les avec des matières sèches comme des feuilles mortes ou du carton non souillé, déchiré en petits morceaux. Gardez une réserve de feuilles sèches à proximité pour pouvoir en ajouter au fil des apports.
+
+Selon les [conseils de l'ADEME](https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/regles-pour-reussir-compost), le compost doit rester humide sans être détrempé. Si une mauvaise odeur apparaît et que le mélange est très mouillé, ajoutez de la matière sèche et brassez pour faire circuler l'air. S'il est trop sec, humidifiez-le légèrement.
+
+En lombricomposteur, préparez une litière humide, installez les vers adaptés et attendez deux à trois semaines avant de commencer les apports de déchets coupés. L'[ADEME recommande](https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/composter-dechets-appartement) d'éviter notamment la viande, les produits laitiers, les agrumes, l'ail, les poireaux, les oignons et les restes très salés ou épicés. Placez le bac à l'abri du soleil direct et des températures extrêmes.
+
+Vous habitez de l'autre côté de la limite départementale ? Les dispositifs changent : voyez comment [composter en Charente-Maritime, avec ou sans jardin](/articles/maison/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin/).
 
 ## Article source exact à préserver et améliorer
 
