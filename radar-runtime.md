@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: Visiter le Théâtre antique d’Orange en famille
-subtitle: Du mur de scène aux jeux romains, un parcours choisi avec une étape au musée
-summary: Que découvrir au Théâtre antique d’Orange avec des enfants? Un parcours jusqu’au musée, les billets à comparer et les repères pour une visite en hiver.
+subtitle: Du mur de scène aux jeux romains, avec le vrai choix entre visite de jour, Odyssée Sonore et billet combiné
+summary: Que découvrir au Théâtre antique d’Orange avec des enfants? Un parcours jusqu’au musée, les horaires selon la saison et le budget famille pour la visite de jour, l’Odyssée Sonore ou le combiné.
 slug: visiter-le-theatre-antique-d-orange-en-famille
 status: published
 publishedAt: 2026-11-27T20:15:01+01:00
 updatedAt: null
 category: voyages
-readingTime: 5
+readingTime: 6
 publicationOrigin: region
 location:
   city: Orange
@@ -105,6 +108,8 @@ sources:
     url: https://www.ville-orange.fr/musee/
   - title: "Théâtre antique d’Orange: informations pratiques"
     url: https://theatre-antique.com/infos-pratiques/
+  - title: "Théâtre antique d’Orange: agenda"
+    url: https://theatre-antique.com/agenda/
   - title: "Théâtre antique d’Orange: visite en famille"
     url: https://theatre-antique.com/famille/
   - title: "Les Secrets du Théâtre: expérience en réalité virtuelle"
@@ -123,7 +128,7 @@ affiliate:
   destination: Orange
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/voyages/(2026)/(11)/visiter-le-theatre-antique-d-orange-en-famille/index.md
   targetSha: 8ceac7c8f4a1b3bfd8bc14cb0c91f0bc23109ce1
@@ -148,37 +153,94 @@ radar:
       - Théâtre antique d’Orange en famille
       - visite romaine avec enfants
       - Orange en hiver
+reviewAt: 2026-12-30
 ---
 
-## Mission retenue
-Refresh de l'article sur la visite du Théâtre antique d'Orange en famille, centré sur le choix du billet et l'organisation de la journée selon la saison.
+À Orange, dans le Vaucluse, le Théâtre antique impressionne d’abord par son immense mur de scène. Devant les gradins, les enfants peuvent imaginer les artistes et le public d’un spectacle romain. Le lieu accueille encore des concerts et des représentations: restauré au XIXe siècle, il a retrouvé sa vocation de scène après plusieurs siècles d’autres usages.
 
-## Pourquoi cette mission
-Article en chute rapide d'impressions dans le snapshot du jour, avec une lacune indépendante vérifiée sur la source officielle : l'article ne donne aucun prix pour l'Odyssée Sonore ni pour le billet combiné, alors que les dernières dates annoncées de la saison sont du 26 au 29 décembre 2026, donc en cours. Les articles médiathèques de l'Oise et de Strasbourg examinés avant lui sont déjà complets sur l'inscription et l'accès, et le Pass'Alsace Hiver a été mis à jour le 26 décembre 2026 : aucun refresh utile sur ces trois sujets ce passage.
+Avec des enfants d’âge scolaire, la visite peut relier les spectacles, la vie quotidienne des Romains et les traces qu’ils ont laissées dans la ville. Pour ce parcours, comptez à titre indicatif une heure à une heure et quart au théâtre, puis vingt à trente minutes au musée situé en face, avec une pause entre les deux.
 
-## Décision du lecteur
-Savoir, pour sa composition familiale et sa date, s'il faut prendre la visite de jour seule, ajouter l'Odyssée Sonore le soir ou choisir le combiné, et à quelle heure arriver pour enchaîner théâtre et musée sans rater l'audioguide.
+## Commencer par regarder la scène et les gradins
 
-## Faits à traiter
-- Ajouter les prix officiels de l'Odyssée Sonore relevés le 27 décembre 2026 sur la page informations pratiques du théâtre : 22 € plein tarif, 18 € pour les 7 à 17 ans, et un forfait famille affiché à 72 € et 80 € selon les cas. Vérifier en phase 2, sur la page française, à quoi correspondent exactement les deux montants du forfait avant d'écrire le calcul famille.
-- Ajouter de même le combiné visite des monuments et Odyssée Sonore : 32 € plein tarif, 26,50 € pour les 7 à 17 ans, forfait famille affiché à 109 € et 117 €, avec la même vérification des deux montants.
-- Préciser les dates restantes annoncées : Odyssée Sonore du 26 au 29 décembre 2026 selon l'agenda officiel du théâtre. Ne pas annoncer de dates 2027 sans source officielle datée.
-- Confirmer la règle des moins de 7 ans sur la source officielle : l'enfant peut assister au spectacle avec sa famille, mais sans casque ni smartphone, l'expérience équipée étant réservée aux 7 ans et plus. L'article le dit déjà, le garder et le formuler sans ambiguïté.
-- Ajouter l'heure limite de distribution des audioguides, 30 minutes avant la fermeture du site, décisive en hiver avec une fermeture à 17 h.
-- Compléter les horaires de saison du théâtre au-delà de l'hiver déjà traité : mars et octobre 9 h 30 à 17 h 30, avril, mai et septembre 9 h à 18 h, juin à août 9 h à 19 h, selon la page officielle. Garder la pause méridienne du musée d'octobre à mars.
-- Préserver ce qui fonctionne : le parcours scène et gradins, les alcôves école et jeux, le cadastre romain au musée, les tarifs de jour et le forfait famille de 38 €, l'accès, les escaliers et l'accessibilité, le lien vers le guide où dormir à Orange.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Théâtre antique d'Orange, informations pratiques, horaires et tarifs : https://theatre-antique.com/infos-pratiques/
-- Théâtre antique d'Orange, agenda et dates de l'Odyssée Sonore : https://theatre-antique.com/agenda/
-- Théâtre antique d'Orange, musée d'art et d'histoire : https://theatre-antique.com/musee-dart-et-dhistoire/
+![Mur de scène du Théâtre antique d’Orange et toiture de protection](/images/articles/2026/11/visiter-le-theatre-antique-d-orange-en-famille-body-01.webp)
 
-## Affiliation
-Conserver l'offre Tiqets existante pour l'entrée au théâtre et au musée avec audioguide, en revérifiant en phase 2 qu'elle couvre toujours les deux lieux et ses conditions d'annulation, et en la comparant honnêtement au forfait famille officiel. Conserver l'hébergement Booking.com existant, l'Hôtel Saint Jean, 1 cours Pourtoules à Orange, dont l'identité et l'adresse ont été recoupées le 27 décembre 2026 ; revérifier la chambre familiale pour quatre personnes en phase 2, tarifs et disponibilités en formulation conditionnelle. Ne pas ajouter de lien de réservation officiel concurrent dans le corps.
+*Photo: [Vivaverdi](https://commons.wikimedia.org/wiki/File:Orange-Roman_Theatre_with_new_stage_roof.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-- Le guide Orange avec des enfants, où dormir pour tout faire à pied, prend le relais sur le choix du quartier et les autres hébergements : ne pas le redévelopper ici.
-- Ne pas créer d'article séparé sur l'Odyssée Sonore : le choix du billet se traite dans cet article.
+<!-- /article-image-body:01 -->
+
+Avant de lancer l’audioguide, observez ensemble la scène, son mur et les gradins. Une question suffit à orienter le regard: où se plaçaient les artistes, et où s’installait le public?
+
+Le théâtre accueillait des tragédies et des comédies, mais aussi de la danse, de l’acrobatie et de la jonglerie, selon Vaucluse Tourisme. Les enfants ont ainsi plusieurs façons de l’imaginer en activité, même s’ils n’ont jamais assisté à une pièce.
+
+Choisissez ensuite quelques commentaires audio pour répondre à leurs questions. Depuis les gradins, si chacun peut emprunter les escaliers, la vue aide à comprendre la disposition de l’ensemble sans monter jusqu’en haut.
+
+## Passer des spectacles à l’école et aux jeux
+
+Dans les alcôves aménagées du monument, le parcours « Du génie romain au génie moderne » aborde notamment le théâtre, l’école, les lois, l’alimentation et les jeux.
+
+Après la découverte de la scène, proposez aux enfants de chercher une ressemblance avec leur quotidien et une différence qui les surprend. L’école et les jeux offrent un bon point de départ, mais laissez leurs questions guider la suite.
+
+Un autre parcours, « Les Légendes du Théâtre », raconte l’histoire des spectacles à travers des archives et des dispositifs immersifs. Il peut prolonger la visite pour les enfants attirés par la musique ou les coulisses.
+
+Les ateliers familiaux, comme la mosaïque ou la calligraphie, dépendent des périodes d’animation. Ne les promettez pas aux enfants sans confirmation pour votre date.
+
+## Au musée, s’arrêter devant le cadastre romain
+
+<!-- article-image-body:02 -->
+
+![Cadastre romain présenté sur un mur du musée d’art et d’histoire d’Orange](/images/articles/2026/11/visiter-le-theatre-antique-d-orange-en-famille-body-02.webp)
+
+*Photo: [Wombatjpw](https://commons.wikimedia.org/wiki/File:Musee_de_l%27Orange.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Le Musée d’art et d’histoire occupe un hôtel particulier face au théâtre. Parmi ses collections, le cadastre romain du Ier siècle permet d’aborder un aspect moins spectaculaire, mais très concret, de la vie antique: l’organisation des terres.
+
+Commandé par l’empereur Vespasien en 77 après J.-C., ce document décrit les propriétés foncières d’un vaste territoire. Comment répartir les terres? Comment retrouver les limites d’une parcelle? Ces questions donnent aux enfants une autre image des Romains que celle des empereurs et des grands monuments.
+
+Poursuivez vers les vestiges provenant du théâtre pour relier les deux visites. Le musée présente aussi l’histoire d’Orange à d’autres époques et des collections de beaux-arts: pour une étape courte, gardez ces salles en réserve.
+
+## Choisir son heure selon la saison
+
+Le théâtre ouvre de **9h30 à 17h** en novembre, décembre, janvier et février, de **9h30 à 17h30** en mars et octobre, de **9h à 18h** en avril, mai et septembre, et de **9h à 19h** de juin à août. Ces horaires peuvent être modifiés en soirée lors des répétitions et des spectacles. D’octobre à mars, le musée ouvre de **10h à 12h, puis de 14h à 17h**: c’est sa pause méridienne qui décide souvent de l’ordre de la visite.
+
+Autre heure à ne pas rater: la distribution des audioguides se termine **30 minutes avant la fermeture du site**, soit à 16h30 en hiver. Arriver à 16h45 avec des enfants, c’est donc visiter sans audioguide, ou pas du tout dans de bonnes conditions.
+
+En hiver, pour enchaîner les deux lieux, vous pouvez commencer le théâtre vers 14h, faire une courte pause, puis rejoindre le musée vers 15h30. Ce rythme laisse une dernière étape en intérieur après le monument à ciel ouvert.
+
+Par temps froid ou venteux, habillez-vous pour une visite ponctuée d’arrêts. Avec un tout-petit, raccourcissez surtout l’écoute et le passage dans les alcôves: l’observation du théâtre peut déjà constituer la sortie.
+
+## Quel billet choisir?
+
+Tout dépend de ce que votre famille veut vivre: la visite de jour seule, le spectacle du soir seul, ou les deux. Les tarifs ci-dessous sont les tarifs officiels vérifiés le 27 décembre 2026.
+
+**La visite de jour seule** coûte **11,50 € par adulte et 9,50 € pour les 7 à 17 ans**, avec gratuité pour les moins de 7 ans. Le billet comprend le théâtre, l’audioguide et le musée. Les jours avec animations, les tarifs adulte et réduit augmentent chacun de 1,50 €. Le **forfait famille à 38 €** concerne deux adultes et deux enfants de 7 à 17 ans, ou un adulte et trois enfants de cette tranche d’âge. Il passe à **42 € les jours avec animations**. Pour deux adultes et deux enfants concernés, il économise 4 € sur les billets individuels au tarif habituel.
+
+Vous pouvez [réserver l’entrée au Théâtre antique et au musée avec audioguide sur Tiqets](https://tp.media/r?campaign_id=89&marker=728434&p=2074&sub_id=fam_space&trs=568297&u=https%3A%2F%2Fwww.tiqets.com%2Ffr%2Factivites-attractions-orange-c66759%2Fbillets-pour-orange-visite-audio-du-musee-d-art-et-d-histoire-de-l-arc-de-triomphe-et-du-theatre-antique-p1062674%2F). Cette offre comprend les deux lieux du parcours et la visite audio, sans réalité virtuelle. Comparez le total pour votre famille avec le forfait famille officiel avant de payer: le billet Tiqets est annoncé non remboursable et non reprogrammable.
+
+**L’Odyssée Sonore seule**, le spectacle nocturne avec projections et casque audio, coûte **22 € par adulte et 18 € pour les 7 à 17 ans**. Le **forfait famille est à 72 €** pour deux adultes et deux enfants de 7 à 17 ans, ou un adulte et trois enfants de cette tranche d’âge, au lieu de 80 € en billets individuels pour deux adultes et deux enfants. Les dernières dates annoncées à l’agenda officiel du théâtre sont **du 26 au 29 décembre 2026**: au-delà, vérifiez l’agenda avant d’organiser une soirée, aucune date 2027 n’y figurait au moment de cette vérification.
+
+**Le combiné visite des monuments et Odyssée Sonore** coûte **32 € par adulte et 26,50 € pour les 7 à 17 ans**, avec un **forfait famille à 109 €** pour les mêmes compositions, au lieu de 117 € en billets individuels combinés pour deux adultes et deux enfants. Le calcul mérite d’être fait honnêtement: pour une famille au forfait, 109 € ne fait gagner que 1 € par rapport aux deux forfaits pris séparément, 38 € le jour et 72 € le soir. Le combiné vaut donc surtout pour la simplicité d’un seul billet, pas pour une grosse économie.
+
+Avec un enfant de moins de 7 ans, le choix change: il entre gratuitement à la visite de jour, et il peut assister à l’Odyssée Sonore avec sa famille, mais **sans casque ni smartphone**, l’expérience équipée étant réservée aux 7 ans et plus. Si le spectacle du soir est pensé pour lui, mieux vaut le savoir avant d’acheter, et demander à l’accueil comment son entrée est traitée.
+
+Une autre expérience peut prolonger la découverte de jour: **« Les Secrets du Théâtre »**, en réalité virtuelle, coûte 5 € supplémentaires par personne. Cette fiction suit une jeune comédienne transportée au Ier siècle. Faites confirmer par l’accueil l’âge conseillé et les conditions d’utilisation du casque pour vos enfants.
+
+## Venir et anticiper les escaliers
+
+L’entrée se trouve rue Madeleine Roch. Le gestionnaire indique moins de quinze minutes à pied depuis la gare d’Orange et deux heures gratuites au parking souterrain du Théâtre antique, cours Pourtoules. Prévoyez une pièce d’identité, demandée en caution pour les audioguides.
+
+Les gradins comportent des escaliers. Vaucluse Tourisme précise que l’orchestra, l’espace bas devant la scène, et les ruines du temple sont accessibles en fauteuil roulant, mais pas les gradins.
+
+Avec une poussette ou des besoins d’accessibilité particuliers, contactez l’accueil au **04 90 51 17 60** pour préciser le parcours possible au théâtre et les conditions de visite du musée.
+
+## Rester une nuit dans le centre d’Orange
+
+Pour transformer la sortie en week-end, ou rester sur place après l’Odyssée Sonore, l’[Hôtel Saint Jean à Orange](https://www.booking.com/hotel/fr/saint-jean-orange.fr.html), au 1 cours Pourtoules, se trouve à quelques pas du théâtre. Il propose une chambre familiale pour quatre personnes, avec un lit double et deux lits simples. Vérifiez sa disponibilité et son prix pour vos dates en renseignant le nombre et l’âge des enfants.
+
+Notre guide [Orange avec des enfants: où dormir pour tout faire à pied](/articles/voyages/orange-avec-des-enfants-ou-dormir-pour-tout-faire-a-pied/) permet de prolonger le séjour avec la colline Saint-Eutrope et l’Arc de Triomphe.
 
 ## Article source exact à préserver et améliorer
 
