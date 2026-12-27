@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,81 +14,152 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Vendée
 - Région: Pays de la Loire
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Saint-Gilles-Croix-de-Vie en famille, en hiver et au printemps : un week-end entre port de pêche, sardine et grandes plages. Titre de travail : « Saint-Gilles-Croix-de-Vie en famille : le port, la sardine et les plages, même hors saison ». La commune vendéenne, née de deux anciennes communes de part et d'autre de la Vie, reste animée toute l'année grâce à son port de pêche en activité, ses cinq marchés hebdomadaires et ses plages, ce qui en fait une vraie destination de week-end familial hors été, pas seulement une station balnéaire estivale.
-
-## Besoin du lecteur
-Savoir quoi faire concrètement à Saint-Gilles-Croix-de-Vie avec des enfants hors saison : comprendre les deux rives et les quartiers, visiter Escale Pêche au coeur de la criée (sur réservation, calendrier variable selon les périodes), découvrir l'Atelier de la Sardine et la dernière conserverie vendéenne, choisir entre la Grande Plage (plus de 3 km, remblai animé) et Boisvinet (plein sud, abritée, plus calme), marcher sur la Corniche vendéenne, et organiser une journée ou un week-end sans voiture ou avec, gare SNCF sur place. Le lecteur doit aussi savoir ce qui est fermé ou réduit hors saison pour ne pas être déçu.
-
-## Valeur éditoriale
-L'angle « ville de pêche vivante toute l'année » distingue l'article des guides d'été génériques : la sardine et la Rose de Saint-Gilles sont distinguées « Site Remarquable du Goût », la saison de la sardine court surtout d'avril à octobre et celle de la crevette rose de fin août à début mars, donc l'hiver a aussi son produit. Fam Space peut apporter un programme réaliste par âge et par météo (visite couverte à Escale Pêche, à partir de 7 euros l'adulte selon l'office de tourisme, réservation obligatoire ; Atelier de la Sardine en entrée libre avec horaires saisonniers à revérifier), les visites guidées de l'office de tourisme adaptées aux familles (pêche à pied payante dès 4 ans, 7 euros ; coulisses de la Criée dès 12 ans, 10 euros, à ne pas présenter comme adaptée aux jeunes enfants), et le choix de plage selon l'âge des enfants. Attention à ne pas promettre la criée en accès libre : c'est un lieu de travail, visite uniquement guidée ou via Escale Pêche.
-
-## Affiliation
-Hébergement vérifié : ibis Styles Saint Gilles Croix de Vie, 84 rue du Calvaire, 85800 Saint-Gilles-Croix-de-Vie, suite familiale pour 4 personnes (lit double et canapé-lit double, 25 m2), piscine intérieure chauffée, parking privé payant sur réservation, à environ 1,1 km de la gare selon la fiche officielle Accor. Fiche partenaire de secours trip.com : https://fr.trip.com/hotels/saint-gilles-croix-de-vie-hotel-detail-3463116/ibis-styles-saint-gilles-croix-de-vie/ . La recherche Booking.com n'a pas renvoyé la fiche directe ; l'identité et les équipements familiaux ont été recoupés sur la fiche Accor de l'hôtel. Tarifs et disponibilités à présenter de façon conditionnelle, à vérifier à la réservation. Piste secondaire vérifiée : Hôtel Le Ceïtya, 47 rue du Général de Gaulle, en centre-ville près de la plage, présent sur expedia.fr, chambres jusqu'à 3 personnes, aire de jeux ; à ne retenir que si le lien expedia.fr propre est confirmé en phase de rédaction. Aucune offre billets partenaire pertinente trouvée pour Escale Pêche ou l'Atelier de la Sardine chez getyourguide.com, tiqets.com ou klook.com lors de cette vérification : ne pas inventer de billetterie partenaire, la réservation se fait via l'office de tourisme ou les sites des lieux.
-
-## Sources de départ
-- Office de tourisme du Pays de Saint Gilles Croix de Vie, présentation de la commune : https://www.payssaintgilles-tourisme.fr/destination/nos-destinations/saint-gilles-croix-de-vie/
-- Office de tourisme, Escale Pêche (horaires par période, réservation obligatoire) : https://www.payssaintgilles-tourisme.fr/patrimoine-culturel/escale-peche/
-- Office de tourisme, port de pêche : https://www.payssaintgilles-tourisme.fr/destination/ports-et-identite-maritime/le-port-de-peche/
-- Office de tourisme, visites guidées (criée, pêche à pied, tarifs et âges) : https://www.payssaintgilles-tourisme.fr/suivez-le-guide/
-- Office de tourisme, plages (Grande Plage, Boisvinet, clubs et surveillance en haute saison) : https://www.payssaintgilles-tourisme.fr/destination/plages-et-ocean/nos-20-plages-de-sable-fin/
-- Office de tourisme, l'essentiel en une journée : https://www.payssaintgilles-tourisme.fr/destination/les-essentiels-en-1-journee/lessentiel-en-une-journee-saint-gilles-croix-de-vie/
-- La Perle des Dieux, site de la conserverie pour l'Atelier de la Sardine (horaires à revérifier avant publication) : https://www.laperledesdieux.com
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Saint-Gilles-Croix-de-Vie en famille, même hors saison"
+subtitle: "Port de pêche, sardine et grandes plages pour un week-end d'hiver ou de printemps"
+summary: "À Saint-Gilles-Croix-de-Vie, le port, Escale Pêche, l'Atelier de la Sardine et les plages font un vrai week-end familial hors été."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Saint-Gilles-Croix-de-Vie en famille"
+  - "week-end Vendée hors saison"
+  - "Escale Pêche"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Saint-Gilles-Croix-de-Vie"
+  department: "Vendée"
+  region: "Pays de la Loire"
+reviewAt: "2027-03-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Office de tourisme du Pays de Saint Gilles Croix de Vie, présentation de la commune"
+    url: "https://www.payssaintgilles-tourisme.fr/destination/nos-destinations/saint-gilles-croix-de-vie/"
+  - title: "Office de tourisme, Escale Pêche"
+    url: "https://www.payssaintgilles-tourisme.fr/patrimoine-culturel/escale-peche/"
+  - title: "Office de tourisme, le port de pêche"
+    url: "https://www.payssaintgilles-tourisme.fr/destination/ports-et-identite-maritime/le-port-de-peche/"
+  - title: "Office de tourisme, visites guidées"
+    url: "https://www.payssaintgilles-tourisme.fr/suivez-le-guide/"
+  - title: "Office de tourisme, les plages du Pays de Saint Gilles Croix de Vie"
+    url: "https://www.payssaintgilles-tourisme.fr/destination/plages-et-ocean/nos-20-plages-de-sable-fin/"
+  - title: "Dépliant Escale Pêche 2026, Vendée Tourisme"
+    url: "https://cdt85.media.tourinsoft.eu/upload/Depliant-Escale-peche-2026.pdf"
+  - title: "La Perle des Dieux, conserverie de sardines"
+    url: "https://www.laperledesdieux.com"
+  - title: "ibis Styles Saint Gilles Croix de Vie, fiche Accor"
+    url: "https://all.accor.com/hotel/8951/index.en.shtml"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Saint-Gilles-Croix-de-Vie, sur la côte vendéenne au nord des Sables-d'Olonne, n'a pas besoin de l'été pour justifier un week-end en famille. La commune vit toute l'année autour de son port de pêche, de ses marchés et de ses plages, et c'est précisément ce qui la rend agréable hors saison: on y vient pour une ville maritime qui travaille, pas pour une station qui attend les vacanciers. La sardine et la Rose de Saint-Gilles, la crevette rose locale, y sont toutes deux distinguées «Site Remarquable du Goût», selon [l'office de tourisme](https://www.payssaintgilles-tourisme.fr/destination/nos-destinations/saint-gilles-croix-de-vie/).
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Deux rives, deux ambiances
+
+Le nom de la commune raconte son histoire. Saint-Gilles-Croix-de-Vie est née en 1967 de la réunion de deux anciennes communes situées de part et d'autre de la Vie, le fleuve côtier qui traverse la ville: Saint-Gilles-sur-Vie sur une rive, Croix-de-Vie sur l'autre. Les habitants continuent d'ailleurs à distinguer les deux rives dans le langage courant.
+
+Côté Saint-Gilles, le vieux quartier, le plus ancien de la ville, se parcourt par des ruelles étroites bordées de murs en pierres de lest, ces pierres que les navires déchargeaient au port après les avoir utilisées pour se stabiliser en mer. Côté Croix-de-Vie, le quartier du Maroc, fondé par des marins-pêcheurs, aligne ses maisonnettes simples le long de venelles. Avec des enfants, ce double visage se découvre facilement à pied en traversant le port de plaisance, Port la Vie, installé en centre-ville.
+
+Les marchés rythment la semaine toute l'année, ce qui est rare sur la côte: côté Saint-Gilles, place du Marché aux Herbes et place du Vieux Port les mardis, jeudis et dimanches matins; côté Croix-de-Vie, place Guy Kergoustin les mercredis et samedis matins. Pour un week-end, le marché du samedi ou du dimanche matin donne le ton de la journée et permet de composer un pique-nique de produits de la mer.
+
+## Escale Pêche, au cœur de la criée
+
+La criée, où le poisson débarqué est trié, pesé et vendu aux acheteurs professionnels, ne se visite pas librement: c'est un lieu de travail. Pour comprendre ce qui s'y passe, [Escale Pêche](https://www.payssaintgilles-tourisme.fr/patrimoine-culturel/escale-peche/) est installé dans le bâtiment même de la criée, quai Marcel Bernard. Ce centre de découverte couvert retrace l'histoire du port, les espèces pêchées, les techniques, le métier de marin-pêcheur et le travail des mareyeurs, les professionnels qui achètent le poisson à la criée pour le revendre. Les enfants dès 6 ans suivent un jeu de piste, «Jeannette la crevette». Selon les périodes d'ouverture, la visite peut se compléter par une découverte de la criée le matin en semaine.
+
+Point important pour organiser le week-end: la visite se fait uniquement sur réservation, via le site d'Escale Pêche, par téléphone ou auprès des offices de tourisme du Pays de Saint Gilles, et le calendrier d'ouverture varie selon les périodes, avec des ouvertures plus réduites en plein hiver. Vérifiez les dates avant de réserver votre hébergement. Les tarifs annoncés sont de 7 euros pour un adulte, 4 euros pour les 6 à 12 ans et gratuit pour les moins de 6 ans, d'après le [dépliant 2026 d'Escale Pêche](https://cdt85.media.tourinsoft.eu/upload/Depliant-Escale-peche-2026.pdf).
+
+L'office de tourisme propose aussi des [visites guidées](https://www.payssaintgilles-tourisme.fr/suivez-le-guide/) dont il faut bien lire les conditions d'âge. «Les coulisses de la Criée», hors période de vente, avec dégustation de sardines grillées sur le port, coûte 10 euros et s'adresse aux visiteurs à partir de 12 ans, départ annoncé à 9 h 45 les jours programmés. La visite «En direct de la Criée», qui assiste à la vente dès 4 h 45, est réservée aux adultes uniquement, pour 12 euros petit déjeuner inclus. Ce ne sont donc pas des activités pour de jeunes enfants, mais une belle sortie à deux ou avec un adolescent pendant que l'autre parent reste avec les petits.
+
+## L'Atelier de la Sardine, la dernière conserverie vendéenne
+
+Le port de Saint-Gilles-Croix-de-Vie est présenté comme le premier port sardinier de la façade atlantique, et la sardine locale bénéficie d'un Label Rouge, comme le rappelle [l'office de tourisme sur sa page du port de pêche](https://www.payssaintgilles-tourisme.fr/destination/ports-et-identite-maritime/le-port-de-peche/). Il ne reste qu'une conserverie en activité dans la ville, celle de la maison Gendreau, connue pour sa marque [La Perle des Dieux](https://www.laperledesdieux.com).
+
+Son Atelier de la Sardine raconte, en entrée libre, les gestes des pêcheurs, la mise en boîte et l'histoire de ce savoir-faire, avec dégustation à la clé, notamment de sardines millésimées qui se bonifient en boîte comme un vin. C'est une visite courte et facile avec des enfants, parfaite en complément d'Escale Pêche ou en plan pluie. Les horaires varient selon la saison et le lieu peut fermer certaines semaines en basse saison: vérifiez l'ouverture du moment avant de vous y rendre.
+
+## Deux plages, deux usages
+
+Hors saison, la plage ne sert pas d'abord à se baigner: la surveillance et les clubs de plage relèvent de la haute saison, en général de fin juin à mi-septembre pour les zones surveillées et en juillet-août pour les clubs. Elle sert à marcher, courir, chercher des coquillages et prendre l'air, et Saint-Gilles-Croix-de-Vie offre deux terrains très différents, décrits par [l'office de tourisme](https://www.payssaintgilles-tourisme.fr/destination/plages-et-ocean/nos-20-plages-de-sable-fin/).
+
+La Grande Plage s'étend sur plus de 3 km de sable fin, bordée par un remblai animé de restaurants et de cafés. C'est la plage des longues marches, du cerf-volant et des jeux de ballon, avec une pause gourmande facile même en hiver. La plage de Boisvinet, orientée plein sud et abritée par la corniche, est plus intime et plus calme, au pied des villas balnéaires de la Belle Époque du quartier du même nom. Par vent de nord, c'est souvent le meilleur choix avec de jeunes enfants.
+
+Les deux plages se prêtent à la pêche à pied: dans les rochers à Boisvinet, où l'on trouve bigorneaux, crevettes et petits crabes, et dans le sable de la Grande Plage pour les pignons, ces petits coquillages enfouis, sous réserve de l'autorisation de pêche en vigueur. Vérifiez les horaires des marées, les tailles minimales et les quantités autorisées avant de partir, et remettez les pierres en place. Pour une première fois, l'office de tourisme organise des sorties guidées de pêche à pied à 7 euros, payantes à partir de 4 ans mais accessibles à tous, aux dates de son programme.
+
+Depuis Boisvinet, la Corniche vendéenne file vers le nord en direction de Saint-Hilaire-de-Riez, entre criques et villas. Même une courte portion, aller-retour, donne de beaux points de vue sur la sortie du port et l'océan, à adapter à l'âge des enfants et au vent du jour.
+
+## Un week-end réaliste, selon l'âge et la météo
+
+Avec des enfants de moins de 6 ans, le programme tient en douceur: marché le matin, Atelier de la Sardine, Grande Plage ou Boisvinet selon le vent, et Escale Pêche si un créneau est ouvert pendant votre séjour, les plus petits y entrant gratuitement. La pêche à pied guidée, accessible dès le plus jeune âge et payante à partir de 4 ans, peut remplacer une matinée de plage libre si les dates correspondent.
+
+Avec des enfants de 6 à 11 ans, Escale Pêche devient le moment fort grâce au jeu de piste, complété par la pêche à pied dans les rochers de Boisvinet à marée basse et une marche sur la corniche. À partir de 12 ans, ajoutez les coulisses de la Criée avec dégustation de sardines grillées, qui donne une image concrète du travail du port.
+
+Par mauvais temps, la ville s'en sort mieux que beaucoup de stations: Escale Pêche et l'Atelier de la Sardine sont couverts, les halles et les rues commerçantes du centre permettent de déambuler, et le remblai de la Grande Plage reste praticable entre deux averses. C'est l'avantage d'une commune de plus de 8 300 habitants à l'année: les commerces et les restaurants du centre ne ferment pas tous en octobre.
+
+## Venir et dormir
+
+Saint-Gilles-Croix-de-Vie se trouve à environ 25 km au nord des Sables-d'Olonne et à moins d'une heure de Nantes par la route. La gare, desservie par les TER depuis Nantes, permet un week-end sans voiture, le centre-ville, le port et la Grande Plage se faisant à pied. En voiture, l'office de tourisme signale plusieurs parkings gratuits toute l'année, dont ceux des Salles de la Vie et du Marais, de la place de la Félicité et du quai Rivière.
+
+Pour dormir, le centre-ville et le vieux Saint-Gilles conviennent si vous voulez tout faire à pied, la Grande Plage si vous visez le front de mer, Boisvinet pour le calme et les villas. À titre d'exemple vérifié, l'ibis Styles Saint Gilles Croix de Vie, 84 rue du Calvaire, propose une suite familiale pour 4 personnes de 25 m2 avec lit double et canapé-lit double, ainsi qu'une piscine intérieure chauffée, bienvenue après une journée de vent, et un parking privé payant sur réservation, d'après sa [fiche officielle Accor](https://all.accor.com/hotel/8951/index.en.shtml). Tarifs et disponibilités varient selon les dates: vérifiez-les au moment de réserver.
+
+Avant de partir, trois vérifications suffisent: les dates d'ouverture et la réservation d'Escale Pêche, les horaires de saison de l'Atelier de la Sardine, et les horaires des marées si vous comptez pêcher à pied. Le reste, marchés, port, ruelles et grandes plages, est là toute l'année.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -117,4 +188,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
