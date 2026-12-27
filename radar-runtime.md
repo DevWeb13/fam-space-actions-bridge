@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool"
-subtitle: Des biscuits fins à la vergeoise à préparer la veille et à partager pendant les fêtes
-summary: Découvrez la tradition des gaufres dunkerquoises et préparez une fournée familiale sans rhum, avec les bons conseils de cuisson et de conservation.
+subtitle: La recette traditionnelle à la vergeoise, sa version sans rhum et le façonnage en rouleau pour des gaufrettes fines et croquantes
+summary: "Préparez les gaufres sèches de Dunkerque pour les étrennes: proportions traditionnelles réduites au quart, adaptation sans alcool clairement identifiée, repos, tranches de pâte et cuisson au fer à gaufrettes."
 slug: gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool
 status: published
 publishedAt: 2026-12-02T18:01:03+01:00
@@ -102,7 +105,7 @@ sources:
     url: https://www.ville-dunkerque.fr/fileadmin/user_upload/Les_Mags_de_la_ville/Les-enfants-de-Jean-Bart/9-fev-avr2021/Les-enfants-de-Jean-Bart-9-fev-avr2021.pdf#page=8
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/cuisine/(2026)/(12)/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/index.md
   targetSha: 2fdfe67ce2f9bde2006a64c30fb03e38609851a6
@@ -129,34 +132,81 @@ radar:
       - gaufres d'étrennes du Nord
 ---
 
-## Mission retenue
-Refresh de l'article des gaufres sèches de Dunkerque, recette des étrennes sans alcool, pour aligner la recette publiée sur les proportions et le geste traditionnels tout en gardant une version sans alcool clairement identifiée.
+<!-- article-image-credit -->
+*Photo: [Jiel Beaumadier](https://commons.wikimedia.org/wiki/File:Jielbeaumadier_gaufre_dunkerquoise_2010.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Les articles en chute rapide ont été examinés d'abord: Strasbourg déjà rafraîchi le 11 décembre et complet, Pass'Alsace mis à jour le 26 décembre, LAEP de l'Yonne, de Limoges et des Landes récents avec des créneaux de janvier 2027, composteur en Charente récent sans grille tarifaire plus nouvelle retrouvée, festival de l'illusion à Deauville sans durée ni programmation nouvelle sur la page officielle de Barrière. L'article gaufres porte le signal le plus fort du snapshot, en pleine saison des étrennes, et présente une lacune vérifiée: sa version sans alcool est dite inspirée des proportions officielles alors que la vergeoise y est réduite de moitié par rapport à la recette traditionnelle de l'office de tourisme, et le façonnage en boules remplace le rouleau découpé en tranches. L'adaptation est en outre présentée comme non testée.
+À Dunkerque, dans le Nord, les gaufres des fêtes ressemblent davantage à des biscuits qu'aux grandes gaufres moelleuses des goûters. Fines, dorées et croquantes, elles se préparent à l'avance pour être offertes ou partagées avec les proches. C'est une jolie tradition à faire découvrir aux enfants, avec une pâte préparée la veille et une séance de cuisson le lendemain.
 
-## Décision du lecteur
-Savoir quelle pâte préparer la veille, traditionnelle ou sans alcool, en quelle quantité, et comment la façonner et la cuire pour obtenir des gaufrettes fines et croquantes à offrir.
+## Une gourmandise de la Flandre maritime
 
-## Faits à traiter
-- Proportions traditionnelles officielles de Dunkerque Tourisme: 1 kg de farine blanche, 1 kg de vergeoise blonde, 500 g de beurre fondu, 4 œufs, 1 cuillère à soupe de cannelle, 3/4 de verre d'eau et 3/4 de verre de rhum ambré. Donner l'équivalent réduit au quart pour une fournée familiale.
-- Geste traditionnel: repos d'au moins 12 heures au réfrigérateur, pâte roulée en cylindre légèrement fariné, 1 heure de plus au froid, tranches de 1,5 cm, gaufrier préchauffé 10 minutes, cuisson d'environ 1 minute.
-- Version sans alcool: dire explicitement ce qui remplace le rhum et en quelle quantité, sans présenter une adaptation non testée comme la recette traditionnelle; si la quantité de liquide de remplacement ne peut pas être établie proprement, l'indiquer comme un ajustement à faire progressivement.
-- Corriger l'écart actuel: 125 g de vergeoise pour 250 g de farine, contre un ratio traditionnel d'un pour un.
-- Préserver: tradition des étrennes et du Blootland, variante au beurre demi-sel du magazine de la ville, réglages de croquant, cuisson avec les enfants, avertissement Anses sur la pâte crue, conservation en boîte hermétique et lien interne vers le week-end à Dunkerque.
-- Ne pas inventer de rendement précis si le nombre de gaufrettes dépend de la taille des tranches; donner une fourchette cohérente avec le façonnage retenu.
+La gaufre dunkerquoise vient du Blootland, la plaine maritime flamande qui entoure notamment Dunkerque. L'[office de tourisme](https://www.dunkerque-tourisme.fr/decouvrir/saveurs-dici/gouter-aux-specialites-locales/la-recette-de-la-gaufre-dunkerquoise/) rappelle la coutume de partager ces biscuits à Noël. On peut aussi les offrir en guise d'étrennes pour la nouvelle année.
 
-## Sources de départ
-- Dunkerque Tourisme, la recette de la gaufre dunkerquoise: https://www.dunkerque-tourisme.fr/decouvrir/saveurs-dici/gouter-aux-specialites-locales/la-recette-de-la-gaufre-dunkerquoise/
-- Ville de Dunkerque, Les enfants de Jean Bart numéro 9, page 8, déjà en source de l'article.
-- Anses, prévention des infections alimentaires, déjà en source de l'article.
+Contrairement aux gaufres fourrées, elles ne contiennent pas de garniture. Leur pâte ferme se façonne avant cuisson, plutôt que de se verser dans le gaufrier comme une pâte liquide. La vergeoise blonde, un sucre moelleux au goût caramélisé, leur apporte une saveur caractéristique.
 
-## Affiliation
-Absence d'affiliation naturelle: recette maison sans réservation ni achat précis à recommander. Aucun hébergement à ajouter. Conserver uniquement le lien interne existant.
+Il existe plusieurs recettes familiales. Le [magazine de la ville de Dunkerque](https://www.ville-dunkerque.fr/fileadmin/user_upload/Les_Mags_de_la_ville/Les-enfants-de-Jean-Bart/9-fev-avr2021/Les-enfants-de-Jean-Bart-9-fev-avr2021.pdf#page=8) a notamment publié une variante au beurre demi-sel, moins sucrée que celle de l'office de tourisme. Toutes deux contiennent du rhum. La recette ci-dessous donne d'abord les proportions traditionnelles de l'office de tourisme, réduites au quart pour une fournée familiale, puis l'adaptation sans alcool qui remplace le rhum par de l'eau. Cette adaptation n'est pas la recette traditionnelle: le liquide s'ajoute progressivement, jusqu'à obtenir une pâte collante mais jamais liquide.
 
-## Continuations internes
-- Le week-end à Dunkerque en famille prend déjà le relais sur la visite du territoire; ne pas redévelopper ce sujet dans la recette.
-- Le carnaval de Dunkerque 2027 couvre l'autre temps fort dunkerquois; aucun renvoi supplémentaire nécessaire sauf s'il sert réellement le lecteur des étrennes.
+## La recette, traditionnelle ou sans alcool
+
+<!-- article-image-body:01 -->
+
+![Assortiment de sucre de betterave, vergeoise blonde et vergeoise brune](/images/articles/2026/12/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool-body-01.webp)
+
+*Photo: [Jiel Beaumadier](https://commons.wikimedia.org/wiki/File:Jielbeaumadier_sucre_vergeoise_2008.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+**Pour une fournée familiale d'environ 30 à 50 gaufrettes**, selon le diamètre du rouleau de pâte et la taille de votre fer. La recette traditionnelle complète de l'office de tourisme part de 1 kg de farine et 1 kg de vergeoise: les quantités ci-dessous en sont exactement le quart. Comptez une vingtaine de minutes de préparation, au moins 12 heures de repos au réfrigérateur, puis 1 heure de plus une fois la pâte roulée.
+
+### Les ingrédients
+
+- 250 g de farine blanche.
+- 250 g de vergeoise blonde, autant que de farine: c'est le ratio traditionnel.
+- 125 g de beurre fondu, doux ou demi-sel selon votre goût.
+- 1 œuf.
+- 3/4 de cuillère à café de cannelle moulue.
+- Pour la version traditionnelle: un peu moins d'un quart de verre d'eau et autant de rhum ambré.
+- Pour la version sans alcool: un peu plus d'un tiers de verre d'eau au total, c'est-à-dire la part d'eau traditionnelle plus le même volume d'eau à la place du rhum, versée progressivement.
+- Un peu de farine supplémentaire pour le façonnage.
+
+Vous pouvez remplacer la cannelle par un peu de zeste d'orange finement râpé. Si vous choisissez un arôme du commerce pour la version sans alcool, vérifiez qu'il ne contient pas d'alcool.
+
+### Quel gaufrier utiliser ?
+
+Choisissez un fer à gaufrettes ou un gaufrier équipé de plaques à empreintes fines. Les plaques profondes destinées aux gaufres épaisses ne donnent pas le même résultat. Préparez également une grille de refroidissement et une spatule adaptée au revêtement de votre appareil.
+
+### La veille: préparer la pâte
+
+1. Mélangez du bout des doigts la farine et la vergeoise dans un saladier, puis creusez un puits.
+2. Mettez dans le puits l'œuf, la cannelle et le liquide choisi: eau et rhum pour la version traditionnelle, eau seule ajoutée petit à petit pour la version sans alcool.
+3. Travaillez la préparation jusqu'à ce qu'elle devienne collante, puis ajoutez doucement le beurre fondu, petit à petit, en continuant de mélanger.
+4. Couvrez le saladier et laissez reposer la pâte au moins 12 heures au réfrigérateur.
+
+### Le lendemain: rouler, trancher et cuire
+
+1. Roulez la pâte en un cylindre, farinez-le légèrement, puis replacez-le au réfrigérateur pour 1 heure. Cette étape raffermit le rouleau et rend les tranches plus nettes.
+2. Coupez le rouleau en tranches de 1,5 cm, au fur et à mesure de la cuisson. Gardez le reste au frais.
+3. Préchauffez le gaufrier pendant 10 minutes. Graissez légèrement les plaques si le fabricant de votre appareil le recommande.
+4. Disposez les tranches sur le fer chaud et rabattez le couvercle fermement, sans forcer le mécanisme. Faites cuire environ 1 minute, puis retirez les gaufrettes à la spatule.
+5. Déposez-les séparément sur la grille de refroidissement et continuez avec les tranches suivantes, en ajustant la durée selon la coloration obtenue.
+
+Les gaufrettes peuvent être encore un peu souples à la sortie du fer. Attendez qu'elles aient refroidi avant de juger leur texture et d'ajuster la cuisson suivante.
+
+## Trois petits réglages pour réussir le croquant
+
+- **Les gaufres sont trop épaisses:** vérifiez que les tranches ne dépassent pas 1,5 cm et que les plaques sont adaptées aux gaufrettes.
+- **La pâte colle:** laissez le rouleau raffermir au frais, farinez très légèrement le plan de travail et vérifiez que le fer est suffisamment chaud.
+- **Les biscuits restent mous après refroidissement:** essayez une cuisson légèrement plus longue pour la prochaine fournée, sans laisser brunir excessivement le sucre.
+
+## Cuisiner avec les enfants et conserver les gaufres
+
+Les enfants peuvent peser les ingrédients, mélanger la farine et la vergeoise du bout des doigts et aider à rouler le cylindre de pâte. Ne laissez pas les enfants goûter la pâte crue: l'[Anses recommande de bien cuire les préparations à base de farine](https://www.anses.fr/fr/article/que-sont-ehec-et-comment-se-premunir). Lavez les mains après le façonnage.
+
+Un adulte se charge du beurre chaud, de la découpe des tranches, du gaufrier et du retrait des biscuits. Installez l'atelier de façonnage à distance de l'appareil pour éviter les brûlures.
+
+Lorsque les gaufres sont entièrement froides, rangez-les dans une boîte hermétique, au sec et à température ambiante. Évitez de les mélanger à des biscuits moelleux, qui peuvent leur transmettre de l'humidité. Préparez de petits sachets le jour où vous souhaitez les offrir: une façon de prolonger à la maison la tradition des étrennes dunkerquoises.
+
+Si cette tradition vous donne envie de découvrir son territoire, retrouvez notre [week-end à Dunkerque en famille](https://www.fam-space.fr/articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/), entre patrimoine maritime et plage de Malo-les-Bains.
 
 ## Article source exact à préserver et améliorer
 
