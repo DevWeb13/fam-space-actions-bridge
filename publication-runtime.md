@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,81 +14,135 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Vaucluse
 - Région: Provence-Alpes-Côte d’Azur
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Sentier des Ocres de Roussillon en famille, dans le Vaucluse. Titre de travail : « Sentier des Ocres de Roussillon en famille : court ou long, que choisir avec les enfants ? » Angle principal : une balade courte et très visuelle dans d'anciennes carrières d'ocre, à combiner avec le village coloré de Roussillon, en expliquant clairement ce qui convient selon l'âge et la mobilité des enfants. Le sentier propose deux boucles balisées d'environ 30 et 60 minutes au milieu de falaises jaunes, orangées et rouges, avec des panneaux sur la géologie, la flore et l'histoire de l'exploitation de l'ocre.
-
-## Besoin du lecteur
-Savoir si la sortie vaut le déplacement avec des enfants, quel parcours choisir, combien de temps prévoir sur place avec le village, et comment organiser la visite sans mauvaise surprise : horaires selon la saison, dernière entrée, fermeture hivernale en janvier et fermetures possibles en cas de pluie ou de risque incendie, tarif d'entrée, absence de réservation, parkings payants ou gratuits, plus de 350 marches et sol sableux qui rendent le parcours inadapté aux poussettes et aux personnes à mobilité réduite (seul l'espace panoramique d'entrée, sur environ 50 mètres, leur est accessible), pique-nique interdit sur le site, chiens en laisse acceptés, chaussures qui ne craignent pas l'ocre. Le lecteur doit aussi comprendre la différence avec le Colorado provençal de Rustrel, fermé en décembre et janvier, pour ne pas confondre les deux sites d'ocre du Luberon.
-
-## Valeur éditoriale
-Distinguer ce que le sentier apporte vraiment : un paysage de carrières aménagé et balisé, court, ombragé en partie, lisible pour les enfants grâce aux panneaux, adossé à un village classé parmi les Plus Beaux Villages de France dont les façades reprennent les teintes de l'ocre. Expliquer d'où viennent les couleurs et le lien avec l'ancienne exploitation, en ouvrant sur ôkhra, l'écomusée de l'ocre installé dans l'ancienne usine Mathieu à environ 1,6 km, pour les familles qui veulent prolonger par la fabrication des pigments, tout en signalant ses jours et horaires d'ouverture plus restreints en basse saison et sa fermeture hivernale, à revérifier avant publication. Donner un ordre de visite concret : sentier tôt ou en fin de journée en saison pour éviter l'affluence, village ensuite, et place de la sortie dans une journée ou un week-end dans le Luberon. Ne pas présenter le tarif enfant ou la gratuité des moins de 10 ans comme acquis sans confirmation sur la source officielle au moment de la rédaction, les pages consultées ne concordant pas toutes sur ce point.
-
-## Affiliation
-- GetYourGuide (getyourguide.com) : excursion en petit groupe « Gordes, Roussillon (Sentier de l'ocre) et Fontaine de Vaucluse », 7 heures, prise en charge possible depuis Avignon, Cavaillon et L'Isle-sur-la-Sorgue, entrée du sentier incluse, à partir de 105 € par personne au moment de la vérification : https://www.getyourguide.com/fr-fr/roussillon-l97698/luberon-gordes-roussillon-avec-le-sentier-des-ocres-et-la-sorgue-t742446/
-- Expedia.fr, hébergement à Roussillon pour transformer la sortie en week-end dans le Luberon, page destination vérifiée mentionnant notamment La Maison des Ocres, hôtel 3 étoiles à environ 0,4 km des falaises d'ocre, avec piscine extérieure, parking gratuit et lit bébé gratuit selon la fiche, et l'Hôtel les Ambres à environ 1,1 km des falaises : https://www.expedia.fr/Roussillon-Hotel.d603287.Voyage-Guide-Hotels
-Les tarifs et disponibilités d'hébergement et d'excursion sont à revérifier à la réservation et ne doivent pas être affirmés comme garantis.
-
-## Sources de départ
-- Office de tourisme Pays d'Apt Luberon, page du Sentier des Ocres : parcours de 30 et 60 minutes, parkings, 350 marches, poussettes et fauteuils non adaptés, pas de réservation, chiens en laisse, pique-nique interdit : https://en.luberon-apt.fr/the-ochre-trail-roussillon
-- Luberon.fr, fiche du sentier des ocres de Roussillon mise à jour le 10/11/2026 : entrée 3,50 € par personne, groupe 2,50 € dès 15 personnes, parkings payants 4 € la journée et parkings gratuits du Stade et du Sage, horaires de mars à septembre, fermeture en janvier : https://luberon.fr/tourisme/balades/randonnees/annu+sentier-des-ocres-de-roussillon+3821.html
-- Office de tourisme Pays d'Apt Luberon, séjour hors saison : ouverture hivernale du sentier et fermeture du 22 au 25 décembre, ôkhra ouvert l'après-midi sauf mercredi en hors saison : https://www.luberon-apt.fr/blog/sejour-hors-saison-en-pays-d-apt-luberon
-- Mairie de Roussillon, écomusée de l'ocre ôkhra : ancienne usine Mathieu, distance au village et au sentier : https://roussillon-en-provence.fr/decouvrir-2/ecomusee-de-locre/
-- Office de tourisme Pays d'Apt Luberon, Colorado provençal de Rustrel, pour la distinction entre les deux sites et sa fermeture en décembre et janvier : https://www.luberon-apt.fr/ocres-en-luberon-0/le-colorado-provencal
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Sentier des Ocres de Roussillon en famille: court ou long, que choisir avec les enfants ?"
+subtitle: "Deux boucles balisées au pied des falaises colorées, à combiner avec le village de Roussillon dans le Luberon"
+summary: "À Roussillon, deux boucles de 30 à 60 minutes entre falaises jaunes et rouges: parcours, tarifs, marches et conseils pour visiter en famille."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Sentier des Ocres Roussillon"
+  - "Roussillon en famille"
+  - "sortie enfants Vaucluse"
+  - "ocres du Luberon"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Roussillon"
+  department: "Vaucluse"
+  region: "Provence-Alpes-Côte d’Azur"
+reviewAt: "2027-02-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Office de tourisme Pays d'Apt Luberon, le Sentier des Ocres de Roussillon"
+    url: "https://en.luberon-apt.fr/the-ochre-trail-roussillon"
+  - title: "Luberon.fr, le sentier des ocres de Roussillon"
+    url: "https://luberon.fr/tourisme/balades/randonnees/annu+sentier-des-ocres-de-roussillon+3821.html"
+  - title: "Office de tourisme Pays d'Apt Luberon, séjour hors saison"
+    url: "https://www.luberon-apt.fr/blog/sejour-hors-saison-en-pays-d-apt-luberon"
+  - title: "Mairie de Roussillon, écomusée de l'ocre ôkhra"
+    url: "https://roussillon-en-provence.fr/decouvrir-2/ecomusee-de-locre/"
+  - title: "Office de tourisme Pays d'Apt Luberon, le Colorado provençal de Rustrel"
+    url: "https://www.luberon-apt.fr/ocres-en-luberon-0/le-colorado-provencal"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Roussillon, dans le Luberon, le Sentier des Ocres traverse d'anciennes carrières où la terre passe du jaune pâle à l'orange et au rouge. C'est une balade courte, très visuelle, qui se fait facilement avec des enfants qui marchent bien, puis se prolonge dans les ruelles du village, dont les façades reprennent les mêmes teintes. Roussillon figure parmi les Plus Beaux Villages de France, et le départ du sentier se trouve tout près du centre.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Court ou long: les deux parcours
+
+Deux boucles balisées partent du même endroit. Le [parcours court dure environ 30 minutes, le long environ 60 minutes](https://en.luberon-apt.fr/the-ochre-trail-roussillon), en prenant le temps de lire les panneaux qui expliquent la géologie, la flore et l'histoire de l'exploitation de l'ocre. Une grande partie du chemin est ombragée, ce qui rend la visite supportable même en été, à condition d'éviter les heures les plus chaudes et les plus fréquentées.
+
+Avec de jeunes enfants, le parcours court suffit largement: on voit déjà les falaises, les cheminées de fées et les contrastes de couleurs qui font l'intérêt du lieu. Le long convient mieux aux enfants plus grands et aux familles qui aiment marcher sans se presser. Dans les deux cas, prévoyez une demi-journée sur place en ajoutant la visite du village, plutôt qu'une simple halte d'une heure.
+
+## Le point à connaître avant de partir: les marches
+
+Le sentier compte [plus de 350 marches et un sol sableux](https://luberon.fr/tourisme/balades/randonnees/annu+sentier-des-ocres-de-roussillon+3821.html). Il n'est donc adapté ni aux poussettes ni aux personnes à mobilité réduite. Pour ces dernières, seul l'espace panoramique d'entrée, sur environ 50 mètres, est accessible, et gratuitement. Avec un bébé, un porte-bébé est la seule option réaliste.
+
+Choisissez aussi des chaussures qui ne craignent pas la poussière d'ocre: le sable coloré marque vite les baskets blanches. Les chiens sont acceptés en laisse, mais le pique-nique est interdit sur le site. Mieux vaut prévoir le repas dans le village ou après la visite.
+
+## Horaires, tarifs et réservation
+
+Il n'y a pas de réservation: les billets s'achètent directement à l'entrée. L'entrée coûte 3,50 € par personne, 2,50 € par personne pour les groupes d'au moins 15 personnes, et elle est gratuite pour les enfants de moins de 10 ans, selon la fiche du sentier mise à jour en novembre 2026.
+
+Le site ouvre presque toute l'année, mais il ferme en janvier pour maintenance. Les horaires changent avec la saison: en juillet et août, la dernière entrée se fait à 19 h 30, alors qu'en décembre elle tombe beaucoup plus tôt dans l'après-midi. Le sentier peut aussi fermer en cas de fortes pluies ou de risque d'incendie. Avant de prendre la route, surtout hors saison ou par mauvais temps, vérifiez les horaires du jour auprès de l'office de tourisme.
+
+Côté stationnement, les parkings payants du village coûtent 4 € la journée, le plus proche étant le parking des Ocres, à environ 100 mètres de l'entrée. Le parking du Stade, à l'entrée du village en venant d'Apt, est gratuit, à environ 1 km du sentier: un bon choix si vous comptez aussi visiter le village à pied.
+
+## Quand y aller et dans quel ordre
+
+Le site est très fréquenté en haute saison et pendant les vacances scolaires. En été, arrivez tôt le matin ou en fin de journée: la lumière rasante rend les couleurs encore plus belles et le sentier est plus calme. Faites le sentier d'abord, puis le village, où l'on peut s'arrêter boire un verre ou déjeuner après l'effort des marches.
+
+Au printemps et à l'automne, la visite est plus tranquille et les températures plus douces. En hiver, le sentier reste ouvert sauf en janvier, avec des horaires réduits: c'est une bonne sortie par une belle journée froide, à condition de vérifier l'ouverture avant de partir.
+
+## Prolonger avec ôkhra, l'écomusée de l'ocre
+
+Pour comprendre comment l'ocre était extraite puis transformée en pigment, direction [ôkhra, l'écomusée de l'ocre installé dans l'ancienne usine Mathieu](https://roussillon-en-provence.fr/decouvrir-2/ecomusee-de-locre/), à environ 1,6 km du village et du sentier. On y découvre les moulins, les bassins de lavage et la fabrication des couleurs. C'est le complément naturel de la balade pour les enfants curieux de savoir à quoi servait cette terre colorée.
+
+Attention, ôkhra n'ouvre pas tous les jours toute l'année: ses jours et horaires sont plus restreints en basse saison, avec une fermeture hivernale. Vérifiez son calendrier avant de construire votre journée autour des deux visites.
+
+## Ne pas confondre avec le Colorado provençal
+
+Le Sentier des Ocres de Roussillon n'est pas le [Colorado provençal de Rustrel](https://www.luberon-apt.fr/ocres-en-luberon-0/le-colorado-provencal), l'autre grand site d'ocre du Luberon. Celui de Rustrel est plus vaste et plus sauvage, avec des boucles de 2 et 4 km, et il ferme en décembre et janvier. Roussillon est plus petit, plus aménagé et adossé à un village: c'est le choix le plus simple avec de jeunes enfants ou pour une première découverte des ocres.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -117,4 +171,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
