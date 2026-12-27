@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - Phase 1/3
 
 ## Mission
 
@@ -8,34 +8,25 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
+# Radar - Phase 1/3
 
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
+Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
 
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
+Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
 
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
+Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
 
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
+Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
+- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
+- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
+- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
+- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
 
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
+**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
 
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
 
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
+Applique directement les règles partenaires ci-dessous.
 
 ### Partenaires disponibles
 
@@ -71,253 +62,835 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-## Candidat validé de la phase précédente
 
----
-title: "Médiathèques de l'Oise: livres, films et activités numériques à la maison"
-subtitle: Où s'inscrire près de chez vous, quelles ressources choisir selon l'âge et comment activer votre accès
-summary: "La Médiathèque départementale de l'Oise accompagne 219 bibliothèques: trouvez la vôtre, activez les ressources gratuites pour vos enfants et empruntez livres, films et magazines à la maison."
-slug: mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison
-status: published
-publishedAt: 2026-12-07T13:02:32+01:00
-updatedAt: null
-category: vie-pratique
-readingTime: 4
-location:
-  city: ""
-  department: Oise
-  region: Hauts-de-France
-topic:
-  key: vie-pratique|oise|mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison|2026
-  keywords:
-    - médiathèque numérique Oise
-    - bibliothèque Oise
-    - livres numériques jeunesse
-    - activités numériques famille
-image:
-  src: /images/articles/2026/12/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison.webp
-  alt: Façade de la médiathèque Maurice Schumann à Nogent-sur-Oise
-sources:
-  - title: Département de l'Oise - Médiathèque départementale
-    url: https://oise.fr/actions/culture-et-patrimoine/les-structures-departementales/mediatheque-departementale-de-loise
-  - title: Médiathèque départementale de l'Oise - Ma Médiathèque numérique
-    url: https://mdo.oise.fr/numerique/ma-mediatheque-numerique
-  - title: Médiathèque départementale de l'Oise - Prêt de livres numériques
-    url: https://mdo.oise.fr/numerique/pret-du-livre-numerique-en-bib/comment-proposer-ce-nouveau-service
-  - title: Médiathèque Maurice Schumann de Nogent-sur-Oise - Ressources en ligne
-    url: https://mediatheque.nogentsuroise.fr/en-ligne
-  - title: Annuaire service-public - Médiathèque départementale de l'Oise
-    url: https://lannuaire.service-public.gouv.fr/hauts-de-france/oise/4305ff7d-bb15-49d8-98f6-c65df92349c7
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/vie-pratique/(2026)/(12)/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison/index.md
-  targetSha: d6a6aac96f8baa600ab1fc111520f3a611a0209a
-  targetUrl: /articles/vie-pratique/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison/
-  decision: "Savoir par où commencer selon sa situation : déjà inscrit ou non dans une bibliothèque de l'Oise, quelle ressource utiliser selon l'âge de l'enfant, et comment faire venir un document absent de sa bibliothèque locale."
-  affiliationPotential: "Absence d'affiliation naturelle : service public gratuit des bibliothèques, sans déplacement ni réservation marchande."
-  gsc:
-    retrievedAt: 2026-12-27T00:23:21.579Z
-    dataThrough: 2026-12-25
-    signal: coverage_loss
-    basis: "Visibilité récente : 71 impressions sur trois jours, puis 19 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.244), sans recul de classement comparable établi."
-    peakStart: 2026-12-12
-    peakEnd: 2026-12-14
-    recentStart: 2026-12-23
-    recentEnd: 2026-12-25
-    peakImpressions: 71
-    recentImpressions: 19
-    commonQueries: 1
-    positionDelta: 0.596
-    impressionRatio: 0.244
-    focusQueries:
-      - mdo oise
-      - mediatheque de l'oise
-      - mediatheque
-      - mediatheque oise
-      - mdo oise.fr
----
+Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
 
-<!-- article-image-credit -->
-*Photo: [P.poschadel](https://commons.wikimedia.org/wiki/File:Nogent-sur-Oise_(60),_m%C3%A9diath%C3%A8que_Maurice_Schumann,_rue_Gambetta.jpg) - [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
+## Mission retenue
+Le sujet et ce que c'est réellement.
 
-Vous cherchez la médiathèque de l'Oise? Le bon réflexe n'est pas de vous rendre à la Médiathèque départementale de l'Oise (MDO), mais de pousser la porte de la bibliothèque la plus proche de chez vous. C'est elle qui vous inscrit, vous prête des documents et vous ouvre l'accès aux ressources numériques gratuites à utiliser à la maison: histoires pour les enfants, films, magazines et livres numériques.
+## Pourquoi cette mission
+Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
 
-## La MDO, un service pour les bibliothèques, pas une médiathèque ouverte au public
+## Décision du lecteur
+Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
 
-Le [Département de l'Oise](https://oise.fr/actions/culture-et-patrimoine/les-structures-departementales/mediatheque-departementale-de-loise) présente la MDO comme le centre de ressources des 219 bibliothèques de son réseau. Ses deux sites, à Beauvais et à Senlis, conseillent et forment les bibliothécaires, prêtent des documents aux bibliothèques et animent le réseau. L'[annuaire service-public](https://lannuaire.service-public.gouv.fr/hauts-de-france/oise/4305ff7d-bb15-49d8-98f6-c65df92349c7) le confirme: sauf exception, ce type de service n'est pas directement ouvert au public.
+## Faits à traiter
+Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
 
-Concrètement, plus de 320 000 documents, livres, DVD, expositions et matériels d'animation, circulent entre les bibliothèques par échanges sur site ou par navettes de réservation. Si le livre que vous cherchez n'est pas dans les rayons de votre bibliothèque, demandez au personnel s'il peut le faire venir par ce réseau au lieu de renoncer: les réservations passent par votre bibliothèque, qui reste votre interlocuteur.
+## Sources de départ
+Les meilleures sources officielles ou directement responsables.
 
-Pour trouver la bibliothèque de votre commune, partez du portail [mdo.oise.fr](https://mdo.oise.fr), qui propose l'outil « Trouver sa bibliothèque », puis adressez-vous directement à l'établissement. Les ressources en ligne sont gratuites pour les adhérents du réseau, mais les conditions et le tarif éventuel de l'inscription sont fixés localement: demandez dès l'inscription l'activation de l'accès numérique, elle n'est pas toujours automatique.
+## Affiliation
+Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
 
-## Histoires, films, presse: que peut-on consulter?
+## Continuations internes
+Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
 
-La [présentation officielle de Ma Médiathèque numérique](https://mdo.oise.fr/numerique/ma-mediatheque-numerique) et le [catalogue de services de la médiathèque de Nogent-sur-Oise](https://mediatheque.nogentsuroise.fr/en-ligne) donnent un aperçu de l'offre, accessible 24 h/24 en streaming pour les ressources concernées.
+Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
 
-- **Ma petite médiathèque:** plus de 2 500 contenus pour les enfants, vidéos et séries animées, documentaires, livres numériques et audio, jeux, activités créatives et musique. Le Département met en avant un espace sécurisé avec deux sites dédiés aux 4-11 ans. Pratique pour alterner écran, écoute et activité manuelle.
-- **BibliOdyssée:** livres de littérature jeunesse adaptés aux lecteurs présentant des troubles DYS, notamment de 6 à 15 ans, construits avec des orthophonistes.
-- **ARTE VOD:** films et documentaires à regarder en famille, en streaming ou en téléchargement selon le titre, avec le catalogue ARTE et la collection UniversCiné, plus de 5 000 films français et étrangers selon la médiathèque de Nogent-sur-Oise.
-- **Cafeyn:** plus de 600 titres de journaux et magazines à feuilleter en ligne dès leur sortie.
-- **Toutapprendre / Mozaik:** contenus d'autoformation pour apprendre ou réviser, selon les ressources proposées sur le portail.
+## Catégories éditoriales autorisées
 
-L'offre exacte et les modalités d'utilisation dépendent de la ressource et de la bibliothèque de rattachement. La plupart des ressources se consultent en ligne, sans téléchargement, tandis que le prêt d'ebooks et certains films suivent des règles particulières.
+- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
+- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
+- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
+- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
+- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
+- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
+- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
+- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
+- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
 
-## Peut-on emprunter des livres numériques?
+## Snapshot GSC préparé
 
-<!-- article-image-body:01 -->
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-27T00:23:21.579Z",
+  "dataThrough": "2026-12-25",
+  "from": "2026-11-28",
+  "refresh": [
+    {
+      "url": "/articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/",
+      "title": "Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille",
+      "category": "bons-plans",
+      "publishedAt": "2026-11-28T15:00:26+01:00",
+      "location": {
+        "city": "",
+        "department": "Bas-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 29,
+      "rapidDrop": true,
+      "peakStart": "2026-12-01",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-25",
+      "peakImpressions": 51,
+      "recentImpressions": 17,
+      "score": 102,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 51 impressions sur trois jours, puis 17 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.1,
+      "focusQueries": [
+        "abonnement médiathèque strasbourg",
+        "carte médiathèque strasbourg",
+        "carte passerelle strasbourg",
+        "mediatheque lingolsheim ouverture",
+        "mediatheque strasbourg"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/",
+      "title": "Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ?",
+      "category": "bons-plans",
+      "publishedAt": "2026-12-11T08:04:06+01:00",
+      "location": {
+        "city": "",
+        "department": "Haut-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-12-13",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-25",
+      "peakImpressions": 28,
+      "recentImpressions": 4,
+      "score": 72,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 28 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Pass Alsace Hiver",
+        "sorties famille Haut-Rhin",
+        "musées Colmar",
+        "zoo Mulhouse"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
+      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-12-14T12:03:27+01:00",
+      "location": {
+        "city": "",
+        "department": "Yonne",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 13,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-25",
+      "peakImpressions": 23,
+      "recentImpressions": 2,
+      "score": 63,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "LAEP Yonne",
+        "lieu accueil enfants parents Yonne",
+        "LAEP Auxerre",
+        "Espaces Parenthèses Yonne Nord"
+      ]
+    },
+    {
+      "url": "/articles/maison/composteur-en-charente-comment-s-equiper-gratuitement-et-composter-a-la-maison/",
+      "title": "Composteur en Charente: comment s'équiper gratuitement et composter à la maison",
+      "category": "maison",
+      "publishedAt": "2026-12-15T23:04:12+01:00",
+      "location": {
+        "city": "",
+        "department": "Charente",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-17",
+      "peakEnd": "2026-12-19",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-25",
+      "peakImpressions": 22,
+      "recentImpressions": 6,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 22 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "composteur gratuit Charente",
+        "compostage Calitom",
+        "composteur GrandAngoulême",
+        "composteur Grand Cognac",
+        "lombricompostage appartement"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/",
+      "title": "Où rencontrer d’autres parents avec un tout-petit à Limoges ?",
+      "category": "parentalite",
+      "publishedAt": "2026-12-13T13:59:54+01:00",
+      "location": {
+        "city": "Limoges",
+        "department": "Haute-Vienne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 14,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-25",
+      "peakImpressions": 20,
+      "recentImpressions": 4,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "lieu accueil enfants parents Limoges",
+        "LAEP Limoges",
+        "rencontrer autres parents Limoges",
+        "Espace PMI Limoges"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/",
+      "title": "Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles?",
+      "category": "parentalite",
+      "publishedAt": "2026-12-09T15:57:41+01:00",
+      "location": {
+        "city": "",
+        "department": "Landes",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 18,
+      "rapidDrop": true,
+      "peakStart": "2026-12-14",
+      "peakEnd": "2026-12-16",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-25",
+      "peakImpressions": 23,
+      "recentImpressions": 7,
+      "score": 48,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "LAEP Landes",
+        "ludothèque Dax",
+        "activités parents enfants Landes",
+        "petite enfance Mont-de-Marsan"
+      ]
+    },
+    {
+      "url": "/articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/",
+      "title": "Festival de l'illusion à Deauville 2027: le spectacle de magie en famille",
+      "category": "evenements",
+      "publishedAt": "2026-12-02T01:35:15+01:00",
+      "location": {
+        "city": "Deauville",
+        "department": "Calvados",
+        "region": "Normandie"
+      },
+      "ageDays": 25,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-25",
+      "peakImpressions": 23,
+      "recentImpressions": 2,
+      "score": 63,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "festival international de l'illusion Deauville 2027",
+        "Mandrake Tour",
+        "spectacle magie famille Calvados"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "location": {
+        "city": "Sarlat-la-Canéda",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 48,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-25",
+      "peakImpressions": 335,
+      "recentImpressions": 60,
+      "score": 275,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Fête de la Truffe Sarlat 2027",
+        "Sarlat en famille janvier",
+        "truffe noire du Périgord"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "publishedAt": "2026-12-02T18:01:03+01:00",
+      "location": {
+        "city": "Dunkerque",
+        "department": "Nord",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 25,
+      "rapidDrop": false,
+      "peakStart": "2026-12-11",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-25",
+      "peakImpressions": 950,
+      "recentImpressions": 738,
+      "score": 212,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "gaufres sèches de Dunkerque",
+        "recette gaufres dunkerquoises sans alcool",
+        "gaufres d'étrennes du Nord"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/",
+      "title": "Marché de Noël de Clermont-Ferrand 2026: derniers jours les 26 et 27 décembre en famille",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T11:32:05.183Z",
+      "location": {
+        "city": "Clermont-Ferrand",
+        "department": "Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 59,
+      "rapidDrop": false,
+      "peakStart": "2026-12-12",
+      "peakEnd": "2026-12-18",
+      "recentStart": "2026-12-19",
+      "recentEnd": "2026-12-25",
+      "peakImpressions": 124,
+      "recentImpressions": 246,
+      "score": 150,
+      "signal": "search_potential",
+      "basis": "Page visible avec 246 impressions, 2 clics et une position moyenne de 8.358 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Clermont-Ferrand 2026",
+        "marché de Noël place de Jaude horaires",
+        "Noël Clermont-Ferrand enfants",
+        "animations marché de Noël Clermont-Ferrand 2026"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 330,
+      "recentClicks": 23,
+      "recentPosition": 2.652,
+      "retention": 0.887
+    },
+    {
+      "url": "/articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/",
+      "title": "Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes",
+      "category": "maison",
+      "recentImpressions": 458,
+      "recentClicks": 21,
+      "recentPosition": 5.834,
+      "retention": 0.517
+    },
+    {
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
+      "category": "evenements",
+      "recentImpressions": 124,
+      "recentClicks": 13,
+      "recentPosition": 5.516,
+      "retention": 0.892
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 738,
+      "recentClicks": 10,
+      "recentPosition": 8.4,
+      "retention": 0.777
+    },
+    {
+      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
+      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
+      "category": "vie-pratique",
+      "recentImpressions": 385,
+      "recentClicks": 8,
+      "recentPosition": 5.753,
+      "retention": 9.872
+    },
+    {
+      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
+      "title": "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier",
+      "category": "evenements",
+      "recentImpressions": 345,
+      "recentClicks": 7,
+      "recentPosition": 6.87,
+      "retention": 2.482
+    },
+    {
+      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
+      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
+      "category": "evenements",
+      "recentImpressions": 1149,
+      "recentClicks": 6,
+      "recentPosition": 7.048,
+      "retention": 4.996
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 521,
+      "recentClicks": 6,
+      "recentPosition": 7.595,
+      "retention": 1.057
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 735,
+      "recentClicks": 5,
+      "recentPosition": 8.218,
+      "retention": 0.599
+    },
+    {
+      "url": "/articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/",
+      "title": "Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement",
+      "category": "evenements",
+      "recentImpressions": 544,
+      "recentClicks": 5,
+      "recentPosition": 7.239,
+      "retention": 2.015
+    }
+  ],
+  "excluded": {
+    "expired": 249,
+    "cooling": 86
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
 
-![Une lectrice consulte un texte sur une liseuse électronique](/images/articles/2026/12/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison-body-01.webp)
+## Catalogue ciblé (doublons et publications récentes)
 
-*Photo: [Per Palmkvist Knudsen](https://commons.wikimedia.org/wiki/File:Woman_reading_a_book_on_an_eReader.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+### Articles comparables et publications récentes
 
-<!-- /article-image-body:01 -->
-
-Oui, lorsque votre bibliothèque propose ce service. La [MDO précise les conditions du prêt numérique](https://mdo.oise.fr/numerique/pret-du-livre-numerique-en-bib/comment-proposer-ce-nouveau-service): jusqu'à cinq livres numériques par mois, pour une durée de 30 jours chacun. Le service ne doit donc pas être confondu avec une bibliothèque de livres en accès illimité.
-
-Les ebooks peuvent être téléchargés pour être lus sur un appareil compatible, mais la lecture hors connexion et la procédure d'installation dépendent du format et du logiciel utilisé. Vérifiez ces points avant de partir en vacances avec une liseuse ou une tablette. Pour les vidéos, les conditions de streaming et de téléchargement peuvent être différentes.
-
-## Comment activer son accès en trois étapes?
-
-1. **Vérifiez votre inscription.** Vous devez être adhérent d'une bibliothèque du réseau de la MDO. Si vous n'êtes pas encore inscrit, trouvez votre bibliothèque via le portail de la MDO et demandez l'inscription sur place, en précisant que vous voulez aussi les ressources numériques. Si vous avez déjà une carte, vérifiez qu'elle est toujours valide et demandez si votre établissement participe au service qui vous intéresse.
-2. **Demandez l'activation des ressources numériques.** Vous pouvez passer par la [préinscription proposée par la MDO](https://mdo.oise.fr/numerique/ma-mediatheque-numerique), qui doit ensuite être validée par votre bibliothèque de rattachement. À Nogent-sur-Oise, la médiathèque indique qu'il est aussi possible de s'adresser au personnel ou d'utiliser son formulaire de contact. Un courriel de confirmation est envoyé après activation.
-3. **Connectez-vous au portail.** Rendez-vous sur [mdo.oise.fr](https://mdo.oise.fr) et ouvrez « Mon Compte ». Pour une première connexion à Nogent-sur-Oise, la médiathèque recommande de passer par « Mot de passe oublié » afin de définir son mot de passe.
-
-Si une ressource reste inaccessible malgré une carte valide, adressez-vous d'abord à votre bibliothèque. L'inscription aux ressources en ligne peut nécessiter une validation distincte, et le prêt d'ebooks n'est pas forcément proposé par tous les établissements.
-
-Pour choisir une activité adaptée à votre enfant, commencez par Ma petite médiathèque ou BibliOdyssée selon son âge et ses besoins. Vous pourrez ensuite explorer les films, magazines et livres disponibles avec votre compte.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/vie-pratique/(2026)/(12)/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison/index.md
-
----
-title: "Médiathèques de l'Oise: livres, films et activités numériques à la maison"
-subtitle: Les ressources gratuites à découvrir et la marche à suivre pour y accéder
-summary: "Livres numériques, films, histoires et activités pour les enfants: découvrez les ressources des médiathèques de l'Oise et comment activer votre accès."
-slug: mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison
-status: published
-publishedAt: 2026-12-07T13:02:32+01:00
-updatedAt: null
-category: vie-pratique
-readingTime: 3
-location:
-  city: ""
-  department: Oise
-  region: Hauts-de-France
-topic:
-  key: vie-pratique|oise|mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison|2026
-  keywords:
-    - médiathèque numérique Oise
-    - bibliothèque Oise
-    - livres numériques jeunesse
-    - activités numériques famille
-image:
-  src: "/images/articles/2026/12/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison.webp"
-  alt: "Façade de la médiathèque Maurice Schumann à Nogent-sur-Oise"
-sources:
-  - title: Département de l'Oise - Médiathèque départementale
-    url: https://oise.fr/actions/culture-et-patrimoine/les-structures-departementales/mediatheque-departementale-de-loise
-  - title: Médiathèque départementale de l'Oise - Ma Médiathèque numérique
-    url: https://mdo.oise.fr/numerique/ma-mediatheque-numerique
-  - title: Médiathèque départementale de l'Oise - Prêt de livres numériques
-    url: https://mdo.oise.fr/numerique/pret-du-livre-numerique-en-bib/comment-proposer-ce-nouveau-service
-  - title: Médiathèque Maurice Schumann de Nogent-sur-Oise - Ressources en ligne
-    url: https://mediatheque.nogentsuroise.fr/en-ligne
----
-<!-- article-image-credit -->
-*Photo: [P.poschadel](https://commons.wikimedia.org/wiki/File:Nogent-sur-Oise_(60),_m%C3%A9diath%C3%A8que_Maurice_Schumann,_rue_Gambetta.jpg) - [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Une histoire à écouter avant le coucher, un film à regarder en famille ou un roman à lire sur une tablette: dans l'Oise, la bibliothèque peut aussi vous accompagner à la maison. La Médiathèque départementale de l'Oise (MDO) propose des ressources numériques aux habitants inscrits dans une bibliothèque de son réseau.
-
-Le [Département de l'Oise](https://oise.fr/actions/culture-et-patrimoine/les-structures-departementales/mediatheque-departementale-de-loise) indique que ce réseau dessert 219 bibliothèques. Son offre de ressources en ligne est gratuite pour les adhérents, mais les conditions et le tarif éventuel de l'inscription à la bibliothèque sont fixés localement. Un accès numérique doit ensuite être activé.
-
-## Histoires, films, presse: que peut-on consulter?
-
-La [présentation officielle de Ma Médiathèque numérique](https://mdo.oise.fr/numerique/ma-mediatheque-numerique) et le [catalogue de services de la médiathèque de Nogent-sur-Oise](https://mediatheque.nogentsuroise.fr/en-ligne) donnent un aperçu de l'offre.
-
-- **Ma petite médiathèque:** vidéos, histoires audio, livres, jeux et activités créatives pour les 3-12 ans. Pratique pour alterner écran, écoute et activité manuelle.
-- **BibliOdyssée:** livres de littérature jeunesse adaptés aux lecteurs présentant des troubles DYS, notamment de 6 à 15 ans.
-- **ARTE VOD:** films et documentaires à découvrir en famille, en choisissant un programme adapté à l'âge des enfants.
-- **Cafeyn:** journaux et magazines à lire sur écran.
-- **Toutapprendre / Mozaik:** contenus d'autoformation pour apprendre ou réviser, selon les ressources proposées sur le portail.
-
-L'offre exacte et les modalités d'utilisation dépendent de la ressource et de la bibliothèque de rattachement. Les films et certaines activités se consultent en ligne, tandis que le prêt d'ebooks suit des règles particulières.
-
-## Peut-on emprunter des livres numériques?
-
-<!-- article-image-body:01 -->
-
-![Une lectrice consulte un texte sur une liseuse électronique](/images/articles/2026/12/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison-body-01.webp)
-
-*Photo: [Per Palmkvist Knudsen](https://commons.wikimedia.org/wiki/File:Woman_reading_a_book_on_an_eReader.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-Oui, lorsque votre bibliothèque propose ce service. La [MDO précise les conditions du prêt numérique](https://mdo.oise.fr/numerique/pret-du-livre-numerique-en-bib/comment-proposer-ce-nouveau-service): jusqu'à cinq livres numériques par mois, pour une durée de 30 jours chacun. Le service ne doit donc pas être confondu avec une bibliothèque de livres en accès illimité.
-
-Les ebooks peuvent être téléchargés pour être lus sur un appareil compatible, mais la lecture hors connexion et la procédure d'installation dépendent du format et du logiciel utilisé. Vérifiez ces points avant de partir en vacances avec une liseuse ou une tablette. Pour les vidéos, les conditions de streaming et de téléchargement peuvent être différentes.
-
-## Comment activer son accès en trois étapes?
-
-1. **Vérifiez votre inscription.** Vous devez être adhérent d'une bibliothèque du réseau de la MDO. Si vous avez déjà une carte, vérifiez qu'elle est toujours valide et demandez si votre établissement participe au service qui vous intéresse.
-2. **Demandez l'activation des ressources numériques.** Vous pouvez passer par la [préinscription proposée par la MDO](https://mdo.oise.fr/numerique/ma-mediatheque-numerique), qui doit ensuite être validée par votre bibliothèque de rattachement. À Nogent-sur-Oise, la médiathèque indique qu'il est aussi possible de s'adresser au personnel ou d'utiliser son formulaire de contact. Un courriel de confirmation est envoyé après activation.
-3. **Connectez-vous au portail.** Rendez-vous sur [mdo.oise.fr](https://mdo.oise.fr) et ouvrez « Mon Compte ». Pour une première connexion à Nogent-sur-Oise, la médiathèque recommande de passer par « Mot de passe oublié » afin de définir son mot de passe.
-
-Si une ressource reste inaccessible malgré une carte valide, adressez-vous d'abord à votre bibliothèque. L'inscription aux ressources en ligne peut nécessiter une validation distincte, et le prêt d'ebooks n'est pas forcément proposé par tous les établissements.
-
-Pour choisir une activité adaptée à votre enfant, commencez par Ma petite médiathèque ou BibliOdyssée selon son âge et ses besoins. Vous pourrez ensuite explorer les films, magazines et livres disponibles avec votre compte.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/maison/renover-sa-maison-dans-l-oise-par-ou-commencer-pour-ne-pas-perdre-les-aides/ | Rénover sa maison dans l'Oise: par où commencer pour ne pas perdre les aides | maison | Oise, Hauts-de-France
-- /articles/vie-pratique/bibliotheques-de-la-marne-en-famille-livres-jeux-et-services-numeriques/ | Bibliothèques de la Marne en famille: livres, jeux et services numériques | vie-pratique | Marne, Grand Est
-- /articles/vie-pratique/mediatheques-escales-dans-les-vosges-emprunter-des-livres-et-des-jeux-en-famille/ | Médiathèques Escales dans les Vosges: emprunter des livres et des jeux en famille | vie-pratique | Vosges, Grand Est
 - /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille | bons-plans | Bas-Rhin, Grand Est
-- /articles/evenements/biblis-en-folie-2026-en-famille/ | Biblis en folie 2026: trois jours pour découvrir la médiathèque avec les enfants | evenements
-- /articles/activites/cet-ete-je-lis-2026-en-famille/ | « Cet été, je lis ! » 2026: livres, ressources et idées pour les vacances | activites
-- /articles/sorties/vacances-de-la-toussaint-2026-a-la-cite-des-sciences-quels-ateliers-choisir-selon-l-age/ | Vacances de la Toussaint 2026 à la Cité des sciences: les ateliers numériques gratuits avec des enfants | sorties | Paris, Paris, Île-de-France
-- /articles/cuisine/maison-de-la-salers-visite-degustation-et-budget-avec-des-enfants/ | Maison de la Salers: visite, dégustation et budget avec des enfants | cuisine | Saint-Bonnet-de-Salers, Cantal, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison/ | Médiathèques de l'Oise: livres, films et activités numériques à la maison | vie-pratique | Oise, Hauts-de-France
-- /articles/activites/musee-de-la-nacre-a-meru-en-famille-des-dominos-aux-ateliers-creatifs/ | Musée de la Nacre à Méru en famille: des dominos aux ateliers créatifs | activites | Méru, Oise, Hauts-de-France
-- /articles/evenements/chambly-kids-festival-2027-quatre-spectacles-pour-les-enfants-dates-et-ages/ | Chambly Kids Festival 2027: quatre spectacles pour les enfants, dates et âges | evenements | Chambly, Oise, Hauts-de-France
-- /articles/voyages/domaine-de-chaalis-en-famille-que-visiter-pendant-les-travaux/ | Domaine de Chaalis en famille: que visiter pendant les travaux ? | voyages | Fontaine-Chaalis, Oise, Hauts-de-France
-- /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | Noël de Casse-Noisette 2026 à Pierrefonds: visites, dates et tarifs en famille | evenements | Pierrefonds, Oise, Hauts-de-France
-- /articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/ | Noël 2026 à Chantilly: Le Noël oublié, billets et séances en famille | evenements | Chantilly, Oise, Hauts-de-France
-- /articles/evenements/retro-game-festival-2026-a-beauvais-quel-jour-choisir-en-famille/ | Rétro Game Festival 2026 à Beauvais: programme, billets famille et animations enfants | evenements | Beauvais, Oise, Hauts-de-France
-- /articles/evenements/noel-gaulois-2026-au-parc-asterix-billet-malin-noel-ou-flex-en-famille/ | Noël Gaulois 2026 au Parc Astérix: billets, spectacles et extras en famille | evenements | Plailly, Oise, Hauts-de-France
-- /articles/evenements/halloween-2026-a-la-mer-de-sable-spectacles-parcours-effrayant-et-billets/ | Halloween 2026 à la Mer de Sable: spectacles, frissons et billets en famille | evenements | Ermenonville, Oise, Hauts-de-France
-- /articles/sorties/chateau-de-compiegne-en-famille-que-visiter-et-comment-organiser-la-journee/ | Château de Compiègne en famille: que visiter et comment organiser la journée? | sorties | Compiègne, Oise, Hauts-de-France
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-bas-rhin-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Bas-Rhin: où aller avec un tout-petit? | parentalite | Bas-Rhin, Grand Est
+- /articles/activites/arachnima-strasbourg-famille-2026/ | Arachnima 2026 à Strasbourg: dernier week-end gratuit au square Hasek | activites | Strasbourg, Bas-Rhin, Grand Est
+- /articles/cuisine/ateliers-de-cuisine-parent-enfant-pres-de-strasbourg-ou-s-inscrire-selon-l-age/ | Ateliers de cuisine parent-enfant près de Strasbourg: où s'inscrire selon l'âge ? | cuisine | Bas-Rhin, Grand Est
+- /articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/ | Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ? | bons-plans | Haut-Rhin, Grand Est
+- /articles/bons-plans/mulhouse-trois-musees-gratuits-pour-une-journee-culturelle-avec-des-enfants/ | Mulhouse: trois musées gratuits pour une journée culturelle avec des enfants | bons-plans | Mulhouse, Haut-Rhin, Grand Est
+- /articles/bons-plans/pass-strasbourg-et-nord-alsace-en-famille-quand-est-il-vraiment-rentable/ | Pass Strasbourg et Nord Alsace en famille: quand est-il vraiment rentable? | bons-plans | Strasbourg, Bas-Rhin, Grand Est
+- /articles/cuisine/atelier-chocolat-a-colmar-avec-des-enfants-fabriquer-sa-tablette-chez-choco-story/ | Atelier chocolat à Colmar avec des enfants: fabriquer sa tablette chez Choco-Story | cuisine | Colmar, Haut-Rhin, Grand Est
+- /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
+- /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Nantes: où aller avec un enfant de moins de 6 ans ? | parentalite | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/parentalite/laep-a-grenoble-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Grenoble: où aller avec un enfant de moins de 6 ans? | parentalite | Grenoble, Isère, Auvergne-Rhône-Alpes
+- /articles/parentalite/laep-en-indre-et-loire-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP en Indre-et-Loire: où aller avec un enfant de moins de 6 ans | parentalite | Tours, Indre-et-Loire, Centre-Val de Loire
+- /articles/maison/composteur-en-charente-comment-s-equiper-gratuitement-et-composter-a-la-maison/ | Composteur en Charente: comment s'équiper gratuitement et composter à la maison | maison | Charente, Nouvelle-Aquitaine
+- /articles/maison/composter-en-famille-dans-le-grand-reims-avec-ou-sans-jardin/ | Composter en famille dans le Grand Reims, avec ou sans jardin | maison | Marne, Grand Est
+- /articles/maison/compostage-dans-la-meuse-quelles-solutions-en-maison-ou-en-appartement/ | Compostage dans la Meuse: quelles solutions en maison ou en appartement? | maison | Meuse, Grand Est
+- /articles/maison/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin/ | Composter en Charente-Maritime: quelles solutions avec ou sans jardin ? | maison | Charente-Maritime, Nouvelle-Aquitaine
+- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents | parentalite | Martinique
+- /articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/ | LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ? | parentalite | Loir-et-Cher, Centre-Val de Loire
+- /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | Lieux d'accueil enfants-parents en Essonne: où rencontrer d'autres familles? | parentalite | Essonne, Île-de-France
+- /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/ | Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles? | parentalite | Landes, Nouvelle-Aquitaine
+- /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | LAEP dans le Val-d'Oise: où jouer avec son enfant et rencontrer d'autres parents gratuitement | parentalite | Val-d'Oise, Île-de-France
+- /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | LAEP à Rennes: où jouer gratuitement avec son enfant? | parentalite | Rennes, Ille-et-Vilaine, Bretagne
+- /articles/evenements/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/ | Festival de l'illusion à Deauville 2027: le spectacle de magie en famille | evenements | Deauville, Calvados, Normandie
+- /articles/activites/les-franciscaines-a-deauville-en-famille-musee-mediatheque-et-cloitre-a-l-abri/ | Les Franciscaines à Deauville en famille: musée, médiathèque et cloître à l'abri | activites | Deauville, Calvados, Normandie
+- /articles/evenements/equidays-2026-en-famille-dans-le-calvados-villages-gratuits-parade-et-animations/ | Équidays 2026 en famille dans le Calvados: villages gratuits, parade et animations | evenements | Caen, Calvados, Normandie
+- /articles/voyages/bayeux-en-famille-1-ou-2-jours-et-quel-budget-prevoir/ | Bayeux en famille: 1 ou 2 jours et quel budget prévoir | voyages | Bayeux, Calvados, Normandie
+- /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ? | cuisine | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/ | Sarlat sans voiture avec des enfants: est-ce réaliste pour un week-end? | voyages | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/evenements/l-ours-et-la-louve-a-sarlat-faut-il-reserver-pour-ce-spectacle-gratuit-des-3-ans/ | L'Ours et la Louve à Sarlat: faut-il réserver pour ce spectacle gratuit dès 3 ans? | evenements | Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/huile-de-noix-du-perigord-du-moulin-de-neuvic-a-la-cuisine-familiale/ | Huile de noix du Périgord: du moulin de Neuvic à la cuisine familiale | cuisine | Neuvic, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
+- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
+- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
+- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
+- /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | Marché de Noël de Clermont-Ferrand 2026: derniers jours les 26 et 27 décembre en famille | evenements | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/parentalite/creche-a-clermont-ferrand-quand-deposer-la-pre-inscription-et-comment-la-faire/ | Crèche à Clermont-Ferrand: quand déposer la pré-inscription et comment la faire | parentalite | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/activites/l-aventure-michelin-en-famille-a-clermont-ferrand/ | L’Aventure Michelin en famille à Clermont-Ferrand | activites | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/maison/encombrants-a-clermont-ferrand-collecte-a-domicile-ou-dechetterie/ | Encombrants à Clermont-Ferrand: collecte à domicile ou déchetterie? | maison | Clermont-Ferrand, Puy-de-Dôme, Auvergne-Rhône-Alpes
+- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
+- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
+- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
+- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
+- /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | Déchets verts à Toulouse Métropole en 2027: collecte, broyage et évacuation des gros volumes | maison | Toulouse, Haute-Garonne, Occitanie
+- /articles/activites/accrocamp-toulouse-avec-des-enfants-quel-pass-choisir-selon-leur-taille/ | AccroCamp Toulouse avec des enfants: quel pass choisir selon leur taille? | activites | Toulouse, Haute-Garonne, Occitanie
+- /articles/bons-plans/halle-de-la-machine-et-envol-des-pionniers-quels-billets-choisir-en-famille/ | Halle de la Machine et Envol des Pionniers: quels billets choisir en famille ? | bons-plans | Toulouse, Haute-Garonne, Occitanie
+- /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | Muséum de Toulouse en famille: des cristaux aux squelettes | sorties | Toulouse, Haute-Garonne, Occitanie
+- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
+- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
+- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
+- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
+- /articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/ | Quel ticket Twisto choisir à Caen avec des enfants? | vie-pratique | Caen, Calvados, Normandie
+- /articles/cuisine/ateliers-cuisine-a-caen-avec-des-enfants-quelle-formule-choisir/ | Bien Dans Son Assiette à Caen: quel atelier cuisine choisir avec un enfant ? | cuisine | Caen, Calvados, Normandie
+- /articles/cuisine/anchois-de-collioure-quelle-visite-choisir-avec-des-enfants/ | Anchois de Collioure: quelle visite choisir avec des enfants? | cuisine | Collioure, Pyrénées-Orientales, Occitanie
+- /articles/vie-pratique/bus-a-annecy-avec-des-enfants-quel-ticket-choisir-et-comment-eviter-les-galeres/ | Bus à Annecy avec des enfants: quel ticket choisir et comment éviter les galères | vie-pratique | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
+- /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier | evenements | Laval, Mayenne, Pays de la Loire
+- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
+- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
+- /articles/evenements/marche-de-noel-de-lille-2026-en-famille-village-grande-roue-et-infos-pratiques/ | Marché de Noël de Lille 2026 en famille: village, Grande Roue et infos pratiques | evenements | Lille, Nord, Hauts-de-France
+- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
+- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
+- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
+- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
+- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
+- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
+- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
+- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
+- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
+- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
+- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
+- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
+- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
+- /articles/maison/composteur-gratuit-a-metz-le-bon-modele-selon-votre-logement/ | Composteur gratuit à Metz: le bon modèle selon votre logement | maison | Metz, Moselle, Grand Est
+- /articles/evenements/a-saint-francois-decouvrir-la-pointe-des-chateaux-en-famille-de-la-grande-croix-aux-salines/ | À Saint-François, découvrir la Pointe des Châteaux en famille, de la grande croix aux salines | evenements | Saint-François, Guadeloupe, Guadeloupe
+- /articles/maison/poele-a-granules-ou-chaudiere-bois-dans-l-allier-les-aides-a-verifier-en-2027-avant-de-signer-un-devis/ | Poêle à granulés ou chaudière bois dans l'Allier: les aides à vérifier en 2027 avant de signer un devis | maison | Allier, Auvergne-Rhône-Alpes
+- /articles/cuisine/huitres-du-morbihan-en-famille-ostreapolis-degustation-et-version-gratinee/ | Huîtres du Morbihan en famille: Ostréapolis, dégustation et version gratinée | cuisine | Le Tour-du-Parc, Morbihan, Bretagne
+- /articles/cuisine/confiserie-du-tech-a-cabestany-en-famille-voir-naitre-rousquilles-tourons-et-chocolats/ | Confiserie du Tech à Cabestany en famille: voir naître rousquilles, tourons et chocolats | cuisine | Cabestany, Pyrénées-Orientales, Occitanie
+- /articles/activites/chateau-de-langeais-en-famille-pont-levis-mariage-royal-et-parc-au-bord-de-la-loire/ | Château de Langeais en famille: pont-levis, mariage royal et parc au bord de la Loire | activites | Langeais, Indre-et-Loire, Centre-Val de Loire
+- /articles/cuisine/atelier-chocolat-a-arras-en-famille-deguster-ou-fabriquer-sa-tablette-aux-douceurs-de-louis/ | Atelier chocolat à Arras en famille: déguster ou fabriquer sa tablette aux Douceurs de Louis ? | cuisine | Arras, Pas-de-Calais, Hauts-de-France
+- /articles/evenements/longueur-d-ondes-2027-a-brest-en-famille-atelier-micro-des-5-ans-ecoutes-3-6-ans-et-mineurs-gratuits/ | Longueur d'ondes 2027 à Brest en famille: atelier micro dès 5 ans, écoutes 3-6 ans et mineurs gratuits | evenements | Brest, Finistère, Bretagne
+- /articles/activites/terre-de-dragons-a-civaux-en-famille-crocodiles-sous-dome-tropical-duree-et-budget/ | Terre de Dragons à Civaux en famille: crocodiles sous dôme tropical, durée et budget | activites | Civaux, Vienne, Nouvelle-Aquitaine
+- /articles/evenements/festival-victor-hugo-2027-a-besancon-quels-rendez-vous-choisir-en-famille/ | Festival Victor Hugo 2027 à Besançon: quels rendez-vous choisir en famille ? | evenements | Besançon, Doubs, Bourgogne-Franche-Comté
+- /articles/parentalite/relais-petite-enfance-en-indre-et-loire-a-quoi-il-sert-quand-on-cherche-un-mode-d-accueil/ | Relais petite enfance en Indre-et-Loire: à quoi il sert quand on cherche un mode d'accueil | parentalite | Indre-et-Loire, Centre-Val de Loire
+- /articles/voyages/week-end-a-lyon-en-famille-avec-la-lyon-city-card-le-programme-de-48-heures-et-le-vrai-budget/ | Week-end à Lyon en famille avec la Lyon City Card: le programme de 48 heures et le vrai budget | voyages | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/parentalite/creche-ou-assistante-maternelle-en-seine-maritime-par-ou-commencer-pour-trouver-une-place/ | Crèche ou assistante maternelle en Seine-Maritime: par où commencer pour trouver une place ? | parentalite | Seine-Maritime, Normandie
+- /articles/activites/visite-du-velodrome-en-famille-quelle-formule-choisir-avec-des-enfants/ | Visite du Vélodrome en famille: quelle formule choisir avec des enfants ? | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
 - /articles/vie-pratique/carte-avantages-jeunes-a-dijon-10-pour-des-reductions-culture-sport-et-vie-pratique-jusqu-en-aout-2027/ | Carte Avantages Jeunes à Dijon: 10 € pour des réductions culture, sport et vie pratique jusqu'en août 2027 | vie-pratique | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/evenements/chateau-des-ducs-de-bretagne-en-famille-a-nantes-remparts-gratuits-et-musee-gratuit-pour-les-enfants/ | Château des ducs de Bretagne en famille à Nantes: remparts gratuits et musée gratuit pour les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
+- /articles/voyages/aven-d-orgnac-en-famille-grotte-cite-de-la-prehistoire-et-les-700-marches-a-prevoir/ | Aven d'Orgnac en famille: grotte, Cité de la Préhistoire et les 700 marches à prévoir | voyages | Orgnac-l'Aven, Ardèche, Auvergne-Rhône-Alpes
+- /articles/voyages/oniria-a-canet-en-roussillon-en-famille-la-nouvelle-immersive-aventure-change-t-elle-la-visite/ | Oniria à Canet-en-Roussillon en famille: la nouvelle Immersive Aventure change-t-elle la visite ? | voyages | Canet-en-Roussillon, Pyrénées-Orientales, Occitanie
 - /articles/vie-pratique/navigo-2027-en-seine-et-marne-ticket-liberte-ou-forfait-que-choisir-en-famille/ | Navigo 2027 en Seine-et-Marne: ticket, Liberté+ ou forfait, que choisir en famille ? | vie-pratique | Seine-et-Marne, Île-de-France
+- /articles/sorties/chateau-de-beynac-en-famille-gratuit-avant-10-ans-mais-pas-sans-monter/ | Château de Beynac en famille: gratuit avant 10 ans, mais pas sans monter | sorties | Beynac-et-Cazenac, Dordogne, Nouvelle-Aquitaine
+- /articles/maison/debroussailler-sa-maison-en-corse-du-sud-les-50-metres-le-voisin-et-le-bon-moment/ | Débroussailler sa maison en Corse-du-Sud: les 50 mètres, le voisin et le bon moment | maison | Corse-du-Sud, Corse
+- /articles/activites/muma-au-havre-en-famille-monet-boudin-et-un-musee-entierement-reaccroche-face-a-la-mer/ | MuMa au Havre en famille: Monet, Boudin et un musée entièrement réaccroché face à la mer | activites | Le Havre, Seine-Maritime, Normandie
+- /articles/voyages/obernai-en-famille-vieille-ville-mont-sainte-odile-et-parc-de-la-leonardsau-le-temps-d-un-week-end/ | Obernai en famille: vieille ville, Mont Sainte-Odile et parc de la Léonardsau le temps d'un week-end | voyages | Obernai, Bas-Rhin, Grand Est
+- /articles/evenements/a-dembeni-courir-marcher-et-faire-la-fete-en-famille-a-la-plage-d-iloni/ | À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni | evenements | Dembéni, Mayotte, Mayotte
+- /articles/parentalite/relais-petite-enfance-dans-les-pyrenees-atlantiques-le-service-gratuit-a-contacter-avant-de-choisir-un-mode-d-accueil/ | Relais Petite Enfance dans les Pyrénées-Atlantiques: le service gratuit à contacter avant de choisir un mode d'accueil | parentalite | Pyrénées-Atlantiques, Nouvelle-Aquitaine
+- /articles/evenements/oceanman-martinique-2027-en-famille-la-course-enfants-de-500-m-et-les-formats-pour-les-parents/ | OCEANMAN Martinique 2027 en famille: la course enfants de 500 m et les formats pour les parents | evenements | Martinique
+- /articles/maison/renover-sa-maison-dans-l-oise-par-ou-commencer-pour-ne-pas-perdre-les-aides/ | Rénover sa maison dans l'Oise: par où commencer pour ne pas perdre les aides | maison | Oise, Hauts-de-France
+- /articles/voyages/canyoning-a-langevin-en-famille-le-petit-galet-une-premiere-descente-sans-saut-obligatoire/ | Canyoning à Langevin en famille: le Petit Galet, une première descente sans saut obligatoire | voyages | Saint-Joseph, La Réunion, La Réunion
 - /articles/vie-pratique/velo-cargo-ou-longtail-a-nantes-en-famille-louer-avec-naolib-avant-d-acheter/ | Vélo cargo ou longtail à Nantes en famille: louer avec Naolib avant d'acheter | vie-pratique | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/vie-pratique/loi-montagne-en-savoie-pneus-hiver-chaines-ou-chaussettes-jusqu-au-31-mars-2027/ | Loi Montagne en Savoie: pneus hiver, chaînes ou chaussettes jusqu'au 31 mars 2027 | vie-pratique | Savoie, Auvergne-Rhône-Alpes
+- /articles/maison/maison-en-pise-dans-l-ain-la-renover-sans-etouffer-ses-murs-en-terre/ | Maison en pisé dans l'Ain: la rénover sans étouffer ses murs en terre | maison | Ain, Auvergne-Rhône-Alpes
+- /articles/activites/phoques-en-baie-de-somme-en-famille-les-voir-au-hourdel-sans-les-deranger/ | Phoques en baie de Somme en famille: les voir au Hourdel sans les déranger | activites | Cayeux-sur-Mer, Somme, Hauts-de-France
 
 ### Historique Radar lié
 
-- refresh | /articles/sorties/chateau-de-compiegne-en-famille-que-visiter-et-comment-organiser-la-journee/ | 2026-12-19T11:46:50.224Z
+- refresh | /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | 2026-12-27T03:22:12.862Z
+- refresh | /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | 2026-12-26T11:22:32.899Z
+- refresh | /articles/maison/dechets-verts-a-toulouse-metropole-en-2027-collecte-broyage-et-compostage/ | 2026-12-25T13:22:03.443Z
+- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-12-24T05:26:27.791Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-12-23T04:22:31.360Z
+- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | 2026-12-21T17:24:32.028Z
+- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | 2026-12-21T14:23:18.771Z
+- refresh | /articles/sorties/museum-de-toulouse-en-famille-des-cristaux-aux-squelettes/ | 2026-12-19T08:56:06.257Z
+- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-12-17T03:28:44.906Z
+- refresh | /articles/maison/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin/ | 2026-12-15T15:53:25.279Z
 - refresh | /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | 2026-12-11T14:06:49.468Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/ | 2026-11-28T11:29:58.641Z
-- refresh | /articles/evenements/noel-gaulois-2026-au-parc-asterix-billet-malin-noel-ou-flex-en-famille/ | 2026-11-18T08:32:35.637Z
-- refresh | /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | 2026-11-16T12:48:08.556Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/ | 2026-11-12T18:32:15.897Z
-- opportunity | /articles/evenements/noel-de-casse-noisette-2026-a-pierrefonds-visite-libre-feerie-ou-aventure-a-jouer/ | 2026-10-27T07:35:50.437Z
-- opportunity | /articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/ | 2026-10-26T21:31:06.119Z
-- opportunity | /articles/evenements/retro-game-festival-2026-a-beauvais-quel-jour-choisir-en-famille/ | 2026-10-26T10:34:36.317Z
-- opportunity | /articles/evenements/noel-gaulois-2026-au-parc-asterix-billet-malin-noel-ou-flex-en-famille/ | 2026-10-24T09:33:57.174Z
+- refresh | /articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/ | 2026-12-04T06:31:35.038Z
+- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
+- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
+- refresh | /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | 2026-12-01T12:33:11.563Z
+- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
+- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
+- refresh | /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | 2026-11-28T20:12:14.746Z
+- refresh | /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | 2026-11-27T12:46:19.830Z
+- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-27T11:45:03.664Z
+- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
+- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
+- refresh | /articles/evenements/marche-de-noel-de-clermont-ferrand-2026-en-famille-horaires-animations-et-acces/ | 2026-11-17T16:35:11.281Z
+- refresh | /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | 2026-11-16T22:34:32.585Z
+- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
+- refresh | /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | 2026-11-16T00:35:10.814Z
+- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-11-14T01:32:47.055Z
+- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-13T07:36:29.975Z
+- refresh | /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | 2026-11-09T04:33:48.646Z
 
-### Phases 2 et 3
+## Travaux éditoriaux en cours
 
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
+### Publication en cours
 
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
+- Branche: automation/publication-region-20261227-1053-croisiere-sur-la-seine-a-paris-en-famille-en-ile-de-france-titre-de-tr
+- HEAD: publication: phase 3 region-20261227-1053-croisiere-sur-la-seine-a-paris-en-famille-en-ile-de-france-titre-de-tr
 
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
+---
+category: "voyages"
+title: "Croisière sur la Seine à Paris en famille: quelle compagnie choisir selon l'âge des enfants ?"
+subtitle: "Tour Eiffel, pont de l'Alma ou île de la Cité: commentaire, formules enfants et tarifs comparés"
+summary: "Une heure sur la Seine pour voir les monuments de Paris sans longue marche: comparez les compagnies selon l'âge des enfants, le départ et le budget."
+keywords:
+  - "croisière Seine Paris famille"
+  - "bateau mouche Paris enfant"
+  - "croisière Paris tour Eiffel famille"
+location:
+  city: "Paris"
+  department: "Paris"
+  region: "Île-de-France"
+reviewAt: "2027-06-27"
+sources:
+  - title: "Bateaux Parisiens, croisières commentées au départ de la tour Eiffel"
+    url: "https://www.bateauxparisiens.com/fr/croisieres-promenades/croisieres-commentees.html#b3"
+  - title: "Vedettes de Paris, croisière en famille au départ du port de Suffren"
+    url: "https://www.vedettesdeparis.fr/vdp-cruise/croisiere-en-famille/"
+  - title: "Bateaux-Mouches, croisière promenade au départ du pont de l'Alma"
+    url: "https://www.bateaux-mouches.fr/en/cruise/boat_tour"
+  - title: "Bateaux-Mouches, questions fréquentes"
+    url: "https://www.bateaux-mouches.fr/fr/questions_frequentes"
+  - title: "Vedettes du Pont Neuf, croisière promenade d'une heure"
+    url: "https://www.vedettesdupontneuf.com/croisieres/"
+  - title: "Vedettes du Pont Neuf, croisière goûter en famille"
+    url: "https://www.vedettesdupontneuf.com/croisiere-gouter-sur-la-seine/"
+---
+
+Une croisière promenade sur la Seine dure environ une heure et fait défiler, sans marcher, la tour Eiffel, le musée d'Orsay, le Louvre, la Conciergerie et Notre-Dame. Pour une famille, le choix ne se joue pas sur le parcours, presque identique d'une compagnie à l'autre, mais sur trois points: le quai d'embarquement le plus proche de votre journée, la façon dont les enfants sont occupés à bord, et l'âge jusqu'auquel le tarif enfant s'applique. Ce dernier point change vraiment la note quand un enfant a 12 ans.
+
+## Le point qui change tout: l'âge du tarif enfant
+
+Chez Bateaux Parisiens et aux Vedettes de Paris, le tarif enfant concerne les 4 à 11 ans. À 12 ans, votre enfant paie donc le plein tarif. Aux Bateaux-Mouches, au départ du pont de l'Alma, le tarif enfant va jusqu'à 12 ans inclus, et les moins de 4 ans voyagent gratuitement. Les Vedettes du Pont Neuf, au départ de l'île de la Cité, appliquent aussi un tarif enfant de 4 à 12 ans sur leur croisière goûter, avec gratuité pour les plus petits sur la croisière promenade classique.
+
+Concrètement, pour deux adultes, un enfant de 8 ans et un enfant de 12 ans, en réservant en ligne aux tarifs relevés fin décembre 2026, comptez environ 50 € aux Bateaux-Mouches (17 € par adulte, 8 € par enfant), 63 € chez Bateaux Parisiens en croisière commentée simple (18 € par adulte, 9 € pour l'enfant de 4 à 11 ans, plein tarif pour celui de 12 ans) et 73 € à la croisière en famille des Vedettes de Paris (21 € à partir de 12 ans, 10 € de 4 à 11 ans). Les prix en ligne sont inférieurs à ceux du guichet chez la plupart des compagnies: vérifiez toujours le total avant de payer, car ces tarifs évoluent.
+
+## Au départ de la tour Eiffel: audioguide ou guide pour enfants
+
+Deux compagnies partent au pied de la tour Eiffel, mais elles ne proposent pas la même expérience aux enfants.
+
+Bateaux Parisiens mise sur l'audioguide individuel, inclus dans le billet. La croisière commentée simple coûte 18 € par adulte et 9 € par enfant de 4 à 11 ans en ligne. Pour occuper les enfants, la formule Les Incollables ajoute un éventail « La Seine et ses secrets » sur le billet enfant, à 12 €. Il existe aussi une formule avec crêpe à récupérer au kiosque, à 21 € par adulte et 12 € par enfant, ou crêpe et Incollables à 15 € pour l'enfant. C'est un bon choix si vos enfants aiment suivre un commentaire à leur rythme, chacun avec son casque, et si vous enchaînez avec la visite de la tour Eiffel ou du Trocadéro. Vous pouvez [réserver la croisière d'une heure au départ de la tour Eiffel](https://www.getyourguide.com/fr-fr/paris-l16/paris-croisiere-d-une-heure-sur-la-seine-au-depart-de-la-tour-eiffel-t193940/) à l'avance pour garantir votre départ, surtout le week-end et pendant les vacances scolaires.
+
+Les Vedettes de Paris, au port de Suffren, proposent une croisière en famille animée par un guide spécialiste du jeune public, avec devinettes et anecdotes, et un diplôme de capitaine remis aux enfants à la boutique à la fin. Elle vise surtout les 6 à 13 ans, sur un bateau 100 % électrique, avec un à deux départs par jour selon la saison: il faut donc caler votre journée sur l'horaire proposé, contrairement aux croisières promenade classiques qui partent toute la journée. Le tarif est de 21 € à partir de 12 ans et 10 € de 4 à 11 ans, gratuit jusqu'à 3 ans. C'est la formule la plus pensée pour un enfant d'école primaire qui a besoin d'être acteur plutôt que spectateur.
+
+## Au départ du pont de l'Alma: la souplesse des Bateaux-Mouches
+
+Les Bateaux-Mouches embarquent au port de la Conférence, au pied du pont de l'Alma, rive droite. Leur atout pour les familles est la souplesse: le billet promenade est valable un an à compter de l'achat et utilisable au départ de votre choix, sans horaire imposé. Les départs sont fréquents, toutes les 30 à 45 minutes selon la saison et l'heure, en journée comme en soirée. En ligne, le billet coûte 17 € par adulte et 8 € par enfant jusqu'à 12 ans, gratuit avant 4 ans, contre 20 € et 10 € au tarif plein. La compagnie dispose aussi d'un parking sur place pour ses clients, ce qui peut dépanner si vous venez en voiture, même si les transports en commun restent plus simples dans ce quartier. Choisissez cette option si vous voulez décider de l'heure au dernier moment, par exemple après une sieste ou selon la météo.
+
+## Au départ de l'île de la Cité: commentaire en direct et goûter
+
+Les Vedettes du Pont Neuf partent du square du Vert-Galant, à la pointe de l'île de la Cité, près de Notre-Dame et du Louvre. C'est le départ le plus central si votre journée se passe dans le cœur historique. La croisière promenade d'une heure, commentée en direct en français et en anglais par un guide, coûte 15 € par adulte en ligne contre 17 € sur place, avec des tarifs réduits pour les enfants et la gratuité pour les plus petits. Les poussettes sont acceptées et les bateaux disposent d'espaces couverts en cas de pluie.
+
+La même compagnie propose une croisière goûter, tous les après-midi selon la saison: 20 € par adulte et 15 € par enfant de 4 à 12 ans en ligne, panier goûter inclus pour chacun, avec mini-beignets, mini-muffin au chocolat et boisson chaude ou jus de fruit, à récupérer au bar avant l'embarquement. Attention en cas d'allergie: ces produits contiennent gluten, œuf et fruits à coque, et le muffin contient aussi soja, lait et sésame. Pour l'accès, les poussettes et fauteuils roulants pliables sont acceptés, mais les escaliers et les quais pavés rendent l'embarquement difficile avec un équipement lourd ou non pliable, comme une poussette double.
+
+## Quelle heure choisir avec des enfants
+
+En journée, la lumière est la meilleure pour repérer les monuments et prendre des photos, et les plus jeunes sont en forme. Le départ en fin d'après-midi ou au coucher du soleil est le plus demandé: réservez en ligne pour garantir l'horaire, surtout le week-end et pendant les vacances scolaires. Le soir, les monuments illuminés et la tour Eiffel qui scintille plaisent beaucoup aux enfants plus grands, à condition que l'heure du coucher le permette. En cas de pluie, la sortie reste possible grâce aux espaces couverts, mais la vue depuis la terrasse découverte perd de son intérêt; en cas de crue ou de tempête, un départ peut être modifié ou annulé.
+
+## En résumé, selon votre famille
+
+Avec un enfant de 12 ans, regardez d'abord les compagnies qui gardent le tarif enfant jusqu'à 12 ans inclus, Bateaux-Mouches et Vedettes du Pont Neuf. Avec un enfant de 6 à 11 ans qui aime les jeux et les défis, la croisière en famille des Vedettes de Paris et son diplôme de capitaine valent le supplément, si l'horaire vous convient. Si vous visitez la tour Eiffel le même jour et préférez un audioguide, Bateaux Parisiens est le plus simple. Et si votre journée se passe autour de Notre-Dame et du Louvre, partez de l'île de la Cité, en version classique ou goûter selon l'heure et l'appétit des enfants.
+
+## Dormir près des quais si vous restez le week-end
+
+Si la croisière s'intègre à un week-end à Paris, dormir dans le 15e arrondissement garde la tour Eiffel et les quais à portée de métro sans traverser la ville avec les enfants le soir. L'[Art Hotel Eiffel](https://www.expedia.fr/Paris-Hotel-Art-Hotel-Eiffel.h5924800.Description-Hotel), boulevard de Grenelle face au métro La Motte-Picquet-Grenelle, propose une chambre familiale composée de deux chambres adjacentes pour quatre personnes, pratique avec des enfants d'âges différents, ainsi que des chambres triples. Vérifiez les disponibilités et les conditions d'annulation selon vos dates avant de réserver.
+
+
+### Destination en cours
+
+- Branche: automation/destination-20261010-0720-vincennes
+- HEAD: content: destination candidate Vincennes
+
+---
+result: enriched
+kind: city
+name: "Vincennes"
+url: "/destinations/ile-de-france/val-de-marne/vincennes/"
+intro:
+  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
+sections:
+  - title: "Une journée sur place : associer le château au Parc floral"
+    paragraphs:
+      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
+      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
+  - title: "Sur deux jours, garder le zoo pour une autre sortie"
+    paragraphs:
+      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
+      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
+  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
+    paragraphs:
+      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
+accommodation:
+  title: "Où dormir selon les sorties prévues ?"
+  paragraphs:
+    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
+sources:
+  - title: "Fam Space - Destination Vincennes et ses deux articles"
+    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Château de Vincennes en famille"
+    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
+    accessedAt: "2026-10-10"
+  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
+    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
+    accessedAt: "2026-10-10"
+  - title: "Ville de Paris - Parc floral de Paris"
+    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Informations pratiques"
+    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
+    accessedAt: "2026-10-10"
+  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
+    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
+    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
+    accessedAt: "2026-10-10"
+  - title: "Parc zoologique de Paris - Services et conseils de visite"
+    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
+    accessedAt: "2026-10-10"
+---
+
+### Destination en cours
+
+- Branche: automation/destination-20261013-0112-haut-rhin
+- HEAD: content: destination Haut-Rhin enrichment candidate
+
+---
+result: enriched
+kind: department
+name: "Haut-Rhin"
+url: "/destinations/grand-est/haut-rhin/"
+intro:
+  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
+sections:
+  - title: "Colmar pour les villages, Mulhouse pour les musées"
+    paragraphs:
+      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
+      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
+  - title: "Deux parcs à Ungersheim : prévoir deux journées"
+    paragraphs:
+      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
+      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
+  - title: "Ne pas confondre train et bus touristique"
+    paragraphs:
+      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
+accommodation:
+  title: "Où se baser dans le Haut-Rhin ?"
+  paragraphs:
+    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
+sources:
+  - title: "Fam Space - Haut-Rhin"
+    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
+    accessedAt: "2026-10-13"
+  - title: "Mulhouse Tourisme - Transports en commun"
+    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
+    accessedAt: "2026-10-13"
+  - title: "Parc du Petit Prince - Informations pratiques"
+    url: "https://parcdupetitprince.com/infos-pratiques"
+    accessedAt: "2026-10-13"
+  - title: "Écomusée d'Alsace - Accès"
+    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
+    accessedAt: "2026-10-13"
+  - title: "Ville de Turckheim - Accès"
+    url: "https://www.turckheim.fr/acces-et-plan/"
+    accessedAt: "2026-10-13"
+  - title: "Office de tourisme de Colmar - Kut'zig"
+    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
+    accessedAt: "2026-10-13"
+---
+
+### Phase 1 - refresh
+
+Écris `radar-request.md` avec seulement la décision éditoriale:
+
+```yaml
+---
+action: start
+mode: refresh
+targetUrl: "/articles/categorie/slug/"
+decision: "Décision précise du lecteur à mieux servir"
+affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
+
+### Phase 1 - opportunity
+
+Écris le minimum éditorial nécessaire au futur article:
+
+```yaml
+---
+action: start
+mode: opportunity
+title: "Titre de travail"
+subtitle: "Sous-titre utile"
+summary: "Résumé"
+category: sorties
+location:
+  city: "Ville"
+  department: "Département"
+  region: "Région"
+keywords:
+  - "mot-clé utile"
+sources:
+  - title: "Source officielle"
+    url: "https://..."
+gscSignal: strong_page
+gscSourceUrl: "/articles/categorie/page-forte/"
+decision: "Décision précise du lecteur"
+affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
+---
+
+Brief éditorial court demandé par la phase 1.
+```
+
+Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
 
 ## Écriture autorisée
 
