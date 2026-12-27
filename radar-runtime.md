@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "LAEP dans le Val-d'Oise: où jouer avec son enfant et rencontrer d'autres parents gratuitement"
-subtitle: Quatre secteurs où trouver un accueil gratuit, sans inscription, avec son tout-petit
-summary: Adresses, âges et horaires des lieux d'accueil enfants-parents à Sannois, Jouy-le-Moutier, Saint-Leu-la-Forêt et dans le Sausseron, avec les précautions à connaître avant de venir.
+subtitle: Sept secteurs où trouver un accueil gratuit, sans inscription, avec son tout-petit
+summary: Adresses, âges et horaires des lieux d'accueil enfants-parents à Sannois, Enghien-les-Bains, Saint-Leu-la-Forêt, Jouy-le-Moutier, Vauréal, Pontoise et dans le Sausseron, avec les précautions à connaître avant de venir.
 slug: laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement
 status: published
 publishedAt: 2026-12-16T10:55:33+01:00
 updatedAt: null
 category: parentalite
-readingTime: 4
+readingTime: 5
 location:
   city: ""
   department: Val-d'Oise
@@ -103,8 +106,16 @@ sources:
     url: https://www.ville-sannois.fr/mon-quotidien/petite-enfance/lieu-daccueil-enfant-parent
   - title: "Sannois: LAEP du Moulin Vert"
     url: https://www.ville-sannois.fr/mon-quotidien/petite-enfance/lieu-daccueil-enfants-parents-laep-du-moulin-vert
+  - title: "Enghien-les-Bains: portail citoyen, activités petite enfance"
+    url: https://www.espace-citoyens.net/elb/espace-citoyens/Activites/IndexActivites?idActivite=22
   - title: "Jouy-le-Moutier: parentalité et LAEP"
     url: https://www.jouylemoutier.fr/services-demarches/la-petite-enfance/parentalite/
+  - title: "Vauréal: magazine municipal de septembre 2026"
+    url: https://vaureal.fr/sites/vaureal/files/document/2026-08/etincelle_sept_2026.pdf
+  - title: "Vauréal: flyer du LAEP"
+    url: https://vaureal.fr/sites/vaureal/files/document/2025-09/flyer-laep-2025.pdf
+  - title: "Pontoise: magazine municipal de mai 2024"
+    url: https://ville-pontoise.fr/download/file/10788?key=pxhhv2OW1frdlWUnZO4h6Q%3D%3D
   - title: "Saint-Leu-la-Forêt: RPE et lieux d'accueil"
     url: https://www.saint-leu-la-foret.fr/lieux-dechanges-et-dactivites/
   - title: "Association A Vos Jeux: LAEP Ludopoucet"
@@ -119,7 +130,7 @@ sources:
     url: https://www.sausseron-impressionnistes.fr/index.php/petite-enfance/
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(12)/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/index.md
   targetSha: 2788c57b3bfb981f8edea6b773b6630f471470e8
@@ -148,33 +159,77 @@ radar:
       - laep enghien
 ---
 
-## Mission retenue
-Refresh de l'article LAEP dans le Val-d'Oise: ajouter les secteurs demandés par les lecteurs et absents de la sélection actuelle, sans retirer les quatre secteurs déjà décrits (Sannois, Jouy-le-Moutier, Saint-Leu-la-Forêt, Sausseron).
+<!-- article-image-credit -->
+*Photo: [Tab59](https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_de_la_banlieue_nord_de_Paris_en_bordure_de_la_for%C3%AAt_de_Montmorency.jpg) - [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Baisse rapide d'impressions (63 puis 20 sur trois jours) avec des requêtes par commune: Saint-Leu-la-Forêt est déjà couvert, mais Herblay, Pontoise et Enghien ne le sont pas. La lacune est indépendante du signal: une famille de ces secteurs ne trouve pas de réponse concrète dans l'article.
+Envie de sortir avec votre bébé, de partager un moment de jeu ou de rencontrer d'autres parents ? Dans le Val-d'Oise, plusieurs lieux d'accueil enfants-parents (LAEP) vous reçoivent gratuitement, sans inscription préalable. Les enfants y découvrent des jeux à leur rythme pendant que les adultes peuvent discuter avec d'autres familles ou avec les accueillants.
 
-## Décision du lecteur
-Savoir quel LAEP viser près de chez soi dans le Val-d'Oise, à quel âge, quel jour et à quelle adresse, et quoi confirmer avant une première visite.
+Voici sept secteurs où trouver un accueil, de Sannois et Enghien-les-Bains au secteur de Pontoise, avec les âges, les jours et les contacts à connaître. Les horaires étant parfois modifiés pendant les vacances scolaires, mieux vaut les confirmer avant une première visite.
 
-## Faits à traiter
-- Ajouter Enghien-les-Bains: le portail citoyen de la ville liste un Lieu Accueil Enfants Parents au 3 rue Jean Monnet, 95880 Enghien-les-Bains, téléphone 01 39 64 68 73. Les créneaux et l'âge accueilli restent à établir sur une source officielle récente; sans confirmation, donner adresse et contact en invitant à confirmer le créneau, sans inventer d'horaire.
-- Ajouter Vauréal, utile au secteur de Pontoise: flyer officiel de la ville (septembre 2025) annonçant un accueil tous les mercredis de 9 h à 12 h hors vacances scolaires, sans rendez-vous, pour les enfants non scolarisés accompagnés d'un adulte ou les futurs parents, Maison de la Petite Enfance, 4 avenue Gandhi, infos au 01 34 24 53 54, espace anonyme et gratuit. Revérifier que ce créneau vaut toujours pour 2026-2027 avant de l'affirmer.
-- Herblay et Pontoise: aucune source officielle confirmant un LAEP dans ces communes n'a été trouvée à ce stade. Ne les ajouter que si une source officielle ou directement responsable (mairie, CAF du Val-d'Oise, monenfant.fr) le confirme; sinon, orienter explicitement ces lecteurs vers monenfant.fr et le lieu vérifié le plus proche déjà décrit, sans affirmer qu'il n'existe pas de LAEP dans leur commune.
-- Préserver l'existant: principe du LAEP (gratuit, sans inscription, adulte présent, pas une garderie), les quatre secteurs actuels avec leurs précautions (âge minimal incertain à Sannois, horaires divergents à Saint-Leu-la-Forêt et dans le Sausseron), et le renvoi à monenfant.fr recommandé par la CAF du Val-d'Oise.
-- Mettre à jour la mention de vérification et les précautions de reprise après les fêtes de fin d'année si les sources le permettent.
+## À quoi ressemble une visite en LAEP ?
 
-## Sources de départ
-- Portail citoyen d'Enghien-les-Bains, activités: https://www.espace-citoyens.net/elb/espace-citoyens/Activites/IndexActivitesPubliques
-- Ville de Vauréal, flyer LAEP 2025: https://vaureal.fr/sites/vaureal/files/document/2025-09/flyer-laep-2025.pdf
-- CAF du Val-d'Oise, lieux d'accueil enfants-parents: https://www.caf.fr/allocataires/caf-du-val-d-oise/offre-de-service/vie-personnelle/lieux-d-accueil-enfants-parents
+L'enfant peut jouer, observer les autres ou rester près de la personne qui l'accompagne. Rien ne l'oblige à participer à une activité. L'adulte reste présent et responsable de lui pendant toute la séance: un LAEP n'est pas une garderie.
 
-## Affiliation
-Aucune: service public gratuit, sans logique de déplacement ni de réservation. Ne pas ajouter d'hébergement.
+L'accueil est fondé sur la liberté de venir, l'anonymat et la confidentialité. Selon la [CAF](https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep), les LAEP s'adressent, dans le cadre national, aux enfants de moins de six ans accompagnés d'un parent ou d'un adulte référent. Chaque lieu peut néanmoins retenir une limite d'âge plus basse. La [CAF du Val-d'Oise](https://www.caf.fr/allocataires/caf-du-val-d-oise/offre-de-service/vie-personnelle/lieux-d-accueil-enfants-parents) présente notamment des accueils destinés aux moins de trois ans.
 
-## Continuations internes
-- Le guide général des LAEP prend le relais sur le fonctionnement commun; ne pas le redévelopper.
-- Si Herblay ou Pontoise se confirment plus tard sur source officielle, ils relèveront d'un refresh ultérieur, pas d'une affirmation anticipée.
+## Sept secteurs où aller avec son enfant
+
+### Sannois: le Moulin Vert
+
+Le Moulin Vert se trouve au **1, rue Maurice Bertrand, à Sannois**. Il accueille les familles **le jeudi de 9 h 30 à 11 h 30, hors vacances scolaires**, gratuitement et sans inscription. Les enfants viennent avec un adulte référent.
+
+**Attention si votre bébé a moins de trois mois:** les deux pages de la mairie ne concordent pas. [L'une indique un accueil dès deux mois](https://www.ville-sannois.fr/mon-quotidien/petite-enfance/lieu-daccueil-enfant-parent), tandis que [la fiche du Moulin Vert parle de trois mois](https://www.ville-sannois.fr/mon-quotidien/petite-enfance/lieu-daccueil-enfants-parents-laep-du-moulin-vert). Toutes deux indiquent une limite supérieure de quatre ans. Pour un très jeune bébé, confirmez les conditions au **01 39 82 60 40**.
+
+### Enghien-les-Bains: le LAEP de la rue Jean Monnet
+
+Le [portail citoyen de la ville](https://www.espace-citoyens.net/elb/espace-citoyens/Activites/IndexActivites?idActivite=22) liste un Lieu Accueil Enfants Parents au **3, rue Jean Monnet, à Enghien-les-Bains**, dans le même secteur que la Maison de la petite enfance et le Relais Petite Enfance.
+
+En revanche, ce portail ne publie ni les jours d'accueil ni l'âge des enfants reçus. **Appelez le 01 39 64 68 73 avant de vous déplacer** pour connaître le créneau en cours, l'âge accueilli et les fermetures pendant les vacances scolaires.
+
+### Saint-Leu-la-Forêt: Ludopoucet
+
+À la **Maison pour Tous, 64, rue du Château**, le LAEP Ludopoucet, animé par l'association A Vos Jeux, reçoit gratuitement et sans inscription les **enfants de 0 à 5 ans** avec un parent ou un grand-parent. Les frères et sœurs de six ans ou plus ne peuvent pas accéder à cet accueil, et les professionnels de la petite enfance n'y accompagnent pas les enfants.
+
+Le **mercredi de 9 h 30 à 12 h** figure parmi les horaires affichés par [l'association](https://avosjeux.odoo.com/lieu-d-accueil-enfants-parents) et par [la mairie](https://www.saint-leu-la-foret.fr/lieux-dechanges-et-dactivites/). Les autres plages diffèrent selon les pages, et l'association a [annoncé des changements d'horaires à partir de septembre 2026](https://avosjeux.odoo.com/blog/actualites-1/changements-septembre-2026-51). **Confirmez donc les créneaux réellement assurés**, particulièrement pendant les petites vacances ou en juillet, au **09 51 80 98 42**.
+
+Un détail pratique: l'association conseille d'apporter des chaussons ou des chaussettes pour les espaces de jeu.
+
+### Jouy-le-Moutier: l'île aux enfants
+
+L'île aux enfants accueille les familles **au Beffroi, 17, allée des Éguérets**, **les mardis et vendredis de 9 h 30 à 11 h 30, hors vacances scolaires**. L'accès est libre, gratuit et sans inscription.
+
+Le lieu est destiné aux **enfants de 0 à 4 ans**, accompagnés d'un parent ou d'un grand-parent. Il s'adresse principalement aux familles qui habitent Jouy-le-Moutier. Si vous résidez ailleurs, demandez si vous pouvez venir avant de vous déplacer. La [ville détaille les conditions](https://www.jouylemoutier.fr/services-demarches/la-petite-enfance/parentalite/). Contact du centre social: **01 34 43 50 50**.
+
+### Vauréal: le mercredi matin à la Maison de la Petite Enfance
+
+À Vauréal, le LAEP accueille **chaque mercredi de 9 h à 12 h, hors vacances scolaires, sans rendez-vous**, à la **Maison de la Petite Enfance, 4, avenue Gandhi**. Le [magazine municipal de septembre 2026](https://vaureal.fr/sites/vaureal/files/document/2026-08/etincelle_sept_2026.pdf) confirme ce créneau pour l'année en cours, avec une réouverture le 16 septembre.
+
+Selon le [flyer de la ville](https://vaureal.fr/sites/vaureal/files/document/2025-09/flyer-laep-2025.pdf), l'espace est **anonyme et gratuit**, pour les **enfants non scolarisés accompagnés d'un adulte**; les futurs parents peuvent aussi venir. Pour vérifier une fermeture ponctuelle, appelez le **01 34 24 53 54**.
+
+### Pontoise: L'Ilot, à l'Espace Cordeliers
+
+À Pontoise, la ville a présenté **L'Ilot**, le LAEP animé par l'association La Chaloupe avec la Ville et la CAF du Val-d'Oise, à l'**Espace Cordeliers, 2, rue Rodin**. Dans son [magazine de mai 2024](https://ville-pontoise.fr/download/file/10788?key=pxhhv2OW1frdlWUnZO4h6Q%3D%3D), elle annonçait un accueil gratuit pour les parents d'enfants de **0 à 4 ans**, **le jeudi de 9 h 30 à 11 h 30 et de 14 h 30 à 16 h**.
+
+Nous n'avons pas trouvé de publication municipale plus récente confirmant ces créneaux. **Confirmez donc le jour et l'horaire actuels auprès de l'Espace Cordeliers, au 01 30 31 28 55, avant de venir avec votre enfant.**
+
+### Auvers-sur-Oise et le Sausseron: un LAEP itinérant
+
+Dans le secteur d'Auvers-sur-Oise, le LAEP de la communauté de communes Sausseron Impressionnistes se déplace entre plusieurs communes. L'accueil est **gratuit, anonyme et sans inscription**. Il est notamment destiné aux jeunes enfants accompagnés de leurs parents ou grands-parents; les futurs parents peuvent aussi être accueillis.
+
+Les informations institutionnelles ne donnent pas exactement la même fréquence: [une page intercommunale évoque les mardis et mercredis de 9 h 30 à 11 h 30](https://www.sausseron-impressionnistes.fr/index.php/lieux-daccueil-enfants-parents-2/), tandis qu'[une autre annonce deux mercredis par mois](https://www.sausseron-impressionnistes.fr/index.php/petite-enfance/). La [ville d'Auvers-sur-Oise](https://www.ville-auverssuroise.fr/scolaire-et-jeunesse/petite-enfance) présente également le principe de cet accueil itinérant.
+
+**Le lieu et les dates doivent être confirmés auprès de l'équipe au 07 85 12 84 37.** Ne partez pas directement à la Maison des familles d'Auvers-sur-Oise sans connaître l'adresse de la séance prévue.
+
+## Et si votre commune n'est pas dans cette sélection ?
+
+C'est le cas par exemple si vous cherchez un LAEP à Herblay-sur-Seine: nous n'avons pas trouvé de source officielle confirmant un accueil dans cette commune, ce qui ne veut pas dire qu'il n'en existe pas. Le portail [monenfant.fr, recommandé par la CAF du Val-d'Oise](https://www.caf.fr/allocataires/caf-du-val-d-oise/offre-de-service/vie-personnelle/lieux-d-accueil-enfants-parents), permet de rechercher un LAEP près de chez vous; parmi les accueils décrits ci-dessus, ceux de Sannois et d'Enghien-les-Bains sont les plus proches de ce secteur.
+
+Avant de vous rendre sur place, vérifiez l'âge accueilli, les éventuelles conditions de résidence, la possibilité de venir avec plusieurs enfants et les fermetures scolaires. Pour les besoins d'accessibilité, contactez directement l'équipe.
+
+Pour comprendre plus largement le fonctionnement de ces lieux, consultez aussi [notre guide des lieux d'accueil enfants-parents](https://www.fam-space.fr/articles/parentalite/laep-enfants-parents-gratuit-sans-inscription/).
+
+*Informations vérifiées sur les sites et publications des organismes responsables le 27 décembre 2026. Pendant les fêtes de fin d'année, plusieurs accueils ferment ou réduisent leurs créneaux: confirmez la date de reprise en janvier avant une première visite.*
 
 ## Article source exact à préserver et améliorer
 
