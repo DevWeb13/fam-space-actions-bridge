@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,79 +16,132 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-La Baignoire de Joséphine et les fonds blancs du François en famille, en Martinique. Titre de travail : « Baignoire de Joséphine en famille : se baigner sur les fonds blancs du François ». Angle principal : comprendre ce qu'est un fond blanc, ce banc de sable clair immergé en pleine mer dans le lagon atlantique, où l'on a pied loin du rivage, et préparer la sortie en bateau avec des enfants sans la confondre avec une plage ordinaire. Le sujet est centré sur la baignade en eau peu profonde au large du François, entre les îlets Oscar et Thierry. Il ne reprend ni l'îlet Chancel en kayak et ses iguanes, déjà traité le 30 novembre 2026, ni l'observation des dauphins du 17 décembre 2026, ni la mangrove de Génipa du 21 décembre 2026 : ici, c'est le lagon atlantique et ses hauts-fonds sableux, pas la côte caraïbe ni la mangrove.
-
-## Besoin du lecteur
-Le lecteur doit comprendre où se trouvent les fonds blancs et la Baignoire de Joséphine, pourquoi l'eau y est si claire et peu profonde, et qu'on ne peut y aller qu'en bateau, au départ du François. Il doit pouvoir choisir entre une demi-journée et une journée complète, savoir ce qui convient selon l'âge et l'aisance dans l'eau des enfants, ce qu'il faut emporter (protection solaire, chapeau, masque et tuba), et à quoi s'attendre sur place : baignade debout sur le sable, apéritif les pieds dans l'eau, arrêts près des îlets, absence d'ombre naturelle. Il doit aussi savoir ce que la sortie n'est pas : ni une plage surveillée, ni un site de snorkeling riche en coraux, ni une visite des iguanes de Chancel.
-
-## Valeur éditoriale
-Trois distinctions font la matière de l'article. D'abord la géographie : un fond blanc est un haut-fond sableux formé de débris coralliens derrière la barrière de récif, la Baignoire de Joséphine en est le plus célèbre, entre les îlets Oscar et Thierry au large du François ; la profondeur varie selon les zones et la marée, donc « on a pied » ne vaut pas partout ni pour les plus petits. Ensuite le nom : l'origine est incertaine, entre la légende de Joséphine de Beauharnais née aux Trois-Îlets et celle d'une drague de sable appelée Joséphine ; l'article doit présenter les deux comme des récits, pas comme un fait établi. Enfin le choix pratique pour les familles : demi-journée ou journée avec repas, départ du François ou du Robert, apéritif alcoolisé inclus dans beaucoup de formules (vérifier les boissons sans alcool pour les enfants), fragilité du milieu (herbiers, coraux) et gestes à respecter. Fam Space apporte le tri entre les formules et les limites réelles pour les enfants, là où les pages d'excursion vendent surtout l'image carte postale.
-
-## Affiliation
-- Billets, offre principale vérifiée le 27 décembre 2026 : GetYourGuide, « Half-day boat trip to the islets and sandbanks », excursion en petit groupe au départ du François, baignade à la Baignoire de Joséphine et sur les fonds blancs, apéritif et accras inclus, présentée comme adaptée aux familles, avis vérifiés récents en décembre 2026. URL exacte : https://www.getyourguide.com/le-francois-martinique-l227483/half-day-boat-trip-to-the-islets-and-sandbanks-t1369139/
-- Hébergement secondaire vérifié le 27 décembre 2026, pour les familles qui dorment sur la côte atlantique avant le départ du matin : Trip.com (partenaire de secours hébergement), Hôtel Frégate Bleue au François, 16 chambres, chambres quadruples et familiales vue mer, piscine extérieure, parking gratuit, enfants de tous âges acceptés, caution de 200 € annoncée sur la fiche. Tarifs, disponibilités et conditions d'annulation à revérifier à la réservation, non affirmés ici. URL exacte : https://sg.trip.com/hotels/sainte-anne-hotel-detail-4381460/hotel-fregate-bleue
-- À revérifier en phase suivante avant rédaction : âge minimum éventuel et tarifs enfants de l'excursion, boissons sans alcool, matériel de snorkeling inclus ou à apporter, point de départ exact au François, et tarif du jour en euros. Ne pas reprendre les formules centrées sur l'îlet Chancel et ses iguanes, déjà couvertes par l'article du 30 novembre 2026.
-
-## Sources de départ
-- Comité martiniquais du tourisme, les fonds blancs et la Baignoire de Joséphine : https://www.martinique.org/fr/blog/nature/pour-vous-jai-teste-les-fonds-blancs-en-martinique
-- Comité martiniquais du tourisme, excursions en bateau et fonds blancs : https://www.martinique.org/fr/blog/incontournables/partez-pour-une-excursion-en-bateau-en-martinique
-- Comité martiniquais du tourisme, activités pour les enfants (sorties îlets et fonds blancs du François) : https://www.martinique.org/fr/blog/incontournables/martinique-activites-pour-les-enfants
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Baignoire de Joséphine en famille: se baigner sur les fonds blancs du François"
+subtitle: "Un banc de sable immergé en pleine mer, au large de la côte atlantique de la Martinique"
+summary: "Au large du François, la Baignoire de Joséphine permet de se baigner debout sur le sable, en pleine mer. Voici comment préparer la sortie avec des enfants."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Baignoire de Joséphine"
+  - "fonds blancs Martinique"
+  - "Le François en famille"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Le François"
+  department: "Martinique"
+  region: "Martinique"
+reviewAt: "2027-06-27"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Comité martiniquais du tourisme: les fonds blancs en Martinique"
+    url: "https://www.martinique.org/fr/blog/nature/pour-vous-jai-teste-les-fonds-blancs-en-martinique"
+  - title: "Comité martiniquais du tourisme: partir pour une excursion en bateau en Martinique"
+    url: "https://www.martinique.org/fr/blog/incontournables/partez-pour-une-excursion-en-bateau-en-martinique"
+  - title: "Comité martiniquais du tourisme: activités pour les enfants en Martinique"
+    url: "https://www.martinique.org/fr/blog/incontournables/martinique-activites-pour-les-enfants"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+La Baignoire de Joséphine n'est pas une plage. C'est un banc de sable clair immergé en pleine mer, au large du François, sur la côte atlantique de la Martinique. On y arrive par la mer, on descend du bateau et l'on se retrouve debout dans une eau turquoise, loin de tout rivage. Pour un enfant, l'effet est immédiat: il marche sur le sable au milieu du lagon, avec les îlets du François en toile de fond.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Un fond blanc, c'est quoi exactement ?
+
+Un fond blanc est un haut-fond sableux: un sommet sous-marin recouvert d'une faible épaisseur d'eau. Dans le lagon du François et du Robert, protégé par la barrière de récif, le sable clair affleure presque sous la surface. L'eau y paraît d'un bleu très clair, presque laiteux par endroits, d'où le nom de fond blanc.
+
+La Baignoire de Joséphine est le plus célèbre de ces fonds blancs. Elle se trouve entre l'îlet Oscar et l'îlet Thierry, au large du François, comme le situe le [Comité martiniquais du tourisme](https://www.martinique.org/fr/blog/nature/pour-vous-jai-teste-les-fonds-blancs-en-martinique).
+
+Attention à une idée reçue: « on a pied » ne vaut pas partout, ni pour tout le monde. La profondeur varie selon les zones du banc de sable et selon la marée. Là où un adulte a de l'eau à la taille, un petit enfant peut ne plus toucher le fond. Le lagon est abrité de la houle par le récif, mais ce n'est ni une piscine ni une baignade surveillée. Les enfants restent sous l'œil d'un adulte, et c'est l'équipage qui indique la zone de baignade du moment.
+
+## D'où vient le nom de Joséphine ?
+
+Personne ne le sait avec certitude, et c'est ce qui fait le charme de l'histoire racontée à bord. La première version fait référence à Joséphine de Beauharnais, née aux Trois-Îlets, première épouse de Napoléon, qui selon la légende aimait venir s'y baigner. La seconde est plus prosaïque: une drague de sable appelée Joséphine serait venue s'y approvisionner. Le Comité martiniquais du tourisme présente les deux récits sans trancher. Mieux vaut les raconter aux enfants comme des légendes que comme un fait d'histoire.
+
+## Demi-journée ou journée complète ?
+
+Les sorties vers les fonds blancs partent surtout du François et du Robert, en bateau à moteur ou en catamaran. Le [Comité martiniquais du tourisme](https://www.martinique.org/fr/blog/incontournables/partez-pour-une-excursion-en-bateau-en-martinique) donne les ordres de grandeur habituels: une demi-journée dure souvent de 9 h à 12 h ou de 14 h à 17 h, une journée complète de 9 h à 17 h. Côté budget, comptez en général 40 à 80 € par personne pour une demi-journée en bateau à moteur, et 50 à 100 € par adulte pour une journée complète, repas et boissons souvent inclus. Les tarifs enfants et l'âge minimum varient selon les prestataires: vérifiez-les avant de réserver, surtout avec un tout-petit.
+
+Avec de jeunes enfants, la demi-journée suffit souvent. Elle concentre l'essentiel, la navigation dans le lagon et la baignade sur le fond blanc, sans imposer une longue journée au soleil. La journée complète ajoute en général des arrêts près des îlets et un repas créole, parfois les pieds dans l'eau. Elle convient mieux aux enfants qui aiment être sur l'eau longtemps et qui supportent bien le bateau.
+
+Le type de bateau compte aussi. Le Comité martiniquais du tourisme note que la plupart des prestataires accueillent les familles et que le catamaran est souvent préféré pour sa stabilité et son confort. Un petit bateau à moteur donne une sortie plus intime, mais bouge davantage. Si un enfant est sensible au mal de mer, posez la question au prestataire avant de choisir.
+
+## À quoi s'attendre sur place
+
+Le moment fort est simple: descendre du bateau, marcher sur le sable immergé et se baigner dans une eau claire et chaude. Beaucoup de formules servent un apéritif les pieds dans l'eau, avec des accras. C'est aussi le point à vérifier en famille: l'apéritif est souvent alcoolisé, ti-punch ou planteur à base de rhum. Demandez ce qui est prévu sans alcool pour les enfants, et si de l'eau est disponible à bord en quantité suffisante.
+
+Prévoyez aussi de l'ombre, ou plutôt son absence. Sur le fond blanc, il n'y en a pas: ni arbre, ni parasol planté dans le sable. Le soleil tape fort sur l'eau, avec la réverbération. Chapeau qui tient sur la tête, lunettes de soleil, crème solaire biodégradable pour protéger les récifs, et un haut léger pour couvrir les épaules des enfants entre deux baignades. Un petit pull peut servir au retour, quand le vent de la navigation rafraîchit.
+
+Pour le masque et le tuba, ne comptez pas systématiquement sur le prêt à bord: certains bateaux n'en fournissent pas. Apportez les vôtres si vos enfants veulent regarder sous l'eau. Sachez simplement que le fond blanc lui-même est surtout du sable: l'observation de la faune et de la flore se fait plutôt autour des îlets, lors des arrêts prévus au programme.
+
+## Un milieu fragile, des gestes simples
+
+Les fonds blancs sont fragiles. Le Comité martiniquais du tourisme insiste sur le respect des consignes des guides pour préserver ce patrimoine naturel. Concrètement, restez dans la zone de sable indiquée par l'équipage, évitez de marcher sur les herbiers et les coraux, ne touchez pas les animaux marins et ne ramassez rien. Expliqué aux enfants avant de descendre dans l'eau, cela devient un jeu d'observation plutôt qu'une contrainte.
+
+## Quand partir ?
+
+Les fonds blancs se visitent toute l'année. Pour éviter la foule, le Comité martiniquais du tourisme conseille la basse saison, de mai à juin et de septembre à novembre, et les matinées, plus calmes que les après-midi. Les conditions de mer comptent plus que le calendrier: c'est le capitaine qui adapte le parcours du jour selon la météo et l'état du lagon. Réservez à l'avance en haute saison, et gardez en tête que le programme annoncé peut évoluer le jour même.
+
+Au final, la sortie réussit quand on la choisit pour ce qu'elle est: une baignade debout sur le sable, en pleine mer, dans un lagon protégé. Ni plage ordinaire, ni visite d'îlet, ni plongée sur coraux. Une demi-journée bien préparée, avec de l'eau, de la protection solaire et des enfants prévenus qu'ils marcheront sur la mer, suffit à en faire un des souvenirs marquants d'un séjour en Martinique.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -113,8 +166,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
