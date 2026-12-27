@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,26 +71,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Festival de l'illusion à Deauville 2027: le spectacle de magie en famille"
 subtitle: Tarifs enfants, choix des places et organisation du dimanche de Pâques
-summary: Le Mandrake Tour arrive à Deauville le 28 mars 2027. Découvrez le spectacle, les tarifs enfants et nos conseils pour choisir vos places en famille.
+summary: Le Mandrake Tour arrive à Deauville le 28 mars 2027. Tarifs enfants, choix des places, accès en train ou en voiture et nuit en famille pour organiser le dimanche de Pâques.
 slug: festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille
 status: published
 publishedAt: 2026-12-02T01:35:15+01:00
 updatedAt: null
 eventEndsAt: 2027-03-28
 category: evenements
-readingTime: 4
+readingTime: 5
 location:
   city: Deauville
   department: Calvados
@@ -97,21 +100,28 @@ image:
 sources:
   - title: Barrière - Festival International de l'Illusion
     url: https://www.casinosbarriere.com/deauville/spectacle/festival-international-de-l-illusion
+    accessedAt: 2026-12-27
   - title: France Billet - Festival International de L'Illusion
     url: https://www.francebillet.com/event/festival-international-de-lillusion-casino-barriere-deauville-22403122/
+    accessedAt: 2026-12-27
   - title: France Billet - détail des catégories
     url: https://www.francebillet.com/en/event/festival-international-de-lillusion-casino-barriere-deauville-22403122/
   - title: Normandie Tourisme - Festival International de l'Illusion
     url: https://www.normandie-tourisme.fr/agenda/festival-international-de-lillusion/
+    accessedAt: 2026-12-27
   - title: THEATREonline - Théâtre Casino Barrière à Deauville
     url: https://www.theatreonline.com/Theatre/Theatre-Casino-Barriere-a-Deauville/824
+    accessedAt: 2026-12-27
+  - title: Mairie de Deauville - Stationnement
+    url: https://www.mairie-deauville.fr/ville/stationnement
+    accessedAt: 2026-12-27
 affiliate:
   enabled: true
   type: travel
   destination: Deauville
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(12)/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille/index.md
   targetSha: edea6bf5e1e9c2a2e51dbd758b327851bd342fae
@@ -138,34 +148,54 @@ radar:
       - spectacle magie famille Calvados
 ---
 
-## Mission retenue
-Refresh de l'article du Festival international de l'illusion, Mandrake Tour, au théâtre du Casino Barrière de Deauville le dimanche 28 mars 2027 à 16 h.
+Des objets qui disparaissent, des tours de manipulation et des illusions à grande échelle : le Festival international de l'illusion fait étape au théâtre du Casino Barrière de Deauville, dans le Calvados, le dimanche 28 mars 2027 à 16 h. Ce gala du Mandrake Tour rassemble des magiciens récompensés par le Mandrake d'Or. Une idée de sortie pour le dimanche de Pâques, notamment avec des enfants curieux de découvrir la magie autrement qu'à travers un écran.
 
-## Pourquoi cette mission
-Candidat rapidDrop du snapshot du jour (23 impressions au pic des 5 au 7 décembre, 2 sur les 23 au 25 décembre, signal needs_query_check: la baisse ne prouve pas la cause). L'amélioration repose sur des lacunes indépendantes vérifiées le 27 décembre: les prix relevés le 2 décembre restent contradictoires entre vendeurs (Barrière dès 39 €, Normandie Tourisme dès 35 €, France Billet dès 41 €), la durée et l'âge minimal restent non confirmés, l'article ne dit ni comment venir (gare, stationnement) ni où acheter sur place, et l'hébergement cité n'a pas de capacité familiale démontrée. Les candidats devant lui sont déjà complets ou mis à jour très récemment (Strasbourg rafraîchi le 11 décembre, Pass'Alsace mis à jour le 26 décembre).
+## Quel spectacle découvrir avec les enfants ?
 
-## Décision du lecteur
-Choisir en connaissance de cause: le spectacle vaut-il le déplacement avec ses enfants, quelle catégorie prendre pour bien voir sans surpayer, et comment arriver et éventuellement dormir sur place le week-end de Pâques.
+Créé par le magicien Gilles Arthur, le Mandrake Tour fait se succéder des artistes aux spécialités différentes. Les numéros visuels alternent avec des passages humoristiques et poétiques. Il ne s'agit donc pas d'un festival où l'on circule librement entre plusieurs animations, mais d'une représentation assise dans un théâtre.
 
-## Faits à traiter
-- Revérifier sur les sources officielles la date, l'heure, le lieu et le prix d'appel actuel de chaque vendeur, et expliquer l'écart 35, 39 et 41 € au lieu de le laisser en l'état: quelle catégorie et quel tarif enfant correspondent à chaque prix, frais compris ou non.
-- Chercher si la durée, l'entracte, l'âge conseillé et les artistes de l'édition sont désormais publiés par Barrière ou la billetterie; si rien n'est confirmé, le dire simplement sans inventer.
-- Ajouter l'accès pratique absent de l'article: gare de Trouville-Deauville et marche jusqu'au 2 rue Edmond Blanc, stationnement à Deauville selon la mairie (parkings, règles du dimanche et de la saison qui commence le 1er avril, donc encore hors saison le 28 mars), arrêt minute devant le casino.
-- Mentionner les points de vente sur place si la source officielle de l'office de tourisme inDeauville les confirme.
-- Préserver ce qui fonctionne: le choix des places selon la visibilité, le rappel du passage à l'heure d'été le matin même, l'interdiction des espaces de jeux aux enfants, le téléphone de la salle, les simulations de budget famille une fois les tarifs revérifiés.
+La [présentation du spectacle par Barrière](https://www.casinosbarriere.com/deauville/spectacle/festival-international-de-l-illusion) s'adresse aux petits comme aux grands. Au 27 décembre 2026, ni Barrière ni [Normandie Tourisme](https://www.normandie-tourisme.fr/agenda/festival-international-de-lillusion/) ne publient la durée, l'entracte éventuel, l'âge conseillé ou la liste des artistes de cette date. Si vous venez avec un tout-petit, renseignez-vous auprès de la salle avant de réserver, notamment sur la durée et les éventuels effets sonores ou lumineux.
 
-## Sources de départ
-- Barrière, page officielle du spectacle: https://www.casinosbarriere.com/deauville/spectacle/festival-international-de-l-illusion
-- Normandie Tourisme, fiche agenda (tarif dès 35 € au 27 décembre): https://www.normandie-tourisme.fr/agenda/festival-international-de-lillusion/
-- France Billet, catégories et tarif moins de 12 ans déjà cités dans l'article.
-- Mairie de Deauville, stationnement: https://www.mairie-deauville.fr/ville/stationnement
-- Office de tourisme inDeauville pour les points de vente et l'accès, à retrouver sur son site officiel.
+Les enfants peuvent accéder au théâtre avec un adulte, mais pas aux espaces de jeux du casino, comme le précise la [fiche du théâtre](https://www.theatreonline.com/Theatre/Theatre-Casino-Barriere-a-Deauville/824). Les mineurs doivent être accompagnés d'un adulte dans l'enceinte du casino, les animaux ne sont pas admis et une tenue correcte est demandée.
 
-## Affiliation
-L'article cite l'hôtel Le Chantilly sur Booking.com pour la nuit du 27 au 28 mars. Revérification obligatoire: identité de la fiche (120 avenue de la République, Deauville), capacité réelle des chambres pour une famille, couchages, petit-déjeuner, stationnement (les fiches consultées le 27 décembre indiquent des chambres triples et pas de parking, à confirmer sur la fiche Booking.com par la recherche web de repli si l'accès direct est bloqué). Si la capacité familiale ou l'identité reste invérifiable, remplacer par un hébergement partenaire pertinent et vérifiable à Deauville, sans affirmer tarifs ni disponibilités non consultés. Aucun lien de billetterie concurrent dans le corps: les vendeurs du spectacle restent cités comme sources d'information.
+## Combien coûtent les places pour une famille ?
 
-## Continuations internes
-- L'article Les Franciscaines à Deauville peut prendre le relais pour la matinée ou le lendemain en famille, sans le redévelopper ici.
+Les prix d'appel relevés le 27 décembre 2026 varient toujours selon le vendeur, sans qu'aucun n'explique l'écart. Barrière annonce des billets dès 39 €, [Normandie Tourisme](https://www.normandie-tourisme.fr/agenda/festival-international-de-lillusion/) indique un tarif de base à partir de 35 €, et la [billetterie France Billet](https://www.francebillet.com/event/festival-international-de-lillusion-casino-barriere-deauville-22403122/) affiche des billets de 41 € à 56,50 €. Ces prix d'appel ne correspondent pas forcément à la même catégorie : pour établir votre budget, regardez le tarif des sièges que vous souhaitez réellement réserver, et le total final, car France Billet précise que ses prix incluent la TVA mais que les frais d'obtention s'ajoutent.
+
+Le [détail des catégories France Billet](https://www.francebillet.com/en/event/festival-international-de-lillusion-casino-barriere-deauville-22403122/) affiche les tarifs normaux suivants, avec un tarif de 37 € pour les moins de 12 ans dans certaines zones :
+
+- Catégorie 3 : 41 €.
+- Catégorie 2 : 46 €.
+- Catégorie 1 : 51,50 €.
+- Carré or orchestre : 56,50 €.
+
+Si le tarif moins de 12 ans s'applique à votre zone, deux adultes et deux enfants de moins de 12 ans paient 156 € en catégorie 3 contre 177 € en catégorie 1, avant les frais de billetterie. La catégorie 3 correspond aux balcons latéraux, tandis que la catégorie 1 comprend notamment l'orchestre et le balcon de face. Ces montants restent indicatifs : les prix et les disponibilités peuvent évoluer, et un justificatif d'âge peut être demandé pour un tarif réduit.
+
+## Quelles places choisir avec un enfant ?
+
+Dans un spectacle de magie, la visibilité compte particulièrement : un geste discret ou un accessoire de petite taille peut faire partie du numéro. Le plan de salle permet de comparer les sièges de face et les zones latérales. Avec un enfant de petite taille, privilégiez autant que possible une vue dégagée plutôt que la seule proximité de la scène.
+
+Réservez les places ensemble et contrôlez leur position avant de payer. Une catégorie encore disponible ne garantit pas que quatre sièges voisins le soient. Le théâtre est accessible aux personnes à mobilité réduite, avec un accès handicapé sous conditions selon sa fiche : contactez directement la salle pour choisir un emplacement adapté, au 02 31 14 31 14, numéro aussi indiqué pour les réservations des personnes à mobilité réduite.
+
+## Venir à Deauville le dimanche de Pâques
+
+<!-- article-image-body:01 -->
+
+![Promenade des Planches de Deauville le long de la plage en novembre 2021](/images/articles/2026/12/festival-de-l-illusion-a-deauville-2027-le-spectacle-de-magie-en-famille-body-01.webp)
+
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Promenade_Planches_-_Deauville_(FR14)_-_2021-11-12_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Le théâtre se trouve au 2 rue Edmond Blanc, à proximité du front de mer. En train, descendez à la gare de Trouville-Deauville, puis rejoignez le centre de Deauville à pied en gardant une vraie marge avec des enfants. La [fiche du théâtre sur THEATREonline](https://www.theatreonline.com/Theatre/Theatre-Casino-Barriere-a-Deauville/824) indique une ouverture habituelle des portes 45 minutes avant les représentations, soit 15 h 15 pour cette séance si cet horaire est maintenu. Vérifiez votre billet avant de partir. Attention, le passage à l'heure d'été intervient aussi ce dimanche matin.
+
+En voiture, anticipez le stationnement du dimanche. Selon la [mairie de Deauville](https://www.mairie-deauville.fr/ville/stationnement), le parking souterrain de la place du Marché est fermé le dimanche du 1er octobre au 31 mars, sauf les dimanches des vacances de la zone C : le 28 mars tombe encore dans cette période, vérifiez donc son ouverture avant de compter dessus. Le parking de la gare est payant toute l'année de 9 h à 19 h, à 2,40 € les trois premières heures et 8 € la journée, gratuit de 19 h à 9 h. Le parking du quai de la Marine est accessible en permanence. Un arrêt minute est toléré devant le casino, pratique pour déposer un enfant et un adulte avant d'aller garer la voiture. Avec une carte de personne à mobilité réduite bien visible, le stationnement est gratuit sur une place réservée ou classique.
+
+Vous pouvez profiter de la matinée pour vous promener sur les Planches ou sur la plage si la météo le permet, puis déjeuner avant le spectacle. Pour compléter la journée à l'abri, [Les Franciscaines à Deauville](/articles/activites/les-franciscaines-a-deauville-en-famille-musee-mediatheque-et-cloitre-a-l-abri/) peuvent prendre le relais le matin ou le lendemain en famille. Évitez de prévoir une activité trop serrée juste après : la durée de la représentation n'est pas encore confirmée.
+
+Si vous venez de loin, une nuit du samedi au dimanche dans le centre de Deauville permet de limiter les trajets le jour du spectacle. L'[hôtel Le Chantilly sur Booking.com](https://www.booking.com/hotel/fr/le-chantilly.fr.html) propose une chambre familiale de deux pièces communicantes avec salle de bain commune, deux lits simples et un grand lit double, soit quatre couchages. Le petit-déjeuner buffet y est indiqué en supplément, avec un tarif enfant pour les 0 à 12 ans. Deux limites à connaître avant de réserver : l'établissement n'a pas de parking sur place et pas d'ascenseur, les étages supérieurs se rejoignent par les escaliers. Vérifiez les disponibilités pour la nuit du 27 au 28 mars, le prix pour toute la famille et les conditions d'annulation avant de vous engager.
+
+Pour toute question concernant l'accueil des enfants, les places accessibles ou les horaires, la salle est joignable au 02 31 14 31 14.
 
 ## Article source exact à préserver et améliorer
 
