@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Médiathèques de l'Oise: livres, films et activités numériques à la maison"
-subtitle: Les ressources gratuites à découvrir et la marche à suivre pour y accéder
-summary: "Livres numériques, films, histoires et activités pour les enfants: découvrez les ressources des médiathèques de l'Oise et comment activer votre accès."
+subtitle: Où s'inscrire près de chez vous, quelles ressources choisir selon l'âge et comment activer votre accès
+summary: "La Médiathèque départementale de l'Oise accompagne 219 bibliothèques: trouvez la vôtre, activez les ressources gratuites pour vos enfants et empruntez livres, films et magazines à la maison."
 slug: mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison
 status: published
 publishedAt: 2026-12-07T13:02:32+01:00
 updatedAt: null
 category: vie-pratique
-readingTime: 3
+readingTime: 4
 location:
   city: ""
   department: Oise
@@ -103,9 +106,11 @@ sources:
     url: https://mdo.oise.fr/numerique/pret-du-livre-numerique-en-bib/comment-proposer-ce-nouveau-service
   - title: Médiathèque Maurice Schumann de Nogent-sur-Oise - Ressources en ligne
     url: https://mediatheque.nogentsuroise.fr/en-ligne
+  - title: Annuaire service-public - Médiathèque départementale de l'Oise
+    url: https://lannuaire.service-public.gouv.fr/hauts-de-france/oise/4305ff7d-bb15-49d8-98f6-c65df92349c7
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(12)/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison/index.md
   targetSha: d6a6aac96f8baa600ab1fc111520f3a611a0209a
@@ -134,36 +139,55 @@ radar:
       - mdo oise.fr
 ---
 
-## Mission retenue
-Refresh de l'article sur les médiathèques de l'Oise et leurs ressources numériques à la maison, publié le 7 décembre 2026. Le contenu actuel explique bien l'activation du compte et le prêt d'ebooks, mais il ne répond pas aux recherches les plus fréquentes relevées, qui sont navigationnelles (« mdo oise », « mediatheque de l'oise », « mdo oise.fr ») : les lecteurs cherchent d'abord où aller et à qui s'adresser.
+<!-- article-image-credit -->
+*Photo: [P.poschadel](https://commons.wikimedia.org/wiki/File:Nogent-sur-Oise_(60),_m%C3%A9diath%C3%A8que_Maurice_Schumann,_rue_Gambetta.jpg) - [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Premier candidat du snapshot, en baisse rapide d'exposition (71 impressions sur trois jours au pic, 19 sur les trois derniers jours consolidés, signal coverage_loss sans recul de classement comparable). Surtout, la relecture croisée avec les sources officielles montre des lacunes concrètes pour le lecteur, pas seulement un signal Search Console. Les autres candidats examinés (Strasbourg, Pass'Alsace déjà corrigé le 26 décembre, LAEP Yonne et Limoges récents et complets, composteur Charente, Deauville sans information nouvelle, Sarlat sans programme définitif publié, gaufres de Dunkerque déjà détaillées) n'offrent pas d'amélioration aussi nette.
+Vous cherchez la médiathèque de l'Oise? Le bon réflexe n'est pas de vous rendre à la Médiathèque départementale de l'Oise (MDO), mais de pousser la porte de la bibliothèque la plus proche de chez vous. C'est elle qui vous inscrit, vous prête des documents et vous ouvre l'accès aux ressources numériques gratuites à utiliser à la maison: histoires pour les enfants, films, magazines et livres numériques.
 
-## Décision du lecteur
-Comprendre que la Médiathèque départementale de l'Oise (MDO) n'est pas une médiathèque ouverte au public où l'on se rend directement, mais le service qui accompagne les 219 bibliothèques du département, et savoir concrètement : où s'inscrire près de chez soi, comment activer l'accès numérique, quelle ressource choisir selon l'âge de l'enfant, et comment demander un document que sa bibliothèque locale n'a pas.
+## La MDO, un service pour les bibliothèques, pas une médiathèque ouverte au public
 
-## Faits à traiter
-À ajouter ou préciser, après revérification sur les sources officielles :
-- Le rôle exact de la MDO : deux sites (Beauvais et Senlis) au service des bibliothèques, plus de 320 000 documents qui circulent par échanges et navettes de réservation. Dire clairement au lecteur que son point d'entrée est sa bibliothèque locale, pas les locaux de la MDO.
-- Comment trouver sa bibliothèque dans le réseau (outil « Trouver sa bibliothèque » du portail mdo.oise.fr, lien exact à retrouver et vérifier) et ce qu'il faut demander à l'inscription pour ouvrir l'accès numérique.
-- La réservation de documents physiques : un lecteur peut demander à sa bibliothèque de faire venir un document via le réseau et la navette, au lieu de se limiter au fonds local. Vérifier la formulation exacte du service réservations de la MDO avant de l'affirmer pour le grand public.
-- L'offre numérique chiffrée et datée : Cafeyn plus de 600 titres de presse dès leur sortie, Arte VOD en streaming ou en téléchargement avec le catalogue UniversCiné (plus de 5 000 films selon la médiathèque de Nogent-sur-Oise), Ma petite médiathèque plus de 2 500 contenus dont la musique, accès 24 h/24 en streaming pour les ressources concernées. Distinguer ce qui se télécharge de ce qui se consulte seulement en ligne.
-- Point de vigilance âge : la page actuelle du Département parle d'un espace sécurisé pour les 4-11 ans avec deux sites dédiés, tandis que le communiqué départemental de 2024 et la médiathèque de Nogent-sur-Oise décrivent Ma petite médiathèque pour les 3-12 ans. Trancher sur la source la plus récente et explicite, ou formuler prudemment sans âge unique si les sources restent divergentes.
-À préserver : les trois étapes d'activation, le prêt de cinq ebooks pour 30 jours, la distinction entre gratuité des ressources et tarif local éventuel d'inscription, BibliOdyssée pour les lecteurs DYS de 6 à 15 ans, et le conseil de s'adresser d'abord à sa bibliothèque en cas de blocage.
+Le [Département de l'Oise](https://oise.fr/actions/culture-et-patrimoine/les-structures-departementales/mediatheque-departementale-de-loise) présente la MDO comme le centre de ressources des 219 bibliothèques de son réseau. Ses deux sites, à Beauvais et à Senlis, conseillent et forment les bibliothécaires, prêtent des documents aux bibliothèques et animent le réseau. L'[annuaire service-public](https://lannuaire.service-public.gouv.fr/hauts-de-france/oise/4305ff7d-bb15-49d8-98f6-c65df92349c7) le confirme: sauf exception, ce type de service n'est pas directement ouvert au public.
 
-## Sources de départ
-- Département de l'Oise, page Médiathèque départementale de l'Oise : https://oise.fr/actions/culture-et-patrimoine/les-structures-departementales/mediatheque-departementale-de-loise
-- MDO, Ma Médiathèque numérique : https://mdo.oise.fr/numerique/ma-mediatheque-numerique
-- Médiathèque Maurice Schumann de Nogent-sur-Oise, ressources en ligne : https://mediatheque.nogentsuroise.fr/en-ligne
-- Annuaire service-public de la Médiathèque départementale de l'Oise : https://lannuaire.service-public.gouv.fr/hauts-de-france/oise/4305ff7d-bb15-49d8-98f6-c65df92349c7
+Concrètement, plus de 320 000 documents, livres, DVD, expositions et matériels d'animation, circulent entre les bibliothèques par échanges sur site ou par navettes de réservation. Si le livre que vous cherchez n'est pas dans les rayons de votre bibliothèque, demandez au personnel s'il peut le faire venir par ce réseau au lieu de renoncer: les réservations passent par votre bibliothèque, qui reste votre interlocuteur.
 
-## Affiliation
-Aucune affiliation naturelle : service public gratuit, aucun achat ni déplacement à réserver. Ne pas ajouter d'hébergement ni d'offre marchande.
+Pour trouver la bibliothèque de votre commune, partez du portail [mdo.oise.fr](https://mdo.oise.fr), qui propose l'outil « Trouver sa bibliothèque », puis adressez-vous directement à l'établissement. Les ressources en ligne sont gratuites pour les adhérents du réseau, mais les conditions et le tarif éventuel de l'inscription sont fixés localement: demandez dès l'inscription l'activation de l'accès numérique, elle n'est pas toujours automatique.
 
-## Continuations internes
-- Rester sur l'Oise et le réseau MDO : ne pas redévelopper un comparatif général des médiathèques, déjà traité pour d'autres départements (Marne, Vosges).
-- Si le refresh clarifie le parcours d'inscription, le titre et le résumé peuvent être ajustés pour répondre aussi aux lecteurs qui cherchent simplement la médiathèque de l'Oise, sans promettre d'horaires d'ouverture de la MDO elle-même.
+## Histoires, films, presse: que peut-on consulter?
+
+La [présentation officielle de Ma Médiathèque numérique](https://mdo.oise.fr/numerique/ma-mediatheque-numerique) et le [catalogue de services de la médiathèque de Nogent-sur-Oise](https://mediatheque.nogentsuroise.fr/en-ligne) donnent un aperçu de l'offre, accessible 24 h/24 en streaming pour les ressources concernées.
+
+- **Ma petite médiathèque:** plus de 2 500 contenus pour les enfants, vidéos et séries animées, documentaires, livres numériques et audio, jeux, activités créatives et musique. Le Département met en avant un espace sécurisé avec deux sites dédiés aux 4-11 ans. Pratique pour alterner écran, écoute et activité manuelle.
+- **BibliOdyssée:** livres de littérature jeunesse adaptés aux lecteurs présentant des troubles DYS, notamment de 6 à 15 ans, construits avec des orthophonistes.
+- **ARTE VOD:** films et documentaires à regarder en famille, en streaming ou en téléchargement selon le titre, avec le catalogue ARTE et la collection UniversCiné, plus de 5 000 films français et étrangers selon la médiathèque de Nogent-sur-Oise.
+- **Cafeyn:** plus de 600 titres de journaux et magazines à feuilleter en ligne dès leur sortie.
+- **Toutapprendre / Mozaik:** contenus d'autoformation pour apprendre ou réviser, selon les ressources proposées sur le portail.
+
+L'offre exacte et les modalités d'utilisation dépendent de la ressource et de la bibliothèque de rattachement. La plupart des ressources se consultent en ligne, sans téléchargement, tandis que le prêt d'ebooks et certains films suivent des règles particulières.
+
+## Peut-on emprunter des livres numériques?
+
+<!-- article-image-body:01 -->
+
+![Une lectrice consulte un texte sur une liseuse électronique](/images/articles/2026/12/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison-body-01.webp)
+
+*Photo: [Per Palmkvist Knudsen](https://commons.wikimedia.org/wiki/File:Woman_reading_a_book_on_an_eReader.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+Oui, lorsque votre bibliothèque propose ce service. La [MDO précise les conditions du prêt numérique](https://mdo.oise.fr/numerique/pret-du-livre-numerique-en-bib/comment-proposer-ce-nouveau-service): jusqu'à cinq livres numériques par mois, pour une durée de 30 jours chacun. Le service ne doit donc pas être confondu avec une bibliothèque de livres en accès illimité.
+
+Les ebooks peuvent être téléchargés pour être lus sur un appareil compatible, mais la lecture hors connexion et la procédure d'installation dépendent du format et du logiciel utilisé. Vérifiez ces points avant de partir en vacances avec une liseuse ou une tablette. Pour les vidéos, les conditions de streaming et de téléchargement peuvent être différentes.
+
+## Comment activer son accès en trois étapes?
+
+1. **Vérifiez votre inscription.** Vous devez être adhérent d'une bibliothèque du réseau de la MDO. Si vous n'êtes pas encore inscrit, trouvez votre bibliothèque via le portail de la MDO et demandez l'inscription sur place, en précisant que vous voulez aussi les ressources numériques. Si vous avez déjà une carte, vérifiez qu'elle est toujours valide et demandez si votre établissement participe au service qui vous intéresse.
+2. **Demandez l'activation des ressources numériques.** Vous pouvez passer par la [préinscription proposée par la MDO](https://mdo.oise.fr/numerique/ma-mediatheque-numerique), qui doit ensuite être validée par votre bibliothèque de rattachement. À Nogent-sur-Oise, la médiathèque indique qu'il est aussi possible de s'adresser au personnel ou d'utiliser son formulaire de contact. Un courriel de confirmation est envoyé après activation.
+3. **Connectez-vous au portail.** Rendez-vous sur [mdo.oise.fr](https://mdo.oise.fr) et ouvrez « Mon Compte ». Pour une première connexion à Nogent-sur-Oise, la médiathèque recommande de passer par « Mot de passe oublié » afin de définir son mot de passe.
+
+Si une ressource reste inaccessible malgré une carte valide, adressez-vous d'abord à votre bibliothèque. L'inscription aux ressources en ligne peut nécessiter une validation distincte, et le prêt d'ebooks n'est pas forcément proposé par tous les établissements.
+
+Pour choisir une activité adaptée à votre enfant, commencez par Ma petite médiathèque ou BibliOdyssée selon son âge et ses besoins. Vous pourrez ensuite explorer les films, magazines et livres disponibles avec votre compte.
 
 ## Article source exact à préserver et améliorer
 
