@@ -1,5 +1,5 @@
 ---
-action: advance
+action: retry
 sources:
   - title: Barrière - Festival International de l'Illusion
     url: https://www.casinosbarriere.com/deauville/spectacle/festival-international-de-l-illusion
