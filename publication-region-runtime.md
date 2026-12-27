@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -16,7 +16,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "evenements"
@@ -43,8 +43,6 @@ sources:
     url: "https://974parapente.com/tarifs-parapente-reunion/"
   - title: "Air Lagon Parapente, baptême à Saint-Leu"
     url: "https://www.airlagon-parapente.fr/bapteme-parapente"
-  - title: "GetYourGuide, baptême de parapente en tandem au-dessus de la baie de Saint-Leu"
-    url: "https://www.getyourguide.com/fr-fr/saint-leu-reunion-l142960/reunion-bapteme-de-parapente-en-tandem-au-dessus-de-la-baie-de-saint-leu-t1204238/"
 ---
 
 À Saint-Leu, sur la côte ouest de La Réunion, le baptême de parapente se fait en biplace: l'enfant ou l'adulte est assis devant, le moniteur diplômé d'État pilote derrière lui. Aucune expérience n'est demandée. Le décollage le plus courant part du site des Colimaçons, vers 800 mètres d'altitude, puis le vol descend au-dessus de la baie et du lagon avant un atterrissage sur la plage, près de Kélonia, le centre de soins des tortues marines à l'entrée nord de la ville.
@@ -53,7 +51,7 @@ C'est une sortie courte en l'air, mais qui demande de bien choisir la formule et
 
 ## À quel âge un enfant peut-il voler ?
 
-Il n'y a pas une règle unique à Saint-Leu, et c'est le premier point à vérifier avant de réserver. Plusieurs écoles annoncent un vol « marmaille » dès 4 ans: [Black Air Parapente](https://www.reunion.fr/offres/black-air-parapente-saint-leu-fr-559561/) et [Tropic Parapente](https://www.reunion.fr/offres/tropic-parapente-ecole-de-parapente-biplace-saint-leu-fr-2916520/) sont dans ce cas, avec un poids minimum de 20 kg chez Tropic Parapente. D'autres prestataires commencent plus tard: [Run Parapente](https://www.reunion.fr/offres/run-parapente-saint-leu-fr-6387507/) annonce son activité à partir de 7 ans.
+Il n'y a pas une règle unique à Saint-Leu, et c'est le premier point à vérifier avant de réserver. Plusieurs écoles annoncent un vol « marmaille » dès 4 ans: Black Air Parapente et Tropic Parapente sont dans ce cas, avec un poids minimum de 20 kg chez Tropic Parapente. D'autres prestataires commencent plus tard: Run Parapente annonce son activité à partir de 7 ans.
 
 Le poids compte autant que l'âge. Selon l'école, le minimum se situe autour de 18 à 20 kg pour les enfants, et le maximum pour un adulte varie aussi, de 100 kg à 120 kg selon le prestataire. Pour un mineur, l'accord d'un représentant légal est demandé. Si votre enfant est juste au-dessus du poids minimum, dites-le dès la réservation: les enfants légers volent sur les premiers créneaux du matin, quand l'air est plus calme, par exemple à 8 h ou 9 h 30 chez l'une des écoles du secteur.
 
@@ -65,7 +63,7 @@ Le vol marmaille, destiné aux enfants de 4 à 12 ans chez les écoles qui le pr
 
 Pour un adulte ou un grand enfant, le vol découverte depuis 800 mètres dure aussi 15 à 20 minutes, autour de 90 euros. Les formules plus longues, dites « sensation » ou « vol long », montent à 25 à 40 minutes selon l'école et les conditions, autour de 120 euros, avec parfois une initiation au pilotage et des figures si le passager le souhaite. Certaines écoles proposent aussi un départ plus haut, vers 1 500 mètres, affiché 130 euros chez Black Air Parapente.
 
-Comparez ce qui est réellement inclus avant de juger un prix. Une offre de réservation en ligne pour ce même vol est affichée à partir de 120 euros, avec un temps moyen annoncé d'environ 20 minutes, variable selon la météo et le poids du passager. Avant de payer plus cher qu'un tarif direct d'école locale, vérifiez l'altitude de départ, la durée en l'air et si les photos sont comprises: chez une école de Saint-Leu, les photos sont une option à 10 euros, et le pack photos et vidéo à 20 euros.
+Comparez ce qui est réellement inclus avant de juger un prix. [Ce baptême de parapente en tandem au-dessus de la baie de Saint-Leu](https://www.getyourguide.com/fr-fr/saint-leu-reunion-l142960/reunion-bapteme-de-parapente-en-tandem-au-dessus-de-la-baie-de-saint-leu-t1204238/) est par exemple affiché à partir de 120 euros, avec un temps moyen annoncé d'environ 20 minutes, variable selon la météo et le poids du passager. Avant de payer plus cher qu'un tarif direct d'école locale, vérifiez l'altitude de départ, la durée en l'air et si les photos sont comprises: chez une école de Saint-Leu, les photos sont une option à 10 euros, et le pack photos et vidéo à 20 euros.
 
 ## Comment se passe le vol, du rendez-vous à la plage ?
 
@@ -81,9 +79,33 @@ Le parapente dépend du vent et des ascendances du jour. Un vol peut être déca
 
 Avant de réserver, posez quatre questions simples à l'école: l'âge et le poids minimum pour votre enfant, le poids maximum si un adulte vole aussi, l'horaire conseillé pour un passager léger, et ce qui se passe en cas de météo défavorable. Avec ces réponses, le choix entre vol marmaille, découverte et formule longue devient facile.
 
-## Affiliation et parcours du lecteur
+## Dormir près du point d'atterrissage
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Si le vol s'intègre à un séjour sur la côte ouest, dormir à Saint-Leu évite un trajet tôt le matin avant un créneau calme. [L'Iloha Seaview Hotel, à la Pointe des Châteaux](https://fr.trip.com/hotels/saint-leu-hotel-detail-3680328/iloha-seaview-hotel/), se trouve tout près de Kélonia et de la zone d'atterrissage, avec des bungalows familiaux avec cuisine et deux piscines dans un jardin tropical. Vérifiez à la réservation la capacité exacte du logement choisi, les couchages et les conditions d'annulation selon vos dates.
+
+Pour prolonger le séjour côté lagon, notre guide du [kayak transparent à Trou d'Eau](https://www.fam-space.fr/articles/activites/kayak-transparent-a-trou-d-eau-decouvrir-le-lagon-en-famille/) aide à choisir entre location libre et balade guidée en famille.
+
+## Lecture éditoriale
+
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -119,29 +141,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -166,18 +178,8 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
-Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
