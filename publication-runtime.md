@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,81 +14,120 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Haut-Rhin
 - Région: Grand Est
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Le Parc zoologique et botanique de Mulhouse en famille. Titre de travail : « Zoo de Mulhouse en famille : organiser la visite selon l'âge des enfants et la saison ». Angle : un parc à la fois zoologique et botanique, ouvert tous les jours de l'année, dont la visite se prépare différemment selon la saison (horaires courts en hiver, longue journée de mai à août), l'âge des enfants et le mode d'arrivée. Le parc présente notamment les ours polaires, les pandas roux, les girafes de Kordofan, les zèbres de Grévy, les okapis, les lémuriens, les manchots du Cap et l'espace Horizon Afrique, dans un jardin labellisé, avec rendez-vous animaliers, mini-ferme, aires de jeux et aires de pique-nique. Entrée des visiteurs : 111 avenue de la 1re Division Blindée, 68100 Mulhouse (ne pas confondre avec l'adresse postale 51 rue du Jardin zoologique).
-
-## Besoin du lecteur
-Savoir si la visite vaut une demi-journée ou une journée entière selon la saison et l'âge des enfants, quels espaces privilégier sans tout vouloir voir, combien coûte réellement la sortie pour une famille (tarifs par saison, gratuité avant 4 ans, billet Tribu, tarif GreenZoo avec un titre de transport du jour), comment venir en bus depuis la gare (lignes C7 et 57, arrêt Zoo) ou en voiture, et quoi prévoir sur place (restauration, pique-nique, poussette, interdiction des trottinettes et vélos dans le parc, animaux de compagnie non admis). Le lecteur doit aussi comprendre que les caisses ferment 30 minutes avant le parc et que la réservation d'un créneau en ligne est recommandée.
-
-## Valeur éditoriale
-Aucun article dédié récent sur ce lieu dans la liste fournie : le zoo n'apparaît que comme un élément de calcul dans l'article Pass'Alsace Hiver du 11 décembre 2026, sans guide de visite. Fam Space peut apporter ce que les pages officielles ne donnent pas : un parcours réaliste par tranche d'âge, le choix entre billet Tribu, entrées individuelles et GreenZoo selon la composition familiale et la saison, et l'arbitrage hiver (10 h à 16 h de décembre à février, tarif adulte basse saison) contre été (9 h à 19 h de mai à août). Point de vigilance à revérifier avant rédaction : la page tarifs officielle affiche la basse saison adulte à 14,50 € du 1er novembre au 31 décembre 2026, tandis que la documentation du Mulhouse City Pass indique une basse saison du 1er novembre 2026 au 20 mars 2027 ; ne pas affirmer le tarif de janvier 2027 sans confirmation sur la billetterie officielle. Tarifs relevés : adulte 20,50 € en haute saison jusqu'au 31 octobre 2026, enfant de 4 à 16 ans 14,50 €, gratuit avant 4 ans, Tribu (2 adultes et 2 enfants de moins de 16 ans) 66 €, GreenZoo 14,50 € sur présentation d'un titre du jour Soléa, SNCF ou Vélocité.
-
-## Affiliation
-- City pass, getyourguide.com : Pass Alsace, qui inclut le Parc zoologique et botanique de Mulhouse dans sa liste de sites ; offre vérifiée dans les résultats GetYourGuide : https://www.getyourguide.com/en-gb/strasbourg-l293/alsace-56-sights-pass-alsace-t170496/ . À présenter seulement si le calcul famille est réellement favorable, sans reprendre l'angle de l'article Pass'Alsace Hiver déjà publié.
-- Hébergement secours, trip.com : Hôtel de la Bourse, Sure Hotel Collection by Best Western, 14 rue de la Bourse à Mulhouse, entre centre et gare ; chambre Triple Familiale et lits bébé gratuits sur demande vérifiés sur le site officiel Best Western, parking public à proximité en supplément à revérifier à la réservation ; fiche vérifiée : https://fr.trip.com/hotels/mulhouse-hotel-detail-2565355/best-western-htel-de-la-bourse/?city=1722&module=list&link=button&from_page=list&adult=1 . Tarifs et conditions selon dates : formulation conditionnelle, rien d'affirmé comme vérifié.
-- Piste complémentaire vérifiée mais sans URL partenaire exacte récupérée à ce stade : le Mulhouse City Pass (3 jours, un site gratuit au choix dont le zoo, autres sites en tarif réduit, transports Soléa inclus) est vendu sur GetYourGuide (produit 168278, prestataire Office de tourisme de Mulhouse) ; ne l'utiliser que si l'URL exacte de la fiche GetYourGuide est retrouvée et vérifiée en phase suivante, sinon s'en tenir aux deux pistes ci-dessus. Aucun billet zoo direct n'a été trouvé chez tiqets.com ni klook.com lors de cette vérification.
-
-## Sources de départ
-- Tarifs officiels du parc : https://www.zoo-mulhouse.com/en/practical-information/rates/
-- Plan officiel 2026 du parc (animaux, services, rendez-vous animaliers) : https://www.zoo-mulhouse.com/wp-content/uploads/2026/07/fr-plan-zoo-mulhouse-2026.pdf
-- Horaires, durée de visite et accès bus : https://www.pass-alsace.com/en/82-zoological-and-botanical-garden-in-mulhouse
-- Mulhouse City Pass, documentation tarifaire (basse saison jusqu'au 20 mars 2027) : https://apps.tourisme-alsace.info/photos/mulhouse/photos/CityPass_Mulhouse.pdf
-- Hôtel de la Bourse, chambres familiales (site officiel) : https://www.bestwestern.fr/fr/hotel-Mulhouse-Best-Western-Hotel-de-la-Bourse-93670
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Zoo de Mulhouse en famille: organiser la visite selon l'âge et la saison"
+subtitle: "Un zoo dans un jardin remarquable, à visiter en demi-journée l'hiver et sur une longue journée l'été"
+summary: "Horaires selon la saison, tarifs famille, billet Tribu, tarif GreenZoo et parcours selon l'âge des enfants au zoo de Mulhouse."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "zoo de Mulhouse en famille"
+  - "Parc zoologique et botanique de Mulhouse"
+  - "sortie famille Mulhouse"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Mulhouse"
+  department: "Haut-Rhin"
+  region: "Grand Est"
+reviewAt: "2027-01-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Tarifs officiels du Parc zoologique et botanique de Mulhouse"
+    url: "https://www.zoo-mulhouse.com/en/practical-information/rates/"
+  - title: "Plan officiel 2026 du parc"
+    url: "https://www.zoo-mulhouse.com/wp-content/uploads/2026/07/fr-plan-zoo-mulhouse-2026.pdf"
+  - title: "Horaires, durée de visite et accès bus (Pass Alsace)"
+    url: "https://www.pass-alsace.com/en/82-zoological-and-botanical-garden-in-mulhouse"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Mulhouse, le Parc zoologique et botanique se visite comme un zoo, mais aussi comme un grand jardin. Sur 25 hectares labellisés « Jardin remarquable », on croise les ours polaires, les pandas roux, les lémuriens, les manchots du Cap et, dans l'espace Horizon Afrique, les girafes de Kordofan, les zèbres de Grévy et les okapis, au milieu de milliers de variétés de plantes. Le parc est ouvert tous les jours de l'année, jours fériés compris, mais la visite ne se prépare pas de la même façon en décembre et en juillet: c'est la saison, et l'âge des enfants, qui décident si vous partez pour une demi-journée ou pour la journée entière.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## L'hiver en demi-journée, l'été en journée entière
+
+Les horaires changent fortement selon les mois, comme le montrent le [plan officiel 2026 du parc](https://www.zoo-mulhouse.com/wp-content/uploads/2026/07/fr-plan-zoo-mulhouse-2026.pdf) et la fiche du parc sur [Pass Alsace](https://www.pass-alsace.com/en/82-zoological-and-botanical-garden-in-mulhouse): de 10 h à 16 h en décembre, janvier et février, de 9 h à 17 h en mars, octobre et novembre, de 9 h à 18 h en avril et septembre, et de 9 h à 19 h de mai à août. Pour voir tout le parc, il faut compter entre trois heures et une journée entière.
+
+En hiver, la journée courte impose de choisir: arrivez à l'ouverture, gardez deux ou trois secteurs prioritaires, par exemple Horizon Afrique et les grands félins, et acceptez de ne pas tout voir. Les caisses ferment 30 minutes avant le parc, donc à 15 h 30 en plein hiver, et la réservation d'un créneau de visite en ligne est recommandée pour réguler le nombre de visiteurs présents. De mai à août, au contraire, les dix heures d'ouverture permettent de prendre le temps, de faire une vraie pause déjeuner et de laisser les enfants profiter des aires de jeux sans courir après la fermeture.
+
+## Selon l'âge des enfants
+
+Avec un enfant de moins de 4 ans, la visite est gratuite pour lui, mais les 25 hectares se font en poussette et à son rythme: visez une demi-journée, la mini-ferme avec ses chèvres naines et sa basse-cour, les manchots du Cap et un rendez-vous animalier, plutôt qu'un tour complet. Le plan du parc signale des points bébé et des aires de pique-nique, pratiques pour caler la sieste ou le goûter.
+
+Entre 4 et 10 ans environ, ce sont les rendez-vous animaliers qui donnent son rythme à la journée: un animateur attend les visiteurs au plus près des animaux pour raconter les coulisses du zoo, et le programme du jour est affiché à l'accueil et en ligne. C'est aussi l'âge où la mini-ferme, les aires de jeux et les espèces les plus spectaculaires, ours polaires, girafes, otaries, comptent plus que l'exhaustivité.
+
+Avec des enfants plus grands, la visite peut devenir une vraie journée d'observation: le parc présente environ 170 espèces, dont beaucoup sont menacées, et le volet botanique, avec ses neuf jardins thématiques, prend tout son sens au printemps et en été, des tulipes d'avril aux dahlias de la fin août à octobre.
+
+## Combien coûte la sortie pour une famille
+
+D'après la [page des tarifs officiels du parc](https://www.zoo-mulhouse.com/en/practical-information/rates/), l'entrée adulte est à 20,50 € en haute saison, jusqu'au 31 octobre 2026, puis à 14,50 € en basse saison du 1er novembre au 31 décembre 2026. L'enfant de 4 à 16 ans paie 14,50 €, et l'entrée est gratuite avant 4 ans.
+
+Pour deux adultes et deux enfants de 4 à 16 ans, le billet Tribu, à 66 €, fait gagner un peu en haute saison par rapport aux quatre entrées séparées, qui reviennent à 70 €. En basse saison, en revanche, les quatre entrées séparées coûtent 58 €: le Tribu n'a alors plus d'intérêt. Pensez aussi au tarif GreenZoo: sur présentation d'un titre de transport du jour, Soléa, SNCF ou Vélocité, l'adulte entre à 14,50 € même en haute saison. Pour la même famille venue en bus, la visite revient alors à 58 €, soit moins que le billet Tribu. Les tarifs de janvier 2027 n'étant pas encore affichés sur la page officielle au moment de l'écriture, vérifiez-les avant une visite en début d'année.
+
+## Venir et se repérer sur place
+
+L'entrée des visiteurs se trouve au 111 avenue de la 1re Division Blindée, à Mulhouse: ne la confondez pas avec l'adresse postale du parc, 51 rue du Jardin zoologique, que le GPS peut proposer. Depuis la gare, les bus C7, direction hôpital Muller, et 57, direction Stiermatt, desservent l'arrêt Zoo. En voiture, depuis l'A36, sortie Mulhouse centre, suivez Centre-ville, direction Gare, puis Zoo.
+
+Sur place, la restauration fonctionne toute l'année, et les aires de pique-nique permettent de déjeuner sans quitter le parc, ce qui change la donne sur une longue journée d'été. Avant de partir, jetez un œil au programme des rendez-vous animaliers du jour: ce sont eux, plus que la liste des espèces, qui feront la différence entre une visite subie au pas de course et une journée dont les enfants se souviendront.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -117,4 +156,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
