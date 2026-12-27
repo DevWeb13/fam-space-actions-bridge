@@ -1,1 +1,22 @@
-# Ready
+---
+action: start
+---
+
+## Sujet retenu
+Titre de travail : « Logement froid ou factures d'énergie trop lourdes dans les Yvelines : qui appeler selon votre situation ? »
+Angle principal : aider les familles yvelinoises à distinguer les bons interlocuteurs selon le problème rencontré, au lieu de confondre visite à domicile, aide pour impayés et conseil rénovation. Le Département des Yvelines finance depuis le 1er janvier 2025, dans le cadre du Fonds de Solidarité pour le Logement (FSL), une plateforme de lutte contre la précarité énergétique animée par l'association Énergies Solidaires : diagnostic au domicile, conseils personnalisés, petit matériel économe gratuit pour les ménages éligibles et suivi pendant un an. Le bilan départemental publié le 9 décembre 2026 indique 118 ménages orientés et 98 accompagnés en 2025, dont 39 % de familles monoparentales et 24 % de couples avec enfants.
+
+## Besoin du lecteur
+Le lecteur doit savoir vers qui se tourner dans trois situations différentes : il a froid chez lui ou ses factures sont excessives sans impayé ; il ne peut plus payer une facture d'énergie ; il veut engager des travaux d'isolation ou de chauffage. Il doit comprendre les conditions d'accès à la visite gratuite (ressources et zone couverte, carte départementale à vérifier, locataires comme propriétaires parmi les accompagnés), son déroulement en cinq étapes, les contacts directs (Énergies Solidaires au 01 39 70 23 06, plateforme.yvelines78@energies-solidaires.org, ou Allô Solidarités au 01 30 836 836), puis les relais distincts : aide financière du FSL via un travailleur social pour les impayés, Service public de la rénovation de l'habitat et Espaces Conseil France Rénov' pour un projet de travaux, ADIL 78 pour une question de droits locataire-bailleur. Ne pas présenter la visite comme un financement de travaux ni comme un accord d'aide : elle oriente vers les dispositifs existants.
+
+## Valeur éditoriale
+L'article apporte une orientation claire et locale là où les pages officielles traitent chaque dispositif séparément. Points à établir avec précision : 23 % des ménages yvelinois déclaraient en 2023 des dépenses d'énergie excessives liées au logement selon le Département ; le matériel remis en 2025 valait 62 euros en moyenne par ménage (réflecteurs de radiateurs, joints isolants, prises à interrupteur, thermomètres) ; l'accompagnement est gratuit, confidentiel, réalisé par un tiers neutre et indépendant, avec suivi d'un an et visite bilan ; la couverture géographique n'est pas uniforme dans le département et les conditions de ressources s'appliquent, donc aucun lecteur ne doit être laissé croire à un accès automatique. Distinguer explicitement visite à domicile, aide FSL aux impayés et conseil rénovation gratuit du Service public de la rénovation de l'habitat déployé depuis janvier 2025 avec l'Anah et les intercommunalités. Rester général et factuel : pas de conseil financier personnalisé, pas de montant d'aide promis sans source départementale en vigueur vérifiée au moment de la rédaction. Si le chèque énergie est mentionné, vérifier sa date limite officielle du moment et ne pas en faire le cœur d'un article appelé à durer tout l'hiver.
+
+## Affiliation
+Aucune offre partenaire pertinente après vérification. Le sujet concerne le domicile du lecteur et des démarches auprès de services publics et associatifs gratuits : aucun achat ni réservation ne correspond à l'action principale, et un hébergement, un billet ou une location de voiture serait sans rapport avec le besoin. Les pistes location de vacances vérifiées chez les partenaires pour un autre candidat (maisons et gîtes dans les Yvelines) ont été écartées pour ce sujet. Ne forcer aucun lien d'affiliation dans cet article.
+
+## Sources de départ
+- Conseil départemental des Yvelines, bilan et contacts du dispositif, publié le 9 décembre 2026 : https://www.yvelines.fr/actualites/vie-locale/logement-et-precarite-energetique-vous-aider-concretement/
+- Conseil départemental des Yvelines, page Ville et Habitat et Service public de la rénovation de l'habitat : https://www.yvelines.fr/mon-departement/les-missions-du-departement/ville-et-habitat/
+- Conseil départemental des Yvelines, aides et services dont le FSL : https://www.yvelines.fr/aides-et-services/
+- France Rénov', trouver un Espace Conseil (exemple yvelinois Énergies Solidaires à Carrières-sous-Poissy) : https://france-renov.gouv.fr/preparer-projet/trouver-conseiller?localisation=78440%20-%20Lainville-en-Vexin&insee=78329
