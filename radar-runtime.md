@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,26 +71,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?"
-subtitle: "Les 16 et 17 janvier: marché primé, cavage, dégustations et hébergements selon l'âge des enfants."
-summary: "Préparez la Fête de la Truffe 2027 à Sarlat: horaires provisoires, marchés, animations, budget et logements adaptés aux jeunes enfants."
+subtitle: "Les 16 et 17 janvier 2027: marché primé, cavage, ateliers, stages culinaires et hébergements selon l'âge des enfants."
+summary: "Préparez la Fête de la Truffe 2027 à Sarlat: marché primé, cavage deux fois par jour, ateliers pour apprendre à acheter une truffe, stages en petit groupe et logements adaptés aux jeunes enfants."
 slug: fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter
 status: published
 publishedAt: 2026-11-09T02:03:08+01:00
 updatedAt: 2026-12-04T06:31:34.959Z
 eventEndsAt: 2027-01-17
 category: cuisine
-readingTime: 4
+readingTime: 5
 location:
   city: Sarlat-la-Canéda
   department: Dordogne
@@ -97,8 +100,10 @@ image:
 sources:
   - title: "Office de tourisme de Sarlat: Fête de la Truffe"
     url: https://www.sarlat-tourisme.com/je-decouvre-sarlat-et-le-perigord/les-grands-evenements-de-sarlat-des-animations-toute-lannee/fete-de-la-truffe-a-sarlat-et-academie-culinaire-du-foie-gras/
+    accessedAt: 2026-12-27
   - title: "Dordogne Périgord Tourisme: Fête de la Truffe 2027"
     url: https://www.dordogne-perigord-tourisme.fr/offres/fete-de-la-truffe-sarlat-la-caneda-sarlat-la-caneda-fr-3397010/
+    accessedAt: 2026-12-27
   - title: "Dordogne Périgord Tourisme: marchés aux truffes"
     url: https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/marches-aux-truffes/
   - title: "Les produits de Nouvelle-Aquitaine: horaires provisoires de la fête"
@@ -111,7 +116,7 @@ affiliate:
   destination: Sarlat-la-Canéda
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/cuisine/(2026)/(11)/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/index.md
   targetSha: 4e818574c12d43b902c93fb3fdc90153809e84a9
@@ -138,33 +143,74 @@ radar:
       - truffe noire du Périgord
 ---
 
-## Mission retenue
-Refresh de l'article Fête de la Truffe 2027 à Sarlat (16 et 17 janvier 2027, place de la Liberté), à trois semaines de l'événement, quand les familles réservent leur week-end.
+<!-- article-image-credit -->
+*Photo: [Benjamin Smith](https://commons.wikimedia.org/wiki/File:Sarlat-la-Can%C3%A9da_-_Place_de_la_Libert%C3%A9_-_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Le snapshot montre la plus forte baisse absolue hors marché de Noël qui se termine: 335 impressions sur la fenêtre pic contre 60 sur la fenêtre récente, cause non établie. L'article, rafraîchi le 4 décembre, reste au provisoire et ne mentionne pas plusieurs éléments que l'office de tourisme de Sarlat publie pour l'édition 2027: ateliers découvertes pour identifier et savoir acheter une truffe, stages culinaires en petit groupe de 15 personnes avec un grand chef, cours d'œnologie, démonstrations de cavage deux fois par jour place du Peyrou. Les autres candidats en chute rapide ont été écartés: Pass'Alsace Hiver déjà mis à jour le 26 décembre, médiathèques de Strasbourg, LAEP de l'Yonne, de Limoges et des Landes, composteur en Charente et gaufres de Dunkerque déjà complets et récents sans lacune vérifiée, festival de l'illusion de Deauville sans information nouvelle sur la durée ou l'âge.
+Les **samedi 16 et dimanche 17 janvier 2027**, Sarlat-la-Canéda, en Dordogne, célèbre la truffe noire du Périgord. Trois façons de vivre la fête en famille: une demi-journée libre autour du marché primé, du cavage et des croustous, un atelier pour apprendre à reconnaître une truffe, ou un stage culinaire en petit groupe. Le bon choix dépend surtout de l'âge des enfants et du temps que vous passez sur place.
 
-## Décision du lecteur
-Choisir entre une demi-journée libre (marché primé, cavage, croustous), un atelier d'identification de la truffe et un stage culinaire en petit groupe, selon l'âge des enfants, puis réserver un hébergement adapté.
+Le rendez-vous principal est **place de la Liberté**. Les [horaires annoncés par Les produits de Nouvelle-Aquitaine](https://www.produits-de-nouvelle-aquitaine.fr/rendez-vous-gourmand/fete-de-la-truffe-a-sarlat/) sont de **10h à 19h les deux jours**, à titre provisoire. Le programme détaillé, avec les heures de chaque animation, n'est pas encore publié: vérifiez-le auprès de l'office de tourisme avant de caler votre journée.
 
-## Faits à traiter
-- Ajouter, depuis la page officielle de l'office de tourisme de Sarlat: ateliers découvertes pour identifier et savoir acheter une truffe du Périgord; stages culinaires en petit groupe de 15 personnes; cours d'œnologie (public adulte, à présenter comme tel); cavage deux fois par jour place du Peyrou, sans inventer les heures.
-- Ne pas inventer le programme détaillé: au 27 décembre 2026, les horaires définitifs des animations, les tarifs des stages et du dîner prestige du samedi soir au Centre culturel (trois chefs étoilés, réservation obligatoire) ne sont pas publiés sur les sources officielles consultées. Garder le cadrage provisoire existant (10 h à 19 h annoncés à titre provisoire) et le renvoi à l'office de tourisme au 05 53 31 45 45. Ne pas reprendre les prix de 2026 comme prix 2027.
-- Préserver tout l'existant encore vrai: marché de détail du samedi 9 h à 12 h rue Fénelon et marché de gros du mercredi réservé aux professionnels, croustous, conseils d'achat et de conservation, recettes, poussette et ruelles pavées, maillage vers Sarlat sans voiture.
-- Revérifier les deux hébergements Booking.com déjà présents selon la procédure du runtime (fiche exacte, repli recherche web si blocage, sans retirer un hébergement pertinent pour un simple refus d'accès): FRANRÉAL centre historique, cuisine équipée, capacité quatre personnes et âge minimal de 4 ans sans lit bébé à reconfirmer; hôtel de Compostelle, 66 avenue de Selves, suites familiales quatre ou six personnes et lit bébé à reconfirmer. Disponibilités et conditions d'annulation en formulation conditionnelle si non établies par une consultation actuelle.
+## Que découvrir avec les enfants ?
 
-## Sources de départ
-- Office de tourisme de Sarlat, Fête de la Truffe: https://www.sarlat-tourisme.com/je-decouvre-sarlat-et-le-perigord/les-grands-evenements-de-sarlat-des-animations-toute-lannee/fete-de-la-truffe-a-sarlat-et-academie-culinaire-du-foie-gras/
-- Dordogne Périgord Tourisme, fiche 2027: https://www.dordogne-perigord-tourisme.fr/offres/fete-de-la-truffe-sarlat-la-caneda-sarlat-la-caneda-fr-3397010/
-- Dordogne Périgord Tourisme, marchés aux truffes: https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/marches-aux-truffes/
-- Les produits de Nouvelle-Aquitaine, horaires provisoires: https://www.produits-de-nouvelle-aquitaine.fr/rendez-vous-gourmand/fete-de-la-truffe-a-sarlat/
+<!-- article-image-body:01 -->
 
-## Affiliation
-Offres existantes à conserver: les deux liens Booking.com de la section hébergement, revérifiés comme ci-dessus. Aucun lien de réservation officiel concurrent dans le corps. Pas d'autre piste vérifiée à ce stade.
+![Panier de truffes noires Tuber melanosporum photographié en 2011](/images/articles/2026/11/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter-body-01.webp)
 
-## Continuations internes
-- Le guide Sarlat sans voiture prend le relais sur l'arrivée en train et les déplacements à pied: ne pas le redévelopper.
-- Si le programme détaillé 2027 paraît début janvier, il justifiera une relecture ciblée des horaires et tarifs, sans réécrire le reste.
+*Photo: [Véronique PAGNIER](https://commons.wikimedia.org/wiki/File:Panier_de_truffes.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+**Rencontrer les producteurs.** Au marché primé, les enfants peuvent découvrir le parfum et la forme irrégulière de la truffe noire (*Tuber melanosporum*), un champignon qui pousse sous terre en association avec les racines de certains arbres. Posez des questions aux producteurs sans obligation d'achat et demandez leur permission avant de toucher une truffe.
+
+**Observer les chiens truffiers.** Le cavage consiste à rechercher les truffes enfouies dans le sol. L'[office de tourisme de Sarlat](https://www.sarlat-tourisme.com/je-decouvre-sarlat-et-le-perigord/les-grands-evenements-de-sarlat-des-animations-toute-lannee/fete-de-la-truffe-a-sarlat-et-academie-culinaire-du-foie-gras/) annonce des démonstrations **deux fois par jour place du Peyrou**, avec des chiens dressés. C'est une animation particulièrement intéressante pour les jeunes enfants, mais les heures précises de janvier 2027 restent à confirmer.
+
+**Goûter les croustous.** Ces petites bouchées, notamment à base de truffe et de foie gras, sont annoncées pour 2027 et préparées par des chefs locaux. Elles permettent de découvrir les spécialités locales sans acheter une truffe entière. Leur composition, leur prix et leur disponibilité peuvent varier.
+
+## Atelier, stage culinaire ou simple balade ?
+
+L'office de tourisme annonce pour l'édition 2027 des **ateliers découvertes** pour apprendre à identifier une truffe du Périgord et à savoir l'acheter. C'est le format le plus utile si vous comptez repartir avec une truffe sans vous tromper. Les **stages culinaires**, animés par un grand chef, se font en **petit groupe de 15 personnes**: prévoyez davantage de temps et vérifiez les modalités d'inscription, les places et l'âge minimum accepté avant d'inscrire un enfant. Des **cours d'œnologie** sont aussi annoncés, plutôt pour les adultes.
+
+Avec de jeunes enfants, la demi-journée libre reste le choix le plus simple: marché primé, cavage et croustous se vivent sans inscription ni horaire imposé. Avec des enfants plus grands qui aiment cuisiner, le stage en petit groupe peut devenir le moment fort du week-end, à condition de réserver dès que les inscriptions ouvriront. Les tarifs des ateliers et des stages ne sont pas encore publiés: ne reprenez pas les prix de 2026 pour calculer votre budget 2027.
+
+## Quel marché choisir le samedi matin ?
+
+En plus du marché primé de la fête, le [calendrier des marchés aux truffes de Dordogne](https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/marches-aux-truffes/) distingue deux rendez-vous habituels à Sarlat:
+
+- Le marché de détail, le samedi de **9h à 12h**, rue Fénelon, face à la mairie, de décembre à mi-mars. Vérifiez son organisation particulière pendant la fête.
+- Le marché de gros, le mercredi à partir de **14h30**, place de la Liberté, réservé aux professionnels.
+
+## Quel budget prévoir et faut-il réserver ?
+
+La [fiche de l'édition 2027](https://www.dordogne-perigord-tourisme.fr/offres/fete-de-la-truffe-sarlat-la-caneda-sarlat-la-caneda-fr-3397010/) annonce un dîner prestige préparé par **trois chefs étoilés du Périgord**, le samedi soir au Centre culturel, sur réservation obligatoire.
+
+Ce dîner est facultatif. Pour maîtriser votre budget, distinguez les achats et dégustations des ateliers, des stages culinaires et du repas gastronomique. Les tarifs détaillés, les horaires définitifs des animations et les conditions d'accueil des mineurs ne sont pas encore confirmés dans les informations consultées. Renseignez-vous auprès de l'office de tourisme au **05 53 31 45 45** avant de réserver.
+
+Les ruelles du centre ancien sont pavées. Avec une poussette, anticipez les passages étroits et l'affluence près des stands. Les sources ne garantissent pas un parcours intégralement accessible. Prévoyez des vêtements chauds et une solution de repli en cas de pluie.
+
+## Acheter une truffe sans se tromper
+
+La truffe fraîche se vend selon son poids, sa qualité et sa maturité. Demandez l'espèce, l'origine, le prix et les conseils de conservation. Pour un produit « à la truffe », regardez la liste des ingrédients et la quantité réelle de truffe: une partie du parfum peut provenir d'arômes.
+
+Demandez au producteur comment conserver votre achat au froid et utilisez-le rapidement.
+
+## Trois recettes faciles à essayer à la maison
+
+**Œufs brouillés à la truffe.** Faites cuire les œufs doucement et ajoutez un peu de truffe râpée hors du feu pour conserver son parfum.
+
+**Purée de pommes de terre.** Incorporez du beurre et quelques copeaux de truffe à une purée chaude, sans multiplier les épices.
+
+**Pâtes au beurre.** Mélangez les pâtes chaudes avec une noisette de beurre et terminez par une petite quantité de truffe fraîche.
+
+Les enfants peuvent sentir les ingrédients et comparer les parfums. Un adulte garde la main sur la râpe, les couteaux et les préparations chaudes.
+
+## Où dormir selon l'âge des enfants ?
+
+Les [appartements FRANRÉAL sur Booking.com](https://www.booking.com/hotel/fr/franreal-appartements.fr.html), dans le centre historique, disposent d'une cuisine équipée, pratique pour préparer les repas des enfants. Certains appartements accueillent jusqu'à quatre personnes. **Attention: vérifiez avant de réserver l'âge minimum des enfants accepté et l'absence éventuelle de lit bébé ou d'appoint**, ainsi que les conditions d'accès, de prix et d'annulation pour vos dates de janvier.
+
+Avec un bébé ou un très jeune enfant, regardez aussi [l'hôtel de Compostelle sur Booking.com](https://www.booking.com/hotel/fr/de-compostelle-sarlat.fr.html), 66 avenue de Selves, près du centre historique. L'établissement propose des suites familiales, pour quatre ou six personnes selon la configuration. Vérifiez les conditions de lit bébé, la capacité exacte, le prix, l'ouverture et les disponibilités pour votre séjour de janvier avant de réserver.
+
+Pour préparer votre arrivée en train et les déplacements à pied, consultez notre guide [Sarlat sans voiture avec des enfants](/articles/voyages/sarlat-sans-voiture-avec-des-enfants-est-ce-realiste-pour-un-week-end/).
 
 ## Article source exact à préserver et améliorer
 
