@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261227-2254-la-pointe-de-saziley-en-famille-dans-le-sud-est-de-grande-terre-commun",
+  "lastProcessedCommit": "568860e0b90db739589ce1800f8664867b3e2f62"
 }
