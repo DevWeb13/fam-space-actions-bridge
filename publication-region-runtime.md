@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -16,7 +16,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "voyages"
@@ -59,7 +59,7 @@ Concrètement, pour deux adultes, un enfant de 8 ans et un enfant de 12 ans, en 
 
 Deux compagnies partent au pied de la tour Eiffel, mais elles ne proposent pas la même expérience aux enfants.
 
-Bateaux Parisiens mise sur l'audioguide individuel, inclus dans le billet. La croisière commentée simple coûte 18 € par adulte et 9 € par enfant de 4 à 11 ans en ligne. Pour occuper les enfants, la formule Les Incollables ajoute un éventail « La Seine et ses secrets » sur le billet enfant, à 12 €. Il existe aussi une formule avec crêpe à récupérer au kiosque, à 21 € par adulte et 12 € par enfant, ou crêpe et Incollables à 15 € pour l'enfant. C'est un bon choix si vos enfants aiment suivre un commentaire à leur rythme, chacun avec son casque, et si vous enchaînez avec la visite de la tour Eiffel ou du Trocadéro.
+Bateaux Parisiens mise sur l'audioguide individuel, inclus dans le billet. La croisière commentée simple coûte 18 € par adulte et 9 € par enfant de 4 à 11 ans en ligne. Pour occuper les enfants, la formule Les Incollables ajoute un éventail « La Seine et ses secrets » sur le billet enfant, à 12 €. Il existe aussi une formule avec crêpe à récupérer au kiosque, à 21 € par adulte et 12 € par enfant, ou crêpe et Incollables à 15 € pour l'enfant. C'est un bon choix si vos enfants aiment suivre un commentaire à leur rythme, chacun avec son casque, et si vous enchaînez avec la visite de la tour Eiffel ou du Trocadéro. Vous pouvez [réserver la croisière d'une heure au départ de la tour Eiffel](https://www.getyourguide.com/fr-fr/paris-l16/paris-croisiere-d-une-heure-sur-la-seine-au-depart-de-la-tour-eiffel-t193940/) à l'avance pour garantir votre départ, surtout le week-end et pendant les vacances scolaires.
 
 Les Vedettes de Paris, au port de Suffren, proposent une croisière en famille animée par un guide spécialiste du jeune public, avec devinettes et anecdotes, et un diplôme de capitaine remis aux enfants à la boutique à la fin. Elle vise surtout les 6 à 13 ans, sur un bateau 100 % électrique, avec un à deux départs par jour selon la saison: il faut donc caler votre journée sur l'horaire proposé, contrairement aux croisières promenade classiques qui partent toute la journée. Le tarif est de 21 € à partir de 12 ans et 10 € de 4 à 11 ans, gratuit jusqu'à 3 ans. C'est la formule la plus pensée pour un enfant d'école primaire qui a besoin d'être acteur plutôt que spectateur.
 
@@ -81,9 +81,31 @@ En journée, la lumière est la meilleure pour repérer les monuments et prendre
 
 Avec un enfant de 12 ans, regardez d'abord les compagnies qui gardent le tarif enfant jusqu'à 12 ans inclus, Bateaux-Mouches et Vedettes du Pont Neuf. Avec un enfant de 6 à 11 ans qui aime les jeux et les défis, la croisière en famille des Vedettes de Paris et son diplôme de capitaine valent le supplément, si l'horaire vous convient. Si vous visitez la tour Eiffel le même jour et préférez un audioguide, Bateaux Parisiens est le plus simple. Et si votre journée se passe autour de Notre-Dame et du Louvre, partez de l'île de la Cité, en version classique ou goûter selon l'heure et l'appétit des enfants.
 
-## Affiliation et parcours du lecteur
+## Dormir près des quais si vous restez le week-end
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Si la croisière s'intègre à un week-end à Paris, dormir dans le 15e arrondissement garde la tour Eiffel et les quais à portée de métro sans traverser la ville avec les enfants le soir. L'[Art Hotel Eiffel](https://www.expedia.fr/Paris-Hotel-Art-Hotel-Eiffel.h5924800.Description-Hotel), boulevard de Grenelle face au métro La Motte-Picquet-Grenelle, propose une chambre familiale composée de deux chambres adjacentes pour quatre personnes, pratique avec des enfants d'âges différents, ainsi que des chambres triples. Vérifiez les disponibilités et les conditions d'annulation selon vos dates avant de réserver.
+
+## Lecture éditoriale
+
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -119,29 +141,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -166,18 +178,8 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
-Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
