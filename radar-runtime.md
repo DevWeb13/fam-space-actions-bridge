@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "LAEP dans la Drôme: où aller avec son tout-petit et quand ?"
-subtitle: Des espaces de jeu partagé dans le Val de Drôme, autour de Romans et ailleurs dans le département
-summary: Trouvez un lieu d'accueil enfants-parents dans la Drôme, avec des exemples de créneaux, des contacts et des conseils pour une première visite.
+subtitle: Des créneaux à Valence et Romans, dans le Val de Drôme et ailleurs dans le département
+summary: Trouvez un lieu d'accueil enfants-parents dans la Drôme, avec les lieux et horaires à Valence et Romans selon l'âge de votre enfant, les antennes du Val de Drôme et les contacts utiles.
 slug: laep-dans-la-drome-ou-aller-avec-son-tout-petit-et-quand
 status: published
 publishedAt: 2026-12-17T01:58:11+01:00
 updatedAt: null
 category: parentalite
-readingTime: 4
+readingTime: 6
 location:
   city: ""
   department: Drôme
@@ -97,6 +100,10 @@ image:
 sources:
   - title: CAF - Lieu d'accueil enfants-parents
     url: https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep
+  - title: Valence Romans Agglo - Guide de la petite enfance, édition septembre 2026
+    url: https://www.valenceromansagglo.fr/app/uploads/1/2026/06/Guide-Petite-Enfance-Septembre-2026.pdf
+  - title: Valence Romans Agglo - Petite enfance
+    url: https://www.valenceromansagglo.fr/agglo/competences/cohesion-sociale/petite-enfance/
   - title: Val de Drôme - Partager, échanger et vous informer
     url: https://www.valdedrome.com/5698-partager-echanger-et-vous-informer.htm
   - title: Val de Drôme - Annuaire petite enfance
@@ -113,7 +120,7 @@ sources:
     url: https://calaepda.fr/lieux-daccueil/drome/
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(12)/laep-dans-la-drome-ou-aller-avec-son-tout-petit-et-quand/index.md
   targetSha: 5b6e7d9d2ea583b8da280ae6a521793ad7c16a34
@@ -142,34 +149,76 @@ radar:
       - calaepda
 ---
 
-## Mission retenue
-Refresh de l'article LAEP dans la Drôme, en complétant le secteur Valence Romans Agglo, aujourd'hui presque absent: Valence n'est citée qu'en passant dans la liste du reste du département, et Romans n'apparaît qu'à travers Cabanabulle à Clérieux et Saint-Paul-lès-Romans.
+<!-- article-image-credit -->
+*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Allex_-_vue_g%C3%A9n%C3%A9rale.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Baisse rapide d'impressions (42 puis 7 sur trois jours, signal uncertain: la cause n'est pas établie). Lacune indépendante et vérifiée: les requêtes visibles portent notamment sur les LAEP de Romans et de Valence, les deux plus grandes villes du département, alors que l'article ne donne aucun lieu ni créneau à Valence même et aucun lieu à Romans même. Le guide officiel de la petite enfance de Valence Romans Agglo, édition septembre 2026, publie un tableau hebdomadaire complet des LAEP du territoire, par tranche d'âge (0-24 mois, 0-4 ans, 0-6 ans). Les autres candidats rapidDrop examinés avant celui-ci (médiathèques de l'Oise, complètes et récentes) ou après (Strasbourg et Pass'Alsace, déjà rafraîchis les 11 et 26 décembre) n'offraient pas d'amélioration aussi nette.
+Envie de rencontrer d'autres parents ou de découvrir un espace de jeu avec votre bébé ? Dans la Drôme, les **lieux d'accueil enfants-parents (LAEP)** proposent des moments de rencontre avec d'autres familles et des accueillants formés. Vous restez avec votre enfant: ce n'est pas un mode de garde.
 
-## Décision du lecteur
-Choisir le LAEP le plus proche et adapté à l'âge de son enfant, connaître le jour, l'horaire et l'adresse avant de se déplacer, et savoir à qui confirmer le créneau pendant les vacances.
+Le dispositif concerne les enfants de moins de six ans, avec des limites parfois plus basses selon la structure. D'après la [CAF](https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep), l'accueil est volontaire, anonyme et sans inscription préalable. Il est généralement gratuit, même si une petite participation peut être demandée dans certains lieux.
 
-## Faits à traiter
-- Ajouter les LAEP de Valence même d'après le guide sept. 2026 de l'Agglo: notamment MPT du Plan (1, place des Aravis), MPT du Polygone (2, avenue de l'Yser), MPT de Valensolles (17, rue Jules Guesde), MPT Petit Charran (20, avenue Henri Dunant) et local Trait d'Union (147, rue Faventines), avec leurs jours, horaires et tranches d'âge exacts relus dans les colonnes du tableau du guide, sans deviner l'affectation des jours depuis un texte extrait désordonné.
-- Ajouter les LAEP de Romans même: maison de quartier Saint-Nicolas (14, place du Chapitre), crèche Dolto (18, rue Étienne Dolet), Maison des solidarités (8, boulevard Rémy Roure) et espace petite enfance rue Ninon Vallin, avec jours, horaires et âges exacts du même tableau. Mentionner si utile les communes proches du tableau (Bourg-lès-Valence Cité Mômes, Bourg-de-Péage, Chabeuil, Beaumont-lès-Valence, Portes-lès-Valence) sans transformer l'article en annuaire exhaustif.
-- Préciser les trois formules par âge du guide (0-24 mois, 0-4 ans, 0-6 ans), l'accueil gratuit, anonyme, sans engagement de fréquence ni de durée, et les temps marqués d'un astérisque comme proposés par un LAEP associatif.
-- Donner le contact unique de l'Agglo pour confirmer un créneau: 04 75 81 30 30, points info de Romans (13-15, rue Réaumur) et de Valence (1, place Jacques Brel). Signaler que les horaires peuvent varier pendant les vacances scolaires et ne pas garantir une ouverture pendant les fêtes.
-- Vérifier la cohérence des créneaux Cabanabulle déjà publiés (Clérieux, Saint-Paul-lès-Romans) avec le tableau sept. 2026 et corriger si besoin.
-- Préserver: le Val de Drôme et les cinq antennes du PASsage avec leurs adresses et contacts, la distinction avec un mode de garde, le renvoi au relais petite enfance, l'annuaire CALAEPDA pour Die, Nyons, Montélimar et le reste du département, et les conseils de première visite.
+## À Valence et Romans: choisir selon l'âge de l'enfant
 
-## Sources de départ
-- Valence Romans Agglo, Guide de la petite enfance, édition septembre 2026, pages LAEP: https://www.valenceromansagglo.fr/app/uploads/1/2026/06/Guide-Petite-Enfance-Septembre-2026.pdf
-- Valence Romans Agglo, page Petite enfance (formules LAEP éveil et jeu 0-6 ans, éveil psychomoteur 0-2 ans, téléphone): https://www.valenceromansagglo.fr/agglo/competences/cohesion-sociale/petite-enfance/
-- Sources déjà dans l'article: CAF, Val de Drôme, ville de Livron-sur-Drôme, ville de Romans-sur-Isère, CALAEPDA.
+[Valence Romans Agglo](https://www.valenceromansagglo.fr/agglo/competences/cohesion-sociale/petite-enfance/) organise ses LAEP en trois tranches d'âge: **0-24 mois, 0-4 ans et 0-6 ans**. Son [guide de la petite enfance, édition septembre 2026](https://www.valenceromansagglo.fr/app/uploads/1/2026/06/Guide-Petite-Enfance-Septembre-2026.pdf), précise que ces accueils sont ouverts à tous, gratuits, anonymes et sans engagement de fréquence ni de durée. Les créneaux marqués d'un astérisque sont proposés par un LAEP associatif.
 
-## Affiliation
-Aucune affiliation naturelle: accueil public gratuit, sans billet, hébergement ni réservation. N'ajouter aucun lien partenaire.
+### À Valence, pour les 0-4 ans
 
-## Continuations internes
-- Conserver le lien vers le guide général des LAEP déjà présent en fin d'article.
-- Ne pas redévelopper les relais petite enfance: une phrase de renvoi suffit, comme aujourd'hui.
+- **Lundi:** MPT du Plan, 1 place des Aravis, de 9h à 11h30*; place Maurice Ravel, de 15h à 17h45.
+- **Mardi:** local Trait d'Union, 147 rue Faventines, de 9h à 11h30 (créneau indiqué dès février 2026 dans le guide).
+- **Mercredi:** MPT de Valensolles, 17 rue Jules Guesde, de 8h45 à 11h30.
+- **Jeudi:** MPT du Polygone, 2 avenue de l'Yser, de 9h à 11h45; MPT Petit Charran, 20 avenue Henri Dunant, de 9h à 11h30*.
+
+### À Romans-sur-Isère
+
+- **0-24 mois, lundi:** maison de quartier Saint-Nicolas, 14 place du Chapitre, de 8h45 à 11h15.
+- **0-4 ans, jeudi:** maison de quartier Saint-Nicolas, de 14h à 16h30*.
+- **0-6 ans, mardi:** crèche Dolto, 18 rue Étienne Dolet, de 8h45 à 11h30; espace petite enfance, rue Ninon Vallin, de 14h15 à 17h.
+- **0-6 ans, jeudi:** maison de quartier Saint-Nicolas, de 8h45 à 11h30.
+- **0-6 ans, vendredi:** Maison des solidarités, 8 boulevard Rémy Roure, de 8h45 à 11h30.
+
+### Dans les communes proches
+
+Le même tableau du guide donne aussi des créneaux autour des deux villes:
+
+- **Saint-Paul-lès-Romans**, espace petite enfance, 25 chemin des Aumônes la Mûre: mercredi de 8h45 à 11h15 pour les 0-24 mois; lundi de 15h45 à 18h30 et jeudi de 8h45 à 11h30 pour les 0-4 ans.
+- **Clérieux**, espace petite enfance du quartier Les Mas: mardi et vendredi de 8h45 à 11h30 pour les 0-4 ans.
+- **Bourg-lès-Valence**, Cité Mômes, 1 allée Maurice Biny: vendredi de 15h à 17h30 pour les 0-24 mois.
+- **Bourg-de-Péage**, Maison de l'Enfance, 4 rue Hector Berlioz: lundi de 14h à 16h30* pour les 0-4 ans.
+- **Chabeuil**, MJC de l'Enfance, 5 rue des Cerisiers: mardi de 9h à 11h45* pour les 0-6 ans.
+- **Portes-lès-Valence**, MJC La Canopée, 1 rue Louis Aragon: vendredi de 9h30 à 12h* pour les 0-4 ans.
+- **Beaumont-lès-Valence**, espace Dolto, 11 avenue du 11 novembre 1918: vendredi de 16h à 18h30* pour les 0-6 ans.
+- **La Baume-d'Hostun**, salle des associations, place du Parc: vendredi de 9h à 11h* pour les 0-4 ans.
+
+La [Ville de Romans-sur-Isère](https://www.ville-romans.fr/vivre/jeunesse/structures-actions-daides-la-fonction-parentale) présente de son côté Cabanabulle, l'accueil de Clérieux et Saint-Paul-lès-Romans, comme plus particulièrement destiné aux 0-3 ans: ses créneaux correspondent à ceux du tableau ci-dessus.
+
+Pour confirmer un créneau avant de vous déplacer, le contact unique de l'Agglo est le **04 75 81 30 30**. Les points info petite enfance se trouvent à Romans, 13-15 rue Réaumur, et à Valence, 1 place Jacques Brel. Les horaires peuvent varier pendant les vacances scolaires: une ouverture pendant les fêtes n'est pas garantie.
+
+## Dans le Val de Drôme: les cinq antennes du PASsage
+
+La [communauté de communes du Val de Drôme](https://www.valdedrome.com/5698-partager-echanger-et-vous-informer.htm) propose un accueil gratuit pour les moins de six ans accompagnés. Deux accueillants sont présents. Les futurs parents sont également mentionnés parmi les personnes accueillies.
+
+Les cinq antennes sont réparties entre Allex, Loriol-sur-Drôme, Livron-sur-Drôme, Grâne et Beaufort-sur-Gervanne. Voici quelques repères pour choisir votre première visite:
+
+- **Allex:** 5 montée de l'Ancien Hôpital, derrière la poste.
+- **Grâne:** 1 chemin des Buis. L'antenne fait partie des services de la nouvelle [Maison intercommunale Les Freydières, inaugurée en octobre 2026](https://www.valdedrome.com/actualite/28823/5417-inauguration-de-la-maison-intercommunale-les-freydieres-a-grane.htm).
+- **Livron-sur-Drôme:** 34 bis rue du docteur l'Hermier, près de l'école Éluard. La [mairie annonce un accueil le vendredi de 8h45 à 11h45](https://www.livron-sur-drome.fr/cadre-de-vie/education/petite-enfance/lieu-d-accueil-enfants-parents).
+- **Beaufort-sur-Gervanne:** salle d'animation, le lundi de 8h45 à 11h45 selon la [fiche de l'antenne](https://www.valdedrome.com/annuaire/26050/6048-laep-le-passage-antenne-de-beaufort-sur-gervanne.htm). Ce lieu accueille aussi pendant certaines vacances scolaires, mais ferme notamment deux semaines à Noël et quatre semaines en août.
+
+Pour retrouver les cinq fiches, notamment celle de Loriol, consultez l'[annuaire petite enfance de l'intercommunalité](https://www.valdedrome.com/6048-annuaire-petite-enfance.htm). Le contact commun indiqué est le **04 75 25 64 36** ou lepassage@val-de-drome.com. Les dates précises de reprise après Noël sont à confirmer auprès de l'équipe.
+
+## À Die, Nyons, Montélimar et dans le reste du département
+
+L'[annuaire du collectif des accueillants Drôme-Ardèche](https://calaepda.fr/lieux-daccueil/drome/) permet de repérer d'autres structures. Il référence notamment Bleu Hamac à Die, Batôbul' à Nyons et Buis-les-Baronnies, À petits pas à Dieulefit et La Bégude-de-Mazenc, ainsi que des accueils à Montélimar.
+
+Les fiches de ce répertoire n'étant pas toutes datées récemment, utilisez-les pour identifier un interlocuteur plutôt que pour considérer leurs horaires comme acquis. La CAF renvoie également vers le portail monenfant.fr pour poursuivre la recherche.
+
+## Comment se déroule une première visite ?
+
+Votre enfant peut commencer par observer les autres, découvrir les jouets ou rester près de vous. Il n'y a pas d'activité imposée ni d'obligation de participer à une discussion. Les accueillants sont là pour faciliter les rencontres et écouter les familles. Vous pouvez repartir avant la fin de la séance si votre enfant est fatigué.
+
+Avant de vous déplacer, vérifiez l'âge accepté, le prochain créneau et, si nécessaire, les conditions d'accès avec une poussette ou un besoin particulier. Les horaires ci-dessus ont été consultés le 27 décembre 2026 et correspondent aux créneaux habituels, pas à une garantie d'ouverture pendant les fêtes.
+
+Si votre objectif est de trouver un mode de garde, adressez-vous plutôt au relais petite enfance, qui renseigne notamment sur les assistants maternels et les démarches associées. Pour découvrir plus en détail le principe du jeu libre, la confidentialité et les conditions d'accueil, consultez notre [guide des lieux d'accueil enfants-parents](https://www.fam-space.fr/articles/parentalite/laep-enfants-parents-gratuit-sans-inscription/).
 
 ## Article source exact à préserver et améliorer
 
