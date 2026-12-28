@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: Où rencontrer d’autres parents avec un tout-petit à Limoges ?
-subtitle: Trois lieux de rencontre où venir avec son enfant, sans chercher de mode de garde
-summary: À Limoges, deux lieux d’accueil enfants-parents et l’Espace PMI permettent de jouer et d’échanger. Adresses, âges, horaires et conditions pour choisir.
+subtitle: Quatre lieux de rencontre où venir avec son enfant, sans chercher de mode de garde
+summary: À Limoges, trois lieux d’accueil enfants-parents et l’Espace PMI permettent de jouer et d’échanger. Adresses, âges, horaires et conditions pour choisir.
 slug: ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges
 status: published
 publishedAt: 2026-12-13T13:59:54+01:00
 updatedAt: null
 category: parentalite
-readingTime: 4
+readingTime: 5
 location:
   city: Limoges
   department: Haute-Vienne
@@ -95,6 +98,10 @@ image:
   src: /images/articles/2026/12/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges.webp
   alt: Vue générale de Limoges en 2006, avec la gare des Bénédictins et la cathédrale Saint-Étienne; illustration de la ville, non d'un lieu d'accueil parents-enfants.
 sources:
+  - title: Ville de Limoges - Petite enfance et LAEP municipal rue de New-York
+    url: https://www.limoges.fr/pratique/petite-enfance
+  - title: Caf de la Haute-Vienne - Carte des LAEP, septembre 2026
+    url: https://caf.fr/sites/default/files/medias/871/Partenaires/LAP/Carte%20LAEP%2025-09-26.pdf
   - title: Ville de Limoges - Graine de Familles et centre social de La Bastide
     url: https://www.limoges.fr/citoyenne/centre-social-bastide-beaubreuil-et-animations-de-quartier
   - title: PEP 87-24 - L’Espace Familles, Maison de la Petite Enfance et Espace Ressource
@@ -107,7 +114,7 @@ sources:
     url: https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants/lespace-pmi-a-limoges
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(12)/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/index.md
   targetSha: 2f0dbe94f3acfb7ca425fa27c482b3e4c27686f5
@@ -135,36 +142,73 @@ radar:
       - Espace PMI Limoges
 ---
 
-## Mission retenue
-Refresh de l'article sur les lieux où rencontrer d'autres parents avec un tout-petit à Limoges, publié le 13 décembre 2026. Ajouter le LAEP municipal de la Ville de Limoges, absent de l'article, et corriger le comptage des lieux, sans supprimer ce qui reste vrai sur Graine de Familles, la Maison de la Petite Enfance et l'Espace PMI.
+À Limoges, plusieurs lieux accueillent les parents avec leur bébé ou leur jeune enfant pour jouer, rencontrer d’autres familles et parler du quotidien. Il n’est pas nécessaire d’avoir une difficulté particulière à résoudre pour pousser la porte.
 
-## Pourquoi cette mission
-Le signal Search Console est une chute rapide de cause non établie, avec 20 impressions du 15 au 17 décembre puis 3 du 24 au 26 décembre; il ne justifie rien à lui seul. La lacune indépendante est vérifiée: l'article annonce « deux LAEP » et « trois lieux », alors que la carte des LAEP de la Caf de la Haute-Vienne (septembre 2026) recense trois LAEP à Limoges même, dont le LAEP Ville de Limoges, 11 rue de New-York, ouvert le lundi et le mercredi, que l'article ne mentionne pas. Une famille disponible le lundi après-midi ou le mercredi matin n'a donc pas l'adresse qui lui convient. Les candidats classés avant lui ont été écartés pour ce passage: Strasbourg déjà rafraîchi le 11 décembre, Guyane actualisé le 27 décembre, Mayotte le 28 décembre, Pass'Alsace le 26 décembre, Yonne et Landes déjà à jour sur janvier 2027, et Amiens publié le 20 décembre avec des horaires conformes à la page de l'Udaf 80 relue ce jour.
+Un **lieu d’accueil enfants-parents (LAEP)** n’est ni une crèche ni une garderie : l’enfant y vient avec un parent ou un adulte référent, qui reste sur place. Trois LAEP et l’Espace PMI permettent de choisir selon son quartier, l’âge de son enfant et le jour où l’on est libre : le lundi après-midi et le mercredi matin rue de New-York, le mardi et le jeudi à La Bastide, du lundi au jeudi à la Maison de la Petite Enfance, et tous les matins de semaine à l’Espace PMI pour les moins de 3 ans.
 
-## Décision du lecteur
-Un parent de tout-petit à Limoges doit pouvoir choisir, selon l'âge de son enfant et le jour où il est libre, entre les trois LAEP de la ville et l'Espace PMI, savoir lequel est ouvert le lundi ou le mercredi, et ne pas se déplacer pendant une fermeture de petites vacances.
+## LAEP Ville de Limoges : le lundi après-midi et le mercredi matin
 
-## Faits à traiter
-- Ajouter le LAEP Ville de Limoges, 11 rue de New-York, 87100 Limoges, à la même adresse que le Relais Petite Enfance: accès libre, anonyme et gratuit, sans inscription, ouvert le lundi de 14 h à 17 h et le mercredi de 9 h à 12 h, fermé les petites vacances scolaires et ouvert en juillet, selon la page Petite enfance de la Ville relue le 28 décembre 2026. Contact: 05 55 10 30 80; le guide petite enfance de la Ville donne aussi laep@limoges.fr, à revérifier avant publication.
-- Âge d'accueil de ce LAEP: la page Petite enfance de la Ville parle d'un espace aménagé pour l'enfant de la naissance à 4 ans, tandis que la carte Caf présente les LAEP pour les enfants de 0 à 6 ans. Ne pas trancher sans source qui explique l'écart: attribuer chaque borne à sa source ou formuler prudemment, car un parent d'enfant de 5 ans ne doit pas se déplacer pour rien.
-- Corriger le comptage partout où il apparaît: le sous-titre annonce « trois lieux » et l'introduction « deux LAEP »; après ajout, ce sont trois LAEP plus l'Espace PMI, soit quatre lieux de rencontre, et le résumé doit rester cohérent avec ce total.
-- Graine de Familles, 5 rue Georges-Braque: la Ville, opérateur, confirme mardi 14 h à 17 h et jeudi 8 h 30 à 12 h, une semaine sur deux pendant les petites vacances et des temps en juillet, pour les enfants de la naissance à 6 ans. La carte Caf de septembre 2026 indique jeudi jusqu'à 11 h 30 et un numéro direct, 06 78 00 36 38, différent du 05 55 38 92 13 du centre social de La Bastide cité dans l'article. Signaler l'écart d'horaire du jeudi sans l'écraser, et distinguer les deux numéros si les deux sont gardés.
-- À préserver: la Maison de la Petite Enfance des PEP 87-24, 11 rue des Filles-de-Notre-Dame, ses créneaux du lundi au jeudi, le temps du jeudi de 14 h à 15 h 30 réservé aux enfants avant la marche, l'antenne de l'Interval le mercredi de 14 h à 17 h 30, et la distinction entre accueil libre du LAEP et ateliers de l'Espace Ressource sur inscription; l'Espace PMI, 15 rue Encombe-Vineuse, accueil libre des 0-3 ans du lundi au vendredi de 9 h à 11 h 30 et le lundi de 14 h à 16 h 30, accompagnement individuel le mardi sur rendez-vous, ateliers éveil sensoriel et psychomoteur sur inscription, avec l'écart d'horaires déjà signalé entre la page générale du Département et sa fiche dédiée.
-- Garder l'avertissement sur les vacances scolaires et jours fériés, en précisant désormais quel lieu ferme les petites vacances (LAEP Ville de Limoges) et lequel fonctionne une semaine sur deux (Graine de Familles), au lieu d'une phrase générale.
+Le LAEP municipal de la Ville de Limoges se trouve **11 rue de New-York**, à la même adresse que le Relais Petite Enfance. D’après la [Ville de Limoges](https://www.limoges.fr/pratique/petite-enfance), l’accès est **libre, anonyme et gratuit, sans inscription**, avec un espace aménagé pour l’enfant **de la naissance à 4 ans**, propice au jeu, et des échanges entre parents et futurs parents.
 
-## Sources de départ
-- Ville de Limoges, Petite enfance, LAEP municipal rue de New-York, horaires, âge et fermeture des petites vacances: https://www.limoges.fr/pratique/petite-enfance
-- Caf de la Haute-Vienne, carte des LAEP de septembre 2026, trois LAEP à Limoges, horaires et numéros: https://caf.fr/sites/default/files/medias/871/Partenaires/LAP/Carte%20LAEP%2025-09-26.pdf
-- Ville de Limoges, centre social de La Bastide et Graine de Familles, horaires et âge: https://www.limoges.fr/citoyenne/centre-social-bastide-beaubreuil-et-animations-de-quartier
-- PEP 87-24, Espace Familles et Maison de la Petite Enfance, déjà citée dans l'article: https://lespep87-24.fr/accompagnements/lespace-familles/
-- Département de la Haute-Vienne, Espace PMI à Limoges et page générale des lieux d'accueil parents-enfants, déjà citées dans l'article, à rouvrir pour les horaires en vigueur.
+- **Lundi : 14 h à 17 h.**
+- **Mercredi : 9 h à 12 h.**
 
-## Affiliation
-Aucune affiliation naturelle: ce sont des accueils gratuits de parentalité, sans billet ni séjour à réserver. Ne pas ajouter d'hébergement.
+Il est **fermé pendant les petites vacances scolaires** et ouvert en juillet : ne vous déplacez pas pendant une petite vacance sans vérifier.
 
-## Continuations internes
-- Les autres articles LAEP du catalogue (Nantes, Grenoble, Rennes, Val-d'Oise) traitent d'autres villes: ne pas les redévelopper, un lien interne n'est utile que si le lecteur cherche un LAEP ailleurs qu'à Limoges.
-- La ludothèque municipale citée par la Ville, la Cité des jeux, 18 boulevard de la Cité, relève d'un autre sujet: ne l'ajouter que si un article Fam Space la couvre déjà, sans créer de nouvel article dans ce refresh.
+Sur l’âge, prudence : la carte des LAEP de la [Caf de la Haute-Vienne](https://caf.fr/sites/default/files/medias/871/Partenaires/LAP/Carte%20LAEP%2025-09-26.pdf), datée de septembre 2026, présente les LAEP pour les enfants **de 0 à 6 ans**, alors que la page de la Ville parle d’un espace aménagé de la naissance à 4 ans pour ce lieu précis. Si votre enfant a entre 4 et 6 ans, appelez avant de venir pour ne pas vous déplacer pour rien.
+
+**Contact : 05 55 10 30 80.**
+
+## Graine de Familles : un accueil de quartier à La Bastide
+
+Au **5 rue Georges-Braque**, dans le quartier de La Bastide, le LAEP municipal **Graine de Familles** reçoit les enfants de la naissance à **6 ans** avec leur parent ou un adulte référent.
+
+L’entrée est **libre, anonyme, gratuite et sans inscription**. Les créneaux annoncés par la [Ville de Limoges](https://www.limoges.fr/citoyenne/centre-social-bastide-beaubreuil-et-animations-de-quartier) sont :
+
+- **Mardi : 14 h à 17 h.**
+- **Jeudi : 8 h 30 à 12 h.**
+
+La carte de la Caf de septembre 2026 indique pour le jeudi une fin à **11 h 30** au lieu de 12 h : si vous comptez venir en fin de matinée le jeudi, confirmez l’horaire par téléphone avant de partir.
+
+Pendant les petites vacances scolaires, l’accueil fonctionne **une semaine sur deux**, et des temps sont également prévus en juillet. Il faut donc vérifier les dates avant de venir.
+
+**Contacts : 06 78 00 36 38** (numéro direct du LAEP indiqué par la Caf) ou **05 55 38 92 13** (centre social municipal de La Bastide). L’accueil du LAEP se trouve rue Georges-Braque ; le secrétariat du centre social est installé à une autre adresse, au 34 rue Degas.
+
+## Maison de la Petite Enfance : plusieurs créneaux et un temps pour les bébés
+
+La **Maison de la Petite Enfance**, gérée par les **PEP 87-24**, est également un LAEP gratuit, anonyme et sans inscription. Elle accueille les futurs parents ainsi que les enfants **de la naissance à la fin de l’école maternelle**, toujours accompagnés d’un adulte référent.
+
+Son intérêt est la variété des horaires, y compris un temps spécialement réservé aux enfants qui ne marchent pas encore. D’après les [PEP 87-24](https://lespep87-24.fr/accompagnements/lespace-familles/), l’accueil principal, situé **11 rue des Filles-de-Notre-Dame**, fonctionne :
+
+- **Lundi et mercredi : 8 h 30 à 12 h.**
+- **Mardi : 14 h à 18 h.**
+- **Jeudi : 8 h 30 à 12 h, puis 15 h 30 à 18 h.**
+- **Jeudi de 14 h à 15 h 30 :** temps réservé aux enfants avant la marche.
+
+Une **antenne à l’Interval**, **1 bis rue du Maréchal-Juin**, propose un accueil le **mercredi de 14 h à 17 h 30**.
+
+**Contact : 05 55 87 89 29.**
+
+### Accueil libre ou atelier : ne pas confondre
+
+Les PEP gèrent aussi l’**Espace Ressource**, qui organise des ateliers parents-enfants et des cafés de parents. Ces activités sont **gratuites mais sur inscription**, contrairement à l’accueil spontané du LAEP. Les thèmes et les dates figurent dans le programme mensuel publié par l’association : il faut regarder le programme avant de choisir un atelier.
+
+## Espace PMI : rencontres jusqu’à 3 ans et ateliers d’éveil
+
+La **Protection maternelle et infantile (PMI)** ne se limite pas aux consultations de santé. À Limoges, son espace d’accueil de la **Résidence de la Manufacture Royale, 15 rue Encombe-Vineuse**, propose aussi aux futurs parents, aux parents et aux enfants jusqu’à **3 ans** des temps de jeux et d’échanges avec des éducatrices de jeunes enfants.
+
+Pour l’**accueil libre des 0-3 ans**, le [Département de la Haute-Vienne](https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants/lespace-pmi-a-limoges) indique :
+
+- **Du lundi au vendredi : 9 h à 11 h 30.**
+- **Lundi également : 14 h à 16 h 30.**
+
+Ce temps de rencontres est différent de l’**accompagnement parental individuel**, proposé **le mardi de 14 h à 16 h 30 sur rendez-vous**.
+
+L’espace propose par ailleurs des ateliers adaptés aux tout-petits : **éveil sensoriel par le toucher de 1 à 6 mois le jeudi après-midi**, et **éveil psychomoteur de 3 mois jusqu’à la marche le vendredi après-midi**. Les deux ateliers sont annoncés de 14 h à 16 h 30, sur inscription. Les horaires d’accueil libre diffèrent sur la [page générale du Département](https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants) : ceux indiqués ci-dessus sont ceux de la fiche dédiée et de [l’annuaire départemental](https://www.haute-vienne.fr/tous-les-annuaires/espace-pmi). Confirmez le créneau par téléphone avant de venir.
+
+**Contact : 05 55 79 72 34.**
+
+Les horaires peuvent changer pendant les vacances scolaires et les jours fériés : le LAEP rue de New-York ferme les petites vacances, Graine de Familles n’y fonctionne qu’une semaine sur deux. Si vous avez besoin d’un accès adapté ou souhaitez venir avec une poussette, renseignez-vous auprès du lieu choisi avant votre déplacement. Et si vous cherchez cette fois un accueil sans rester sur place, voyez [par où commencer pour trouver un mode de garde à Limoges](/articles/vie-pratique/trouver-un-mode-de-garde-a-limoges-par-ou-commencer/).
 
 ## Article source exact à préserver et améliorer
 
