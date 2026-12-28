@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -63,769 +62,247 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: Où rencontrer d’autres parents avec un tout-petit à Limoges ?
+subtitle: Trois lieux de rencontre où venir avec son enfant, sans chercher de mode de garde
+summary: À Limoges, deux lieux d’accueil enfants-parents et l’Espace PMI permettent de jouer et d’échanger. Adresses, âges, horaires et conditions pour choisir.
+slug: ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges
+status: published
+publishedAt: 2026-12-13T13:59:54+01:00
+updatedAt: null
+category: parentalite
+readingTime: 4
+location:
+  city: Limoges
+  department: Haute-Vienne
+  region: Nouvelle-Aquitaine
+topic:
+  key: parentalite|limoges|ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges|2026
+  keywords:
+    - lieu accueil enfants parents Limoges
+    - LAEP Limoges
+    - rencontrer autres parents Limoges
+    - Espace PMI Limoges
+image:
+  src: /images/articles/2026/12/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges.webp
+  alt: Vue générale de Limoges en 2006, avec la gare des Bénédictins et la cathédrale Saint-Étienne; illustration de la ville, non d'un lieu d'accueil parents-enfants.
+sources:
+  - title: Ville de Limoges - Graine de Familles et centre social de La Bastide
+    url: https://www.limoges.fr/citoyenne/centre-social-bastide-beaubreuil-et-animations-de-quartier
+  - title: PEP 87-24 - L’Espace Familles, Maison de la Petite Enfance et Espace Ressource
+    url: https://lespep87-24.fr/accompagnements/lespace-familles/
+  - title: Département de la Haute-Vienne - Annuaire Espace PMI
+    url: https://www.haute-vienne.fr/tous-les-annuaires/espace-pmi
+  - title: Département de la Haute-Vienne - Lieux d’accueil parents-enfants
+    url: https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants
+  - title: Département de la Haute-Vienne - L’Espace PMI à Limoges
+    url: https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants/lespace-pmi-a-limoges
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/parentalite/(2026)/(12)/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/index.md
+  targetSha: 2f0dbe94f3acfb7ca425fa27c482b3e4c27686f5
+  targetUrl: /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/
+  decision: Choisir à Limoges le lieu d'accueil enfants-parents adapté à l'âge de l'enfant, au jour disponible et au quartier, parmi les trois LAEP de la ville et l'Espace PMI
+  affiliationPotential: Absence d'affiliation naturelle pour ces accueils gratuits de parentalité; aucun hébergement ni billet partenaire
+  gsc:
+    retrievedAt: 2026-12-28T01:22:48.327Z
+    dataThrough: 2026-12-26
+    signal: needs_query_check
+    basis: "Visibilité récente : 20 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie."
+    peakStart: 2026-12-15
+    peakEnd: 2026-12-17
+    recentStart: 2026-12-24
+    recentEnd: 2026-12-26
+    peakImpressions: 20
+    recentImpressions: 3
+    commonQueries: null
+    positionDelta: null
+    impressionRatio: null
+    focusQueries:
+      - lieu accueil enfants parents Limoges
+      - LAEP Limoges
+      - rencontrer autres parents Limoges
+      - Espace PMI Limoges
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+Refresh de l'article sur les lieux où rencontrer d'autres parents avec un tout-petit à Limoges, publié le 13 décembre 2026. Ajouter le LAEP municipal de la Ville de Limoges, absent de l'article, et corriger le comptage des lieux, sans supprimer ce qui reste vrai sur Graine de Familles, la Maison de la Petite Enfance et l'Espace PMI.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+Le signal Search Console est une chute rapide de cause non établie, avec 20 impressions du 15 au 17 décembre puis 3 du 24 au 26 décembre; il ne justifie rien à lui seul. La lacune indépendante est vérifiée: l'article annonce « deux LAEP » et « trois lieux », alors que la carte des LAEP de la Caf de la Haute-Vienne (septembre 2026) recense trois LAEP à Limoges même, dont le LAEP Ville de Limoges, 11 rue de New-York, ouvert le lundi et le mercredi, que l'article ne mentionne pas. Une famille disponible le lundi après-midi ou le mercredi matin n'a donc pas l'adresse qui lui convient. Les candidats classés avant lui ont été écartés pour ce passage: Strasbourg déjà rafraîchi le 11 décembre, Guyane actualisé le 27 décembre, Mayotte le 28 décembre, Pass'Alsace le 26 décembre, Yonne et Landes déjà à jour sur janvier 2027, et Amiens publié le 20 décembre avec des horaires conformes à la page de l'Udaf 80 relue ce jour.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+Un parent de tout-petit à Limoges doit pouvoir choisir, selon l'âge de son enfant et le jour où il est libre, entre les trois LAEP de la ville et l'Espace PMI, savoir lequel est ouvert le lundi ou le mercredi, et ne pas se déplacer pendant une fermeture de petites vacances.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+- Ajouter le LAEP Ville de Limoges, 11 rue de New-York, 87100 Limoges, à la même adresse que le Relais Petite Enfance: accès libre, anonyme et gratuit, sans inscription, ouvert le lundi de 14 h à 17 h et le mercredi de 9 h à 12 h, fermé les petites vacances scolaires et ouvert en juillet, selon la page Petite enfance de la Ville relue le 28 décembre 2026. Contact: 05 55 10 30 80; le guide petite enfance de la Ville donne aussi laep@limoges.fr, à revérifier avant publication.
+- Âge d'accueil de ce LAEP: la page Petite enfance de la Ville parle d'un espace aménagé pour l'enfant de la naissance à 4 ans, tandis que la carte Caf présente les LAEP pour les enfants de 0 à 6 ans. Ne pas trancher sans source qui explique l'écart: attribuer chaque borne à sa source ou formuler prudemment, car un parent d'enfant de 5 ans ne doit pas se déplacer pour rien.
+- Corriger le comptage partout où il apparaît: le sous-titre annonce « trois lieux » et l'introduction « deux LAEP »; après ajout, ce sont trois LAEP plus l'Espace PMI, soit quatre lieux de rencontre, et le résumé doit rester cohérent avec ce total.
+- Graine de Familles, 5 rue Georges-Braque: la Ville, opérateur, confirme mardi 14 h à 17 h et jeudi 8 h 30 à 12 h, une semaine sur deux pendant les petites vacances et des temps en juillet, pour les enfants de la naissance à 6 ans. La carte Caf de septembre 2026 indique jeudi jusqu'à 11 h 30 et un numéro direct, 06 78 00 36 38, différent du 05 55 38 92 13 du centre social de La Bastide cité dans l'article. Signaler l'écart d'horaire du jeudi sans l'écraser, et distinguer les deux numéros si les deux sont gardés.
+- À préserver: la Maison de la Petite Enfance des PEP 87-24, 11 rue des Filles-de-Notre-Dame, ses créneaux du lundi au jeudi, le temps du jeudi de 14 h à 15 h 30 réservé aux enfants avant la marche, l'antenne de l'Interval le mercredi de 14 h à 17 h 30, et la distinction entre accueil libre du LAEP et ateliers de l'Espace Ressource sur inscription; l'Espace PMI, 15 rue Encombe-Vineuse, accueil libre des 0-3 ans du lundi au vendredi de 9 h à 11 h 30 et le lundi de 14 h à 16 h 30, accompagnement individuel le mardi sur rendez-vous, ateliers éveil sensoriel et psychomoteur sur inscription, avec l'écart d'horaires déjà signalé entre la page générale du Département et sa fiche dédiée.
+- Garder l'avertissement sur les vacances scolaires et jours fériés, en précisant désormais quel lieu ferme les petites vacances (LAEP Ville de Limoges) et lequel fonctionne une semaine sur deux (Graine de Familles), au lieu d'une phrase générale.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+- Ville de Limoges, Petite enfance, LAEP municipal rue de New-York, horaires, âge et fermeture des petites vacances: https://www.limoges.fr/pratique/petite-enfance
+- Caf de la Haute-Vienne, carte des LAEP de septembre 2026, trois LAEP à Limoges, horaires et numéros: https://caf.fr/sites/default/files/medias/871/Partenaires/LAP/Carte%20LAEP%2025-09-26.pdf
+- Ville de Limoges, centre social de La Bastide et Graine de Familles, horaires et âge: https://www.limoges.fr/citoyenne/centre-social-bastide-beaubreuil-et-animations-de-quartier
+- PEP 87-24, Espace Familles et Maison de la Petite Enfance, déjà citée dans l'article: https://lespep87-24.fr/accompagnements/lespace-familles/
+- Département de la Haute-Vienne, Espace PMI à Limoges et page générale des lieux d'accueil parents-enfants, déjà citées dans l'article, à rouvrir pour les horaires en vigueur.
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+Aucune affiliation naturelle: ce sont des accueils gratuits de parentalité, sans billet ni séjour à réserver. Ne pas ajouter d'hébergement.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+- Les autres articles LAEP du catalogue (Nantes, Grenoble, Rennes, Val-d'Oise) traitent d'autres villes: ne pas les redévelopper, un lien interne n'est utile que si le lecteur cherche un LAEP ailleurs qu'à Limoges.
+- La ludothèque municipale citée par la Ville, la Cité des jeux, 18 boulevard de la Cité, relève d'un autre sujet: ne l'ajouter que si un article Fam Space la couvre déjà, sans créer de nouvel article dans ce refresh.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+## Article source exact à préserver et améliorer
 
-## Catégories éditoriales autorisées
+Chemin: src/routes/articles/parentalite/(2026)/(12)/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/index.md
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+---
+title: Où rencontrer d’autres parents avec un tout-petit à Limoges ?
+subtitle: Trois lieux de rencontre où venir avec son enfant, sans chercher de mode de garde
+summary: À Limoges, deux lieux d’accueil enfants-parents et l’Espace PMI permettent de jouer et d’échanger. Adresses, âges, horaires et conditions pour choisir.
+slug: ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges
+status: published
+publishedAt: 2026-12-13T13:59:54+01:00
+updatedAt: null
+category: parentalite
+readingTime: 4
+location:
+  city: Limoges
+  department: Haute-Vienne
+  region: Nouvelle-Aquitaine
+topic:
+  key: parentalite|limoges|ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges|2026
+  keywords:
+    - lieu accueil enfants parents Limoges
+    - LAEP Limoges
+    - rencontrer autres parents Limoges
+    - Espace PMI Limoges
+image:
+  src: "/images/articles/2026/12/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges.webp"
+  alt: "Vue générale de Limoges en 2006, avec la gare des Bénédictins et la cathédrale Saint-Étienne; illustration de la ville, non d'un lieu d'accueil parents-enfants."
+sources:
+  - title: Ville de Limoges - Graine de Familles et centre social de La Bastide
+    url: https://www.limoges.fr/citoyenne/centre-social-bastide-beaubreuil-et-animations-de-quartier
+  - title: PEP 87-24 - L’Espace Familles, Maison de la Petite Enfance et Espace Ressource
+    url: https://lespep87-24.fr/accompagnements/lespace-familles/
+  - title: Département de la Haute-Vienne - Annuaire Espace PMI
+    url: https://www.haute-vienne.fr/tous-les-annuaires/espace-pmi
+  - title: Département de la Haute-Vienne - Lieux d’accueil parents-enfants
+    url: https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants
+  - title: Département de la Haute-Vienne - L’Espace PMI à Limoges
+    url: https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants/lespace-pmi-a-limoges
+---
 
-## Snapshot GSC préparé
+À Limoges, plusieurs lieux accueillent les parents avec leur bébé ou leur jeune enfant pour jouer, rencontrer d’autres familles et parler du quotidien. Il n’est pas nécessaire d’avoir une difficulté particulière à résoudre pour pousser la porte.
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-28T01:22:48.327Z",
-  "dataThrough": "2026-12-26",
-  "from": "2026-11-29",
-  "refresh": [
-    {
-      "url": "/articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/",
-      "title": "Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille",
-      "category": "bons-plans",
-      "publishedAt": "2026-11-28T15:00:26+01:00",
-      "location": {
-        "city": "",
-        "department": "Bas-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-12-01",
-      "peakEnd": "2026-12-03",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 51,
-      "recentImpressions": 14,
-      "score": 111,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 51 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.2,
-      "focusQueries": [
-        "abonnement médiathèque strasbourg",
-        "carte médiathèque strasbourg",
-        "carte passerelle strasbourg",
-        "mediatheque lingolsheim ouverture",
-        "mediatheque strasbourg"
-      ]
-    },
-    {
-      "url": "/articles/sorties/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/",
-      "title": "Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores",
-      "category": "sorties",
-      "publishedAt": "2026-12-16T23:55:01+01:00",
-      "location": {
-        "city": "Macouria",
-        "department": "Guyane",
-        "region": "Guyane"
-      },
-      "ageDays": 12,
-      "rapidDrop": true,
-      "peakStart": "2026-12-19",
-      "peakEnd": "2026-12-21",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 49,
-      "recentImpressions": 17,
-      "score": 96,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 49 impressions sur trois jours, puis 17 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.059,
-      "focusQueries": [
-        "vanille guyane",
-        "maison de la vanille guyane",
-        "maison de la vanille macouria",
-        "jardin botanique macouria",
-        "orquidee"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
-      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
-      "category": "vie-pratique",
-      "publishedAt": "2026-12-14T12:03:27+01:00",
-      "location": {
-        "city": "",
-        "department": "Yonne",
-        "region": "Bourgogne-Franche-Comté"
-      },
-      "ageDays": 14,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 23,
-      "recentImpressions": 1,
-      "score": 66,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "LAEP Yonne",
-        "lieu accueil enfants parents Yonne",
-        "LAEP Auxerre",
-        "Espaces Parenthèses Yonne Nord"
-      ]
-    },
-    {
-      "url": "/articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/",
-      "title": "Le lagon de Mayotte en famille: choisir sa journée en bateau",
-      "category": "activites",
-      "publishedAt": "2026-12-13T08:11:24+01:00",
-      "location": {
-        "city": "",
-        "department": "",
-        "region": "Mayotte"
-      },
-      "ageDays": 15,
-      "rapidDrop": true,
-      "peakStart": "2026-12-18",
-      "peakEnd": "2026-12-20",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 30,
-      "recentImpressions": 10,
-      "score": 60,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 30 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "lagon de Mayotte en famille",
-        "sortie bateau Mayotte",
-        "excursion avec enfants"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/",
-      "title": "Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ?",
-      "category": "bons-plans",
-      "publishedAt": "2026-12-11T08:04:06+01:00",
-      "location": {
-        "city": "",
-        "department": "Haut-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 17,
-      "rapidDrop": true,
-      "peakStart": "2026-12-13",
-      "peakEnd": "2026-12-15",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 28,
-      "recentImpressions": 9,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 28 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Pass Alsace Hiver",
-        "sorties famille Haut-Rhin",
-        "musées Colmar",
-        "zoo Mulhouse"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/",
-      "title": "Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-09T15:57:41+01:00",
-      "location": {
-        "city": "",
-        "department": "Landes",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 19,
-      "rapidDrop": true,
-      "peakStart": "2026-12-14",
-      "peakEnd": "2026-12-16",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 23,
-      "recentImpressions": 4,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "LAEP Landes",
-        "ludothèque Dax",
-        "activités parents enfants Landes",
-        "petite enfance Mont-de-Marsan"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/",
-      "title": "Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents",
-      "category": "parentalite",
-      "publishedAt": "2026-12-20T21:14:44+01:00",
-      "location": {
-        "city": "Amiens",
-        "department": "Somme",
-        "region": "Hauts-de-France"
-      },
-      "ageDays": 8,
-      "rapidDrop": true,
-      "peakStart": "2026-12-21",
-      "peakEnd": "2026-12-23",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 24,
-      "recentImpressions": 7,
-      "score": 51,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 24 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Maison des premiers liens Amiens",
-        "jeunes parents Somme",
-        "1000 premiers jours"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/",
-      "title": "Où rencontrer d’autres parents avec un tout-petit à Limoges ?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-13T13:59:54+01:00",
-      "location": {
-        "city": "Limoges",
-        "department": "Haute-Vienne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 15,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 20,
-      "recentImpressions": 3,
-      "score": 51,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "lieu accueil enfants parents Limoges",
-        "LAEP Limoges",
-        "rencontrer autres parents Limoges",
-        "Espace PMI Limoges"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 358,
-      "recentClicks": 24,
-      "recentPosition": 2.637,
-      "retention": 0.962
-    },
-    {
-      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
-      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
-      "category": "evenements",
-      "recentImpressions": 151,
-      "recentClicks": 12,
-      "recentPosition": 5.927,
-      "retention": 1.086
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "recentImpressions": 874,
-      "recentClicks": 11,
-      "recentPosition": 8.466,
-      "retention": 0.92
-    },
-    {
-      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
-      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
-      "category": "vie-pratique",
-      "recentImpressions": 436,
-      "recentClicks": 8,
-      "recentPosition": 5.782,
-      "retention": 11.179
-    },
-    {
-      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
-      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
-      "category": "evenements",
-      "recentImpressions": 1129,
-      "recentClicks": 7,
-      "recentPosition": 7.198,
-      "retention": 4.462
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 580,
-      "recentClicks": 6,
-      "recentPosition": 7.653,
-      "retention": 1.176
-    },
-    {
-      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
-      "title": "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier",
-      "category": "evenements",
-      "recentImpressions": 354,
-      "recentClicks": 6,
-      "recentPosition": 6.811,
-      "retention": 1.978
-    },
-    {
-      "url": "/articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/",
-      "title": "Luminéales du Thabor 2026 à Rennes: tarifs, horaires et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 257,
-      "recentClicks": 6,
-      "recentPosition": 7.21,
-      "retention": 1.195
-    },
-    {
-      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
-      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
-      "category": "voyages",
-      "recentImpressions": 4364,
-      "recentClicks": 5,
-      "recentPosition": 8.096,
-      "retention": 1.693
-    },
-    {
-      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
-      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
-      "category": "evenements",
-      "recentImpressions": 747,
-      "recentClicks": 5,
-      "recentPosition": 8.905,
-      "retention": 1.361
-    }
-  ],
-  "excluded": {
-    "expired": 257,
-    "cooling": 89
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+Un **lieu d’accueil enfants-parents (LAEP)** n’est ni une crèche ni une garderie: l’enfant y vient avec un parent ou un adulte référent, qui reste sur place. Deux LAEP et un espace de rencontres animé par des professionnelles de la petite enfance permettent de choisir selon son quartier, l’âge de son enfant et ses disponibilités.
 
-## Catalogue ciblé (doublons et publications récentes)
+## Graine de Familles: un accueil de quartier à La Bastide
 
-### Articles comparables et publications récentes
+Au **5 rue Georges-Braque**, dans le quartier de La Bastide, le LAEP municipal **Graine de Familles** reçoit les enfants de la naissance à **6 ans** avec leur parent ou un adulte référent.
 
-- /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille | bons-plans | Bas-Rhin, Grand Est
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-bas-rhin-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Bas-Rhin: où aller avec un tout-petit? | parentalite | Bas-Rhin, Grand Est
-- /articles/activites/arachnima-strasbourg-famille-2026/ | Arachnima 2026 à Strasbourg: dernier week-end gratuit au square Hasek | activites | Strasbourg, Bas-Rhin, Grand Est
-- /articles/cuisine/ateliers-de-cuisine-parent-enfant-pres-de-strasbourg-ou-s-inscrire-selon-l-age/ | Ateliers de cuisine parent-enfant près de Strasbourg: où s'inscrire selon l'âge ? | cuisine | Bas-Rhin, Grand Est
-- /articles/sorties/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/ | Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores | sorties | Macouria, Guyane, Guyane
-- /articles/parentalite/zoo-refuge-de-guyane-a-macouria-preparer-une-visite-en-famille/ | Zoo-refuge de Guyane à Macouria: préparer une visite en famille | parentalite | Macouria, Guyane, Guyane
-- /articles/bons-plans/reserve-tresor-a-roura-decouvrir-la-foret-en-famille-en-acces-libre/ | Réserve Trésor à Roura: découvrir la forêt en famille en accès libre | bons-plans | Roura, Guyane, Guyane
-- /articles/voyages/jardin-botanique-de-deshaies-trois-decouvertes-a-faire-en-famille/ | Jardin botanique de Deshaies: trois découvertes à faire en famille | voyages | Deshaies, Guadeloupe, Guadeloupe
-- /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
-- /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Nantes: où aller avec un enfant de moins de 6 ans ? | parentalite | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/parentalite/laep-a-grenoble-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Grenoble: où aller avec un enfant de moins de 6 ans? | parentalite | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/parentalite/laep-en-indre-et-loire-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP en Indre-et-Loire: où aller avec un enfant de moins de 6 ans | parentalite | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/ | Le lagon de Mayotte en famille: choisir sa journée en bateau | activites | Mayotte
-- /articles/sorties/safari-de-peaugres-avec-enfants-quel-billet-choisir-et-comment-organiser-la-journee/ | Safari de Peaugres avec enfants: quel billet choisir et comment organiser la journée | sorties | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/voyages/iles-de-lerins-en-famille-quelle-ile-choisir-et-comment-organiser-la-traversee/ | Îles de Lérins en famille: quelle île choisir et comment organiser la traversée ? | voyages | Cannes, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/sorties/petite-terre-en-famille-iguanes-balade-et-lagon/ | Petite-Terre en famille: iguanes, balade et lagon | sorties | La Désirade, Guadeloupe, Guadeloupe
-- /articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/ | Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ? | bons-plans | Haut-Rhin, Grand Est
-- /articles/bons-plans/mulhouse-trois-musees-gratuits-pour-une-journee-culturelle-avec-des-enfants/ | Mulhouse: trois musées gratuits pour une journée culturelle avec des enfants | bons-plans | Mulhouse, Haut-Rhin, Grand Est
-- /articles/bons-plans/pass-strasbourg-et-nord-alsace-en-famille-quand-est-il-vraiment-rentable/ | Pass Strasbourg et Nord Alsace en famille: quand est-il vraiment rentable? | bons-plans | Strasbourg, Bas-Rhin, Grand Est
-- /articles/cuisine/atelier-chocolat-a-colmar-avec-des-enfants-fabriquer-sa-tablette-chez-choco-story/ | Atelier chocolat à Colmar avec des enfants: fabriquer sa tablette chez Choco-Story | cuisine | Colmar, Haut-Rhin, Grand Est
-- /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/ | Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles? | parentalite | Landes, Nouvelle-Aquitaine
-- /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | LAEP dans le Val-d'Oise: où jouer avec son enfant et rencontrer d'autres parents gratuitement | parentalite | Val-d'Oise, Île-de-France
+L’entrée est **libre, anonyme, gratuite et sans inscription**. Les créneaux annoncés par la [Ville de Limoges](https://www.limoges.fr/citoyenne/centre-social-bastide-beaubreuil-et-animations-de-quartier) sont:
+
+- **Mardi: 14 h à 17 h.**
+- **Jeudi: 8 h 30 à 12 h.**
+
+Attention aux vacances: pendant les petites vacances scolaires, l’accueil fonctionne une semaine sur deux, et des temps sont également prévus en juillet. Il faut donc vérifier les dates avant de venir.
+
+**Contact: 05 55 38 92 13** (centre social municipal de La Bastide). L’accueil du LAEP se trouve rue Georges-Braque; le secrétariat du centre social est installé à une autre adresse, au 34 rue Degas.
+
+## Maison de la Petite Enfance: plusieurs créneaux et un temps pour les bébés
+
+La **Maison de la Petite Enfance**, gérée par les **PEP 87-24**, est également un LAEP gratuit, anonyme et sans inscription. Elle accueille les futurs parents ainsi que les enfants **de la naissance à la fin de l’école maternelle**, toujours accompagnés d’un adulte référent.
+
+Son intérêt est la variété des horaires, y compris un temps spécialement réservé aux enfants qui ne marchent pas encore. D’après les [PEP 87-24](https://lespep87-24.fr/accompagnements/lespace-familles/), l’accueil principal, situé **11 rue des Filles-de-Notre-Dame**, fonctionne:
+
+- **Lundi et mercredi: 8 h 30 à 12 h.**
+- **Mardi: 14 h à 18 h.**
+- **Jeudi: 8 h 30 à 12 h, puis 15 h 30 à 18 h.**
+- **Jeudi de 14 h à 15 h 30:** temps réservé aux enfants avant la marche.
+
+Une **antenne à l’Interval**, **1 bis rue du Maréchal-Juin**, propose un accueil le **mercredi de 14 h à 17 h 30**.
+
+**Contact: 05 55 87 89 29.**
+
+### Accueil libre ou atelier: ne pas confondre
+
+Les PEP gèrent aussi l’**Espace Ressource**, qui organise des ateliers parents-enfants et des cafés de parents. Ces activités sont **gratuites mais sur inscription**, contrairement à l’accueil spontané du LAEP. Les thèmes et les dates figurent dans le programme mensuel publié par l’association: il faut regarder le programme avant de choisir un atelier.
+
+## Espace PMI: rencontres jusqu’à 3 ans et ateliers d’éveil
+
+La **Protection maternelle et infantile (PMI)** ne se limite pas aux consultations de santé. À Limoges, son espace d’accueil de la **Résidence de la Manufacture Royale, 15 rue Encombe-Vineuse**, propose aussi aux futurs parents, aux parents et aux enfants jusqu’à **3 ans** des temps de jeux et d’échanges avec des éducatrices de jeunes enfants.
+
+Pour l’**accueil libre des 0-3 ans**, le [Département de la Haute-Vienne](https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants/lespace-pmi-a-limoges) indique:
+
+- **Du lundi au vendredi: 9 h à 11 h 30.**
+- **Lundi également: 14 h à 16 h 30.**
+
+Ce temps de rencontres est différent de l’**accompagnement parental individuel**, proposé **le mardi de 14 h à 16 h 30 sur rendez-vous**.
+
+L’espace propose par ailleurs des ateliers adaptés aux tout-petits: **éveil sensoriel par le toucher de 1 à 6 mois le jeudi après-midi**, et **éveil psychomoteur de 3 mois jusqu’à la marche le vendredi après-midi**. Les deux ateliers sont annoncés de 14 h à 16 h 30, sur inscription. Les horaires d’accueil libre diffèrent sur la [page générale du Département](https://www.haute-vienne.fr/nos-actions/enfance-et-famille/vous-etes-parents/dun-enfant-de-0-a-6-ans/lieux-daccueil-parents-enfants): ceux indiqués ci-dessus sont ceux de la fiche dédiée et de [l’annuaire départemental](https://www.haute-vienne.fr/tous-les-annuaires/espace-pmi). Confirmez le créneau par téléphone avant de venir.
+
+**Contact: 05 55 79 72 34.**
+
+Les horaires peuvent changer pendant les vacances scolaires et les jours fériés. Si vous avez besoin d’un accès adapté ou souhaitez venir avec une poussette, renseignez-vous auprès du lieu choisi avant votre déplacement.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents | parentalite | Martinique
-- /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | LAEP à Rennes: où jouer gratuitement avec son enfant? | parentalite | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/ | Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents | parentalite | Amiens, Somme, Hauts-de-France
-- /articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/ | Ficelle picarde: la recette familiale des crêpes gratinées d'Amiens | cuisine | Amiens, Somme, Hauts-de-France
-- /articles/parentalite/maisons-des-1000-jours-dans-l-herault-ou-trouver-un-accompagnement-gratuit/ | Maisons des 1000 jours dans l'Hérault: où trouver un accompagnement gratuit | parentalite | Montpellier, Hérault, Occitanie
-- /articles/parentalite/kaz-1000-jours-au-port-ateliers-gratuits-pour-les-futurs-et-jeunes-parents/ | Kaz’1000 jours au Port: ateliers gratuits pour les futurs et jeunes parents | parentalite | Le Port, La Réunion, La Réunion
-- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
 - /articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/ | LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ? | parentalite | Loir-et-Cher, Centre-Val de Loire
 - /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | Lieux d'accueil enfants-parents en Essonne: où rencontrer d'autres familles? | parentalite | Essonne, Île-de-France
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
-- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
-- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
-- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
-- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
-- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
-- /articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/ | Quel ticket Twisto choisir à Caen avec des enfants? | vie-pratique | Caen, Calvados, Normandie
-- /articles/cuisine/ateliers-cuisine-a-caen-avec-des-enfants-quelle-formule-choisir/ | Bien Dans Son Assiette à Caen: quel atelier cuisine choisir avec un enfant ? | cuisine | Caen, Calvados, Normandie
-- /articles/cuisine/anchois-de-collioure-quelle-visite-choisir-avec-des-enfants/ | Anchois de Collioure: quelle visite choisir avec des enfants? | cuisine | Collioure, Pyrénées-Orientales, Occitanie
-- /articles/vie-pratique/bus-a-annecy-avec-des-enfants-quel-ticket-choisir-et-comment-eviter-les-galeres/ | Bus à Annecy avec des enfants: quel ticket choisir et comment éviter les galères | vie-pratique | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
-- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier | evenements | Laval, Mayenne, Pays de la Loire
-- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
-- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/marche-de-noel-de-lille-2026-en-famille-village-grande-roue-et-infos-pratiques/ | Marché de Noël de Lille 2026 en famille: village, Grande Roue et infos pratiques | evenements | Lille, Nord, Hauts-de-France
-- /articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/ | Luminéales du Thabor 2026 à Rennes: tarifs, horaires et visite en famille | evenements | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/activites/balade-a-velo-autour-de-rennes-quel-parcours-choisir-avec-des-enfants/ | Balade à vélo autour de Rennes: quel parcours choisir avec des enfants? | activites | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/vie-pratique/rennes-avec-des-enfants-les-transports-sont-gratuits-avant-12-ans-mais-pas-sans-carte/ | Rennes avec des enfants: transports gratuits avant 12 ans, comment ça marche? | vie-pratique | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/sorties/espace-des-sciences-a-rennes-avec-des-enfants-expositions-experiences-et-planetarium/ | Espace des sciences à Rennes avec des enfants: expositions, expériences et planétarium | sorties | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
-- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
-- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
-- /articles/sorties/historial-jeanne-d-arc-a-rouen-en-famille-parcours-age-des-enfants-et-billet-ou-rouen-pass/ | Historial Jeanne d'Arc à Rouen en famille: parcours, âge des enfants et billet ou Rouen Pass | sorties | Rouen, Seine-Maritime, Normandie
-- /articles/vie-pratique/cars-nomad-dans-le-calvados-en-famille-lignes-utiles-billets-et-limites-a-connaitre/ | Cars Nomad dans le Calvados en famille: lignes utiles, billets et limites à connaître | vie-pratique | Calvados, Normandie
-- /articles/activites/saziley-en-famille-marcher-jusqu-aux-plages-ou-pondent-les-tortues-de-mayotte/ | Saziley en famille: marcher jusqu'aux plages où pondent les tortues de Mayotte | activites | Bandrélé, Mayotte, Mayotte
-- /articles/cuisine/marche-de-saint-girons-le-samedi-en-famille-quoi-gouter-quoi-rapporter/ | Marché de Saint-Girons le samedi en famille: quoi goûter, quoi rapporter | cuisine | Saint-Girons, Ariège, Occitanie
-- /articles/activites/baignoire-de-josephine-en-famille-se-baigner-sur-les-fonds-blancs-du-francois/ | Baignoire de Joséphine en famille: se baigner sur les fonds blancs du François | activites | Le François, Martinique, Martinique
-- /articles/sorties/sentier-des-ocres-de-roussillon-en-famille-court-ou-long-que-choisir-avec-les-enfants/ | Sentier des Ocres de Roussillon en famille: court ou long, que choisir avec les enfants ? | sorties | Roussillon, Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/evenements/bapteme-de-parapente-a-saint-leu-en-famille-age-formules-et-atterrissage-sur-la-plage/ | Baptême de parapente à Saint-Leu en famille: âge, formules et atterrissage sur la plage | evenements | Saint-Leu, La Réunion, La Réunion
-- /articles/maison/logement-froid-ou-factures-d-energie-trop-lourdes-dans-les-yvelines-qui-appeler-selon-votre-situation/ | Logement froid ou factures d'énergie trop lourdes dans les Yvelines: qui appeler selon votre situation ? | maison | Yvelines, Île-de-France
-- /articles/voyages/croisiere-sur-la-seine-a-paris-en-famille-quelle-compagnie-choisir-selon-l-age-des-enfants/ | Croisière sur la Seine à Paris en famille: quelle compagnie choisir selon l'âge des enfants ? | voyages | Paris, Paris, Île-de-France
-- /articles/sorties/zoo-de-mulhouse-en-famille-organiser-la-visite-selon-l-age-et-la-saison/ | Zoo de Mulhouse en famille: organiser la visite selon l'âge et la saison | sorties | Mulhouse, Haut-Rhin, Grand Est
-- /articles/sorties/palais-des-beaux-arts-de-lille-en-famille-le-musee-des-enfants-gratuit-puis-les-collections-pendant-les-travaux/ | Palais des Beaux-Arts de Lille en famille: le Musée des enfants gratuit, puis les collections pendant les travaux | sorties | Lille, Nord, Hauts-de-France
-- /articles/evenements/la-familia-dans-le-loir-et-cher-quels-spectacles-voir-en-famille-de-fevrier-a-mai-2027/ | La Familia dans le Loir-et-Cher: quels spectacles voir en famille de février à mai 2027 ? | evenements | Loir-et-Cher, Centre-Val de Loire
-- /articles/activites/marais-de-kaw-en-famille-sortie-de-jour-ou-nuit-des-caimans/ | Marais de Kaw en famille: sortie de jour ou nuit des caïmans ? | activites | Guyane, Guyane
-- /articles/voyages/saint-gilles-croix-de-vie-en-famille-meme-hors-saison/ | Saint-Gilles-Croix-de-Vie en famille, même hors saison | voyages | Saint-Gilles-Croix-de-Vie, Vendée, Pays de la Loire
-- /articles/evenements/a-saint-francois-decouvrir-la-pointe-des-chateaux-en-famille-de-la-grande-croix-aux-salines/ | À Saint-François, découvrir la Pointe des Châteaux en famille, de la grande croix aux salines | evenements | Saint-François, Guadeloupe, Guadeloupe
-- /articles/maison/poele-a-granules-ou-chaudiere-bois-dans-l-allier-les-aides-a-verifier-en-2027-avant-de-signer-un-devis/ | Poêle à granulés ou chaudière bois dans l'Allier: les aides à vérifier en 2027 avant de signer un devis | maison | Allier, Auvergne-Rhône-Alpes
-- /articles/voyages/biscuiterie-fossier-a-reims-en-famille-la-visite-du-biscuit-rose-en-semaine-seulement/ | Biscuiterie Fossier à Reims en famille: la visite du biscuit rose, en semaine seulement | voyages | Reims, Marne, Grand Est
-- /articles/cuisine/huitres-du-morbihan-en-famille-ostreapolis-degustation-et-version-gratinee/ | Huîtres du Morbihan en famille: Ostréapolis, dégustation et version gratinée | cuisine | Le Tour-du-Parc, Morbihan, Bretagne
-- /articles/sorties/bastia-en-famille-a-pied-du-vieux-port-a-la-citadelle-avec-ou-sans-guide/ | Bastia en famille à pied: du Vieux-Port à la citadelle, avec ou sans guide | sorties | Bastia, Haute-Corse, Corse
-- /articles/cuisine/confiserie-du-tech-a-cabestany-en-famille-voir-naitre-rousquilles-tourons-et-chocolats/ | Confiserie du Tech à Cabestany en famille: voir naître rousquilles, tourons et chocolats | cuisine | Cabestany, Pyrénées-Orientales, Occitanie
-- /articles/activites/chateau-de-langeais-en-famille-pont-levis-mariage-royal-et-parc-au-bord-de-la-loire/ | Château de Langeais en famille: pont-levis, mariage royal et parc au bord de la Loire | activites | Langeais, Indre-et-Loire, Centre-Val de Loire
-- /articles/cuisine/atelier-chocolat-a-arras-en-famille-deguster-ou-fabriquer-sa-tablette-aux-douceurs-de-louis/ | Atelier chocolat à Arras en famille: déguster ou fabriquer sa tablette aux Douceurs de Louis ? | cuisine | Arras, Pas-de-Calais, Hauts-de-France
-- /articles/evenements/longueur-d-ondes-2027-a-brest-en-famille-atelier-micro-des-5-ans-ecoutes-3-6-ans-et-mineurs-gratuits/ | Longueur d'ondes 2027 à Brest en famille: atelier micro dès 5 ans, écoutes 3-6 ans et mineurs gratuits | evenements | Brest, Finistère, Bretagne
-- /articles/activites/terre-de-dragons-a-civaux-en-famille-crocodiles-sous-dome-tropical-duree-et-budget/ | Terre de Dragons à Civaux en famille: crocodiles sous dôme tropical, durée et budget | activites | Civaux, Vienne, Nouvelle-Aquitaine
-- /articles/evenements/festival-victor-hugo-2027-a-besancon-quels-rendez-vous-choisir-en-famille/ | Festival Victor Hugo 2027 à Besançon: quels rendez-vous choisir en famille ? | evenements | Besançon, Doubs, Bourgogne-Franche-Comté
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-cher-ou-aller-avec-son-tout-petit/ | Lieux d’accueil enfants-parents dans le Cher: où aller avec son tout-petit ? | parentalite | Cher, Centre-Val de Loire
+- /articles/parentalite/laep-dans-l-herault-jouer-avec-son-enfant-et-rencontrer-d-autres-parents/ | LAEP dans l'Hérault: jouer avec son enfant et rencontrer d'autres parents | parentalite | Hérault, Occitanie
+- /articles/parentalite/laep-dans-la-manche-ou-aller-avec-son-enfant-de-moins-de-6-ans/ | LAEP dans la Manche: où aller avec son enfant de moins de 6 ans ? | parentalite | Manche, Normandie
+- /articles/parentalite/laep-dans-l-orne-ou-jouer-gratuitement-avec-son-tout-petit/ | LAEP dans l'Orne: où jouer gratuitement avec son tout-petit ? | parentalite | Orne, Normandie
+- /articles/parentalite/laep-dans-la-drome-ou-aller-avec-son-tout-petit-et-quand/ | LAEP dans la Drôme: où aller avec son tout-petit et quand ? | parentalite | Drôme, Auvergne-Rhône-Alpes
+- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/maison/encombrants-a-limoges-donner-faire-enlever-ou-deposer-ses-meubles/ | Encombrants à Limoges: donner, faire enlever ou déposer ses meubles | maison | Limoges, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/vie-pratique/trouver-un-mode-de-garde-a-limoges-par-ou-commencer/ | Trouver un mode de garde à Limoges: par où commencer | vie-pratique | Limoges, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/evenements/noel-a-limoges-2026-en-famille-marche-animations-et-idees-pour-un-week-end/ | Noël à Limoges 2026 en famille: marché, animations et idées pour un week-end | evenements | Limoges, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/sorties/safari-ville-limoges-enfants-2026/ | Safari en ville à Limoges: l'édition 2026 pour les 4 à 6 ans est terminée | sorties | Limoges, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/cuisine/madeleines-de-saint-yrieix-une-recette-a-faire-avec-les-enfants/ | Madeleines de Saint-Yrieix: une recette à faire avec les enfants | cuisine | Saint-Yrieix-la-Perche, Haute-Vienne, Nouvelle-Aquitaine
+- /articles/activites/parc-zoo-du-reynou-avec-des-enfants-billet-date-poussette-ou-journee-complete/ | Parc Zoo du Reynou avec des enfants: billet daté, poussette ou journée complète? | activites | Le Vigen, Haute-Vienne, Nouvelle-Aquitaine
 - /articles/parentalite/relais-petite-enfance-en-indre-et-loire-a-quoi-il-sert-quand-on-cherche-un-mode-d-accueil/ | Relais petite enfance en Indre-et-Loire: à quoi il sert quand on cherche un mode d'accueil | parentalite | Indre-et-Loire, Centre-Val de Loire
-- /articles/voyages/week-end-a-lyon-en-famille-avec-la-lyon-city-card-le-programme-de-48-heures-et-le-vrai-budget/ | Week-end à Lyon en famille avec la Lyon City Card: le programme de 48 heures et le vrai budget | voyages | Lyon, Rhône, Auvergne-Rhône-Alpes
 - /articles/parentalite/creche-ou-assistante-maternelle-en-seine-maritime-par-ou-commencer-pour-trouver-une-place/ | Crèche ou assistante maternelle en Seine-Maritime: par où commencer pour trouver une place ? | parentalite | Seine-Maritime, Normandie
-- /articles/activites/visite-du-velodrome-en-famille-quelle-formule-choisir-avec-des-enfants/ | Visite du Vélodrome en famille: quelle formule choisir avec des enfants ? | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/vie-pratique/carte-avantages-jeunes-a-dijon-10-pour-des-reductions-culture-sport-et-vie-pratique-jusqu-en-aout-2027/ | Carte Avantages Jeunes à Dijon: 10 € pour des réductions culture, sport et vie pratique jusqu'en août 2027 | vie-pratique | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/parentalite/relais-petite-enfance-dans-les-pyrenees-atlantiques-le-service-gratuit-a-contacter-avant-de-choisir-un-mode-d-accueil/ | Relais Petite Enfance dans les Pyrénées-Atlantiques: le service gratuit à contacter avant de choisir un mode d'accueil | parentalite | Pyrénées-Atlantiques, Nouvelle-Aquitaine
+- /articles/parentalite/pmi-dans-le-nord-consultations-gratuites-ateliers-et-visites-a-domicile/ | PMI dans le Nord: consultations gratuites, ateliers et visites à domicile | parentalite | Nord, Hauts-de-France
+- /articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/ | Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents | parentalite | Amiens, Somme, Hauts-de-France
+- /articles/parentalite/maison-des-adolescents-en-meurthe-et-moselle-un-lieu-gratuit-ou-parents-et-jeunes-de-11-a-25-ans-peuvent-etre-ecoutes/ | Maison des Adolescents en Meurthe-et-Moselle: un lieu gratuit où parents et jeunes de 11 à 25 ans peuvent être écoutés | parentalite | Meurthe-et-Moselle, Grand Est
+- /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | LAEP dans le Val-d'Oise: où jouer avec son enfant et rencontrer d'autres parents gratuitement | parentalite | Val-d'Oise, Île-de-France
 
 ### Historique Radar lié
 
-- refresh | /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | 2026-12-27T18:22:01.199Z
+- refresh | /articles/parentalite/laep-dans-la-drome-ou-aller-avec-son-tout-petit-et-quand/ | 2026-12-27T06:22:51.721Z
 - refresh | /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | 2026-12-27T03:22:12.862Z
-- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-12-24T05:26:27.791Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-12-23T04:22:31.360Z
 - refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | 2026-12-21T17:24:32.028Z
 - refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | 2026-12-21T14:23:18.771Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-12-17T19:54:31.454Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-12-16T13:46:25.456Z
-- refresh | /articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/ | 2026-12-12T14:33:58.421Z
-- refresh | /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | 2026-12-11T14:06:49.468Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
 - refresh | /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | 2026-12-01T12:33:11.563Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
-- refresh | /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | 2026-11-29T17:03:40.115Z
-- refresh | /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | 2026-11-28T20:12:14.746Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
-- refresh | /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | 2026-11-27T12:46:19.830Z
-- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-27T11:45:03.664Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
-- refresh | /articles/vie-pratique/rennes-avec-des-enfants-les-transports-sont-gratuits-avant-12-ans-mais-pas-sans-carte/ | 2026-11-19T15:28:48.214Z
-- refresh | /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | 2026-11-16T22:34:32.585Z
-- refresh | /articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/ | 2026-11-16T15:57:24.274Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
-- refresh | /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | 2026-11-16T00:35:10.814Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-11-14T01:32:47.055Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
-- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-13T07:36:29.975Z
+- refresh | /articles/maison/encombrants-a-limoges-donner-faire-enlever-ou-deposer-ses-meubles/ | 2026-11-13T01:33:28.483Z
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-region-20261228-1454-chateau-d-angers-en-famille-maine-et-loire-pays-de-la-loire-categorie-
-- HEAD: publication: phase 3 region-20261228-1454-chateau-d-angers-en-famille-maine-et-loire-pays-de-la-loire-categorie-
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
----
-category: "activites"
-title: "Château d'Angers en famille: remparts, jardins et tapisserie de l'Apocalypse"
-subtitle: "Entrée gratuite pour les moins de 18 ans et livret-jeu dès 6 ans"
-summary: "Remparts, jardins et tapisserie de l'Apocalypse: le château d'Angers est gratuit pour les moins de 18 ans, avec un livret-jeu dès 6 ans."
-keywords:
-  - "château d'Angers en famille"
-  - "visiter le château d'Angers avec des enfants"
-  - "tapisserie de l'Apocalypse Angers"
-location:
-  city: "Angers"
-  department: "Maine-et-Loire"
-  region: "Pays de la Loire"
-reviewAt: "2027-01-15"
-sources:
-  - title: "Domaine national du château d'Angers, en famille"
-    url: "https://www.chateau-angers.fr/visiter/en-famille"
-  - title: "Domaine national du château d'Angers, visites et activités"
-    url: "https://www.chateau-angers.fr/visiter/visites-et-activites"
-  - title: "Domaine national du château d'Angers, informations pratiques"
-    url: "https://www.chateau-angers.fr/en/visit/practical-information"
-  - title: "Destination Angers, Angers City Pass"
-    url: "https://www.destination-angers.com/r/leaflet/visitez-les-sites-incontournables-avec-angers-city-pass/"
----
-
-Le château d'Angers, grande forteresse aux 17 tours en plein centre-ville, au-dessus de la Maine, est l'une des sorties famille les plus simples à organiser en Pays de la Loire: un seul billet donne accès aux remparts, aux jardins, au logis royal, à la chapelle, aux expositions temporaires et à la galerie de l'Apocalypse, et les moins de 18 ans entrent gratuitement. Prévoyez environ 1 h 30 à 2 heures sur place, davantage si les enfants accrochent au livret-jeu ou à une animation.
-
-## Ce que les enfants voient vraiment
-
-Le parcours commence fort avec le chemin de ronde: environ 500 mètres de remparts, avec la vue sur Angers et la Maine. C'est la partie la plus physique de la visite, avec des escaliers et du plein air, mais aussi celle où les enfants se dégourdissent les jambes avant les salles. La tour du Moulin se monte par 83 marches, avec un accès limité à 19 visiteurs à la fois au sommet: à réserver aux enfants qui aiment grimper, et à éviter en cas de fort vent ou de forte chaleur, quand le chemin de ronde et la tour peuvent fermer.
-
-Les jardins offrent la pause inverse: plantes du Moyen Âge et d'aujourd'hui, oiseaux, ombre des tilleuls en été. Le logis royal et la chapelle montrent la vie de cour au temps du roi René, et les expositions temporaires, deux par an dans les étages du logis royal, sont comprises dans le billet sans supplément. Le monument conçoit aussi des espaces pensés pour les plus jeunes, par exemple autour de la tapisserie avec des Playmobil.
-
-Le clou de la visite reste la tapisserie de l'Apocalypse, immense tenture médiévale inscrite au registre Mémoire du monde de l'UNESCO, exposée dans une galerie sombre maintenue autour de 19 °C toute l'année. Pour un enfant, elle se lit comme une bande dessinée géante, à condition de ne pas vouloir tout regarder: cherchez ensemble le dragon à sept têtes et quelques scènes marquantes, puis avancez. Attention à l'horaire: la galerie de l'Apocalypse ferme 15 minutes avant le monument, et le dernier accès au château se fait 45 minutes avant la fermeture. Mieux vaut donc ne pas la garder pour les toutes dernières minutes.
-
-## Rendre la visite vivante dès 6 ans
-
-Deux outils changent la visite pour les enfants de 6 ans et plus. Le livret-jeu, vendu 2 € uniquement à la billetterie du monument, propose jeux, observations et sujets de discussion dans le château, la galerie de l'Apocalypse et les jardins. L'audioguide junior, 4 € en supplément du billet, embarque les enfants pour environ 1 h 30 d'écoute pendant que les adultes suivent leur propre parcours, proche de 2 heures. Un document de visite gratuit est aussi proposé à l'accueil.
-
-Au moins une visite commentée a lieu chaque jour, comprise dans le billet d'entrée, avec réservation de sa place en billetterie ou en e-billetterie. Pendant les vacances scolaires de la zone B, le château programme en plus visites ludiques, ateliers-goûters pour les 4-12 ans, spectacles et animations: si votre visite tombe pendant des vacances, regardez l'agenda du monument avant de choisir votre jour.
-
-## Combien paie une famille
-
-C'est le point fort du lieu: l'entrée est gratuite pour les moins de 18 ans, et aussi pour les 18-25 ans ressortissants ou résidents de l'Union européenne et de l'Espace économique européen, sur présentation d'une pièce d'identité. Une famille ne paie donc que pour les adultes de 26 ans et plus. Le billet adulte coûte 11 € du 5 septembre au 30 avril et 14 € du 2 mai au 4 septembre, selon les tarifs 2026 publiés par le monument, susceptibles d'évoluer en 2027. Le livret-jeu à 2 € et les audioguides à 4 € restent les seuls suppléments à prévoir pour les enfants. Si vous préférez arriver avec vos billets adultes déjà en poche, vous pouvez [réserver votre entrée au château d'Angers sur Klook](https://www.klook.com/fr/activity/95490-chateau-d-angers-ticket/); pensez simplement à emporter une pièce d'identité pour justifier la gratuité des moins de 18 ans à l'entrée.
-
-Deux formules peuvent valoir le coup selon votre programme. Le billet jumelé château d'Angers et musée Jean-Lurçat, musée de la tapisserie contemporaine, coûte 15 € et donne une entrée dans chaque lieu, valable un an: intéressant si la tapisserie a plu aux enfants et que vous restez plusieurs jours. L'[Angers City Pass](https://www.destination-angers.com/r/leaflet/visitez-les-sites-incontournables-avec-angers-city-pass/) inclut le château parmi sa sélection de sites, avec en basse saison, jusqu'au 31 mars 2027, un pass 24 heures à 19 € pour jusqu'à 3 sites: il ne devient rentable que si les adultes enchaînent plusieurs visites payantes, car les enfants, eux, entrent déjà gratuitement au château et dans les musées d'Angers. Notre guide [Angers City Pass en famille](https://www.fam-space.fr/articles/bons-plans/angers-city-pass-en-famille-quand-est-il-vraiment-rentable/) fait le calcul selon le nombre de visites prévues.
-
-Bon à savoir aussi: l'entrée est gratuite pour tout le monde le premier dimanche des mois de novembre, décembre, janvier, février et mars, ainsi que pendant les Journées européennes du patrimoine, le troisième week-end de septembre. Ces journées attirent du monde: arrivez tôt si vous visez la gratuité.
-
-## Horaires et accès
-
-Le château ouvre de 10 h à 17 h 30 du 5 septembre au 30 avril, et de 10 h à 18 h 30 du 2 mai au 4 septembre, avec une fermeture à 16 h 30 les 24 et 31 décembre. Il est fermé les 1er janvier, 1er mai et 25 décembre. En période de forte chaleur, les horaires peuvent changer.
-
-Le château se trouve en zone piétonne, au 2, promenade du Bout-du-Monde. Avec des enfants, comptez 10 à 15 minutes de marche depuis les parkings et arrêts de bus les plus proches, et 20 à 30 minutes depuis la gare Angers Saint-Laud. Vélos et trottinettes ne sont pas admis à l'intérieur, mais des arceaux et garages à vélos existent devant l'entrée et à l'office de tourisme, à une centaine de mètres.
-
-## Dormir au pied du château le temps d'un week-end
-
-Si la visite s'inscrit dans un week-end angevin, l'[ibis Angers Centre Château](https://www.expedia.fr/Angers-Hotel-Ibis-Angers-Centre-Chateau.h4027.Description-Hotel), rue de la Poissonnerie, permet de tout faire à pied depuis le centre historique. Il propose des chambres pour trois personnes et des formules de deux chambres adjacentes pour quatre, pratiques quand les enfants grandissent; vérifiez la configuration et les conditions au moment de réserver.
-
-## Les contraintes à connaître avant de partir
-
-Les visiteurs de moins de 15 ans doivent être accompagnés d'une personne majeure. Il n'y a pas de consigne, et les valises et gros sacs sont refusés dans le cadre des mesures Vigipirate: voyagez léger, surtout si vous arrivez directement de la gare. Les animaux de compagnie ne sont pas admis, hormis les chiens guides et animaux d'assistance.
-
-Les poussettes sont autorisées dans l'enceinte, et un espace de change pour bébés se trouve dans les toilettes de la galerie de l'Apocalypse, mais les remparts et la tour du Moulin ne sont pas praticables en poussette: un porte-bébé rend la visite complète beaucoup plus simple. Le château est seulement partiellement accessible aux personnes à mobilité réduite, mieux vaut consulter son plan-guide d'accessibilité avant de venir.
-
-Enfin, prévoyez une tenue adaptée à la météo: jardins et remparts sont exposés au vent, la chapelle n'est pas chauffée, et la galerie de l'Apocalypse reste fraîche même en été. Pour manger, le château a son restaurant, et le pique-nique est possible aux abords immédiats du site. Avec des tout-petits fatigués, gardez en tête que la visite demande de marcher et de monter des escaliers: ce n'est pas un parc de jeux, mais pour un enfant de 6 ans et plus, entre remparts, dragon de la tapisserie et livret-jeu, c'est une demi-journée qui tient largement ses promesses.
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
