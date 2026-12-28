@@ -1,1 +1,21 @@
-# Ready
+---
+action: start
+---
+
+## Sujet retenu
+Transvilles dans le Valenciennois : la gratuité prend fin le 31 décembre 2026, que doivent prévoir les familles dès le 1er janvier 2027 ? Titre de travail : « Transvilles redevient payant le 1er janvier : le titre à choisir pour chaque membre de la famille ». Angle : après trois mois de gratuité totale (1er octobre au 31 décembre 2026) sur les bus, tramways et services Flex des 82 communes de Valenciennes Métropole et de la Porte du Hainaut, le réseau retrouve sa tarification habituelle. L'article aide chaque famille à déterminer, personne par personne, qui continue de voyager gratuitement ou à prix réduit et qui doit racheter un titre, sans se faire surprendre à la rentrée de janvier.
+
+## Besoin du lecteur
+Comprendre ce qui change concrètement le 1er janvier 2027 et quoi faire avant : les moins de 25 ans du territoire gardent le Pass&Go illimité (20 € de frais de dossier par an, valable du 1er septembre au 31 août, demande en ligne uniquement, justificatifs et délai d'environ 15 jours, valable seulement après télédistribution sur la carte) ; les 25 à 64 ans aux revenus modestes peuvent viser le Pass City (13,20 € à 26,20 € par mois selon les revenus, attestation du CCAS) ; les familles nombreuses et demandeurs d'emploi ont le carnet TransEco (10 titres à 9,40 € sur justificatif, dont la carte SNCF famille nombreuse) ; les plus de 65 ans non imposables renouvellent le Pass Senior pour l'année civile via le CCAS ; les autres comparent Transval 1 (1,60 € l'heure), Transval 2 (2,90 € pour 1 ou 2 personnes), Transval 10 (12 €), la journée à 3,80 €, le Pass Lib mensuel à 38,50 € et le Pass Elit annuel à 360 €. Le lecteur doit aussi savoir que les titres sont en vente depuis le 16 décembre 2026, que la validation reste obligatoire à chaque montée et en correspondance, que les enfants doivent chacun avoir un titre, que les abonnements annuels payés comptant sont prolongés de trois mois, que certains titres Transvilles restent valables sur les TER du périmètre (mais pas le Pass Gratuité), et où acheter : agences, distributeurs, boutique en ligne, dépositaires, application TixiPASS ou carte bancaire sans contact (Pass CB).
+
+## Valeur éditoriale
+Sujet d'actualité immédiate et durable : la bascule a lieu dans quelques jours, puis la grille tarifaire reste la référence des familles du Valenciennois toute l'année 2027. Fam Space apporte le tri par profil familial (enfant, ado, parent qui travaille, parent aux revenus modestes, famille nombreuse, grand-parent) et les pièges à éviter : Pass&Go non valable avant activation sur la carte, demande en ligne seulement, attestation CCAS à obtenir avant l'agence pour le Pass City et le Pass Senior, renouvellement du Pass Senior à l'année civile, anciens titres Transval toujours valables, support à conserver. Aucun article récent du Nord ne couvre Valenciennes ni ce réseau ; les sujets écartés ce passage : parkings gratuits MEL (terminés le 20 décembre), aides Vacaf Caf du Nord 2026 (droit en fin de course, conditions 2027 non publiées), C'ART Tribu (déjà publié en septembre), musées départementaux gratuits le premier dimanche (recoupe MusVerre et Forum des Sciences récents).
+
+## Affiliation
+Aucune offre partenaire pertinente après vérification. Le sujet est une démarche de transport local du quotidien : aucun billet d'attraction (recherche GetYourGuide sur Valenciennes sans offre familiale adaptée), aucun hébergement, location de voiture ou transfert n'a de lien naturel avec le choix d'un titre Transvilles. Ne pas forcer de lien d'affiliation dans cet article.
+
+## Sources de départ
+- Transvilles, page officielle de la fin de la gratuité et du retour des titres le 1er janvier 2027 : https://www.transvilles.com/pass-gratuite/
+- Transvilles, gamme tarifaire officielle (Pass&Go, Pass Lib, Pass Elit, Transval, TransEco, Pass City, Pass Senior) : https://www.transvilles.com/la-gamme-tarifaire/
+- Transvilles, page officielle du Pass&Go (conditions, demande en ligne, justificatifs, activation) : https://www.transvilles.com/votre-abonnement-passgo/
+- TER Hauts-de-France, titres Transvilles valables sur TER et exclusion du Pass Gratuité : https://www.ter.sncf.com/hauts-de-france/tarifs-cartes/autres-tarifs-ter/tarifs-transports-en-commun/voyager-en-ter-aux-tarifs-transvilles
