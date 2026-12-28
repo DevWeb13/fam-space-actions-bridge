@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -60,13 +70,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
 
 ## Candidat validé de la phase précédente
 
@@ -113,7 +116,7 @@ affiliate:
   destination: Toulon
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(12)/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/index.md
   targetSha: 0ceee5b4ed0877ac7c5fcdd3dd67f8fdd83cc8a0
@@ -139,34 +142,92 @@ radar:
       - musée national de la Marine Toulon enfants
       - Plongée(s) dans l'inconnu Toulon
       - sortie famille Var
+reviewAt: 2027-01-04
 ---
 
-## Mission retenue
-Refresh de l'article sur le musée national de la Marine à Toulon en famille : collections permanentes, exposition « Plongée(s) dans l'inconnu » jusqu'au 27 juin 2027, activités selon l'âge, tarifs et accès.
+<!-- article-image-credit -->
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Porte_principale_Arsenal_Toulon_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Signal Search Console : 27 impressions du 16 au 18 décembre, puis 6 du 24 au 26 décembre, cause non établie. Le refresh ne repose pas sur ce seul signal : la page officielle du musée, consultée le 28 décembre 2026, annonce une fermeture anticipée le jeudi 31 décembre à 17 h avec dernière admission à 16 h, information absente de l'article et utile immédiatement aux familles en vacances. Les candidats mieux classés ont été écartés : pilao mahorais déjà complet sans lacune datée vérifiée, Montluçon et jardin botanique de Guyane mis à jour le 27 décembre, médiathèques de Strasbourg déjà rafraîchies le 11 décembre.
+À Toulon, le musée national de la Marine occupe l'entrée historique de l'arsenal, tout près du port. Il raconte quatre siècles de vie maritime à travers des maquettes de navires, des tableaux et des objets liés aux marins et à la construction navale. En famille, on peut passer des grands vaisseaux de l'époque de Louis XIV aux sous-marins modernes, puis découvrir comment les humains ont appris à explorer les profondeurs de la Méditerranée.
 
-## Décision du lecteur
-Savoir quel jour venir entre le 28 décembre et le 3 janvier, à quelle heure arriver au plus tard le 31 décembre, puis éviter la fermeture annuelle du 4 janvier au 5 février 2027, tout en choisissant entre visite libre, atelier et visite guidée selon l'âge des enfants.
+**À noter avant de prévoir votre sortie: le jeudi 31 décembre 2026, le musée fermera dès 17 h, avec une dernière admission à 16 h. Il sera ensuite fermé du 4 janvier au 5 février 2027 inclus.**
 
-## Faits à traiter
-- Ajouter la fermeture anticipée du 31 décembre 2026 à 17 h, dernière admission à 16 h, bien visible près de l'alerte de fermeture annuelle déjà présente.
-- Ajouter les services familiaux officiels absents de l'article : prêt gratuit de porte-bébés et de poussettes à l'accueil, audioguide en supplément de 2 €, lignes de bus 6, 15, 23, 40 et U à l'arrêt Préfecture maritime.
-- Mentionner, si utile au calcul familial, l'abonnement « Visa pour la mer » à partir de 34 € par an pour un accès illimité aux sites du musée, et l'accès avec le Pass Patrimoine, sans les présenter comme rentables pour une seule visite.
-- Préserver tout l'existant encore vrai : exposition jusqu'au 27 juin 2027 comprise dans le billet, tarifs 9 € / 7 € / gratuit moins de 26 ans, atelier du 30 décembre, visites flash des 20 et 27 décembre et 3 janvier, fermeture annuelle du 4 janvier au 5 février 2027, horaires 10 h-18 h sauf mardi, dernier accès 45 minutes avant la fermeture les jours ordinaires.
-- Ne pas confondre la dernière admission de 16 h le 31 décembre avec le dernier accès ordinaire de 17 h 15.
+## Des maquettes aux sous-marins: que regarder avec les enfants ?
 
-## Sources de départ
-- Musée national de la Marine, accès, horaires, tarifs et services à Toulon : https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/acces-horaires-tarifs.html
-- Musée national de la Marine, vacances de Noël 2026 à Toulon : https://www.musee-marine.fr/nos-musees/toulon/expositions-et-evenements/les-evenements/vacances-de-noel-2026-au-musee-national-de-la-marine-a-toulon-nouvelle-exposition-temporaire-et-animations-pour-toute-la-famille.html
+<!-- article-image-body:01 -->
 
-## Affiliation
-Conserver le lien Booking.com existant vers le Grand Hôtel Dauphiné, 10 rue Berthelot à Toulon, dont l'identité et l'existence de suites sont confirmées par le site de l'établissement. La fiche Booking.com n'a pas été retrouvée par la recherche web de ce passage : en phase 2, revérifier la suite pour quatre personnes, le lit bébé gratuit sur demande et le dépôt de garantie de 100 € avant de conserver ces détails ; ne pas les supprimer sur le seul motif d'un accès direct refusé, et ne pas ajouter de lien de réservation officiel concurrent dans le corps.
+![Grande maquette d’un navire à voiles exposée dans une salle du musée national de la Marine à Toulon.](/images/articles/2026/12/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux-body-01.webp)
 
-## Continuations internes
-- Guide Toulon en famille déjà lié en fin d'article : le conserver comme relais week-end.
-- Articles Mont Faron et gare de Toulon du catalogue : seulement si un lien interne aide réellement à prolonger la journée, sans redévelopper leurs sujets.
+<!-- /article-image-body:01 -->
+
+Le fil conducteur des collections permanentes est l'histoire de Toulon comme grand port militaire. Les modèles réduits permettent de comparer la silhouette d'un navire à voiles à celle d'un bâtiment moderne, tandis que les objets et les peintures racontent la vie à bord et les métiers de l'arsenal.
+
+Pour éviter de transformer la visite en inventaire, on peut suivre deux questions simples: comment faisait-on avancer et manœuvrer ces navires, et qu'est-ce qui a changé dans la vie des équipages ? Les plus jeunes s'attarderont volontiers sur les maquettes et les détails visuels; les plus grands pourront faire le lien entre inventions techniques et exploration maritime. Les [collections et œuvres présentées par le musée](https://www.musee-marine.fr/nos-musees/toulon) offrent matière à ces deux approches.
+
+## Jusqu'au 27 juin 2027: une aventure dans les profondeurs de la Méditerranée
+
+<!-- article-image-body:02 -->
+
+![Maquette en coupe du bathyscaphe FNRS III présentée au musée de la Marine de Toulon.](/images/articles/2026/12/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux-body-02.webp)
+
+*Photo: [Gnrc](https://commons.wikimedia.org/wiki/File:FNRS_III_maquette_bathyscaphe_coupe.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+L'exposition temporaire **« Plongée(s) dans l'inconnu. L'aventure sous-marine en Méditerranée »**, présentée du **18 novembre 2026 au 27 juin 2027**, prolonge naturellement la découverte des navires. Elle explique comment les scaphandres, la plongée autonome puis les bathyscaphes et les robots ont progressivement permis de descendre plus loin sous la surface.
+
+Le parcours mêle photographies, équipements, archives, objets et films. Les enfants peuvent notamment comparer un scaphandrier lourd, dépendant de son équipement, aux engins télécommandés utilisés pour observer les fonds marins. L'histoire est liée à la région, de Saint-Raphaël aux travaux de Cousteau, et ouvre sur des questions actuelles de recherche et de protection du patrimoine sous-marin.
+
+Le **FNRS III**, bathyscaphe qui a atteint **4 050 mètres de profondeur en 1954**, est un repère particulièrement parlant. L'exposition évoque son histoire à travers des documents et une maquette. L'engin historique, installé dans les jardins de la Tour Royale à Toulon, fait l'objet d'un projet de restauration: **ne pas compter sur la visite de l'engin lui-même**.
+
+L'exposition est **comprise dans le billet d'entrée ordinaire**. Un dépliant de visite gratuit aide à la parcourir sans médiateur. Le [dossier officiel de l'exposition](https://www.musee-marine.fr/nos-musees/toulon/expositions-et-evenements/les-expositions/plongees-dans-linconnu-laventure-sous-marine-en-mediterranee.html) présente les thèmes et les objets à découvrir.
+
+## Quel parcours choisir selon l'âge des enfants ?
+
+**Avec un tout-petit**, mieux vaut privilégier une découverte courte et visuelle. Le musée propose aussi, à certaines dates, une visite contée intitulée « Le voyage du petit mousse », conçue pour les **6 mois à 3 ans** et leurs accompagnateurs, d'une durée de **45 minutes**. Deux adultes au maximum peuvent accompagner chaque enfant. Cette visite est proposée pendant les vacances scolaires, selon le calendrier.
+
+**De 3 à 12 ans**, l'atelier « Toutes voiles dehors ! » associe découverte des navires anciens et fabrication d'un bateau en papier. Il dure 1 h 30 et dépend de la programmation du musée.
+
+**Dès 7 ans**, une visite guidée de l'exposition permet d'entrer davantage dans les inventions et les aventures sous-marines. Les séances annoncées pendant les vacances de Noël 2026 durent **une heure**. Ce format convient mieux aux enfants disposés à écouter un médiateur et à poser des questions.
+
+Pour donner un exemple concret sans confondre programme saisonnier et offre permanente, le musée annonce **« Plongée dans les couleurs » le mercredi 30 décembre 2026 à 10 h 30**, un atelier d'**1 h 30 dès 4 ans**, avec dessin et découpage autour du monde sous-marin. Il coûte **15 € au plein tarif, 13 € au tarif réduit et 6 € pour les moins de 18 ans**, sur **réservation en ligne uniquement**. Le billet de l'atelier inclut aussi l'accès aux collections. Les visites guidées de l'exposition des vacances sont annoncées de **6 à 15 €** selon le tarif applicable. Ces créneaux peuvent être complets et ne préjugent pas de la programmation de 2027.
+
+Les dimanches 20 et 27 décembre 2026 et 3 janvier 2027, des visites flash de 20 minutes dès 7 ans sont également annoncées à 10 h 30, 11 h 30 et 16 h 30, sans supplément au billet d'entrée.
+
+Consulter l'[offre culturelle familiale](https://www.musee-marine.fr/nos-musees/toulon/visiter/offre-culturelle.html) et l'[agenda officiel des vacances de Noël 2026](https://www.musee-marine.fr/nos-musees/toulon/expositions-et-evenements/les-evenements/vacances-de-noel-2026-au-musee-national-de-la-marine-a-toulon-nouvelle-exposition-temporaire-et-animations-pour-toute-la-famille.html) avant de choisir une séance.
+
+## Combien coûte la sortie ?
+
+Pour une **visite libre des collections et de l'exposition**, les tarifs actuellement annoncés sont:
+
+- **9 €** pour un adulte au tarif plein;
+- **7 €** au tarif réduit, si les conditions sont remplies;
+- **gratuit pour les moins de 26 ans**.
+
+Une famille de deux adultes au plein tarif et de deux enfants de moins de 18 ans paie donc **18 € pour la visite libre**, hors activités payantes. Ce prix n'est pas celui d'une visite guidée ou d'un atelier, qui disposent de leur propre billetterie. Le musée ne propose pas de gratuité générale le premier dimanche du mois. Les billets peuvent être achetés sur place ou réservés en ligne.
+
+Le musée est aussi accessible avec le Pass Patrimoine. Pour les familles qui reviennent plusieurs fois dans l'année, l'abonnement « Visa pour la mer », à partir de 34 € par an, donne un accès illimité aux sites du musée national de la Marine; il ne se justifie pas pour une seule visite. La [billetterie et les tarifs officiels](https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/acces-horaires-tarifs.html) permettent de contrôler les conditions des réductions et des activités avant tout achat.
+
+## Attention aux fermetures de fin d'année et de janvier 2027
+
+Le jeudi 31 décembre 2026, fermeture anticipée à 17 h: arrivez au plus tard à 16 h pour la dernière admission, et non à 17 h 15 comme les jours ordinaires. Le musée annonce une **fermeture annuelle du 4 janvier au 5 février 2027 inclus**. L'exposition reste programmée jusqu'au 27 juin, mais **il ne sera pas possible de la visiter pendant cette interruption**. Le musée est également fermé les **25 décembre, 1er janvier et 1er mai**, ainsi que le mardi en dehors de la période estivale.
+
+En dehors de ces fermetures, les horaires de **septembre à juin** sont de **10 h à 18 h**, tous les jours **sauf le mardi**. Le dernier accès se fait **45 minutes avant la fermeture**. Vérifier tout changement exceptionnel avant de partir, notamment si l'on prépare un séjour pendant les vacances d'hiver.
+
+## Accès et services avec des enfants
+
+Le musée se trouve **place Monsenergue, quai de Norfolk, 83000 Toulon**, près du port. Depuis la gare SNCF, compter environ **10 minutes à pied**. Les bus 6, 15, 23, 40 et U desservent l'arrêt **Préfecture maritime**; en voiture, le parking souterrain payant de la **place d'Armes** se situe à environ **150 mètres**.
+
+Le bâtiment dispose d'un **ascenseur utilisable avec l'aide du personnel**, de toilettes avec **table à langer sur demande**, d'une **consigne gratuite pour les sacs à dos** et du **prêt gratuit de porte-bébés et de poussettes** à l'accueil. Un audioguide peut être loué en supplément pour 2 €. Il est donc possible d'organiser la visite avec de jeunes enfants, tout en vérifiant les besoins d'accessibilité particuliers.
+
+Ces informations figurent dans les pages officielles consacrées aux [horaires et à l'accès](https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/acces-horaires-tarifs.html) et aux [services du musée](https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/services.html). Pour une activité encadrée ou un besoin particulier, contacter l'accueil au **04 22 42 02 01**.
+
+## Prolonger la découverte du port sur un week-end
+
+Pour enchaîner le musée, une promenade sur le port et une autre sortie sans reprendre la voiture, le centre-ville constitue une base pratique. Le [Grand Hôtel Dauphiné à Toulon](https://www.booking.com/hotel/fr/grandhoteldauphine.fr.html), rue Berthelot, propose notamment une suite pour quatre personnes avec un grand lit et un canapé-lit. Si vous voyagez avec un bébé, demandez un lit bébé lors de la réservation et confirmez ses conditions. Un dépôt de garantie de 100 € par carte bancaire peut aussi être demandé à l'arrivée. Vérifiez le tarif, la capacité et ces conditions pour votre famille aux dates choisies.
+
+Retrouvez d'autres idées de sorties dans notre guide [Toulon en famille](https://www.fam-space.fr/destinations/provence-alpes-cote-d-azur/var/toulon/).
 
 ## Article source exact à préserver et améliorer
 
