@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261228-1856-musee-de-l-illusion-a-marseille-en-famille-dans-les-voutes-de-la-major",
+  "lastProcessedCommit": "f3e42165acb1bb5ac1d53b58e69ab252727fd3f5"
 }

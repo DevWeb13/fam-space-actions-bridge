@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,184 +14,92 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Région: Provence-Alpes-Côte d’Azur
 - Département: facultatif, si le sujet concerne un département précis de cette région
 - Ville: facultative, si le sujet concerne une commune précise
-
-### Articles publiés récemment
-
-- 2026-12-27: Sentier des Ocres de Roussillon en famille: court ou long, que choisir avec les enfants ?
-- 2026-12-25: Visite du Vélodrome en famille: quelle formule choisir avec des enfants ?
-- 2026-12-23: Domaine du Rayol en famille: le Jardin des Méditerranées vaut-il le détour toute l'année ?
-- 2026-12-22: Carnaval de Nice 2027 en famille: promenoirs gratuits, batailles de fleurs et corsos à choisir selon l'âge
-- 2026-12-21: Château de la Buzine en famille: Sempé, le Petit Nicolas et le parc de Pagnol à Marseille
-- 2026-12-19: Les Baux-de-Provence en famille: un week-end entre château médiéval et Carrières des Lumières
-- 2026-12-18: Compostage dans les Alpes-Maritimes: où obtenir un composteur gratuit ou une aide ?
-- 2026-12-16: Montclar en famille en hiver: ski, luge et activités pour découvrir la neige
-- 2026-12-14: Trois musées gratuits à Avignon en famille: lequel choisir avec les enfants?
-- 2026-12-12: Musée de la Marine à Toulon en famille: navires, plongée et jeux
-- 2026-12-10: Tourtons du Champsaur maison: la recette des petits chaussons croustillants
-- 2026-12-08: Dinosaures de Provence à Marseille: les fossiles à découvrir en famille
-- 2026-12-08: Parc animalier de La Barben en famille: préparer sa visite en hiver
-- 2026-12-04: Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027
-- 2026-12-03: « Manger les images » au Mucem avec les enfants dès 8 ans
-- 2026-12-01: Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ?
-- 2026-11-27: Musée des Beaux-Arts de Draguignan en famille: gratuités et ateliers
-- 2026-11-27: Visiter le Théâtre antique d’Orange en famille
-- 2026-11-23: Cassis en famille hors saison: calanques en bateau et balades
-- 2026-11-21: Littoral des Alpes-Maritimes en famille: se déplacer sans voiture
-- 2026-11-20: Ateliers parfum à Grasse en famille: lesquels choisir selon l'âge ?
-- 2026-11-19: Passeport des musées 04: visiter en famille à prix réduit
-- 2026-11-17: Petit épeautre du Ventoux: quatre idées pour le cuisiner en famille
-- 2026-11-15: Lieux d'accueil enfants-parents dans le Var: où aller avec son enfant ?
-- 2026-11-15: Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux
-- 2026-11-13: Maison froide dans les Hautes-Alpes: quels travaux envisager avant l'hiver?
-- 2026-11-12: Château d'If à Marseille en famille: bateau, visite et tarifs
-- 2026-11-09: Festival Mini Kids 2027 aux Orres, trois jours pour les 3-6 ans
-- 2026-11-08: Fête du Citron 2027 à Menton en famille: que voir et combien prévoir ?
-- 2026-11-06: Logement mal isolé dans le Vaucluse: comment gagner en confort été comme hiver ?
-- 2026-11-03: Pont de Gau en famille en automne et en hiver: flamants roses et marais
-- 2026-11-02: Huile d’olive dans le Var en famille: trois adresses et des idées pour cuisiner
-- 2026-10-31: Noël 2026 à Cannes en famille: marché du centre et Palm Beach
-- 2026-10-31: Noël 2026 à Toulon en famille: marché, patinoire et horaires
-- 2026-10-31: Saint-Rémy-de-Provence en famille: Glanum, musées et entrées gratuites
-- 2026-10-31: Tous en Sons ! 2026 à Marseille: spectacles enfants, âges et tarifs
-- 2026-10-29: Carrières des Lumières avec des enfants: choisir son spectacle et préparer la visite
-- 2026-10-28: Festival des Jeux de Cannes 2027 en famille: billets, âges et visite
-- 2026-10-28: Îles de Lérins en famille: quelle île choisir et comment organiser la traversée ?
-- 2026-10-28: Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations
-- 2026-10-26: À Manosque, où sortir avec un bébé ou un tout-petit ?
-- 2026-10-26: Festival Enfantillages 2026 à Valbonne: spectacles et cinéma en famille
-- 2026-10-25: Arles en famille à petit budget: quelles visites et quel pass choisir?
-- 2026-10-24: Véloroute du Calavon avec des enfants: quelle balade choisir ?
-- 2026-10-23: Foire aux santons de Marseille 2026: horaires et visite en famille
-- 2026-10-22: Chambre d'enfant à petit budget dans le Var: où acheter des meubles d'occasion?
-- 2026-10-18: Hautes-Alpes en hiver: pneus, chaînes et état des routes avant de partir
-- 2026-10-16: Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles
-- 2026-10-08: Villa Ephrussi de Rothschild en famille: que voir dans la villa et les jardins?
-- 2026-10-04: Grottes de Thouzon avec des enfants: préparer la visite sous terre
-- 2026-09-29: Gare de Toulon avec des enfants: bagages, parking et correspondances
-- 2026-09-26: Food tour à Aix-en-Provence avec des enfants: lequel choisir en 2026?
-- 2026-09-22: Musée National du Sport à Nice en famille: que voir et préparer la visite
-- 2026-09-20: Biscuiterie de Forcalquier en famille: visite gratuite ou atelier à 30 € ?
-- 2026-09-18: Halloween à Avignon: un atelier familial pour découvrir l'archéologie funéraire
-- 2026-09-16: Ecopark La Castille avec des enfants: quel parcours choisir selon leur taille?
-- 2026-09-15: Parc animalier de Serre-Ponçon: comment organiser la visite avec des enfants
-- 2026-09-13: Déchets’tri mobile à Marseille: quoi apporter sans aller à la déchèterie?
-- 2026-09-11: Maison des 1 000 premiers jours à Grasse: peut-on venir sans rendez-vous?
-- 2026-09-09: Orange avec des enfants: où dormir pour tout faire à pied
-- 2026-09-07: Fête de la Châtaigne à Collobrières: quel dimanche choisir avec des enfants?
-- 2026-09-06: Consigne à Marseille Saint-Charles avec des enfants: où laisser valises et poussette?
-- 2026-09-05: Atelier de cuisine niçoise à Nice: faut-il réserver avec des enfants?
-- 2026-09-04: Sécheresse à Banon: peut-on arroser, remplir la piscine ou laver la voiture?
-- 2026-09-03: Parc Spirou en famille: attractions selon la taille et billets 2027
-- 2026-09-02: Gorges du Verdon avec des enfants: dormir à Aiguines ou près du lac de Sainte-Croix?
-- 2026-09-01: Sacrée Méouge 2026: venir à pied, à vélo ou avec une poussette?
-- 2026-08-31: Préau des Accoules à Marseille: faut-il réserver avant de venir avec des enfants?
-- 2026-08-28: Rénovation énergétique dans les Alpes-Maritimes: jusqu'à 25 400 € d'aide
-- 2026-08-26: Avignonnais: Palais des Papes et Pont gratuits le week-end
-- 2026-08-24: Mont Faron en famille: téléphérique, parc animalier et conseils 2026
-- 2026-08-23: HeroFestival Marseille 2026 en famille: billets, gratuité enfants et conseils
-- 2026-08-19: Location de voiture à Nice avec des enfants: ce qu'il faut vérifier avant de réserver
-- 2026-08-18: Se déplacer à Digne-les-Bains en famille: bus, train ou voiture de location?
-- 2026-08-17: Avignon avec un bébé: poussette, Palais des Papes et où dormir
-- 2026-08-16: Porquerolles en famille sans exploser le budget: les bons choix pour une journée ou un week-end
-- 2026-08-14: Serre-Ponçon en famille: organiser 3 jours entre lac, plages et montagne
-- 2026-08-13: Marseille en famille pendant 3 jours: itinéraire simple autour du Vieux-Port
-- 2026-07-23: Musée du Calisson à Aix-en-Provence: une enquête gourmande pour les enfants en 2026
-- 2026-07-22: Braderie d’été de Toulon 2026 en famille: animations gratuites et accès au centre-ville
-- 2026-07-16: Que faire avec les enfants pendant l’Été Marseillais 2026 ?
-
-Ne reproduis pas les mêmes sujets.
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour cette affectation régionale, choisis un sujet concernant toute la région ou un département, une commune ou un lieu de cette région.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Pars des offres de billets partenaires dans la région (GetYourGuide, Tiqets, Klook, et en secours Wegotrip, KKday, GoCity pour les city pass) : cherche d'abord des sujets dont l'activité principale peut être réservée chez l'un d'eux, vérifie l'offre, puis construis le sujet utile aux familles autour d'elle. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Partir de l'affiliation billets
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-Retiens en priorité un sujet dont l'offre de billets partenaire est vérifiée et pertinente pour les familles. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Ne retiens un sujet sans offre de billets partenaire que si aucune offre pertinente n'existe après une recherche sérieuse dans toute la région. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+
+Musée de l'Illusion à Marseille en famille, dans les Voûtes de la Major, place Albert Londres, boulevard Jacques Saade, 13002 Marseille (Bouches-du-Rhône, Provence-Alpes-Côte d'Azur).
+
+Titre de travail : « Musée de l'Illusion à Marseille en famille : pack famille ou billets à l'unité, et combien de temps prévoir ? »
+
+Angle principal : une sortie couverte et interactive à caser dans une journée entre le Panier, la cathédrale de la Major, le Mucem et l'esplanade du J4, en aidant les parents à juger si le prix vaut le coup selon l'âge des enfants. Le musée enchaîne salles à perspective trompeuse, installations sensorielles, hologrammes et casse-têtes, avec des photos où l'on semble flotter, rapetisser ou tenir la tête en bas. Ce n'est pas un musée de collection : on touche, on pose, on comprend pourquoi l'œil se trompe.
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+
+Savoir ce qu'on y fait concrètement avec des enfants, pour quels âges l'expérience tient ses promesses, combien de temps y rester sans courir ni s'ennuyer, et combien coûte une vraie sortie en famille. Le lecteur doit aussi comprendre les conditions qui changent la décision : gratuité des 3 ans et moins, accompagnement obligatoire des moins de 12 ans par un adulte, réservation conseillée pour passer avant les visiteurs sans billet, accès en fauteuil roulant annoncé, mais sols inclinés, effets de lumière et projections à signaler aux familles concernées. Il doit enfin pouvoir organiser l'arrivée : métro Joliette puis environ 12 minutes à pied selon le musée, bus 82S arrêt La Major, parking du Mucem recommandé, aucune nourriture ni boisson à l'intérieur.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+
+Le calcul famille est le cœur utile de l'article. Tarifs officiels relevés le 28 décembre 2026 : adulte dès 16 ans 19 €, enfant de 4 à 15 ans 13 €, gratuit jusqu'à 3 ans, pack famille 2 adultes et 2 enfants de 4 à 15 ans à 49 €, soit 15 € de moins que les quatre billets à l'unité (64 €). Le billet flexible officiel est à 26 € et les billets officiels sont annoncés ni échangeables ni remboursables, ce qui rend la comparaison avec l'offre partenaire annulable réellement utile aux parents, sans pousser un achat plus cher par réflexe.
+
+La durée officielle annoncée est de 45 à 90 minutes à son rythme : l'article doit donc le présenter comme une étape d'une demi-journée dans le quartier, pas comme une journée entière, et dire avec quoi l'enchaîner à pied. Les horaires officiels actuels relevés sont lundi à mercredi 10 h à 19 h, jeudi à samedi 10 h à 21 h, dimanche 10 h à 19 h, avec horaires particuliers les jours de fête : d'anciennes pages annoncent 20 h et 22 h, le journaliste doit revérifier les horaires sur la source officielle au moment d'écrire et ne pas reprendre les anciens. Fam Space apporte le tri par âge, le budget réel selon la composition de la famille, les limites sensorielles et l'organisation du quartier, là où les pages de billetterie ne donnent que le prix d'appel.
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+
+- Billets, offre principale vérifiée : GetYourGuide, « Marseille : Musée de l'Illusion Billet d'entrée », produit 656838, organisateur Museum of Illusions Marseille, à partir de 19 € par personne, durée annoncée 1 heure, annulation gratuite jusqu'à 24 heures avant et réservation maintenant avec paiement plus tard annoncés sur la fiche. Page du produit vérifiée le 28 décembre 2026 : https://activities.transavia.com/marseille-l292/marseille-musee-de-l-illusion-entrance-ticket-t656838/ Il s'agit d'une vitrine du catalogue GetYourGuide : avant de poser le lien dans l'article, retrouver la fiche du même produit 656838 sur getyourguide.com et vérifier si un tarif enfant ou un pack famille y existe, car seul le prix d'appel adulte est établi ici. Ne jamais présenter l'offre partenaire comme moins chère que le pack famille officiel sans ce contrôle.
+- Billets, piste secondaire : une offre Tiqets « Museum of Illusions Marseille : Entry Ticket » à partir de 19 € est signalée par des pages reprenant le flux Tiqets, accès à toutes les salles et billet mobile annoncés. L'URL exacte de la fiche tiqets.com n'a pas été obtenue pendant cette phase : la retrouver et la vérifier avant tout usage, ou s'en tenir à GetYourGuide. Aucune offre Klook pour ce musée à Marseille n'a été trouvée.
+- Hébergement, besoin secondaire pour un week-end à Marseille : B&B HOTEL Marseille Centre La Joliette, 52 rue de Forbin, 13002 Marseille, près du métro Joliette, chambres quadruples de 25 m² signalées dans les fiches consultées, petit-déjeuner en supplément. La fiche exacte booking.com de cet établissement n'a pas été obtenue pendant cette phase : la retrouver, vérifier identité, couchages de la chambre quadruple et conditions avant de poser un lien, sans affirmer de tarif ni de disponibilité. Si cette vérification échoue, choisir un autre hébergement partenaire vérifiable dans le quartier Joliette ou Vieux-Port plutôt que de garder une affirmation douteuse.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+- Musée de l'Illusion Marseille, page officielle contact, horaires, tarifs, accès et accessibilité : https://www.museumofillusions.com/marseille/contact/
+- Musée de l'Illusion Marseille, FAQ officielle, durée, réservation, parking et gratuité des 3 ans et moins : https://museedelillusion.fr/marseille/faq/
+- Fiche produit GetYourGuide 656838 vérifiée via sa vitrine catalogue : https://activities.transavia.com/marseille-l292/marseille-musee-de-l-illusion-entrance-ticket-t656838/
+
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département librement choisi dans la région"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -204,30 +112,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-region-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-region-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
