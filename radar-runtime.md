@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles?"
 subtitle: Des accueils gratuits aux ludothèques, les bonnes adresses selon vos besoins
-summary: Découvrez les lieux d'accueil enfants-parents et les ludothèques des Landes, leurs conditions d'accès et les rendez-vous adaptés aux tout-petits.
+summary: Découvrez les lieux d'accueil enfants-parents et les ludothèques des Landes, de Dax et Saint-Paul-lès-Dax à Mont-de-Marsan, leurs conditions d'accès et les rendez-vous adaptés aux tout-petits.
 slug: parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles
 status: published
 publishedAt: 2026-12-09T15:57:41+01:00
@@ -95,33 +98,35 @@ image:
   src: /images/articles/2026/12/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles.webp
   alt: Plage des Chênes-Lièges sur le lac d'Hossegor, dans les Landes
 sources:
-  - title: "Caf des Landes: les LAEP"
+  - title: "Caf des Landes : les LAEP"
     url: https://www.caf.fr/allocataires/caf-des-landes/offre-de-service/vie-personnelle/je-suis-parent/le-laep-lieu-d-accueil-enfants-parents
-  - title: "Caf des Landes: carte des LAEP"
+  - title: "Caf des Landes : carte des LAEP"
     url: https://www.caf.fr/professionnels/offres-et-services/caf-des-landes/partenaires-locaux/carte-interactive-de-referencement-des-laep-landais
-  - title: "Mont-de-Marsan: Les Petits Pas"
+  - title: "Grand Dax : guide petite enfance, édition de novembre 2026"
+    url: https://www.grand-dax.fr/wp-content/uploads/2026/11/guide-petite-enfance-novembre-2026-2.pdf
+  - title: "Mont-de-Marsan : Les Petits Pas"
     url: https://www.montdemarsan.fr/wp-content/uploads/2024/11/Laep.pdf
-  - title: "Ville de Dax: petite enfance"
+  - title: "Ville de Dax : petite enfance"
     url: https://www.dax.fr/vivre-a-dax/education/petite-enfance/
-  - title: "Ville de Dax: accompagner les jeunes et les familles"
+  - title: "Ville de Dax : accompagner les jeunes et les familles"
     url: https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/accompagner-les-jeunes-et-les-familles/
-  - title: "MACS: lieux d'accueil enfants-parents"
+  - title: "MACS : lieux d'accueil enfants-parents"
     url: https://www.cc-macs.org/au-quotidien/enfance/0-3-ans/je-cherche-un-lieu-dechange-parent-enfant/
-  - title: "MACS: conditions du LAEP itinérant"
+  - title: "MACS : conditions du LAEP itinérant"
     url: https://www.cc-macs.org/entreprendre-travailler/actualites-economiques/lieu-daccueil-enfants-parents-laep-itinerant/
-  - title: "Pays d'Orthe et Arrigans: Tribulle"
+  - title: "Pays d'Orthe et Arrigans : Tribulle"
     url: https://www.pays-orthe-arrigans.fr/grandir-bien-vieillir/famille-et-parentalite/lieu-accueil-enfants-parents-tribulle
-  - title: "Grand Dax: ludothèque pour les 0-3 ans"
+  - title: "Grand Dax : ludothèque"
     url: https://www.grand-dax.fr/point-d-interet/ludotheque/
-  - title: "Ville de Dax: ludothèque"
+  - title: "Ville de Dax : ludothèque"
     url: https://www.dax.fr/point-d-interet/ludotheque/
-  - title: "Département des Landes: accompagnement des parents"
+  - title: "Département des Landes : accompagnement des parents"
     url: https://www.landes.fr/maccompagne/famille/enfance/les-landes-accompagnent-les-parents
-  - title: "MACS: relais petite enfance"
+  - title: "MACS : relais petite enfance"
     url: https://www.cc-macs.org/au-quotidien/enfance/coin-des-parents/le-relais-petite-enfance-rpe-vous-accompagne/
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/parentalite/(2026)/(12)/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/index.md
   targetSha: c13b1fd7368f1d7459f3db920ec78d952bd26bc0
@@ -149,31 +154,70 @@ radar:
       - petite enfance Mont-de-Marsan
 ---
 
-## Mission retenue
-Refresh de l'article sur les lieux d'accueil enfants-parents et ludothèques des Landes, pour y ajouter le LAEP de Saint-Paul-lès-Dax, absent de l'article actuel alors qu'il complète directement l'offre dacquoise décrite.
+Avec un bébé ou un jeune enfant, les occasions de rencontrer d'autres parents ne sont pas toujours faciles à trouver. Dans les Landes, les lieux d'accueil enfants-parents (LAEP) permettent de sortir de chez soi sans organiser une activité à l'avance. Les petits découvrent des jeux et d'autres enfants pendant que les adultes peuvent discuter. Les ludothèques et les ateliers familiaux répondent à des besoins complémentaires.
 
-## Pourquoi cette mission
-Le signal Search Console montre une chute rapide des impressions (23 au pic des 14 au 16 décembre, 4 sur les 24 au 26 décembre, cause non établie), mais ce n'est pas lui qui justifie le refresh. La lacune est éditoriale et vérifiée : l'article présente à Dax la Maison de l'Enfance, réservée aux moins de 4 ans le lundi de 14 h à 18 h, sans mentionner le second LAEP du Grand Dax, à Saint-Paul-lès-Dax, ouvert aux moins de 6 ans le mercredi matin. Une famille dacquoise avec un enfant de 4 ou 5 ans, ou indisponible le lundi, conclut à tort qu'il n'y a pas d'accueil libre près de chez elle. Les autres candidats en baisse rapide ont été écartés : Guyane, Mayotte et Pass'Alsace corrigés les 27 et 28 décembre, Strasbourg, Yonne et Amiens sans fait nouveau vérifié qui améliore réellement la décision du lecteur.
+## Un accueil enfants-parents, comment ça se passe ?
 
-## Décision du lecteur
-Choisir, dans le secteur de Dax, le lieu et le créneau adaptés à l'âge de son enfant : lundi après-midi à Dax pour les moins de 4 ans et les futurs parents, mercredi matin à Saint-Paul-lès-Dax pour les moins de 6 ans, en sachant où aller et qui contacter avant de se déplacer.
+Imaginez une salle aménagée pour les tout-petits, avec des jouets et des accueillants disponibles pour échanger. Votre enfant peut commencer par jouer près de vous avant de découvrir les autres, à son rythme.
 
-## Faits à traiter
-- Ajouter le LAEP de Saint-Paul-lès-Dax : mercredis de 9 h 30 à 11 h 30, enfants de moins de 6 ans accompagnés, 6 rue Gustave Eiffel, 40990 Saint-Paul-lès-Dax, laep@st-paul-les-dax.fr, 05 58 91 64 88, selon le guide petite enfance du Grand Dax, édition de novembre 2026. Revérifier en phase 2 le maintien pendant les vacances scolaires et la gratuité ou l'absence d'inscription propres à ce lieu avant de les affirmer ; à défaut de confirmation officielle, inviter à confirmer par courriel ou téléphone.
-- Conserver et revérifier l'existant qui fonctionne : Dax Maison de l'Enfance le lundi de 14 h à 18 h pour les moins de 4 ans et futurs parents, Mont-de-Marsan Les Petits Pas, l'itinérant MACS, Tribulle et sa reprise des 4 et 6 janvier 2027, les ludothèques dacquoises et la distinction LAEP, ludothèque, ateliers PMI et relais petite enfance.
-- Ne pas transformer l'article en annuaire exhaustif des 24 LAEP landais : l'ajout vise le trou précis du secteur de Dax, la carte Caf reste le relais pour les autres communes.
+La [Caf des Landes](https://www.caf.fr/allocataires/caf-des-landes/offre-de-service/vie-personnelle/je-suis-parent/le-laep-lieu-d-accueil-enfants-parents) recense 24 LAEP dans le département. Ces espaces accueillent généralement les moins de six ans avec un parent ou un adulte de confiance, gratuitement et sans inscription. Les échanges restent confidentiels. L'accompagnant demeure responsable de l'enfant et reste avec lui : ce n'est pas un mode de garde.
 
-## Sources de départ
-- Grand Dax, guide petite enfance, édition de novembre 2026, pages LAEP : https://www.grand-dax.fr/wp-content/uploads/2026/11/guide-petite-enfance-novembre-2026-2.pdf
-- Caf des Landes, les LAEP : https://www.caf.fr/allocataires/caf-des-landes/offre-de-service/vie-personnelle/je-suis-parent/le-laep-lieu-d-accueil-enfants-parents
-- Ville de Dax, accompagner les jeunes et les familles : https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/accompagner-les-jeunes-et-les-familles/
+## Où trouver un LAEP dans les Landes ?
 
-## Affiliation
-Aucune affiliation naturelle : il s'agit d'accueils publics gratuits pour tout-petits et leurs parents, sans réservation ni achat. Ne forcer aucun lien partenaire.
+Voici plusieurs adresses réparties sur le territoire. Les horaires indiqués ont été vérifiés le 29 décembre 2026. Avant une première visite, consultez les éventuelles modifications de calendrier, notamment pendant les vacances scolaires.
 
-## Continuations internes
-- La carte interactive Caf des LAEP landais, déjà citée, reste le relais pour les communes non détaillées.
-- Ne pas redévelopper le fonctionnement général des LAEP, déjà expliqué dans l'article.
+### Mont-de-Marsan : Les Petits Pas
+
+Le CCAS reçoit les familles à la crèche familiale du Manot, au 4 rue Caoussehourg. Les futurs parents peuvent également venir.
+
+La [plaquette municipale](https://www.montdemarsan.fr/wp-content/uploads/2024/11/Laep.pdf) indique trois permanences hebdomadaires : lundi, mardi et jeudi, de 14h30 à 17h30. Renseignements au 07 68 76 29 31.
+
+### Dax : la Maison de l'Enfance
+
+Au 149 avenue Georges-Clémenceau, la Maison de l'Enfance propose un espace de rencontre distinct de sa halte-garderie. La [Ville de Dax](https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/accompagner-les-jeunes-et-les-familles/) précise que cet accueil est destiné aux familles d'enfants de moins de quatre ans et aux futurs parents.
+
+Les séances sont gratuites et anonymes, le lundi de 14h à 18h, sans réservation. Le [service petite enfance](https://www.dax.fr/vivre-a-dax/education/petite-enfance/) indique le 05 58 74 68 10 pour les renseignements.
+
+### Saint-Paul-lès-Dax : le mercredi matin pour les moins de 6 ans
+
+Si votre enfant a 4 ou 5 ans, ou si le lundi après-midi ne vous convient pas, le Grand Dax compte un second LAEP, à Saint-Paul-lès-Dax. Le [guide petite enfance du Grand Dax, édition de novembre 2026](https://www.grand-dax.fr/wp-content/uploads/2026/11/guide-petite-enfance-novembre-2026-2.pdf), l'annonce le mercredi matin de 9h30 à 11h30 pour les enfants de moins de 6 ans accompagnés, en accès libre et sans inscription, au 6 rue Gustave Eiffel, 40990 Saint-Paul-lès-Dax.
+
+Pour confirmer le maintien de la séance pendant les vacances scolaires, contactez le lieu avant de vous déplacer : laep@st-paul-les-dax.fr ou 05 58 91 64 88.
+
+### Magescq, Saubion et Saint-Martin-de-Hinx : un accueil itinérant
+
+La communauté de communes Maremne Adour Côte-Sud (MACS) propose un [accueil itinérant](https://www.cc-macs.org/entreprendre-travailler/actualites-economiques/lieu-daccueil-enfants-parents-laep-itinerant/) aux familles de son territoire avec des enfants de moins de six ans, ainsi qu'aux futurs parents. Les rencontres se déroulent de 9h30 à 11h30 :
+
+- Lundi à Magescq, groupe scolaire, 15 avenue du Marensin.
+- Mardi à Saubion, rue de l'École.
+- Mercredi à Saint-Martin-de-Hinx, salle Pierre Devert, rue de l'Europe.
+
+Pas de séance pendant les vacances scolaires. Le [répertoire de MACS](https://www.cc-macs.org/au-quotidien/enfance/0-3-ans/je-cherche-un-lieu-dechange-parent-enfant/) indique également les accueils de Capbreton, Labenne, Soustons, Saint-Vincent-de-Tyrosse et Soorts-Hossegor. Contact du service itinérant : 07 86 72 52 74.
+
+### Pouillon et Peyrehorade : Tribulle
+
+Ce service du Pays d'Orthe et Arrigans reçoit les jeunes enfants accompagnés et les futurs parents. Deux lieux accueillent les familles :
+
+- Pouillon, Maison du Temps Libre, le lundi de 15h30 à 18h.
+- Peyrehorade, Maison de la petite enfance, 387 avenue du colonel Paul-Lartigue, le mercredi de 9h30 à 11h30.
+
+Tribulle ferme pendant les vacances scolaires. Le [calendrier officiel](https://www.pays-orthe-arrigans.fr/grandir-bien-vieillir/famille-et-parentalite/lieu-accueil-enfants-parents-tribulle) annonce la reprise les 4 et 6 janvier 2027, respectivement à Pouillon et Peyrehorade. Renseignements au 06 69 23 48 21.
+
+Vous habitez ailleurs dans le département ? La [carte interactive de la Caf](https://www.caf.fr/professionnels/offres-et-services/caf-des-landes/partenaires-locaux/carte-interactive-de-referencement-des-laep-landais) permet de repérer d'autres accueils proches de votre commune.
+
+## Pour découvrir de nouveaux jeux : les ludothèques
+
+Si vous souhaitez renouveler les jeux de votre enfant sans multiplier les achats, une ludothèque peut être particulièrement intéressante. Certaines proposent aussi des séances réservées aux tout-petits.
+
+À Dax, la [ludothèque municipale](https://www.dax.fr/point-d-interet/ludotheque/) est référencée au 3 rue du Palais, avec des jeux à découvrir sur place, des prêts à domicile et des moments parents-enfants. Le [Grand Dax](https://www.grand-dax.fr/point-d-interet/ludotheque/) indique aussi un accueil et des inscriptions au Pôle Enfance Famille Nelson Mandela, 6 rue de l'Hôpital. Les deux fiches donnent le même numéro, 05 24 62 70 39. Confirmez auprès du service le lieu de votre séance, les inscriptions et le tarif applicable avant votre déplacement.
+
+## Pour partager une activité ou trouver un accompagnement
+
+Un atelier parent-enfant convient davantage si vous souhaitez découvrir une activité précise avec votre tout-petit. À Dax, la [programmation familiale municipale](https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/accompagner-les-jeunes-et-les-familles/) propose notamment des rendez-vous à l'Espace Nelson Mandela et dans différents quartiers. Les dates sont diffusées dans le programme mensuel « Du temps pour vous ».
+
+Le [Département des Landes](https://www.landes.fr/maccompagne/famille/enfance/les-landes-accompagnent-les-parents) organise également, par l'intermédiaire de la Protection maternelle et infantile (PMI), des ateliers collectifs autour du portage et de l'éveil sensoriel. La PMI peut orienter les familles qui souhaitent un accompagnement plus individualisé.
+
+Si vous cherchez plutôt une assistante maternelle ou des renseignements sur les modes de garde, adressez-vous au relais petite enfance (RPE) de votre secteur. Le [RPE de MACS](https://www.cc-macs.org/au-quotidien/enfance/coin-des-parents/le-relais-petite-enfance-rpe-vous-accompagne/), par exemple, informe les parents et propose aussi des temps collectifs aux enfants accompagnés de leur assistante maternelle. Ces séances professionnelles ne sont pas à confondre avec les accueils libres des LAEP.
 
 ## Article source exact à préserver et améliorer
 
