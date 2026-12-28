@@ -709,9 +709,17 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
 - /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
 - /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
+- /articles/evenements/bapteme-de-parapente-a-saint-leu-en-famille-age-formules-et-atterrissage-sur-la-plage/ | Baptême de parapente à Saint-Leu en famille: âge, formules et atterrissage sur la plage | evenements | Saint-Leu, La Réunion, La Réunion
+- /articles/maison/logement-froid-ou-factures-d-energie-trop-lourdes-dans-les-yvelines-qui-appeler-selon-votre-situation/ | Logement froid ou factures d'énergie trop lourdes dans les Yvelines: qui appeler selon votre situation ? | maison | Yvelines, Île-de-France
+- /articles/sorties/zoo-de-mulhouse-en-famille-organiser-la-visite-selon-l-age-et-la-saison/ | Zoo de Mulhouse en famille: organiser la visite selon l'âge et la saison | sorties | Mulhouse, Haut-Rhin, Grand Est
+- /articles/sorties/palais-des-beaux-arts-de-lille-en-famille-le-musee-des-enfants-gratuit-puis-les-collections-pendant-les-travaux/ | Palais des Beaux-Arts de Lille en famille: le Musée des enfants gratuit, puis les collections pendant les travaux | sorties | Lille, Nord, Hauts-de-France
+- /articles/evenements/la-familia-dans-le-loir-et-cher-quels-spectacles-voir-en-famille-de-fevrier-a-mai-2027/ | La Familia dans le Loir-et-Cher: quels spectacles voir en famille de février à mai 2027 ? | evenements | Loir-et-Cher, Centre-Val de Loire
+- /articles/activites/marais-de-kaw-en-famille-sortie-de-jour-ou-nuit-des-caimans/ | Marais de Kaw en famille: sortie de jour ou nuit des caïmans ? | activites | Guyane, Guyane
 - /articles/evenements/a-saint-francois-decouvrir-la-pointe-des-chateaux-en-famille-de-la-grande-croix-aux-salines/ | À Saint-François, découvrir la Pointe des Châteaux en famille, de la grande croix aux salines | evenements | Saint-François, Guadeloupe, Guadeloupe
 - /articles/maison/poele-a-granules-ou-chaudiere-bois-dans-l-allier-les-aides-a-verifier-en-2027-avant-de-signer-un-devis/ | Poêle à granulés ou chaudière bois dans l'Allier: les aides à vérifier en 2027 avant de signer un devis | maison | Allier, Auvergne-Rhône-Alpes
+- /articles/voyages/biscuiterie-fossier-a-reims-en-famille-la-visite-du-biscuit-rose-en-semaine-seulement/ | Biscuiterie Fossier à Reims en famille: la visite du biscuit rose, en semaine seulement | voyages | Reims, Marne, Grand Est
 - /articles/cuisine/huitres-du-morbihan-en-famille-ostreapolis-degustation-et-version-gratinee/ | Huîtres du Morbihan en famille: Ostréapolis, dégustation et version gratinée | cuisine | Le Tour-du-Parc, Morbihan, Bretagne
+- /articles/sorties/bastia-en-famille-a-pied-du-vieux-port-a-la-citadelle-avec-ou-sans-guide/ | Bastia en famille à pied: du Vieux-Port à la citadelle, avec ou sans guide | sorties | Bastia, Haute-Corse, Corse
 - /articles/cuisine/confiserie-du-tech-a-cabestany-en-famille-voir-naitre-rousquilles-tourons-et-chocolats/ | Confiserie du Tech à Cabestany en famille: voir naître rousquilles, tourons et chocolats | cuisine | Cabestany, Pyrénées-Orientales, Occitanie
 - /articles/activites/chateau-de-langeais-en-famille-pont-levis-mariage-royal-et-parc-au-bord-de-la-loire/ | Château de Langeais en famille: pont-levis, mariage royal et parc au bord de la Loire | activites | Langeais, Indre-et-Loire, Centre-Val de Loire
 - /articles/cuisine/atelier-chocolat-a-arras-en-famille-deguster-ou-fabriquer-sa-tablette-aux-douceurs-de-louis/ | Atelier chocolat à Arras en famille: déguster ou fabriquer sa tablette aux Douceurs de Louis ? | cuisine | Arras, Pas-de-Calais, Hauts-de-France
@@ -731,14 +739,6 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/maison/debroussailler-sa-maison-en-corse-du-sud-les-50-metres-le-voisin-et-le-bon-moment/ | Débroussailler sa maison en Corse-du-Sud: les 50 mètres, le voisin et le bon moment | maison | Corse-du-Sud, Corse
 - /articles/activites/muma-au-havre-en-famille-monet-boudin-et-un-musee-entierement-reaccroche-face-a-la-mer/ | MuMa au Havre en famille: Monet, Boudin et un musée entièrement réaccroché face à la mer | activites | Le Havre, Seine-Maritime, Normandie
 - /articles/voyages/obernai-en-famille-vieille-ville-mont-sainte-odile-et-parc-de-la-leonardsau-le-temps-d-un-week-end/ | Obernai en famille: vieille ville, Mont Sainte-Odile et parc de la Léonardsau le temps d'un week-end | voyages | Obernai, Bas-Rhin, Grand Est
-- /articles/evenements/a-dembeni-courir-marcher-et-faire-la-fete-en-famille-a-la-plage-d-iloni/ | À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni | evenements | Dembéni, Mayotte, Mayotte
-- /articles/parentalite/relais-petite-enfance-dans-les-pyrenees-atlantiques-le-service-gratuit-a-contacter-avant-de-choisir-un-mode-d-accueil/ | Relais Petite Enfance dans les Pyrénées-Atlantiques: le service gratuit à contacter avant de choisir un mode d'accueil | parentalite | Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/evenements/oceanman-martinique-2027-en-famille-la-course-enfants-de-500-m-et-les-formats-pour-les-parents/ | OCEANMAN Martinique 2027 en famille: la course enfants de 500 m et les formats pour les parents | evenements | Martinique
-- /articles/maison/renover-sa-maison-dans-l-oise-par-ou-commencer-pour-ne-pas-perdre-les-aides/ | Rénover sa maison dans l'Oise: par où commencer pour ne pas perdre les aides | maison | Oise, Hauts-de-France
-- /articles/voyages/canyoning-a-langevin-en-famille-le-petit-galet-une-premiere-descente-sans-saut-obligatoire/ | Canyoning à Langevin en famille: le Petit Galet, une première descente sans saut obligatoire | voyages | Saint-Joseph, La Réunion, La Réunion
-- /articles/vie-pratique/velo-cargo-ou-longtail-a-nantes-en-famille-louer-avec-naolib-avant-d-acheter/ | Vélo cargo ou longtail à Nantes en famille: louer avec Naolib avant d'acheter | vie-pratique | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/maison/maison-en-pise-dans-l-ain-la-renover-sans-etouffer-ses-murs-en-terre/ | Maison en pisé dans l'Ain: la rénover sans étouffer ses murs en terre | maison | Ain, Auvergne-Rhône-Alpes
-- /articles/activites/phoques-en-baie-de-somme-en-famille-les-voir-au-hourdel-sans-les-deranger/ | Phoques en baie de Somme en famille: les voir au Hourdel sans les déranger | activites | Cayeux-sur-Mer, Somme, Hauts-de-France
 
 ### Historique Radar lié
 
@@ -798,6 +798,33 @@ Piste principale vérifiée, en solution de repli pratique quand les fréquences
 - Atoumod, calcul du prix du trajet et plafonnement 24 heures sur les réseaux urbains partenaires: https://atoumod.fr/ufaq/comment-est-calcule-le-prix-de-mon-trajet/
 - Demande d'abonnement commercial lignes express 122 et 216, tarification spécifique de la ligne 122: https://nomad.normandie.fr/sites/default/files/2026-07/2.16_demande_abonnement_commercial_EXPRESS_2026.pdf
 - Article Fam Space existant à distinguer et à lier en interne, tickets Twisto à Caen: https://www.fam-space.fr/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/
+
+
+### Publication en cours
+
+- Branche: automation/publication-region-20261228-0254-l-historial-jeanne-d-arc-a-rouen-en-famille-titre-de-travail-historial
+- HEAD: publication: phase 1 l-historial-jeanne-d-arc-a-rouen-en-famille-titre-de-travail-historial
+
+## Sujet retenu
+L'Historial Jeanne d'Arc à Rouen en famille. Titre de travail : « Historial Jeanne d'Arc à Rouen en famille : parcours, âge des enfants et billet ou Rouen Pass ». Angle : une sortie d'intérieur utile toute l'année au pied de la cathédrale, qui aide les parents à décider selon l'âge des enfants, puis à choisir entre billet seul, tarif Tribu et Rouen Pass sans payer un pass inutile. L'Historial, installé dans le palais de l'Archevêché où s'est tenu le procès, propose un parcours numérique de salle en salle sur l'enquête de réhabilitation menée par Jean Juvénal des Ursins, suivi d'une « mythothèque » sur la construction du mythe de Jeanne d'Arc.
+
+## Besoin du lecteur
+Comprendre ce que vivent concrètement les enfants pendant le parcours (projections, voix, durée, départs), à partir de quel âge le sujet du procès et du bûcher passe bien, ce qui existe pour les 3-6 ans et les 7-12 ans, combien coûte une famille selon sa composition, quand venir (fermeture le lundi, dernier départ), et comment combiner la visite avec la cathédrale, le Gros-Horloge et le centre historique dans une journée ou un week-end à Rouen.
+
+## Valeur éditoriale
+Distinguer le parcours numérique principal, plutôt adapté aux enfants en âge de suivre un récit historique, des formats famille dédiés : parcours enfant audioguidé 7-12 ans, ateliers sur réservation type « Historial des tout-petits » 3-6 ans et ateliers créatifs dès 7 ans. Donner le calcul honnête billet contre pass : le tarif Tribu peut rendre le Rouen Pass peu intéressant pour une famille qui ne fait que l'Historial, alors que le pass devient pertinent si l'on ajoute visite guidée, Gros-Horloge, Aître Saint-Maclou et transports illimités. Signaler que les musées de Rouen sont gratuits, ce qui change le calcul, et que le petit train du pass est saisonnier. Ne pas confondre avec la Cité Immersive Viking déjà traitée le 22 décembre 2026, ni refaire l'abbaye de Jumièges traitée le 13 décembre 2026, seulement mentionnée comme inclusion du pass.
+
+## Affiliation
+- GetYourGuide, « Official Rouen City Pass 24h, 48h, 72h » : offre vérifiée le 28 décembre 2026, pass dématérialisé incluant l'Historial Jeanne d'Arc, le Gros-Horloge, l'abbaye de Jumièges, la Maison Sublime, des visites guidées, le petit train et les transports en commun illimités ; activation à la première utilisation pour 24, 48 ou 72 heures. URL exacte : https://www.getyourguide.com/rouen-l32677/official-rouen-city-pass-24h-48h-72h-t649848/
+- Aucun billet Historial seul vérifié chez Tiqets ou GetYourGuide lors de cette recherche : ne pas inventer d'offre billet seul partenaire, le pass est la piste billets.
+- Hébergement secondaire pour un week-end : candidat familial repéré, Novotel Suites Rouen Normandie, 10 quai de Boisguilbert à Rouen, suites d'environ 30 m² avec canapé-lit et kitchenette, aire de jeux enfants. Aucune fiche partenaire exacte (booking.com, expedia.fr ou agoda.com) n'a été confirmée avec une URL exacte pendant cette phase : la phase suivante doit retrouver et vérifier la fiche exacte du même établissement avant tout lien, sans transformer une URL expedia.com en expedia.fr.
+
+## Sources de départ
+- Rouen Tourisme, fiche Historial Jeanne d'Arc (description, tarifs 12 € / 9 € / Tribu 36 €, horaires mardi-dimanche 10 h-19 h, dernier départ 17 h 15, fermé lundi, 25 décembre, 1er janvier et 1er mai) : https://www.visiterouen.com/offres/historial-jeanne-darc-rouen-fr-3951598/
+- Rouen Tourisme, page Rouen Pass (inclusions, prix standard des sites, transports illimités, activation) : https://www.visiterouen.com/rouen-pass/
+- Rouen Sites et Monuments, billetterie et activités (parcours numérique, parcours enfant 7-12 ans, ateliers tout-petits et créatifs, réservation) : https://rouen-sitesetmonuments.tickeasy.com/fr-FR/produits
+- Rouen Sites et Monuments, programmation des vacances de Noël (exemples d'ateliers famille datés) : https://www.rouen-sitesetmonuments.fr/evenement/programmation-des-vacances-de-noel/
+- Points à revérifier en phase 2 auprès de l'exploitant avant rédaction : tarifs en vigueur à la date de publication (un ancien document officiel affichait 11 € / 8 € / 32 € contre 12 € / 9 € / 36 € chez Rouen Tourisme), gratuité des moins de 6 ans et des familles monoparentales, prix enfant éventuel du Rouen Pass, accessibilité et état de l'ascenseur, durée réelle du parcours.
 
 
 ### Destination en cours
