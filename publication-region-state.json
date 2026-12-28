@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261228-1054-dinos-alive-a-portet-sur-garonne-aux-portes-de-toulouse-haute-garonne-",
+  "lastProcessedCommit": "30966d2a8f8ed23c5850b69c1a5d581dd9420871"
 }
