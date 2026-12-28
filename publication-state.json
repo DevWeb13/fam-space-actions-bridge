@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261228-0215-les-cars-nomad-dans-le-calvados-pour-les-familles-quelles-lignes-serve",
+  "lastProcessedCommit": "a889361330a9ffb97ab33c3c02d7f2d0f9285782"
 }
