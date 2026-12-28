@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261228-0254-l-historial-jeanne-d-arc-a-rouen-en-famille-titre-de-travail-historial",
+  "lastProcessedCommit": "d7db5fb4ec1f6e1774ebc7c0eeb5a3d89738a616"
 }
