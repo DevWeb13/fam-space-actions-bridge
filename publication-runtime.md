@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,78 +14,134 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Nord
 - Région: Hauts-de-France
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Transvilles dans le Valenciennois : la gratuité prend fin le 31 décembre 2026, que doivent prévoir les familles dès le 1er janvier 2027 ? Titre de travail : « Transvilles redevient payant le 1er janvier : le titre à choisir pour chaque membre de la famille ». Angle : après trois mois de gratuité totale (1er octobre au 31 décembre 2026) sur les bus, tramways et services Flex des 82 communes de Valenciennes Métropole et de la Porte du Hainaut, le réseau retrouve sa tarification habituelle. L'article aide chaque famille à déterminer, personne par personne, qui continue de voyager gratuitement ou à prix réduit et qui doit racheter un titre, sans se faire surprendre à la rentrée de janvier.
-
-## Besoin du lecteur
-Comprendre ce qui change concrètement le 1er janvier 2027 et quoi faire avant : les moins de 25 ans du territoire gardent le Pass&Go illimité (20 € de frais de dossier par an, valable du 1er septembre au 31 août, demande en ligne uniquement, justificatifs et délai d'environ 15 jours, valable seulement après télédistribution sur la carte) ; les 25 à 64 ans aux revenus modestes peuvent viser le Pass City (13,20 € à 26,20 € par mois selon les revenus, attestation du CCAS) ; les familles nombreuses et demandeurs d'emploi ont le carnet TransEco (10 titres à 9,40 € sur justificatif, dont la carte SNCF famille nombreuse) ; les plus de 65 ans non imposables renouvellent le Pass Senior pour l'année civile via le CCAS ; les autres comparent Transval 1 (1,60 € l'heure), Transval 2 (2,90 € pour 1 ou 2 personnes), Transval 10 (12 €), la journée à 3,80 €, le Pass Lib mensuel à 38,50 € et le Pass Elit annuel à 360 €. Le lecteur doit aussi savoir que les titres sont en vente depuis le 16 décembre 2026, que la validation reste obligatoire à chaque montée et en correspondance, que les enfants doivent chacun avoir un titre, que les abonnements annuels payés comptant sont prolongés de trois mois, que certains titres Transvilles restent valables sur les TER du périmètre (mais pas le Pass Gratuité), et où acheter : agences, distributeurs, boutique en ligne, dépositaires, application TixiPASS ou carte bancaire sans contact (Pass CB).
-
-## Valeur éditoriale
-Sujet d'actualité immédiate et durable : la bascule a lieu dans quelques jours, puis la grille tarifaire reste la référence des familles du Valenciennois toute l'année 2027. Fam Space apporte le tri par profil familial (enfant, ado, parent qui travaille, parent aux revenus modestes, famille nombreuse, grand-parent) et les pièges à éviter : Pass&Go non valable avant activation sur la carte, demande en ligne seulement, attestation CCAS à obtenir avant l'agence pour le Pass City et le Pass Senior, renouvellement du Pass Senior à l'année civile, anciens titres Transval toujours valables, support à conserver. Aucun article récent du Nord ne couvre Valenciennes ni ce réseau ; les sujets écartés ce passage : parkings gratuits MEL (terminés le 20 décembre), aides Vacaf Caf du Nord 2026 (droit en fin de course, conditions 2027 non publiées), C'ART Tribu (déjà publié en septembre), musées départementaux gratuits le premier dimanche (recoupe MusVerre et Forum des Sciences récents).
-
-## Affiliation
-Aucune offre partenaire pertinente après vérification. Le sujet est une démarche de transport local du quotidien : aucun billet d'attraction (recherche GetYourGuide sur Valenciennes sans offre familiale adaptée), aucun hébergement, location de voiture ou transfert n'a de lien naturel avec le choix d'un titre Transvilles. Ne pas forcer de lien d'affiliation dans cet article.
-
-## Sources de départ
-- Transvilles, page officielle de la fin de la gratuité et du retour des titres le 1er janvier 2027 : https://www.transvilles.com/pass-gratuite/
-- Transvilles, gamme tarifaire officielle (Pass&Go, Pass Lib, Pass Elit, Transval, TransEco, Pass City, Pass Senior) : https://www.transvilles.com/la-gamme-tarifaire/
-- Transvilles, page officielle du Pass&Go (conditions, demande en ligne, justificatifs, activation) : https://www.transvilles.com/votre-abonnement-passgo/
-- TER Hauts-de-France, titres Transvilles valables sur TER et exclusion du Pass Gratuité : https://www.ter.sncf.com/hauts-de-france/tarifs-cartes/autres-tarifs-ter/tarifs-transports-en-commun/voyager-en-ter-aux-tarifs-transvilles
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "bons-plans"
+title: "Transvilles redevient payant le 1er janvier: le titre à choisir pour chaque membre de la famille"
+subtitle: "Pass&Go, Pass City, TransEco, Pass Senior ou Transval: qui garde un tarif réduit dans le Valenciennois et qui doit racheter un titre"
+summary: "La gratuité Transvilles prend fin le 31 décembre 2026. Voici le titre à prévoir dès le 1er janvier 2027 pour chaque membre de la famille."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Transvilles gratuit fin 31 décembre 2026"
+  - "tarifs Transvilles 2027 Valenciennes"
+  - "Pass&Go moins de 25 ans Valenciennois"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Valenciennes"
+  department: "Nord"
+  region: "Hauts-de-France"
+reviewAt: "2027-08-15"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Transvilles, fin de la gratuité et retour des titres le 1er janvier 2027"
+    url: "https://www.transvilles.com/pass-gratuite/"
+  - title: "Transvilles, gamme tarifaire officielle"
+    url: "https://www.transvilles.com/la-gamme-tarifaire/"
+  - title: "Transvilles, abonnement Pass&Go"
+    url: "https://www.transvilles.com/votre-abonnement-passgo/"
+  - title: "TER Hauts-de-France, titres Transvilles valables sur TER"
+    url: "https://www.ter.sncf.com/hauts-de-france/tarifs-cartes/autres-tarifs-ter/tarifs-transports-en-commun/voyager-en-ter-aux-tarifs-transvilles"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Depuis le 1er octobre 2026, les bus, les tramways et les services Flex de Transvilles sont gratuits dans les 82 communes de Valenciennes Métropole et de la Porte du Hainaut. Cette parenthèse se referme le 31 décembre 2026: dès le 1er janvier 2027, chacun devra de nouveau voyager avec un titre ou un abonnement valide, enfants compris. Les titres habituels sont en vente depuis le 16 décembre 2026, mieux vaut donc régler la question avant la rentrée de janvier plutôt qu'au pied du tramway, comme l'annonce [Transvilles sur sa page dédiée](https://www.transvilles.com/pass-gratuite/).
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+La bonne nouvelle, c'est que tout le monde ne repart pas au tarif plein. Selon l'âge et les revenus, plusieurs membres de la famille peuvent continuer à voyager gratuitement ou à prix réduit. Voici le tri à faire, personne par personne.
+
+## Les moins de 25 ans: le Pass&Go reste la priorité
+
+Si votre enfant ou votre ado a moins de 25 ans au 1er septembre et habite l'une des 82 communes du territoire, il peut bénéficier du Pass&Go: voyages illimités sur tout le réseau, du 1er septembre au 31 août, pour 20 € de frais de dossier par an. C'est de loin le titre le plus avantageux de la famille, à condition de ne pas rater la démarche.
+
+La demande se fait uniquement en ligne, avec une photo d'identité, une pièce d'identité et un justificatif de domicile, et les 20 € se règlent le jour de la demande. Comptez environ 15 jours de traitement une fois le dossier complet. Surtout, le Pass&Go n'est valable qu'une fois chargé à distance sur la carte: tant que l'e-mail de confirmation d'activation n'est pas arrivé, ou tant que la carte n'a pas été reçue pour une première demande, il faut un autre titre valide pour voyager. L'activation se fait ensuite à la première validation dans un véhicule Transvilles ou à un distributeur en station de tramway, pas sur un valideur de gare SNCF. Tous les détails sont sur [la page officielle du Pass&Go](https://www.transvilles.com/votre-abonnement-passgo/).
+
+## Les parents aux revenus modestes: Pass City et TransEco
+
+Pour les 25 à 64 ans qui habitent le territoire, le Pass City donne un mois de voyages pour 13,20 € à 26,20 € selon les revenus. Il faut d'abord obtenir une attestation du CCAS de sa commune, puis se présenter en agence Transvilles: l'ordre des démarches compte, car sans l'attestation, l'agence ne peut pas délivrer le titre.
+
+Les familles nombreuses et les demandeurs d'emploi peuvent aussi regarder du côté du carnet TransEco: 10 titres pour 9,40 €, chaque titre valable une heure pour une ou plusieurs personnes, sur présentation d'un justificatif comme la carte SNCF famille nombreuse. Pour une sortie en famille le week-end, c'est souvent plus intéressant que d'acheter un ticket par personne.
+
+## Les grands-parents: le Pass Senior se renouvelle à l'année civile
+
+Les plus de 65 ans non imposables qui habitent le territoire peuvent bénéficier du Pass Senior, valable du 1er janvier au 31 décembre, au prix fixé par leur CCAS et sur présentation de son attestation. Comme il suit l'année civile, le renouvellement se joue justement maintenant, pour toute l'année 2027. Là aussi, commencez par le CCAS, puis passez en agence.
+
+## Les autres adultes: comparer avant de payer
+
+Pour un parent qui prend le tramway tous les jours pour travailler, deux abonnements se comparent: le Pass Lib mensuel à 38,50 €, valable un mois à partir de la première validation, et le Pass Elit annuel à 360 €, valable un an à partir de la date choisie. L'annuel revient à 30 € par mois, mais il engage sur douze mois.
+
+Pour des trajets occasionnels, les titres Transval restent la solution simple: 1,60 € pour une personne pendant une heure, 2,90 € pour une ou deux personnes pendant une heure, 12 € le carnet de 10 titres, et 3,80 € le titre journée pour une personne. Le Transval 2 mérite un coup d'œil pour un parent qui voyage avec un enfant: un seul titre couvre les deux pendant une heure. Ces tarifs figurent dans [la gamme tarifaire officielle de Transvilles](https://www.transvilles.com/la-gamme-tarifaire/). Si vous aviez encore d'anciens titres Transval sur un support, ils restent valables après le 31 décembre 2026.
+
+## Ce qu'il ne faut pas oublier le 1er janvier
+
+La validation reste obligatoire à chaque montée, y compris en correspondance, quel que soit le titre: Pass&Go, abonnement ou ticket unitaire. Chaque voyageur, enfant compris, doit avoir son propre titre valide, sauf les formules prévues pour plusieurs personnes comme le Transval 2 ou le TransEco.
+
+Si vous aviez payé un abonnement annuel comptant avant la gratuité, il est prolongé automatiquement de trois mois, sans démarche ni remboursement. Conservez aussi votre carte Pass Pass ou votre ticket rechargeable actuel: il servira à charger les nouveaux titres.
+
+Côté achat, les titres sont disponibles en agence, aux distributeurs automatiques, chez les dépositaires et sur la boutique en ligne de Transvilles, qui permet aussi de recharger sa carte Pass Pass sans se déplacer. Pour un trajet ponctuel, l'application TixiPASS permet d'acheter et de valider depuis son téléphone, et le Pass CB transforme la carte bancaire sans contact en titre de transport sur les valideurs dédiés à bord. Attention toutefois: le Pass City, le Pass Senior et les tarifs solidaires passent par les agences, attestation du CCAS en main.
+
+## Et si vous prenez aussi le TER ?
+
+Certains titres Transvilles restent valables sur les TER entre les gares du périmètre de Valenciennes Métropole et de la Porte du Hainaut: le Pass&Go, le Pass Elit annuel, le Pass Lib mensuel, le Pass City, le Pass Senior et le Transval journée sur carte nominative. Ils doivent être chargés sur une carte Pass Pass et validés à la montée sur un valideur SNCF. En revanche, le Pass Gratuité ne donne aucun droit sur les TER ni sur les lignes régionales, et il s'éteint de toute façon le 31 décembre. La liste exacte est publiée par [TER Hauts-de-France](https://www.ter.sncf.com/hauts-de-france/tarifs-cartes/autres-tarifs-ter/tarifs-transports-en-commun/voyager-en-ter-aux-tarifs-transvilles).
+
+En résumé, le réflexe avant le 1er janvier tient en trois vérifications: le Pass&Go est-il bien actif sur la carte des moins de 25 ans, les attestations CCAS sont-elles prêtes pour le Pass City ou le Pass Senior, et chaque adulte sans tarif réduit a-t-il son abonnement ou ses titres Transval en poche. Une fois ce tri fait, la rentrée de janvier se passera sans mauvaise surprise au valideur.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,4 +170,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
