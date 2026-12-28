@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -63,915 +62,268 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Pilao mahorais au poulet: une recette familiale de riz aux épices"
+subtitle: Des ingrédients pour six, une cuisson en cocotte et des variantes douces pour les enfants.
+summary: Préparez un pilao de Mayotte au poulet pour six personnes, avec des épices douces, une cuisson expliquée et des conseils pour cuisiner en famille.
+slug: pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices
+status: published
+publishedAt: 2026-12-03T12:04:58+01:00
+updatedAt: null
+category: cuisine
+readingTime: 6
+location:
+  city: ""
+  department: Mayotte
+  region: Mayotte
+topic:
+  key: cuisine|mayotte|pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices|2026
+  keywords:
+    - pilao mahorais poulet
+    - recette pilao Mayotte
+    - riz épicé au poulet
+image:
+  src: /images/articles/2026/12/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices.webp
+  alt: Assiette de riz pilaf épicé et de poulet, photographie illustrative d’un plat apparenté
+sources:
+  - title: Enseignement agricole, Dégustons le monde, Pilao de poulet de Mayotte, p. 21
+    url: https://chlorofil.fr/fileadmin/user_upload/03-actions/citoyennete/degustons-recettes.pdf#page=21
+  - title: Mayotte Tourisme, La cannelle, une écorce vertueuse
+    url: https://www.mayotte-tourisme.com/explorez/terre-de-traditions/la-route-aux-epices/la-cannelle-une-ecorce-vertueuse/
+  - title: ANSES, En cuisine, le meilleur ingrédient, c'est l'hygiène !
+    url: https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene
+  - title: ANSES, Qu'est-ce que Bacillus cereus et comment s'en prémunir ?
+    url: https://www.anses.fr/fr/article/qu-est-ce-que-bacillus-cereus-et-comment-s-en-premunir
+  - title: Gouvernement du Québec, Cuisson des aliments et températures internes
+    url: https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/preparation-aliments-cuisson-securitaires/cuisson-temperatures-internes
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/cuisine/(2026)/(12)/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/index.md
+  targetSha: c541b6284a5d43a890c73063f59aa68937653e63
+  targetUrl: /articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/
+  decision: Choisir entre pilao au poulet et pilao au bœuf, adapter les quantités à sa famille et doser les épices sans pimenter le plat des enfants
+  affiliationPotential: "Absence d'affiliation naturelle: recette maison, aucun hébergement ni billet pertinent"
+  gsc:
+    retrievedAt: 2026-12-28T01:22:48.327Z
+    dataThrough: 2026-12-26
+    signal: coverage_loss
+    basis: "Visibilité récente : 178 impressions sur trois jours, puis 60 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.186), sans recul de classement comparable établi."
+    peakStart: 2026-12-15
+    peakEnd: 2026-12-17
+    recentStart: 2026-12-24
+    recentEnd: 2026-12-26
+    peakImpressions: 178
+    recentImpressions: 60
+    commonQueries: 2
+    positionDelta: 0.81
+    impressionRatio: 0.186
+    focusQueries:
+      - pilao
+      - pilao plat
+      - pilao mayotte
+      - riz pilao
+      - pilao poulet
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+Refresh de l'article pilao mahorais au poulet: répondre aussi à l'intention générique « pilao / riz pilao » en expliquant le plat et ses deux viandes, sans changer la recette de base au poulet.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+C'est le candidat rapidDrop le mieux classé du snapshot, en perte de couverture sur des requêtes génériques, sans recul de classement comparable établi. L'article actuel ne traite que le poulet désossé pour six personnes, alors que sa propre source de départ cite poulet ou bœuf: un lecteur qui cherche simplement « pilao » ne sait ni ce qui définit le plat, ni comment l'adapter.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+Comprendre ce qu'est un pilao, choisir poulet ou bœuf selon le temps disponible, adapter les quantités à 4 ou 6 personnes et obtenir un riz parfumé mais doux pour les enfants.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+- Ajouter une courte présentation du pilao: riz cuit dans la sauce tomate-oignon-épices avec la viande, plat familial de Mayotte et des Comores, sans en faire un biryani ni une paëlla.
+- Ajouter la variante bœuf: morceau à mijoter, pré-cuisson nettement plus longue que le poulet avant l'ajout du riz, à vérifier sur les sources de départ; ne pas promettre le même temps total.
+- Donner les quantités pour 4 personnes en plus des 6 actuelles, liquide compris, en gardant l'avertissement d'ajustement selon le riz.
+- Clarifier les épices: cumin et cannelle de la version actuelle, variantes au curcuma ou au safran citées par les sources, sans confondre curcuma et safran; piment toujours à part.
+- Préserver intégralement: mention « adaptée, non testée en cuisine par la rédaction », hygiène du poulet cru, cuisson à cœur à 74 °C, dépannage riz trop sec ou trop mou, conservation des restes et risque Bacillus cereus, participation des enfants hors viande crue et cocotte chaude.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+- Livret pédagogique « Dégustons le monde » déjà cité dans l'article (chlorofil.fr): poulet ou bœuf, riz, tomate, oignons, cumin.
+- Mayotte Tourisme, déjà cité dans l'article: cannelle et plat typique.
+- Page gastronomie Mayotte de Corsair (flycorsair.com/fr/destination/mayotte/gastronomie): bœuf ou poulet cuits au préalable dans une sauce safran, oignon, tomate, cannelle, girofle, parfois curcuma et piment. Source secondaire, à recouper, jamais seule pour un temps de cuisson.
+- ANSES et gouvernement du Québec déjà cités pour l'hygiène et les 74 °C: les conserver.
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+Aucune. Ne pas ajouter d'hébergement: le sujet est une recette maison sans logique de déplacement.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+- Conserver le lien existant vers les ateliers de cuisine mahoraise en famille à Chiconi, avec sa réserve de disponibilité.
+- Ne pas créer d'article séparé « pilao au bœuf »: la variante tient dans cette page.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+## Article source exact à préserver et améliorer
 
-## Catégories éditoriales autorisées
+Chemin: src/routes/articles/cuisine/(2026)/(12)/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/index.md
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+---
+title: "Pilao mahorais au poulet: une recette familiale de riz aux épices"
+subtitle: Des ingrédients pour six, une cuisson en cocotte et des variantes douces pour les enfants.
+summary: Préparez un pilao de Mayotte au poulet pour six personnes, avec des épices douces, une cuisson expliquée et des conseils pour cuisiner en famille.
+slug: pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices
+status: published
+publishedAt: 2026-12-03T12:04:58+01:00
+updatedAt: null
+category: cuisine
+readingTime: 6
+location:
+  city: ""
+  department: Mayotte
+  region: Mayotte
+topic:
+  key: cuisine|mayotte|pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices|2026
+  keywords:
+    - pilao mahorais poulet
+    - recette pilao Mayotte
+    - riz épicé au poulet
+image:
+  src: "/images/articles/2026/12/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices.webp"
+  alt: "Assiette de riz pilaf épicé et de poulet, photographie illustrative d’un plat apparenté"
+sources:
+  - title: Enseignement agricole, Dégustons le monde, Pilao de poulet de Mayotte, p. 21
+    url: https://chlorofil.fr/fileadmin/user_upload/03-actions/citoyennete/degustons-recettes.pdf#page=21
+  - title: Mayotte Tourisme, La cannelle, une écorce vertueuse
+    url: https://www.mayotte-tourisme.com/explorez/terre-de-traditions/la-route-aux-epices/la-cannelle-une-ecorce-vertueuse/
+  - title: ANSES, En cuisine, le meilleur ingrédient, c'est l'hygiène !
+    url: https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene
+  - title: ANSES, Qu'est-ce que Bacillus cereus et comment s'en prémunir ?
+    url: https://www.anses.fr/fr/article/qu-est-ce-que-bacillus-cereus-et-comment-s-en-premunir
+  - title: Gouvernement du Québec, Cuisson des aliments et températures internes
+    url: https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/preparation-aliments-cuisson-securitaires/cuisson-temperatures-internes
+---
 
-## Snapshot GSC préparé
+À Mayotte, le pilao est un plat de riz cuit avec de la viande, des tomates et des épices. Sa particularité ? Le riz prend le goût de la sauce pendant la cuisson, plutôt que d'être simplement servi à côté du poulet. C'est un repas généreux à partager, sans avoir besoin de préparer plusieurs accompagnements.
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-28T01:22:48.327Z",
-  "dataThrough": "2026-12-26",
-  "from": "2026-11-29",
-  "refresh": [
-    {
-      "url": "/articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/",
-      "title": "Pilao mahorais au poulet: une recette familiale de riz aux épices",
-      "category": "cuisine",
-      "publishedAt": "2026-12-03T12:04:58+01:00",
-      "location": {
-        "city": "",
-        "department": "Mayotte",
-        "region": "Mayotte"
-      },
-      "ageDays": 25,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 178,
-      "recentImpressions": 60,
-      "score": 354,
-      "signal": "coverage_loss",
-      "basis": "Visibilité récente : 178 impressions sur trois jours, puis 60 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.186), sans recul de classement comparable établi.",
-      "commonQueries": 2,
-      "positionDelta": 0.81,
-      "impressionRatio": 0.186,
-      "focusQueries": [
-        "pilao",
-        "pilao plat",
-        "pilao mayotte",
-        "riz pilao",
-        "pilao poulet"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/",
-      "title": "Montluçon sans voiture: bus Maelis et transport à la demande en famille",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-30T14:58:43+01:00",
-      "location": {
-        "city": "Montluçon",
-        "department": "Allier",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 28,
-      "rapidDrop": true,
-      "peakStart": "2026-12-06",
-      "peakEnd": "2026-12-08",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 86,
-      "recentImpressions": 30,
-      "score": 168,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 86 impressions sur trois jours, puis 30 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.371,
-      "focusQueries": [
-        "bus maelis",
-        "maelis bus",
-        "bus",
-        "bus montluçon",
-        "maelis transport à la demande"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/",
-      "title": "Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille",
-      "category": "bons-plans",
-      "publishedAt": "2026-11-28T15:00:26+01:00",
-      "location": {
-        "city": "",
-        "department": "Bas-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-12-01",
-      "peakEnd": "2026-12-03",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 51,
-      "recentImpressions": 14,
-      "score": 111,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 51 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.2,
-      "focusQueries": [
-        "abonnement médiathèque strasbourg",
-        "carte médiathèque strasbourg",
-        "carte passerelle strasbourg",
-        "mediatheque lingolsheim ouverture",
-        "mediatheque strasbourg"
-      ]
-    },
-    {
-      "url": "/articles/sorties/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/",
-      "title": "Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores",
-      "category": "sorties",
-      "publishedAt": "2026-12-16T23:55:01+01:00",
-      "location": {
-        "city": "Macouria",
-        "department": "Guyane",
-        "region": "Guyane"
-      },
-      "ageDays": 12,
-      "rapidDrop": true,
-      "peakStart": "2026-12-19",
-      "peakEnd": "2026-12-21",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 49,
-      "recentImpressions": 17,
-      "score": 96,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 49 impressions sur trois jours, puis 17 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.059,
-      "focusQueries": [
-        "vanille guyane",
-        "maison de la vanille guyane",
-        "maison de la vanille macouria",
-        "jardin botanique macouria",
-        "orquidee"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
-      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
-      "category": "vie-pratique",
-      "publishedAt": "2026-12-14T12:03:27+01:00",
-      "location": {
-        "city": "",
-        "department": "Yonne",
-        "region": "Bourgogne-Franche-Comté"
-      },
-      "ageDays": 14,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 23,
-      "recentImpressions": 1,
-      "score": 66,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "LAEP Yonne",
-        "lieu accueil enfants parents Yonne",
-        "LAEP Auxerre",
-        "Espaces Parenthèses Yonne Nord"
-      ]
-    },
-    {
-      "url": "/articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/",
-      "title": "Le lagon de Mayotte en famille: choisir sa journée en bateau",
-      "category": "activites",
-      "publishedAt": "2026-12-13T08:11:24+01:00",
-      "location": {
-        "city": "",
-        "department": "",
-        "region": "Mayotte"
-      },
-      "ageDays": 15,
-      "rapidDrop": true,
-      "peakStart": "2026-12-18",
-      "peakEnd": "2026-12-20",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 30,
-      "recentImpressions": 10,
-      "score": 60,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 30 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "lagon de Mayotte en famille",
-        "sortie bateau Mayotte",
-        "excursion avec enfants"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/",
-      "title": "Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ?",
-      "category": "bons-plans",
-      "publishedAt": "2026-12-11T08:04:06+01:00",
-      "location": {
-        "city": "",
-        "department": "Haut-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 17,
-      "rapidDrop": true,
-      "peakStart": "2026-12-13",
-      "peakEnd": "2026-12-15",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 28,
-      "recentImpressions": 9,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 28 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Pass Alsace Hiver",
-        "sorties famille Haut-Rhin",
-        "musées Colmar",
-        "zoo Mulhouse"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/",
-      "title": "Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-09T15:57:41+01:00",
-      "location": {
-        "city": "",
-        "department": "Landes",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 19,
-      "rapidDrop": true,
-      "peakStart": "2026-12-14",
-      "peakEnd": "2026-12-16",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 23,
-      "recentImpressions": 4,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "LAEP Landes",
-        "ludothèque Dax",
-        "activités parents enfants Landes",
-        "petite enfance Mont-de-Marsan"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/ludotheque-ricochet-a-sainte-sigolene-jouer-et-emprunter-en-famille/",
-      "title": "Ludothèque Ricochet à Sainte-Sigolène: jouer et emprunter en famille",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-17T09:03:25+01:00",
-      "location": {
-        "city": "Sainte-Sigolène",
-        "department": "Haute-Loire",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 41,
-      "rapidDrop": true,
-      "peakStart": "2026-12-21",
-      "peakEnd": "2026-12-23",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 21,
-      "recentImpressions": 2,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "ludothèque Ricochet Sainte-Sigolène",
-        "emprunter jeux Haute-Loire",
-        "ludothèque famille"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/",
-      "title": "Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents",
-      "category": "parentalite",
-      "publishedAt": "2026-12-20T21:14:44+01:00",
-      "location": {
-        "city": "Amiens",
-        "department": "Somme",
-        "region": "Hauts-de-France"
-      },
-      "ageDays": 8,
-      "rapidDrop": true,
-      "peakStart": "2026-12-21",
-      "peakEnd": "2026-12-23",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 24,
-      "recentImpressions": 7,
-      "score": 51,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 24 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Maison des premiers liens Amiens",
-        "jeunes parents Somme",
-        "1000 premiers jours"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/",
-      "title": "Où rencontrer d’autres parents avec un tout-petit à Limoges ?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-13T13:59:54+01:00",
-      "location": {
-        "city": "Limoges",
-        "department": "Haute-Vienne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 15,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 20,
-      "recentImpressions": 3,
-      "score": 51,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "lieu accueil enfants parents Limoges",
-        "LAEP Limoges",
-        "rencontrer autres parents Limoges",
-        "Espace PMI Limoges"
-      ]
-    },
-    {
-      "url": "/articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/",
-      "title": "Spectacles pour enfants à Nantes: vacances de février et mars 2027",
-      "category": "evenements",
-      "publishedAt": "2026-11-28T01:57:17+01:00",
-      "location": {
-        "city": "Nantes",
-        "department": "Loire-Atlantique",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-01",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 63,
-      "recentImpressions": 14,
-      "score": 147,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 63 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "spectacles enfants Nantes février 2027",
-        "vacances hiver Nantes",
-        "théâtre jeune public Nantes"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 358,
-      "recentClicks": 24,
-      "recentPosition": 2.637,
-      "retention": 0.962
-    },
-    {
-      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
-      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
-      "category": "evenements",
-      "recentImpressions": 151,
-      "recentClicks": 12,
-      "recentPosition": 5.927,
-      "retention": 1.086
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "recentImpressions": 874,
-      "recentClicks": 11,
-      "recentPosition": 8.466,
-      "retention": 0.92
-    },
-    {
-      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
-      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
-      "category": "vie-pratique",
-      "recentImpressions": 436,
-      "recentClicks": 8,
-      "recentPosition": 5.782,
-      "retention": 11.179
-    },
-    {
-      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
-      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
-      "category": "evenements",
-      "recentImpressions": 1129,
-      "recentClicks": 7,
-      "recentPosition": 7.198,
-      "retention": 4.462
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 580,
-      "recentClicks": 6,
-      "recentPosition": 7.653,
-      "retention": 1.176
-    },
-    {
-      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
-      "title": "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier",
-      "category": "evenements",
-      "recentImpressions": 354,
-      "recentClicks": 6,
-      "recentPosition": 6.811,
-      "retention": 1.978
-    },
-    {
-      "url": "/articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/",
-      "title": "Luminéales du Thabor 2026 à Rennes: tarifs, horaires et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 257,
-      "recentClicks": 6,
-      "recentPosition": 7.21,
-      "retention": 1.195
-    },
-    {
-      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
-      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
-      "category": "voyages",
-      "recentImpressions": 4364,
-      "recentClicks": 5,
-      "recentPosition": 8.096,
-      "retention": 1.693
-    },
-    {
-      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
-      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
-      "category": "evenements",
-      "recentImpressions": 747,
-      "recentClicks": 5,
-      "recentPosition": 8.905,
-      "retention": 1.361
-    }
-  ],
-  "excluded": {
-    "expired": 257,
-    "cooling": 85
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+Une [recette mahoraise recueillie dans le livret pédagogique *Dégustons le monde*](https://chlorofil.fr/fileadmin/user_upload/03-actions/citoyennete/degustons-recettes.pdf#page=21) associe poulet ou bœuf, riz, tomate, oignons et cumin. D'autres versions jouent davantage sur les épices: [Mayotte Tourisme cite notamment la cannelle](https://www.mayotte-tourisme.com/explorez/terre-de-traditions/la-route-aux-epices/la-cannelle-une-ecorce-vertueuse/). Il n'y a pas une seule façon de préparer ce plat familial.
 
-## Catalogue ciblé (doublons et publications récentes)
+La version ci-dessous privilégie le poulet désossé, un parfum doux et une cuisson dans une seule cocotte. Elle est **adaptée à partir des sources citées, et non testée en cuisine par la rédaction**: les quantités de liquide restent à ajuster selon le riz et le récipient.
 
-### Articles comparables et publications récentes
+## Les ingrédients pour six personnes
 
-- /articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/ | Pilao mahorais au poulet: une recette familiale de riz aux épices | cuisine | Mayotte, Mayotte
+<!-- article-image-body:01 -->
+
+![Grains de riz basmati cru, ingrédient de la recette de pilao](/images/articles/2026/12/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices-body-01.webp)
+
+*Photo: [Gaurav Dhwaj Khadka](https://commons.wikimedia.org/wiki/File:Raw_Basmati_Rice.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+**Préparation:** environ 25 minutes. **Cuisson:** 40 à 50 minutes selon la taille des morceaux. **Repos:** 10 minutes. **Difficulté:** intermédiaire, surtout pour surveiller le riz.
+
+- 900 g de hauts de cuisse de poulet désossés, sans peau, coupés en morceaux de 3 à 4 cm
+- 450 g de riz basmati
+- 2 oignons
+- 2 gousses d'ail
+- 1 boîte de tomates concassées de 400 g, avec leur jus
+- 1 cuillère à soupe de concentré de tomates
+- 1 cuillère à café de cumin moulu
+- 1 petit bâton de cannelle
+- 2 clous de girofle, facultatifs
+- 2 cuillères à soupe d'huile neutre
+- 500 à 650 ml d'eau très chaude ou de bouillon peu salé, à ajuster
+- Sel et poivre
+- Facultatif: un petit morceau de gingembre frais râpé et du piment à servir séparément
+
+Prévoir une grande cocotte à fond épais avec un couvercle qui ferme bien. Un riz basmati classique, et non du riz précuit ou à cuisson rapide, permet de suivre les temps proposés. Ne versez pas toute l'eau d'un coup: les tomates et le poulet apportent déjà du jus.
+
+## La préparation, étape par étape
+
+### 1. Tout préparer avant d'allumer le feu
+
+Émincez les oignons et l'ail. Coupez le poulet sur une planche réservée à la viande crue. Rincez rapidement le **riz** à l'eau froide dans une passoire jusqu'à ce que l'eau soit moins trouble, puis égouttez-le bien.
+
+**Ne lavez pas le poulet cru**: cela risque de projeter des micro-organismes autour de l'évier. Lavez-vous les mains après l'avoir manipulé et nettoyez planche et couteau avant de passer à d'autres aliments. L'[ANSES rappelle l'importance de séparer les ustensiles utilisés pour le cru et pour le cuit](https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene).
+
+### 2. Construire la sauce parfumée
+
+Chauffez l'huile dans la cocotte à feu moyen. Faites-y revenir le poulet pendant 6 à 8 minutes en le retournant pour colorer plusieurs faces. Réservez-le dans une assiette propre dédiée à sa poursuite de cuisson.
+
+Dans la même cocotte, faites fondre les oignons pendant environ 5 minutes. Ajoutez l'ail, le cumin, la cannelle, les clous de girofle si vous en utilisez et éventuellement le gingembre. Mélangez brièvement, sans laisser brûler les épices. Incorporez les tomates concassées et le concentré, puis laissez réduire environ 5 minutes. Remettez le poulet et son jus dans la cocotte, puis laissez mijoter 5 minutes avant d'ajouter le riz.
+
+Le mélange doit rester humide, mais pas ressembler à une soupe. Cette réduction donne du goût et évite de partir avec trop de liquide avant l'ajout du riz.
+
+### 3. Cuire le riz dans la sauce
+
+Versez le riz égoutté et mélangez doucement pendant une minute pour enrober les grains. Ajoutez **d'abord 500 ml d'eau chaude**. Le liquide, additionné à la sauce, doit arriver approximativement au niveau du riz et des morceaux de poulet, sans les noyer. Portez à léger frémissement.
+
+Couvrez, baissez à feu doux et laissez cuire **15 à 20 minutes**, en suivant aussi le temps indiqué sur le paquet de riz. Évitez de remuer continuellement: cela casse les grains et favorise une texture pâteuse. Si le fond devient sec alors que le riz est encore ferme, ajoutez un peu d'eau chaude, par petites quantités, jusqu'à ce que les grains soient tendres.
+
+Le riz doit être tendre et le poulet **cuit à cœur**. Pour contrôler le poulet avec fiabilité, mesurez **au moins 74 °C au centre des plus gros morceaux** avec un thermomètre de cuisine: c'est la [température recommandée pour la volaille par le gouvernement du Québec](https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/preparation-aliments-cuisson-securitaires/cuisson-temperatures-internes). Si le riz est prêt avant le poulet, terminez la cuisson de la viande séparément à la poêle pour éviter de trop cuire les grains.
+
+### 4. Laisser reposer avant de servir
+
+Coupez le feu. Gardez la cocotte couverte 10 minutes, puis aérez délicatement le riz à la fourchette. Retirez le bâton de cannelle et tous les clous de girofle avant de servir, surtout aux enfants. Chacun peut ajouter du piment dans son assiette: il n'est pas nécessaire de pimenter toute la marmite.
+
+## Cuisiner avec les enfants
+
+Avant de sortir le poulet cru, les enfants peuvent peser le riz, mesurer les épices et disposer les ingrédients. Réservez aux adultes le découpage de la viande, la manipulation de la cocotte chaude et les contrôles de cuisson.
+
+## Si le riz est trop sec ou trop mou
+
+**Le riz est encore dur, mais il n'y a presque plus de liquide:** versez quelques cuillères d'eau très chaude, couvrez et prolongez la cuisson de quelques minutes à feu doux. Vérifiez de nouveau avant d'ajouter davantage d'eau.
+
+**Le riz est tendre, mais il reste trop de sauce:** retirez le couvercle pour laisser évaporer brièvement à feu très doux, sans remuer sans cesse. Si les grains sont déjà trop cuits, prolonger la cuisson ne les rendra pas fermes: la prochaine fois, réduisez légèrement le liquide ou le temps.
+
+**Le fond accroche:** baissez le feu immédiatement. Un récipient à fond épais, un couvercle ajusté et un feu doux font une réelle différence. N'essayez pas de gratter une couche brûlée pour la mélanger au reste.
+
+## Garder les restes sans prendre de risque
+
+Le pilao associe du riz cuit et du poulet: évitez de laisser la cocotte plusieurs heures sur la table. Répartissez les restes dans de petits récipients propres, laissez-les tiédir brièvement et placez-les au réfrigérateur **dans les deux heures maximum après cuisson**, entre 0 et 4 °C. Cette règle est rappelée par l'[ANSES dans ses conseils d'hygiène en cuisine](https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene).
+
+Soyez particulièrement attentif au riz: l'[ANSES explique que *Bacillus cereus* peut se multiplier dans les féculents cuits laissés à température ambiante](https://www.anses.fr/fr/article/qu-est-ce-que-bacillus-cereus-et-comment-s-en-premunir), et que certaines toxines résistent au réchauffage. Consommez les portions réfrigérées rapidement, de préférence dès le lendemain, et réchauffez-les bien à cœur. Un pilao oublié toute une nuit hors du réfrigérateur doit être jeté, même s'il sent bon.
+
+Pour prolonger cette découverte culinaire, retrouvez notre article sur [les ateliers de cuisine mahoraise en famille à Chiconi](https://www.fam-space.fr/articles/cuisine/a-chiconi-decouvrir-la-cuisine-mahoraise-en-famille/), dont la disponibilité reste à confirmer auprès de l'organisatrice.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/cuisine/croustade-gasconne-aux-pommes-une-recette-familiale-sans-alcool/ | Croustade gasconne aux pommes: une recette familiale sans alcool | cuisine | Gers, Occitanie
 - /articles/activites/lac-dziani-en-famille-une-balade-autour-d-un-cratere-a-mayotte/ | Lac Dziani en famille: une balade autour d’un cratère à Mayotte | activites | Dzaoudzi-Labattoir, Mayotte, Mayotte
 - /articles/voyages/petite-terre-en-famille-le-lac-dziani-moya-et-dzaoudzi-en-une-journee/ | Petite-Terre en famille: le lac Dziani, Moya et Dzaoudzi en une journée | voyages | Mayotte, Mayotte
-- /articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/ | Montluçon sans voiture: bus Maelis et transport à la demande en famille | vie-pratique | Montluçon, Allier, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/se-deplacer-en-famille-en-haute-saone-sans-voiture-au-quotidien/ | Se déplacer en famille en Haute-Saône sans voiture au quotidien | vie-pratique | Haute-Saône, Bourgogne-Franche-Comté
-- /articles/vie-pratique/se-deplacer-en-mayenne-avec-des-enfants-sans-voiture-bus-tad-et-ter/ | Se déplacer en Mayenne avec des enfants sans voiture: bus, TAD et TER | vie-pratique | Mayenne, Pays de la Loire
-- /articles/vie-pratique/metz-en-famille-sans-voiture-train-bus-et-bagages/ | Metz en famille sans voiture: train, bus et bagages | vie-pratique | Metz, Moselle, Grand Est
-- /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille | bons-plans | Bas-Rhin, Grand Est
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-bas-rhin-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Bas-Rhin: où aller avec un tout-petit? | parentalite | Bas-Rhin, Grand Est
-- /articles/activites/arachnima-strasbourg-famille-2026/ | Arachnima 2026 à Strasbourg: dernier week-end gratuit au square Hasek | activites | Strasbourg, Bas-Rhin, Grand Est
-- /articles/cuisine/ateliers-de-cuisine-parent-enfant-pres-de-strasbourg-ou-s-inscrire-selon-l-age/ | Ateliers de cuisine parent-enfant près de Strasbourg: où s'inscrire selon l'âge ? | cuisine | Bas-Rhin, Grand Est
-- /articles/sorties/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/ | Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores | sorties | Macouria, Guyane, Guyane
-- /articles/parentalite/zoo-refuge-de-guyane-a-macouria-preparer-une-visite-en-famille/ | Zoo-refuge de Guyane à Macouria: préparer une visite en famille | parentalite | Macouria, Guyane, Guyane
-- /articles/bons-plans/reserve-tresor-a-roura-decouvrir-la-foret-en-famille-en-acces-libre/ | Réserve Trésor à Roura: découvrir la forêt en famille en accès libre | bons-plans | Roura, Guyane, Guyane
-- /articles/voyages/jardin-botanique-de-deshaies-trois-decouvertes-a-faire-en-famille/ | Jardin botanique de Deshaies: trois découvertes à faire en famille | voyages | Deshaies, Guadeloupe, Guadeloupe
-- /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
-- /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Nantes: où aller avec un enfant de moins de 6 ans ? | parentalite | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/parentalite/laep-a-grenoble-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Grenoble: où aller avec un enfant de moins de 6 ans? | parentalite | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/parentalite/laep-en-indre-et-loire-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP en Indre-et-Loire: où aller avec un enfant de moins de 6 ans | parentalite | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/ | Le lagon de Mayotte en famille: choisir sa journée en bateau | activites | Mayotte
-- /articles/sorties/safari-de-peaugres-avec-enfants-quel-billet-choisir-et-comment-organiser-la-journee/ | Safari de Peaugres avec enfants: quel billet choisir et comment organiser la journée | sorties | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/voyages/iles-de-lerins-en-famille-quelle-ile-choisir-et-comment-organiser-la-traversee/ | Îles de Lérins en famille: quelle île choisir et comment organiser la traversée ? | voyages | Cannes, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/sorties/petite-terre-en-famille-iguanes-balade-et-lagon/ | Petite-Terre en famille: iguanes, balade et lagon | sorties | La Désirade, Guadeloupe, Guadeloupe
-- /articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/ | Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ? | bons-plans | Haut-Rhin, Grand Est
-- /articles/bons-plans/mulhouse-trois-musees-gratuits-pour-une-journee-culturelle-avec-des-enfants/ | Mulhouse: trois musées gratuits pour une journée culturelle avec des enfants | bons-plans | Mulhouse, Haut-Rhin, Grand Est
-- /articles/bons-plans/pass-strasbourg-et-nord-alsace-en-famille-quand-est-il-vraiment-rentable/ | Pass Strasbourg et Nord Alsace en famille: quand est-il vraiment rentable? | bons-plans | Strasbourg, Bas-Rhin, Grand Est
-- /articles/cuisine/atelier-chocolat-a-colmar-avec-des-enfants-fabriquer-sa-tablette-chez-choco-story/ | Atelier chocolat à Colmar avec des enfants: fabriquer sa tablette chez Choco-Story | cuisine | Colmar, Haut-Rhin, Grand Est
-- /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/ | Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles? | parentalite | Landes, Nouvelle-Aquitaine
-- /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | LAEP dans le Val-d'Oise: où jouer avec son enfant et rencontrer d'autres parents gratuitement | parentalite | Val-d'Oise, Île-de-France
-- /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents | parentalite | Martinique
-- /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | LAEP à Rennes: où jouer gratuitement avec son enfant? | parentalite | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/vie-pratique/ludotheque-ricochet-a-sainte-sigolene-jouer-et-emprunter-en-famille/ | Ludothèque Ricochet à Sainte-Sigolène: jouer et emprunter en famille | vie-pratique | Sainte-Sigolène, Haute-Loire, Auvergne-Rhône-Alpes
-- /articles/parentalite/ludotheque-du-choletais-jouer-sur-place-et-emprunter-en-famille/ | Ludothèque du Choletais: jouer sur place et emprunter en famille | parentalite | Cholet, Maine-et-Loire, Pays de la Loire
-- /articles/vie-pratique/ludotheques-dans-le-gers-ou-jouer-et-emprunter-des-jeux-en-famille/ | Ludothèques dans le Gers: où jouer et emprunter des jeux en famille | vie-pratique | Auch, Gers, Occitanie
-- /articles/vie-pratique/ludotheques-en-sarthe-ou-jouer-et-emprunter-des-jeux-avec-les-enfants/ | Ludothèques en Sarthe: où jouer et emprunter des jeux avec les enfants ? | vie-pratique | Sarthe, Pays de la Loire
-- /articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/ | Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents | parentalite | Amiens, Somme, Hauts-de-France
-- /articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/ | Ficelle picarde: la recette familiale des crêpes gratinées d'Amiens | cuisine | Amiens, Somme, Hauts-de-France
-- /articles/parentalite/maisons-des-1000-jours-dans-l-herault-ou-trouver-un-accompagnement-gratuit/ | Maisons des 1000 jours dans l'Hérault: où trouver un accompagnement gratuit | parentalite | Montpellier, Hérault, Occitanie
-- /articles/parentalite/kaz-1000-jours-au-port-ateliers-gratuits-pour-les-futurs-et-jeunes-parents/ | Kaz’1000 jours au Port: ateliers gratuits pour les futurs et jeunes parents | parentalite | Le Port, La Réunion, La Réunion
-- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
-- /articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/ | LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ? | parentalite | Loir-et-Cher, Centre-Val de Loire
-- /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | Lieux d'accueil enfants-parents en Essonne: où rencontrer d'autres familles? | parentalite | Essonne, Île-de-France
-- /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes: vacances de février et mars 2027 | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/ | Noël à Nantes 2026: marché de Noël et Voyage en hiver en famille | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/festi-momes-2026-a-nantes-quelle-seance-choisir-selon-l-age-des-enfants/ | Festi'Mômes 2026 à Nantes: séances, spectacles et tarifs en famille | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/utopiales-2026-a-nantes-en-famille-dates-billets-et-conseils-pour-preparer-la-visite/ | Utopiales 2026 à Nantes en famille: dates, billets et conseils pour préparer la visite | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
-- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
-- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
-- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
-- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
-- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
-- /articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/ | Quel ticket Twisto choisir à Caen avec des enfants? | vie-pratique | Caen, Calvados, Normandie
-- /articles/cuisine/ateliers-cuisine-a-caen-avec-des-enfants-quelle-formule-choisir/ | Bien Dans Son Assiette à Caen: quel atelier cuisine choisir avec un enfant ? | cuisine | Caen, Calvados, Normandie
-- /articles/cuisine/anchois-de-collioure-quelle-visite-choisir-avec-des-enfants/ | Anchois de Collioure: quelle visite choisir avec des enfants? | cuisine | Collioure, Pyrénées-Orientales, Occitanie
-- /articles/vie-pratique/bus-a-annecy-avec-des-enfants-quel-ticket-choisir-et-comment-eviter-les-galeres/ | Bus à Annecy avec des enfants: quel ticket choisir et comment éviter les galères | vie-pratique | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
-- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier | evenements | Laval, Mayenne, Pays de la Loire
-- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
-- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/marche-de-noel-de-lille-2026-en-famille-village-grande-roue-et-infos-pratiques/ | Marché de Noël de Lille 2026 en famille: village, Grande Roue et infos pratiques | evenements | Lille, Nord, Hauts-de-France
-- /articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/ | Luminéales du Thabor 2026 à Rennes: tarifs, horaires et visite en famille | evenements | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/activites/balade-a-velo-autour-de-rennes-quel-parcours-choisir-avec-des-enfants/ | Balade à vélo autour de Rennes: quel parcours choisir avec des enfants? | activites | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/vie-pratique/rennes-avec-des-enfants-les-transports-sont-gratuits-avant-12-ans-mais-pas-sans-carte/ | Rennes avec des enfants: transports gratuits avant 12 ans, comment ça marche? | vie-pratique | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/sorties/espace-des-sciences-a-rennes-avec-des-enfants-expositions-experiences-et-planetarium/ | Espace des sciences à Rennes avec des enfants: expositions, expériences et planétarium | sorties | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
-- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
-- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/bapteme-de-parapente-a-saint-leu-en-famille-age-formules-et-atterrissage-sur-la-plage/ | Baptême de parapente à Saint-Leu en famille: âge, formules et atterrissage sur la plage | evenements | Saint-Leu, La Réunion, La Réunion
-- /articles/maison/logement-froid-ou-factures-d-energie-trop-lourdes-dans-les-yvelines-qui-appeler-selon-votre-situation/ | Logement froid ou factures d'énergie trop lourdes dans les Yvelines: qui appeler selon votre situation ? | maison | Yvelines, Île-de-France
-- /articles/sorties/zoo-de-mulhouse-en-famille-organiser-la-visite-selon-l-age-et-la-saison/ | Zoo de Mulhouse en famille: organiser la visite selon l'âge et la saison | sorties | Mulhouse, Haut-Rhin, Grand Est
-- /articles/sorties/palais-des-beaux-arts-de-lille-en-famille-le-musee-des-enfants-gratuit-puis-les-collections-pendant-les-travaux/ | Palais des Beaux-Arts de Lille en famille: le Musée des enfants gratuit, puis les collections pendant les travaux | sorties | Lille, Nord, Hauts-de-France
-- /articles/evenements/la-familia-dans-le-loir-et-cher-quels-spectacles-voir-en-famille-de-fevrier-a-mai-2027/ | La Familia dans le Loir-et-Cher: quels spectacles voir en famille de février à mai 2027 ? | evenements | Loir-et-Cher, Centre-Val de Loire
-- /articles/activites/marais-de-kaw-en-famille-sortie-de-jour-ou-nuit-des-caimans/ | Marais de Kaw en famille: sortie de jour ou nuit des caïmans ? | activites | Guyane, Guyane
-- /articles/evenements/a-saint-francois-decouvrir-la-pointe-des-chateaux-en-famille-de-la-grande-croix-aux-salines/ | À Saint-François, découvrir la Pointe des Châteaux en famille, de la grande croix aux salines | evenements | Saint-François, Guadeloupe, Guadeloupe
-- /articles/maison/poele-a-granules-ou-chaudiere-bois-dans-l-allier-les-aides-a-verifier-en-2027-avant-de-signer-un-devis/ | Poêle à granulés ou chaudière bois dans l'Allier: les aides à vérifier en 2027 avant de signer un devis | maison | Allier, Auvergne-Rhône-Alpes
-- /articles/voyages/biscuiterie-fossier-a-reims-en-famille-la-visite-du-biscuit-rose-en-semaine-seulement/ | Biscuiterie Fossier à Reims en famille: la visite du biscuit rose, en semaine seulement | voyages | Reims, Marne, Grand Est
+- /articles/cuisine/galette-aux-pommes-de-terre-du-berry-une-recette-a-faire-en-famille/ | Galette aux pommes de terre du Berry: une recette à faire en famille | cuisine | Bourges, Cher, Centre-Val de Loire
+- /articles/activites/jardin-d-imany-a-mayotte-demi-journee-ou-journee-complete-avec-des-enfants/ | Jardin d'Imany à Mayotte: demi-journée ou journée complète avec des enfants ? | activites | Combani, Mayotte, Mayotte
+- /articles/sorties/tsingoni-en-famille-decouvrir-mayotte-au-temps-des-sultans/ | Tsingoni en famille: découvrir Mayotte au temps des sultans | sorties | Tsingoni, Mayotte, Mayotte
+- /articles/bons-plans/n-gouja-en-famille-profiter-de-la-plage-a-petit-budget/ | N’Gouja en famille: profiter de la plage à petit budget | bons-plans | Kani-Kéli, Mayotte, Mayotte
+- /articles/maison/saison-des-pluies-a-mayotte-preparer-sa-maison-en-famille/ | Saison des pluies à Mayotte: préparer sa maison en famille | maison | Mayotte, Mayotte
+- /articles/evenements/a-dembeni-courir-marcher-et-faire-la-fete-en-famille-a-la-plage-d-iloni/ | À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni | evenements | Dembéni, Mayotte, Mayotte
+- /articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/ | Pilao mahorais au poulet: une recette familiale de riz aux épices | cuisine | Mayotte, Mayotte
+- /articles/parentalite/a-pamandzi-decouvrir-le-laep-avec-son-jeune-enfant/ | À Pamandzi, découvrir le LAEP avec son jeune enfant | parentalite | Pamandzi, Mayotte, Mayotte
+- /articles/cuisine/a-chiconi-decouvrir-la-cuisine-mahoraise-en-famille/ | À Chiconi, découvrir la cuisine mahoraise en famille | cuisine | Chiconi, Mayotte, Mayotte
+- /articles/vie-pratique/a-mayotte-passer-de-petite-terre-a-grande-terre-en-famille/ | À Mayotte, passer de Petite-Terre à Grande-Terre en famille | vie-pratique | Mayotte, Mayotte
+- /articles/vie-pratique/per-de-coconi-en-famille-jardin-ecomusee-et-marche-paysan/ | PER de Coconi en famille: jardin, écomusée et marché paysan | vie-pratique | Ouangani, Mayotte, Mayotte
 - /articles/cuisine/huitres-du-morbihan-en-famille-ostreapolis-degustation-et-version-gratinee/ | Huîtres du Morbihan en famille: Ostréapolis, dégustation et version gratinée | cuisine | Le Tour-du-Parc, Morbihan, Bretagne
-- /articles/sorties/bastia-en-famille-a-pied-du-vieux-port-a-la-citadelle-avec-ou-sans-guide/ | Bastia en famille à pied: du Vieux-Port à la citadelle, avec ou sans guide | sorties | Bastia, Haute-Corse, Corse
 - /articles/cuisine/confiserie-du-tech-a-cabestany-en-famille-voir-naitre-rousquilles-tourons-et-chocolats/ | Confiserie du Tech à Cabestany en famille: voir naître rousquilles, tourons et chocolats | cuisine | Cabestany, Pyrénées-Orientales, Occitanie
-- /articles/activites/chateau-de-langeais-en-famille-pont-levis-mariage-royal-et-parc-au-bord-de-la-loire/ | Château de Langeais en famille: pont-levis, mariage royal et parc au bord de la Loire | activites | Langeais, Indre-et-Loire, Centre-Val de Loire
 - /articles/cuisine/atelier-chocolat-a-arras-en-famille-deguster-ou-fabriquer-sa-tablette-aux-douceurs-de-louis/ | Atelier chocolat à Arras en famille: déguster ou fabriquer sa tablette aux Douceurs de Louis ? | cuisine | Arras, Pas-de-Calais, Hauts-de-France
-- /articles/evenements/longueur-d-ondes-2027-a-brest-en-famille-atelier-micro-des-5-ans-ecoutes-3-6-ans-et-mineurs-gratuits/ | Longueur d'ondes 2027 à Brest en famille: atelier micro dès 5 ans, écoutes 3-6 ans et mineurs gratuits | evenements | Brest, Finistère, Bretagne
-- /articles/activites/terre-de-dragons-a-civaux-en-famille-crocodiles-sous-dome-tropical-duree-et-budget/ | Terre de Dragons à Civaux en famille: crocodiles sous dôme tropical, durée et budget | activites | Civaux, Vienne, Nouvelle-Aquitaine
-- /articles/evenements/festival-victor-hugo-2027-a-besancon-quels-rendez-vous-choisir-en-famille/ | Festival Victor Hugo 2027 à Besançon: quels rendez-vous choisir en famille ? | evenements | Besançon, Doubs, Bourgogne-Franche-Comté
-- /articles/parentalite/relais-petite-enfance-en-indre-et-loire-a-quoi-il-sert-quand-on-cherche-un-mode-d-accueil/ | Relais petite enfance en Indre-et-Loire: à quoi il sert quand on cherche un mode d'accueil | parentalite | Indre-et-Loire, Centre-Val de Loire
-- /articles/voyages/week-end-a-lyon-en-famille-avec-la-lyon-city-card-le-programme-de-48-heures-et-le-vrai-budget/ | Week-end à Lyon en famille avec la Lyon City Card: le programme de 48 heures et le vrai budget | voyages | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/parentalite/creche-ou-assistante-maternelle-en-seine-maritime-par-ou-commencer-pour-trouver-une-place/ | Crèche ou assistante maternelle en Seine-Maritime: par où commencer pour trouver une place ? | parentalite | Seine-Maritime, Normandie
-- /articles/activites/visite-du-velodrome-en-famille-quelle-formule-choisir-avec-des-enfants/ | Visite du Vélodrome en famille: quelle formule choisir avec des enfants ? | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/vie-pratique/carte-avantages-jeunes-a-dijon-10-pour-des-reductions-culture-sport-et-vie-pratique-jusqu-en-aout-2027/ | Carte Avantages Jeunes à Dijon: 10 € pour des réductions culture, sport et vie pratique jusqu'en août 2027 | vie-pratique | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/chateau-des-ducs-de-bretagne-en-famille-a-nantes-remparts-gratuits-et-musee-gratuit-pour-les-enfants/ | Château des ducs de Bretagne en famille à Nantes: remparts gratuits et musée gratuit pour les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/voyages/aven-d-orgnac-en-famille-grotte-cite-de-la-prehistoire-et-les-700-marches-a-prevoir/ | Aven d'Orgnac en famille: grotte, Cité de la Préhistoire et les 700 marches à prévoir | voyages | Orgnac-l'Aven, Ardèche, Auvergne-Rhône-Alpes
-- /articles/voyages/oniria-a-canet-en-roussillon-en-famille-la-nouvelle-immersive-aventure-change-t-elle-la-visite/ | Oniria à Canet-en-Roussillon en famille: la nouvelle Immersive Aventure change-t-elle la visite ? | voyages | Canet-en-Roussillon, Pyrénées-Orientales, Occitanie
-- /articles/vie-pratique/navigo-2027-en-seine-et-marne-ticket-liberte-ou-forfait-que-choisir-en-famille/ | Navigo 2027 en Seine-et-Marne: ticket, Liberté+ ou forfait, que choisir en famille ? | vie-pratique | Seine-et-Marne, Île-de-France
-- /articles/sorties/chateau-de-beynac-en-famille-gratuit-avant-10-ans-mais-pas-sans-monter/ | Château de Beynac en famille: gratuit avant 10 ans, mais pas sans monter | sorties | Beynac-et-Cazenac, Dordogne, Nouvelle-Aquitaine
-- /articles/maison/debroussailler-sa-maison-en-corse-du-sud-les-50-metres-le-voisin-et-le-bon-moment/ | Débroussailler sa maison en Corse-du-Sud: les 50 mètres, le voisin et le bon moment | maison | Corse-du-Sud, Corse
-- /articles/activites/muma-au-havre-en-famille-monet-boudin-et-un-musee-entierement-reaccroche-face-a-la-mer/ | MuMa au Havre en famille: Monet, Boudin et un musée entièrement réaccroché face à la mer | activites | Le Havre, Seine-Maritime, Normandie
-- /articles/voyages/obernai-en-famille-vieille-ville-mont-sainte-odile-et-parc-de-la-leonardsau-le-temps-d-un-week-end/ | Obernai en famille: vieille ville, Mont Sainte-Odile et parc de la Léonardsau le temps d'un week-end | voyages | Obernai, Bas-Rhin, Grand Est
+- /articles/cuisine/cours-de-cuisine-parent-enfant-a-la-rochelle-classe-des-gourmets-ou-atelier-gourmand/ | Cours de cuisine parent-enfant à La Rochelle: Classe des Gourmets ou Atelier Gourmand ? | cuisine | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
+- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
+- /articles/cuisine/ravioles-du-dauphine-en-isere-bien-les-choisir-et-reussir-leur-cuisson/ | Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson | cuisine | Isère, Auvergne-Rhône-Alpes
+- /articles/cuisine/cuisiner-local-dans-l-aisne-des-producteurs-aux-repas-de-famille/ | Cuisiner local dans l'Aisne: des producteurs aux repas de famille | cuisine | Aisne, Hauts-de-France
+- /articles/cuisine/poires-tapees-de-rivarennes-deux-recettes-familiales-sans-alcool/ | Poires tapées de Rivarennes: deux recettes familiales sans alcool | cuisine | Rivarennes, Indre-et-Loire, Centre-Val de Loire
 
 ### Historique Radar lié
 
-- refresh | /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | 2026-12-27T18:22:01.199Z
-- refresh | /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | 2026-12-27T03:22:12.862Z
-- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-12-24T05:26:27.791Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-12-23T04:22:31.360Z
-- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | 2026-12-21T17:24:32.028Z
-- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | 2026-12-21T14:23:18.771Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-12-17T19:54:31.454Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-12-16T13:46:25.456Z
-- refresh | /articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/ | 2026-12-12T14:33:58.421Z
-- refresh | /articles/vie-pratique/ludotheques-en-sarthe-ou-jouer-et-emprunter-des-jeux-avec-les-enfants/ | 2026-12-11T20:34:07.155Z
-- refresh | /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | 2026-12-11T14:06:49.468Z
-- refresh | /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | 2026-12-10T03:29:43.787Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
-- refresh | /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | 2026-12-01T12:33:11.563Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
-- refresh | /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | 2026-11-29T17:03:40.115Z
-- refresh | /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | 2026-11-28T20:12:14.746Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
-- refresh | /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | 2026-11-27T12:46:19.830Z
-- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-27T11:45:03.664Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
-- refresh | /articles/vie-pratique/rennes-avec-des-enfants-les-transports-sont-gratuits-avant-12-ans-mais-pas-sans-carte/ | 2026-11-19T15:28:48.214Z
-- refresh | /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | 2026-11-16T22:34:32.585Z
-- refresh | /articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/ | 2026-11-16T15:57:24.274Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
-- refresh | /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | 2026-11-16T00:35:10.814Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-11-14T01:32:47.055Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- Aucun historique lié.
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-region-20261228-0254-l-historial-jeanne-d-arc-a-rouen-en-famille-titre-de-travail-historial
-- HEAD: publication: phase 3 region-20261228-0254-l-historial-jeanne-d-arc-a-rouen-en-famille-titre-de-travail-historial
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
----
-category: "sorties"
-title: "Historial Jeanne d'Arc à Rouen en famille: parcours, âge des enfants et billet ou Rouen Pass"
-subtitle: "Dans le palais de l'Archevêché, au pied de la cathédrale, un parcours numérique qui se prépare selon l'âge des enfants"
-summary: "Parcours numérique, âge conseillé, tarif Tribu à 36 € et calcul honnête face au Rouen Pass: préparer l'Historial Jeanne d'Arc à Rouen en famille."
-keywords:
-  - "Historial Jeanne d'Arc Rouen en famille"
-  - "Rouen Pass famille"
-  - "visiter Rouen avec des enfants"
-location:
-  city: "Rouen"
-  department: "Seine-Maritime"
-  region: "Normandie"
-reviewAt: "2027-04-01"
-sources:
-  - title: "Rouen Tourisme, fiche Historial Jeanne d'Arc"
-    url: "https://www.visiterouen.com/offres/historial-jeanne-darc-rouen-fr-3951598/"
-  - title: "Rouen Tourisme, page Rouen Pass"
-    url: "https://www.visiterouen.com/rouen-pass/"
-  - title: "Rouen Tourisme, billetterie Rouen Pass 24 h"
-    url: "https://rouen-tourisme.regiondo.fr/pass-24h"
-  - title: "Rouen Sites et Monuments, billetterie et activités"
-    url: "https://rouen-sitesetmonuments.tickeasy.com/fr-FR/produits"
-  - title: "Rouen Sites et Monuments, programmation des vacances de Noël"
-    url: "https://www.rouen-sitesetmonuments.fr/evenement/programmation-des-vacances-de-noel/"
----
-
-À Rouen, l'Historial Jeanne d'Arc n'est pas un musée classique où l'on déambule devant des vitrines. Installé au 7 rue Saint-Romain, dans le palais de l'Archevêché au pied de la cathédrale, là où Jeanne d'Arc a été condamnée en 1431 puis réhabilitée en 1456, il propose un parcours numérique de salle en salle. Les murs du palais servent d'écran: projections, voix et reconstitutions racontent l'enquête menée par Jean Juvénal des Ursins, l'archevêque chargé du second procès. La visite se termine par la « mythothèque », un espace sur la façon dont le mythe de Jeanne d'Arc s'est construit au fil des siècles, avec films, tablettes et cabinet de curiosités.
-
-C'est une sortie d'intérieur qui fonctionne toute l'année, y compris un jour de pluie normande, à condition de bien la caler selon l'âge des enfants et de faire le calcul avant d'acheter un pass.
-
-## Ce que vivent les enfants pendant le parcours
-
-Le parcours principal suit un récit, avec des départs toutes les 15 minutes du mardi au dimanche. Comptez environ 1 h 30 à 2 h pour l'ensemble, mythothèque comprise: ce n'est pas une visite que l'on écourte facilement en cours de route, car on avance de salle en salle au rythme des projections. Le sujet va jusqu'au bûcher, raconté sans images choquantes mais sans être édulcoré non plus.
-
-Concrètement, le parcours convient surtout aux enfants capables de suivre une histoire racontée pendant plus d'une heure, en général à partir de 7 ou 8 ans selon leur intérêt pour l'histoire. Pour un enfant de 4 ou 5 ans, la durée et le thème du procès risquent de peser, même si les projections captent l'œil. Ce n'est pas un lieu d'activités libres: on écoute, on regarde, on se déplace en groupe.
-
-## Les formats pensés pour les plus jeunes
-
-L'exploitant, Rouen Sites et Monuments, propose des rendez-vous famille datés, sur réservation, qui changent selon les vacances. Deux exemples récents donnent le ton: « L'Historial des tout-petits », un atelier de découverte pour les 3-6 ans avec un parent, où l'histoire de Jeanne d'Arc est racontée avec des jeux de manipulation et d'observation de salle en salle, à 4 € par personne; et des ateliers créatifs dès 7 ans, comme la fabrication de lanternes, à 4 € par enfant pour une heure. Ces formats sont ponctuels, souvent pendant les vacances scolaires: vérifiez la programmation en cours avant de promettre un atelier à vos enfants, et réservez, les places sont limitées.
-
-Petite précision utile pour ne pas confondre: le parcours enfant audioguidé pour les 7-12 ans proposé par le même exploitant concerne l'Aître Saint-Maclou, l'ancien cimetière à colombages sculptés situé à quelques minutes à pied, pas l'Historial. Les deux se combinent bien dans une même journée, mais ce sont deux visites distinctes.
-
-## Combien coûte la visite en famille
-
-Les tarifs affichés par Rouen Tourisme sont de 12 € en plein tarif et de 9 € en tarif réduit, qui concerne notamment les moins de 18 ans. Pour une famille, le tarif Tribu est le plus intéressant: 36 € pour 2 adultes et 2 enfants de moins de 18 ans, au lieu de 42 € en billets séparés. Pensez aussi à vérifier, au moment de réserver, les gratuités en vigueur, notamment pour les très jeunes enfants, car elles peuvent changer le calcul pour une famille avec un enfant de moins de 6 ans.
-
-L'Historial est ouvert du mardi au dimanche de 10 h à 19 h, avec un dernier départ du parcours numérique à 17 h 15. Il est fermé le lundi, ainsi que les 25 décembre, 1er janvier et 1er mai. Le lundi est donc le jour à éviter pour cette visite dans un week-end rouennais prolongé.
-
-## Billet seul ou Rouen Pass: le calcul honnête
-
-Le Rouen Pass existe en 24 h à 25 €, 48 h à 37 € et 72 h à 45 € par personne. Il inclut l'entrée à l'Historial, les transports en commun de la métropole en illimité pendant sa durée, des visites guidées, l'audioguide de la ville, l'Aître Saint-Maclou en visite audioguidée, la Maison Sublime, l'abbaye de Jumièges et, selon la saison, le petit train. Il s'active à la première utilisation et court ensuite 24, 48 ou 72 heures. Notez que les musées de Rouen sont gratuits, ce qui retire une partie de l'intérêt du pass pour une famille qui comptait surtout enchaîner les musées.
-
-Pour une famille de 2 adultes et 2 enfants qui ne fait que l'Historial, le tarif Tribu à 36 € écrase le pass: quatre pass 24 h coûteraient 100 €. Le pass ne devient pertinent que si vous enchaînez réellement plusieurs visites payantes et les transports dans la même fenêtre de temps, par exemple l'Historial, une visite guidée des incontournables, l'Aître Saint-Maclou et des trajets en bus ou en métro. Pour deux adultes seuls en week-end, le calcul se resserre davantage, car il n'y a pas d'équivalent du tarif Tribu pour un couple.
-
-Deux limites à connaître avant d'acheter: certaines inclusions sont saisonnières ou conditionnelles, comme le petit train, et le Gros-Horloge n'est annoncé dans le pass qu'à partir du 15 avril 2027. Vérifiez la liste des inclusions à vos dates plutôt que de vous fier à une ancienne description du pass. Et si vos enfants sont petits, souvenez-vous que le pass ne règle pas la question de l'âge: un enfant de 4 ans fatigué au bout de vingt minutes de parcours ne rentabilisera aucune formule.
-
-Si votre programme justifie le pass, vous pouvez [réserver le Rouen Pass officiel en 24, 48 ou 72 heures](https://www.getyourguide.com/rouen-l32677/official-rouen-city-pass-24h-48h-72h-t649848/) en ligne, en format numérique à activer à la première utilisation. Refaites le calcul avec le tarif affiché pour la durée choisie au moment de la réservation, car il peut différer des tarifs de référence ci-dessus, et pensez à réserver aussi les activités incluses que vous comptez faire, l'Historial compris.
-
-## Accessibilité et poussettes
-
-Le lieu porte le label Tourisme et handicap, mais l'ascenseur a été signalé indisponible sur des activités récentes de l'exploitant, ce qui complique l'accès aux étages en fauteuil roulant comme avec une poussette. Si l'un de ces sujets vous concerne, appelez l'accueil avant de venir pour connaître l'état réel de l'ascenseur le jour de votre visite plutôt que de découvrir le problème sur place. Dans tous les cas, le parcours comporte des déplacements entre salles et des escaliers dans un palais ancien: un porte-bébé sera souvent plus simple qu'une poussette pour un tout-petit.
-
-## Combiner avec le centre historique
-
-L'Historial est au cœur du centre piétonnier: la cathédrale est juste à côté, et le Gros-Horloge, l'Aître Saint-Maclou et les rues à colombages se rejoignent à pied. Une journée qui fonctionne bien en famille: l'Historial en fin de matinée, quand les enfants sont encore frais pour suivre le récit, puis la cathédrale et les rues anciennes l'après-midi, sans empiler une deuxième visite longue et racontée le même jour. Les bus T1, T2 et T3 desservent l'arrêt République, pratique si vous logez un peu plus loin.
-
-Pour compléter sans alourdir le budget, les [musées gratuits autour de Rouen](https://www.fam-space.fr/articles/bons-plans/musees-gratuits-autour-de-rouen-lesquels-choisir-avec-des-enfants/) permettent une visite courte à tenter sans pression, et la [Cité Immersive Viking à Rouen](https://www.fam-space.fr/articles/evenements/cite-immersive-viking-a-rouen-en-famille-parcours-age-des-enfants-et-tarifs/), sur les quais de la rive gauche, prolonge le week-end côté histoire normande, plutôt le lendemain que le même jour.
-
-Si la visite devient un week-end, dormir dans le centre historique évite de retraverser la ville avec les enfants le soir. Le [Mercure Rouen Centre Cathédrale](https://www.expedia.fr/Rouen-Hotel-Mercure-Rouen-Centre-Cathedrale.h13738.Description-Hotel), 7 rue Croix de Fer à quelques minutes à pied de la cathédrale, propose une chambre pour 4 personnes avec un lit double et un canapé-lit double, adaptée à 2 adultes et 2 enfants. Le parking sur place est payant, avec une hauteur limite à vérifier si vous venez en voiture. Tarifs, disponibilités et conditions d'annulation dépendent des dates: vérifiez-les avant de réserver.
-
-En résumé, venez pour le parcours si vos enfants ont l'âge de suivre une histoire, visez un atelier daté s'ils sont plus petits, payez le tarif Tribu si vous ne faites que l'Historial, et ne prenez le Rouen Pass que si votre programme de visites payantes le justifie vraiment.
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
