@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,19 +71,12 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Ludothèque Ricochet à Sainte-Sigolène: jouer et emprunter en famille"
-subtitle: Jeux sur place, prêt de jouets, tarifs et conseils pour préparer une visite en Haute-Loire
-summary: À Sainte-Sigolène, la ludothèque Ricochet permet de découvrir des jeux, de les emprunter et de partager un moment en famille. Tarifs, activités et informations pratiques.
+subtitle: Horaires 2027 selon l'âge de l'enfant, adhésion familiale, emprunt et itinérance en Haute-Loire
+summary: À Sainte-Sigolène, la ludothèque Ricochet accueille les familles en 2027 le mardi matin, le mercredi après-midi et le samedi matin, avec un mardi scolaire réservé aux 0-4 ans. Adhésion, emprunt, itinérance et tarifs.
 slug: ludotheque-ricochet-a-sainte-sigolene-jouer-et-emprunter-en-famille
 status: published
 publishedAt: 2026-11-17T09:03:25+01:00
@@ -94,15 +97,24 @@ image:
   src: /images/articles/2026/11/ludotheque-ricochet-a-sainte-sigolene-jouer-et-emprunter-en-famille.webp
   alt: Parvis et façade de l'église de Sainte-Sigolène en Haute-Loire, vue de la commune
 sources:
+  - title: Ludothèque Ricochet - Site officiel
+    url: https://www.ludothequericochet.fr/
+    accessedAt: 2026-12-28
   - title: Ville de Sainte-Sigolène - Ludothèque Ricochet
     url: https://www.sainte-sigolene.fr/decouvrir-bouger/culture/ludotheque-ricochet/
+    accessedAt: 2026-12-28
   - title: Gorges de la Loire - Ludothèque Ricochet
     url: https://www.gorgesdelaloire.fr/equipement/ludotheque-ricochet/
+    accessedAt: 2026-12-28
   - title: My Haute-Loire - Ludothèque Ricochet
     url: https://www.myhauteloire.fr/activite-auvergne/ludotheque-ricochet/
+    accessedAt: 2026-12-28
+  - title: Commune de Beauzac - Ludothèque Ricochet
+    url: https://www.ville-beauzac.fr/association-f634-.html
+    accessedAt: 2026-12-28
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/vie-pratique/(2026)/(11)/ludotheque-ricochet-a-sainte-sigolene-jouer-et-emprunter-en-famille/index.md
   targetSha: e4fe197b2790b6ad8affdfd91ac82e4f5a201e20
@@ -127,41 +139,48 @@ radar:
       - ludothèque Ricochet Sainte-Sigolène
       - emprunter jeux Haute-Loire
       - ludothèque famille
+reviewAt: 2027-12-31
 ---
 
-## Mission retenue
-Refresh de l'article sur la ludothèque intercommunale et itinérante Ricochet à Sainte-Sigolène, en Haute-Loire. Remplacer les informations présentées comme non garanties par les horaires et conditions désormais publiés pour 2027, sans changer le sujet ni supprimer ce qui reste vrai sur le jeu sur place, les anniversaires et les animations.
+À Sainte-Sigolène, en Haute-Loire, la ludothèque intercommunale et itinérante Ricochet permet de jouer sur place, de découvrir de nouveaux jeux avec l'aide des ludothécaires et d'en emprunter pour la maison. C'est une façon de varier les activités familiales sans acheter une nouvelle boîte à chaque envie.
 
-## Pourquoi cette mission
-Le signal Search Console est une chute rapide mais de cause non établie, avec 21 impressions du 21 au 23 décembre puis 2 du 24 au 26 décembre. Il ne justifie rien à lui seul. La lacune indépendante est dans l'article lui-même, publié le 17 novembre 2026 et jamais actualisé: il dit que les horaires publiés concernent janvier à juillet 2026 et ne garantissent pas ceux de novembre, que les tarifs famille n'ont pas de confirmation datée, et que l'inscription, le nombre de jeux et la durée de prêt ne sont pas précisés. Ces points sont maintenant vérifiables. Les candidats classés avant lui ont été écartés pour ce passage: Strasbourg déjà rafraîchi le 11 décembre avec les horaires de Lingolsheim, Guyane actualisé le 27 décembre, Mayotte le 28 décembre, Pass'Alsace le 26 décembre, et les articles Yonne et Landes déjà à jour sur les fermetures et reprises de janvier 2027.
+## Quand venir en 2027, selon l'âge de l'enfant
 
-## Décision du lecteur
-Une famille doit pouvoir choisir son créneau de visite en 2027 selon l'âge de l'enfant et la période scolaire ou de vacances, comprendre ce que l'adhésion familiale annuelle lui donne pendant un an, et savoir si elle peut emprunter et réserver des jeux sans se déplacer pour rien pendant la fermeture entre Noël et le jour de l'an.
+À Sainte-Sigolène, les accueils ont lieu le mardi de 9 h à 12 h, le mercredi de 14 h à 18 h et le samedi de 9 h à 12 h, du 2 janvier au 31 décembre 2027 selon les fiches [Gorges de la Loire](https://www.gorgesdelaloire.fr/equipement/ludotheque-ricochet/) et [My Haute-Loire](https://www.myhauteloire.fr/activite-auvergne/ludotheque-ricochet/).
 
-## Faits à traiter
-- Horaires 2027 à Sainte-Sigolène, 14 avenue Marinéo: les fiches touristiques Gorges de la Loire et My Haute-Loire indiquent, du 2 janvier au 31 décembre 2027, mardi 9 h à 12 h, mercredi 14 h à 18 h et samedi 9 h à 12 h, avec fermeture entre Noël et le jour de l'an et 15 jours en été. Retirer la mention selon laquelle les horaires ne sont pas garantis.
-- Précision décisive du site officiel de la ludothèque: le mardi en période scolaire est réservé à l'accueil des 0-4 ans, le mardi pendant les vacances est ouvert à tous, et le mercredi après-midi comme le samedi matin sont ouverts à tous. Une famille avec un enfant de plus de 4 ans ne doit donc pas viser le mardi en période scolaire.
-- Itinérance: le site officiel indique un déplacement chaque mois dans quatre communes du territoire Marches du Velay-Rochebaron, avec temps de jeux et prêt aux familles, et publie un planning de janvier à juillet 2027 en image. Lire ce planning en phase suivante et n'en retenir que les communes et le rythme réellement lisibles, sans recopier un calendrier entier qui périmera.
-- Adhésion et emprunt: la commune de Beauzac indique qu'en adhérant à l'association Ricochet, on peut pendant un an jouer sur place dans toutes les communes lors des animations tout public et emprunter des jeux, avec réservation possible sur catalogue. Vérifier si le catalogue est accessible en ligne et ce qu'il permet exactement avant de le décrire.
-- Tarifs: les fiches touristiques 2027 confirment le forfait famille de 20 € pour la communauté de communes Marches du Velay-Rochebaron et 25 € hors de ce territoire, avec gratuité pour les moins de 1 an. Les présenter comme le forfait famille annuel seulement si la source le confirme; sinon garder la formulation prudente sur ce qu'ils comprennent.
-- Contacts: le site officiel et les fiches touristiques donnent 04 71 58 47 70 et 06 70 05 80 20, ainsi que anim@ludothequericochet.fr. La page de la Ville de Sainte-Sigolène affiche un autre numéro, 04 71 66 63 12: ne pas l'ajouter sans établir à quoi il correspond.
-- Collection: la Ville annonce plus de 3 000 jeux et jouets, le site officiel affiche 2 300 jeux. Ne pas trancher ce désaccord sans source qui l'explique; soit garder l'attribution à la Ville, soit reformuler sans chiffre précis.
-- À préserver: le jeu sur place avec conseil des ludothécaires, les espaces sensoriels, d'imitation et de construction, les anniversaires sur réservation avec privatisation possible, les soirées jeux et ateliers, le parking à proximité, et l'avertissement que le guide de jeux de cartes ne prouve pas la disponibilité de ces titres à Ricochet.
-- Piège à éviter: ne rien reprendre de l'association Ricochet du Bouscat, en Gironde, dont les inscriptions, tarifs, caution et horaires apparaissent dans les mêmes recherches. Seules les sources de Sainte-Sigolène et des Marches du Velay-Rochebaron font foi ici.
+Le choix du créneau dépend de l'âge de votre enfant. D'après le [site officiel de la ludothèque](https://www.ludothequericochet.fr/), le mardi en période scolaire est réservé à l'accueil des 0-4 ans. Le mardi pendant les vacances scolaires, le mercredi après-midi et le samedi matin sont ouverts à tous. Une famille avec un enfant de plus de 4 ans doit donc viser le mercredi, le samedi ou un mardi de vacances, et non un mardi d'école.
 
-## Sources de départ
-- Site officiel de la ludothèque Ricochet, accueils, itinérance, planning de janvier à juillet 2027 et contacts: https://www.ludothequericochet.fr/
-- Gorges de la Loire, fiche Ricochet avec horaires 2027, fermetures et forfait famille: https://www.gorgesdelaloire.fr/equipement/ludotheque-ricochet/
-- My Haute-Loire, même fiche départementale: https://www.myhauteloire.fr/activite-auvergne/ludotheque-ricochet/
-- Ville de Sainte-Sigolène, présentation et collection: https://www.sainte-sigolene.fr/decouvrir-bouger/culture/ludotheque-ricochet/
-- Commune de Beauzac, adhésion d'un an, jeu sur place, emprunt et réservation sur catalogue: https://www.ville-beauzac.fr/association-f634-.html
+La ludothèque ferme entre Noël et le jour de l'an, ainsi que 15 jours pendant l'été. Avant un déplacement pendant ces périodes, vérifiez la date de reprise auprès de l'équipe.
 
-## Affiliation
-Aucune affiliation naturelle: c'est un service local d'adhésion familiale, sans billet ni séjour à réserver. Ne pas ajouter d'hébergement. Conserver uniquement le lien interne existant vers le guide Papageno, Dékal, Hilo et Pixies, avec son avertissement de disponibilité.
+## Ce que couvre l'adhésion familiale
 
-## Continuations internes
-- Garder le renvoi au guide de jeux de cartes familiaux pour aider à choisir un titre à essayer, sans le redévelopper.
-- Si le planning d'itinérance nomme des communes déjà couvertes par Fam Space, un lien interne vers l'article de la commune concernée peut suffire, sans créer de nouvel article sur Ricochet.
+Les fiches touristiques 2027 indiquent une adhésion annuelle et familiale, avec un forfait famille de **20 €** pour les familles de la communauté de communes Marches du Velay-Rochebaron et de **25 €** pour les familles extérieures à ce territoire. La gratuité est annoncée pour les enfants de moins de 1 an.
+
+En adhérant à l'association Ricochet, vous pouvez pendant un an jouer sur place dans toutes les communes lors des animations tout public et emprunter des jeux, avec une réservation possible sur catalogue, comme l'explique la [commune de Beauzac](https://www.ville-beauzac.fr/association-f634-.html). Demandez à l'équipe comment accéder au catalogue, combien de jeux peuvent être empruntés à la fois et pour quelle durée, car ces modalités précises ne sont pas détaillées dans les informations publiques consultées.
+
+## Ricochet vient aussi dans les communes du territoire
+
+Ricochet ne se limite pas à son local de Sainte-Sigolène. L'équipe se déplace chaque mois dans quatre communes du territoire Marches du Velay-Rochebaron pour animer un temps de jeux et permettre le prêt aux familles. Le planning de janvier à juillet 2027 est publié sur le site officiel de la ludothèque : consultez-le pour trouver la date et la commune les plus proches de chez vous avant de vous déplacer.
+
+## Des jeux pour les petits comme pour les grands
+
+La [Ville de Sainte-Sigolène](https://www.sainte-sigolene.fr/decouvrir-bouger/culture/ludotheque-ricochet/) décrit un espace de découvertes sensorielles, des jeux d'imitation, de construction et des jeux de société, à emprunter ou à tester sur place. Les ludothécaires peuvent vous conseiller selon l'âge des enfants, le nombre de joueurs et leurs envies.
+
+Si vous souhaitez comparer quelques jeux de cartes familiaux avant de choisir, notre [guide Papageno, Dékal, Hilo et Pixies](https://www.fam-space.fr/cadeaux/guides/papageno-dekal-hilo-ou-pixies-quel-jeu-de-cartes-familial-choisir/) présente leurs différences. Il ne faut toutefois pas en déduire que ces quatre titres sont disponibles à Ricochet.
+
+## Anniversaires, soirées jeux et ateliers
+
+Les enfants peuvent fêter leur anniversaire à la ludothèque sur réservation, avec la possibilité de privatiser les locaux. Les formules annoncées comprennent un anniversaire privatif pour un après-midi jeux et un anniversaire découverte autour d'un escape game, ainsi que la location de jeux et des soirées jeux. Ces prestations ont leurs propres conditions : contactez la structure pour les âges concernés, les tarifs et les places disponibles. Des ateliers à thème sont aussi proposés régulièrement, en dehors des horaires d'accueil habituels.
+
+## Adresse et contacts
+
+**Adresse :** 14 avenue Marinéo, 43600 Sainte-Sigolène.
+
+**Téléphone :** 04 71 58 47 70 ou 06 70 05 80 20.
+
+**Courriel :** anim@ludothequericochet.fr.
+
+Pour une première visite, indiquez simplement à l'équipe l'âge des enfants et les types de jeux recherchés. Si vous venez avec un bébé ou une poussette, demandez aussi les conditions d'accueil et d'accessibilité, qui ne sont pas précisées dans les sources consultées.
 
 ## Article source exact à préserver et améliorer
 
