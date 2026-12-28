@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
-title: "Pilao mahorais au poulet: une recette familiale de riz aux épices"
-subtitle: Des ingrédients pour six, une cuisson en cocotte et des variantes douces pour les enfants.
-summary: Préparez un pilao de Mayotte au poulet pour six personnes, avec des épices douces, une cuisson expliquée et des conseils pour cuisiner en famille.
+title: "Pilao mahorais: recette au poulet, variante au bœuf et riz aux épices"
+subtitle: Une recette pour quatre ou six personnes, une cuisson en cocotte et des épices douces pour les enfants.
+summary: Préparez un pilao de Mayotte au poulet pour quatre ou six personnes, avec la variante au bœuf, des épices douces et une cuisson expliquée en famille.
 slug: pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices
 status: published
 publishedAt: 2026-12-03T12:04:58+01:00
 updatedAt: null
 category: cuisine
-readingTime: 6
+readingTime: 7
 location:
   city: ""
   department: Mayotte
@@ -98,6 +101,9 @@ sources:
     url: https://chlorofil.fr/fileadmin/user_upload/03-actions/citoyennete/degustons-recettes.pdf#page=21
   - title: Mayotte Tourisme, La cannelle, une écorce vertueuse
     url: https://www.mayotte-tourisme.com/explorez/terre-de-traditions/la-route-aux-epices/la-cannelle-une-ecorce-vertueuse/
+  - title: Corsair, Spécialités culinaires de Mayotte
+    url: https://www.flycorsair.com/fr/destination/mayotte/gastronomie
+    accessedAt: 2026-12-28
   - title: ANSES, En cuisine, le meilleur ingrédient, c'est l'hygiène !
     url: https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene
   - title: ANSES, Qu'est-ce que Bacillus cereus et comment s'en prémunir ?
@@ -106,7 +112,7 @@ sources:
     url: https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/preparation-aliments-cuisson-securitaires/cuisson-temperatures-internes
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/cuisine/(2026)/(12)/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/index.md
   targetSha: c541b6284a5d43a890c73063f59aa68937653e63
@@ -135,34 +141,113 @@ radar:
       - pilao poulet
 ---
 
-## Mission retenue
-Refresh de l'article pilao mahorais au poulet: répondre aussi à l'intention générique « pilao / riz pilao » en expliquant le plat et ses deux viandes, sans changer la recette de base au poulet.
+À Mayotte comme aux Comores, le pilao est un plat familial de riz cuit dans une sauce tomate-oignon-épices avec la viande. Sa particularité ? Le riz prend le goût de la sauce pendant la cuisson, plutôt que d'être simplement servi à côté du poulet ou du bœuf. Malgré le riz, la viande et les épices réunis dans une même cocotte, ce n'est ni un biryani ni une paëlla: le principe du pilao, c'est ce riz qui mijote dans le jus parfumé de la viande. C'est un repas généreux à partager, sans avoir besoin de préparer plusieurs accompagnements.
 
-## Pourquoi cette mission
-C'est le candidat rapidDrop le mieux classé du snapshot, en perte de couverture sur des requêtes génériques, sans recul de classement comparable établi. L'article actuel ne traite que le poulet désossé pour six personnes, alors que sa propre source de départ cite poulet ou bœuf: un lecteur qui cherche simplement « pilao » ne sait ni ce qui définit le plat, ni comment l'adapter.
+Une [recette mahoraise recueillie dans le livret pédagogique *Dégustons le monde*](https://chlorofil.fr/fileadmin/user_upload/03-actions/citoyennete/degustons-recettes.pdf#page=21) associe poulet ou bœuf, riz, tomate, oignons et cumin. D'autres versions jouent davantage sur les épices: [Mayotte Tourisme cite notamment la cannelle](https://www.mayotte-tourisme.com/explorez/terre-de-traditions/la-route-aux-epices/la-cannelle-une-ecorce-vertueuse/), et [Corsair décrit une viande précuite dans une sauce au safran, à l'oignon, à la tomate, à la cannelle et au girofle, parfois avec du curcuma et du piment](https://www.flycorsair.com/fr/destination/mayotte/gastronomie). Il n'y a pas une seule façon de préparer ce plat familial.
 
-## Décision du lecteur
-Comprendre ce qu'est un pilao, choisir poulet ou bœuf selon le temps disponible, adapter les quantités à 4 ou 6 personnes et obtenir un riz parfumé mais doux pour les enfants.
+La version ci-dessous privilégie le poulet désossé, un parfum doux et une cuisson dans une seule cocotte, avec la variante au bœuf expliquée plus bas. Elle est **adaptée à partir des sources citées, et non testée en cuisine par la rédaction**: les quantités de liquide restent à ajuster selon le riz et le récipient.
 
-## Faits à traiter
-- Ajouter une courte présentation du pilao: riz cuit dans la sauce tomate-oignon-épices avec la viande, plat familial de Mayotte et des Comores, sans en faire un biryani ni une paëlla.
-- Ajouter la variante bœuf: morceau à mijoter, pré-cuisson nettement plus longue que le poulet avant l'ajout du riz, à vérifier sur les sources de départ; ne pas promettre le même temps total.
-- Donner les quantités pour 4 personnes en plus des 6 actuelles, liquide compris, en gardant l'avertissement d'ajustement selon le riz.
-- Clarifier les épices: cumin et cannelle de la version actuelle, variantes au curcuma ou au safran citées par les sources, sans confondre curcuma et safran; piment toujours à part.
-- Préserver intégralement: mention « adaptée, non testée en cuisine par la rédaction », hygiène du poulet cru, cuisson à cœur à 74 °C, dépannage riz trop sec ou trop mou, conservation des restes et risque Bacillus cereus, participation des enfants hors viande crue et cocotte chaude.
+## Les ingrédients pour six personnes
 
-## Sources de départ
-- Livret pédagogique « Dégustons le monde » déjà cité dans l'article (chlorofil.fr): poulet ou bœuf, riz, tomate, oignons, cumin.
-- Mayotte Tourisme, déjà cité dans l'article: cannelle et plat typique.
-- Page gastronomie Mayotte de Corsair (flycorsair.com/fr/destination/mayotte/gastronomie): bœuf ou poulet cuits au préalable dans une sauce safran, oignon, tomate, cannelle, girofle, parfois curcuma et piment. Source secondaire, à recouper, jamais seule pour un temps de cuisson.
-- ANSES et gouvernement du Québec déjà cités pour l'hygiène et les 74 °C: les conserver.
+<!-- article-image-body:01 -->
 
-## Affiliation
-Aucune. Ne pas ajouter d'hébergement: le sujet est une recette maison sans logique de déplacement.
+![Grains de riz basmati cru, ingrédient de la recette de pilao](/images/articles/2026/12/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices-body-01.webp)
 
-## Continuations internes
-- Conserver le lien existant vers les ateliers de cuisine mahoraise en famille à Chiconi, avec sa réserve de disponibilité.
-- Ne pas créer d'article séparé « pilao au bœuf »: la variante tient dans cette page.
+*Photo: [Gaurav Dhwaj Khadka](https://commons.wikimedia.org/wiki/File:Raw_Basmati_Rice.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+**Préparation:** environ 25 minutes. **Cuisson:** 40 à 50 minutes selon la taille des morceaux. **Repos:** 10 minutes. **Difficulté:** intermédiaire, surtout pour surveiller le riz.
+
+- 900 g de hauts de cuisse de poulet désossés, sans peau, coupés en morceaux de 3 à 4 cm
+- 450 g de riz basmati
+- 2 oignons
+- 2 gousses d'ail
+- 1 boîte de tomates concassées de 400 g, avec leur jus
+- 1 cuillère à soupe de concentré de tomates
+- 1 cuillère à café de cumin moulu
+- 1 petit bâton de cannelle
+- 2 clous de girofle, facultatifs
+- 2 cuillères à soupe d'huile neutre
+- 500 à 650 ml d'eau très chaude ou de bouillon peu salé, à ajuster
+- Sel et poivre
+- Facultatif: un petit morceau de gingembre frais râpé et du piment à servir séparément
+
+Prévoir une grande cocotte à fond épais avec un couvercle qui ferme bien. Un riz basmati classique, et non du riz précuit ou à cuisson rapide, permet de suivre les temps proposés. Ne versez pas toute l'eau d'un coup: les tomates et le poulet apportent déjà du jus.
+
+### Pour quatre personnes
+
+Réduisez les quantités sans changer la méthode ni les temps de cuisson du riz:
+
+- 600 g de poulet désossé, ou 600 g de bœuf à mijoter pour la variante ci-dessous
+- 300 g de riz basmati
+- 1 gros oignon et 1 à 2 gousses d'ail
+- 300 g de tomates concassées avec leur jus, prélevées dans une boîte de 400 g
+- 2 cuillères à café de concentré de tomates
+- 1 demi-cuillère à café bien pleine de cumin moulu, 1 petit bâton de cannelle et 1 à 2 clous de girofle facultatifs
+- 1 cuillère et demie à soupe d'huile neutre
+- 350 à 450 ml d'eau très chaude ou de bouillon peu salé: commencez par 350 ml, puis ajustez selon le riz, comme pour six personnes
+- Sel, poivre, et les mêmes facultatifs
+
+## Poulet ou bœuf: choisir selon le temps disponible
+
+Le poulet désossé est la version la plus rapide: il colore, mijote quelques minutes dans la sauce, puis finit de cuire avec le riz. Le bœuf demande de s'y prendre nettement plus tôt, et le temps total n'a rien à voir.
+
+Pour un pilao au bœuf, remplacez le poulet par le même poids de bœuf à mijoter, paleron ou gîte par exemple, coupé en cubes de 3 à 4 cm. Dorez-le, construisez la sauce comme ci-dessous, puis ajoutez de l'eau chaude à peine à hauteur de la viande et laissez mijoter à couvert, à feu doux, environ 1 h 30 et parfois jusqu'à 2 h selon le morceau, jusqu'à ce que la viande cède facilement sous une fourchette. N'ajoutez le riz qu'à ce moment-là: vérifiez le liquide restant, réduisez-le un peu s'il est trop abondant ou complétez avec de l'eau chaude s'il en manque, pour retrouver à peu près le niveau décrit à l'étape du riz, puis poursuivez avec la même cuisson du riz et le même repos. Un morceau à griller ne convient pas à ce long mijotage.
+
+## Quelles épices, et en quelle quantité ?
+
+La base de cette version tient en deux épices douces: le cumin moulu et le bâton de cannelle, avec le girofle en facultatif. C'est ce qui parfume le riz sans le pimenter, ce qui convient aux enfants.
+
+Les variantes citées par les sources ajoutent parfois du curcuma ou du safran, mais ce ne sont pas les mêmes épices: le curcuma est une poudre jaune au goût terreux, le safran des filaments au parfum bien distinct. Si vous voulez une couleur plus dorée, ajoutez une demi-cuillère à café de curcuma avec le cumin, ou quelques filaments de safran infusés dans l'eau chaude de cuisson, sans cumuler les deux à pleine dose. Le piment, lui, reste toujours à part, à ajouter dans l'assiette de ceux qui en veulent.
+
+## La préparation, étape par étape
+
+### 1. Tout préparer avant d'allumer le feu
+
+Émincez les oignons et l'ail. Coupez le poulet sur une planche réservée à la viande crue. Rincez rapidement le **riz** à l'eau froide dans une passoire jusqu'à ce que l'eau soit moins trouble, puis égouttez-le bien.
+
+**Ne lavez pas le poulet cru**: cela risque de projeter des micro-organismes autour de l'évier. Lavez-vous les mains après l'avoir manipulé et nettoyez planche et couteau avant de passer à d'autres aliments. L'[ANSES rappelle l'importance de séparer les ustensiles utilisés pour le cru et pour le cuit](https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene).
+
+### 2. Construire la sauce parfumée
+
+Chauffez l'huile dans la cocotte à feu moyen. Faites-y revenir le poulet pendant 6 à 8 minutes en le retournant pour colorer plusieurs faces. Réservez-le dans une assiette propre dédiée à sa poursuite de cuisson.
+
+Dans la même cocotte, faites fondre les oignons pendant environ 5 minutes. Ajoutez l'ail, le cumin, la cannelle, les clous de girofle si vous en utilisez et éventuellement le gingembre. Mélangez brièvement, sans laisser brûler les épices. Incorporez les tomates concassées et le concentré, puis laissez réduire environ 5 minutes. Remettez le poulet et son jus dans la cocotte, puis laissez mijoter 5 minutes avant d'ajouter le riz.
+
+Le mélange doit rester humide, mais pas ressembler à une soupe. Cette réduction donne du goût et évite de partir avec trop de liquide avant l'ajout du riz.
+
+### 3. Cuire le riz dans la sauce
+
+Versez le riz égoutté et mélangez doucement pendant une minute pour enrober les grains. Ajoutez **d'abord 500 ml d'eau chaude** pour six personnes, 350 ml pour quatre. Le liquide, additionné à la sauce, doit arriver approximativement au niveau du riz et des morceaux de poulet, sans les noyer. Portez à léger frémissement.
+
+Couvrez, baissez à feu doux et laissez cuire **15 à 20 minutes**, en suivant aussi le temps indiqué sur le paquet de riz. Évitez de remuer continuellement: cela casse les grains et favorise une texture pâteuse. Si le fond devient sec alors que le riz est encore ferme, ajoutez un peu d'eau chaude, par petites quantités, jusqu'à ce que les grains soient tendres.
+
+Le riz doit être tendre et le poulet **cuit à cœur**. Pour contrôler le poulet avec fiabilité, mesurez **au moins 74 °C au centre des plus gros morceaux** avec un thermomètre de cuisine: c'est la [température recommandée pour la volaille par le gouvernement du Québec](https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/preparation-aliments-cuisson-securitaires/cuisson-temperatures-internes). Si le riz est prêt avant le poulet, terminez la cuisson de la viande séparément à la poêle pour éviter de trop cuire les grains.
+
+### 4. Laisser reposer avant de servir
+
+Coupez le feu. Gardez la cocotte couverte 10 minutes, puis aérez délicatement le riz à la fourchette. Retirez le bâton de cannelle et tous les clous de girofle avant de servir, surtout aux enfants. Chacun peut ajouter du piment dans son assiette: il n'est pas nécessaire de pimenter toute la marmite.
+
+## Cuisiner avec les enfants
+
+Avant de sortir le poulet cru, les enfants peuvent peser le riz, mesurer les épices et disposer les ingrédients. Réservez aux adultes le découpage de la viande, la manipulation de la cocotte chaude et les contrôles de cuisson.
+
+## Si le riz est trop sec ou trop mou
+
+**Le riz est encore dur, mais il n'y a presque plus de liquide:** versez quelques cuillères d'eau très chaude, couvrez et prolongez la cuisson de quelques minutes à feu doux. Vérifiez de nouveau avant d'ajouter davantage d'eau.
+
+**Le riz est tendre, mais il reste trop de sauce:** retirez le couvercle pour laisser évaporer brièvement à feu très doux, sans remuer sans cesse. Si les grains sont déjà trop cuits, prolonger la cuisson ne les rendra pas fermes: la prochaine fois, réduisez légèrement le liquide ou le temps.
+
+**Le fond accroche:** baissez le feu immédiatement. Un récipient à fond épais, un couvercle ajusté et un feu doux font une réelle différence. N'essayez pas de gratter une couche brûlée pour la mélanger au reste.
+
+## Garder les restes sans prendre de risque
+
+Le pilao associe du riz cuit et du poulet: évitez de laisser la cocotte plusieurs heures sur la table. Répartissez les restes dans de petits récipients propres, laissez-les tiédir brièvement et placez-les au réfrigérateur **dans les deux heures maximum après cuisson**, entre 0 et 4 °C. Cette règle est rappelée par l'[ANSES dans ses conseils d'hygiène en cuisine](https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene).
+
+Soyez particulièrement attentif au riz: l'[ANSES explique que *Bacillus cereus* peut se multiplier dans les féculents cuits laissés à température ambiante](https://www.anses.fr/fr/article/qu-est-ce-que-bacillus-cereus-et-comment-s-en-premunir), et que certaines toxines résistent au réchauffage. Consommez les portions réfrigérées rapidement, de préférence dès le lendemain, et réchauffez-les bien à cœur. Un pilao oublié toute une nuit hors du réfrigérateur doit être jeté, même s'il sent bon.
+
+Pour prolonger cette découverte culinaire, retrouvez notre article sur [les ateliers de cuisine mahoraise en famille à Chiconi](https://www.fam-space.fr/articles/cuisine/a-chiconi-decouvrir-la-cuisine-mahoraise-en-famille/), dont la disponibilité reste à confirmer auprès de l'organisatrice.
 
 ## Article source exact à préserver et améliorer
 
@@ -290,20 +375,18 @@ Pour prolonger cette découverte culinaire, retrouvez notre article sur [les ate
 
 ### Articles proches préparés mécaniquement
 
-- /articles/cuisine/croustade-gasconne-aux-pommes-une-recette-familiale-sans-alcool/ | Croustade gasconne aux pommes: une recette familiale sans alcool | cuisine | Gers, Occitanie
-- /articles/activites/lac-dziani-en-famille-une-balade-autour-d-un-cratere-a-mayotte/ | Lac Dziani en famille: une balade autour d’un cratère à Mayotte | activites | Dzaoudzi-Labattoir, Mayotte, Mayotte
-- /articles/voyages/petite-terre-en-famille-le-lac-dziani-moya-et-dzaoudzi-en-une-journee/ | Petite-Terre en famille: le lac Dziani, Moya et Dzaoudzi en une journée | voyages | Mayotte, Mayotte
-- /articles/cuisine/galette-aux-pommes-de-terre-du-berry-une-recette-a-faire-en-famille/ | Galette aux pommes de terre du Berry: une recette à faire en famille | cuisine | Bourges, Cher, Centre-Val de Loire
 - /articles/activites/jardin-d-imany-a-mayotte-demi-journee-ou-journee-complete-avec-des-enfants/ | Jardin d'Imany à Mayotte: demi-journée ou journée complète avec des enfants ? | activites | Combani, Mayotte, Mayotte
 - /articles/sorties/tsingoni-en-famille-decouvrir-mayotte-au-temps-des-sultans/ | Tsingoni en famille: découvrir Mayotte au temps des sultans | sorties | Tsingoni, Mayotte, Mayotte
+- /articles/activites/lac-dziani-en-famille-une-balade-autour-d-un-cratere-a-mayotte/ | Lac Dziani en famille: une balade autour d’un cratère à Mayotte | activites | Dzaoudzi-Labattoir, Mayotte, Mayotte
 - /articles/bons-plans/n-gouja-en-famille-profiter-de-la-plage-a-petit-budget/ | N’Gouja en famille: profiter de la plage à petit budget | bons-plans | Kani-Kéli, Mayotte, Mayotte
 - /articles/maison/saison-des-pluies-a-mayotte-preparer-sa-maison-en-famille/ | Saison des pluies à Mayotte: préparer sa maison en famille | maison | Mayotte, Mayotte
-- /articles/evenements/a-dembeni-courir-marcher-et-faire-la-fete-en-famille-a-la-plage-d-iloni/ | À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni | evenements | Dembéni, Mayotte, Mayotte
-- /articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/ | Pilao mahorais au poulet: une recette familiale de riz aux épices | cuisine | Mayotte, Mayotte
-- /articles/parentalite/a-pamandzi-decouvrir-le-laep-avec-son-jeune-enfant/ | À Pamandzi, découvrir le LAEP avec son jeune enfant | parentalite | Pamandzi, Mayotte, Mayotte
-- /articles/cuisine/a-chiconi-decouvrir-la-cuisine-mahoraise-en-famille/ | À Chiconi, découvrir la cuisine mahoraise en famille | cuisine | Chiconi, Mayotte, Mayotte
 - /articles/vie-pratique/a-mayotte-passer-de-petite-terre-a-grande-terre-en-famille/ | À Mayotte, passer de Petite-Terre à Grande-Terre en famille | vie-pratique | Mayotte, Mayotte
 - /articles/vie-pratique/per-de-coconi-en-famille-jardin-ecomusee-et-marche-paysan/ | PER de Coconi en famille: jardin, écomusée et marché paysan | vie-pratique | Ouangani, Mayotte, Mayotte
+- /articles/parentalite/a-pamandzi-decouvrir-le-laep-avec-son-jeune-enfant/ | À Pamandzi, découvrir le LAEP avec son jeune enfant | parentalite | Pamandzi, Mayotte, Mayotte
+- /articles/evenements/a-dembeni-courir-marcher-et-faire-la-fete-en-famille-a-la-plage-d-iloni/ | À Dembéni, courir, marcher et faire la fête en famille à la plage d'Iloni | evenements | Dembéni, Mayotte, Mayotte
+- /articles/voyages/petite-terre-en-famille-le-lac-dziani-moya-et-dzaoudzi-en-une-journee/ | Petite-Terre en famille: le lac Dziani, Moya et Dzaoudzi en une journée | voyages | Mayotte, Mayotte
+- /articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/ | Pilao mahorais au poulet: une recette familiale de riz aux épices | cuisine | Mayotte, Mayotte
+- /articles/cuisine/a-chiconi-decouvrir-la-cuisine-mahoraise-en-famille/ | À Chiconi, découvrir la cuisine mahoraise en famille | cuisine | Chiconi, Mayotte, Mayotte
 - /articles/cuisine/huitres-du-morbihan-en-famille-ostreapolis-degustation-et-version-gratinee/ | Huîtres du Morbihan en famille: Ostréapolis, dégustation et version gratinée | cuisine | Le Tour-du-Parc, Morbihan, Bretagne
 - /articles/cuisine/confiserie-du-tech-a-cabestany-en-famille-voir-naitre-rousquilles-tourons-et-chocolats/ | Confiserie du Tech à Cabestany en famille: voir naître rousquilles, tourons et chocolats | cuisine | Cabestany, Pyrénées-Orientales, Occitanie
 - /articles/cuisine/atelier-chocolat-a-arras-en-famille-deguster-ou-fabriquer-sa-tablette-aux-douceurs-de-louis/ | Atelier chocolat à Arras en famille: déguster ou fabriquer sa tablette aux Douceurs de Louis ? | cuisine | Arras, Pas-de-Calais, Hauts-de-France
@@ -311,7 +394,9 @@ Pour prolonger cette découverte culinaire, retrouvez notre article sur [les ate
 - /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
 - /articles/cuisine/ravioles-du-dauphine-en-isere-bien-les-choisir-et-reussir-leur-cuisson/ | Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson | cuisine | Isère, Auvergne-Rhône-Alpes
 - /articles/cuisine/cuisiner-local-dans-l-aisne-des-producteurs-aux-repas-de-famille/ | Cuisiner local dans l'Aisne: des producteurs aux repas de famille | cuisine | Aisne, Hauts-de-France
+- /articles/cuisine/croustade-gasconne-aux-pommes-une-recette-familiale-sans-alcool/ | Croustade gasconne aux pommes: une recette familiale sans alcool | cuisine | Gers, Occitanie
 - /articles/cuisine/poires-tapees-de-rivarennes-deux-recettes-familiales-sans-alcool/ | Poires tapées de Rivarennes: deux recettes familiales sans alcool | cuisine | Rivarennes, Indre-et-Loire, Centre-Val de Loire
+- /articles/cuisine/garbure-bearnaise-en-famille-recette-et-astuces-pour-reussir-cette-soupe-repas/ | Garbure béarnaise en famille: recette et astuces pour réussir cette soupe-repas | cuisine | Pyrénées-Atlantiques, Nouvelle-Aquitaine
 
 ### Historique Radar lié
 
