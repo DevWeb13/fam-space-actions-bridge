@@ -1,1 +1,30 @@
-# Ready
+---
+action: start
+---
+
+## Sujet retenu
+
+Château d'Angers en famille (Maine-et-Loire, Pays de la Loire), catégorie activités. Titre de travail : « Château d'Angers en famille : remparts, jardins et tapisserie de l'Apocalypse, gratuit pour les enfants ». Angle : la grande forteresse aux 17 tours au-dessus de la Maine se visite comme une sortie famille complète et abordable toute l'année, parce que les moins de 18 ans entrent gratuitement et qu'un livret-jeu dès 6 ans guide les enfants dans le château, la galerie de l'Apocalypse et les jardins. Le sujet n'est ni le calcul de rentabilité de l'Angers City Pass (article du 5 décembre 2026), ni l'événement Monument Jeu d'Enfant d'octobre 2026 : c'est le guide de visite permanent du lieu, qui n'existe pas encore sur Fam Space. Le château, géré par le Centre des monuments nationaux, réunit en un seul billet remparts et chemin de ronde (environ 500 mètres), cour, tour du Moulin, jardins, logis royal, chapelle, expositions temporaires et la tenture de l'Apocalypse (XIVe siècle, plus de 100 mètres, inscrite au registre Mémoire du monde de l'UNESCO).
+
+## Besoin du lecteur
+
+Comprendre ce qu'on voit concrètement avec des enfants et dans quel ordre organiser la visite : remparts et vue sur Angers et la Maine, jardins, logis royal, puis galerie de l'Apocalypse, en sachant que la galerie ferme 15 minutes avant le monument et le dernier accès 45 minutes avant. Savoir combien paie réellement une famille : entrée gratuite pour les moins de 18 ans (et 18-25 ans UE/EEE, pièce d'identité à présenter), billet adulte 11 € du 5 septembre au 30 avril et 14 € du 2 mai au 4 septembre selon les tarifs 2026 publiés par le monument (à revérifier pour 2027 avant rédaction finale), livret-jeu 2 € dès 6 ans acheté à la billetterie, audioguide adulte et junior dès 6 ans en supplément (4 € sur les pages françaises officielles, à confirmer car la page anglaise affiche 3 €). Connaître les horaires (10 h-17 h 30 du 5 septembre au 30 avril, 10 h-18 h 30 du 2 mai au 4 septembre, fermé les 1er janvier, 1er mai et 25 décembre, fermeture à 16 h 30 les 24 et 31 décembre), la durée à prévoir (environ 2 heures), l'accès en zone piétonne (10 à 15 minutes à pied avec enfants depuis parkings et arrêts, gare Angers Saint-Laud accessible à pied), et les contraintes utiles : moins de 15 ans accompagnés d'un majeur, pas de consigne, grosses valises et trottinettes refusées, animaux non admis sauf chiens guides, espaces extérieurs exposés au vent et chapelle non chauffée en hiver, accessibilité partielle à vérifier pour poussettes et mobilité réduite. Savoir aussi quand venir gratuitement pour tous : premier dimanche des mois de novembre à mars et Journées européennes du patrimoine, selon le monument.
+
+## Valeur éditoriale
+
+Fam Space peut transformer une page officielle en parcours famille lisible : par où commencer selon l'âge des enfants, comment rendre la tapisserie de l'Apocalypse intéressante sans la subir (livret-jeu, audioguide junior, expositions ludiques et Playmobil annoncés par le monument, visites commentées quotidiennes comprises dans le billet et animations des vacances zone B), quoi faire si le temps est mauvais (galerie à environ 19 °C, logis, expositions) ou beau (remparts, jardins). Le vrai levier budget est la gratuité des moins de 18 ans, qui rend la sortie moins chère que la plupart des châteaux de la Loire pour une famille, à condition de le dire clairement et de ne pas pousser un billet payant pour les enfants. Distinguer aussi billet simple, billet jumelé avec le musée Jean-Lurçat (15 € selon le monument) et Angers City Pass (château dans la sélection des 24 sites, pass 24 h basse saison 19 € jusqu'au 31 mars 2027 selon Destination Angers), sans refaire l'article City Pass : juste aider à choisir selon le nombre de sites visités. Signaler honnêtement les limites : beaucoup d'escaliers et d'extérieur, pas de consigne, visite moins adaptée aux tout-petits fatigués qu'un parc de jeux.
+
+## Affiliation
+
+- Billets, offre principale vérifiée le 28 décembre 2026 : GetYourGuide, « Angers : billet d'entrée pour le château d'Angers », billet d'entrée 1 jour à partir de 11 €, en stock, non remboursable, gratuité moins de 18 ans et moins de 26 ans UE rappelée sur la fiche avec passage par la billetterie sur pièce d'identité. URL exacte : https://www.getyourguide.com/fr-fr/angers-l481/angers-billet-d-entree-pour-le-chateau-d-angers-t176019/
+- Tiqets propose aussi un billet d'entrée Château d'Angers (produit visible dans ses combinaisons et chez ses revendeurs, dates fin décembre 2026 et début janvier 2027), mais l'URL exacte de la fiche Tiqets n'a pas été obtenue proprement pendant cette phase : ne pas l'ajouter sans la revérifier, GetYourGuide suffit comme offre principale.
+- Hébergement secondaire pour un week-end à Angers : candidat identifié et vérifié côté établissement, Mercure Angers Centre Gare, 18 boulevard Foch, 49100 Angers, suite familiale deux chambres communicantes jusqu'à 4 personnes selon Accor. L'URL partenaire exacte (booking.com ou expedia.fr) n'a pas été obtenue pendant cette phase : à vérifier par recherche ciblée avant tout ajout dans l'article, sans inventer d'URL et sans affirmer tarif, disponibilité ni conditions d'annulation non consultés.
+- Ne jamais vendre de billet enfant pour ce lieu : l'article doit dire que les moins de 18 ans entrent gratuitement sur justificatif, le lien partenaire ne concerne que les adultes payants qui veulent réserver à l'avance.
+
+## Sources de départ
+
+- Centre des monuments nationaux, page famille officielle (livret-jeu, audioguides, animations, contraintes) : https://www.chateau-angers.fr/visiter/en-famille
+- Centre des monuments nationaux, visites et activités (visite libre, audioguide, visites commentées, expositions) : https://www.chateau-angers.fr/visiter/visites-et-activites
+- Centre des monuments nationaux, informations pratiques (horaires, tarifs 2026, gratuités, accès) : https://www.chateau-angers.fr/en/visit/practical-information
+- Destination Angers, Angers City Pass (sélection de sites dont le château, tarifs saisonniers) : https://www.destination-angers.com/r/leaflet/visitez-les-sites-incontournables-avec-angers-city-pass/
+- Anjou Tourisme, Angers City Pass : https://www.anjou-tourisme.com/fr/voir-faire/que-visiter/city-pass-angers
