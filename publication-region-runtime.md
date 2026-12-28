@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,87 +16,132 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-EXPERIMENTA 2027 à Grenoble et dans son agglomération, du 4 février au 7 mars 2027. Titre de travail : « EXPERIMENTA 2027 à Grenoble en famille : expositions gratuites à la Bastille et au Muséum, spectacles dès 6 ans ». Angle principal : aider les familles à construire une vraie sortie, ou un week-end, autour d'une biennale arts et sciences dont le coeur accessible est gratuit, sans se perdre dans un programme éclaté entre Meylan, Grenoble et les salles partenaires. Il s'agit de la 13e édition portée par l'Hexagone Scène nationale de Meylan : expositions inaugurées le 6 février à la Bastille et, pour la première fois, au Muséum de Grenoble (Espace Jeanne-Barret), spectacles dans plusieurs salles, puis PERFORMA du 5 au 7 mars. Affectation : événements, Auvergne-Rhône-Alpes, Isère, Grenoble et agglomération.
-
-## Besoin du lecteur
-Comprendre ce qu'est EXPERIMENTA sans jargon arts-sciences, savoir ce qui convient vraiment aux enfants selon l'âge, et organiser la visite : quels lieux privilégier avec peu de temps, ce qui est gratuit et ce qui se réserve, comment monter à la Bastille en téléphérique, quels horaires du Muséum éviter (fermé le lundi, après-midi seulement le week-end selon la page officielle des expositions), quand ont lieu les visites guidées du week-end, et quels spectacles familiaux réserver avant qu'ils ne se remplissent. Le lecteur doit aussi savoir distinguer le programme familial du reste de la biennale, dont PERFORMA et la journée professionnelle du 5 février ne sont pas le coeur de l'article.
-
-## Valeur éditoriale
-- Un tri familial que les pages officielles ne font pas : expositions gratuites pour petits et grands à la Bastille (salles Lesdiguières et Dutrievoz, Centre d'art Bastille) et au Muséum, visites guidées les samedis et dimanches à 15 h et 16 h sur les deux sites à partir du 13 février, ateliers autour des expositions, certains gratuits sur réservation.
-- Des spectacles repérés pour les enfants, à confirmer sur les pages officielles des salles avant rédaction : Mille horizons à l'Hexagone, annoncé dès 7 ans avec plusieurs représentations en février, et PANI à l'Espace 600, annoncé dès 6 ans le 16 février. Ne pas reprendre ces âges et dates sans vérification directe auprès de l'Hexagone et de l'Espace 600.
-- Une logistique concrète : accès Bastille par les Bulles, tarifs du téléphérique à revérifier pour février 2027 sur le site de l'exploitant (repères actuels affichés : 9,80 euros aller-retour adulte, 5,10 euros pour les 5 à 15 ans), dernière montée 15 minutes avant la fermeture, horaires variables selon le jour.
-- Une vigilance utile : le nombre d'oeuvres et leur répartition varient selon les pages officielles consultées (26 oeuvres annoncées, répartitions de 13 et 14 selon les paragraphes). L'article doit retenir un chiffre unique seulement après relecture de la page officielle à jour, ou rester sur une formulation prudente.
-- Aucun doublon avec les articles récents de la région : ni Grenoble, ni la Bastille, ni le Muséum, ni EXPERIMENTA n'y figurent. Candidats écartés : Luminiscence à Lyon, déjà commencé et terminé le 30 janvier 2027, donc moins de 30 jours d'utilité ; Chouet'festival dans le Roannais, familial mais sans offre partenaire et plus local ; Festival d'Annecy en juin 2027, programme et tarifs non publiés à ce stade ; musées lyonnais déjà traités récemment.
-
-## Affiliation
-Aucun billet partenaire ne vend l'accès à EXPERIMENTA : les expositions sont gratuites et les spectacles relèvent des billetteries officielles des salles. Cette absence a été vérifiée chez GetYourGuide, Tiqets et Klook pour Grenoble et la Bastille ; ne pas inventer d'offre pour la biennale elle-même.
-Piste partenaire complémentaire réellement vérifiée, à présenter comme un complément de week-end et non comme l'accès à l'événement : GetYourGuide, « Grenoble: Cable Car Ride, City Tour with Guide & Museum Tour », visite guidée du centre ancien, montée en téléphérique à la Bastille et Musée des Troupes de Montagne, offre affichée en stock lors de la consultation du 28 décembre 2026. URL exacte : https://www.getyourguide.com/grenoble-l98511/grenoble-guided-city-tour-with-cable-car-museum-tramride-t1412073/
-Avant de la retenir dans l'article, vérifier en phase 2 la langue de la visite, l'âge minimum, l'accessibilité poussette, les dates disponibles en février et mars 2027 et le remplacement du musée le lundi. Si ces points ne conviennent pas aux familles, ne pas forcer le lien.
-Hébergement : un week-end à Grenoble est naturel pour les familles venues de loin, mais aucune fiche Booking.com exacte n'a été obtenue de façon fiable pendant cette phase. Ne retenir un hébergement qu'après vérification complète de la fiche partenaire exacte et de ses critères familiaux ; sinon, s'en passer plutôt que d'ajouter un lien approximatif.
-
-## Sources de départ
-- EXPERIMENTA, page officielle des expositions : https://mail.experimenta.fr/expositions
-- EXPERIMENTA, page officielle PERFORMA : https://www.experimenta.fr/performa
-- Auvergne-Rhône-Alpes Tourisme, fiche EXPERIMENTA 2027 : https://www.auvergnerhonealpes-tourisme.com/fiches/experimenta-2027/
-- Institut culturel italien de Lyon, présentation de la biennale et de ses partenaires : https://iiclione.esteri.it/fr/gli_eventi/calendario/experimenta/
-- La Bastille, téléphérique de Grenoble, horaires et tarifs de l'exploitant : https://bastille-grenoble.fr/
-- Hexagone Scène nationale, exemple de page spectacle à utiliser pour vérifier les dates et âges officiels : https://www.theatre-hexagone.eu/gestionnaire-des-evenements-soiree-double/faune
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "EXPERIMENTA 2027 à Grenoble en famille: des expositions gratuites à la Bastille et au Muséum"
+subtitle: "Du 4 février au 7 mars 2027, la biennale arts et sciences de l'Hexagone se visite surtout en accès libre, à condition de bien choisir ses lieux et ses horaires"
+summary: "EXPERIMENTA 2027 à Grenoble: expositions gratuites à la Bastille et au Muséum, visites guidées le week-end et spectacles à réserver en famille."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "EXPERIMENTA 2027 Grenoble"
+  - "biennale arts sciences Grenoble famille"
+  - "expositions gratuites Bastille Muséum Grenoble"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Grenoble"
+  department: "Isère"
+  region: "Auvergne-Rhône-Alpes"
+eventEndsAt: "2027-03-07"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "EXPERIMENTA, page officielle des expositions"
+    url: "https://mail.experimenta.fr/expositions"
+  - title: "EXPERIMENTA, site officiel de la biennale 2027"
+    url: "https://www.experimenta.fr/"
+  - title: "EXPERIMENTA, page officielle PERFORMA"
+    url: "https://www.experimenta.fr/performa"
+  - title: "Auvergne-Rhône-Alpes Tourisme, fiche EXPERIMENTA 2027"
+    url: "https://www.auvergnerhonealpes-tourisme.com/fiches/experimenta-2027/"
+  - title: "La Bastille, téléphérique de Grenoble, horaires et tarifs"
+    url: "https://bastille-grenoble.fr/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Du 4 février au 7 mars 2027, EXPERIMENTA revient à Grenoble et dans son agglomération pour une 13e édition portée par l'Hexagone Scène nationale de Meylan. Le principe est simple à expliquer aux enfants: des artistes et des scientifiques créent ensemble des œuvres à voir, écouter, toucher et parfois goûter, autour du sol, du temps et des paysages. Pour une famille, l'intérêt n'est pas de tout faire. Le programme est éclaté entre Meylan, Grenoble et plusieurs salles partenaires, mais son cœur le plus accessible est gratuit et tient en deux lieux: la Bastille et le Muséum de Grenoble.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Le bon plan: deux expositions gratuites, ouvertes tout le mois
+
+Les expositions sont le fil rouge de la biennale. Elles sont inaugurées le 6 février et restent ouvertes jusqu'à la fin, le 7 mars, en entrée libre et gratuite pour petits et grands, comme l'indique la [page officielle des expositions](https://mail.experimenta.fr/expositions). Plus d'une vingtaine d'œuvres sont réparties entre les deux sites.
+
+À la Bastille, le fort qui domine Grenoble, les œuvres occupent trois espaces: les salles Lesdiguières et Dutrievoz, ainsi que le Centre d'art Bastille. Des médiateurs sont présents pour répondre aux questions, ce qui aide beaucoup avec des enfants curieux mais vite perdus devant une installation sonore ou numérique.
+
+Au Muséum de Grenoble, c'est une première: une partie des expositions s'installe dans l'Espace Jeanne-Barret pour tout le mois. Le lieu s'y prête bien, entre collections d'histoire naturelle et œuvres qui parlent de forêt, d'insectes ou de terre à goûter. Si vous ne devez choisir qu'un site avec de jeunes enfants, ou par mauvais temps, c'est celui-ci: tout est en intérieur, en centre-ville, et la visite peut se combiner avec le reste du Muséum.
+
+## Visites guidées et ateliers: le week-end, à heure fixe
+
+À partir du 13 février, des visites guidées sont proposées tous les samedis et dimanches à 15 h et à 16 h, sur les deux sites. C'est le créneau à viser si vos enfants accrochent mieux quand quelqu'un raconte: les médiateurs présentent les artistes, les œuvres et les scientifiques derrière les projets.
+
+Autour des expositions, plusieurs ateliers et parcours sont annoncés gratuits, certains sur réservation, d'autres en accès libre. Les places des ateliers sur réservation partent en général vite les week-ends de vacances: vérifiez le programme détaillé sur le site officiel avant de vous déplacer, et réservez dès que le créneau vous convient.
+
+## Les spectacles: à réserver, dans les salles de l'agglomération
+
+En dehors des expositions, EXPERIMENTA programme 8 spectacles pour une vingtaine de représentations, à l'Hexagone de Meylan et dans des salles partenaires comme l'Espace 600 à Grenoble, la Maison de la Musique à Meylan ou le Grand Angle à Voiron, selon la [fiche d'Auvergne-Rhône-Alpes Tourisme](https://www.auvergnerhonealpes-tourisme.com/fiches/experimenta-2027/). Les tarifs diffèrent selon les salles et les places se réservent auprès des billetteries officielles.
+
+Tous ces spectacles ne s'adressent pas aux enfants: certains sont pensés pour le jeune public, d'autres non. Avant de réserver, vérifiez sur la page officielle de la salle l'âge conseillé et l'horaire exact, car plusieurs représentations ont lieu en journée, parfois sur des créneaux scolaires. C'est le point à ne pas improviser, surtout si vous venez de loin pour un week-end.
+
+Le reste du programme, notamment PERFORMA du 5 au 7 mars avec ses 52 performances en 7 lieux, s'adresse d'abord aux adultes et aux adolescents curieux. Rien n'empêche d'y jeter un œil en famille le dimanche en journée, mais ce n'est pas le cœur d'une sortie avec des enfants, et les soirées se prolongent tard dans la nuit.
+
+## Monter à la Bastille: les Bulles, et le budget à prévoir
+
+Pour rejoindre les expositions de la Bastille, le plus simple et le plus marquant pour les enfants reste le téléphérique de Grenoble, les fameuses « Bulles », qui part du centre-ville et monte au fort en quelques minutes. Les départs ont lieu toutes les 5 à 10 minutes en continu, et la dernière montée se fait 15 minutes avant la fermeture, précise [le site de l'exploitant](https://bastille-grenoble.fr/).
+
+L'exposition est gratuite, mais pas la montée. Aux tarifs actuellement affichés par l'exploitant, comptez 9,80 euros l'aller-retour en plein tarif et 5,10 euros pour les enfants de 5 à 15 ans; le transport est offert pour les moins de 5 ans dans le cadre d'un voyage familial. Vérifiez ces prix et les horaires du jour de votre visite sur le site de l'exploitant, car ils varient selon la saison et le jour de la semaine. Une fois en haut, le panorama sur Grenoble et les massifs fait partie de la sortie: prévoyez un peu de temps dehors, et des vêtements chauds en février.
+
+## Choisir son jour: les horaires qui comptent
+
+Le Muséum de Grenoble est fermé le lundi. Du mardi au vendredi, il ouvre de 9 h 15 à 12 h 15 puis de 13 h 30 à 18 h; le samedi et le dimanche, il n'ouvre que l'après-midi, de 14 h à 18 h, selon les horaires publiés sur la page officielle des expositions. Un dimanche matin au Muséum est donc impossible: gardez la matinée pour la Bastille si le téléphérique est ouvert, et le Muséum pour l'après-midi, idéalement sur une visite guidée de 15 h ou 16 h.
+
+En résumé de journée type: montée à la Bastille en fin de matinée, exposition et panorama, redescente pour déjeuner en centre-ville, puis Muséum l'après-midi. Avec de jeunes enfants, un seul des deux sites suffit largement; les deux dans la même journée conviennent plutôt aux plus grands. Et si vous ne pouvez venir qu'une fois, visez un week-end à partir du 13 février pour profiter des visites guidées sur les deux sites.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -121,8 +166,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
