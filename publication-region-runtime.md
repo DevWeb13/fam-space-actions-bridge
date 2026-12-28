@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -16,7 +16,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "sorties"
@@ -63,7 +63,7 @@ Petite précision utile pour ne pas confondre: le parcours enfant audioguidé po
 
 ## Combien coûte la visite en famille
 
-Les tarifs affichés par [Rouen Tourisme](https://www.visiterouen.com/offres/historial-jeanne-darc-rouen-fr-3951598/) sont de 12 € en plein tarif et de 9 € en tarif réduit, qui concerne notamment les moins de 18 ans. Pour une famille, le tarif Tribu est le plus intéressant: 36 € pour 2 adultes et 2 enfants de moins de 18 ans, au lieu de 42 € en billets séparés. Pensez aussi à vérifier, au moment de réserver, les gratuités en vigueur, notamment pour les très jeunes enfants, car elles peuvent changer le calcul pour une famille avec un enfant de moins de 6 ans.
+Les tarifs affichés par Rouen Tourisme sont de 12 € en plein tarif et de 9 € en tarif réduit, qui concerne notamment les moins de 18 ans. Pour une famille, le tarif Tribu est le plus intéressant: 36 € pour 2 adultes et 2 enfants de moins de 18 ans, au lieu de 42 € en billets séparés. Pensez aussi à vérifier, au moment de réserver, les gratuités en vigueur, notamment pour les très jeunes enfants, car elles peuvent changer le calcul pour une famille avec un enfant de moins de 6 ans.
 
 L'Historial est ouvert du mardi au dimanche de 10 h à 19 h, avec un dernier départ du parcours numérique à 17 h 15. Il est fermé le lundi, ainsi que les 25 décembre, 1er janvier et 1er mai. Le lundi est donc le jour à éviter pour cette visite dans un week-end rouennais prolongé.
 
@@ -75,6 +75,8 @@ Pour une famille de 2 adultes et 2 enfants qui ne fait que l'Historial, le tarif
 
 Deux limites à connaître avant d'acheter: certaines inclusions sont saisonnières ou conditionnelles, comme le petit train, et le Gros-Horloge n'est annoncé dans le pass qu'à partir du 15 avril 2027. Vérifiez la liste des inclusions à vos dates plutôt que de vous fier à une ancienne description du pass. Et si vos enfants sont petits, souvenez-vous que le pass ne règle pas la question de l'âge: un enfant de 4 ans fatigué au bout de vingt minutes de parcours ne rentabilisera aucune formule.
 
+Si votre programme justifie le pass, vous pouvez [réserver le Rouen Pass officiel en 24, 48 ou 72 heures](https://www.getyourguide.com/rouen-l32677/official-rouen-city-pass-24h-48h-72h-t649848/) en ligne, en format numérique à activer à la première utilisation. Refaites le calcul avec le tarif affiché pour la durée choisie au moment de la réservation, car il peut différer des tarifs de référence ci-dessus, et pensez à réserver aussi les activités incluses que vous comptez faire, l'Historial compris.
+
 ## Accessibilité et poussettes
 
 Le lieu porte le label Tourisme et handicap, mais l'ascenseur a été signalé indisponible sur des activités récentes de l'exploitant, ce qui complique l'accès aux étages en fauteuil roulant comme avec une poussette. Si l'un de ces sujets vous concerne, appelez l'accueil avant de venir pour connaître l'état réel de l'ascenseur le jour de votre visite plutôt que de découvrir le problème sur place. Dans tous les cas, le parcours comporte des déplacements entre salles et des escaliers dans un palais ancien: un porte-bébé sera souvent plus simple qu'une poussette pour un tout-petit.
@@ -83,11 +85,33 @@ Le lieu porte le label Tourisme et handicap, mais l'ascenseur a été signalé i
 
 L'Historial est au cœur du centre piétonnier: la cathédrale est juste à côté, et le Gros-Horloge, l'Aître Saint-Maclou et les rues à colombages se rejoignent à pied. Une journée qui fonctionne bien en famille: l'Historial en fin de matinée, quand les enfants sont encore frais pour suivre le récit, puis la cathédrale et les rues anciennes l'après-midi, sans empiler une deuxième visite longue et racontée le même jour. Les bus T1, T2 et T3 desservent l'arrêt République, pratique si vous logez un peu plus loin.
 
+Pour compléter sans alourdir le budget, les [musées gratuits autour de Rouen](https://www.fam-space.fr/articles/bons-plans/musees-gratuits-autour-de-rouen-lesquels-choisir-avec-des-enfants/) permettent une visite courte à tenter sans pression, et la [Cité Immersive Viking à Rouen](https://www.fam-space.fr/articles/evenements/cite-immersive-viking-a-rouen-en-famille-parcours-age-des-enfants-et-tarifs/), sur les quais de la rive gauche, prolonge le week-end côté histoire normande, plutôt le lendemain que le même jour.
+
+Si la visite devient un week-end, dormir dans le centre historique évite de retraverser la ville avec les enfants le soir. Le [Mercure Rouen Centre Cathédrale](https://www.expedia.fr/Rouen-Hotel-Mercure-Rouen-Centre-Cathedrale.h13738.Description-Hotel), 7 rue Croix de Fer à quelques minutes à pied de la cathédrale, propose une chambre pour 4 personnes avec un lit double et un canapé-lit double, adaptée à 2 adultes et 2 enfants. Le parking sur place est payant, avec une hauteur limite à vérifier si vous venez en voiture. Tarifs, disponibilités et conditions d'annulation dépendent des dates: vérifiez-les avant de réserver.
+
 En résumé, venez pour le parcours si vos enfants ont l'âge de suivre une histoire, visez un atelier daté s'ils sont plus petits, payez le tarif Tribu si vous ne faites que l'Historial, et ne prenez le Rouen Pass que si votre programme de visites payantes le justifie vraiment.
 
-## Affiliation et parcours du lecteur
+## Lecture éditoriale
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -123,29 +147,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -170,18 +184,8 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
-Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
