@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,90 +16,126 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Musée de l'Illusion à Marseille en famille, dans les Voûtes de la Major, place Albert Londres, boulevard Jacques Saade, 13002 Marseille (Bouches-du-Rhône, Provence-Alpes-Côte d'Azur).
-
-Titre de travail : « Musée de l'Illusion à Marseille en famille : pack famille ou billets à l'unité, et combien de temps prévoir ? »
-
-Angle principal : une sortie couverte et interactive à caser dans une journée entre le Panier, la cathédrale de la Major, le Mucem et l'esplanade du J4, en aidant les parents à juger si le prix vaut le coup selon l'âge des enfants. Le musée enchaîne salles à perspective trompeuse, installations sensorielles, hologrammes et casse-têtes, avec des photos où l'on semble flotter, rapetisser ou tenir la tête en bas. Ce n'est pas un musée de collection : on touche, on pose, on comprend pourquoi l'œil se trompe.
-
-## Besoin du lecteur
-
-Savoir ce qu'on y fait concrètement avec des enfants, pour quels âges l'expérience tient ses promesses, combien de temps y rester sans courir ni s'ennuyer, et combien coûte une vraie sortie en famille. Le lecteur doit aussi comprendre les conditions qui changent la décision : gratuité des 3 ans et moins, accompagnement obligatoire des moins de 12 ans par un adulte, réservation conseillée pour passer avant les visiteurs sans billet, accès en fauteuil roulant annoncé, mais sols inclinés, effets de lumière et projections à signaler aux familles concernées. Il doit enfin pouvoir organiser l'arrivée : métro Joliette puis environ 12 minutes à pied selon le musée, bus 82S arrêt La Major, parking du Mucem recommandé, aucune nourriture ni boisson à l'intérieur.
-
-## Valeur éditoriale
-
-Le calcul famille est le cœur utile de l'article. Tarifs officiels relevés le 28 décembre 2026 : adulte dès 16 ans 19 €, enfant de 4 à 15 ans 13 €, gratuit jusqu'à 3 ans, pack famille 2 adultes et 2 enfants de 4 à 15 ans à 49 €, soit 15 € de moins que les quatre billets à l'unité (64 €). Le billet flexible officiel est à 26 € et les billets officiels sont annoncés ni échangeables ni remboursables, ce qui rend la comparaison avec l'offre partenaire annulable réellement utile aux parents, sans pousser un achat plus cher par réflexe.
-
-La durée officielle annoncée est de 45 à 90 minutes à son rythme : l'article doit donc le présenter comme une étape d'une demi-journée dans le quartier, pas comme une journée entière, et dire avec quoi l'enchaîner à pied. Les horaires officiels actuels relevés sont lundi à mercredi 10 h à 19 h, jeudi à samedi 10 h à 21 h, dimanche 10 h à 19 h, avec horaires particuliers les jours de fête : d'anciennes pages annoncent 20 h et 22 h, le journaliste doit revérifier les horaires sur la source officielle au moment d'écrire et ne pas reprendre les anciens. Fam Space apporte le tri par âge, le budget réel selon la composition de la famille, les limites sensorielles et l'organisation du quartier, là où les pages de billetterie ne donnent que le prix d'appel.
-
-## Affiliation
-
-- Billets, offre principale vérifiée : GetYourGuide, « Marseille : Musée de l'Illusion Billet d'entrée », produit 656838, organisateur Museum of Illusions Marseille, à partir de 19 € par personne, durée annoncée 1 heure, annulation gratuite jusqu'à 24 heures avant et réservation maintenant avec paiement plus tard annoncés sur la fiche. Page du produit vérifiée le 28 décembre 2026 : https://activities.transavia.com/marseille-l292/marseille-musee-de-l-illusion-entrance-ticket-t656838/ Il s'agit d'une vitrine du catalogue GetYourGuide : avant de poser le lien dans l'article, retrouver la fiche du même produit 656838 sur getyourguide.com et vérifier si un tarif enfant ou un pack famille y existe, car seul le prix d'appel adulte est établi ici. Ne jamais présenter l'offre partenaire comme moins chère que le pack famille officiel sans ce contrôle.
-- Billets, piste secondaire : une offre Tiqets « Museum of Illusions Marseille : Entry Ticket » à partir de 19 € est signalée par des pages reprenant le flux Tiqets, accès à toutes les salles et billet mobile annoncés. L'URL exacte de la fiche tiqets.com n'a pas été obtenue pendant cette phase : la retrouver et la vérifier avant tout usage, ou s'en tenir à GetYourGuide. Aucune offre Klook pour ce musée à Marseille n'a été trouvée.
-- Hébergement, besoin secondaire pour un week-end à Marseille : B&B HOTEL Marseille Centre La Joliette, 52 rue de Forbin, 13002 Marseille, près du métro Joliette, chambres quadruples de 25 m² signalées dans les fiches consultées, petit-déjeuner en supplément. La fiche exacte booking.com de cet établissement n'a pas été obtenue pendant cette phase : la retrouver, vérifier identité, couchages de la chambre quadruple et conditions avant de poser un lien, sans affirmer de tarif ni de disponibilité. Si cette vérification échoue, choisir un autre hébergement partenaire vérifiable dans le quartier Joliette ou Vieux-Port plutôt que de garder une affirmation douteuse.
-
-## Sources de départ
-
-- Musée de l'Illusion Marseille, page officielle contact, horaires, tarifs, accès et accessibilité : https://www.museumofillusions.com/marseille/contact/
-- Musée de l'Illusion Marseille, FAQ officielle, durée, réservation, parking et gratuité des 3 ans et moins : https://museedelillusion.fr/marseille/faq/
-- Fiche produit GetYourGuide 656838 vérifiée via sa vitrine catalogue : https://activities.transavia.com/marseille-l292/marseille-musee-de-l-illusion-entrance-ticket-t656838/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Musée de l'Illusion à Marseille en famille: pack famille ou billets à l'unité, et combien de temps prévoir ?"
+subtitle: "Une sortie couverte de 45 à 90 minutes aux Voûtes de la Major, à caser entre le Panier, le Mucem et l'esplanade du J4"
+summary: "Tarifs famille, durée réelle, âges adaptés et accès: le Musée de l'Illusion à Marseille vaut-il le coup avec des enfants ?"
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Musée de l'Illusion Marseille"
+  - "sortie famille Marseille"
+  - "musée enfant Marseille"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Marseille"
+  department: "Bouches-du-Rhône"
+  region: "Provence-Alpes-Côte d’Azur"
+reviewAt: "2027-06-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Musée de l'Illusion Marseille, horaires, tarifs, accès et accessibilité"
+    url: "https://www.museumofillusions.com/marseille/contact/"
+  - title: "Musée de l'Illusion Marseille, questions fréquentes"
+    url: "https://museedelillusion.fr/marseille/faq/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Le Musée de l'Illusion de Marseille se trouve dans les Voûtes de la Major, place Albert Londres, boulevard Jacques Saade, dans le 2e arrondissement. Ce n'est pas un musée où l'on regarde des objets derrière une vitrine. On entre dans des salles à perspective trompeuse, on touche, on pose pour des photos où l'on semble flotter, rapetisser ou tenir la tête en bas, puis on cherche à comprendre pourquoi l'œil se trompe. Hologrammes, installations sensorielles et casse-têtes complètent le parcours.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+C'est une bonne étape couverte dans une journée entre le Panier, la cathédrale de la Major, le Mucem et l'esplanade du J4. Il faut en revanche la choisir pour ce qu'elle est: une parenthèse ludique d'une heure environ, pas une journée entière.
+
+## Pour quels enfants l'expérience fonctionne-t-elle le mieux ?
+
+Les enfants qui aiment bouger, poser et recommencer une photo jusqu'à obtenir l'effet voulu sont les mieux servis. Les plus jeunes s'amusent des effets visuels même sans comprendre l'explication, tandis que les plus grands prennent plaisir à déjouer le truc avant de lire le panneau.
+
+Deux règles changent l'organisation. L'entrée est gratuite jusqu'à 3 ans inclus, sans billet à prendre pour eux. En revanche, les moins de 12 ans doivent être accompagnés d'un adulte pendant toute la visite, comme le rappelle la [page officielle du musée](https://www.museumofillusions.com/marseille/contact/). Ce n'est donc pas une sortie où l'on dépose des préadolescents à l'entrée pendant que les parents font autre chose.
+
+Pensez aussi aux effets du parcours. Le musée annonce un accès en fauteuil roulant et en scooter, sans en prêter sur place, et les chiens d'assistance sont acceptés. Il signale en même temps des sols inclinés, des effets de lumière, des projections et des LED d'intensité variable, que l'on peut contourner si besoin. Pour un enfant sensible aux lumières ou vite désorienté, mieux vaut avancer à son rythme et sauter une installation plutôt que forcer le passage. La nourriture et les boissons sont interdites à l'intérieur, ainsi que les animaux, hors chiens d'assistance.
+
+## Combien de temps prévoir sur place ?
+
+Le musée annonce une expérience de 45 à 90 minutes, à son rythme, dans sa [foire aux questions officielle](https://museedelillusion.fr/marseille/faq/). En famille, comptez plutôt le haut de cette fourchette si les enfants veulent refaire les photos, et le bas si vous enchaînez avec une autre visite.
+
+Cette durée explique la place à lui donner dans la journée. Une matinée au Panier, le musée en début d'après-midi, puis une promenade vers le Mucem et le J4 forment un enchaînement cohérent à pied. À l'inverse, traverser Marseille uniquement pour cette visite peut laisser un goût de trop peu, surtout au tarif plein pour toute la famille.
+
+## Pack famille ou billets à l'unité ?
+
+Les tarifs officiels relevés fin décembre 2026 sont de 19 € pour un adulte dès 16 ans, 13 € pour un enfant de 4 à 15 ans, et gratuit jusqu'à 3 ans. Le pack famille couvre 2 adultes et 2 enfants de 4 à 15 ans pour 49 €. À l'unité, ces quatre billets coûteraient 64 €: le pack fait donc économiser 15 €, ce qui change sensiblement le jugement sur le prix de l'heure passée sur place.
+
+Le calcul dépend de votre composition. Avec un seul adulte et un enfant, vous payez 32 € à l'unité et le pack ne sert à rien. Avec deux adultes, un enfant de 4 à 15 ans et un petit de 3 ans ou moins, l'unité revient à 51 €, soit à peine plus que le pack, sans avantage réel à le prendre. C'est vraiment la famille de deux adultes et deux enfants payants qui y gagne.
+
+Il existe aussi un billet flexible à 26 €. Les billets officiels ordinaires sont annoncés en vente ferme et non remboursables sur la page du musée. Avant de payer, vérifiez donc si la souplesse vaut l'écart pour votre programme, surtout si la sortie dépend de la météo ou d'un trajet.
+
+La réservation en ligne est conseillée par le musée. On peut acheter sur place, mais sans priorité sur les visiteurs qui ont réservé. Pendant les vacances scolaires et le week-end, réserver son créneau évite de transformer une visite d'une heure en attente incertaine.
+
+## Horaires et arrivée sans stress
+
+Les horaires officiels actuels sont de 10 h à 19 h du lundi au mercredi et le dimanche, et de 10 h à 21 h du jeudi au samedi. Des horaires particuliers s'appliquent certains jours de fête: vérifiez le jour exact de votre visite sur la page officielle avant de partir, car d'anciennes pages annoncent encore des fermetures plus tardives.
+
+Pour venir en transports, le musée indique le métro Joliette, à environ 12 minutes à pied, et le bus 82S, arrêt La Major. En voiture, il recommande le parking du Mucem, sans parking affilié au musée. Prévoyez le temps de vous garer et de marcher, surtout si vous avez réservé un créneau précis.
+
+Au final, le Musée de l'Illusion tient ses promesses pour une famille qui cherche une heure de jeu visuel et de photos réussies, à condition de le placer dans une demi-journée du quartier de la Major et de profiter du pack famille quand votre composition s'y prête.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -124,8 +160,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
