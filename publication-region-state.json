@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261228-2255-experimenta-2027-a-grenoble-et-dans-son-agglomeration-du-4-fevrier-au-",
+  "lastProcessedCommit": "577d6a94994e8d34a911ac5c4c64756046e78b5c"
 }
