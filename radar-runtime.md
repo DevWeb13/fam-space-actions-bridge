@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -63,923 +62,283 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Musée de la Marine à Toulon en famille: navires, plongée et jeux"
+subtitle: Que découvrir avec les enfants, de l'histoire de l'arsenal à l'exposition sur les fonds marins
+summary: "Maquettes, scaphandres, exposition sur l'exploration sous-marine et activités pour enfants: préparez une visite familiale du musée de la Marine à Toulon."
+slug: musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux
+status: published
+publishedAt: 2026-12-12T20:06:44+01:00
+updatedAt: null
+category: sorties
+readingTime: 6
+location:
+  city: Toulon
+  department: Var
+  region: Provence-Alpes-Côte d’Azur
+topic:
+  key: sorties|toulon|musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux|2026
+  keywords:
+    - musée marine Toulon en famille
+    - musée national de la Marine Toulon enfants
+    - Plongée(s) dans l'inconnu Toulon
+    - sortie famille Var
+image:
+  src: /images/articles/2026/12/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux.webp
+  alt: Porte historique de l’arsenal abritant l’entrée du musée national de la Marine à Toulon.
+sources:
+  - title: Musée national de la Marine - Présentation du site de Toulon
+    url: https://www.musee-marine.fr/nos-musees/toulon
+  - title: Musée national de la Marine - Exposition Plongée(s) dans l'inconnu
+    url: https://www.musee-marine.fr/nos-musees/toulon/expositions-et-evenements/les-expositions/plongees-dans-linconnu-laventure-sous-marine-en-mediterranee.html
+  - title: Musée national de la Marine - Offre culturelle et visites familiales
+    url: https://www.musee-marine.fr/nos-musees/toulon/visiter/offre-culturelle.html
+  - title: Musée national de la Marine - Vacances de Noël 2026 et animations
+    url: https://www.musee-marine.fr/nos-musees/toulon/expositions-et-evenements/les-evenements/vacances-de-noel-2026-au-musee-national-de-la-marine-a-toulon-nouvelle-exposition-temporaire-et-animations-pour-toute-la-famille.html
+  - title: Musée national de la Marine - Accès, horaires, tarifs et accessibilité
+    url: https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/acces-horaires-tarifs.html
+  - title: Musée national de la Marine - Services
+    url: https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/services.html
+affiliate:
+  enabled: true
+  type: travel
+  destination: Toulon
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/sorties/(2026)/(12)/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/index.md
+  targetSha: 0ceee5b4ed0877ac7c5fcdd3dd67f8fdd83cc8a0
+  targetUrl: /articles/sorties/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/
+  decision: Choisir le bon jour et la bonne heure pour visiter le musée de la Marine à Toulon en famille pendant les vacances de Noël, sans arriver après la dernière admission ni pendant la fermeture annuelle.
+  affiliationPotential: Conserver le lien Booking.com existant vers le Grand Hôtel Dauphiné à Toulon, identité confirmée au 10 rue Berthelot ; revérifier en phase 2 la suite pour quatre, le lit bébé et le dépôt de garantie avant de garder ces affirmations, sans annoncer de tarif ni de disponibilité non consultés.
+  gsc:
+    retrievedAt: 2026-12-28T01:22:48.327Z
+    dataThrough: 2026-12-26
+    signal: needs_query_check
+    basis: "Visibilité récente : 27 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie."
+    peakStart: 2026-12-16
+    peakEnd: 2026-12-18
+    recentStart: 2026-12-24
+    recentEnd: 2026-12-26
+    peakImpressions: 27
+    recentImpressions: 6
+    commonQueries: null
+    positionDelta: null
+    impressionRatio: null
+    focusQueries:
+      - musée marine Toulon en famille
+      - musée national de la Marine Toulon enfants
+      - Plongée(s) dans l'inconnu Toulon
+      - sortie famille Var
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+Refresh de l'article sur le musée national de la Marine à Toulon en famille : collections permanentes, exposition « Plongée(s) dans l'inconnu » jusqu'au 27 juin 2027, activités selon l'âge, tarifs et accès.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+Signal Search Console : 27 impressions du 16 au 18 décembre, puis 6 du 24 au 26 décembre, cause non établie. Le refresh ne repose pas sur ce seul signal : la page officielle du musée, consultée le 28 décembre 2026, annonce une fermeture anticipée le jeudi 31 décembre à 17 h avec dernière admission à 16 h, information absente de l'article et utile immédiatement aux familles en vacances. Les candidats mieux classés ont été écartés : pilao mahorais déjà complet sans lacune datée vérifiée, Montluçon et jardin botanique de Guyane mis à jour le 27 décembre, médiathèques de Strasbourg déjà rafraîchies le 11 décembre.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+Savoir quel jour venir entre le 28 décembre et le 3 janvier, à quelle heure arriver au plus tard le 31 décembre, puis éviter la fermeture annuelle du 4 janvier au 5 février 2027, tout en choisissant entre visite libre, atelier et visite guidée selon l'âge des enfants.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+- Ajouter la fermeture anticipée du 31 décembre 2026 à 17 h, dernière admission à 16 h, bien visible près de l'alerte de fermeture annuelle déjà présente.
+- Ajouter les services familiaux officiels absents de l'article : prêt gratuit de porte-bébés et de poussettes à l'accueil, audioguide en supplément de 2 €, lignes de bus 6, 15, 23, 40 et U à l'arrêt Préfecture maritime.
+- Mentionner, si utile au calcul familial, l'abonnement « Visa pour la mer » à partir de 34 € par an pour un accès illimité aux sites du musée, et l'accès avec le Pass Patrimoine, sans les présenter comme rentables pour une seule visite.
+- Préserver tout l'existant encore vrai : exposition jusqu'au 27 juin 2027 comprise dans le billet, tarifs 9 € / 7 € / gratuit moins de 26 ans, atelier du 30 décembre, visites flash des 20 et 27 décembre et 3 janvier, fermeture annuelle du 4 janvier au 5 février 2027, horaires 10 h-18 h sauf mardi, dernier accès 45 minutes avant la fermeture les jours ordinaires.
+- Ne pas confondre la dernière admission de 16 h le 31 décembre avec le dernier accès ordinaire de 17 h 15.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+- Musée national de la Marine, accès, horaires, tarifs et services à Toulon : https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/acces-horaires-tarifs.html
+- Musée national de la Marine, vacances de Noël 2026 à Toulon : https://www.musee-marine.fr/nos-musees/toulon/expositions-et-evenements/les-evenements/vacances-de-noel-2026-au-musee-national-de-la-marine-a-toulon-nouvelle-exposition-temporaire-et-animations-pour-toute-la-famille.html
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+Conserver le lien Booking.com existant vers le Grand Hôtel Dauphiné, 10 rue Berthelot à Toulon, dont l'identité et l'existence de suites sont confirmées par le site de l'établissement. La fiche Booking.com n'a pas été retrouvée par la recherche web de ce passage : en phase 2, revérifier la suite pour quatre personnes, le lit bébé gratuit sur demande et le dépôt de garantie de 100 € avant de conserver ces détails ; ne pas les supprimer sur le seul motif d'un accès direct refusé, et ne pas ajouter de lien de réservation officiel concurrent dans le corps.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
+- Guide Toulon en famille déjà lié en fin d'article : le conserver comme relais week-end.
+- Articles Mont Faron et gare de Toulon du catalogue : seulement si un lien interne aide réellement à prolonger la journée, sans redévelopper leurs sujets.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+## Article source exact à préserver et améliorer
 
-## Catégories éditoriales autorisées
+Chemin: src/routes/articles/sorties/(2026)/(12)/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/index.md
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+---
+title: "Musée de la Marine à Toulon en famille: navires, plongée et jeux"
+subtitle: Que découvrir avec les enfants, de l'histoire de l'arsenal à l'exposition sur les fonds marins
+summary: "Maquettes, scaphandres, exposition sur l'exploration sous-marine et activités pour enfants: préparez une visite familiale du musée de la Marine à Toulon."
+slug: musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux
+status: published
+publishedAt: 2026-12-12T20:06:44+01:00
+updatedAt: null
+category: sorties
+readingTime: 6
+location:
+  city: Toulon
+  department: Var
+  region: Provence-Alpes-Côte d’Azur
+topic:
+  key: sorties|toulon|musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux|2026
+  keywords:
+    - musée marine Toulon en famille
+    - musée national de la Marine Toulon enfants
+    - Plongée(s) dans l'inconnu Toulon
+    - sortie famille Var
+image:
+  src: "/images/articles/2026/12/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux.webp"
+  alt: "Porte historique de l’arsenal abritant l’entrée du musée national de la Marine à Toulon."
+sources:
+  - title: Musée national de la Marine - Présentation du site de Toulon
+    url: https://www.musee-marine.fr/nos-musees/toulon
+  - title: Musée national de la Marine - Exposition Plongée(s) dans l'inconnu
+    url: https://www.musee-marine.fr/nos-musees/toulon/expositions-et-evenements/les-expositions/plongees-dans-linconnu-laventure-sous-marine-en-mediterranee.html
+  - title: Musée national de la Marine - Offre culturelle et visites familiales
+    url: https://www.musee-marine.fr/nos-musees/toulon/visiter/offre-culturelle.html
+  - title: Musée national de la Marine - Vacances de Noël 2026 et animations
+    url: https://www.musee-marine.fr/nos-musees/toulon/expositions-et-evenements/les-evenements/vacances-de-noel-2026-au-musee-national-de-la-marine-a-toulon-nouvelle-exposition-temporaire-et-animations-pour-toute-la-famille.html
+  - title: Musée national de la Marine - Accès, horaires, tarifs et accessibilité
+    url: https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/acces-horaires-tarifs.html
+  - title: Musée national de la Marine - Services
+    url: https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/services.html
+affiliate:
+  enabled: true
+  type: travel
+  destination: Toulon
+---
+<!-- article-image-credit -->
+*Photo: [Chabe01](https://commons.wikimedia.org/wiki/File:Porte_principale_Arsenal_Toulon_1.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Snapshot GSC préparé
+À Toulon, le musée national de la Marine occupe l'entrée historique de l'arsenal, tout près du port. Il raconte quatre siècles de vie maritime à travers des maquettes de navires, des tableaux et des objets liés aux marins et à la construction navale. En famille, on peut passer des grands vaisseaux de l'époque de Louis XIV aux sous-marins modernes, puis découvrir comment les humains ont appris à explorer les profondeurs de la Méditerranée.
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-28T01:22:48.327Z",
-  "dataThrough": "2026-12-26",
-  "from": "2026-11-29",
-  "refresh": [
-    {
-      "url": "/articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/",
-      "title": "Pilao mahorais au poulet: une recette familiale de riz aux épices",
-      "category": "cuisine",
-      "publishedAt": "2026-12-03T12:04:58+01:00",
-      "location": {
-        "city": "",
-        "department": "Mayotte",
-        "region": "Mayotte"
-      },
-      "ageDays": 25,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 178,
-      "recentImpressions": 60,
-      "score": 354,
-      "signal": "coverage_loss",
-      "basis": "Visibilité récente : 178 impressions sur trois jours, puis 60 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.186), sans recul de classement comparable établi.",
-      "commonQueries": 2,
-      "positionDelta": 0.81,
-      "impressionRatio": 0.186,
-      "focusQueries": [
-        "pilao",
-        "pilao plat",
-        "pilao mayotte",
-        "riz pilao",
-        "pilao poulet"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/",
-      "title": "Montluçon sans voiture: bus Maelis et transport à la demande en famille",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-30T14:58:43+01:00",
-      "location": {
-        "city": "Montluçon",
-        "department": "Allier",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 28,
-      "rapidDrop": true,
-      "peakStart": "2026-12-06",
-      "peakEnd": "2026-12-08",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 86,
-      "recentImpressions": 30,
-      "score": 168,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 86 impressions sur trois jours, puis 30 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.371,
-      "focusQueries": [
-        "bus maelis",
-        "maelis bus",
-        "bus",
-        "bus montluçon",
-        "maelis transport à la demande"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/",
-      "title": "Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille",
-      "category": "bons-plans",
-      "publishedAt": "2026-11-28T15:00:26+01:00",
-      "location": {
-        "city": "",
-        "department": "Bas-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-12-01",
-      "peakEnd": "2026-12-03",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 51,
-      "recentImpressions": 14,
-      "score": 111,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 51 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.2,
-      "focusQueries": [
-        "abonnement médiathèque strasbourg",
-        "carte médiathèque strasbourg",
-        "carte passerelle strasbourg",
-        "mediatheque lingolsheim ouverture",
-        "mediatheque strasbourg"
-      ]
-    },
-    {
-      "url": "/articles/sorties/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/",
-      "title": "Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores",
-      "category": "sorties",
-      "publishedAt": "2026-12-16T23:55:01+01:00",
-      "location": {
-        "city": "Macouria",
-        "department": "Guyane",
-        "region": "Guyane"
-      },
-      "ageDays": 12,
-      "rapidDrop": true,
-      "peakStart": "2026-12-19",
-      "peakEnd": "2026-12-21",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 49,
-      "recentImpressions": 17,
-      "score": 96,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 49 impressions sur trois jours, puis 17 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.059,
-      "focusQueries": [
-        "vanille guyane",
-        "maison de la vanille guyane",
-        "maison de la vanille macouria",
-        "jardin botanique macouria",
-        "orquidee"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
-      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
-      "category": "vie-pratique",
-      "publishedAt": "2026-12-14T12:03:27+01:00",
-      "location": {
-        "city": "",
-        "department": "Yonne",
-        "region": "Bourgogne-Franche-Comté"
-      },
-      "ageDays": 14,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 23,
-      "recentImpressions": 1,
-      "score": 66,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "LAEP Yonne",
-        "lieu accueil enfants parents Yonne",
-        "LAEP Auxerre",
-        "Espaces Parenthèses Yonne Nord"
-      ]
-    },
-    {
-      "url": "/articles/sorties/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/",
-      "title": "Musée de la Marine à Toulon en famille: navires, plongée et jeux",
-      "category": "sorties",
-      "publishedAt": "2026-12-12T20:06:44+01:00",
-      "location": {
-        "city": "Toulon",
-        "department": "Var",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 16,
-      "rapidDrop": true,
-      "peakStart": "2026-12-16",
-      "peakEnd": "2026-12-18",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 27,
-      "recentImpressions": 6,
-      "score": 63,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 27 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "musée marine Toulon en famille",
-        "musée national de la Marine Toulon enfants",
-        "Plongée(s) dans l'inconnu Toulon",
-        "sortie famille Var"
-      ]
-    },
-    {
-      "url": "/articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/",
-      "title": "Le lagon de Mayotte en famille: choisir sa journée en bateau",
-      "category": "activites",
-      "publishedAt": "2026-12-13T08:11:24+01:00",
-      "location": {
-        "city": "",
-        "department": "",
-        "region": "Mayotte"
-      },
-      "ageDays": 15,
-      "rapidDrop": true,
-      "peakStart": "2026-12-18",
-      "peakEnd": "2026-12-20",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 30,
-      "recentImpressions": 10,
-      "score": 60,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 30 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "lagon de Mayotte en famille",
-        "sortie bateau Mayotte",
-        "excursion avec enfants"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/",
-      "title": "Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ?",
-      "category": "bons-plans",
-      "publishedAt": "2026-12-11T08:04:06+01:00",
-      "location": {
-        "city": "",
-        "department": "Haut-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 17,
-      "rapidDrop": true,
-      "peakStart": "2026-12-13",
-      "peakEnd": "2026-12-15",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 28,
-      "recentImpressions": 9,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 28 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Pass Alsace Hiver",
-        "sorties famille Haut-Rhin",
-        "musées Colmar",
-        "zoo Mulhouse"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/",
-      "title": "Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-09T15:57:41+01:00",
-      "location": {
-        "city": "",
-        "department": "Landes",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 19,
-      "rapidDrop": true,
-      "peakStart": "2026-12-14",
-      "peakEnd": "2026-12-16",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 23,
-      "recentImpressions": 4,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "LAEP Landes",
-        "ludothèque Dax",
-        "activités parents enfants Landes",
-        "petite enfance Mont-de-Marsan"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/ludotheque-ricochet-a-sainte-sigolene-jouer-et-emprunter-en-famille/",
-      "title": "Ludothèque Ricochet à Sainte-Sigolène: jouer et emprunter en famille",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-17T09:03:25+01:00",
-      "location": {
-        "city": "Sainte-Sigolène",
-        "department": "Haute-Loire",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 41,
-      "rapidDrop": true,
-      "peakStart": "2026-12-21",
-      "peakEnd": "2026-12-23",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 21,
-      "recentImpressions": 2,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "ludothèque Ricochet Sainte-Sigolène",
-        "emprunter jeux Haute-Loire",
-        "ludothèque famille"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/",
-      "title": "Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents",
-      "category": "parentalite",
-      "publishedAt": "2026-12-20T21:14:44+01:00",
-      "location": {
-        "city": "Amiens",
-        "department": "Somme",
-        "region": "Hauts-de-France"
-      },
-      "ageDays": 8,
-      "rapidDrop": true,
-      "peakStart": "2026-12-21",
-      "peakEnd": "2026-12-23",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 24,
-      "recentImpressions": 7,
-      "score": 51,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 24 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Maison des premiers liens Amiens",
-        "jeunes parents Somme",
-        "1000 premiers jours"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/",
-      "title": "Où rencontrer d’autres parents avec un tout-petit à Limoges ?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-13T13:59:54+01:00",
-      "location": {
-        "city": "Limoges",
-        "department": "Haute-Vienne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 15,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 20,
-      "recentImpressions": 3,
-      "score": 51,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "lieu accueil enfants parents Limoges",
-        "LAEP Limoges",
-        "rencontrer autres parents Limoges",
-        "Espace PMI Limoges"
-      ]
-    },
-    {
-      "url": "/articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/",
-      "title": "Spectacles pour enfants à Nantes: vacances de février et mars 2027",
-      "category": "evenements",
-      "publishedAt": "2026-11-28T01:57:17+01:00",
-      "location": {
-        "city": "Nantes",
-        "department": "Loire-Atlantique",
-        "region": "Pays de la Loire"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-01",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 63,
-      "recentImpressions": 14,
-      "score": 147,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 63 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "spectacles enfants Nantes février 2027",
-        "vacances hiver Nantes",
-        "théâtre jeune public Nantes"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 358,
-      "recentClicks": 24,
-      "recentPosition": 2.637,
-      "retention": 0.962
-    },
-    {
-      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
-      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
-      "category": "evenements",
-      "recentImpressions": 151,
-      "recentClicks": 12,
-      "recentPosition": 5.927,
-      "retention": 1.086
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "recentImpressions": 874,
-      "recentClicks": 11,
-      "recentPosition": 8.466,
-      "retention": 0.92
-    },
-    {
-      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
-      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
-      "category": "vie-pratique",
-      "recentImpressions": 436,
-      "recentClicks": 8,
-      "recentPosition": 5.782,
-      "retention": 11.179
-    },
-    {
-      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
-      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
-      "category": "evenements",
-      "recentImpressions": 1129,
-      "recentClicks": 7,
-      "recentPosition": 7.198,
-      "retention": 4.462
-    },
-    {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 580,
-      "recentClicks": 6,
-      "recentPosition": 7.653,
-      "retention": 1.176
-    },
-    {
-      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
-      "title": "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier",
-      "category": "evenements",
-      "recentImpressions": 354,
-      "recentClicks": 6,
-      "recentPosition": 6.811,
-      "retention": 1.978
-    },
-    {
-      "url": "/articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/",
-      "title": "Luminéales du Thabor 2026 à Rennes: tarifs, horaires et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 257,
-      "recentClicks": 6,
-      "recentPosition": 7.21,
-      "retention": 1.195
-    },
-    {
-      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
-      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
-      "category": "voyages",
-      "recentImpressions": 4364,
-      "recentClicks": 5,
-      "recentPosition": 8.096,
-      "retention": 1.693
-    },
-    {
-      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
-      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
-      "category": "evenements",
-      "recentImpressions": 747,
-      "recentClicks": 5,
-      "recentPosition": 8.905,
-      "retention": 1.361
-    }
-  ],
-  "excluded": {
-    "expired": 257,
-    "cooling": 84
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+**À noter avant de prévoir votre sortie: le musée sera fermé du 4 janvier au 5 février 2027 inclus.**
 
-## Catalogue ciblé (doublons et publications récentes)
+## Des maquettes aux sous-marins: que regarder avec les enfants ?
 
-### Articles comparables et publications récentes
+<!-- article-image-body:01 -->
 
-- /articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/ | Pilao mahorais au poulet: une recette familiale de riz aux épices | cuisine | Mayotte, Mayotte
-- /articles/cuisine/croustade-gasconne-aux-pommes-une-recette-familiale-sans-alcool/ | Croustade gasconne aux pommes: une recette familiale sans alcool | cuisine | Gers, Occitanie
-- /articles/activites/lac-dziani-en-famille-une-balade-autour-d-un-cratere-a-mayotte/ | Lac Dziani en famille: une balade autour d’un cratère à Mayotte | activites | Dzaoudzi-Labattoir, Mayotte, Mayotte
-- /articles/voyages/petite-terre-en-famille-le-lac-dziani-moya-et-dzaoudzi-en-une-journee/ | Petite-Terre en famille: le lac Dziani, Moya et Dzaoudzi en une journée | voyages | Mayotte, Mayotte
-- /articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/ | Montluçon sans voiture: bus Maelis et transport à la demande en famille | vie-pratique | Montluçon, Allier, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/se-deplacer-en-famille-en-haute-saone-sans-voiture-au-quotidien/ | Se déplacer en famille en Haute-Saône sans voiture au quotidien | vie-pratique | Haute-Saône, Bourgogne-Franche-Comté
-- /articles/vie-pratique/se-deplacer-en-mayenne-avec-des-enfants-sans-voiture-bus-tad-et-ter/ | Se déplacer en Mayenne avec des enfants sans voiture: bus, TAD et TER | vie-pratique | Mayenne, Pays de la Loire
-- /articles/vie-pratique/metz-en-famille-sans-voiture-train-bus-et-bagages/ | Metz en famille sans voiture: train, bus et bagages | vie-pratique | Metz, Moselle, Grand Est
-- /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille | bons-plans | Bas-Rhin, Grand Est
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-bas-rhin-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Bas-Rhin: où aller avec un tout-petit? | parentalite | Bas-Rhin, Grand Est
-- /articles/activites/arachnima-strasbourg-famille-2026/ | Arachnima 2026 à Strasbourg: dernier week-end gratuit au square Hasek | activites | Strasbourg, Bas-Rhin, Grand Est
-- /articles/cuisine/ateliers-de-cuisine-parent-enfant-pres-de-strasbourg-ou-s-inscrire-selon-l-age/ | Ateliers de cuisine parent-enfant près de Strasbourg: où s'inscrire selon l'âge ? | cuisine | Bas-Rhin, Grand Est
-- /articles/sorties/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/ | Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores | sorties | Macouria, Guyane, Guyane
-- /articles/parentalite/zoo-refuge-de-guyane-a-macouria-preparer-une-visite-en-famille/ | Zoo-refuge de Guyane à Macouria: préparer une visite en famille | parentalite | Macouria, Guyane, Guyane
-- /articles/bons-plans/reserve-tresor-a-roura-decouvrir-la-foret-en-famille-en-acces-libre/ | Réserve Trésor à Roura: découvrir la forêt en famille en accès libre | bons-plans | Roura, Guyane, Guyane
-- /articles/voyages/jardin-botanique-de-deshaies-trois-decouvertes-a-faire-en-famille/ | Jardin botanique de Deshaies: trois découvertes à faire en famille | voyages | Deshaies, Guadeloupe, Guadeloupe
-- /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
-- /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Nantes: où aller avec un enfant de moins de 6 ans ? | parentalite | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/parentalite/laep-a-grenoble-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Grenoble: où aller avec un enfant de moins de 6 ans? | parentalite | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/parentalite/laep-en-indre-et-loire-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP en Indre-et-Loire: où aller avec un enfant de moins de 6 ans | parentalite | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/sorties/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/ | Musée de la Marine à Toulon en famille: navires, plongée et jeux | sorties | Toulon, Var, Provence-Alpes-Côte d’Azur
+![Grande maquette d’un navire à voiles exposée dans une salle du musée national de la Marine à Toulon.](/images/articles/2026/12/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux-body-01.webp)
+
+<!-- /article-image-body:01 -->
+
+Le fil conducteur des collections permanentes est l'histoire de Toulon comme grand port militaire. Les modèles réduits permettent de comparer la silhouette d'un navire à voiles à celle d'un bâtiment moderne, tandis que les objets et les peintures racontent la vie à bord et les métiers de l'arsenal.
+
+Pour éviter de transformer la visite en inventaire, on peut suivre deux questions simples: comment faisait-on avancer et manœuvrer ces navires, et qu'est-ce qui a changé dans la vie des équipages ? Les plus jeunes s'attarderont volontiers sur les maquettes et les détails visuels; les plus grands pourront faire le lien entre inventions techniques et exploration maritime. Les [collections et œuvres présentées par le musée](https://www.musee-marine.fr/nos-musees/toulon) offrent matière à ces deux approches.
+
+## Jusqu'au 27 juin 2027: une aventure dans les profondeurs de la Méditerranée
+
+<!-- article-image-body:02 -->
+
+![Maquette en coupe du bathyscaphe FNRS III présentée au musée de la Marine de Toulon.](/images/articles/2026/12/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux-body-02.webp)
+
+*Photo: [Gnrc](https://commons.wikimedia.org/wiki/File:FNRS_III_maquette_bathyscaphe_coupe.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+L'exposition temporaire **« Plongée(s) dans l'inconnu. L'aventure sous-marine en Méditerranée »**, présentée du **18 novembre 2026 au 27 juin 2027**, prolonge naturellement la découverte des navires. Elle explique comment les scaphandres, la plongée autonome puis les bathyscaphes et les robots ont progressivement permis de descendre plus loin sous la surface.
+
+Le parcours mêle photographies, équipements, archives, objets et films. Les enfants peuvent notamment comparer un scaphandrier lourd, dépendant de son équipement, aux engins télécommandés utilisés pour observer les fonds marins. L'histoire est liée à la région, de Saint-Raphaël aux travaux de Cousteau, et ouvre sur des questions actuelles de recherche et de protection du patrimoine sous-marin.
+
+Le **FNRS III**, bathyscaphe qui a atteint **4 050 mètres de profondeur en 1954**, est un repère particulièrement parlant. L'exposition évoque son histoire à travers des documents et une maquette. L'engin historique, installé dans les jardins de la Tour Royale à Toulon, fait l'objet d'un projet de restauration: **ne pas compter sur la visite de l'engin lui-même**.
+
+L'exposition est **comprise dans le billet d'entrée ordinaire**. Un dépliant de visite gratuit aide à la parcourir sans médiateur. Le [dossier officiel de l'exposition](https://www.musee-marine.fr/nos-musees/toulon/expositions-et-evenements/les-expositions/plongees-dans-linconnu-laventure-sous-marine-en-mediterranee.html) présente les thèmes et les objets à découvrir.
+
+## Quel parcours choisir selon l'âge des enfants ?
+
+**Avec un tout-petit**, mieux vaut privilégier une découverte courte et visuelle. Le musée propose aussi, à certaines dates, une visite contée intitulée « Le voyage du petit mousse », conçue pour les **6 mois à 3 ans** et leurs accompagnateurs, d'une durée de **45 minutes**. Deux adultes au maximum peuvent accompagner chaque enfant. Cette visite est proposée pendant les vacances scolaires, selon le calendrier.
+
+**De 3 à 12 ans**, l'atelier « Toutes voiles dehors ! » associe découverte des navires anciens et fabrication d'un bateau en papier. Il dure 1 h 30 et dépend de la programmation du musée.
+
+**Dès 7 ans**, une visite guidée de l'exposition permet d'entrer davantage dans les inventions et les aventures sous-marines. Les séances annoncées pendant les vacances de Noël 2026 durent **une heure**. Ce format convient mieux aux enfants disposés à écouter un médiateur et à poser des questions.
+
+Pour donner un exemple concret sans confondre programme saisonnier et offre permanente, le musée annonce **« Plongée dans les couleurs » le mercredi 30 décembre 2026 à 10 h 30**, un atelier d'**1 h 30 dès 4 ans**, avec dessin et découpage autour du monde sous-marin. Il coûte **15 € au plein tarif, 13 € au tarif réduit et 6 € pour les moins de 18 ans**, sur **réservation en ligne uniquement**. Le billet de l'atelier inclut aussi l'accès aux collections. Les visites guidées de l'exposition des vacances sont annoncées de **6 à 15 €** selon le tarif applicable. Ces créneaux peuvent être complets et ne préjugent pas de la programmation de 2027.
+
+Les dimanches 20 et 27 décembre 2026 et 3 janvier 2027, des visites flash de 20 minutes dès 7 ans sont également annoncées à 10 h 30, 11 h 30 et 16 h 30, sans supplément au billet d'entrée.
+
+Consulter l'[offre culturelle familiale](https://www.musee-marine.fr/nos-musees/toulon/visiter/offre-culturelle.html) et l'[agenda officiel des vacances de Noël 2026](https://www.musee-marine.fr/nos-musees/toulon/expositions-et-evenements/les-evenements/vacances-de-noel-2026-au-musee-national-de-la-marine-a-toulon-nouvelle-exposition-temporaire-et-animations-pour-toute-la-famille.html) avant de choisir une séance.
+
+## Combien coûte la sortie ?
+
+Pour une **visite libre des collections et de l'exposition**, les tarifs actuellement annoncés sont:
+
+- **9 €** pour un adulte au tarif plein;
+- **7 €** au tarif réduit, si les conditions sont remplies;
+- **gratuit pour les moins de 26 ans**.
+
+Une famille de deux adultes au plein tarif et de deux enfants de moins de 18 ans paie donc **18 € pour la visite libre**, hors activités payantes. Ce prix n'est pas celui d'une visite guidée ou d'un atelier, qui disposent de leur propre billetterie. Le musée ne propose pas de gratuité générale le premier dimanche du mois. Les billets peuvent être achetés sur place ou réservés en ligne.
+
+La [billetterie et les tarifs officiels](https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/acces-horaires-tarifs.html) permettent de contrôler les conditions des réductions et des activités avant tout achat.
+
+## Attention à la fermeture de janvier et février 2027
+
+Le musée annonce une **fermeture annuelle du 4 janvier au 5 février 2027 inclus**. L'exposition reste programmée jusqu'au 27 juin, mais **il ne sera pas possible de la visiter pendant cette interruption**. Le musée est également fermé les **25 décembre, 1er janvier et 1er mai**, ainsi que le mardi en dehors de la période estivale.
+
+En dehors de ces fermetures, les horaires de **septembre à juin** sont de **10 h à 18 h**, tous les jours **sauf le mardi**. Le dernier accès se fait **45 minutes avant la fermeture**. Vérifier tout changement exceptionnel avant de partir, notamment si l'on prépare un séjour pendant les vacances d'hiver.
+
+## Accès et services avec des enfants
+
+Le musée se trouve **place Monsenergue, quai de Norfolk, 83000 Toulon**, près du port. Depuis la gare SNCF, compter environ **10 minutes à pied**. Plusieurs lignes de bus desservent l'arrêt **Préfecture maritime**; en voiture, le parking souterrain payant de la **place d'Armes** se situe à environ **150 mètres**.
+
+Le bâtiment dispose d'un **ascenseur utilisable avec l'aide du personnel**, de toilettes avec **table à langer sur demande** et d'une **consigne gratuite pour les sacs à dos**. Il est donc possible d'organiser la visite avec de jeunes enfants, tout en vérifiant les besoins d'accessibilité particuliers.
+
+Ces informations figurent dans les pages officielles consacrées aux [horaires et à l'accès](https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/acces-horaires-tarifs.html) et aux [services du musée](https://www.musee-marine.fr/nos-musees/toulon/visiter/informations-pratiques/services.html). Pour une activité encadrée ou un besoin particulier, contacter l'accueil au **04 22 42 02 01**.
+
+## Prolonger la découverte du port sur un week-end
+
+Pour enchaîner le musée, une promenade sur le port et une autre sortie sans reprendre la voiture, le centre-ville constitue une base pratique. Le [Grand Hôtel Dauphiné à Toulon](https://www.booking.com/hotel/fr/grandhoteldauphine.fr.html), rue Berthelot, propose notamment une suite pour quatre personnes avec un grand lit et un canapé-lit. Un lit bébé gratuit est annoncé sur demande pour les moins de 3 ans, selon disponibilité. L'établissement annonce également un dépôt de garantie remboursable de 100 € par carte bancaire. Vérifiez le tarif et la capacité correspondant à votre famille aux dates choisies.
+
+Retrouvez d'autres idées de sorties dans notre guide [Toulon en famille](https://www.fam-space.fr/destinations/provence-alpes-cote-d-azur/var/toulon/).
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/maison/chambre-d-enfant-a-petit-budget-dans-le-var-ou-acheter-des-meubles-d-occasion/ | Chambre d'enfant à petit budget dans le Var: où acheter des meubles d'occasion? | maison | Toulon, Var, Provence-Alpes-Côte d’Azur
 - /articles/sorties/mont-faron-en-famille-telepherique-parc-animalier-et-conseils-2026/ | Mont Faron en famille: téléphérique, parc animalier et conseils 2026 | sorties | Toulon, Var, Provence-Alpes-Côte d’Azur
 - /articles/vie-pratique/gare-de-toulon-avec-des-enfants-bagages-parking-et-correspondances/ | Gare de Toulon avec des enfants: bagages, parking et correspondances | vie-pratique | Toulon, Var, Provence-Alpes-Côte d’Azur
-- /articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/ | Le lagon de Mayotte en famille: choisir sa journée en bateau | activites | Mayotte
-- /articles/sorties/safari-de-peaugres-avec-enfants-quel-billet-choisir-et-comment-organiser-la-journee/ | Safari de Peaugres avec enfants: quel billet choisir et comment organiser la journée | sorties | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/voyages/iles-de-lerins-en-famille-quelle-ile-choisir-et-comment-organiser-la-traversee/ | Îles de Lérins en famille: quelle île choisir et comment organiser la traversée ? | voyages | Cannes, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/sorties/petite-terre-en-famille-iguanes-balade-et-lagon/ | Petite-Terre en famille: iguanes, balade et lagon | sorties | La Désirade, Guadeloupe, Guadeloupe
-- /articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/ | Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ? | bons-plans | Haut-Rhin, Grand Est
-- /articles/bons-plans/mulhouse-trois-musees-gratuits-pour-une-journee-culturelle-avec-des-enfants/ | Mulhouse: trois musées gratuits pour une journée culturelle avec des enfants | bons-plans | Mulhouse, Haut-Rhin, Grand Est
-- /articles/bons-plans/pass-strasbourg-et-nord-alsace-en-famille-quand-est-il-vraiment-rentable/ | Pass Strasbourg et Nord Alsace en famille: quand est-il vraiment rentable? | bons-plans | Strasbourg, Bas-Rhin, Grand Est
-- /articles/cuisine/atelier-chocolat-a-colmar-avec-des-enfants-fabriquer-sa-tablette-chez-choco-story/ | Atelier chocolat à Colmar avec des enfants: fabriquer sa tablette chez Choco-Story | cuisine | Colmar, Haut-Rhin, Grand Est
-- /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/ | Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles? | parentalite | Landes, Nouvelle-Aquitaine
-- /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | LAEP dans le Val-d'Oise: où jouer avec son enfant et rencontrer d'autres parents gratuitement | parentalite | Val-d'Oise, Île-de-France
-- /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents | parentalite | Martinique
-- /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | LAEP à Rennes: où jouer gratuitement avec son enfant? | parentalite | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/vie-pratique/ludotheque-ricochet-a-sainte-sigolene-jouer-et-emprunter-en-famille/ | Ludothèque Ricochet à Sainte-Sigolène: jouer et emprunter en famille | vie-pratique | Sainte-Sigolène, Haute-Loire, Auvergne-Rhône-Alpes
-- /articles/parentalite/ludotheque-du-choletais-jouer-sur-place-et-emprunter-en-famille/ | Ludothèque du Choletais: jouer sur place et emprunter en famille | parentalite | Cholet, Maine-et-Loire, Pays de la Loire
-- /articles/vie-pratique/ludotheques-dans-le-gers-ou-jouer-et-emprunter-des-jeux-en-famille/ | Ludothèques dans le Gers: où jouer et emprunter des jeux en famille | vie-pratique | Auch, Gers, Occitanie
-- /articles/vie-pratique/ludotheques-en-sarthe-ou-jouer-et-emprunter-des-jeux-avec-les-enfants/ | Ludothèques en Sarthe: où jouer et emprunter des jeux avec les enfants ? | vie-pratique | Sarthe, Pays de la Loire
-- /articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/ | Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents | parentalite | Amiens, Somme, Hauts-de-France
-- /articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/ | Ficelle picarde: la recette familiale des crêpes gratinées d'Amiens | cuisine | Amiens, Somme, Hauts-de-France
-- /articles/parentalite/maisons-des-1000-jours-dans-l-herault-ou-trouver-un-accompagnement-gratuit/ | Maisons des 1000 jours dans l'Hérault: où trouver un accompagnement gratuit | parentalite | Montpellier, Hérault, Occitanie
-- /articles/parentalite/kaz-1000-jours-au-port-ateliers-gratuits-pour-les-futurs-et-jeunes-parents/ | Kaz’1000 jours au Port: ateliers gratuits pour les futurs et jeunes parents | parentalite | Le Port, La Réunion, La Réunion
-- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
-- /articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/ | LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ? | parentalite | Loir-et-Cher, Centre-Val de Loire
-- /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | Lieux d'accueil enfants-parents en Essonne: où rencontrer d'autres familles? | parentalite | Essonne, Île-de-France
-- /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | Spectacles pour enfants à Nantes: vacances de février et mars 2027 | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/noel-a-nantes-2026-marche-gratuit-ou-visite-guidee-du-voyage-en-hiver/ | Noël à Nantes 2026: marché de Noël et Voyage en hiver en famille | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/festi-momes-2026-a-nantes-quelle-seance-choisir-selon-l-age-des-enfants/ | Festi'Mômes 2026 à Nantes: séances, spectacles et tarifs en famille | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/utopiales-2026-a-nantes-en-famille-dates-billets-et-conseils-pour-preparer-la-visite/ | Utopiales 2026 à Nantes en famille: dates, billets et conseils pour préparer la visite | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
-- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
-- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
-- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
-- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
-- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
-- /articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/ | Quel ticket Twisto choisir à Caen avec des enfants? | vie-pratique | Caen, Calvados, Normandie
-- /articles/cuisine/ateliers-cuisine-a-caen-avec-des-enfants-quelle-formule-choisir/ | Bien Dans Son Assiette à Caen: quel atelier cuisine choisir avec un enfant ? | cuisine | Caen, Calvados, Normandie
-- /articles/cuisine/anchois-de-collioure-quelle-visite-choisir-avec-des-enfants/ | Anchois de Collioure: quelle visite choisir avec des enfants? | cuisine | Collioure, Pyrénées-Orientales, Occitanie
-- /articles/vie-pratique/bus-a-annecy-avec-des-enfants-quel-ticket-choisir-et-comment-eviter-les-galeres/ | Bus à Annecy avec des enfants: quel ticket choisir et comment éviter les galères | vie-pratique | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
-- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
-- /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille | evenements | Lumigny-Nesles-Ormeaux, Seine-et-Marne, Île-de-France
-- /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | Thoiry Lumières Sauvages 2026-2027: dates, billets et visite en famille | evenements | Thoiry, Yvelines, Île-de-France
-- /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | Fête des Lumières 2026 à Lyon en famille: dates, horaires et accès | evenements | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/evenements/halloween-2026-au-safari-de-peaugres-animations-et-lumieres-sauvages/ | Halloween 2026 au Safari de Peaugres: animations, tarifs et Festival Lumières Sauvages | evenements | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier | evenements | Laval, Mayenne, Pays de la Loire
-- /articles/cuisine/halles-de-laval-en-famille-le-marche-qui-donne-des-idees-de-repas-pour-la-semaine/ | Halles de Laval en famille: le marché qui donne des idées de repas pour la semaine | cuisine | Laval, Mayenne, Pays de la Loire
-- /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | Marchés de Noël de Tours 2026 en famille: horaires, animations et budget | evenements | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/marche-de-noel-de-lille-2026-en-famille-village-grande-roue-et-infos-pratiques/ | Marché de Noël de Lille 2026 en famille: village, Grande Roue et infos pratiques | evenements | Lille, Nord, Hauts-de-France
-- /articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/ | Luminéales du Thabor 2026 à Rennes: tarifs, horaires et visite en famille | evenements | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/activites/balade-a-velo-autour-de-rennes-quel-parcours-choisir-avec-des-enfants/ | Balade à vélo autour de Rennes: quel parcours choisir avec des enfants? | activites | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/vie-pratique/rennes-avec-des-enfants-les-transports-sont-gratuits-avant-12-ans-mais-pas-sans-carte/ | Rennes avec des enfants: transports gratuits avant 12 ans, comment ça marche? | vie-pratique | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/sorties/espace-des-sciences-a-rennes-avec-des-enfants-expositions-experiences-et-planetarium/ | Espace des sciences à Rennes avec des enfants: expositions, expériences et planétarium | sorties | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
-- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
-- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/bapteme-de-parapente-a-saint-leu-en-famille-age-formules-et-atterrissage-sur-la-plage/ | Baptême de parapente à Saint-Leu en famille: âge, formules et atterrissage sur la plage | evenements | Saint-Leu, La Réunion, La Réunion
-- /articles/maison/logement-froid-ou-factures-d-energie-trop-lourdes-dans-les-yvelines-qui-appeler-selon-votre-situation/ | Logement froid ou factures d'énergie trop lourdes dans les Yvelines: qui appeler selon votre situation ? | maison | Yvelines, Île-de-France
+- /articles/evenements/braderie-ete-toulon-2026-famille/ | Braderie d’été de Toulon 2026 en famille: animations gratuites et accès au centre-ville | evenements | Toulon, Var, Provence-Alpes-Côte d’Azur
+- /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | Noël 2026 à Toulon en famille: marché, patinoire et horaires | evenements | Toulon, Var, Provence-Alpes-Côte d’Azur
+- /articles/bons-plans/musee-des-beaux-arts-de-draguignan-en-famille-gratuites-et-ateliers/ | Musée des Beaux-Arts de Draguignan en famille: gratuités et ateliers | bons-plans | Draguignan, Var, Provence-Alpes-Côte d’Azur
+- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-var-ou-aller-avec-son-enfant/ | Lieux d'accueil enfants-parents dans le Var: où aller avec son enfant ? | parentalite | Var, Provence-Alpes-Côte d’Azur
+- /articles/activites/musee-de-la-chalosse-en-famille-visite-jeux-et-ateliers/ | Musée de la Chalosse en famille: visite, jeux et ateliers | activites | Montfort-en-Chalosse, Landes, Nouvelle-Aquitaine
+- /articles/sorties/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/ | Musée de la Marine à Toulon en famille: navires, plongée et jeux | sorties | Toulon, Var, Provence-Alpes-Côte d’Azur
+- /articles/voyages/domaine-du-rayol-en-famille-le-jardin-des-mediterranees-vaut-il-le-detour-toute-l-annee/ | Domaine du Rayol en famille: le Jardin des Méditerranées vaut-il le détour toute l'année ? | voyages | Rayol-Canadel-sur-Mer, Var, Provence-Alpes-Côte d’Azur
+- /articles/cuisine/huile-d-olive-dans-le-var-en-famille-trois-adresses-et-des-idees-pour-cuisiner/ | Huile d’olive dans le Var en famille: trois adresses et des idées pour cuisiner | cuisine | Var, Provence-Alpes-Côte d’Azur
+- /articles/activites/ecopark-la-castille-avec-des-enfants-quel-parcours-choisir-selon-leur-taille/ | Ecopark La Castille avec des enfants: quel parcours choisir selon leur taille? | activites | Solliès-Ville, Var, Provence-Alpes-Côte d’Azur
+- /articles/evenements/fete-de-la-chataigne-a-collobrieres-quel-dimanche-choisir-avec-des-enfants/ | Fête de la Châtaigne à Collobrières: quel dimanche choisir avec des enfants? | evenements | Collobrières, Var, Provence-Alpes-Côte d’Azur
+- /articles/voyages/gorges-du-verdon-avec-des-enfants-dormir-a-aiguines-ou-pres-du-lac-de-sainte-croix/ | Gorges du Verdon avec des enfants: dormir à Aiguines ou près du lac de Sainte-Croix? | voyages | Aiguines, Var, Provence-Alpes-Côte d’Azur
+- /articles/bons-plans/porquerolles-en-famille-sans-exploser-le-budget-les-bons-choix-pour-une-journee-ou-un-week-end/ | Porquerolles en famille sans exploser le budget: les bons choix pour une journée ou un week-end | bons-plans | Hyères, Var, Provence-Alpes-Côte d’Azur
 - /articles/sorties/zoo-de-mulhouse-en-famille-organiser-la-visite-selon-l-age-et-la-saison/ | Zoo de Mulhouse en famille: organiser la visite selon l'âge et la saison | sorties | Mulhouse, Haut-Rhin, Grand Est
 - /articles/sorties/palais-des-beaux-arts-de-lille-en-famille-le-musee-des-enfants-gratuit-puis-les-collections-pendant-les-travaux/ | Palais des Beaux-Arts de Lille en famille: le Musée des enfants gratuit, puis les collections pendant les travaux | sorties | Lille, Nord, Hauts-de-France
-- /articles/evenements/la-familia-dans-le-loir-et-cher-quels-spectacles-voir-en-famille-de-fevrier-a-mai-2027/ | La Familia dans le Loir-et-Cher: quels spectacles voir en famille de février à mai 2027 ? | evenements | Loir-et-Cher, Centre-Val de Loire
-- /articles/activites/marais-de-kaw-en-famille-sortie-de-jour-ou-nuit-des-caimans/ | Marais de Kaw en famille: sortie de jour ou nuit des caïmans ? | activites | Guyane, Guyane
-- /articles/evenements/a-saint-francois-decouvrir-la-pointe-des-chateaux-en-famille-de-la-grande-croix-aux-salines/ | À Saint-François, découvrir la Pointe des Châteaux en famille, de la grande croix aux salines | evenements | Saint-François, Guadeloupe, Guadeloupe
-- /articles/maison/poele-a-granules-ou-chaudiere-bois-dans-l-allier-les-aides-a-verifier-en-2027-avant-de-signer-un-devis/ | Poêle à granulés ou chaudière bois dans l'Allier: les aides à vérifier en 2027 avant de signer un devis | maison | Allier, Auvergne-Rhône-Alpes
-- /articles/voyages/biscuiterie-fossier-a-reims-en-famille-la-visite-du-biscuit-rose-en-semaine-seulement/ | Biscuiterie Fossier à Reims en famille: la visite du biscuit rose, en semaine seulement | voyages | Reims, Marne, Grand Est
-- /articles/cuisine/huitres-du-morbihan-en-famille-ostreapolis-degustation-et-version-gratinee/ | Huîtres du Morbihan en famille: Ostréapolis, dégustation et version gratinée | cuisine | Le Tour-du-Parc, Morbihan, Bretagne
 - /articles/sorties/bastia-en-famille-a-pied-du-vieux-port-a-la-citadelle-avec-ou-sans-guide/ | Bastia en famille à pied: du Vieux-Port à la citadelle, avec ou sans guide | sorties | Bastia, Haute-Corse, Corse
-- /articles/cuisine/confiserie-du-tech-a-cabestany-en-famille-voir-naitre-rousquilles-tourons-et-chocolats/ | Confiserie du Tech à Cabestany en famille: voir naître rousquilles, tourons et chocolats | cuisine | Cabestany, Pyrénées-Orientales, Occitanie
-- /articles/activites/chateau-de-langeais-en-famille-pont-levis-mariage-royal-et-parc-au-bord-de-la-loire/ | Château de Langeais en famille: pont-levis, mariage royal et parc au bord de la Loire | activites | Langeais, Indre-et-Loire, Centre-Val de Loire
-- /articles/cuisine/atelier-chocolat-a-arras-en-famille-deguster-ou-fabriquer-sa-tablette-aux-douceurs-de-louis/ | Atelier chocolat à Arras en famille: déguster ou fabriquer sa tablette aux Douceurs de Louis ? | cuisine | Arras, Pas-de-Calais, Hauts-de-France
-- /articles/evenements/longueur-d-ondes-2027-a-brest-en-famille-atelier-micro-des-5-ans-ecoutes-3-6-ans-et-mineurs-gratuits/ | Longueur d'ondes 2027 à Brest en famille: atelier micro dès 5 ans, écoutes 3-6 ans et mineurs gratuits | evenements | Brest, Finistère, Bretagne
-- /articles/activites/terre-de-dragons-a-civaux-en-famille-crocodiles-sous-dome-tropical-duree-et-budget/ | Terre de Dragons à Civaux en famille: crocodiles sous dôme tropical, durée et budget | activites | Civaux, Vienne, Nouvelle-Aquitaine
-- /articles/evenements/festival-victor-hugo-2027-a-besancon-quels-rendez-vous-choisir-en-famille/ | Festival Victor Hugo 2027 à Besançon: quels rendez-vous choisir en famille ? | evenements | Besançon, Doubs, Bourgogne-Franche-Comté
-- /articles/parentalite/relais-petite-enfance-en-indre-et-loire-a-quoi-il-sert-quand-on-cherche-un-mode-d-accueil/ | Relais petite enfance en Indre-et-Loire: à quoi il sert quand on cherche un mode d'accueil | parentalite | Indre-et-Loire, Centre-Val de Loire
-- /articles/voyages/week-end-a-lyon-en-famille-avec-la-lyon-city-card-le-programme-de-48-heures-et-le-vrai-budget/ | Week-end à Lyon en famille avec la Lyon City Card: le programme de 48 heures et le vrai budget | voyages | Lyon, Rhône, Auvergne-Rhône-Alpes
-- /articles/parentalite/creche-ou-assistante-maternelle-en-seine-maritime-par-ou-commencer-pour-trouver-une-place/ | Crèche ou assistante maternelle en Seine-Maritime: par où commencer pour trouver une place ? | parentalite | Seine-Maritime, Normandie
-- /articles/activites/visite-du-velodrome-en-famille-quelle-formule-choisir-avec-des-enfants/ | Visite du Vélodrome en famille: quelle formule choisir avec des enfants ? | activites | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/vie-pratique/carte-avantages-jeunes-a-dijon-10-pour-des-reductions-culture-sport-et-vie-pratique-jusqu-en-aout-2027/ | Carte Avantages Jeunes à Dijon: 10 € pour des réductions culture, sport et vie pratique jusqu'en août 2027 | vie-pratique | Dijon, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/evenements/chateau-des-ducs-de-bretagne-en-famille-a-nantes-remparts-gratuits-et-musee-gratuit-pour-les-enfants/ | Château des ducs de Bretagne en famille à Nantes: remparts gratuits et musée gratuit pour les enfants | evenements | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/voyages/aven-d-orgnac-en-famille-grotte-cite-de-la-prehistoire-et-les-700-marches-a-prevoir/ | Aven d'Orgnac en famille: grotte, Cité de la Préhistoire et les 700 marches à prévoir | voyages | Orgnac-l'Aven, Ardèche, Auvergne-Rhône-Alpes
-- /articles/voyages/oniria-a-canet-en-roussillon-en-famille-la-nouvelle-immersive-aventure-change-t-elle-la-visite/ | Oniria à Canet-en-Roussillon en famille: la nouvelle Immersive Aventure change-t-elle la visite ? | voyages | Canet-en-Roussillon, Pyrénées-Orientales, Occitanie
-- /articles/vie-pratique/navigo-2027-en-seine-et-marne-ticket-liberte-ou-forfait-que-choisir-en-famille/ | Navigo 2027 en Seine-et-Marne: ticket, Liberté+ ou forfait, que choisir en famille ? | vie-pratique | Seine-et-Marne, Île-de-France
 - /articles/sorties/chateau-de-beynac-en-famille-gratuit-avant-10-ans-mais-pas-sans-monter/ | Château de Beynac en famille: gratuit avant 10 ans, mais pas sans monter | sorties | Beynac-et-Cazenac, Dordogne, Nouvelle-Aquitaine
-- /articles/maison/debroussailler-sa-maison-en-corse-du-sud-les-50-metres-le-voisin-et-le-bon-moment/ | Débroussailler sa maison en Corse-du-Sud: les 50 mètres, le voisin et le bon moment | maison | Corse-du-Sud, Corse
-- /articles/activites/muma-au-havre-en-famille-monet-boudin-et-un-musee-entierement-reaccroche-face-a-la-mer/ | MuMa au Havre en famille: Monet, Boudin et un musée entièrement réaccroché face à la mer | activites | Le Havre, Seine-Maritime, Normandie
-- /articles/voyages/obernai-en-famille-vieille-ville-mont-sainte-odile-et-parc-de-la-leonardsau-le-temps-d-un-week-end/ | Obernai en famille: vieille ville, Mont Sainte-Odile et parc de la Léonardsau le temps d'un week-end | voyages | Obernai, Bas-Rhin, Grand Est
+- /articles/sorties/planet-ocean-montpellier-en-famille-des-requins-aux-etoiles-en-une-visite/ | Planet Ocean Montpellier en famille: des requins aux étoiles en une visite | sorties | Montpellier, Hérault, Occitanie
+- /articles/sorties/nancy-en-famille-aquarium-parc-animalier-gratuit-et-musees-offerts-aux-moins-de-26-ans/ | Nancy en famille: aquarium, parc animalier gratuit et musées offerts aux moins de 26 ans | sorties | Nancy, Meurthe-et-Moselle, Grand Est
+- /articles/sorties/musee-des-confluences-en-famille-papillons-animaux-et-entree-gratuite-pour-les-enfants/ | Musée des Confluences en famille: papillons, animaux et entrée gratuite pour les enfants | sorties | Lyon, Rhône, Auvergne-Rhône-Alpes
 
 ### Historique Radar lié
 
-- refresh | /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | 2026-12-27T18:22:01.199Z
-- refresh | /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | 2026-12-27T03:22:12.862Z
-- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-12-24T05:26:27.791Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-12-23T04:22:31.360Z
-- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | 2026-12-21T17:24:32.028Z
-- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-en-essonne-ou-rencontrer-d-autres-familles/ | 2026-12-21T14:23:18.771Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-12-17T19:54:31.454Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-12-16T13:46:25.456Z
-- refresh | /articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/ | 2026-12-12T14:33:58.421Z
-- refresh | /articles/vie-pratique/ludotheques-en-sarthe-ou-jouer-et-emprunter-des-jeux-avec-les-enfants/ | 2026-12-11T20:34:07.155Z
-- refresh | /articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/ | 2026-12-11T14:06:49.468Z
-- refresh | /articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/ | 2026-12-10T03:29:43.787Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
-- refresh | /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | 2026-12-01T12:33:11.563Z
-- refresh | /articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/ | 2026-11-29T19:54:18.586Z
-- refresh | /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | 2026-11-29T17:03:40.115Z
-- refresh | /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | 2026-11-28T20:12:14.746Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
-- refresh | /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | 2026-11-27T12:46:19.830Z
-- refresh | /articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/ | 2026-11-27T11:45:03.664Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-23T00:35:31.900Z
-- refresh | /articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/ | 2026-11-22T03:33:27.882Z
-- refresh | /articles/vie-pratique/rennes-avec-des-enfants-les-transports-sont-gratuits-avant-12-ans-mais-pas-sans-carte/ | 2026-11-19T15:28:48.214Z
-- refresh | /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | 2026-11-16T22:34:32.585Z
-- refresh | /articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/ | 2026-11-16T15:57:24.274Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
-- refresh | /articles/evenements/fete-des-lumieres-2026-a-lyon-en-famille-dates-horaires-et-parcours/ | 2026-11-16T00:35:10.814Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-11-14T01:32:47.055Z
-- refresh | /articles/evenements/thoiry-lumieres-sauvages-2026-2027-billet-soiree-ou-journee-en-famille/ | 2026-11-13T16:33:40.259Z
+- refresh | /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | 2026-11-30T17:33:30.388Z
+- refresh | /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | 2026-11-16T04:35:04.037Z
+- opportunity | /articles/evenements/noel-2026-a-toulon-en-famille-marche-ou-village-des-enfants/ | 2026-10-31T10:28:17.432Z
+- refresh | /articles/evenements/fete-de-la-chataigne-a-collobrieres-quel-dimanche-choisir-avec-des-enfants/ | 2026-10-08T10:21:36.677Z
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-20261228-0215-les-cars-nomad-dans-le-calvados-pour-les-familles-quelles-lignes-serve
-- HEAD: publication: phase 1 les-cars-nomad-dans-le-calvados-pour-les-familles-quelles-lignes-serve
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
-## Sujet retenu
-Les cars Nomad dans le Calvados pour les familles: quelles lignes servent vraiment, combien coûte le trajet et où sont les limites. Titre de travail: « Cars Nomad dans le Calvados en famille: lignes utiles, billets et limites à connaître ». Nomad Car est le réseau de cars de la Région Normandie: dans le Calvados, il relie notamment Caen, Bayeux, la Côte Fleurie, Honfleur et les plages du Débarquement, avec une tarification par zones traversées. L'angle n'est pas un simple tarif: c'est un mode d'emploi honnête pour décider si le car peut remplacer la voiture pour une sortie ou un trajet du quotidien, ligne par ligne.
-
-## Besoin du lecteur
-Comprendre quelles lignes Nomad Car sont réellement utilisables en famille dans le Calvados (par exemple 111 Le Havre-Deauville-Caen, 117 Flers-Caen, 118 Falaise-Caen, 120 Grandcamp-Maisy-Bayeux, 121 Courseulles-sur-Mer-Bayeux, 122 express Le Havre-Honfleur-Caen, 123 Le Havre-Lisieux, selon la carte officielle du Calvados mise à jour en juillet 2026), comment le prix se calcule selon le nombre de zones traversées, quel titre choisir entre billet unité, carte 10 trajets et abonnements, ce que changent les tarifs moins de 26 ans et solidaire, la gratuité des moins de 4 ans accompagnés, et comment payer ou valider (carte Atoumod, application Atoumod avec plafonnement sur les réseaux urbains partenaires dont Twisto). Le lecteur doit aussi savoir avant de partir ce que le réseau ne permet pas bien: fréquences parfois faibles, services variables selon la période scolaire ou les vacances, derniers retours à vérifier, ligne express 122 à tarification spécifique. Chaque ligne citée doit être revérifiée sur les horaires officiels en vigueur au moment de la rédaction, période par période; ne pas reprendre d'anciennes lignes ou d'anciens horaires sans confirmation officielle.
-
-## Valeur éditoriale
-Fam Space a déjà un article sur les tickets Twisto à Caen: celui-ci couvre l'échelle du département, pas le réseau urbain caennais, et doit le dire clairement avec un lien interne vers l'article Twisto plutôt que de le répéter. La valeur ajoutée est le tri concret: quelles liaisons tiennent pour une journée en famille (Côte Fleurie, Honfleur, Bayeux et les plages du Débarquement), lesquelles exigent de construire la journée autour d'un ou deux horaires, et quand le train Nomad ou une autre solution vaut mieux que le car. La grille tarifaire officielle applicable depuis le 5 juillet 2026 donne des repères chiffrés datés: billet unité de 2 à 5 euros selon les zones, carte 10 trajets, abonnements mensuels et annuels avec tarifs moins de 26 ans et solidaire (quotient familial CAF ou MSA inférieur ou égal à 500 euros pour le solidaire, selon la grille). Distinguer clairement ce qui est un fait tarifaire officiel de ce qui dépend de l'horaire du jour choisi.
-
-## Affiliation
-Piste principale vérifiée, en solution de repli pratique quand les fréquences des cars ne permettent pas une journée complète sur les plages du Débarquement: GetYourGuide, « Caen : visite guidée des sites du débarquement et billet pour le Mémorial de Caen », visite guidée de 5 heures en petit groupe (7 participants maximum), départ du Mémorial de Caen à 13 h, entrée au musée incluse, à partir de 150 euros par personne, annulation gratuite jusqu'à 2 jours avant, fiche consultée le 28 décembre 2026: https://www.getyourguide.com/fr-fr/caen-l315/caen-visite-guidee-des-sites-du-debarquement-et-billet-pour-le-memorial-de-caen-t31145/ . Revérifier l'itinéraire exact à la rédaction, des travaux pouvant modifier les sites visités. Piste secondaire hébergement pour transformer une liaison en week-end sans voiture avec base à Bayeux: Trip.com (partenaire de secours hébergement), Hôtel Belle Normandy & Bar 1066 à Bayeux, chambre familiale avec lits superposés signalée sur la fiche: https://fr.trip.com/hotels/saonnet-hotel-detail-92500764/belle-normandy/ . Revérifier identité, couchages et conditions sur la fiche avant tout usage, sans affirmer de tarif ni de disponibilité non consultés. Aucune autre offre partenaire n'a de rapport direct avec le trajet en car lui-même: ne pas forcer de location de voiture ni de transfert dans un article qui explique comment s'en passer.
-
-## Sources de départ
-- Grille tarifaire officielle Nomad Car, lignes commerciales et transport à la demande, applicable à compter du 5 juillet 2026: https://nomad.normandie.fr/sites/default/files/2026-07/2026%20-%20Grille%20tarifaires%20lignes%20commerciales%20et%20TAD.pdf
-- Carte officielle des lignes Nomad Car du Calvados, mise à jour juillet 2026: https://nomad.normandie.fr/sites/default/files/2026-09/Carte_L14_A3_NOMAD_2026.pdf
-- Atoumod, calcul du prix du trajet et plafonnement 24 heures sur les réseaux urbains partenaires: https://atoumod.fr/ufaq/comment-est-calcule-le-prix-de-mon-trajet/
-- Demande d'abonnement commercial lignes express 122 et 216, tarification spécifique de la ligne 122: https://nomad.normandie.fr/sites/default/files/2026-07/2.16_demande_abonnement_commercial_EXPRESS_2026.pdf
-- Article Fam Space existant à distinguer et à lier en interne, tickets Twisto à Caen: https://www.fam-space.fr/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/
-
-
-### Publication en cours
-
-- Branche: automation/publication-region-20261228-0254-l-historial-jeanne-d-arc-a-rouen-en-famille-titre-de-travail-historial
-- HEAD: publication: phase 1 l-historial-jeanne-d-arc-a-rouen-en-famille-titre-de-travail-historial
-
-## Sujet retenu
-L'Historial Jeanne d'Arc à Rouen en famille. Titre de travail : « Historial Jeanne d'Arc à Rouen en famille : parcours, âge des enfants et billet ou Rouen Pass ». Angle : une sortie d'intérieur utile toute l'année au pied de la cathédrale, qui aide les parents à décider selon l'âge des enfants, puis à choisir entre billet seul, tarif Tribu et Rouen Pass sans payer un pass inutile. L'Historial, installé dans le palais de l'Archevêché où s'est tenu le procès, propose un parcours numérique de salle en salle sur l'enquête de réhabilitation menée par Jean Juvénal des Ursins, suivi d'une « mythothèque » sur la construction du mythe de Jeanne d'Arc.
-
-## Besoin du lecteur
-Comprendre ce que vivent concrètement les enfants pendant le parcours (projections, voix, durée, départs), à partir de quel âge le sujet du procès et du bûcher passe bien, ce qui existe pour les 3-6 ans et les 7-12 ans, combien coûte une famille selon sa composition, quand venir (fermeture le lundi, dernier départ), et comment combiner la visite avec la cathédrale, le Gros-Horloge et le centre historique dans une journée ou un week-end à Rouen.
-
-## Valeur éditoriale
-Distinguer le parcours numérique principal, plutôt adapté aux enfants en âge de suivre un récit historique, des formats famille dédiés : parcours enfant audioguidé 7-12 ans, ateliers sur réservation type « Historial des tout-petits » 3-6 ans et ateliers créatifs dès 7 ans. Donner le calcul honnête billet contre pass : le tarif Tribu peut rendre le Rouen Pass peu intéressant pour une famille qui ne fait que l'Historial, alors que le pass devient pertinent si l'on ajoute visite guidée, Gros-Horloge, Aître Saint-Maclou et transports illimités. Signaler que les musées de Rouen sont gratuits, ce qui change le calcul, et que le petit train du pass est saisonnier. Ne pas confondre avec la Cité Immersive Viking déjà traitée le 22 décembre 2026, ni refaire l'abbaye de Jumièges traitée le 13 décembre 2026, seulement mentionnée comme inclusion du pass.
-
-## Affiliation
-- GetYourGuide, « Official Rouen City Pass 24h, 48h, 72h » : offre vérifiée le 28 décembre 2026, pass dématérialisé incluant l'Historial Jeanne d'Arc, le Gros-Horloge, l'abbaye de Jumièges, la Maison Sublime, des visites guidées, le petit train et les transports en commun illimités ; activation à la première utilisation pour 24, 48 ou 72 heures. URL exacte : https://www.getyourguide.com/rouen-l32677/official-rouen-city-pass-24h-48h-72h-t649848/
-- Aucun billet Historial seul vérifié chez Tiqets ou GetYourGuide lors de cette recherche : ne pas inventer d'offre billet seul partenaire, le pass est la piste billets.
-- Hébergement secondaire pour un week-end : candidat familial repéré, Novotel Suites Rouen Normandie, 10 quai de Boisguilbert à Rouen, suites d'environ 30 m² avec canapé-lit et kitchenette, aire de jeux enfants. Aucune fiche partenaire exacte (booking.com, expedia.fr ou agoda.com) n'a été confirmée avec une URL exacte pendant cette phase : la phase suivante doit retrouver et vérifier la fiche exacte du même établissement avant tout lien, sans transformer une URL expedia.com en expedia.fr.
-
-## Sources de départ
-- Rouen Tourisme, fiche Historial Jeanne d'Arc (description, tarifs 12 € / 9 € / Tribu 36 €, horaires mardi-dimanche 10 h-19 h, dernier départ 17 h 15, fermé lundi, 25 décembre, 1er janvier et 1er mai) : https://www.visiterouen.com/offres/historial-jeanne-darc-rouen-fr-3951598/
-- Rouen Tourisme, page Rouen Pass (inclusions, prix standard des sites, transports illimités, activation) : https://www.visiterouen.com/rouen-pass/
-- Rouen Sites et Monuments, billetterie et activités (parcours numérique, parcours enfant 7-12 ans, ateliers tout-petits et créatifs, réservation) : https://rouen-sitesetmonuments.tickeasy.com/fr-FR/produits
-- Rouen Sites et Monuments, programmation des vacances de Noël (exemples d'ateliers famille datés) : https://www.rouen-sitesetmonuments.fr/evenement/programmation-des-vacances-de-noel/
-- Points à revérifier en phase 2 auprès de l'exploitant avant rédaction : tarifs en vigueur à la date de publication (un ancien document officiel affichait 11 € / 8 € / 32 € contre 12 € / 9 € / 36 € chez Rouen Tourisme), gratuité des moins de 6 ans et des familles monoparentales, prix enfant éventuel du Rouen Pass, accessibilité et état de l'ascenseur, durée réelle du parcours.
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
