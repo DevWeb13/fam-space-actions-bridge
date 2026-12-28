@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -16,7 +16,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "activites"
@@ -49,7 +49,7 @@ Le château d'Angers, grande forteresse aux 17 tours en plein centre-ville, au-d
 
 Le parcours commence fort avec le chemin de ronde: environ 500 mètres de remparts, avec la vue sur Angers et la Maine. C'est la partie la plus physique de la visite, avec des escaliers et du plein air, mais aussi celle où les enfants se dégourdissent les jambes avant les salles. La tour du Moulin se monte par 83 marches, avec un accès limité à 19 visiteurs à la fois au sommet: à réserver aux enfants qui aiment grimper, et à éviter en cas de fort vent ou de forte chaleur, quand le chemin de ronde et la tour peuvent fermer.
 
-Les jardins offrent la pause inverse: plantes du Moyen Âge et d'aujourd'hui, oiseaux, ombre des tilleuls en été. Le logis royal et la chapelle montrent la vie de cour au temps du roi René, et les expositions temporaires, deux par an dans les étages du logis royal, sont comprises dans le billet sans supplément. Le monument conçoit aussi des espaces pensés pour les plus jeunes, par exemple autour de la tapisserie avec des Playmobil, comme le détaille [la page famille du château](https://www.chateau-angers.fr/visiter/en-famille).
+Les jardins offrent la pause inverse: plantes du Moyen Âge et d'aujourd'hui, oiseaux, ombre des tilleuls en été. Le logis royal et la chapelle montrent la vie de cour au temps du roi René, et les expositions temporaires, deux par an dans les étages du logis royal, sont comprises dans le billet sans supplément. Le monument conçoit aussi des espaces pensés pour les plus jeunes, par exemple autour de la tapisserie avec des Playmobil.
 
 Le clou de la visite reste la tapisserie de l'Apocalypse, immense tenture médiévale inscrite au registre Mémoire du monde de l'UNESCO, exposée dans une galerie sombre maintenue autour de 19 °C toute l'année. Pour un enfant, elle se lit comme une bande dessinée géante, à condition de ne pas vouloir tout regarder: cherchez ensemble le dragon à sept têtes et quelques scènes marquantes, puis avancez. Attention à l'horaire: la galerie de l'Apocalypse ferme 15 minutes avant le monument, et le dernier accès au château se fait 45 minutes avant la fermeture. Mieux vaut donc ne pas la garder pour les toutes dernières minutes.
 
@@ -57,21 +57,25 @@ Le clou de la visite reste la tapisserie de l'Apocalypse, immense tenture médi�
 
 Deux outils changent la visite pour les enfants de 6 ans et plus. Le livret-jeu, vendu 2 € uniquement à la billetterie du monument, propose jeux, observations et sujets de discussion dans le château, la galerie de l'Apocalypse et les jardins. L'audioguide junior, 4 € en supplément du billet, embarque les enfants pour environ 1 h 30 d'écoute pendant que les adultes suivent leur propre parcours, proche de 2 heures. Un document de visite gratuit est aussi proposé à l'accueil.
 
-Au moins une visite commentée a lieu chaque jour, comprise dans le billet d'entrée, avec réservation de sa place en billetterie ou en e-billetterie, selon [la page visites et activités du monument](https://www.chateau-angers.fr/visiter/visites-et-activites). Pendant les vacances scolaires de la zone B, le château programme en plus visites ludiques, ateliers-goûters pour les 4-12 ans, spectacles et animations: si votre visite tombe pendant des vacances, regardez l'agenda du monument avant de choisir votre jour.
+Au moins une visite commentée a lieu chaque jour, comprise dans le billet d'entrée, avec réservation de sa place en billetterie ou en e-billetterie. Pendant les vacances scolaires de la zone B, le château programme en plus visites ludiques, ateliers-goûters pour les 4-12 ans, spectacles et animations: si votre visite tombe pendant des vacances, regardez l'agenda du monument avant de choisir votre jour.
 
 ## Combien paie une famille
 
-C'est le point fort du lieu: l'entrée est gratuite pour les moins de 18 ans, et aussi pour les 18-25 ans ressortissants ou résidents de l'Union européenne et de l'Espace économique européen, sur présentation d'une pièce d'identité. Une famille ne paie donc que pour les adultes de 26 ans et plus. Le billet adulte coûte 11 € du 5 septembre au 30 avril et 14 € du 2 mai au 4 septembre, selon les tarifs 2026 publiés par le monument, susceptibles d'évoluer en 2027. Le livret-jeu à 2 € et les audioguides à 4 € restent les seuls suppléments à prévoir pour les enfants.
+C'est le point fort du lieu: l'entrée est gratuite pour les moins de 18 ans, et aussi pour les 18-25 ans ressortissants ou résidents de l'Union européenne et de l'Espace économique européen, sur présentation d'une pièce d'identité. Une famille ne paie donc que pour les adultes de 26 ans et plus. Le billet adulte coûte 11 € du 5 septembre au 30 avril et 14 € du 2 mai au 4 septembre, selon les tarifs 2026 publiés par le monument, susceptibles d'évoluer en 2027. Le livret-jeu à 2 € et les audioguides à 4 € restent les seuls suppléments à prévoir pour les enfants. Si vous préférez arriver avec vos billets adultes déjà en poche, vous pouvez [réserver votre entrée au château d'Angers sur Klook](https://www.klook.com/fr/activity/95490-chateau-d-angers-ticket/); pensez simplement à emporter une pièce d'identité pour justifier la gratuité des moins de 18 ans à l'entrée.
 
-Deux formules peuvent valoir le coup selon votre programme. Le billet jumelé château d'Angers et musée Jean-Lurçat, musée de la tapisserie contemporaine, coûte 15 € et donne une entrée dans chaque lieu, valable un an: intéressant si la tapisserie a plu aux enfants et que vous restez plusieurs jours. L'[Angers City Pass](https://www.destination-angers.com/r/leaflet/visitez-les-sites-incontournables-avec-angers-city-pass/) inclut le château parmi sa sélection de sites, avec en basse saison, jusqu'au 31 mars 2027, un pass 24 heures à 19 € pour jusqu'à 3 sites: il ne devient rentable que si les adultes enchaînent plusieurs visites payantes, car les enfants, eux, entrent déjà gratuitement au château et dans les musées d'Angers.
+Deux formules peuvent valoir le coup selon votre programme. Le billet jumelé château d'Angers et musée Jean-Lurçat, musée de la tapisserie contemporaine, coûte 15 € et donne une entrée dans chaque lieu, valable un an: intéressant si la tapisserie a plu aux enfants et que vous restez plusieurs jours. L'[Angers City Pass](https://www.destination-angers.com/r/leaflet/visitez-les-sites-incontournables-avec-angers-city-pass/) inclut le château parmi sa sélection de sites, avec en basse saison, jusqu'au 31 mars 2027, un pass 24 heures à 19 € pour jusqu'à 3 sites: il ne devient rentable que si les adultes enchaînent plusieurs visites payantes, car les enfants, eux, entrent déjà gratuitement au château et dans les musées d'Angers. Notre guide [Angers City Pass en famille](https://www.fam-space.fr/articles/bons-plans/angers-city-pass-en-famille-quand-est-il-vraiment-rentable/) fait le calcul selon le nombre de visites prévues.
 
 Bon à savoir aussi: l'entrée est gratuite pour tout le monde le premier dimanche des mois de novembre, décembre, janvier, février et mars, ainsi que pendant les Journées européennes du patrimoine, le troisième week-end de septembre. Ces journées attirent du monde: arrivez tôt si vous visez la gratuité.
 
 ## Horaires et accès
 
-Le château ouvre de 10 h à 17 h 30 du 5 septembre au 30 avril, et de 10 h à 18 h 30 du 2 mai au 4 septembre, avec une fermeture à 16 h 30 les 24 et 31 décembre. Il est fermé les 1er janvier, 1er mai et 25 décembre. En période de forte chaleur, les horaires peuvent changer. Le détail figure sur [les informations pratiques du monument](https://www.chateau-angers.fr/en/visit/practical-information).
+Le château ouvre de 10 h à 17 h 30 du 5 septembre au 30 avril, et de 10 h à 18 h 30 du 2 mai au 4 septembre, avec une fermeture à 16 h 30 les 24 et 31 décembre. Il est fermé les 1er janvier, 1er mai et 25 décembre. En période de forte chaleur, les horaires peuvent changer.
 
 Le château se trouve en zone piétonne, au 2, promenade du Bout-du-Monde. Avec des enfants, comptez 10 à 15 minutes de marche depuis les parkings et arrêts de bus les plus proches, et 20 à 30 minutes depuis la gare Angers Saint-Laud. Vélos et trottinettes ne sont pas admis à l'intérieur, mais des arceaux et garages à vélos existent devant l'entrée et à l'office de tourisme, à une centaine de mètres.
+
+## Dormir au pied du château le temps d'un week-end
+
+Si la visite s'inscrit dans un week-end angevin, l'[ibis Angers Centre Château](https://www.expedia.fr/Angers-Hotel-Ibis-Angers-Centre-Chateau.h4027.Description-Hotel), rue de la Poissonnerie, permet de tout faire à pied depuis le centre historique. Il propose des chambres pour trois personnes et des formules de deux chambres adjacentes pour quatre, pratiques quand les enfants grandissent; vérifiez la configuration et les conditions au moment de réserver.
 
 ## Les contraintes à connaître avant de partir
 
@@ -81,9 +85,27 @@ Les poussettes sont autorisées dans l'enceinte, et un espace de change pour bé
 
 Enfin, prévoyez une tenue adaptée à la météo: jardins et remparts sont exposés au vent, la chapelle n'est pas chauffée, et la galerie de l'Apocalypse reste fraîche même en été. Pour manger, le château a son restaurant, et le pique-nique est possible aux abords immédiats du site. Avec des tout-petits fatigués, gardez en tête que la visite demande de marcher et de monter des escaliers: ce n'est pas un parc de jeux, mais pour un enfant de 6 ans et plus, entre remparts, dragon de la tapisserie et livret-jeu, c'est une demi-journée qui tient largement ses promesses.
 
-## Affiliation et parcours du lecteur
+## Lecture éditoriale
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -119,29 +141,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -166,18 +178,8 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
-Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
