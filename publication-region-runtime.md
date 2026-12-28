@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,81 +16,136 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-L'Historial Jeanne d'Arc à Rouen en famille. Titre de travail : « Historial Jeanne d'Arc à Rouen en famille : parcours, âge des enfants et billet ou Rouen Pass ». Angle : une sortie d'intérieur utile toute l'année au pied de la cathédrale, qui aide les parents à décider selon l'âge des enfants, puis à choisir entre billet seul, tarif Tribu et Rouen Pass sans payer un pass inutile. L'Historial, installé dans le palais de l'Archevêché où s'est tenu le procès, propose un parcours numérique de salle en salle sur l'enquête de réhabilitation menée par Jean Juvénal des Ursins, suivi d'une « mythothèque » sur la construction du mythe de Jeanne d'Arc.
-
-## Besoin du lecteur
-Comprendre ce que vivent concrètement les enfants pendant le parcours (projections, voix, durée, départs), à partir de quel âge le sujet du procès et du bûcher passe bien, ce qui existe pour les 3-6 ans et les 7-12 ans, combien coûte une famille selon sa composition, quand venir (fermeture le lundi, dernier départ), et comment combiner la visite avec la cathédrale, le Gros-Horloge et le centre historique dans une journée ou un week-end à Rouen.
-
-## Valeur éditoriale
-Distinguer le parcours numérique principal, plutôt adapté aux enfants en âge de suivre un récit historique, des formats famille dédiés : parcours enfant audioguidé 7-12 ans, ateliers sur réservation type « Historial des tout-petits » 3-6 ans et ateliers créatifs dès 7 ans. Donner le calcul honnête billet contre pass : le tarif Tribu peut rendre le Rouen Pass peu intéressant pour une famille qui ne fait que l'Historial, alors que le pass devient pertinent si l'on ajoute visite guidée, Gros-Horloge, Aître Saint-Maclou et transports illimités. Signaler que les musées de Rouen sont gratuits, ce qui change le calcul, et que le petit train du pass est saisonnier. Ne pas confondre avec la Cité Immersive Viking déjà traitée le 22 décembre 2026, ni refaire l'abbaye de Jumièges traitée le 13 décembre 2026, seulement mentionnée comme inclusion du pass.
-
-## Affiliation
-- GetYourGuide, « Official Rouen City Pass 24h, 48h, 72h » : offre vérifiée le 28 décembre 2026, pass dématérialisé incluant l'Historial Jeanne d'Arc, le Gros-Horloge, l'abbaye de Jumièges, la Maison Sublime, des visites guidées, le petit train et les transports en commun illimités ; activation à la première utilisation pour 24, 48 ou 72 heures. URL exacte : https://www.getyourguide.com/rouen-l32677/official-rouen-city-pass-24h-48h-72h-t649848/
-- Aucun billet Historial seul vérifié chez Tiqets ou GetYourGuide lors de cette recherche : ne pas inventer d'offre billet seul partenaire, le pass est la piste billets.
-- Hébergement secondaire pour un week-end : candidat familial repéré, Novotel Suites Rouen Normandie, 10 quai de Boisguilbert à Rouen, suites d'environ 30 m² avec canapé-lit et kitchenette, aire de jeux enfants. Aucune fiche partenaire exacte (booking.com, expedia.fr ou agoda.com) n'a été confirmée avec une URL exacte pendant cette phase : la phase suivante doit retrouver et vérifier la fiche exacte du même établissement avant tout lien, sans transformer une URL expedia.com en expedia.fr.
-
-## Sources de départ
-- Rouen Tourisme, fiche Historial Jeanne d'Arc (description, tarifs 12 € / 9 € / Tribu 36 €, horaires mardi-dimanche 10 h-19 h, dernier départ 17 h 15, fermé lundi, 25 décembre, 1er janvier et 1er mai) : https://www.visiterouen.com/offres/historial-jeanne-darc-rouen-fr-3951598/
-- Rouen Tourisme, page Rouen Pass (inclusions, prix standard des sites, transports illimités, activation) : https://www.visiterouen.com/rouen-pass/
-- Rouen Sites et Monuments, billetterie et activités (parcours numérique, parcours enfant 7-12 ans, ateliers tout-petits et créatifs, réservation) : https://rouen-sitesetmonuments.tickeasy.com/fr-FR/produits
-- Rouen Sites et Monuments, programmation des vacances de Noël (exemples d'ateliers famille datés) : https://www.rouen-sitesetmonuments.fr/evenement/programmation-des-vacances-de-noel/
-- Points à revérifier en phase 2 auprès de l'exploitant avant rédaction : tarifs en vigueur à la date de publication (un ancien document officiel affichait 11 € / 8 € / 32 € contre 12 € / 9 € / 36 € chez Rouen Tourisme), gratuité des moins de 6 ans et des familles monoparentales, prix enfant éventuel du Rouen Pass, accessibilité et état de l'ascenseur, durée réelle du parcours.
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Historial Jeanne d'Arc à Rouen en famille: parcours, âge des enfants et billet ou Rouen Pass"
+subtitle: "Dans le palais de l'Archevêché, au pied de la cathédrale, un parcours numérique qui se prépare selon l'âge des enfants"
+summary: "Parcours numérique, âge conseillé, tarif Tribu à 36 € et calcul honnête face au Rouen Pass: préparer l'Historial Jeanne d'Arc à Rouen en famille."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Historial Jeanne d'Arc Rouen en famille"
+  - "Rouen Pass famille"
+  - "visiter Rouen avec des enfants"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Rouen"
+  department: "Seine-Maritime"
+  region: "Normandie"
+reviewAt: "2027-04-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Rouen Tourisme, fiche Historial Jeanne d'Arc"
+    url: "https://www.visiterouen.com/offres/historial-jeanne-darc-rouen-fr-3951598/"
+  - title: "Rouen Tourisme, page Rouen Pass"
+    url: "https://www.visiterouen.com/rouen-pass/"
+  - title: "Rouen Tourisme, billetterie Rouen Pass 24 h"
+    url: "https://rouen-tourisme.regiondo.fr/pass-24h"
+  - title: "Rouen Sites et Monuments, billetterie et activités"
+    url: "https://rouen-sitesetmonuments.tickeasy.com/fr-FR/produits"
+  - title: "Rouen Sites et Monuments, programmation des vacances de Noël"
+    url: "https://www.rouen-sitesetmonuments.fr/evenement/programmation-des-vacances-de-noel/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Rouen, l'Historial Jeanne d'Arc n'est pas un musée classique où l'on déambule devant des vitrines. Installé au 7 rue Saint-Romain, dans le palais de l'Archevêché au pied de la cathédrale, là où Jeanne d'Arc a été condamnée en 1431 puis réhabilitée en 1456, il propose un parcours numérique de salle en salle. Les murs du palais servent d'écran: projections, voix et reconstitutions racontent l'enquête menée par Jean Juvénal des Ursins, l'archevêque chargé du second procès. La visite se termine par la « mythothèque », un espace sur la façon dont le mythe de Jeanne d'Arc s'est construit au fil des siècles, avec films, tablettes et cabinet de curiosités.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+C'est une sortie d'intérieur qui fonctionne toute l'année, y compris un jour de pluie normande, à condition de bien la caler selon l'âge des enfants et de faire le calcul avant d'acheter un pass.
+
+## Ce que vivent les enfants pendant le parcours
+
+Le parcours principal suit un récit, avec des départs toutes les 15 minutes du mardi au dimanche. Comptez environ 1 h 30 à 2 h pour l'ensemble, mythothèque comprise: ce n'est pas une visite que l'on écourte facilement en cours de route, car on avance de salle en salle au rythme des projections. Le sujet va jusqu'au bûcher, raconté sans images choquantes mais sans être édulcoré non plus.
+
+Concrètement, le parcours convient surtout aux enfants capables de suivre une histoire racontée pendant plus d'une heure, en général à partir de 7 ou 8 ans selon leur intérêt pour l'histoire. Pour un enfant de 4 ou 5 ans, la durée et le thème du procès risquent de peser, même si les projections captent l'œil. Ce n'est pas un lieu d'activités libres: on écoute, on regarde, on se déplace en groupe.
+
+## Les formats pensés pour les plus jeunes
+
+L'exploitant, Rouen Sites et Monuments, propose des rendez-vous famille datés, sur réservation, qui changent selon les vacances. Deux exemples récents donnent le ton: « L'Historial des tout-petits », un atelier de découverte pour les 3-6 ans avec un parent, où l'histoire de Jeanne d'Arc est racontée avec des jeux de manipulation et d'observation de salle en salle, à 4 € par personne; et des ateliers créatifs dès 7 ans, comme la fabrication de lanternes, à 4 € par enfant pour une heure. Ces formats sont ponctuels, souvent pendant les vacances scolaires: vérifiez la programmation en cours avant de promettre un atelier à vos enfants, et réservez, les places sont limitées.
+
+Petite précision utile pour ne pas confondre: le parcours enfant audioguidé pour les 7-12 ans proposé par le même exploitant concerne l'Aître Saint-Maclou, l'ancien cimetière à colombages sculptés situé à quelques minutes à pied, pas l'Historial. Les deux se combinent bien dans une même journée, mais ce sont deux visites distinctes.
+
+## Combien coûte la visite en famille
+
+Les tarifs affichés par [Rouen Tourisme](https://www.visiterouen.com/offres/historial-jeanne-darc-rouen-fr-3951598/) sont de 12 € en plein tarif et de 9 € en tarif réduit, qui concerne notamment les moins de 18 ans. Pour une famille, le tarif Tribu est le plus intéressant: 36 € pour 2 adultes et 2 enfants de moins de 18 ans, au lieu de 42 € en billets séparés. Pensez aussi à vérifier, au moment de réserver, les gratuités en vigueur, notamment pour les très jeunes enfants, car elles peuvent changer le calcul pour une famille avec un enfant de moins de 6 ans.
+
+L'Historial est ouvert du mardi au dimanche de 10 h à 19 h, avec un dernier départ du parcours numérique à 17 h 15. Il est fermé le lundi, ainsi que les 25 décembre, 1er janvier et 1er mai. Le lundi est donc le jour à éviter pour cette visite dans un week-end rouennais prolongé.
+
+## Billet seul ou Rouen Pass: le calcul honnête
+
+Le Rouen Pass existe en 24 h à 25 €, 48 h à 37 € et 72 h à 45 € par personne. Il inclut l'entrée à l'Historial, les transports en commun de la métropole en illimité pendant sa durée, des visites guidées, l'audioguide de la ville, l'Aître Saint-Maclou en visite audioguidée, la Maison Sublime, l'abbaye de Jumièges et, selon la saison, le petit train. Il s'active à la première utilisation et court ensuite 24, 48 ou 72 heures. Notez que les musées de Rouen sont gratuits, ce qui retire une partie de l'intérêt du pass pour une famille qui comptait surtout enchaîner les musées.
+
+Pour une famille de 2 adultes et 2 enfants qui ne fait que l'Historial, le tarif Tribu à 36 € écrase le pass: quatre pass 24 h coûteraient 100 €. Le pass ne devient pertinent que si vous enchaînez réellement plusieurs visites payantes et les transports dans la même fenêtre de temps, par exemple l'Historial, une visite guidée des incontournables, l'Aître Saint-Maclou et des trajets en bus ou en métro. Pour deux adultes seuls en week-end, le calcul se resserre davantage, car il n'y a pas d'équivalent du tarif Tribu pour un couple.
+
+Deux limites à connaître avant d'acheter: certaines inclusions sont saisonnières ou conditionnelles, comme le petit train, et le Gros-Horloge n'est annoncé dans le pass qu'à partir du 15 avril 2027. Vérifiez la liste des inclusions à vos dates plutôt que de vous fier à une ancienne description du pass. Et si vos enfants sont petits, souvenez-vous que le pass ne règle pas la question de l'âge: un enfant de 4 ans fatigué au bout de vingt minutes de parcours ne rentabilisera aucune formule.
+
+## Accessibilité et poussettes
+
+Le lieu porte le label Tourisme et handicap, mais l'ascenseur a été signalé indisponible sur des activités récentes de l'exploitant, ce qui complique l'accès aux étages en fauteuil roulant comme avec une poussette. Si l'un de ces sujets vous concerne, appelez l'accueil avant de venir pour connaître l'état réel de l'ascenseur le jour de votre visite plutôt que de découvrir le problème sur place. Dans tous les cas, le parcours comporte des déplacements entre salles et des escaliers dans un palais ancien: un porte-bébé sera souvent plus simple qu'une poussette pour un tout-petit.
+
+## Combiner avec le centre historique
+
+L'Historial est au cœur du centre piétonnier: la cathédrale est juste à côté, et le Gros-Horloge, l'Aître Saint-Maclou et les rues à colombages se rejoignent à pied. Une journée qui fonctionne bien en famille: l'Historial en fin de matinée, quand les enfants sont encore frais pour suivre le récit, puis la cathédrale et les rues anciennes l'après-midi, sans empiler une deuxième visite longue et racontée le même jour. Les bus T1, T2 et T3 desservent l'arrêt République, pratique si vous logez un peu plus loin.
+
+En résumé, venez pour le parcours si vos enfants ont l'âge de suivre une histoire, visez un atelier daté s'ils sont plus petits, payez le tarif Tribu si vous ne faites que l'Historial, et ne prenez le Rouen Pass que si votre programme de visites payantes le justifie vraiment.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,8 +170,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
