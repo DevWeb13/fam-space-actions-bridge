@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261229-1654-sujet-visiter-la-maison-bonaparte-a-ajaccio-en-famille-la-maison-natal",
+  "lastProcessedCommit": "9456bb0425b545692a02ad6a3c4af0689963f26c"
 }
