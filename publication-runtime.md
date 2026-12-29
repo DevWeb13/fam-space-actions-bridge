@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,87 +14,136 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Cher
 - Région: Centre-Val de Loire
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Le Pôle des Étoiles à Nançay, en famille : planétarium, expositions et visite guidée de la station de radioastronomie.
-Titre de travail : « Pôle des Étoiles à Nançay en famille : planétarium, radiotélescope et expositions »
-Angle principal : préparer une vraie demi-journée d'astronomie dans le Cher sans confondre les formules, car le billet d'exposition ou de planétarium ne donne pas automatiquement accès à la visite guidée des instruments.
-Ce qu'est le sujet : le Pôle des Étoiles est l'espace de médiation scientifique accolé à l'Observatoire de radioastronomie de Nançay, entre Sologne et Berry, doté du 4e plus grand radiotélescope du monde selon son site officiel. Il se présente comme l'unique planétarium de la région Centre-Val de Loire. Lieu permanent, ouvert une grande partie de l'année, avec une fermeture annuelle après les vacances de Noël jusqu'à fin janvier à revérifier dans la rédaction : l'article visera donc d'abord les sorties à partir de février.
-
-## Besoin du lecteur
-Comprendre ce que l'on voit sur place et composer son programme avant de partir : séance de planétarium commentée, visite libre des expositions et de la scénographie, exposition temporaire, réalité virtuelle, et visite guidée extérieure des instruments de la station.
-Savoir distinguer les âges et les contraintes : les séances jeune public existent dès 5 ans d'après les retours et la programmation, tandis que la visite guidée de l'observatoire est annoncée dès 11 ans, à heure fixe, avec arrivée en avance. Le lecteur doit aussi connaître l'adresse exacte, route de Souesmes à Nançay, les horaires par saison, les tarifs par formule, la coupure de mi-journée, le parking et l'aire de pique-nique, sans réduire l'article à la seule question du billet.
-
-## Valeur éditoriale
-Fam Space peut démêler ce que les pages générales mélangent : le Pôle, qui accueille le public et vend les formules, n'est pas l'Observatoire lui-même, site de recherche en activité. C'est cette distinction qui explique les billets séparés et le créneau unique de visite guidée.
-L'article peut aussi hiérarchiser les formules selon l'âge des enfants et le temps disponible, signaler la formule combinée Chemin des Étoiles présentée sur le site officiel, et situer la sortie dans une journée ou un week-end en Sologne, au lieu de recopier la page officielle.
-Matière distincte des articles récents du Cher : aucun doublon avec Bourges à petit budget, les transports Rémi, le lac de Sidiailles ou Noirlac, déjà traités.
-
-## Affiliation
-Billets : aucune offre partenaire vérifiée pour le Pôle des Étoiles. Recherches faites chez les partenaires billets cités par le runtime, notamment GetYourGuide et Tiqets : aucune fiche de ce lieu n'a été retrouvée. La billetterie reste donc celle du lieu, à citer en source, sans lien d'affiliation.
-Hébergement secondaire, vérifié : Expedia.fr, ibis Styles Vierzon, à Vierzon, ville proche de Nançay. Suite Familiale de 30 m2 pour 4 personnes, 1 lit double et 2 lits simples, piscine couverte, petit déjeuner inclus, aire de jeux et club enfants gratuit annoncés sur la fiche. Ces éléments ont été recoupés avec la page Accor de l'hôtel, qui confirme la suite familiale pour 2 adultes et 2 enfants. Tarifs et disponibilités à vérifier à la réservation, sans prix daté dans l'article.
-URL exacte : https://www.expedia.fr/Vierzon-Hotel-Ibis-Styles-Vierzon.h10128647.Description-Hotel
-Repli Booking.com tenté pour Nançay et Vierzon : la recherche web a bien retrouvé des hébergements à Nançay présents sur Booking.com, dont une grande maison de 5 chambres, mais sans URL exacte de fiche exploitable. Aucun lien Booking.com n'est donc retenu dans ce brief.
-
-## Sources de départ
-- Site officiel du Pôle des Étoiles, accueil, formules, animations du moment et adresse : https://www.poledesetoiles.fr/
-- Observatoire de Paris, page des visites des sites, partie Nançay : https://observatoiredeparis.psl.eu/site-visits-in-paris-meudon.html
-- Tourisme Sauldre Sologne, fiche Pôle des Étoiles à Nançay : https://tourisme-sauldre-sologne.org/pole-des-etoiles-nancay
-- Accor, fiche ibis Styles Vierzon, pour recouper la suite familiale de l'hébergement : https://all.accor.com/hotel/9782/index.fr.shtml
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Pôle des Étoiles à Nançay en famille: planétarium, radiotélescope et expositions"
+subtitle: "Composer sa demi-journée d'astronomie dans le Cher sans confondre les formules"
+summary: "Planétarium, expositions et visite guidée du radiotélescope à Nançay: formules, âges, horaires et tarifs pour préparer votre sortie en famille."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Pôle des Étoiles Nançay"
+  - "planétarium Centre-Val de Loire"
+  - "visite radiotélescope Nançay famille"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Nançay"
+  department: "Cher"
+  region: "Centre-Val de Loire"
+reviewAt: "2027-06-15"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Pôle des Étoiles, site officiel"
+    url: "https://www.poledesetoiles.fr/"
+  - title: "Observatoire de Paris, visites des sites, partie Nançay"
+    url: "https://observatoiredeparis.psl.eu/site-visits-in-paris-meudon.html"
+  - title: "Tourisme Sauldre Sologne, fiche Pôle des Étoiles à Nançay"
+    url: "https://tourisme-sauldre-sologne.org/pole-des-etoiles-nancay"
+  - title: "Accor, fiche ibis Styles Vierzon"
+    url: "https://all.accor.com/hotel/9782/index.fr.shtml"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À Nançay, petit village du Cher entre Sologne et Berry, on ne vient pas seulement regarder les étoiles: on vient comprendre comment on les écoute. Le [Pôle des Étoiles](https://www.poledesetoiles.fr/) est l'espace d'accueil du public accolé à l'Observatoire de radioastronomie de Nançay, site de recherche en activité qui abrite le 4e plus grand radiotélescope du monde. Séances de planétarium, expositions, réalité virtuelle et, pour les plus grands, visite guidée au pied des instruments: la sortie se compose à la carte, et c'est justement là qu'il faut être attentif avant de réserver.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Deux lieux voisins, deux rôles différents
+
+Le Pôle et l'Observatoire ne sont pas le même lieu de visite, comme le rappelle la fiche de [Tourisme Sauldre Sologne](https://tourisme-sauldre-sologne.org/pole-des-etoiles-nancay). Le Pôle accueille les familles, vend les formules et anime les séances. La station de radioastronomie, elle, fait travailler des chercheurs et des techniciens autour d'instruments qui fonctionnent jour et nuit: ce n'est pas un parc où l'on se promène librement.
+
+Conséquence pratique: on se présente au Pôle, route de Souesmes, et un billet d'exposition ou de planétarium ne donne pas automatiquement accès à la visite guidée des instruments. Celle-ci se réserve à part, à heure fixe. L'[Observatoire de Paris](https://observatoiredeparis.psl.eu/site-visits-in-paris-meudon.html), dont dépend la station, confirme que ces visites du public sont organisées par le Pôle des Étoiles, et que l'Observatoire ouvre aussi ses portes lors des Journées européennes du patrimoine.
+
+Autre point à dire aux enfants avant de partir: la radioastronomie ne se regarde pas dans une lunette. Les instruments captent des ondes invisibles, et c'est le planétarium, les expositions et les explications des médiateurs qui rendent tout cela concret.
+
+## Ce que l'on fait sur place
+
+La séance de planétarium est le cœur de la visite pour la plupart des familles. Le Pôle présente son planétarium comme l'unique de la région Centre-Val de Loire. La séance est commentée par un médiateur scientifique, avec des formats adaptés selon les âges: la programmation prévoit des séances accessibles dès 5 ans, à condition de vérifier l'âge indiqué pour la séance choisie au moment de réserver.
+
+Les expositions se visitent librement: une scénographie permanente consacrée aux sciences de l'Univers, où les enfants peuvent manipuler, et une exposition temporaire qui change selon les saisons. Jusqu'au 3 janvier 2027, l'exposition du moment est consacrée au rétrogaming spatial, avec des consoles de plusieurs générations à essayer, de l'Atari 2600 à la PlayStation 4. Une session de réalité virtuelle, consacrée à l'exploration martienne, complète le programme certains jours.
+
+La visite guidée de la station est l'autre temps fort, mais elle ne s'adresse pas aux mêmes enfants: elle est annoncée à partir de 11 ans. Elle a lieu une fois par jour, à 16 h, dure environ 1 h 15 et se fait à pied, sur un parcours d'environ 1,5 km en extérieur. Prévoyez d'arriver environ 15 minutes avant le départ, et des chaussures confortables: on marche entre les arbres, au pied du grand radiotélescope et du radiohéliographe.
+
+## Choisir sa formule selon l'âge et le temps disponible
+
+Avec des enfants de moins de 11 ans, le programme tient en une demi-journée au Pôle: séance de planétarium adaptée à leur âge, visite libre des expositions, éventuellement la réalité virtuelle. Inutile de viser la visite guidée de la station, ils n'y auront pas accès.
+
+Avec des préados et des ados, la formule combinée Chemin des Étoiles, présentée sur le site officiel, évite les casse-têtes: elle enchaîne le matin une séance de planétarium commentée, une visite du grand radiotélescope accompagnée par un médiateur, puis la visite libre de la scénographie et de l'exposition temporaire. Si vous préférez composer vous-même, réservez la visite guidée de 16 h dès l'achat des autres billets: le créneau est unique dans la journée et la capacité est limitée.
+
+Comptez aussi avec la coupure de mi-journée: le site ferme entre 12 h 30 et 13 h 30. Un programme du matin, un pique-nique, puis la visite guidée de 16 h font une journée complète sans courir.
+
+## Horaires, tarifs et fermeture annuelle
+
+De septembre à juin, le Pôle ouvre tous les jours de 9 h 30 à 12 h 30 et de 13 h 30 à 17 h 30. En juillet et août, la journée se prolonge jusqu'à 18 h 30.
+
+Attention au calendrier de début d'année: le lieu ferme le 25 décembre et le 1er janvier, puis observe sa fermeture annuelle de la fin des vacances de Noël jusqu'au 31 janvier. Pour une sortie en famille, visez donc à partir de février, et vérifiez le calendrier des animations sur le site officiel avant de fixer une date, car les séances et ateliers sont programmés jour par jour.
+
+Côté budget, l'entrée aux expositions est à 7 euros en plein tarif et 5 euros en tarif réduit. La visite guidée de la station est à 4 euros par personne, en supplément. Les séances de planétarium et les animations comme la réalité virtuelle font l'objet de leurs propres tarifs selon la formule choisie: le total dépend donc du programme composé, et la billetterie en ligne du site officiel donne le détail au moment de la réservation.
+
+## Préparer la venue
+
+L'adresse à entrer dans le GPS est celle du Pôle: route de Souesmes, 18330 Nançay. Le site dispose d'un grand parking gratuit, d'une aire de pique-nique et d'une boutique-librairie. Le téléphone de l'accueil est le 02 48 51 18 16, utile pour vérifier un âge conseillé, un besoin d'accessibilité ou le maintien d'une animation extérieure selon la météo.
+
+Nançay se situe entre Bourges et Orléans, au cœur de la Sologne: la visite se combine bien avec une journée ou un week-end dans le secteur, sans multiplier les étapes le jour même, pour garder du temps sur place. Si vous dormez à proximité, Vierzon est la ville la plus pratique: l'ibis Styles Vierzon y propose des suites familiales pour 2 adultes et 2 enfants, avec piscine couverte chauffée et petit déjeuner inclus, ce qui en fait une base simple pour rayonner vers Nançay et Bourges.
+
+Le bon réflexe, en résumé: choisissez d'abord la formule selon l'âge de vos enfants, bloquez le créneau de visite guidée si vos enfants ont 11 ans ou plus, et laissez les expositions remplir le reste de la demi-journée. C'est dans cet ordre que la sortie tient ses promesses.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -123,4 +172,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
