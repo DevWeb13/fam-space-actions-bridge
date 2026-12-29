@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,80 +16,151 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-L'île aux Moines en famille, dans le golfe du Morbihan (Morbihan, Bretagne). Titre de travail : « Île aux Moines en famille : navette de 5 minutes ou croisière dans le golfe, quel programme choisir ? » Angle principal : aider les familles à construire une journée complète sur la plus grande île du golfe, en choisissant entre la traversée directe et courte depuis Port-Blanc à Baden, utilisable toute l'année, et la croisière commentée avec escale au départ de Vannes, proposée en saison. L'île se découvre à pied ou à vélo par quatre circuits balisés de longueurs différentes, avec plages, bourg et pointes aux extrémités.
-
-## Besoin du lecteur
-Le lecteur doit comprendre comment rejoindre l'île selon son point de départ et la saison, combien de temps prévoir sur place, quel circuit choisir selon l'âge des enfants et le temps disponible, et comment organiser la journée sans se tromper de bateau ni de dernier retour. Il doit aussi savoir ce qui change entre une simple traversée de quelques minutes et une croisière commentée qui fait découvrir le golfe avant l'escale, ainsi que les points pratiques : réservation ou non, vélos embarqués ou loués sur place, poussette sur les chemins, restauration et baignade selon la période.
-
-## Valeur éditoriale
-Le sujet n'apparaît pas dans les articles récents fournis, malgré plusieurs îles bretonnes déjà traitées (Groix, Belle-Île, Bréhat, Batz, Ouessant) : l'île aux Moines est distincte, proche du continent et accessible toute l'année, ce qui rend l'article utile aussi hors saison. Fam Space peut apporter un vrai choix argumenté entre deux façons d'y aller, puis des programmes par durée et par âge construits sur les circuits officiels : circuit vert de 1,5 km vers le bourg, jaune de 3 km vers la pointe du Trec'h, rouge de 4 km vers la pointe de Brouël, bleu de 9 km vers la pointe de Penhap, et sentier côtier de 18 km réservé aux marcheurs confirmés. Autres distinctions utiles : sentier côtier piéton uniquement, circuits intérieurs praticables à vélo, interdiction des bâtons à pointe métallique sur le sentier côtier, et fréquentation à anticiper en saison. Les horaires et tarifs datés devront être revérifiés à la phase suivante sur les pages officielles des compagnies, sans reprendre les chiffres 2026 comme s'ils valaient pour 2027.
-
-## Affiliation
-- Billets, offre principale vérifiée : KKday (partenaire de secours billets) propose la croisière dans le golfe du Morbihan au départ de Vannes avec escale à l'île aux Moines, produit 881988, avec annulation gratuite jusqu'à 3 jours avant selon la fiche consultée le 29 décembre 2026 : https://www.kkday.com/en-us/product/881988 . Cette croisière est saisonnière : ses dates et horaires de reprise devront être confirmés avant publication, et l'article doit présenter la navette directe comme l'option toute l'année.
-- Billets, option secondaire vérifiée : GetYourGuide propose une sortie privée en bateau de 3 heures dans le golfe avec escale à l'île aux Moines, au départ du port du Logeo à Sarzeau, 8 personnes maximum, gilets enfants et adultes inclus, affichée à 247,50 € lors de la consultation du 29 décembre 2026 : https://www.getyourguide.com/it-it/sarzeau-l102090/golfo-del-morbihan-tour-in-barca-privato-di-mezza-giornata-sosta-all-ile-aux-moines-t1493914/ . Son prix la réserve aux familles qui veulent privatiser ; ce n'est pas l'offre principale.
-- Hébergement vérifié : Mercure Vannes Le Port, 19 rue Daniel Gilard, Parc du Golfe, 56000 Vannes, près de la gare maritime des croisières du golfe. Fiche Expedia.fr consultée le 29 décembre 2026 : Suite Junior de 32 m² annoncée pour 4 personnes, lit bébé gratuit, parking sur place payant, petit déjeuner en supplément ; le détail exact des couchages enfants de la Suite Junior et les conditions selon les dates restent à confirmer à la réservation : https://www.expedia.fr/Vannes-Hotel-Mercure-Vannes-Le-Port.h186126.Description-Hotel
-- Recherches partenaires effectuées sans résultat pertinent retenu : Tiqets et Klook ne proposaient pas d'offre billets adaptée pour ce sujet lors des recherches du 29 décembre 2026 ; GetYourGuide ne listait plus la croisière collective au départ de Vannes à cette date, d'où le recours à KKday en secours pour cette offre précise.
-
-## Sources de départ
-- Izenah Croisières, traversée vers l'île aux Moines au départ de Baden (Port-Blanc) : durée, fréquence, amplitude horaire selon la saison, tarifs adulte et enfant, vélos et chiens : https://www.izenah-croisieres.com/liaisons-regulieres/traversee-ile-aux-moines-au-depart-de-baden
-- Golfe du Morbihan Vannes Tourisme, page officielle de l'île aux Moines : circuits balisés et distances, sentier côtier, minibus commenté de Pâques à la Toussaint, baromètre d'affluence : https://www.golfedumorbihan.bzh/explorer-vannes/decouvrir-vannes/golfe-morbihan/les-iles-du-morbihan/iles-du-golfe-du-morbihan/ile-aux-moines/
-- Navix, brochure 2027 des croisières dans le golfe du Morbihan avec escales île aux Moines et île d'Arz, départs de Vannes et Port-Navalo : https://navix.fr/wp-content/uploads/2026/08/brochure_Groupes_A4_Navix_2027_web.pdf
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Île aux Moines en famille: navette de 5 minutes ou croisière dans le golfe ?"
+subtitle: "Deux façons d'y aller, quatre circuits balisés et des programmes selon l'âge des enfants"
+summary: "Navette de 5 minutes depuis Baden ou croisière commentée depuis Vannes: circuits, plages et programmes en famille sur l'île aux Moines."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "île aux Moines en famille"
+  - "golfe du Morbihan avec enfants"
+  - "traversée île aux Moines Port-Blanc"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Île-aux-Moines"
+  department: "Morbihan"
+  region: "Bretagne"
+reviewAt: "2027-03-15"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Izenah Croisières, traversée vers l'île aux Moines au départ de Baden"
+    url: "https://www.izenah-croisieres.com/liaisons-regulieres/traversee-ile-aux-moines-au-depart-de-baden"
+  - title: "Golfe du Morbihan Vannes Tourisme, visiter l'île aux Moines"
+    url: "https://www.golfedumorbihan.bzh/explorer-vannes/decouvrir-vannes/golfe-morbihan/les-iles-du-morbihan/iles-du-golfe-du-morbihan/ile-aux-moines/"
+  - title: "Golfe du Morbihan Vannes Tourisme, questions fréquentes sur l'Île-aux-Moines"
+    url: "https://www.golfedumorbihan.bzh/explorer-vannes/decouvrir-vannes/golfe-morbihan/les-iles-du-morbihan/iles-du-golfe-du-morbihan/ile-aux-moines/questions-frequentes-ile-aux-moines/"
+  - title: "Navix, brochure 2027 des croisières dans le golfe du Morbihan"
+    url: "https://navix.fr/wp-content/uploads/2026/08/brochure_Groupes_A4_Navix_2027_web.pdf"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+L'île aux Moines est la plus grande île du golfe du Morbihan, cette mer intérieure bretonne parsemée d'îlots au sud de Vannes. En forme de croix, elle se visite à pied ou à vélo, entre bourg animé, plages de sable, bois et pointes tournées vers les autres îles. Son atout pour les familles tient en un mot: la proximité. Le continent n'est qu'à quelques minutes de bateau, ce qui permet une vraie journée d'île sans la logistique d'une grande traversée.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Reste à choisir comment y aller. Deux options très différentes coexistent, et elles ne donnent pas la même journée.
+
+## La navette directe depuis Port-Blanc, toute l'année
+
+Le passage le plus simple part de la cale de Port-Blanc, à Baden. La [traversée assurée par Izenah Croisières](https://www.izenah-croisieres.com/liaisons-regulieres/traversee-ile-aux-moines-au-depart-de-baden) dure environ 5 minutes et fonctionne toute l'année. Les départs ont lieu toutes les 30 minutes, à 5 et 35 de chaque heure, et toutes les 15 minutes en juillet et août. L'amplitude annoncée par la compagnie va de 8 h à 19 h 30 de septembre à juin, et de 8 h à 22 h du 1er juillet au 31 août.
+
+C'est l'option de la liberté. Pas de réservation pour les particuliers: on se présente à l'embarcadère, on prend son billet, et on repart quand on veut dans la limite du dernier bateau. En haute saison, la compagnie conseille d'anticiper les créneaux du matin, les plus fréquentés. Côté tarifs affichés, comptez 6,80 € l'aller-retour pour un adulte, 4,40 € pour les enfants de 4 à 10 ans, et la gratuité pour les moins de 4 ans. Les chiens tenus en laisse voyagent gratuitement, et la traversée est annoncée accessible aux personnes à mobilité réduite.
+
+Vous pouvez embarquer votre vélo, moyennant un supplément, mais les vélos cargo, long tails et fatbikes ne sont pas autorisés. Si vous préférez voyager léger, des loueurs sont installés sur le port de l'île, à l'arrivée. La voiture, elle, reste sur le continent: l'île ne se parcourt qu'à pied ou à vélo, sauf autorisation exceptionnelle de la mairie.
+
+Choisissez cette navette si vous êtes en voiture dans le secteur de Baden, si vous venez hors saison, ou si vos enfants supportent mal les horaires imposés. Vous décidez de l'heure d'arrivée, de la durée sur place et du bateau de retour.
+
+## La croisière commentée depuis Vannes, en saison
+
+L'autre façon d'aborder l'île est de la découvrir au fil d'une croisière commentée dans le golfe, avec escale sur l'île aux Moines. Ces sorties partent notamment de Vannes, et aussi de Port-Navalo ou Locmariaquer selon les compagnies et les périodes. Elles sont saisonnières: la programmation 2027 annoncée court du printemps au début de l'automne, avec des départs quotidiens en juillet et août, mais les jours et horaires exacts varient selon la période. Vérifiez-les au moment de la réservation, car l'escale sur l'île dure quelques heures et son créneau dépend du départ choisi.
+
+Ici, le bateau fait partie de la visite. On longe les îles du golfe, on écoute les commentaires de l'équipage, puis on débarque pour déjeuner, se baigner ou marcher avant de reprendre le même bateau. En contrepartie, la journée est cadrée: heure de départ, durée d'escale et heure de retour sont fixées, et le prix n'a rien à voir avec celui de la navette de 5 minutes.
+
+C'est un bon choix si vous séjournez à Vannes sans voiture, si vos enfants aiment le bateau, ou si vous voulez comprendre le golfe avant de poser le pied sur l'île. C'est moins adapté avec un tout-petit qui a besoin d'une sieste à heure fixe, ou si vous visez une longue randonnée dans le sud de l'île, difficile à caser dans une escale de quelques heures.
+
+Un filet de sécurité existe si vous manquez votre bateau de croisière au retour: l'[office de tourisme du golfe](https://www.golfedumorbihan.bzh/explorer-vannes/decouvrir-vannes/golfe-morbihan/les-iles-du-morbihan/iles-du-golfe-du-morbihan/ile-aux-moines/questions-frequentes-ile-aux-moines/) rappelle que la navette de Port-Blanc peut vous ramener sur le continent en 5 minutes, charge ensuite de rejoindre votre point de départ en taxi. Prévenez d'abord la compagnie, dont le numéro figure sur votre billet.
+
+## Quatre circuits balisés, du bourg à la pointe sud
+
+Une fois débarqué au port du Lério, au nord-ouest de l'île, tout se joue sur le choix du circuit. [Quatre itinéraires balisés au sol](https://www.golfedumorbihan.bzh/explorer-vannes/decouvrir-vannes/golfe-morbihan/les-iles-du-morbihan/iles-du-golfe-du-morbihan/ile-aux-moines/) partent de l'embarcadère, avec des distances et des temps moyens aller-retour. La carte de l'île se récupère au bureau d'information touristique, près du débarcadère.
+
+- Le circuit vert, 1,5 km, conduit au centre-bourg: environ 20 minutes à pied, 10 minutes à vélo. C'est la balade des petits marcheurs et des poussettes, avec les cafés, les commerces et le marché du bourg au bout.
+- Le circuit jaune, 3 km, mène à la pointe du Trec'h, à l'extrémité nord: 45 minutes à pied, 20 minutes à vélo, avec vue sur Arradon et l'île d'Olavre.
+- Le circuit rouge, 4 km, rejoint la pointe de Brouël, au nord-est, face à l'île d'Arz: 1 heure à pied, 30 minutes à vélo, en passant par la fontaine et la chapelle Saint-Anne de Guéric.
+- Le circuit bleu, 9 km, descend jusqu'à la pointe de Penhap, au sud: 2 h 30 à pied, 1 heure à vélo. C'est le programme des enfants qui pédalent bien ou des adolescents marcheurs, avec les mégalithes du sud de l'île sur le chemin.
+
+Ces circuits intérieurs se parcourent à pied ou à vélo. L'île est vallonnée, ce qui compte avec de jeunes cyclistes: le vélo fait gagner du temps, mais les montées se sentent. Avec une poussette, restez sur ces itinéraires balisés et les petites routes du nord de l'île, plutôt que de tenter les chemins du littoral.
+
+Le sentier côtier, lui, est une autre affaire. Il fait le tour complet de l'île sur 18 km, soit environ 5 heures de marche, dans le prolongement du GR 34. Il est strictement réservé aux piétons: les vélos y sont interdits, même tenus à la main. Un arrêté municipal y interdit aussi les bâtons de marche à pointe métallique, pour limiter l'érosion; des embouts de protection sont vendus au bureau d'information touristique. Réservez ce tour aux marcheurs confirmés de la famille, en partant tôt et en gardant un œil sur l'heure du dernier bateau.
+
+Pour ceux qui ne peuvent pas marcher longtemps, un minibus commenté d'une heure, d'une capacité de 8 personnes, fait le tour de l'île de Pâques à la Toussaint.
+
+## Plages, bourg et pauses
+
+La grande plage du Drehen, bordée de cabines de bain colorées et de villas, se trouve tout près de l'embarcadère. C'est la baignade la plus simple avec de jeunes enfants, sans marche d'approche. L'office de tourisme conseille de se baigner à marée haute, et cite aussi les plages du Goret, de l'anse du Vran et du Rudel pour ceux qui veulent s'éloigner un peu. Pensez à regarder les horaires de marée avant de caler la baignade dans la journée.
+
+Le bourg, au nord de l'île, concentre l'essentiel de la vie pratique: cafés et restaurants, deux supérettes et une boulangerie ouverts à l'année, et le seul distributeur de billets de l'île, derrière la mairie. Les restaurants se trouvent sur le port ou dans le bourg, pas ailleurs: si vous partez pour la pointe sud, prévoyez le pique-nique ou organisez le retour pour déjeuner dans le nord. Hors saison, l'offre se réduit, ce qui renforce l'intérêt d'emporter de quoi goûter.
+
+En été, l'île attire beaucoup de monde. Un baromètre d'affluence, développé pour la mairie, aide à choisir les créneaux les plus calmes. Arriver par un bateau du matin et décaler le déjeuner suffit souvent à éviter le plus gros de la foule.
+
+## Trois programmes selon votre temps
+
+Avec une demi-journée et de jeunes enfants, prenez la navette depuis Port-Blanc, suivez le circuit vert jusqu'au bourg, puis revenez par la grande plage du Drehen pour une baignade à marée haute. Vous aurez vu l'essentiel du nord de l'île sans épuiser personne.
+
+Avec une journée complète et des enfants à vélo, louez des vélos au port et enchaînez les pointes du nord, Trec'h puis Brouël, avant de descendre vers le sud par le circuit bleu si les jambes suivent. Le cromlech de Kergonan, enceinte de pierres levées au cœur de l'île, et le dolmen de Penhap donnent un but à la descente.
+
+Avec des adolescents marcheurs, le tour de l'île par le sentier côtier remplit la journée. Partez tôt par la navette, prévoyez eau et pique-nique, et gardez une marge avant le dernier retour, surtout hors été où l'amplitude des navettes se termine à 19 h 30.
+
+Dans tous les cas, la règle est la même: notez l'heure du dernier bateau dès l'arrivée, et choisissez votre circuit en fonction de cette heure, pas l'inverse.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -114,8 +185,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
