@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261229-2055-sujet-le-parc-locagonfle-2027-a-colmar-un-parc-ephemere-de-jeux-gonfla",
+  "lastProcessedCommit": "dc4ee7e520a0196b581167758ca248e86bac8d00"
 }
