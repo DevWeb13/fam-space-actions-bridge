@@ -1,137 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T01:22:48.327Z",
-  "dataThrough": "2026-12-26",
-  "from": "2026-11-29",
+  "generatedAt": "2026-12-29T01:23:06.673Z",
+  "dataThrough": "2026-12-27",
+  "from": "2026-11-30",
   "refresh": [
-    {
-      "url": "/articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/",
-      "title": "Pilao mahorais au poulet: une recette familiale de riz aux épices",
-      "category": "cuisine",
-      "publishedAt": "2026-12-03T12:04:58+01:00",
-      "location": {
-        "city": "",
-        "department": "Mayotte",
-        "region": "Mayotte"
-      },
-      "ageDays": 25,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 178,
-      "recentImpressions": 60,
-      "score": 354,
-      "signal": "coverage_loss",
-      "basis": "Visibilité récente : 178 impressions sur trois jours, puis 60 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.186), sans recul de classement comparable établi.",
-      "commonQueries": 2,
-      "positionDelta": 0.81,
-      "impressionRatio": 0.186,
-      "focusQueries": [
-        "pilao",
-        "pilao plat",
-        "pilao mayotte",
-        "riz pilao",
-        "pilao poulet"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/",
-      "title": "Montluçon sans voiture: bus Maelis et transport à la demande en famille",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-30T14:58:43+01:00",
-      "location": {
-        "city": "Montluçon",
-        "department": "Allier",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 28,
-      "rapidDrop": true,
-      "peakStart": "2026-12-06",
-      "peakEnd": "2026-12-08",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 86,
-      "recentImpressions": 30,
-      "score": 168,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 86 impressions sur trois jours, puis 30 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.371,
-      "focusQueries": [
-        "bus maelis",
-        "maelis bus",
-        "bus",
-        "bus montluçon",
-        "maelis transport à la demande"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison/",
-      "title": "Médiathèques de l'Oise: livres, films et activités numériques à la maison",
-      "category": "vie-pratique",
-      "publishedAt": "2026-12-07T13:02:32+01:00",
-      "location": {
-        "city": "",
-        "department": "Oise",
-        "region": "Hauts-de-France"
-      },
-      "ageDays": 21,
-      "rapidDrop": true,
-      "peakStart": "2026-12-12",
-      "peakEnd": "2026-12-14",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 71,
-      "recentImpressions": 19,
-      "score": 156,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 71 impressions sur trois jours, puis 19 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.289,
-      "focusQueries": [
-        "mdo oise",
-        "mediatheque de l'oise",
-        "mediatheque",
-        "mediatheque oise",
-        "mdo oise.fr"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/",
-      "title": "Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille",
-      "category": "bons-plans",
-      "publishedAt": "2026-11-28T15:00:26+01:00",
-      "location": {
-        "city": "",
-        "department": "Bas-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 30,
-      "rapidDrop": true,
-      "peakStart": "2026-12-01",
-      "peakEnd": "2026-12-03",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 51,
-      "recentImpressions": 14,
-      "score": 111,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 51 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.2,
-      "focusQueries": [
-        "abonnement médiathèque strasbourg",
-        "carte médiathèque strasbourg",
-        "carte passerelle strasbourg",
-        "mediatheque lingolsheim ouverture",
-        "mediatheque strasbourg"
-      ]
-    },
     {
       "url": "/articles/sorties/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/",
       "title": "Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores",
@@ -142,17 +14,17 @@
         "department": "Guyane",
         "region": "Guyane"
       },
-      "ageDays": 12,
+      "ageDays": 13,
       "rapidDrop": true,
       "peakStart": "2026-12-19",
       "peakEnd": "2026-12-21",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
+      "recentStart": "2026-12-25",
+      "recentEnd": "2026-12-27",
       "peakImpressions": 49,
-      "recentImpressions": 17,
-      "score": 96,
+      "recentImpressions": 16,
+      "score": 99,
       "signal": "uncertain",
-      "basis": "Visibilité récente : 49 impressions sur trois jours, puis 17 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "basis": "Visibilité récente : 49 impressions sur trois jours, puis 16 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
       "commonQueries": 0,
       "positionDelta": null,
       "impressionRatio": 0.059,
@@ -165,6 +37,98 @@
       ]
     },
     {
+      "url": "/articles/sorties/le-musee-d-art-et-d-archeologie-d-aurillac-en-famille-parapluies-et-tresors-du-cantal/",
+      "title": "Le musée d’art et d’archéologie d’Aurillac en famille: parapluies et trésors du Cantal",
+      "category": "sorties",
+      "publishedAt": "2026-12-02T14:00:57+01:00",
+      "location": {
+        "city": "Aurillac",
+        "department": "Cantal",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 27,
+      "rapidDrop": true,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-25",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 31,
+      "recentImpressions": 4,
+      "score": 81,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 31 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "musée aurillac",
+        "exposition aurillac",
+        "musée d'art et d'archéologie d'aurillac"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-gard-jouer-rencontrer-d-autres-familles-et-trouver-du-soutien/",
+      "title": "Lieux d'accueil enfants-parents dans le Gard: jouer, rencontrer d'autres familles et trouver du soutien",
+      "category": "parentalite",
+      "publishedAt": "2026-12-06T11:03:32+01:00",
+      "location": {
+        "city": "",
+        "department": "Gard",
+        "region": "Occitanie"
+      },
+      "ageDays": 23,
+      "rapidDrop": true,
+      "peakStart": "2026-12-22",
+      "peakEnd": "2026-12-24",
+      "recentStart": "2026-12-25",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 36,
+      "recentImpressions": 12,
+      "score": 72,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 36 impressions sur trois jours, puis 12 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.25,
+      "focusQueries": [
+        "réunions familiales gard",
+        "laep (lieux d'accueil enfants parents)",
+        "accueil parent enfant",
+        "lieu accueil parent enfant",
+        "lieu d accueil parents enfants"
+      ]
+    },
+    {
+      "url": "/articles/maison/compostage-dans-le-morbihan-composteur-gratuit-aide-ou-collecte-selon-votre-logement/",
+      "title": "Compostage dans le Morbihan: composteur gratuit, aide ou collecte selon votre logement",
+      "category": "maison",
+      "publishedAt": "2026-12-13T19:59:57+01:00",
+      "location": {
+        "city": "",
+        "department": "Morbihan",
+        "region": "Bretagne"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-12-17",
+      "peakEnd": "2026-12-19",
+      "recentStart": "2026-12-25",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 25,
+      "recentImpressions": 4,
+      "score": 63,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 25 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 2,
+      "focusQueries": [
+        "don de compost",
+        "compost gratuit autour de moi",
+        "composteur gratuit mairie"
+      ]
+    },
+    {
       "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
       "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
       "category": "vie-pratique",
@@ -174,178 +138,22 @@
         "department": "Yonne",
         "region": "Bourgogne-Franche-Comté"
       },
-      "ageDays": 14,
+      "ageDays": 15,
       "rapidDrop": true,
       "peakStart": "2026-12-15",
       "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 23,
-      "recentImpressions": 1,
-      "score": 66,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "LAEP Yonne",
-        "lieu accueil enfants parents Yonne",
-        "LAEP Auxerre",
-        "Espaces Parenthèses Yonne Nord"
-      ]
-    },
-    {
-      "url": "/articles/sorties/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/",
-      "title": "Musée de la Marine à Toulon en famille: navires, plongée et jeux",
-      "category": "sorties",
-      "publishedAt": "2026-12-12T20:06:44+01:00",
-      "location": {
-        "city": "Toulon",
-        "department": "Var",
-        "region": "Provence-Alpes-Côte d’Azur"
-      },
-      "ageDays": 16,
-      "rapidDrop": true,
-      "peakStart": "2026-12-16",
-      "peakEnd": "2026-12-18",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 27,
-      "recentImpressions": 6,
-      "score": 63,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 27 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "musée marine Toulon en famille",
-        "musée national de la Marine Toulon enfants",
-        "Plongée(s) dans l'inconnu Toulon",
-        "sortie famille Var"
-      ]
-    },
-    {
-      "url": "/articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/",
-      "title": "Le lagon de Mayotte en famille: choisir sa journée en bateau",
-      "category": "activites",
-      "publishedAt": "2026-12-13T08:11:24+01:00",
-      "location": {
-        "city": "",
-        "department": "",
-        "region": "Mayotte"
-      },
-      "ageDays": 15,
-      "rapidDrop": true,
-      "peakStart": "2026-12-18",
-      "peakEnd": "2026-12-20",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 30,
-      "recentImpressions": 10,
-      "score": 60,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 30 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "lagon de Mayotte en famille",
-        "sortie bateau Mayotte",
-        "excursion avec enfants"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/",
-      "title": "Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ?",
-      "category": "bons-plans",
-      "publishedAt": "2026-12-11T08:04:06+01:00",
-      "location": {
-        "city": "",
-        "department": "Haut-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 17,
-      "rapidDrop": true,
-      "peakStart": "2026-12-13",
-      "peakEnd": "2026-12-15",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 28,
-      "recentImpressions": 9,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 28 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Pass Alsace Hiver",
-        "sorties famille Haut-Rhin",
-        "musées Colmar",
-        "zoo Mulhouse"
-      ]
-    },
-    {
-      "url": "/articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/",
-      "title": "Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-09T15:57:41+01:00",
-      "location": {
-        "city": "",
-        "department": "Landes",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 19,
-      "rapidDrop": true,
-      "peakStart": "2026-12-14",
-      "peakEnd": "2026-12-16",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
+      "recentStart": "2026-12-25",
+      "recentEnd": "2026-12-27",
       "peakImpressions": 23,
       "recentImpressions": 4,
       "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
       "positionDelta": null,
-      "impressionRatio": null,
+      "impressionRatio": 0,
       "focusQueries": [
-        "LAEP Landes",
-        "ludothèque Dax",
-        "activités parents enfants Landes",
-        "petite enfance Mont-de-Marsan"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/ludotheque-ricochet-a-sainte-sigolene-jouer-et-emprunter-en-famille/",
-      "title": "Ludothèque Ricochet à Sainte-Sigolène: jouer et emprunter en famille",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-17T09:03:25+01:00",
-      "location": {
-        "city": "Sainte-Sigolène",
-        "department": "Haute-Loire",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 41,
-      "rapidDrop": true,
-      "peakStart": "2026-12-21",
-      "peakEnd": "2026-12-23",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 21,
-      "recentImpressions": 2,
-      "score": 57,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "ludothèque Ricochet Sainte-Sigolène",
-        "emprunter jeux Haute-Loire",
-        "ludothèque famille"
+        "laep auxerre"
       ]
     },
     {
@@ -358,17 +166,17 @@
         "department": "Somme",
         "region": "Hauts-de-France"
       },
-      "ageDays": 8,
+      "ageDays": 9,
       "rapidDrop": true,
       "peakStart": "2026-12-21",
       "peakEnd": "2026-12-23",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
+      "recentStart": "2026-12-25",
+      "recentEnd": "2026-12-27",
       "peakImpressions": 24,
-      "recentImpressions": 7,
-      "score": 51,
+      "recentImpressions": 8,
+      "score": 48,
       "signal": "needs_query_check",
-      "basis": "Visibilité récente : 24 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie.",
+      "basis": "Visibilité récente : 24 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
       "commonQueries": null,
       "positionDelta": null,
       "impressionRatio": null,
@@ -379,94 +187,276 @@
       ]
     },
     {
-      "url": "/articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/",
-      "title": "Où rencontrer d’autres parents avec un tout-petit à Limoges ?",
-      "category": "parentalite",
-      "publishedAt": "2026-12-13T13:59:54+01:00",
-      "location": {
-        "city": "Limoges",
-        "department": "Haute-Vienne",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 15,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 20,
-      "recentImpressions": 3,
-      "score": 51,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "lieu accueil enfants parents Limoges",
-        "LAEP Limoges",
-        "rencontrer autres parents Limoges",
-        "Espace PMI Limoges"
-      ]
-    },
-    {
-      "url": "/articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/",
-      "title": "Spectacles pour enfants à Nantes: vacances de février et mars 2027",
+      "url": "/articles/evenements/noel-a-chambord-2026-avec-des-enfants-quand-venir-et-que-prevoir/",
+      "title": "Noël à Chambord 2026 avec des enfants: quand venir et que prévoir",
       "category": "evenements",
-      "publishedAt": "2026-11-28T01:57:17+01:00",
+      "publishedAt": "2026-09-07T09:18:54+02:00",
       "location": {
-        "city": "Nantes",
-        "department": "Loire-Atlantique",
-        "region": "Pays de la Loire"
+        "city": "Chambord",
+        "department": "Loir-et-Cher",
+        "region": "Centre-Val de Loire"
       },
-      "ageDays": 30,
+      "ageDays": 113,
       "rapidDrop": true,
-      "peakStart": "2026-11-29",
-      "peakEnd": "2026-12-01",
-      "recentStart": "2026-12-24",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 63,
-      "recentImpressions": 14,
-      "score": 147,
+      "peakStart": "2026-12-18",
+      "peakEnd": "2026-12-20",
+      "recentStart": "2026-12-25",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 40,
+      "recentImpressions": 13,
+      "score": 81,
       "signal": "needs_query_check",
-      "basis": "Visibilité récente : 63 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie.",
+      "basis": "Visibilité récente : 40 impressions sur trois jours, puis 13 sur les trois derniers jours consolidés; cause non établie.",
       "commonQueries": null,
       "positionDelta": null,
       "impressionRatio": null,
       "focusQueries": [
-        "spectacles enfants Nantes février 2027",
-        "vacances hiver Nantes",
-        "théâtre jeune public Nantes"
+        "Noël à Chambord 2026",
+        "Chambord Noël enfants"
       ]
     },
     {
-      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
-      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
-      "category": "cuisine",
-      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
+      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
+      "category": "evenements",
+      "publishedAt": "2026-10-20T22:29:05.320Z",
       "location": {
-        "city": "Sarlat-la-Canéda",
-        "department": "Dordogne",
-        "region": "Nouvelle-Aquitaine"
+        "city": "Maincy",
+        "department": "Seine-et-Marne",
+        "region": "Île-de-France"
       },
-      "ageDays": 49,
+      "ageDays": 70,
       "rapidDrop": false,
-      "peakStart": "2026-12-09",
-      "peakEnd": "2026-12-15",
-      "recentStart": "2026-12-20",
-      "recentEnd": "2026-12-26",
-      "peakImpressions": 335,
-      "recentImpressions": 68,
-      "score": 267,
+      "peakStart": "2026-12-14",
+      "peakEnd": "2026-12-20",
+      "recentStart": "2026-12-21",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 1123,
+      "recentImpressions": 240,
+      "score": 883,
       "signal": "needs_query_check",
       "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
       "commonQueries": null,
       "positionDelta": null,
       "impressionRatio": null,
       "focusQueries": [
-        "Fête de la Truffe Sarlat 2027",
-        "Sarlat en famille janvier",
-        "truffe noire du Périgord"
+        "Grand Noël Vaux-le-Vicomte 2026 famille",
+        "Vaux-le-Vicomte Noël 2026 billet enfant offert",
+        "Grand Noël Maincy patinoire Odyssée Nordique"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-a-villandry-spectacles-et-ateliers-a-choisir-selon-l-age/",
+      "title": "Noël 2026 à Villandry: décors, spectacle d'ombres et ateliers en famille",
+      "category": "evenements",
+      "publishedAt": "2026-10-27T10:35:41.159Z",
+      "location": {
+        "city": "Villandry",
+        "department": "Indre-et-Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 63,
+      "rapidDrop": false,
+      "peakStart": "2026-12-07",
+      "peakEnd": "2026-12-13",
+      "recentStart": "2026-12-21",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 519,
+      "recentImpressions": 237,
+      "score": 282,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël Villandry 2026",
+        "spectacle La Plume bleue Villandry",
+        "Noël au Pays des Châteaux Villandry enfants"
+      ]
+    },
+    {
+      "url": "/articles/maison/decheteries-de-caen-la-mer-qr-code-ou-plaque-obligatoires-depuis-septembre-2026/",
+      "title": "Déchèteries de Caen la mer: QR code ou plaque obligatoires depuis septembre 2026",
+      "category": "maison",
+      "publishedAt": "2026-09-10T02:02:32+02:00",
+      "location": {
+        "city": "Caen",
+        "department": "Calvados",
+        "region": "Normandie"
+      },
+      "ageDays": 110,
+      "rapidDrop": false,
+      "peakStart": "2026-12-13",
+      "peakEnd": "2026-12-19",
+      "recentStart": "2026-12-21",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 325,
+      "recentImpressions": 148,
+      "score": 177,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "déchèterie Caen la mer",
+        "QR code déchèterie Caen"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-brive-2026-en-famille-animations-dates-et-parcours/",
+      "title": "Noël à Brive 2026 en famille: animations, dates et parcours",
+      "category": "evenements",
+      "publishedAt": "2026-11-19T20:05:17+01:00",
+      "location": {
+        "city": "Brive-la-Gaillarde",
+        "department": "Corrèze",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 40,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-21",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 305,
+      "recentImpressions": 148,
+      "score": 157,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël Brive 2026 famille",
+        "animations Noël Brive-la-Gaillarde",
+        "forêt enchantée Brive"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-montpellier-2026-en-famille-dates-fermetures-et-attractions/",
+      "title": "Marché de Noël de Montpellier 2026 en famille: horaires, jours fermés et manèges",
+      "category": "evenements",
+      "publishedAt": "2026-10-29T08:29:37.657Z",
+      "location": {
+        "city": "Montpellier",
+        "department": "Hérault",
+        "region": "Occitanie"
+      },
+      "ageDays": 61,
+      "rapidDrop": false,
+      "peakStart": "2026-11-30",
+      "peakEnd": "2026-12-06",
+      "recentStart": "2026-12-21",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 87,
+      "recentImpressions": 76,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Montpellier 2026",
+        "marché de Noël Peyrou enfants",
+        "horaires marché Noël Montpellier",
+        "marché Noël Montpellier jours fermés"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marche-de-noel-de-saint-etienne-2026-en-famille-dates-horaires-et-acces/",
+      "title": "Marché de Noël de Saint-Étienne 2026 en famille: trois places, horaires et accès",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T18:37:08.909Z",
+      "location": {
+        "city": "Saint-Étienne",
+        "department": "Loire",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 62,
+      "rapidDrop": false,
+      "peakStart": "2026-12-14",
+      "peakEnd": "2026-12-20",
+      "recentStart": "2026-12-21",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 282,
+      "recentImpressions": 341,
+      "score": 150,
+      "signal": "search_potential",
+      "basis": "Page visible avec 341 impressions, 2 clics et une position moyenne de 6.748 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Saint-Étienne 2026",
+        "marché de Noël Saint-Étienne horaires",
+        "Noël à Sainté avec enfants"
+      ]
+    },
+    {
+      "url": "/articles/evenements/marches-de-noel-de-tours-2026-en-famille-chalets-ou-village-gourmand/",
+      "title": "Marchés de Noël de Tours 2026 en famille: horaires, animations et budget",
+      "category": "evenements",
+      "publishedAt": "2026-10-28T21:29:25.946Z",
+      "location": {
+        "city": "Tours",
+        "department": "Indre-et-Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 62,
+      "rapidDrop": false,
+      "peakStart": "2026-12-13",
+      "peakEnd": "2026-12-19",
+      "recentStart": "2026-12-21",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 46,
+      "recentImpressions": 32,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "marché de Noël Tours 2026",
+        "Village Gourmand Tours 2026",
+        "grande roue Tours Noël 2026",
+        "patinoire roller Tours",
+        "Noël Tours en famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-a-chambery-en-famille-marche-village-ou-fabrique-de-noel/",
+      "title": "Noël 2026 à Chambéry en famille: marchés, Père Noël et ateliers",
+      "category": "evenements",
+      "publishedAt": "2026-11-01T09:37:48.682Z",
+      "location": {
+        "city": "Chambéry",
+        "department": "Savoie",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 58,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-21",
+      "recentEnd": "2026-12-27",
+      "peakImpressions": 166,
+      "recentImpressions": 102,
+      "score": 150,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël Chambéry 2026 famille",
+        "marché de Noël Chambéry 2026 horaires",
+        "parade Père Noël Chambéry 27 novembre 2026",
+        "village de Noël Palais de Justice Chambéry",
+        "Fabrique de Noël Rubanox 12 décembre 2026"
       ]
     }
   ],
@@ -475,96 +465,96 @@
       "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
       "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
       "category": "evenements",
-      "recentImpressions": 358,
+      "recentImpressions": 429,
       "recentClicks": 24,
-      "recentPosition": 2.637,
-      "retention": 0.962
-    },
-    {
-      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
-      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
-      "category": "evenements",
-      "recentImpressions": 151,
-      "recentClicks": 12,
-      "recentPosition": 5.927,
-      "retention": 1.086
+      "recentPosition": 2.639,
+      "retention": 1.153
     },
     {
       "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
       "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
       "category": "cuisine",
-      "recentImpressions": 874,
-      "recentClicks": 11,
-      "recentPosition": 8.466,
-      "retention": 0.92
+      "recentImpressions": 987,
+      "recentClicks": 17,
+      "recentPosition": 8.519,
+      "retention": 1.039
     },
     {
       "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
       "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
       "category": "vie-pratique",
-      "recentImpressions": 436,
-      "recentClicks": 8,
-      "recentPosition": 5.782,
-      "retention": 11.179
+      "recentImpressions": 474,
+      "recentClicks": 10,
+      "recentPosition": 5.882,
+      "retention": 9.875
     },
     {
-      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
-      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
       "category": "evenements",
-      "recentImpressions": 1129,
-      "recentClicks": 7,
-      "recentPosition": 7.198,
-      "retention": 4.462
+      "recentImpressions": 161,
+      "recentClicks": 9,
+      "recentPosition": 5.969,
+      "retention": 1.158
     },
     {
-      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
-      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
-      "category": "evenements",
-      "recentImpressions": 580,
+      "url": "/articles/vie-pratique/aller-a-la-neige-sans-voiture-depuis-nice-en-famille-les-bus-de-l-hiver-2026-2027/",
+      "title": "Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027",
+      "category": "vie-pratique",
+      "recentImpressions": 396,
       "recentClicks": 6,
-      "recentPosition": 7.653,
-      "retention": 1.176
-    },
-    {
-      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
-      "title": "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier",
-      "category": "evenements",
-      "recentImpressions": 354,
-      "recentClicks": 6,
-      "recentPosition": 6.811,
-      "retention": 1.978
+      "recentPosition": 8.399,
+      "retention": 0.959
     },
     {
       "url": "/articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/",
       "title": "Luminéales du Thabor 2026 à Rennes: tarifs, horaires et visite en famille",
       "category": "evenements",
-      "recentImpressions": 257,
+      "recentImpressions": 246,
       "recentClicks": 6,
-      "recentPosition": 7.21,
-      "retention": 1.195
+      "recentPosition": 7.134,
+      "retention": 1.108
     },
     {
       "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
       "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
       "category": "voyages",
-      "recentImpressions": 4364,
+      "recentImpressions": 4707,
       "recentClicks": 5,
-      "recentPosition": 8.096,
-      "retention": 1.693
+      "recentPosition": 8.046,
+      "retention": 1.827
     },
     {
-      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
-      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
+      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
+      "title": "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier",
       "category": "evenements",
-      "recentImpressions": 747,
+      "recentImpressions": 348,
       "recentClicks": 5,
-      "recentPosition": 8.905,
-      "retention": 1.361
+      "recentPosition": 6.945,
+      "retention": 1.513
+    },
+    {
+      "url": "/articles/evenements/noel-2026-au-chateau-de-chantilly-spectacle-equestre-seul-ou-visite-du-domaine/",
+      "title": "Noël 2026 à Chantilly: Le Noël oublié, billets et séances en famille",
+      "category": "evenements",
+      "recentImpressions": 166,
+      "recentClicks": 5,
+      "recentPosition": 9.169,
+      "retention": 0.865
+    },
+    {
+      "url": "/articles/cuisine/ratte-du-touquet-eau-vapeur-ou-four-quelle-cuisson-choisir/",
+      "title": "Ratte du Touquet: eau, vapeur ou four, quelle cuisson choisir?",
+      "category": "cuisine",
+      "recentImpressions": 1036,
+      "recentClicks": 4,
+      "recentPosition": 7.862,
+      "retention": 3.299
     }
   ],
   "excluded": {
-    "expired": 257,
-    "cooling": 82
+    "expired": 256,
+    "cooling": 88
   },
   "warnings": [
     "Diagnostics par requêtes : 5/5.",
