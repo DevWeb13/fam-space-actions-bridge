@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261229-0254-hospices-de-beaune-en-famille-a-beaune-cote-d-or-bourgogne-franche-com",
+  "lastProcessedCommit": "296f8443ea18af87ba1149bfb80c9376fe5b4538"
 }
