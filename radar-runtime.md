@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores"
-subtitle: À Macouria, une promenade pour découvrir les plantes autrement, à son rythme ou avec un guide.
-summary: "À Macouria, découvrez le Jardin botanique de Guyane en famille: plantes étonnantes, choix de visite, horaires et budget pour préparer la sortie."
+subtitle: À Macouria, dinosaures du Crétacé, animaux en liberté et plantes étonnantes, à son rythme ou avec un guide.
+summary: "À Macouria, découvrez le Jardin botanique de Guyane en famille: dinosaures à taille réelle, animaux en liberté, vanille et orchidées, horaires et budget pour préparer la sortie."
 slug: jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores
 status: published
 publishedAt: 2026-12-16T23:55:01+01:00
 updatedAt: 2026-12-27T12:05:00+01:00
 category: sorties
-readingTime: 4
+readingTime: 5
 publicationOrigin: region
 location:
   city: Macouria
@@ -111,13 +114,19 @@ sources:
     url: https://jardinbotaniquedeguyane.com/contact/
   - title: Actualités et fermetures exceptionnelles
     url: https://jardinbotaniquedeguyane.com/actualites/
+  - title: Le jardin du Crétacé
+    url: https://jardinbotaniquedeguyane.com/explorations-botaniques/le-jardin-du-cretace/
+  - title: Explorations faunistiques
+    url: https://jardinbotaniquedeguyane.com/explorations-faunistiques/
+  - title: Arboretum et Palmetum
+    url: https://jardinbotaniquedeguyane.com/explorations-botaniques/arboretum-et-palmetum/
 affiliate:
   enabled: true
   type: travel
   destination: Macouria
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/sorties/(2026)/(12)/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/index.md
   targetSha: 14e904d2b528f0dd91759ba8a2ec10958194bf62
@@ -146,34 +155,100 @@ radar:
       - orquidee
 ---
 
-## Mission retenue
-Refresh de l'article sur le Jardin botanique de Guyane à Macouria (sorties, publié le 16 décembre 2026).
+<!-- article-image-credit -->
+*Photo: [JBdeGuyane](https://commons.wikimedia.org/wiki/File:A_la_d%C3%A9couverte_des_orchid%C3%A9es.JPG) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Premier candidat en chute rapide du snapshot du jour: 49 impressions sur le pic des 19 au 21 décembre, puis 16 sur les 25 au 27 décembre, signal uncertain sans cause établie. La chute seule ne justifie rien, mais la relecture face au site officiel du jardin montre une lacune indépendante et vérifiée: l'article ne présente que la vanille, les orchidées et les plantes carnivores, alors que le jardin met en avant deux atouts majeurs pour des enfants, absents du texte. Les autres candidats en chute rapide (LAEP du Gard, LAEP de l'Yonne, Maison des premiers liens à Amiens) sont complets sur leur décision; les gros volumes de Noël (Vaux-le-Vicomte, Villandry) relèvent d'une fin de saison, le Grand Noël de Vaux se terminant le 3 janvier 2027.
+À Macouria, entre Cayenne et Kourou, le [Jardin botanique de Guyane](https://jardinbotaniquedeguyane.com/) rassemble sur trois hectares des orchidées, des vanilles, des palmiers, des arbres fruitiers et des plantes carnivores. Une sortie pour découvrir comment pousse un parfum familier, comparer d’étonnants pièges à insectes et observer les fleurs au fil de la promenade.
 
-## Décision du lecteur
-Comprendre tout ce que la visite offre à une famille, y compris pour un enfant peu sensible aux plantes, afin de choisir la visite libre ou guidée et le temps à y consacrer.
+La visite réserve aussi deux surprises aux enfants moins sensibles aux plantes: un espace consacré aux dinosaures et des animaux qui vivent librement dans le jardin.
 
-## Faits à traiter
-- Ajouter le Jardin du Crétacé, vérifié sur la page officielle dédiée: espace de 2 000 m² présenté comme unique en France, reconstitution de paysages du Mésozoïque, fougères arborescentes, cycas, palmiers rares, forêt de broméliacées géantes, panneaux pédagogiques et répliques de dinosaures à taille réelle intégrées au parcours (gueule de T. rex aux dents de plus de 20 cm, Pachycephalosaurus), exposition permanente appelée à s'étendre.
-- Ajouter la faune libre du jardin, vérifiée sur la page officielle Explorations Faunistiques: présence quasi permanente de paresseux, d'écureuils et de singes (hurleurs et saïmiris), nombreux oiseaux résidents ou de passage, et caïmans parfois présents dans les criques en saison des pluies. Observation jamais garantie: le formuler comme une possibilité, pas une promesse.
-- Mentionner brièvement l'Arboretum et le Palmetum, vérifiés sur la page officielle: plus de 400 espèces d'arbres et d'arbustes et 276 palmiers le long du parcours.
-- Préserver tout ce qui fonctionne déjà: tarifs visite libre et guidée (12,50 € adulte, 6 € enfant de 4 à 12 ans, guidée 16,50 € et 9 €, groupe de huit adultes minimum), horaires mercredi au samedi 9 h à 12 h et 14 h à 17 h avec dernières admissions à 11 h et 16 h, Maison de la vanille gratuite à l'entrée, adresse PK32 RN1 à Macouria et téléphone, calcul du budget famille à 37 € et abonnement enfant à 17 €. Revérifier ces faits sur les pages officielles du jardin avant de les reprendre.
-- Ne pas affirmer d'accessibilité poussette ou fauteuil: l'article actuel signale déjà qu'elle n'est pas précisée et renvoie au téléphone du jardin.
+La visite peut se faire librement, avec des arrêts au gré de la curiosité des enfants, ou avec un guide, sur réservation et sous condition de groupe.
 
-## Sources de départ
-- Site officiel du Jardin botanique de Guyane, page Le jardin du Crétacé: https://jardinbotaniquedeguyane.com/explorations-botaniques/le-jardin-du-cretace/
-- Site officiel, page Explorations Faunistiques: https://jardinbotaniquedeguyane.com/explorations-faunistiques/
-- Site officiel, page Arboretum et Palmetum: https://jardinbotaniquedeguyane.com/explorations-botaniques/arboretum-et-palmetum/
-- Site officiel, pages tarifs, horaires et actualités déjà citées dans l'article, pour la revérification des faits préservés.
+## La vanille, avant la gousse
 
-## Affiliation
-Offre existante à conserver: la maison Homerez à Macouria pour quatre personnes (deux chambres, cuisine, parking, lit bébé sur demande à confirmer), présentée via Stay22/Abritel dans la section Prolonger la sortie. Aucune nouvelle offre naturelle à ajouter pour ce refresh; revérifier l'identité de l'annonce si le lien est repris.
+<!-- article-image-body:01 -->
 
-## Continuations internes
-- Garder le lien existant vers le zoo-refuge de Guyane à Macouria pour l'autre journée de découverte dans la commune, sans redévelopper le zoo ici.
-- La page destination Macouria peut reprendre en une phrase l'argument dinosaures et faune libre si elle ne le fait pas déjà, sans dupliquer le détail de l'article.
+![Gousses vertes de vanille Vanilla planifolia sur leur liane, photographie botanique prise à La Réunion](/images/articles/2026/12/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores-body-01.webp)
+
+*Photo: [B.navez](https://commons.wikimedia.org/wiki/File:Vanilla_planifolia_cluster_of_green_pods.JPG) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+La vanille est une orchidée. Ce lien entre une fleur et un ingrédient de cuisine offre une bonne entrée dans la découverte du jardin.
+
+L’espace consacré aux [vanilles de Guyane](https://jardinbotaniquedeguyane.com/explorations-botaniques/les-vanilles/) comprend une collection et une parcelle de démonstration. On y découvre leur culture, notamment la pollinisation, nécessaire à la formation du fruit. Le jardin cultive quatre espèces et prépare ses gousses par fermentation, séchage et affinage.
+
+Avec les enfants, observez d’abord la plante entière: suivez une tige du regard, comparez les feuilles et cherchez une fleur ou un fruit s’il y en a. De quoi donner un visage à la vanille utilisée à la maison.
+
+## Des plantes qui piègent des insectes
+
+<!-- article-image-body:02 -->
+
+![Dionée attrape-mouches avec ses pièges en forme de mâchoires, photographie botanique illustrative](/images/articles/2026/12/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores-body-02.webp)
+
+<!-- /article-image-body:02 -->
+
+Les [plantes carnivores](https://jardinbotaniquedeguyane.com/explorations-botaniques/les-plantes-carnivores/) sont présentées dans des jardinières hors sol. Le jardin réunit notamment des Nepenthes, des Drosera et des dionées, les plantes attrape-mouches aux feuilles bordées de dents.
+
+Capturer de petits animaux leur permet d’obtenir des nutriments dans des milieux qui en sont souvent pauvres. Pour les enfants, les formes des pièges constituent déjà une découverte: certains évoquent un récipient, d’autres une mâchoire. Observez-les sans toucher les feuilles ni provoquer leur fermeture. Voir une capture reste une question de hasard.
+
+## Des orchidées dans les serres et le long du parcours
+
+La [collection d’orchidées](https://jardinbotaniquedeguyane.com/explorations-botaniques/la-decouverte-des-orchidees/) compte 750 espèces selon le jardin. Une partie est exposée dans les serres, notamment des espèces originaires de Guyane. D’autres se découvrent le long du parcours, selon les saisons.
+
+Toutes ne sont donc pas en fleurs au même moment. Lorsqu’une fleur est présente, prenez le temps d’en regarder la forme et les détails. Avec les plus jeunes, chacun peut choisir une plante à dessiner au retour.
+
+Le long du parcours, l’[Arboretum et le Palmetum](https://jardinbotaniquedeguyane.com/explorations-botaniques/arboretum-et-palmetum/) réunissent plus de 400 espèces d’arbres et d’arbustes et une collection de 276 palmiers, dont certains rares et à croissance lente.
+
+## Des dinosaures au milieu des plantes anciennes
+
+Le [Jardin du Crétacé](https://jardinbotaniquedeguyane.com/explorations-botaniques/le-jardin-du-cretace/) occupe 2 000 m², un espace présenté par le jardin comme unique en France. Il reconstitue des paysages végétaux du Mésozoïque, entre fougères arborescentes, cycas, palmiers rares et une forêt de broméliacées géantes. Des panneaux pédagogiques expliquent l’évolution des espèces et cette période où les plantes à fleurs ont commencé à dominer les paysages.
+
+Au milieu de ces plantes, le jardin a intégré des répliques de dinosaures à taille réelle. On y croise notamment la gueule d’un T. rex, aux dents de plus de 20 cm, et un Pachycephalosaurus vers la fin du parcours. Cette exposition permanente est appelée à s’étendre au fil des années. Pour un enfant peu attiré par les fleurs, c’est souvent ce détour qui donne envie de rester plus longtemps.
+
+## Des animaux en liberté, sans promesse
+
+Le jardin est aussi un refuge pour la faune, comme le raconte sa page [Explorations faunistiques](https://jardinbotaniquedeguyane.com/explorations-faunistiques/). La présence d’écureuils, de paresseux et de singes, notamment des hurleurs et des saïmiris, y est décrite comme quasi permanente. De nombreux oiseaux, résidents ou de passage, fréquentent également les arbres et les criques.
+
+En saison des pluies, des caïmans remontent parfois les cours d’eau du jardin. Ces rencontres restent celles d’animaux libres: elles sont possibles, jamais garanties. Levez la tête et écoutez, sans chercher à approcher les animaux.
+
+## Une halte à la Maison de la vanille
+
+Située à l’entrée, la [Maison de la vanille](https://jardinbotaniquedeguyane.com/la-maison-de-la-vanille/) permet de sentir les gousses et de découvrir les produits élaborés sur place, proposés à la vente. **Son accès est gratuit**, aux mêmes horaires que le jardin.
+
+La découverte des plants de vanille et la promenade parmi les collections font, elles, partie de la visite payante du jardin.
+
+## Visite libre ou guidée: quel budget prévoir?
+
+Pour deux adultes et deux enfants de 4 à 12 ans, une visite libre revient à **37 €**, soit 111 € pour trois visites. L'[abonnement enfant](https://jardinbotaniquedeguyane.com/horaires-tarifs/) est affiché à 17 €, en entrées illimitées. Vérifiez le tarif de l'abonnement adulte sur place avant de comparer.
+
+Les [tarifs officiels](https://jardinbotaniquedeguyane.com/horaires-tarifs/) distinguent deux formules:
+
+- **Visite libre:** 12,50 € par adulte et 6 € par enfant de 4 à 12 ans.
+- **Visite guidée:** 16,50 € par adulte et 9 € par enfant de 4 à 12 ans, sur réservation, pour un groupe de huit adultes minimum.
+
+Pour deux adultes et deux enfants de 4 à 12 ans, comptez **37 € en visite libre**. La gratuité est indiquée pour les enfants de 3 ans. Pour les moins de 3 ans, le tarif n’est pas précisé: confirmez-le auprès du jardin.
+
+La visite guidée dure environ deux heures, avec des départs annoncés à 9 h 30 et à 15 h. Si vous venez en petit comité, contactez le jardin pour connaître les possibilités de rejoindre un groupe.
+
+## Horaires et accès à Macouria
+
+Le jardin ouvre **du mercredi au samedi, de 9 h à 12 h et de 14 h à 17 h**. Les dernières admissions ont lieu à **11 h et à 16 h**. Privilégiez le début de l’un de ces créneaux pour profiter de la promenade avant la fermeture.
+
+L’[adresse officielle](https://jardinbotaniquedeguyane.com/contact/) est **PK32 RN1, 2805 Savane Césarée, 97355 Macouria**, sur l’axe Cayenne-Kourou. Prévoyez de l’eau, des chaussures de marche et une protection contre la pluie.
+
+L’accessibilité des allées n’est pas précisée sur les pages pratiques consultées. Pour une poussette ou un fauteuil roulant, faites confirmer les conditions de circulation au **05 94 28 17 56**.
+
+Avant de partir, consultez les [actualités du jardin](https://jardinbotaniquedeguyane.com/actualites/), où sont annoncées les fermetures exceptionnelles.
+
+## Prolonger la sortie à Macouria
+
+Pour intégrer le jardin à un séjour, la [maison Homerez à Macouria pour quatre personnes](https://www.abritel.fr/location-vacances/p2417143) dispose de deux chambres, avec un lit double et deux lits simples, d’une cuisine et d’un parking sur place. L’annonce accepte les enfants et mentionne un lit bébé sur demande, à faire confirmer avant la réservation.
+
+Le ménage de fin de séjour est à effectuer vous-même. Vérifiez le prix total pour vos dates, les disponibilités, l’éventuel dépôt de garantie et les conditions d’annulation.
+
+Pour une autre journée de découverte dans la commune, retrouvez nos conseils pour [visiter le zoo-refuge de Guyane en famille](/articles/parentalite/zoo-refuge-de-guyane-a-macouria-preparer-une-visite-en-famille/).
 
 ## Article source exact à préserver et améliorer
 
