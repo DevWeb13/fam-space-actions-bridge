@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,25 +71,18 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Compostage dans le Morbihan: composteur gratuit, aide ou collecte selon votre logement"
-subtitle: Les solutions proposées autour de Vannes, Locminé et Lorient, avec ou sans jardin
-summary: "Composteur gratuit, aide de 20 €, compostage partagé ou collecte des déchets alimentaires: découvrez les dispositifs de trois collectivités du Morbihan."
+subtitle: Les solutions proposées autour de Vannes, Locminé, Lorient, Auray, Pontivy et Ploërmel, avec ou sans jardin
+summary: Composteur gratuit, aide de 20 €, compostage partagé ou collecte des déchets alimentaires, découvrez les dispositifs de six collectivités du Morbihan.
 slug: compostage-dans-le-morbihan-composteur-gratuit-aide-ou-collecte-selon-votre-logement
 status: published
 publishedAt: 2026-12-13T19:59:57+01:00
 updatedAt: null
 category: maison
-readingTime: 4
+readingTime: 5
 location:
   city: ""
   department: Morbihan
@@ -103,13 +106,21 @@ sources:
     url: https://www.lorient-agglo.bzh/index.php?L=2&id=923
   - title: "Lorient Agglomération: FAQ déchets"
     url: https://www.lorient-agglo.bzh/index.php?L=2&id=622
+  - title: "Auray Quiberon Terre Atlantique: formation compostage et distribution de composteur"
+    url: https://www.je-vis-ici.fr/agenda/formation-compostage-et-distribution-composteur-11/
+  - title: "Pontivy Communauté: règlement de collecte des déchets ménagers et assimilés"
+    url: https://www.pontivy-communaute.bzh/medias/2024/01/Reglement-de-collecte.pdf
+  - title: "Ploërmel Communauté: guide de la redevance déchets pour les particuliers"
+    url: https://www.ploermelcommunaute.bzh/wp-content/uploads/2025/03/Guide-Redevance-Dechets-V2-Mars-2025-1.pdf
+  - title: "Ploërmel Communauté: règlement de collecte des déchets ménagers et assimilés"
+    url: https://www.ploermelcommunaute.bzh/wp-content/uploads/2024/07/ENVT_REGLEMENT-DE-COLLECTE-DES-DECHETS-MENAGERS-ET-ASSIMILES_2024_SEUILS-ET-BIODECHETS-VF_signed.pdf
   - title: "Service Public: ordures ménagères"
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F16217
   - title: "ADEME: cinq règles pour réussir son compost"
     url: https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/regles-pour-reussir-compost
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/maison/(2026)/(12)/compostage-dans-le-morbihan-composteur-gratuit-aide-ou-collecte-selon-votre-logement/index.md
   targetSha: 4c913f46cfbd2f8ce132cccf579ca472fb8bb17b
@@ -136,34 +147,95 @@ radar:
       - composteur gratuit mairie
 ---
 
-## Mission retenue
-Refresh de l'article compostage dans le Morbihan: l'étendre aux territoires qu'il cite en conclusion sans leur donner de réponse, Auray Quiberon Terre Atlantique, Pontivy Communauté et, si le dispositif particuliers actuel est confirmé, Ploërmel Communauté.
+Avant d'acheter un composteur dans le Morbihan, renseignez-vous auprès de votre intercommunalité. Certaines en fournissent gratuitement, d'autres participent au prix d'achat. Et si vous vivez en appartement, il existe des solutions qui ne nécessitent ni jardin ni balcon.
 
-## Pourquoi cette mission
-Chute rapide d'impressions (25 puis 4) au signal incertain: la cause n'est pas établie, mais la lacune est indépendante et vérifiée. L'article départemental ne couvre que Vannes, Locminé et Lorient, puis renvoie les lecteurs de Pontivy, Auray et Ploërmel vers leur mairie alors que ces collectivités proposent déjà un composteur gratuit. Les requêtes vues cherchent justement un composteur gratuit près de chez soi. Le Jardin botanique de Guyane, premier en chute rapide, a été écarté: article mis à jour le 27 décembre, horaires et tarifs inchangés sur le site officiel, aucune amélioration réelle à apporter.
+Depuis le 1er janvier 2024, les ménages doivent séparer leurs biodéchets des ordures résiduelles. Comme le précise [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F16217), les collectivités organisent les dispositifs permettant ce tri. Il ne s'agit donc pas d'une obligation générale d'installer un composteur chez soi.
 
-## Décision du lecteur
-Selon sa commune et son logement, savoir où obtenir un composteur gratuit ou aidé dans le Morbihan, et quelle solution utiliser sans jardin, sans être renvoyé vers sa mairie pour les territoires déjà couverts par un dispositif public.
+## Autour de Vannes: un composteur gratuit sans rendez-vous
 
-## Faits à traiter
-- Ajouter Auray Quiberon Terre Atlantique: composteur individuel gratuit avec bioseau et aérateur, formation de 45 minutes obligatoire avant remise, justificatif de domicile ou pass déchèterie, inscriptions ouvertes 3 mois avant chaque distribution, dates mensuelles en 2027 à partir du 20 janvier selon la page officielle Je vis ici. Préciser le lieu de chaque session seulement s'il est confirmé pour la date citée, sinon renvoyer à la page d'inscription.
-- Ajouter Pontivy Communauté: un composteur gratuit par foyer, distribution collective mensuelle au Centre Technique Intercommunal avec sensibilisation, inscription préalable; vérifier le canal d'inscription actuel et le contact avant de les écrire, le règlement de collecte mentionne une inscription par téléphone sans numéro dans l'extrait consulté.
-- Ploërmel Communauté: ne l'ajouter que si la page particuliers actuelle confirme la mise à disposition gratuite du kit et son périmètre exact (les communes du nord relèvent d'une autre collectivité, le SMICTOM Centre-Ouest 35, selon le guide redevance); sinon garder un renvoi ciblé avec le contact déchets 02 97 73 20 96. Ne pas confondre avec la vente de composteurs aux professionnels.
-- Préserver intégralement les trois dispositifs existants vérifiés: permanence du jeudi à Theix-Noyalo et compostage partagé autour de Vannes, formation et bioseau à Centre Morbihan Communauté, aide de 20 € et bac vert à Lorient, ainsi que les conseils de démarrage.
-- Retirer la mention du 24 décembre 2026, déjà passée; conserver l'horaire réduit du jeudi 31 décembre 2026 tant qu'il n'est pas passé au moment de la rédaction, puis le retirer s'il est échu.
-- Mettre à jour le sous-titre et le résumé s'ils ne mentionnent que trois collectivités, sans promettre une couverture exhaustive du département: les autres intercommunalités restent à vérifier auprès du service déchets local.
+<!-- article-image-body:01 -->
 
-## Sources de départ
-- Auray Quiberon Terre Atlantique, page Je vis ici: https://www.je-vis-ici.fr/agenda/formation-compostage-et-distribution-composteur-11/
-- Pontivy Communauté, règlement de collecte: https://www.pontivy-communaute.bzh/medias/2024/01/Reglement-de-collecte.pdf
-- Ploërmel Communauté, guide redevance déchets particuliers: https://www.ploermelcommunaute.bzh/wp-content/uploads/2025/03/Guide-Redevance-Dechets-V2-Mars-2025-1.pdf
-- Sources déjà dans l'article pour Vannes, Centre Morbihan Communauté, Lorient, Service Public et ADEME: les revérifier avant de les conserver.
+![Exemple de site de compostage partagé de la résidence Symphonie du Sicoval, hors Morbihan](/images/articles/2026/12/compostage-dans-le-morbihan-composteur-gratuit-aide-ou-collecte-selon-votre-logement-body-01.webp)
 
-## Affiliation
-Absence d'affiliation naturelle: service public local, aucun hébergement ni billet à réserver. Ne pas ajouter de lien partenaire.
+*Photo: [Jérémy Gourdin](https://commons.wikimedia.org/wiki/File:Site_de_compostage_partag%C3%A9.jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image redimensionnée).*
 
-## Continuations internes
-Aucune piste interne utile repérée dans le catalogue fourni; ne pas forcer de maillage.
+<!-- /article-image-body:01 -->
+
+Les habitants de Golfe du Morbihan Vannes Agglomération qui disposent d'un jardin peuvent obtenir gratuitement un composteur individuel.
+
+La [page compostage de l'agglomération](https://www.golfedumorbihan-vannesagglomeration.bzh/mon-quotidien/dechets/compostage/) propose deux modalités de retrait: une permanence sans inscription ou une distribution organisée sur réservation, notamment à l'occasion d'ateliers de jardinage.
+
+La permanence se tient le jeudi de **15 h 30 à 18 h 30**, au centre d'exploitation des déchets, rue Jean Guyomarc'h, zone d'activités Saint-Léonard à Theix-Noyalo. Le jeudi 31 décembre 2026, la permanence se termine exceptionnellement à 16 h 30. Consultez la page avant de partir.
+
+Si vous habitez en immeuble, l'agglomération peut accompagner l'installation d'un composteur partagé lorsque les espaces verts et l'organisation de la résidence le permettent. Le projet nécessite notamment l'accord des responsables de l'immeuble et la participation de résidents volontaires.
+
+Pour les logements sans jardin, plus de 150 points de dépôt des déchets alimentaires sont annoncés dans plusieurs communes, dont Vannes, Saint-Avé, Séné et Sarzeau. Une carte sur la page de l'agglomération permet de repérer les équipements. Pour un projet de compostage partagé, contactez le **02 97 68 33 81**.
+
+## Autour de Locminé: un composteur et un bioseau après une formation
+
+<!-- article-image-body:02 -->
+
+![Pichet réutilisé pour transporter les déchets alimentaires vers un composteur, exemple de récipient domestique](/images/articles/2026/12/compostage-dans-le-morbihan-composteur-gratuit-aide-ou-collecte-selon-votre-logement-body-02.webp)
+
+*Photo: [cogdogblog](https://commons.wikimedia.org/wiki/File:Compost_Transport_Receptacle_(4556918630).jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+[Centre Morbihan Communauté](https://www.centremorbihancommunaute.bzh/vivre/dechets/trier-mes-dechets-alimentaires/) propose aux habitants de maisons avec jardin un composteur et un bioseau gratuits. Le bioseau est le petit récipient qui permet de transporter les déchets de la cuisine jusqu'au composteur.
+
+Pour bénéficier du dispositif:
+
+- Inscrivez-vous depuis la page de la collectivité.
+- Munissez-vous d'un justificatif de domicile.
+- Participez à une initiation d'environ 30 minutes avant de récupérer le matériel.
+
+Un seul composteur est attribué par foyer. Si vous compostez déjà, vous pouvez demander uniquement un bioseau.
+
+Sans jardin, la collectivité propose des sites de compostage partagé ou des conteneurs dédiés aux déchets alimentaires dans certaines zones d'habitat dense. La collectivité fournit également un bioseau aux habitants qui utilisent ces conteneurs. Les cartes et les consignes sont accessibles sur son site. Le service prévention des déchets peut vous orienter au **02 97 60 43 42** ou à **rienajeter@cmc.bzh**.
+
+## Autour de Lorient: une aide de 20 € si vous achetez un composteur
+
+Lorient Agglomération fonctionne différemment. Son [formulaire d'aide à l'achat](https://www.lorient-agglo.bzh/index.php?L=2&id=923) prévoit une participation de **20 €**, dans la limite de 80 % de financement public.
+
+Vous choisissez le volume et le matériau du composteur. Les accessoires, le montage et la livraison restent à votre charge. L'aide est limitée à un versement par foyer, avec un délai de dix ans avant une nouvelle demande. Consultez les conditions du formulaire avant l'achat.
+
+Vous pouvez également utiliser le bac à couvercle vert pour les déchets alimentaires. Il reste utile même si vous compostez chez vous, notamment pour certains restes difficiles à traiter dans un composteur domestique, comme les os ou les coquillages.
+
+Attention: les tontes et autres déchets du jardin ne doivent pas être déposés dans ce bac. La [FAQ déchets de Lorient Agglomération](https://www.lorient-agglo.bzh/index.php?L=2&id=622) détaille les consignes de tri et les démarches relatives aux équipements de collecte.
+
+## Autour d'Auray et de Quiberon: un composteur gratuit après une formation de 45 minutes
+
+[Auray Quiberon Terre Atlantique](https://www.je-vis-ici.fr/agenda/formation-compostage-et-distribution-composteur-11/) offre gratuitement un composteur individuel, accompagné d'un bioseau et d'un aérateur.
+
+La formation de 45 minutes est obligatoire avant la remise du matériel. Prévoyez environ une heure avec le temps de distribution, et pensez à apporter un justificatif de domicile ou votre pass déchèterie.
+
+Les sessions ont lieu chaque mois sur inscription, avec des dates prévues en 2027 à partir du 20 janvier. Les inscriptions ouvrent trois mois avant chaque distribution et le lieu change selon la session. Consultez donc la page d'inscription pour connaître le lieu exact de la date que vous visez.
+
+## Autour de Pontivy: un composteur gratuit par foyer, sur inscription
+
+Selon son [règlement de collecte](https://www.pontivy-communaute.bzh/medias/2024/01/Reglement-de-collecte.pdf), Pontivy Communauté accorde gratuitement un composteur individuel par foyer.
+
+La distribution est collective, une fois par mois, au Centre Technique Intercommunal, avec une formation aux techniques de compostage pendant la séance. L'inscription se fait au préalable par téléphone, au **02 97 25 01 70**.
+
+Pour les habitats collectifs, des composteurs collectifs peuvent aussi être installés. Le service déchets estime d'abord la quantité de déchets à traiter pour dimensionner correctement l'aire de compostage.
+
+## Autour de Ploërmel: un kit de compostage gratuit, avec une limite au nord du territoire
+
+Ploërmel Communauté propose, dans son [guide pour les particuliers](https://www.ploermelcommunaute.bzh/wp-content/uploads/2025/03/Guide-Redevance-Dechets-V2-Mars-2025-1.pdf), de demander gratuitement un kit de compostage et de suivre l'initiation aux bons gestes. Son règlement de collecte précise qu'il s'agit d'une mise à disposition gratuite de composteurs individuels, avec aussi une aide à l'achat pour les lombricomposteurs.
+
+Sans jardin, vous pouvez déposer vos déchets alimentaires dans une borne dédiée à Ploërmel ou à Josselin, et un compostage en pied d'immeuble est possible dans certains collectifs.
+
+Attention au périmètre: le guide pour les particuliers concerne les 17 communes du sud du territoire. Les communes du nord relèvent d'une autre collectivité, le SMICTOM Centre-Ouest 35, avec ses propres règles. Pour toute question, contactez le service déchets au **02 97 73 20 96**.
+
+## Bien démarrer sans odeurs ni matériel superflu
+
+Si vous avez choisi le compostage domestique, gardez une réserve de feuilles mortes ou de petites branches broyées près du composteur. Ces matières sèches complètent les déchets humides de cuisine et favorisent la circulation de l'air.
+
+L'[ADEME recommande](https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/composter-pailler/regles-pour-reussir-compost) de mélanger les apports, de brasser régulièrement et de surveiller l'humidité. Si le compost est détrempé, ajoutez des matières sèches; s'il est trop sec, humidifiez-le légèrement.
+
+Les enfants peuvent participer en déposant les épluchures avec un adulte ou en ajoutant des feuilles sèches. Pour un composteur collectif ou un bac de collecte, suivez plutôt les consignes affichées sur place: tous les dispositifs n'acceptent pas les mêmes déchets.
+
+Vous habitez ailleurs dans le Morbihan? Les dispositifs présentés ici ne couvrent pas toutes les intercommunalités du département. Vérifiez auprès du service déchets de la vôtre les équipements disponibles à votre adresse avant d'engager une dépense.
 
 ## Article source exact à préserver et améliorer
 
