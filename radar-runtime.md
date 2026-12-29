@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,378 +8,1139 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-## Candidat validé de la phase précédente
-
----
-title: "Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles?"
-subtitle: Des accueils gratuits aux ludothèques, les bonnes adresses selon vos besoins
-summary: Découvrez les lieux d'accueil enfants-parents et les ludothèques des Landes, de Dax et Saint-Paul-lès-Dax à Mont-de-Marsan, leurs conditions d'accès et les rendez-vous adaptés aux tout-petits.
-slug: parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles
-status: published
-publishedAt: 2026-12-09T15:57:41+01:00
-updatedAt: null
-category: parentalite
-readingTime: 4
-location:
-  city: ""
-  department: Landes
-  region: Nouvelle-Aquitaine
-topic:
-  key: parentalite|landes|parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles|2026
-  keywords:
-    - LAEP Landes
-    - ludothèque Dax
-    - activités parents enfants Landes
-    - petite enfance Mont-de-Marsan
-image:
-  src: /images/articles/2026/12/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles.webp
-  alt: Plage des Chênes-Lièges sur le lac d'Hossegor, dans les Landes
-sources:
-  - title: "Caf des Landes : les LAEP"
-    url: https://www.caf.fr/allocataires/caf-des-landes/offre-de-service/vie-personnelle/je-suis-parent/le-laep-lieu-d-accueil-enfants-parents
-  - title: "Caf des Landes : carte des LAEP"
-    url: https://www.caf.fr/professionnels/offres-et-services/caf-des-landes/partenaires-locaux/carte-interactive-de-referencement-des-laep-landais
-  - title: "Grand Dax : guide petite enfance, édition de novembre 2026"
-    url: https://www.grand-dax.fr/wp-content/uploads/2026/11/guide-petite-enfance-novembre-2026-2.pdf
-  - title: "Mont-de-Marsan : Les Petits Pas"
-    url: https://www.montdemarsan.fr/wp-content/uploads/2024/11/Laep.pdf
-  - title: "Ville de Dax : petite enfance"
-    url: https://www.dax.fr/vivre-a-dax/education/petite-enfance/
-  - title: "Ville de Dax : accompagner les jeunes et les familles"
-    url: https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/accompagner-les-jeunes-et-les-familles/
-  - title: "MACS : lieux d'accueil enfants-parents"
-    url: https://www.cc-macs.org/au-quotidien/enfance/0-3-ans/je-cherche-un-lieu-dechange-parent-enfant/
-  - title: "MACS : conditions du LAEP itinérant"
-    url: https://www.cc-macs.org/entreprendre-travailler/actualites-economiques/lieu-daccueil-enfants-parents-laep-itinerant/
-  - title: "Pays d'Orthe et Arrigans : Tribulle"
-    url: https://www.pays-orthe-arrigans.fr/grandir-bien-vieillir/famille-et-parentalite/lieu-accueil-enfants-parents-tribulle
-  - title: "Grand Dax : ludothèque"
-    url: https://www.grand-dax.fr/point-d-interet/ludotheque/
-  - title: "Ville de Dax : ludothèque"
-    url: https://www.dax.fr/point-d-interet/ludotheque/
-  - title: "Département des Landes : accompagnement des parents"
-    url: https://www.landes.fr/maccompagne/famille/enfance/les-landes-accompagnent-les-parents
-  - title: "MACS : relais petite enfance"
-    url: https://www.cc-macs.org/au-quotidien/enfance/coin-des-parents/le-relais-petite-enfance-rpe-vous-accompagne/
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/parentalite/(2026)/(12)/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/index.md
-  targetSha: c13b1fd7368f1d7459f3db920ec78d952bd26bc0
-  targetUrl: /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/
-  decision: Trouver près de Dax un accueil enfants-parents adapté à l'âge de son enfant et au jour disponible, y compris pour un enfant de 4 ou 5 ans
-  affiliationPotential: "Absence d'affiliation naturelle : accueils publics gratuits pour tout-petits, aucun partenaire pertinent"
-  gsc:
-    retrievedAt: 2026-12-28T01:22:48.327Z
-    dataThrough: 2026-12-26
-    signal: needs_query_check
-    basis: "Visibilité récente : 23 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie."
-    peakStart: 2026-12-14
-    peakEnd: 2026-12-16
-    recentStart: 2026-12-24
-    recentEnd: 2026-12-26
-    peakImpressions: 23
-    recentImpressions: 4
-    commonQueries: null
-    positionDelta: null
-    impressionRatio: null
-    focusQueries:
-      - LAEP Landes
-      - ludothèque Dax
-      - activités parents enfants Landes
-      - petite enfance Mont-de-Marsan
----
-
-Avec un bébé ou un jeune enfant, les occasions de rencontrer d'autres parents ne sont pas toujours faciles à trouver. Dans les Landes, les lieux d'accueil enfants-parents (LAEP) permettent de sortir de chez soi sans organiser une activité à l'avance. Les petits découvrent des jeux et d'autres enfants pendant que les adultes peuvent discuter. Les ludothèques et les ateliers familiaux répondent à des besoins complémentaires.
-
-## Un accueil enfants-parents, comment ça se passe ?
-
-Imaginez une salle aménagée pour les tout-petits, avec des jouets et des accueillants disponibles pour échanger. Votre enfant peut commencer par jouer près de vous avant de découvrir les autres, à son rythme.
-
-La [Caf des Landes](https://www.caf.fr/allocataires/caf-des-landes/offre-de-service/vie-personnelle/je-suis-parent/le-laep-lieu-d-accueil-enfants-parents) recense 24 LAEP dans le département. Ces espaces accueillent généralement les moins de six ans avec un parent ou un adulte de confiance, gratuitement et sans inscription. Les échanges restent confidentiels. L'accompagnant demeure responsable de l'enfant et reste avec lui : ce n'est pas un mode de garde.
-
-## Où trouver un LAEP dans les Landes ?
-
-Voici plusieurs adresses réparties sur le territoire. Les horaires indiqués ont été vérifiés le 29 décembre 2026. Avant une première visite, consultez les éventuelles modifications de calendrier, notamment pendant les vacances scolaires.
-
-### Mont-de-Marsan : Les Petits Pas
-
-Le CCAS reçoit les familles à la crèche familiale du Manot, au 4 rue Caoussehourg. Les futurs parents peuvent également venir.
-
-La [plaquette municipale](https://www.montdemarsan.fr/wp-content/uploads/2024/11/Laep.pdf) indique trois permanences hebdomadaires : lundi, mardi et jeudi, de 14h30 à 17h30. Renseignements au 07 68 76 29 31.
-
-### Dax : la Maison de l'Enfance
-
-Au 149 avenue Georges-Clémenceau, la Maison de l'Enfance propose un espace de rencontre distinct de sa halte-garderie. La [Ville de Dax](https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/accompagner-les-jeunes-et-les-familles/) précise que cet accueil est destiné aux familles d'enfants de moins de quatre ans et aux futurs parents.
-
-Les séances sont gratuites et anonymes, le lundi de 14h à 18h, sans réservation. Le [service petite enfance](https://www.dax.fr/vivre-a-dax/education/petite-enfance/) indique le 05 58 74 68 10 pour les renseignements.
-
-### Saint-Paul-lès-Dax : le mercredi matin pour les moins de 6 ans
-
-Si votre enfant a 4 ou 5 ans, ou si le lundi après-midi ne vous convient pas, le Grand Dax compte un second LAEP, à Saint-Paul-lès-Dax. Le [guide petite enfance du Grand Dax, édition de novembre 2026](https://www.grand-dax.fr/wp-content/uploads/2026/11/guide-petite-enfance-novembre-2026-2.pdf), l'annonce le mercredi matin de 9h30 à 11h30 pour les enfants de moins de 6 ans accompagnés, en accès libre et sans inscription, au 6 rue Gustave Eiffel, 40990 Saint-Paul-lès-Dax.
-
-Pour confirmer le maintien de la séance pendant les vacances scolaires, contactez le lieu avant de vous déplacer : laep@st-paul-les-dax.fr ou 05 58 91 64 88.
-
-### Magescq, Saubion et Saint-Martin-de-Hinx : un accueil itinérant
-
-La communauté de communes Maremne Adour Côte-Sud (MACS) propose un [accueil itinérant](https://www.cc-macs.org/entreprendre-travailler/actualites-economiques/lieu-daccueil-enfants-parents-laep-itinerant/) aux familles de son territoire avec des enfants de moins de six ans, ainsi qu'aux futurs parents. Les rencontres se déroulent de 9h30 à 11h30 :
-
-- Lundi à Magescq, groupe scolaire, 15 avenue du Marensin.
-- Mardi à Saubion, rue de l'École.
-- Mercredi à Saint-Martin-de-Hinx, salle Pierre Devert, rue de l'Europe.
-
-Pas de séance pendant les vacances scolaires. Le [répertoire de MACS](https://www.cc-macs.org/au-quotidien/enfance/0-3-ans/je-cherche-un-lieu-dechange-parent-enfant/) indique également les accueils de Capbreton, Labenne, Soustons, Saint-Vincent-de-Tyrosse et Soorts-Hossegor. Contact du service itinérant : 07 86 72 52 74.
-
-### Pouillon et Peyrehorade : Tribulle
-
-Ce service du Pays d'Orthe et Arrigans reçoit les jeunes enfants accompagnés et les futurs parents. Deux lieux accueillent les familles :
-
-- Pouillon, Maison du Temps Libre, le lundi de 15h30 à 18h.
-- Peyrehorade, Maison de la petite enfance, 387 avenue du colonel Paul-Lartigue, le mercredi de 9h30 à 11h30.
-
-Tribulle ferme pendant les vacances scolaires. Le [calendrier officiel](https://www.pays-orthe-arrigans.fr/grandir-bien-vieillir/famille-et-parentalite/lieu-accueil-enfants-parents-tribulle) annonce la reprise les 4 et 6 janvier 2027, respectivement à Pouillon et Peyrehorade. Renseignements au 06 69 23 48 21.
-
-Vous habitez ailleurs dans le département ? La [carte interactive de la Caf](https://www.caf.fr/professionnels/offres-et-services/caf-des-landes/partenaires-locaux/carte-interactive-de-referencement-des-laep-landais) permet de repérer d'autres accueils proches de votre commune.
-
-## Pour découvrir de nouveaux jeux : les ludothèques
-
-Si vous souhaitez renouveler les jeux de votre enfant sans multiplier les achats, une ludothèque peut être particulièrement intéressante. Certaines proposent aussi des séances réservées aux tout-petits.
-
-À Dax, la [ludothèque municipale](https://www.dax.fr/point-d-interet/ludotheque/) est référencée au 3 rue du Palais, avec des jeux à découvrir sur place, des prêts à domicile et des moments parents-enfants. Le [Grand Dax](https://www.grand-dax.fr/point-d-interet/ludotheque/) indique aussi un accueil et des inscriptions au Pôle Enfance Famille Nelson Mandela, 6 rue de l'Hôpital. Les deux fiches donnent le même numéro, 05 24 62 70 39. Confirmez auprès du service le lieu de votre séance, les inscriptions et le tarif applicable avant votre déplacement.
-
-## Pour partager une activité ou trouver un accompagnement
-
-Un atelier parent-enfant convient davantage si vous souhaitez découvrir une activité précise avec votre tout-petit. À Dax, la [programmation familiale municipale](https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/accompagner-les-jeunes-et-les-familles/) propose notamment des rendez-vous à l'Espace Nelson Mandela et dans différents quartiers. Les dates sont diffusées dans le programme mensuel « Du temps pour vous ».
-
-Le [Département des Landes](https://www.landes.fr/maccompagne/famille/enfance/les-landes-accompagnent-les-parents) organise également, par l'intermédiaire de la Protection maternelle et infantile (PMI), des ateliers collectifs autour du portage et de l'éveil sensoriel. La PMI peut orienter les familles qui souhaitent un accompagnement plus individualisé.
-
-Si vous cherchez plutôt une assistante maternelle ou des renseignements sur les modes de garde, adressez-vous au relais petite enfance (RPE) de votre secteur. Le [RPE de MACS](https://www.cc-macs.org/au-quotidien/enfance/coin-des-parents/le-relais-petite-enfance-rpe-vous-accompagne/), par exemple, informe les parents et propose aussi des temps collectifs aux enfants accompagnés de leur assistante maternelle. Ces séances professionnelles ne sont pas à confondre avec les accueils libres des LAEP.
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/parentalite/(2026)/(12)/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/index.md
-
----
-title: "Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles?"
-subtitle: Des accueils gratuits aux ludothèques, les bonnes adresses selon vos besoins
-summary: Découvrez les lieux d'accueil enfants-parents et les ludothèques des Landes, leurs conditions d'accès et les rendez-vous adaptés aux tout-petits.
-slug: parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles
-status: published
-publishedAt: 2026-12-09T15:57:41+01:00
-updatedAt: null
-category: parentalite
-readingTime: 4
-location:
-  city: ""
-  department: Landes
-  region: Nouvelle-Aquitaine
-topic:
-  key: parentalite|landes|parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles|2026
-  keywords:
-    - LAEP Landes
-    - ludothèque Dax
-    - activités parents enfants Landes
-    - petite enfance Mont-de-Marsan
-image:
-  src: "/images/articles/2026/12/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles.webp"
-  alt: "Plage des Chênes-Lièges sur le lac d'Hossegor, dans les Landes"
-sources:
-  - title: "Caf des Landes: les LAEP"
-    url: https://www.caf.fr/allocataires/caf-des-landes/offre-de-service/vie-personnelle/je-suis-parent/le-laep-lieu-d-accueil-enfants-parents
-  - title: "Caf des Landes: carte des LAEP"
-    url: https://www.caf.fr/professionnels/offres-et-services/caf-des-landes/partenaires-locaux/carte-interactive-de-referencement-des-laep-landais
-  - title: "Mont-de-Marsan: Les Petits Pas"
-    url: https://www.montdemarsan.fr/wp-content/uploads/2024/11/Laep.pdf
-  - title: "Ville de Dax: petite enfance"
-    url: https://www.dax.fr/vivre-a-dax/education/petite-enfance/
-  - title: "Ville de Dax: accompagner les jeunes et les familles"
-    url: https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/accompagner-les-jeunes-et-les-familles/
-  - title: "MACS: lieux d'accueil enfants-parents"
-    url: https://www.cc-macs.org/au-quotidien/enfance/0-3-ans/je-cherche-un-lieu-dechange-parent-enfant/
-  - title: "MACS: conditions du LAEP itinérant"
-    url: https://www.cc-macs.org/entreprendre-travailler/actualites-economiques/lieu-daccueil-enfants-parents-laep-itinerant/
-  - title: "Pays d'Orthe et Arrigans: Tribulle"
-    url: https://www.pays-orthe-arrigans.fr/grandir-bien-vieillir/famille-et-parentalite/lieu-accueil-enfants-parents-tribulle
-  - title: "Grand Dax: ludothèque pour les 0-3 ans"
-    url: https://www.grand-dax.fr/point-d-interet/ludotheque/
-  - title: "Ville de Dax: ludothèque"
-    url: https://www.dax.fr/point-d-interet/ludotheque/
-  - title: "Département des Landes: accompagnement des parents"
-    url: https://www.landes.fr/maccompagne/famille/enfance/les-landes-accompagnent-les-parents
-  - title: "MACS: relais petite enfance"
-    url: https://www.cc-macs.org/au-quotidien/enfance/coin-des-parents/le-relais-petite-enfance-rpe-vous-accompagne/
----
-
-Avec un bébé ou un jeune enfant, les occasions de rencontrer d'autres parents ne sont pas toujours faciles à trouver. Dans les Landes, les lieux d'accueil enfants-parents (LAEP) permettent de sortir de chez soi sans organiser une activité à l'avance. Les petits découvrent des jeux et d'autres enfants pendant que les adultes peuvent discuter. Les ludothèques et les ateliers familiaux répondent à des besoins complémentaires.
-
-## Un accueil enfants-parents, comment ça se passe?
-
-Imaginez une salle aménagée pour les tout-petits, avec des jouets et des accueillants disponibles pour échanger. Votre enfant peut commencer par jouer près de vous avant de découvrir les autres, à son rythme.
-
-La [Caf des Landes](https://www.caf.fr/allocataires/caf-des-landes/offre-de-service/vie-personnelle/je-suis-parent/le-laep-lieu-d-accueil-enfants-parents) recense 24 LAEP dans le département. Ces espaces accueillent généralement les moins de six ans avec un parent ou un adulte de confiance, gratuitement et sans inscription. Les échanges restent confidentiels. L'accompagnant demeure responsable de l'enfant et reste avec lui: ce n'est pas un mode de garde.
-
-## Où trouver un LAEP dans les Landes?
-
-Voici plusieurs adresses réparties sur le territoire. Les horaires indiqués ont été vérifiés le 9 décembre 2026. Avant une première visite, consultez les éventuelles modifications de calendrier, notamment pendant les vacances scolaires.
-
-### Mont-de-Marsan: Les Petits Pas
-
-Le CCAS reçoit les familles à la crèche familiale du Manot, au 4 rue Caoussehourg. Les futurs parents peuvent également venir.
-
-La [plaquette municipale](https://www.montdemarsan.fr/wp-content/uploads/2024/11/Laep.pdf) indique trois permanences hebdomadaires: lundi, mardi et jeudi, de 14h30 à 17h30. Renseignements au 07 68 76 29 31.
-
-### Dax: la Maison de l'Enfance
-
-Au 149 avenue Georges-Clémenceau, la Maison de l'Enfance propose un espace de rencontre distinct de sa halte-garderie. La [Ville de Dax](https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/accompagner-les-jeunes-et-les-familles/) précise que cet accueil est destiné aux familles d'enfants de moins de quatre ans et aux futurs parents.
-
-Les séances sont gratuites et anonymes, le lundi de 14h à 18h, sans réservation. Le [service petite enfance](https://www.dax.fr/vivre-a-dax/education/petite-enfance/) indique le 05 58 74 68 10 pour les renseignements.
-
-### Magescq, Saubion et Saint-Martin-de-Hinx: un accueil itinérant
-
-La communauté de communes Maremne Adour Côte-Sud (MACS) propose un [accueil itinérant](https://www.cc-macs.org/entreprendre-travailler/actualites-economiques/lieu-daccueil-enfants-parents-laep-itinerant/) aux familles de son territoire avec des enfants de moins de six ans, ainsi qu'aux futurs parents. Les rencontres se déroulent de 9h30 à 11h30:
-
-- Lundi à Magescq, groupe scolaire, 15 avenue du Marensin.
-- Mardi à Saubion, rue de l'École.
-- Mercredi à Saint-Martin-de-Hinx, salle Pierre Devert, rue de l'Europe.
-
-Pas de séance pendant les vacances scolaires. Le [répertoire de MACS](https://www.cc-macs.org/au-quotidien/enfance/0-3-ans/je-cherche-un-lieu-dechange-parent-enfant/) indique également les accueils de Capbreton, Labenne, Soustons, Saint-Vincent-de-Tyrosse et Soorts-Hossegor. Contact du service itinérant: 07 86 72 52 74.
-
-### Pouillon et Peyrehorade: Tribulle
-
-Ce service du Pays d'Orthe et Arrigans reçoit les jeunes enfants accompagnés et les futurs parents. Deux lieux accueillent les familles:
-
-- Pouillon, Maison du Temps Libre, le lundi de 15h30 à 18h.
-- Peyrehorade, Maison de la petite enfance, 387 avenue du colonel Paul-Lartigue, le mercredi de 9h30 à 11h30.
-
-Tribulle ferme pendant les vacances scolaires. Le [calendrier officiel](https://www.pays-orthe-arrigans.fr/grandir-bien-vieillir/famille-et-parentalite/lieu-accueil-enfants-parents-tribulle) annonce la reprise les 4 et 6 janvier 2027, respectivement à Pouillon et Peyrehorade. Renseignements au 06 69 23 48 21.
-
-Vous habitez ailleurs dans le département? La [carte interactive de la Caf](https://www.caf.fr/professionnels/offres-et-services/caf-des-landes/partenaires-locaux/carte-interactive-de-referencement-des-laep-landais) permet de repérer d'autres accueils proches de votre commune.
-
-## Pour découvrir de nouveaux jeux: les ludothèques
-
-Si vous souhaitez renouveler les jeux de votre enfant sans multiplier les achats, une ludothèque peut être particulièrement intéressante. Certaines proposent aussi des séances réservées aux tout-petits.
-
-À Dax, le Grand Dax annonce un [accueil pour les 0-3 ans](https://www.grand-dax.fr/point-d-interet/ludotheque/) avec un parent, le jeudi de 9h30 à 11h30, au Pôle Enfance Famille Nelson Mandela, 6 rue de l'Hôpital. Le tarif affiché pour cet accueil est de 2 € par personne et par an.
-
-La [ludothèque municipale](https://www.dax.fr/point-d-interet/ludotheque/) est référencée au 3 rue du Palais, avec des jeux à découvrir sur place, des prêts à domicile et des moments parents-enfants. Les deux fiches donnent le même numéro, 05 24 62 70 39. Confirmez auprès du service le lieu de votre séance, les inscriptions et le tarif applicable avant votre déplacement.
-
-## Pour partager une activité ou trouver un accompagnement
-
-Un atelier parent-enfant convient davantage si vous souhaitez découvrir une activité précise avec votre tout-petit. À Dax, la [programmation familiale municipale](https://www.dax.fr/vivre-a-dax/jeunesse-et-famille/accompagner-les-jeunes-et-les-familles/) propose notamment des rendez-vous à l'Espace Nelson Mandela et dans différents quartiers. Les dates sont diffusées dans le programme mensuel « Du temps pour vous ».
-
-Le [Département des Landes](https://www.landes.fr/maccompagne/famille/enfance/les-landes-accompagnent-les-parents) organise également, par l'intermédiaire de la Protection maternelle et infantile (PMI), des ateliers collectifs autour du portage et de l'éveil sensoriel. La PMI peut orienter les familles qui souhaitent un accompagnement plus individualisé.
-
-Si vous cherchez plutôt une assistante maternelle ou des renseignements sur les modes de garde, adressez-vous au relais petite enfance (RPE) de votre secteur. Le [RPE de MACS](https://www.cc-macs.org/au-quotidien/enfance/coin-des-parents/le-relais-petite-enfance-rpe-vous-accompagne/), par exemple, informe les parents et propose aussi des temps collectifs aux enfants accompagnés de leur assistante maternelle. Ces séances professionnelles ne sont pas à confondre avec les accueils libres des LAEP.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | LAEP dans le Val-d'Oise: où jouer avec son enfant et rencontrer d'autres parents gratuitement | parentalite | Val-d'Oise, Île-de-France
-- /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | LAEP en Martinique: jouer avec son tout-petit et rencontrer d’autres parents | parentalite | Martinique
-- /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | LAEP à Rennes: où jouer gratuitement avec son enfant? | parentalite | Rennes, Ille-et-Vilaine, Bretagne
-- /articles/parentalite/laep-dans-l-herault-jouer-avec-son-enfant-et-rencontrer-d-autres-parents/ | LAEP dans l'Hérault: jouer avec son enfant et rencontrer d'autres parents | parentalite | Hérault, Occitanie
-- /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | Où rencontrer d’autres parents avec un tout-petit à Limoges ? | parentalite | Limoges, Haute-Vienne, Nouvelle-Aquitaine
-- /articles/evenements/basket-landes-avec-des-enfants-quel-match-choisir-a-mont-de-marsan/ | Basket Landes avec des enfants: quel match choisir à Mont-de-Marsan ? | evenements | Mont-de-Marsan, Landes, Nouvelle-Aquitaine
-- /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ? | parentalite | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/parentalite/laep-dans-le-loir-et-cher-ou-rencontrer-d-autres-parents-avec-son-tout-petit/ | LAEP dans le Loir-et-Cher: où rencontrer d'autres parents avec son tout-petit ? | parentalite | Loir-et-Cher, Centre-Val de Loire
-- /articles/bons-plans/grues-cendrees-a-arjuzanx-en-famille-les-voir-gratuitement-ou-reserver-la-tour/ | Grues cendrées à Arjuzanx en famille: les voir gratuitement ou réserver la tour | bons-plans | Morcenx-la-Nouvelle, Landes, Nouvelle-Aquitaine
-- /articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/ | Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles? | parentalite | Landes, Nouvelle-Aquitaine
-- /articles/cuisine/pastis-landais-maison-la-recette-du-gouter-sans-alcool-ajoute/ | Pastis landais maison: la recette du goûter sans alcool ajouté | cuisine | Landes, Nouvelle-Aquitaine
-- /articles/maison/louer-une-maison-dans-les-landes-en-famille-ocean-lac-ou-foret/ | Louer une maison dans les Landes en famille: océan, lac ou forêt? | maison | Landes, Nouvelle-Aquitaine
-- /articles/vie-pratique/sud-des-landes-sans-voiture-en-famille-quel-train-et-quel-bus-prendre/ | Sud des Landes sans voiture en famille: quel train et quel bus prendre ? | vie-pratique | Landes, Nouvelle-Aquitaine
-- /articles/activites/musee-de-la-chalosse-en-famille-visite-jeux-et-ateliers/ | Musée de la Chalosse en famille: visite, jeux et ateliers | activites | Montfort-en-Chalosse, Landes, Nouvelle-Aquitaine
-- /articles/voyages/biscarrosse-avec-des-enfants-ou-dormir-et-comment-organiser-une-journee-autour-du-lac/ | Biscarrosse avec des enfants: où dormir et comment organiser une journée autour du lac | voyages | Biscarrosse, Landes, Nouvelle-Aquitaine
-- /articles/sorties/zoo-de-labenne-avec-des-enfants-quelle-duree-prevoir-et-quel-billet-choisir/ | Zoo de Labenne avec des enfants: quelle durée prévoir et quel billet choisir ? | sorties | Labenne, Landes, Nouvelle-Aquitaine
-- /articles/bons-plans/vira-vasa-a-hossegor-quelle-chasse-au-tresor-gratuite-choisir/ | Vira & Vasa à Hossegor: quelle chasse au trésor gratuite choisir? | bons-plans | Soorts-Hossegor, Landes, Nouvelle-Aquitaine
-- /articles/parentalite/premier-week-end-a-hossegor-avec-un-bebe-ou-dormir-et-quoi-prevoir/ | Hossegor avec un bébé: lac ou océan, quelles plages choisir ? | parentalite | Hossegor, Landes, Nouvelle-Aquitaine
-- /articles/parentalite/relais-petite-enfance-en-indre-et-loire-a-quoi-il-sert-quand-on-cherche-un-mode-d-accueil/ | Relais petite enfance en Indre-et-Loire: à quoi il sert quand on cherche un mode d'accueil | parentalite | Indre-et-Loire, Centre-Val de Loire
-- /articles/parentalite/creche-ou-assistante-maternelle-en-seine-maritime-par-ou-commencer-pour-trouver-une-place/ | Crèche ou assistante maternelle en Seine-Maritime: par où commencer pour trouver une place ? | parentalite | Seine-Maritime, Normandie
-- /articles/parentalite/relais-petite-enfance-dans-les-pyrenees-atlantiques-le-service-gratuit-a-contacter-avant-de-choisir-un-mode-d-accueil/ | Relais Petite Enfance dans les Pyrénées-Atlantiques: le service gratuit à contacter avant de choisir un mode d'accueil | parentalite | Pyrénées-Atlantiques, Nouvelle-Aquitaine
-- /articles/parentalite/pmi-dans-le-nord-consultations-gratuites-ateliers-et-visites-a-domicile/ | PMI dans le Nord: consultations gratuites, ateliers et visites à domicile | parentalite | Nord, Hauts-de-France
-
-### Historique Radar lié
-
-- refresh | /articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/ | 2026-12-28T19:22:20.290Z
-- refresh | /articles/parentalite/laep-dans-le-val-d-oise-ou-jouer-avec-son-enfant-et-rencontrer-d-autres-parents-gratuitement/ | 2026-12-27T03:22:12.862Z
-- refresh | /articles/parentalite/lieux-d-accueil-enfants-parents-dans-le-vaucluse-ou-aller-avec-un-tout-petit/ | 2026-12-11T23:33:30.198Z
-- refresh | /articles/parentalite/laep-en-martinique-jouer-avec-son-tout-petit-et-rencontrer-d-autres-parents/ | 2026-12-01T12:33:11.563Z
-- refresh | /articles/parentalite/laep-a-rennes-ou-jouer-gratuitement-avec-son-enfant/ | 2026-11-09T04:33:48.646Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T01:22:48.327Z",
+  "dataThrough": "2026-12-26",
+  "from": "2026-11-29",
+  "refresh": [
+    {
+      "url": "/articles/cuisine/pilao-mahorais-au-poulet-une-recette-familiale-de-riz-aux-epices/",
+      "title": "Pilao mahorais au poulet: une recette familiale de riz aux épices",
+      "category": "cuisine",
+      "publishedAt": "2026-12-03T12:04:58+01:00",
+      "location": {
+        "city": "",
+        "department": "Mayotte",
+        "region": "Mayotte"
+      },
+      "ageDays": 25,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 178,
+      "recentImpressions": 60,
+      "score": 354,
+      "signal": "coverage_loss",
+      "basis": "Visibilité récente : 178 impressions sur trois jours, puis 60 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.186), sans recul de classement comparable établi.",
+      "commonQueries": 2,
+      "positionDelta": 0.81,
+      "impressionRatio": 0.186,
+      "focusQueries": [
+        "pilao",
+        "pilao plat",
+        "pilao mayotte",
+        "riz pilao",
+        "pilao poulet"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/montlucon-sans-voiture-bus-maelis-et-transport-a-la-demande-en-famille/",
+      "title": "Montluçon sans voiture: bus Maelis et transport à la demande en famille",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-30T14:58:43+01:00",
+      "location": {
+        "city": "Montluçon",
+        "department": "Allier",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 28,
+      "rapidDrop": true,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 86,
+      "recentImpressions": 30,
+      "score": 168,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 86 impressions sur trois jours, puis 30 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.371,
+      "focusQueries": [
+        "bus maelis",
+        "maelis bus",
+        "bus",
+        "bus montluçon",
+        "maelis transport à la demande"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/mediatheques-de-l-oise-livres-films-et-activites-numeriques-a-la-maison/",
+      "title": "Médiathèques de l'Oise: livres, films et activités numériques à la maison",
+      "category": "vie-pratique",
+      "publishedAt": "2026-12-07T13:02:32+01:00",
+      "location": {
+        "city": "",
+        "department": "Oise",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 21,
+      "rapidDrop": true,
+      "peakStart": "2026-12-12",
+      "peakEnd": "2026-12-14",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 71,
+      "recentImpressions": 19,
+      "score": 156,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 71 impressions sur trois jours, puis 19 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.289,
+      "focusQueries": [
+        "mdo oise",
+        "mediatheque de l'oise",
+        "mediatheque",
+        "mediatheque oise",
+        "mdo oise.fr"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/mediatheques-gratuites-dans-l-eurometropole-de-strasbourg-profiter-de-la-carte-pass-relle-en-famille/",
+      "title": "Médiathèques gratuites dans l'Eurométropole de Strasbourg: profiter de la carte Pass’relle en famille",
+      "category": "bons-plans",
+      "publishedAt": "2026-11-28T15:00:26+01:00",
+      "location": {
+        "city": "",
+        "department": "Bas-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 30,
+      "rapidDrop": true,
+      "peakStart": "2026-12-01",
+      "peakEnd": "2026-12-03",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 51,
+      "recentImpressions": 14,
+      "score": 111,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 51 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.2,
+      "focusQueries": [
+        "abonnement médiathèque strasbourg",
+        "carte médiathèque strasbourg",
+        "carte passerelle strasbourg",
+        "mediatheque lingolsheim ouverture",
+        "mediatheque strasbourg"
+      ]
+    },
+    {
+      "url": "/articles/sorties/jardin-botanique-de-guyane-en-famille-vanille-orchidees-et-plantes-carnivores/",
+      "title": "Jardin botanique de Guyane en famille: vanille, orchidées et plantes carnivores",
+      "category": "sorties",
+      "publishedAt": "2026-12-16T23:55:01+01:00",
+      "location": {
+        "city": "Macouria",
+        "department": "Guyane",
+        "region": "Guyane"
+      },
+      "ageDays": 12,
+      "rapidDrop": true,
+      "peakStart": "2026-12-19",
+      "peakEnd": "2026-12-21",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 49,
+      "recentImpressions": 17,
+      "score": 96,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 49 impressions sur trois jours, puis 17 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.059,
+      "focusQueries": [
+        "vanille guyane",
+        "maison de la vanille guyane",
+        "maison de la vanille macouria",
+        "jardin botanique macouria",
+        "orquidee"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
+      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-12-14T12:03:27+01:00",
+      "location": {
+        "city": "",
+        "department": "Yonne",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 14,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 23,
+      "recentImpressions": 1,
+      "score": 66,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 1 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "LAEP Yonne",
+        "lieu accueil enfants parents Yonne",
+        "LAEP Auxerre",
+        "Espaces Parenthèses Yonne Nord"
+      ]
+    },
+    {
+      "url": "/articles/sorties/musee-de-la-marine-a-toulon-en-famille-navires-plongee-et-jeux/",
+      "title": "Musée de la Marine à Toulon en famille: navires, plongée et jeux",
+      "category": "sorties",
+      "publishedAt": "2026-12-12T20:06:44+01:00",
+      "location": {
+        "city": "Toulon",
+        "department": "Var",
+        "region": "Provence-Alpes-Côte d’Azur"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-12-16",
+      "peakEnd": "2026-12-18",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 27,
+      "recentImpressions": 6,
+      "score": 63,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 27 impressions sur trois jours, puis 6 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "musée marine Toulon en famille",
+        "musée national de la Marine Toulon enfants",
+        "Plongée(s) dans l'inconnu Toulon",
+        "sortie famille Var"
+      ]
+    },
+    {
+      "url": "/articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/",
+      "title": "Le lagon de Mayotte en famille: choisir sa journée en bateau",
+      "category": "activites",
+      "publishedAt": "2026-12-13T08:11:24+01:00",
+      "location": {
+        "city": "",
+        "department": "",
+        "region": "Mayotte"
+      },
+      "ageDays": 15,
+      "rapidDrop": true,
+      "peakStart": "2026-12-18",
+      "peakEnd": "2026-12-20",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 30,
+      "recentImpressions": 10,
+      "score": 60,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 30 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "lagon de Mayotte en famille",
+        "sortie bateau Mayotte",
+        "excursion avec enfants"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/",
+      "title": "Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ?",
+      "category": "bons-plans",
+      "publishedAt": "2026-12-11T08:04:06+01:00",
+      "location": {
+        "city": "",
+        "department": "Haut-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 17,
+      "rapidDrop": true,
+      "peakStart": "2026-12-13",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 28,
+      "recentImpressions": 9,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 28 impressions sur trois jours, puis 9 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Pass Alsace Hiver",
+        "sorties famille Haut-Rhin",
+        "musées Colmar",
+        "zoo Mulhouse"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/parents-de-tout-petits-dans-les-landes-ou-jouer-et-rencontrer-d-autres-familles/",
+      "title": "Parents de tout-petits dans les Landes: où jouer et rencontrer d'autres familles?",
+      "category": "parentalite",
+      "publishedAt": "2026-12-09T15:57:41+01:00",
+      "location": {
+        "city": "",
+        "department": "Landes",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 19,
+      "rapidDrop": true,
+      "peakStart": "2026-12-14",
+      "peakEnd": "2026-12-16",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 23,
+      "recentImpressions": 4,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 4 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "LAEP Landes",
+        "ludothèque Dax",
+        "activités parents enfants Landes",
+        "petite enfance Mont-de-Marsan"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/ludotheque-ricochet-a-sainte-sigolene-jouer-et-emprunter-en-famille/",
+      "title": "Ludothèque Ricochet à Sainte-Sigolène: jouer et emprunter en famille",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-17T09:03:25+01:00",
+      "location": {
+        "city": "Sainte-Sigolène",
+        "department": "Haute-Loire",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 41,
+      "rapidDrop": true,
+      "peakStart": "2026-12-21",
+      "peakEnd": "2026-12-23",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 21,
+      "recentImpressions": 2,
+      "score": 57,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 21 impressions sur trois jours, puis 2 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "ludothèque Ricochet Sainte-Sigolène",
+        "emprunter jeux Haute-Loire",
+        "ludothèque famille"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/maison-des-premiers-liens-a-amiens-un-lieu-gratuit-pour-les-futurs-et-jeunes-parents/",
+      "title": "Maison des premiers liens à Amiens: un lieu gratuit pour les futurs et jeunes parents",
+      "category": "parentalite",
+      "publishedAt": "2026-12-20T21:14:44+01:00",
+      "location": {
+        "city": "Amiens",
+        "department": "Somme",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 8,
+      "rapidDrop": true,
+      "peakStart": "2026-12-21",
+      "peakEnd": "2026-12-23",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 24,
+      "recentImpressions": 7,
+      "score": 51,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 24 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Maison des premiers liens Amiens",
+        "jeunes parents Somme",
+        "1000 premiers jours"
+      ]
+    },
+    {
+      "url": "/articles/parentalite/ou-rencontrer-d-autres-parents-avec-un-tout-petit-a-limoges/",
+      "title": "Où rencontrer d’autres parents avec un tout-petit à Limoges ?",
+      "category": "parentalite",
+      "publishedAt": "2026-12-13T13:59:54+01:00",
+      "location": {
+        "city": "Limoges",
+        "department": "Haute-Vienne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 15,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 20,
+      "recentImpressions": 3,
+      "score": 51,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 20 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "lieu accueil enfants parents Limoges",
+        "LAEP Limoges",
+        "rencontrer autres parents Limoges",
+        "Espace PMI Limoges"
+      ]
+    },
+    {
+      "url": "/articles/evenements/spectacles-pour-enfants-a-nantes-en-fevrier-2027-que-choisir-pendant-les-vacances/",
+      "title": "Spectacles pour enfants à Nantes: vacances de février et mars 2027",
+      "category": "evenements",
+      "publishedAt": "2026-11-28T01:57:17+01:00",
+      "location": {
+        "city": "Nantes",
+        "department": "Loire-Atlantique",
+        "region": "Pays de la Loire"
+      },
+      "ageDays": 30,
+      "rapidDrop": true,
+      "peakStart": "2026-11-29",
+      "peakEnd": "2026-12-01",
+      "recentStart": "2026-12-24",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 63,
+      "recentImpressions": 14,
+      "score": 147,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 63 impressions sur trois jours, puis 14 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "spectacles enfants Nantes février 2027",
+        "vacances hiver Nantes",
+        "théâtre jeune public Nantes"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/fete-de-la-truffe-2027-a-sarlat-en-famille-que-faire-et-que-gouter/",
+      "title": "Fête de la Truffe 2027 à Sarlat en famille: que faire et que goûter ?",
+      "category": "cuisine",
+      "publishedAt": "2026-11-09T02:03:08+01:00",
+      "location": {
+        "city": "Sarlat-la-Canéda",
+        "department": "Dordogne",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 49,
+      "rapidDrop": false,
+      "peakStart": "2026-12-09",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-20",
+      "recentEnd": "2026-12-26",
+      "peakImpressions": 335,
+      "recentImpressions": 68,
+      "score": 267,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Fête de la Truffe Sarlat 2027",
+        "Sarlat en famille janvier",
+        "truffe noire du Périgord"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 358,
+      "recentClicks": 24,
+      "recentPosition": 2.637,
+      "retention": 0.962
+    },
+    {
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
+      "category": "evenements",
+      "recentImpressions": 151,
+      "recentClicks": 12,
+      "recentPosition": 5.927,
+      "retention": 1.086
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 874,
+      "recentClicks": 11,
+      "recentPosition": 8.466,
+      "retention": 0.92
+    },
+    {
+      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
+      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
+      "category": "vie-pratique",
+      "recentImpressions": 436,
+      "recentClicks": 8,
+      "recentPosition": 5.782,
+      "retention": 11.179
+    },
+    {
+      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
+      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
+      "category": "evenements",
+      "recentImpressions": 1129,
+      "recentClicks": 7,
+      "recentPosition": 7.198,
+      "retention": 4.462
+    },
+    {
+      "url": "/articles/evenements/lumigny-safari-de-lumieres-2026-2027-balade-nocturne-ou-billet-combine-en-famille/",
+      "title": "Lumigny Safari de Lumières 2026-2027: billets, dates et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 580,
+      "recentClicks": 6,
+      "recentPosition": 7.653,
+      "retention": 1.176
+    },
+    {
+      "url": "/articles/evenements/lumieres-de-laval-2026-en-famille-marche-grande-roue-ou-croisiere/",
+      "title": "Lumières de Laval 2026 en famille: ce qui reste ouvert jusqu'au 3 janvier",
+      "category": "evenements",
+      "recentImpressions": 354,
+      "recentClicks": 6,
+      "recentPosition": 6.811,
+      "retention": 1.978
+    },
+    {
+      "url": "/articles/evenements/les-lumineales-du-thabor-2026-a-rennes-tarifs-et-visite-en-famille/",
+      "title": "Luminéales du Thabor 2026 à Rennes: tarifs, horaires et visite en famille",
+      "category": "evenements",
+      "recentImpressions": 257,
+      "recentClicks": 6,
+      "recentPosition": 7.21,
+      "retention": 1.195
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 4364,
+      "recentClicks": 5,
+      "recentPosition": 8.096,
+      "retention": 1.693
+    },
+    {
+      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
+      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
+      "category": "evenements",
+      "recentImpressions": 747,
+      "recentClicks": 5,
+      "recentPosition": 8.905,
+      "retention": 1.361
+    }
+  ],
+  "excluded": {
+    "expired": 257,
+    "cooling": 82
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+// Un article rafraîchi par Radar reste en refroidissement 14 jours,
+// sauf relecture échue. Le snapshot GSC étant quotidien, ce contrôle
+// doit aussi s'appliquer au moment du choix, avec l'historique du jour.
+export function radarRefreshCooling(
+  history,
+  url,
+  { now = new Date().toISOString(), reviewAt } = {},
+) {
+  if (reviewAt && reviewAt <= now.slice(0, 10)) return false;
+  const lastRefresh = (Array.isArray(history) ? history : [])
+    .filter((item) => item.url === url && item.mode === "refresh")
+    .map((item) => item.publishedAt)
+    .sort()
+    .at(-1);
+  return Boolean(
+    lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+  );
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const cooling = radarRefreshCooling(history, page, {
+      now,
+      reviewAt: article.reviewAt,
+    });
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || cooling
+        ? 0
+        : Math.max(
+            rapidScore,
+            weeklyDecline,
+            clickPotentialScore,
+            // Relecture échue : priorité réelle, pas un simple bonus.
+            reviewDue ? 150 : 0,
+          );
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
