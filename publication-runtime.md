@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,82 +14,150 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Aude
 - Région: Occitanie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Se déplacer dans l'Aude en famille avec liO : train, cars à 2 €, formules jeunes et carte scolaire. Titre de travail : « Aude en famille sans voiture : train à 1 €, cars liO et formules jeunes, le mode d'emploi ». Angle : un repère vie pratique à l'échelle du département entier, pas un article sur une seule ville, pour les trajets du quotidien comme les sorties du week-end entre Carcassonne, Narbonne, Lézignan-Corbières, Limoux, Castelnaudary et les villages desservis par les lignes de car 401 à 414. Le sujet tombe à point : à compter du 1er janvier 2027, les cartes Solidarité ne sont plus acceptées à bord des cars dans l'Aude et leurs bénéficiaires doivent demander une carte sans contact auprès des Maisons de Ma Région de Carcassonne ou de Narbonne pour garder leurs droits.
-
-## Besoin du lecteur
-Comprendre, selon l'âge des enfants et la fréquence des trajets, quelle formule coûte le moins cher et comment l'activer : billet de car unitaire à 2 €, pass 10 voyages et abonnements ; train liO à 1 € le premier week-end de chaque mois hors juillet et août, en nombre limité ; ligne Carcassonne-Quillan citée parmi les lignes 100 % à 1 €, en distinguant bien le tronçon train du relais en car au-delà de Limoux, à revérifier ligne par ligne ; formule +=0 pour les 12-26 ans via l'application Fairtiq, avec trajets de train et de car cumulés dans le mois et gratuité dès le 11e trajet ; formules +=flex (27-59 ans) et +=- (60 ans et plus) pour les parents et grands-parents ; carte de transport scolaire régionale gratuite pour les ayants droit, qui permet aussi de circuler gratuitement sur les lignes régulières de car liO les week-ends et pendant les vacances ; et démarche urgente de remplacement des cartes Solidarité dans l'Aude. Le lecteur doit aussi savoir où vérifier les horaires à jour et où se faire aider en personne.
-
-## Valeur éditoriale
-Les informations existent mais sont éparpillées entre le site liO, la Région et les fiches horaires : Fam Space apporte le tri par profil de famille (enfant scolarisé, ado de 12-26 ans, parents, grands-parents, bénéficiaire Solidarité), des exemples de trajets audois concrets avec le bon réflexe d'achat, et les pièges à éviter : confondre Carte Jeune Région et titre de transport, croire que le car relie directement Carcassonne à Narbonne alors que les lignes 401 et 406 imposent un changement à Lézignan, oublier de glisser START et STOP dans Fairtiq, ou laisser passer le remplacement de la carte Solidarité. Distinguer clairement ce qui relève du réseau régional liO et ce qui relève des réseaux urbains des agglomérations de Carcassonne et du Grand Narbonne, qui ont leurs propres titres.
-
-## Affiliation
-L'action principale, le transport liO, ne s'achète pas chez un partenaire : aucun lien d'affiliation sur les billets de train ou de car, et pas d'hébergement ajouté sans raison propre au sujet. Besoin secondaire naturel et vérifié : quand le car ou le train ne suffit pas (dernier kilomètre, horaires, bagages), la location de voiture à l'aéroport de Carcassonne chez le partenaire de secours Qeeq, offre vérifiée le 29 décembre 2026 avec page dédiée aux loueurs présents dans le terminal : https://www.qeeq.com/car/car-rental-pro/airport/fr-carcassonne-ccf . La présenter comme un plan B ponctuel, sans prix affirmé, les tarifs dépendant des dates. Les pages kayak.fr et autoeurope.eu consultées ne donnaient pas de page location Carcassonne exploitable en français au moment de la vérification, d'où le repli sur le partenaire de secours.
-
-## Sources de départ
-- Fin des cartes Solidarité dans l'Aude, démarche et adresses des Maisons de Ma Région : https://www.lio-occitanie.fr/actualites/fin-des-cartes-solidaires-dans-laude/
-- Formule +=0 des 12-26 ans, fonctionnement Fairtiq et lignes 100 % à 1 € dont Carcassonne-Quillan : https://www.lio-occitanie.fr/plusegalzero
-- FAQ liO Train, premier week-end du mois à 1 € et conditions d'achat : https://www.lio-occitanie.fr/faq-lio-train
-- Horaires et plans, fiches des lignes de car de l'Aude (401 à 414) avec leurs périodes de validité : https://www.lio-occitanie.fr/horaires-et-plans/
-- Plan du réseau de l'Aude et formules tarifaires, édition septembre 2026 : https://www.lio-occitanie.fr/290726_lio_depliant_plans_reseau_departementalises_aude_600x420mm/
-- FAQ transport scolaire, ayants droit, gratuité et inscription tardive : https://www.lio-occitanie.fr/faq-transport-scolaire/
-- Transport scolaire liO 2026-2027 et gratuité des cars le week-end pour les abonnés scolaires, Région Occitanie : https://www.laregion.fr/Transport-scolaire-liO-2026-2027-ouverture-des-inscriptions-a-compter-de-ce-lundi-15
-- Annuaire des services régionaux des mobilités, accueil dans l'Aude : https://www.lio-occitanie.fr/contact-et-aide/lannuaire-des-services-regionaux-des-mobilites/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "vie-pratique"
+title: "Aude en famille sans voiture: train à 1 €, cars liO et formules jeunes"
+subtitle: "Le bon titre selon l'âge des enfants, des parents et des grands-parents, de Carcassonne à Narbonne"
+summary: "Cars à 2 €, train à 1 €, formules jeunes et carte scolaire: le mode d'emploi liO pour se déplacer en famille dans toute l'Aude."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "se déplacer dans l'Aude en famille"
+  - "liO Aude tarifs"
+  - "train à 1 euro Occitanie"
+  - "carte transport scolaire Aude"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Aude"
+  region: "Occitanie"
+reviewAt: "2027-06-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Fin des cartes Solidarité dans l'Aude, liO Occitanie"
+    url: "https://www.lio-occitanie.fr/actualites/fin-des-cartes-solidaires-dans-laude/"
+  - title: "Week-end à 1 € du mois de janvier, liO Occitanie"
+    url: "https://www.lio-occitanie.fr/actualites/week-end-1e/"
+  - title: "Tarifs et titres de transport liO car"
+    url: "https://www.lio-occitanie.fr/titres-et-tarifs/titres-et-tarifs-lio-car/"
+  - title: "+=0, le compte mobilité des 12-26 ans, liO Occitanie"
+    url: "https://www.lio-occitanie.fr/plusegalzero"
+  - title: "+=flex, le compte mobilité des 27-59 ans, liO Occitanie"
+    url: "https://www.lio-occitanie.fr/plusegalflex"
+  - title: "+=-, le compte mobilité des 60 ans et plus, liO Occitanie"
+    url: "https://www.lio-occitanie.fr/plusegalmoins"
+  - title: "FAQ Voyager en liO Train"
+    url: "https://www.lio-occitanie.fr/faq-lio-train"
+  - title: "FAQ Transport scolaire liO"
+    url: "https://www.lio-occitanie.fr/faq-transport-scolaire/"
+  - title: "Horaires et plans des cars et trains liO"
+    url: "https://www.lio-occitanie.fr/horaires-et-plans/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Dans l'Aude, liO est le réseau régional de la Région Occitanie: il réunit les trains régionaux et les cars qui relient Carcassonne, Narbonne, Lézignan-Corbières, Limoux, Castelnaudary et les villages entre eux. Pour une famille sans voiture, ou qui veut la laisser au garage le week-end, l'enjeu n'est pas de trouver un titre, mais le bon: le prix change selon l'âge de chacun et le nombre de trajets dans le mois. Voici le tri, profil par profil.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Attention à une frontière qui surprend souvent: liO couvre les déplacements entre communes. Un trajet entièrement situé dans une agglomération, comme celle de Carcassonne ou du Grand Narbonne, relève de son réseau urbain, avec ses propres titres. Vérifiez donc quel réseau assure chaque bout de votre parcours avant d'acheter.
+
+## Le car à 2 €, la base pour les trajets occasionnels
+
+Sur les cars liO, le billet unitaire coûte 2 € et les enfants de moins de 4 ans voyagent gratuitement. Le ticket reste valable 2 heures à partir de sa validation, correspondance comprise pendant cette durée: un changement de car ne vous fait donc pas repayer si vous restez dans ce délai. Pour les sorties régulières, le pass 10 voyages coûte 15 €, l'abonnement mensuel 44 € (20 € pour les jeunes) et l'abonnement annuel 420 € (195 € pour les jeunes). Ces tarifs sont ceux de la [page officielle des titres liO car](https://www.lio-occitanie.fr/titres-et-tarifs/titres-et-tarifs-lio-car/).
+
+Côté achat, le plus simple est l'application liO Occitanie, dont les titres dématérialisés fonctionnent sur tout le réseau régional. Vous pouvez aussi acheter un billet unitaire en montant à bord, en prévoyant l'appoint, recharger une carte sans contact à bord pour un pass 10 voyages ou un abonnement mensuel, ou passer en agence commerciale, en Maison de Ma Région ou en gare routière.
+
+Dans l'Aude, les lignes de car portent des numéros en 40x. Quelques repères utiles: la 401 relie Carcassonne à Lézignan-Corbières et la 406 prolonge de Lézignan à Narbonne, donc Carcassonne-Narbonne en car impose un changement à Lézignan, alors que le train fait le trajet direct. La 403 relie Castelnaudary à Carcassonne, la 402 descend la haute vallée de l'Aude d'Axat à Carcassonne en passant par Quillan et Limoux, la 407 relie Lagrasse à Narbonne et la 411 Bram à Limoux via Montréal. Les [fiches horaires officielles](https://www.lio-occitanie.fr/horaires-et-plans/) indiquent chacune leur période de validité, et elles ne se renouvellent pas toutes à la même date: regardez toujours la date portée sur la fiche de votre ligne avant de partir, surtout en début d'année.
+
+## Le train à 1 €: deux rendez-vous à connaître
+
+Le premier samedi et le premier dimanche de chaque mois, sauf en juillet et en août, tous les trains liO sont à 1 € le trajet. En janvier 2027, ce week-end tombe les 2 et 3 janvier. Les billets ouvrent à la vente dix jours avant le week-end concerné, sur le site des trains liO, aux guichets des gares d'Occitanie (hors bornes automatiques), dans les agences de voyage SNCF agréées et via l'application Fairtiq, où le tarif à 1 € s'applique automatiquement aux trajets en train liO, comme l'explique [l'annonce officielle du week-end de janvier](https://www.lio-occitanie.fr/actualites/week-end-1e/). Pour une sortie en famille entre Carcassonne et Narbonne, c'est le moment de caler la visite plutôt qu'un autre week-end.
+
+Deuxième rendez-vous, toute l'année celui-là: la ligne Carcassonne-Quillan fait partie des cinq lignes à 1 € en permanence citées par la [foire aux questions liO Train](https://www.lio-occitanie.fr/faq-lio-train). Le nom peut tromper: au-delà de Limoux, la desserte de Quillan et d'Axat est aussi assurée par le car 402. Avant de partir, vérifiez donc dans l'itinéraire proposé si votre départ est un train ou un car, et depuis quel arrêt il part.
+
+## De 12 à 26 ans: la formule +=0, gratuite dès le 11e trajet
+
+Pour un collégien, un lycéen ou un jeune adulte qui bouge souvent, la formule +=0 est la plus intéressante. Réservée aux 12-26 ans inclus, elle rend les trajets gratuits dès le 11e effectué dans le même mois, en train comme en car liO, et les deux modes se cumulent dans le compteur. Au-delà, une cagnotte fidélité se constitue sur les trajets suivants et sert à payer ceux du mois d'après. Le détail est sur la [page officielle de la formule +=0](https://www.lio-occitanie.fr/plusegalzero).
+
+Elle fonctionne avec l'application Fairtiq: on crée le compte avec ses coordonnées et un moyen de paiement, on active la géolocalisation, puis, avant de monter, on glisse le bouton sur START à la gare ou à l'arrêt de départ. Le billet se crée tout seul, avec un code à présenter en cas de contrôle, accompagné d'une pièce d'identité. À l'arrivée, on glisse sur STOP, à la toute fin du voyage s'il y a une correspondance. Le prix est calculé après coup, au meilleur tarif selon les trajets du mois. Deux réflexes à inculquer aux ados: partir avec un téléphone chargé, car sans titre présentable sur l'écran, on est considéré comme sans billet, et ne pas oublier le STOP en descendant.
+
+## Parents et grands-parents: +=flex et +=-
+
+Les adultes ont leur équivalent, toujours dans Fairtiq et sans engagement. La formule +=flex concerne les 27-59 ans, la formule +=- les 60 ans et plus. Dans les deux cas, les réductions commencent dès le 2e trajet du mois, train et car se cumulent, et le total mensuel est plafonné au prix d'un abonnement mensuel: impossible de payer plus qu'un abonné, même un mois de déplacements imprévus. Si vous ne voyagez pas, vous ne payez rien. Les conditions complètes figurent sur les pages officielles [+=flex](https://www.lio-occitanie.fr/plusegalflex) et [+=-](https://www.lio-occitanie.fr/plusegalmoins).
+
+Pour des grands-parents qui se déplacent souvent à deux, la formule +=- propose en plus une offre DUO: un seul compte mobilité partagé, les trajets des deux voyageurs se cumulant dans la même cagnotte. Et pour un parent qui fait un trajet domicile-travail, une quittance mobilité mensuelle est envoyée par courriel, utilisable pour demander la prise en charge employeur.
+
+## Enfant scolarisé: la carte scolaire ouvre aussi les cars de loisirs
+
+Si votre enfant est ayant droit au transport scolaire régional, sa carte ne sert pas qu'aux trajets d'école. Le titre scolaire donne aussi un accès illimité aux cars de lignes régulières liO, du 1er septembre au 31 août de l'année d'inscription: les sorties du week-end et des vacances en car sont donc déjà couvertes, sans billet à acheter. Pour emprunter un autre service scolaire que le sien, par exemple pour un loisir, il faut en revanche demander à l'avance un titre gratuit spécial auprès du service régional des mobilités, dans la limite des places.
+
+La gratuité concerne les élèves, de la petite section de maternelle à la fin des études secondaires, qui remplissent les conditions du règlement régional, notamment un trajet domicile-établissement situé en tout ou partie hors des périmètres d'agglomération. En cas de doute, un simulateur de droit est proposé sur la [foire aux questions du transport scolaire](https://www.lio-occitanie.fr/faq-transport-scolaire/). Pour l'année 2026-2027, les inscriptions se sont déroulées du 15 juin au 31 juillet 2026; hors période, l'inscription reste possible sous réserve de places, avec une participation de 25 € pour inscription tardive et un délai d'instruction d'environ trois semaines. Pensez-y dès le mois de juin pour la rentrée suivante, plutôt qu'à la fin de l'été.
+
+## Carte Solidarité: le remplacement à faire sans attendre
+
+Changement important pour les bénéficiaires de la tarification solidaire dans l'Aude: à compter du 1er janvier 2027, les cartes Solidarité ne sont plus acceptées à bord des cars. Pour continuer à bénéficier de leurs droits, les bénéficiaires doivent demander une carte sans contact auprès du service régional des mobilités, comme l'indique [l'annonce officielle liO](https://www.lio-occitanie.fr/actualites/fin-des-cartes-solidaires-dans-laude/).
+
+Deux adresses pour faire la démarche en personne. À Carcassonne, la Maison de Ma Région, 5 rue Aimé Ramond, accueille du lundi au vendredi de 8 h 30 à 12 h et de 13 h 30 à 17 h. À Narbonne, la Maison de Ma Région, 1 bis boulevard Maréchal Joffre, accueille du lundi au jeudi de 9 h à 12 h 30 et de 13 h 30 à 17 h, et le vendredi de 9 h à 12 h 30 et de 13 h 30 à 16 h 30. Si un parent ou un grand-parent de votre famille est concerné, accompagnez-le tôt: sans la nouvelle carte, le droit à la gratuité ne pourra plus être utilisé à bord.
+
+## Avant de partir, les bons réflexes
+
+Vérifiez l'horaire sur la fiche de votre ligne en contrôlant sa période de validité, et le mode de transport affiché pour chaque tronçon, train ou car. Pour une question sur un train ou sur les formules Fairtiq, le contact liO répond au 0 800 31 31 31, service et appel gratuits. Pour les cars, le service régional des mobilités est joignable au 0 806 800 350. Et si votre sortie tombe un premier week-end du mois, pensez à acheter les billets de train à 1 € dès l'ouverture de la vente, dix jours avant.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -118,4 +186,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
