@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,26 +71,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
 title: "Noël à Chambord 2026 avec des enfants: quand venir et que prévoir"
-subtitle: Le Noël gourmand de Gargantua se déroule du 28 novembre 2026 au 17 janvier 2027, avec animations familiales surtout en décembre
-summary: Noël à Chambord revient du 28 novembre 2026 au 17 janvier 2027. Dates, animations, billets et conseils pour choisir le bon jour avec des enfants.
+subtitle: Jusqu'au 2 janvier 2027, spectacle et animations Cavalcade ; ensuite, décors, jeux anciens et exposition jusqu'au 17 janvier
+summary: "Noël à Chambord jusqu'au 17 janvier 2027 : ce qui reste selon le jour choisi, spectacle Le Réveillon de Gargantua jusqu'au 2 janvier, billet jumelé, entrée seule et horaires en famille."
 slug: noel-a-chambord-2026-avec-des-enfants-quand-venir-et-que-prevoir
 status: published
 publishedAt: 2026-09-07T09:18:54+02:00
 updatedAt: 2026-09-07T16:26:58+02:00
 eventEndsAt: 2027-01-17
 category: evenements
-readingTime: 5
+readingTime: 6
 location:
   city: Chambord
   department: Loir-et-Cher
@@ -99,7 +102,7 @@ affiliate:
   destination: Chambord
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: refresh
   targetPath: src/routes/articles/evenements/(2026)/(09)/noel-a-chambord-2026-avec-des-enfants-quand-venir-et-que-prevoir/index.md
   targetSha: d122aff24a6a466849618c38cdc38bff052f4127
@@ -123,35 +126,73 @@ radar:
     focusQueries:
       - Noël à Chambord 2026
       - Chambord Noël enfants
+sources:
+  - title: Domaine national de Chambord - Noël à Chambord, Le Noël gourmand de Gargantua
+    url: https://www.chambord.org/fr/agenda/noel-au-chateau-chambord/
+    accessedAt: 2026-12-29
+  - title: Domaine national de Chambord - Spectacle Le Réveillon de Gargantua
+    url: https://www.chambord.org/programme/spectacle/spectacle-le-reveillon-de-gargantua
+    accessedAt: 2026-12-29
+  - title: Domaine national de Chambord - Communiqué Noël gourmand du 2 novembre 2026
+    url: https://www.chambord.org/assets/n/848efa4a/noel_2026_communique_de_presse.pdf
+    accessedAt: 2026-12-29
+  - title: Domaine national de Chambord - Horaires, accès et services
+    url: https://www.chambord.org/informations-pratiques/horaires-et-lieux
+    accessedAt: 2026-12-29
+  - title: Domaine national de Chambord - Tarifs d'entrée
+    url: https://www.chambord.org/en/informations-pratiques/tarifs
+    accessedAt: 2026-12-29
 ---
 
-## Mission retenue
-Refresh de l'article Noël à Chambord 2026, publié le 7 septembre 2026 et non actualisé depuis, alors que l'événement court jusqu'au 17 janvier 2027. L'article actuel parle surtout des week-ends de décembre, déjà passés, et ignore le spectacle familial des vacances.
+<!-- article-image-credit -->
+*Photo: [Arrnicel](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chambord_sous_la_neige_(2).jpg) - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Pourquoi cette mission
-Signal Search Console : article en baisse rapide, 40 impressions du 18 au 20 décembre puis 13 du 25 au 27 décembre, cause non établie. La justification n'est pas la baisse seule : le programme officiel a été précisé depuis septembre et plusieurs informations décisives manquent ou sont périmées, avec des échéances proches (animations nature jusqu'au 30 décembre, spectacle et animations Cavalcade jusqu'au 2 janvier). Les autres articles en baisse rapide examinés avant celui-ci sont récents ou déjà actualisés fin décembre, sans lacune comparable.
+Noël à Chambord se poursuit jusqu'au 17 janvier 2027 avec l'édition « Le Noël gourmand de Gargantua », inspirée de l'univers de Rabelais. Pour une famille, le jour choisi change vraiment la visite: jusqu'au 2 janvier, le spectacle et les animations des vacances sont encore au programme; après, il reste surtout les décors, l'exposition et les jeux anciens, dans un château plus calme.
 
-## Décision du lecteur
-Savoir, pour une visite entre le 29 décembre et le 17 janvier, ce que les enfants verront vraiment selon le jour choisi, ce qui a déjà pris fin, et si le billet jumelé château et spectacle est préférable à la seule entrée, compte tenu des gratuités enfants.
+Deux fermetures sont à connaître avant de partir. Depuis le 1er décembre 2026, la chambre de François Ier, la garde-robe, le cabinet de travail et la salle du roi sont fermés au public; l'oratoire de François Ier reste accessible. Le Logis des enfants est lui aussi fermé jusqu'à nouvel ordre, d'après le domaine. Pour la visite permanente, les poussettes et l'accessibilité, notre guide du [château de Chambord avec des enfants](/articles/sorties/chateau-de-chambord-en-famille-tarifs-2026-activites-et-conseils-de-visite/) reste utile, mais ne comptez donc pas sur le Logis des enfants lors de cette sortie de Noël.
 
-## Faits à traiter
-- Ajouter le spectacle « Le Réveillon de Gargantua » : du 19 décembre 2026 au 2 janvier 2027, sauf 25 décembre et 1er janvier, séances à 11 h et 15 h (11 h et 14 h les 24 et 31 décembre), durée 1 heure, tout public, accessible aux personnes en situation de handicap, 300 places. Revérifier la grille complète du billet jumelé par âge et par résidence EEE ou hors EEE avant tout prix affirmé : le communiqué officiel annonce 36,50 €, 20 € et 16 € selon l'âge, à confirmer ligne par ligne.
-- Distinguer ce qui reste après Noël : animations de la compagnie Cavalcade jusqu'au 2 janvier incluses dans l'entrée, animations nature jusqu'au 30 décembre, carrousel et jeux du XVIe au XVIIIe siècle jusqu'au 17 janvier, espace Autour du Puits de 12 h à 19 h pendant les vacances scolaires. Ne plus présenter comme à venir les lectures de contes (terminées le 20 décembre), la rencontre avec le Père Noël (terminée le 23 décembre) ni les activités Renaissance (terminées le 13 décembre).
-- Signaler la fermeture de l'aile royale depuis le 1er décembre 2026 : chambre de François Ier, garde-robe, cabinet de travail et salle du roi fermés, oratoire accessible. Vérifier aussi l'état du Logis des enfants, annoncé fermé jusqu'à nouvel ordre sur le site officiel, avant de renvoyer vers le guide permanent.
-- Revérifier les horaires du 29 décembre au 17 janvier sur la page officielle des horaires : l'article annonce 9 h à 18 h jusqu'au 2 janvier puis 9 h à 17 h du 3 au 17 janvier avec fermeture le lundi 11 janvier, mais la page officielle consultée le 29 décembre donne des indications contradictoires pour le 3 janvier et ne liste que les lundis 18 et 25 janvier comme fermés. Trancher avec la source officielle à jour, sans recopier l'ancienne version.
-- Préserver ce qui reste vrai et utile : thème Gargantua, exposition « Les Festins de Chambord » au deuxième étage sans supplément au droit d'entrée, gratuités moins de 18 ans et 18-25 ans selon justificatif, parking 8 € et distances P0, P2, P3, conseil d'arrivée le matin. Revérifier tarifs d'entrée EEE et hors EEE avant republication.
+## Quel jour choisir selon ce qui reste au programme?
 
-## Sources de départ
-- Domaine national de Chambord, page Noël : https://www.chambord.org/fr/agenda/noel-au-chateau-chambord/
-- Domaine national de Chambord, spectacle Le Réveillon de Gargantua : https://www.chambord.org/programme/spectacle/spectacle-le-reveillon-de-gargantua
-- Domaine national de Chambord, communiqué Noël gourmand du 2 novembre 2026 : https://www.chambord.org/assets/n/848efa4a/noel_2026_communique_de_presse.pdf
-- Domaine national de Chambord, horaires et lieux : https://www.chambord.org/informations-pratiques/horaires-et-lieux
+Les 29 et 30 décembre offrent le programme le plus complet: spectacle « Le Réveillon de Gargantua », danses, musique et escrime de la compagnie Cavalcade incluses dans le billet d'entrée, animations nature sur le festin des animaux de la forêt jusqu'au 30 décembre, jeux du XVIe au XVIIIe siècle et carrousel au pied du château.
 
-## Affiliation
-Le lien Klook existant couvre l'entrée château et jardins, avec exposition temporaire selon l'article actuel : le conserver pour ce seul usage après revérification de l'offre exacte, et ne jamais le présenter comme donnant accès au spectacle, qui relève du billet jumelé officiel. Aucun nouvel hébergement n'est retenu dans ce brief ; si la phase suivante en ajoute un, il devra être vérifié pour une famille près de Chambord selon les règles partenaires.
+Le 31 décembre, le spectacle joue à 11h et 14h et le château ferme à 16h: une visite du matin, sans les animations nature déjà terminées, convient mieux qu'une arrivée en début d'après-midi. Le château est fermé le 1er janvier. Le 2 janvier est le dernier jour du spectacle et des animations Cavalcade.
 
-## Continuations internes
-- Le guide permanent du château de Chambord en famille prend le relais sur la visite hors Noël, les poussettes et l'accessibilité : ne pas le redévelopper ici, mais corriger le renvoi si le Logis des enfants reste fermé.
+Du 3 au 17 janvier, les décors de Noël, les illuminations, les jeux anciens et le carrousel restent en place jusqu'au 17 janvier. L'exposition « Les Festins de Chambord », au deuxième étage, reconstitue quatre tables emblématiques de l'histoire du château et se visite sans supplément au droit d'entrée. L'espace de restauration Autour du Puits, face au château, ouvre de 12h à 19h pendant les vacances scolaires, avec un chocolat chaud préparé à la manière de la Renaissance.
+
+En revanche, ne promettez plus aux enfants les lectures de contes, terminées le 20 décembre, la rencontre avec le Père Noël, terminée le 23 décembre, ni les activités Renaissance, terminées le 13 décembre.
+
+## Le spectacle vaut-il le billet jumelé?
+
+« Le Réveillon de Gargantua » se joue jusqu'au 2 janvier, sauf le 1er janvier, à 11h et 15h, et à 11h et 14h le 31 décembre. Le spectacle dure 1 heure, en français, pour tout public, avec 300 places; le domaine le présente comme accessible aux personnes en situation de handicap. Il mêle humour, cascades comiques, musiques de la Renaissance et effets visuels autour des proverbes et des aventures de Gargantua.
+
+Le billet jumelé comprend l'entrée du château et des jardins à la française, plus une place de spectacle. Le domaine annonce des tarifs de départ de 36,50 € pour un adulte à partir de 26 ans, 20 € pour les 18-25 ans et 16 € pour les moins de 18 ans, avec un détail selon la résidence dans l'Espace économique européen ou hors EEE à vérifier au moment de l'achat. Pour deux adultes et deux enfants aux tarifs annoncés, le jumelé revient à 105 €, contre 42 € pour la seule entrée des deux adultes, les enfants entrant gratuitement. Le spectacle coûte donc 63 € de plus à cette famille: il se justifie si les enfants tiennent 1 heure de spectacle et si vous venez avant le 3 janvier, beaucoup moins si votre priorité est de déambuler librement entre décors et animations Cavalcade déjà incluses dans l'entrée.
+
+Pour l'entrée seule, le [billet pour le château de Chambord sur Klook](https://tp.media/r?campaign_id=137&marker=728434&p=4110&sub_id=fam_space&trs=568297&u=https%3A%2F%2Fwww.klook.com%2Factivity%2F92988-chateau-de-chambord-ticket%2F) couvre l'accès au château; il ne donne pas accès au spectacle, qui relève du billet jumelé du domaine.
+
+## Combien coûte l'entrée seule pour une famille?
+
+L'entrée château et jardins coûte 21 € pour un adulte ressortissant ou résident d'un pays de l'Espace économique européen, sur présentation d'un justificatif, et 31 € pour un visiteur qui n'est ni ressortissant ni résident de l'EEE. Le tarif réduit est de 18,50 € en EEE et de 28,50 € hors EEE, sur justificatif.
+
+Les moins de 18 ans bénéficient de la gratuité en visite individuelle sur présentation d'un justificatif. Les 18-25 ans ressortissants de l'Union européenne, ainsi que les ressortissants ou résidents de l'EEE dans cette tranche d'âge, bénéficient également de la gratuité. Gardez les justificatifs de toute la famille à portée de main, y compris pour les enfants.
+
+## Horaires: jusqu'au 2 janvier, puis le rythme de janvier
+
+Jusqu'au 2 janvier 2027, le château et les jardins ouvrent de 9h à 18h, avec une fermeture avancée à 16h le 31 décembre et une fermeture le 1er janvier. Du 4 au 17 janvier, l'ouverture passe de 9h à 17h. Contrairement à ce qui avait été annoncé plus tôt, le château n'est pas fermé le lundi 11 janvier: les fermetures du lundi listées par le domaine sont les 18 et 25 janvier, après la fin de Noël à Chambord. Pour le dimanche 3 janvier, les rubriques horaires du site officiel ne concordent pas entre 17h et 18h; prévoyez une fin de visite à 17h et vérifiez avant de partir.
+
+La dernière entrée est possible jusqu'à 30 minutes avant la fermeture, et les jardins à la française ferment aussi 30 minutes avant le château. Avec de jeunes enfants, arriver le matin reste le choix le plus confortable: visite des salles avant l'affluence, spectacle de 11h ou pause au milieu de la journée, puis animations et carrousel l'après-midi. Si vous choisissez la séance de 15h, gardez la matinée pour le château et les décors plutôt que de tout reporter après le spectacle.
+
+## Parking: prévoir 8 € et quelques minutes de marche
+
+Les parkings de Chambord sont ouverts 24h/24 et sans réservation. Pour une voiture de moins de 2,10 m, les parkings P0, P2 et P3 coûtent 8 € par jour. Le P0 se situe à environ 600 m du château, le P2 à 750 m et le P3 à 850 m. Une fois sorti du parking, il faut repayer pour y rentrer: mieux vaut donc emporter dès l'arrivée ce dont les enfants auront besoin.
+
+Avec une poussette ou de jeunes enfants, le P0 est le plus simple lorsqu'il reste de la place. Le paiement peut se faire par carte aux bornes automatiques, et le domaine conseille de régler le stationnement dès l'arrivée.
+
+L'adresse à saisir pour l'itinéraire est [Château de Chambord, 41250 Chambord](https://www.google.com/maps/search/?api=1&query=Chateau+de+Chambord+41250+Chambord).
+
+## Le choix le plus simple avec des enfants
+
+Pour la journée la plus complète, venez le 29 ou le 30 décembre, ou le 2 janvier au plus tard, arrivez le matin et décidez du billet jumelé en connaissance de cause: le spectacle est le vrai plus de ces vacances, mais il se paie aussi pour les enfants pourtant gratuits à l'entrée. Pour découvrir le château décoré au calme, un jour entre le 4 et le 17 janvier suffit, avec l'exposition et les jeux anciens, à condition de ne pas attendre le spectacle ni les animations des vacances.
 
 ## Article source exact à préserver et améliorer
 
