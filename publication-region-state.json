@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261230-2254-sujet-un-premier-bapteme-de-plongee-en-famille-a-saint-gilles-les-bain",
+  "lastProcessedCommit": "7bc652cf97989ac6fce16cca4967f907cfcca765"
 }
