@@ -99,9 +99,11 @@ jobs:
             local channel="${1:-departement}"
             local state_name="publication-state.json"
             local runtime_name="publication-runtime.md"
+            local request_name="publication-request.md"
             if [ "$channel" = "region" ]; then
               state_name="publication-region-state.json"
               runtime_name="publication-region-runtime.md"
+              request_name="publication-region-request.md"
             fi
             git checkout -B publication-runtime-source origin/master
             git reset --hard origin/master
@@ -121,7 +123,8 @@ jobs:
                 git checkout -B publication-ready origin/main
                 printf '{\n  "phase": 1\n}\n' > "$state_name"
                 cp "$RUNNER_TEMP/$runtime_name" "$runtime_name"
-                git add "$state_name" "$runtime_name"
+                printf '# Ready\n' > "$request_name"
+                git add "$state_name" "$runtime_name" "$request_name"
                 if git diff --cached --quiet; then
                   exit 0
                 fi
