@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -16,7 +16,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "voyages"
@@ -39,7 +39,7 @@ reviewAt: "2027-01-15"
 
 À Croix, entre Lille et Roubaix, une longue façade de briques jaunes de 60 mètres se reflète dans un miroir d'eau. C'est la Villa Cavrois, la maison que l'architecte Robert Mallet-Stevens a conçue pour l'industriel textile Paul Cavrois, sa femme et leurs sept enfants. Inaugurée le 5 juillet 1932, classée monument historique, restaurée par l'État et gérée par le Centre des monuments nationaux, elle est ouverte au public depuis 2015.
 
-Pour une famille, son intérêt tient à une chose simple: ce n'est pas un musée d'architecture abstrait. C'est une maison de famille nombreuse, pensée pièce par pièce pour la vie quotidienne. On y suit qui dormait où, qui mangeait où, et comment on organisait les journées de sept enfants. La visite libre dure en moyenne une heure, selon les [informations pratiques officielles](https://www.villa-cavrois.fr/en/visit/practical-information). C'est un format tenable même avec de jeunes enfants, à condition de préparer le point qui fâche: les poussettes sont interdites à l'intérieur.
+Pour une famille, son intérêt tient à une chose simple: ce n'est pas un musée d'architecture abstrait. C'est une maison de famille nombreuse, pensée pièce par pièce pour la vie quotidienne. On y suit qui dormait où, qui mangeait où, et comment on organisait les journées de sept enfants. La visite libre dure en moyenne une heure, selon les informations pratiques officielles. C'est un format tenable même avec de jeunes enfants, à condition de préparer le point qui fâche: les poussettes sont interdites à l'intérieur.
 
 ## Une maison organisée comme une petite ville
 
@@ -69,7 +69,7 @@ Le billet donne accès à l'ensemble du monument et à son parc. Comptez donc l'
 
 La villa est ouverte du 2 janvier au 31 décembre, de 10 h à 18 h, et fermée le lundi. Le dernier accès a lieu 45 minutes avant la fermeture. Fermetures annuelles: le 1er janvier, le 1er mai et le 25 décembre.
 
-Le billet individuel coûte 11 euros. Les moins de 18 ans entrent gratuitement, comme les 18-25 ans ressortissants de l'Union européenne ou résidents réguliers, les personnes handicapées et leur accompagnateur, et les demandeurs d'emploi sur présentation d'une attestation de moins de 6 mois. Pour deux parents avec des enfants de moins de 18 ans, la sortie revient donc à 22 euros.
+Le billet individuel coûte 11 euros. Les moins de 18 ans entrent gratuitement, comme les 18-25 ans ressortissants de l'Union européenne ou résidents réguliers, les personnes handicapées et leur accompagnateur, et les demandeurs d'emploi sur présentation d'une attestation de moins de 6 mois. Pour deux parents avec des enfants de moins de 18 ans, la sortie revient donc à 22 euros. Vous pouvez réserver votre [billet d'entrée à la Villa Cavrois](https://www.tiqets.com/fr/billets-villa-cavrois-l146118/) à l'avance et le présenter sur votre téléphone le jour de la visite, ce qui évite l'attente à la billetterie les jours d'affluence.
 
 Le premier dimanche du mois, l'entrée est gratuite pour tous en janvier, février, mars et novembre. C'est le bon plan du lieu, avec un revers prévisible: l'affluence. Si vous visez un de ces dimanches, arrivez à l'ouverture.
 
@@ -85,6 +85,10 @@ En transports en commun, le tramway R, arrêt Villa Cavrois, laisse ensuite envi
 
 En voiture, le stationnement autour de la villa est limité. Respectez les places autorisées du quartier résidentiel, et prévoyez une marge si vous venez un dimanche de gratuité.
 
+## Dormir à Croix pour en faire un week-end
+
+Si vous venez de plus loin, dormir sur place permet d'enchaîner la villa et La Piscine de Roubaix sans courir. À Croix même, [Le Pigeonnier](https://www.expedia.fr/Lille-Hotels-Le-Pigeonnier.h23565815.Hotel-Information), au 12 allée du Manoir, propose une suite familiale de deux chambres pour quatre personnes, avec parking gratuit sur place: un vrai atout dans ce quartier résidentiel où stationner est compliqué, et la villa est à quelques minutes à pied. Vérifiez la composition exacte et les conditions au moment de réserver, selon l'âge de vos enfants.
+
 ## Les contraintes à connaître avant de partir
 
 Les poussettes ne sont pas autorisées dans la villa. Elles doivent être laissées devant l'entrée principale, sous l'auvent, à l'intérieur du parc. Avec un bébé, le porte-bébé change vraiment la visite.
@@ -93,9 +97,27 @@ Les chiens ne sont pas admis, ni dans le parc ni dans la villa, hors chiens guid
 
 Enfin, ne visez pas la fin de journée au plus juste: dernier accès 45 minutes avant 18 h, évacuation 15 minutes avant la fermeture. Pour une visite d'une heure avec des enfants, arriver avant 16 h 30 garde une vraie marge.
 
-## Affiliation et parcours du lecteur
+## Lecture éditoriale
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -131,29 +153,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -178,18 +190,8 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
-Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
