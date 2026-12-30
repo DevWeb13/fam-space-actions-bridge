@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261230-1454-sujet-la-villa-cavrois-a-croix-nord-en-famille-dans-la-categorie-voyag",
+  "lastProcessedCommit": "b7c0125a38b85c6be43cd61e1f948dc26ad9b867"
 }
