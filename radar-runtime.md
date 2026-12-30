@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 2/3
+# Radar Fam Space - Phase 3/3
 
 ## Mission
 
@@ -8,24 +8,34 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 2/3
+# Radar - Phase 3/3
 
-Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
+Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
 
-Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
+Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
 
-Suis le diagnostic éditorial du brief:
-- `rank_loss`: réponds mieux aux intentions réellement en recul;
-- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
-- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
-- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
-- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
+Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
 
-Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
+Ensuite:
+- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
+- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
+- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
+- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
+- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
+- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
+- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
+- ne force ni longueur ni affiliation.
 
-Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
 
-Applique directement les règles partenaires ci-dessous.
+Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
+- `summary`: contrôles et corrections réellement effectués;
+- `sources`: URLs factuelles revérifiées;
+- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
+
+**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
+
+## Règles partenaires
 
 ### Partenaires disponibles
 
@@ -61,13 +71,6 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-
-Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
-
-Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
-
-Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
-
 ## Candidat validé de la phase précédente
 
 ---
@@ -87,9 +90,22 @@ keywords:
 sources:
   - title: Festival International des Jeux de Cannes, site officiel
     url: https://www.festivaldesjeux-cannes.com/
+    accessedAt: 2026-12-30
+  - title: Billetterie, Festival International des Jeux de Cannes
+    url: https://www.festivaldesjeux-cannes.com/participer/billetterie/
+    accessedAt: 2026-12-30
+  - title: FAQ, Festival International des Jeux de Cannes
+    url: https://www.festivaldesjeux-cannes.com/acces-infos-pratiques/faq/
+    accessedAt: 2026-12-30
+  - title: Privilege Pass, Festival International des Jeux de Cannes
+    url: https://www.festivaldesjeux-cannes.com/en/take-part/the-privilege-pass/
+    accessedAt: 2026-12-30
+  - title: Calendrier des vacances scolaires 2026-2027, Service-Public.fr
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F31952
+    accessedAt: 2026-12-30
 radar:
   schemaVersion: 1
-  phase: 1
+  phase: 2
   mode: opportunity
   slug: festival-international-des-jeux-de-cannes-2027-en-famille-quel-billet-choisir-et-comment-profiter-des-jeux-avec-des-enfants
   decision: Choisir le bon jour et le bon billet pour la 40e édition du Festival International des Jeux de Cannes, et organiser une journée de jeux au Palais des Festivals que les enfants peuvent réellement tenir
@@ -99,33 +115,58 @@ radar:
     dataThrough: 2026-12-28
     signal: seasonal_opportunity
     basis: Opportunité saisonnière vérifiée via « Festival International des Jeux de Cannes, site officiel »; aucune page forte GSC n'est requise.
+eventEndsAt: 2027-02-28
 ---
 
-## Mission retenue
-Le Festival International des Jeux de Cannes, plus grand festival ludique francophone selon son organisateur, tient sa 40e édition au Palais des Festivals, du vendredi 26 au dimanche 28 février 2027. Aucun article Fam Space ne traite de ce festival : les recherches sur le site ne renvoient que la page destination Cannes. Aucun refresh du snapshot n'était réellement justifié avant cette mission : les articles en chute rapide lus en entier (Ravioles du Dauphiné, Tsingoni, Lagon de Mayotte, composteur en Charente-Maritime, LAEP dans l'Yonne) sont complets, sans lacune indépendante vérifiée, avec des signaux incertains ou déjà traités mi-décembre ; les baisses des articles de Noël relèvent de la fin de saison.
+Le Festival International des Jeux tient sa 40e édition au Palais des Festivals de Cannes, 1 boulevard de la Croisette, du vendredi 26 au dimanche 28 février 2027, de 10 h à 19 h, avec un dernier accès à 18 h. L'organisateur le présente comme le plus grand festival ludique francophone. Des milliers de jeux de société sont en libre accès, animés par des professionnels, avec des nouveautés, des avant-premières, des expositions et des tournois.
 
-## Pourquoi cette mission
-Édition anniversaire (40e), en plein week-end des vacances d'hiver pour les zones A et B, avec une règle tarifaire qui change le budget des familles : les moins de 16 ans entrent gratuitement. Le sujet sert directement le lectorat jeux de Fam Space et laisse deux mois pour préparer la visite.
+Le week-end tombe pendant les vacances d'hiver des zones A et B. Cannes est en zone B, en vacances du 20 février au 8 mars 2027. Vous avez donc le temps de préparer la visite, et deux règles méritent d'être connues avant d'acheter : les moins de 16 ans entrent gratuitement, mais toute sortie du festival est définitive avec un billet jour.
 
-## Décision du lecteur
-Savoir quel jour venir, quel billet prendre pour chaque membre de la famille, et comment organiser la journée sur place selon l'âge des enfants.
+## Quel billet prendre pour chaque âge
 
-## Faits à traiter
-- Dates et lieu officiels : du 26 au 28 février 2027, Palais des Festivals, 1 boulevard de la Croisette, horaires annoncés de 10 h à 19 h, dernier accès à 18 h, à revérifier sur les pages officielles billetterie et infos pratiques.
-- Billet jour à 10 € dès 16 ans ; moins de 16 ans gratuits, mais billet gratuit à prendre uniquement en même temps qu'un billet plein tarif ; bébés de moins d'un an sans billet ; pièce d'identité des mineurs demandée à l'entrée et accompagnement par un adulte obligatoire, à confirmer sur la FAQ officielle.
-- Avec un billet jour, toute sortie serait définitive : point décisif pour organiser repas et pauses avec de jeunes enfants, à confirmer.
-- Pass Privilège : accès dès le jeudi 25 février à 14 h et entrée à 9 h les autres jours ; certaines formules déjà annoncées épuisées mi-décembre, état à revérifier sans affirmer de disponibilité.
-- Programme détaillé 2027 pas encore publié au moment du choix : ne pas promettre d'animations précises ; As d'Or et Nuits du Off seulement si l'organisateur les confirme pour 2027.
-- Accès : Palais à moins de 10 minutes à pied de la gare de Cannes selon l'organisateur ; stationnement et navettes à vérifier.
+Le billet jour coûte 10 € dès 16 ans, pour le vendredi, le samedi ou le dimanche. Il s'achète sur la [billetterie officielle du festival](https://www.festivaldesjeux-cannes.com/participer/billetterie/).
 
-## Sources de départ
-Site officiel du festival (accueil consulté : édition anniversaire 40e confirmée) : https://www.festivaldesjeux-cannes.com/ ; ses pages billetterie, Pass Privilège, FAQ et accès feront foi pour les tarifs et les règles d'entrée.
+Les moins de 16 ans entrent gratuitement, à une condition : leur billet gratuit se prend uniquement en même temps qu'un billet plein tarif, sur la billetterie en ligne. Un enfant sans adulte accompagnant se verra refuser l'entrée, et une pièce d'identité du mineur est obligatoire et demandée à l'entrée. Prévoyez donc la carte d'identité ou le passeport de chaque enfant, même petit. Seuls les bébés de moins d'un an sont dispensés de billet.
 
-## Affiliation
-Billets : billetterie officielle uniquement, aucune offre partenaire vérifiée, aucun lien partenaire à inventer. Hébergement : piste secondaire booking.com ou expedia.fr pour un week-end à Cannes près du Palais, établissement et fiche à vérifier avant tout nom cité, tarifs et disponibilités au conditionnel.
+Le billet jour pour les personnes à mobilité réduite coûte 8 €, sur justificatif, et se demande uniquement par courriel à la billetterie. Les personnes à mobilité réduite disposent aussi d'un accès dédié à l'entrée.
 
-## Continuations internes
-La page destination Cannes en famille prendra le relais pour le reste du séjour (Croisette, Suquet, îles de Lérins) : ne pas redévelopper ces visites dans l'article. Les guides Jeux et Cadeaux de Fam Space peuvent servir de prolongement pour retrouver à la maison les jeux découverts au festival.
+Tous les billets sont non remboursables et non échangeables. Ils ne sont pas nominatifs, vous pouvez donc les offrir. Le jour J, présentez votre e-ticket en version papier ou sur téléphone. Sur place, le règlement se fait par carte bancaire à la billetterie du festival et en espèces à l'Office du Tourisme.
+
+Concrètement, une famille de deux adultes et deux enfants de moins de 16 ans paie 20 € la journée, à condition de prendre les quatre billets dans la même commande.
+
+## Le Pass Privilège ne sert que si vous restez plusieurs jours
+
+Le Pass Privilège ouvre le festival dès le jeudi 25 février à 14 h, puis dès 9 h au lieu de 10 h les trois autres jours. Il donne un accès prioritaire et, surtout, des entrées et sorties illimitées, avec un bracelet remis sur place. Si le bracelet est perdu, il faut racheter un pass, dans la limite des places disponibles.
+
+Au 30 décembre 2026, la page officielle affiche épuisées les trois formules adultes : le pass à 51 € (dès 12 ans), le Pass + à 68 € et le Pass As d'Or à 87 €, qui comprenaient notamment un jeu spécial du festival, et pour le plus cher une place à la cérémonie des As d'Or 2027. Reste le pass junior à 17 € pour les enfants de 3 à 11 ans, à demander au service billetterie, et un pass gratuit pour les moins de 3 ans. L'organisateur renvoie aussi vers la bourse de revente de billets agréée par le Palais des Festivals pour les formules épuisées. Vérifiez l'état des ventes au moment de votre achat, il peut évoluer.
+
+Le calcul reste simple : pour une seule journée en famille, le billet jour suffit. Trois billets jour coûtent 30 € par adulte, contre 51 € pour le pass. Le pass ne se justifie que si les entrées et sorties libres ou l'heure d'avance le matin comptent vraiment pour vous.
+
+## La règle qui organise toute la journée : on ne ressort pas
+
+Avec un billet jour, toute sortie est définitive. Pas de pause déjeuner en ville, pas de retour à l'hôtel pour la sieste, pas d'aller-retour à la voiture. Organisez donc la journée à l'intérieur du Palais.
+
+Pour les repas, la nourriture extérieure est interdite dans le festival. Sont acceptés les bouteilles et gourdes d'eau de 50 cl maximum, le nécessaire pour bébé et les repas ou encas liés à une pathologie, avec un certificat médical. Sur place, des foodtrucks sont installés au cœur du Village Festival et sur la Terrasse du Palais, et des espaces de restauration et de snacking ouvrent dans chaque hall. La terrasse du Palais accueille aussi des animations et un espace restauration pour cette édition anniversaire.
+
+Pour les tout-petits, un point change tout : les poussettes doivent obligatoirement être déposées en consigne à l'entrée, comme les casques, les trottinettes et les sacs à dos volumineux. Prévoyez un porte-bébé ou une écharpe pour un enfant qui ne tient pas encore une journée entière debout.
+
+À chaque entrée, comptez aussi la fouille des sacs et le passage aux détecteurs de métaux, dans le cadre du plan Vigipirate. Arrivez un peu en avance, surtout le matin à l'ouverture.
+
+## Quel jour choisir, et comment se passent les parties
+
+Le festival dure trois jours, et le programme détaillé 2027 n'est pas encore publié au 30 décembre 2026. Ne promettez donc pas une animation précise à vos enfants. Ce qui est confirmé suffit déjà : jeux de société en libre accès, mais aussi jeux vidéo, grands classiques, jeux de rôle, escape games, cartes à collectionner, jeux de construction et ateliers créatifs selon la FAQ de l'organisateur. Les jeux présentés s'essaient sur place, animés par des professionnels, et les coups de cœur s'achètent sur les stands ou dans les boutiques du festival.
+
+Si votre emploi du temps le permet, le vendredi est le choix le plus souple : c'est un jour de semaine, même si les zones A et B sont en vacances. Le samedi concentre logiquement le plus de monde. Le dimanche convient si vous visez une journée plus courte, en gardant en tête la fermeture à 19 h et le dernier accès à 18 h.
+
+Quand un espace affiche complet, l'organisateur conseille de visiter un autre lieu du festival et de revenir plus tard : il assure qu'au cours de la journée, chacun peut accéder à l'ensemble des activités proposées. Arrivez donc avec deux ou trois envies par enfant plutôt qu'un programme serré, et laissez les parties se décider sur place selon l'âge et la fatigue.
+
+## Venir au Palais des Festivals
+
+Le Palais se trouve au début de la Croisette. Selon l'organisateur, il est à moins de 10 minutes à pied de la gare de Cannes : le train est l'option la plus simple pour une journée, sans stationnement à chercher. Si vous restez le week-end, dormez dans le centre pour tout faire à pied entre la gare, le Palais et la Croisette.
+
+Pour un séjour en famille, l'ibis Cannes Centre, 8 rue Marceau, annonce des chambres communicantes pour les familles et un lit bébé sur demande, à 10 minutes à pied du Palais et à 3 minutes de la gare selon l'hôtel. Les prix et les disponibilités pour le week-end du festival se vérifient au moment de la réservation : en pleine période de vacances et d'édition anniversaire, réservez tôt.
+
+Pour le reste du séjour, notre [guide de Cannes en famille](/destinations/provence-alpes-cote-d-azur/alpes-maritimes/cannes/) couvre le Suquet, la Croisette et les sorties autour du Palais, et les [îles de Lérins en famille](/articles/voyages/iles-de-lerins-en-famille-quelle-ile-choisir-et-comment-organiser-la-traversee/) font une belle journée de plein air si vous prolongez le week-end après le festival.
 
 ## Contexte éditorial ciblé pour le maillage et les doublons
 
