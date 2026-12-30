@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261230-1013-les-jardins-de-marqueyssac-en-famille-a-vezac-titre-de-travail-jardins",
+  "lastProcessedCommit": "7661c76bf19eea92daa8ddef62e5ef450a10dcaa"
 }
