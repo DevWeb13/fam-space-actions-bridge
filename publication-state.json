@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261230-0213-confiserie-florian-des-gorges-du-loup-a-pont-du-loup-tourrettes-sur-lo",
+  "lastProcessedCommit": "29168c1a474b36ea2d8e2f35e5cfbaa0514da7d5"
 }
