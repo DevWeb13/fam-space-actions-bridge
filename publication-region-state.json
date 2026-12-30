@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20261230-1854-salon-international-de-l-agriculture-2027-en-famille-le-retour-des-bov",
+  "lastProcessedCommit": "33609bfa001c4b5581e9cfdd9d53c0ad3e67057e"
 }
