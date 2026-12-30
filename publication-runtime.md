@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,87 +14,161 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Paris
 - Région: Île-de-France
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Salon international de l'Agriculture 2027 à Paris en famille : préparer sa visite avec des enfants.
-Titre de travail : « Salon de l'Agriculture 2027 à Paris en famille : animaux, billets et parcours selon l'âge des enfants »
-Angle principal : transformer une visite immense et fatigante en parcours réaliste pour une famille, en s'appuyant sur le retour des bovins en 2027 et sur Séraffine, la vache Ferrandaise égérie de l'édition.
-Le sujet est réel : c'est le grand salon agricole annuel de Paris, organisé à Paris Expo Porte de Versailles (1 place de la Porte de Versailles, 75015 Paris), autour de quatre univers : élevage, cultures et végétal, produits et saveurs des régions et du monde, services et métiers agricoles. L'édition 2027 se tient du samedi 27 février au dimanche 7 mars 2027, soit plus de 30 jours après le choix du sujet, ce qui laisse le temps de préparer la visite.
-
-## Besoin du lecteur
-Comprendre ce que les enfants y voient vraiment selon leur âge, choisir le bon jour et le bon moment pour éviter le pire de la foule, savoir quels billets prévoir et pour qui l'entrée est gratuite, organiser un parcours par pavillon sans vouloir tout faire, et anticiper les points pratiques d'une longue journée : accès à la Porte de Versailles, repas et dégustations, pauses, poussette et fatigue des plus petits.
-
-## Valeur éditoriale
-- Le retour des bovins en 2027, après leur absence à l'édition 2026, est l'information neuve de cette édition, confirmée par la page officielle consacrée aux animaux ; Séraffine, Ferrandaise du Puy-de-Dôme, en est l'égérie.
-- La matière enfant est précise côté officiel : ferme pédagogique, chiens et chats au pavillon 7.3, poneys et activités pour les enfants, 4 000 animaux annoncés sur la page d'accueil officielle.
-- Fam Space peut apporter ce que la page officielle ne fait pas : un ordre de visite par âge, les jours à privilégier en semaine pendant les vacances d'hiver, et une lecture honnête des tarifs. Point de vigilance pour la rédaction : la FAQ officielle indique encore une billetterie fermée et présente les tarifs de l'édition 2026 (17 € plein tarif, 9 € pour les 6-12 ans, gratuit pour les moins de 6 ans) ; ne pas présenter ces montants comme les tarifs 2027 tant que la billetterie 2027 n'est pas confirmée sur le site officiel.
-- Le sujet n'est pas un doublon : aucun article récent de la liste fournie ne traite du Salon de l'Agriculture.
-
-## Affiliation
-- Billets du Salon : aucune offre vérifiée chez les partenaires listés (getyourguide.com, tiqets.com, klook.com et secours) pour cet événement ; la vente passe par la billetterie officielle. Ne pas inventer de lien partenaire pour les billets.
-- Hébergement secondaire, pour les familles qui transforment la sortie en week-end : partenaire trip.com (secours hébergement), Hôtel Oceania Paris Porte de Versailles, 52 rue d'Oradour-sur-Glane, 75015 Paris, à quelques minutes à pied du parc des expositions. Fiche vérifiée par la recherche web : 250 chambres dont des chambres familiales et des suites, piscine intérieure chauffée, arrivée à partir de 15 h et départ jusqu'à 12 h, enfants bienvenus. URL exacte : https://uk.trip.com/hotels/paris-hotel-detail-730038/oceania-paris-porte-de-versailles/
-- Le même établissement et le Mercure Paris Vaugirard Porte de Versailles (69 boulevard Victor, 75015 Paris, face au parc des expositions, suites familiales) apparaissent aussi dans les résultats Booking.com retrouvés par la recherche web, mais aucune URL exacte de fiche Booking.com n'a été retournée lors de ce passage : ne retenir que la piste Trip.com ci-dessus, et formuler les prix et disponibilités de façon conditionnelle, à vérifier à la réservation.
-
-## Sources de départ
-- Site officiel du Salon, page d'accueil (dates 2027, Séraffine, quatre univers, adresse) : https://www.salon-agriculture.com/en
-- Site officiel, page « Je veux voir les animaux » (retour des bovins en 2027, ferme pédagogique, pavillon 7.3, poneys) : https://www.salon-agriculture.com/fr-FR/a-voir/parcours-de-visite/parcours-animaux
-- Site officiel, FAQ visiteurs (dates, horaires 9 h à 19 h, état de la billetterie et tarifs présentés) : https://www.salon-agriculture.com/en/pratical-information/visitor-faq
-- Site officiel, accessibilité (tarif réduit, achat en ligne ou aux caisses pour 2027) : https://www.salon-agriculture.com/fr-FR/infos-pratiques/accessibilite-pmr-rse
-- Office de tourisme de Paris, agenda de février 2027 (contexte des vacances et des autres rendez-vous) : https://parisjetaime.com/article/que-faire-a-paris-en-fevrier-a1036
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "Salon de l'Agriculture 2027 à Paris en famille: animaux, billets et parcours selon l'âge des enfants"
+subtitle: "Du 27 février au 7 mars 2027 à la Porte de Versailles, avec le retour des bovins et Séraffine en égérie"
+summary: "Préparer le Salon de l'Agriculture 2027 avec des enfants: animaux, pavillons à privilégier, billets, horaires et accès à la Porte de Versailles."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Salon de l'Agriculture 2027"
+  - "Salon de l'Agriculture en famille"
+  - "Paris avec des enfants"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Paris"
+  department: "Paris"
+  region: "Île-de-France"
+eventEndsAt: "2027-03-07"
+reviewAt: "2027-02-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Salon International de l'Agriculture, page d'accueil officielle"
+    url: "https://www.salon-agriculture.com/en"
+  - title: "Salon International de l'Agriculture, je veux voir les animaux"
+    url: "https://www.salon-agriculture.com/fr-FR/a-voir/parcours-de-visite/parcours-animaux"
+  - title: "Salon International de l'Agriculture, FAQ visiteurs"
+    url: "https://www.salon-agriculture.com/en/pratical-information/visitor-faq"
+  - title: "Salon International de l'Agriculture, un Salon accessible à tous"
+    url: "https://www.salon-agriculture.com/fr-FR/infos-pratiques/accessibilite-pmr-rse"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Le Salon International de l'Agriculture revient à Paris Expo Porte de Versailles, 1 place de la Porte de Versailles dans le 15e arrondissement, du samedi 27 février au dimanche 7 mars 2027, tous les jours de 9 h à 19 h. C'est le grand rendez-vous annuel des élevages, des cultures, des produits des régions et des métiers agricoles. Pour une famille, l'enjeu n'est pas de tout voir: avec 4 000 animaux annoncés et des pavillons très différents, une visite réussie se prépare comme un parcours, pas comme une course.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+L'édition 2027 a une vraie nouveauté pour les enfants: les bovins sont de retour, après leur absence en 2026. L'égérie est [Séraffine, une vache de race Ferrandaise venue du Puy-de-Dôme](https://www.salon-agriculture.com/en), reconnaissable à ses lunettes sur les visuels officiels. C'est un bon point de départ pour donner un fil à la journée, surtout avec des petits qui ont besoin d'un objectif simple: retrouver Séraffine, puis choisir deux ou trois pavillons, pas davantage.
+
+## Ce que les enfants voient vraiment, pavillon par pavillon
+
+Le parcours officiel des animaux donne une lecture claire des lieux, et il aide à choisir selon l'âge.
+
+Au pavillon 1, place aux animaux d'élevage: vaches, moutons, chèvres, cochons et volailles. C'est le cœur du Salon pour comprendre d'où viennent le lait, les fromages ou les œufs, et pour comparer des races que l'on ne croise jamais en ville. Avec des enfants de primaire, c'est souvent le pavillon le plus parlant, à condition d'arriver tôt, quand les allées sont encore respirables.
+
+Au pavillon 7.3, les chiens et les chats côtoient la [ferme pédagogique](https://www.salon-agriculture.com/fr-FR/a-voir/parcours-de-visite/parcours-animaux). Pour les moins de 6 ans, c'est probablement l'étape la plus adaptée: approcher les animaux de la ferme, observer à hauteur d'enfant, faire une pause dans le parcours sans quitter l'univers du Salon.
+
+Au pavillon 6, les chevaux, les ânes, les mulets et les poneys occupent l'espace. Les poneys et les activités pour les enfants permettent aux plus jeunes de découvrir le monde équestre au plus près. Avec des ados, ce pavillon se prête aussi à des échanges plus précis sur les races, les disciplines et les métiers.
+
+Au pavillon 7, les élevages du monde élargissent la visite, avec notamment les dromadaires et les lamas. C'est une bonne étape de fin de parcours, quand les enfants ont déjà leurs repères et peuvent profiter du dépaysement.
+
+Les deux autres univers complètent la journée sans être obligatoires: les cultures et le végétal pour souffler un peu, et les produits et saveurs des régions de France, d'outre-mer et du monde pour les dégustations. Avec des petits, mieux vaut traiter ces pavillons comme des haltes que comme des objectifs.
+
+## Choisir son jour et son rythme
+
+Neuf jours, c'est long, mais tous ne se valent pas pour une famille. La période tombe pendant les vacances d'hiver selon les zones: les week-ends et les après-midis risquent d'être les plus chargés. Si vous pouvez, visez un jour de semaine et une arrivée dès l'ouverture à 9 h. Vous verrez le pavillon 1 dans de meilleures conditions, puis vous pourrez ralentir.
+
+Un rythme réaliste avec des enfants:
+
+- Avant 6 ans: une demi-journée suffit souvent. Ferme pédagogique au 7.3, un passage au pavillon 1 pour les vaches et les moutons, une pause, puis sortie avant la fatigue.
+- De 6 à 12 ans: une journée est possible, avec deux pavillons animaux le matin, une vraie pause déjeuner, puis un seul objectif l'après-midi, par exemple les chevaux et les poneys.
+- Avec des ados: laissez-les choisir un univers en plus, produits des régions ou métiers agricoles au pavillon 4, et prévoyez du temps pour les échanges avec les éleveurs et les exposants.
+
+Dans tous les cas, prévoyez des pauses. Il n'y a pas de vestiaire ni de consigne au Salon, et les sacs à dos sont contrôlés à l'entrée: voyagez léger, surtout avec une poussette. Les animaux de compagnie ne sont pas admis, hors chiens d'assistance et animaux présentés.
+
+## Billets: ce qui est confirmé, et ce qui ne l'est pas encore
+
+Point important: à ce jour, la [billetterie 2027 n'est pas ouverte](https://www.salon-agriculture.com/en/pratical-information/visitor-faq). La FAQ officielle indique que la billetterie est fermée et présente les tarifs appliqués pour l'édition 2026. Ne les prenez donc pas pour les prix définitifs de 2027.
+
+À titre de repère seulement, les tarifs 2026 affichés par la FAQ étaient de 17 euros en plein tarif, 9 euros pour les enfants de 6 à 12 ans, avec entrée gratuite pour les moins de 6 ans. Un tarif famille en semaine, pour 2 adultes et 2 enfants, était affiché à 45 euros, et un tarif réduit étudiant à 10 euros. Ces montants devront être revérifiés dès l'ouverture de la billetterie 2027, avant de budgéter la sortie.
+
+La FAQ précise aussi que des caisses existent à l'entrée, mais que l'achat en ligne à l'avance fait gagner du temps. Les billets sont nominatifs: si vous en achetez plusieurs, ils porteront le nom de l'acheteur, sans empêcher chaque personne d'entrer avec le billet qui lui est transmis.
+
+Pour les personnes en situation de handicap, la page accessibilité annonce un tarif préférentiel à 12 euros, valable aussi pour l'accompagnateur, avec une nouveauté 2027: achat possible en ligne ou aux caisses, sur justificatif. Nous y revenons plus bas.
+
+Si vous venez de loin et transformez la sortie en week-end parisien, anticipez l'hébergement séparément, près de la Porte de Versailles ou le long de la ligne 12: le matin, chaque minute de trajet en moins compte avec des enfants.
+
+## Venir à la Porte de Versailles sans perdre une heure
+
+La FAQ officielle recommande les transports parisiens, et c'est le choix le plus simple en famille.
+
+En métro, la ligne 12 dessert directement la station Porte de Versailles, et la ligne 8 la station Balard. En tramway, les lignes T2 et T3a s'arrêtent à Porte de Versailles. En bus, la ligne 80 dessert Porte de Versailles et la ligne 39 les arrêts Desnouettes ou Porte d'Issy.
+
+En voiture, l'accès se fait par le périphérique, sortie Porte de Versailles, avec des parkings autour du parc des expositions. Avec des enfants et une poussette, gardez en tête que les abords sont très fréquentés les jours de forte affluence: partir plus tôt vaut mieux que chercher une place plus près.
+
+Pour manger, Paris Expo Porte de Versailles propose de nombreux points de restauration sur place, et les pavillons des produits et saveurs sont pensés pour goûter. Prévoyez tout de même de l'eau et un en-cas pour les enfants: entre deux pavillons, une petite faim n'attend pas la file d'un stand.
+
+## Accessibilité et visite avec un enfant en situation de handicap
+
+La [page officielle dédiée à l'accessibilité](https://www.salon-agriculture.com/fr-FR/infos-pratiques/accessibilite-pmr-rse) donne des repères précis. L'accueil dédié se trouve en porte A2, avec une entrée et une caisse spécifiques. Des places de stationnement réservées sont disponibles dans les parkings, sur présentation de la Carte Mobilité Inclusion mention stationnement.
+
+Sur place, vous trouverez des ascenseurs accessibles, des sanitaires adaptés, des espaces de repos et des points infos avec comptoirs adaptés. Plus de 20 fauteuils roulants mécaniques sont prêtés gratuitement à l'accueil, sous réserve de disponibilité. Les chiens d'assistance sont admis, avec leurs justificatifs.
+
+Deux services méritent d'être anticipés: une hôtesse pratiquant la langue des signes française accueille à l'espace dédié près de la porte A2, et l'association Souffleurs d'Images propose un accompagnement personnalisé et gratuit pour les visiteurs malvoyants ou non-voyants, sur réservation obligatoire et dans la limite des places. Un guide en Facile à Lire et à Comprendre pour 2027 est annoncé sur le site officiel pour début janvier. Des places réservées aux personnes à mobilité réduite sont aussi prévues dans les tribunes des rings du Concours Général Agricole.
+
+## Le parcours que nous ferions en famille
+
+Arrivée à 9 h par la ligne 12. Direction le pavillon 1 tant qu'il y a de l'espace, pour le retour des bovins et un salut à l'univers de Séraffine. Puis ferme pédagogique au 7.3 avant que les plus petits ne fatiguent. Pause déjeuner tôt, avant les files. L'après-midi, un seul choix: poneys au pavillon 6 pour les plus jeunes, élevages du monde au pavillon 7 ou dégustations des produits des régions pour les plus grands. Et une règle simple pour finir: partir quand les enfants ont encore envie de revenir l'année suivante.
+
+Le programme détaillé des animations, la liste des exposants et les horaires des concours 2027 ne sont pas encore publiés sur le site officiel. Revenez vérifier ces points, et les tarifs définitifs, avant votre visite: c'est la dernière étape d'une préparation réussie.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -123,4 +197,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
