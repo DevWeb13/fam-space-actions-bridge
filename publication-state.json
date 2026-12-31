@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261231-0214-angers-iceparc-en-famille-premiere-glisse-des-petits-seances-publiques",
+  "lastProcessedCommit": "8efb151dac77f133789e244b6e6cd462bd3e8f5e"
 }
