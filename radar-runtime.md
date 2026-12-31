@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 1/3
+# Radar Fam Space - Phase 2/3
 
 ## Mission
 
@@ -8,23 +8,22 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 1/3
+# Radar - Phase 2/3
 
-Tu es rédacteur en chef. Ta seule responsabilité est de choisir la meilleure mission du passage et de préparer un brief éditorial court. **Ne fais aucune plomberie Git et ne reconstruis aucune donnée GSC structurée.**
+Tu es journaliste web et responsable du parcours lecteur. Le candidat validé de phase 1 est fourni intégralement plus bas. Pour un refresh, l'article source exact est fourni intégralement plus bas.
 
-Le snapshot GSC du jour est déjà prêt lorsque cette phase commence. Utilise le catalogue compact et l'historique du bridge fournis dans ce runtime, puis utilise le contexte des travaux en cours fourni dans ce runtime. Contrôle seulement les articles nécessaires sur `master`, sans relire tout le catalogue fichier par fichier.
+Un refresh utilise l'ancien article comme référence interne, mais le résultat doit se lire comme un article actuel et autonome. Toute information encore vraie et utile doit rester, notamment prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques; une information fausse, périmée ou réellement redondante peut être retirée.
 
-Examine **en premier** les articles `refresh`, en commençant par ceux marqués `rapidDrop: true`. Ils ont gagné des impressions, puis leur visibilité a fortement diminué en quelques jours. Les articles récents ne doivent pas être pénalisés par leur âge. Les autres pertes significatives viennent ensuite.
+Suis le diagnostic éditorial du brief:
+- `rank_loss`: réponds mieux aux intentions réellement en recul;
+- `coverage_loss`: améliore la couverture utile sans présenter cela comme une perte de ranking;
+- `uncertain`: applique uniquement la raison éditoriale indépendante vérifiée;
+- `needs_query_check`: les recherches Google n'ont pas été diagnostiquées; applique uniquement la lacune éditoriale indépendante vérifiée, sans présenter la baisse d'impressions comme une perte de classement;
+- opportunity: construis l'article autour de la décision choisie en phase 1. Le titre, le sous-titre et le résumé de phase 1 sont des formulations de travail: réévalue-les à partir de l'article final au lieu de reprendre mécaniquement la formulation de la décision.
 
-Lis l'article source complet, ses sources et les requêtes GSC lorsqu'elles ont été diagnostiquées :
-- `rank_loss` : vérifier les intentions dont les positions ont réellement reculé ;
-- `coverage_loss` : examiner les recherches dont l'exposition diminue ;
-- `uncertain` ou `needs_query_check` : une chute d'impressions ne prouve pas la cause. Seule une lacune indépendante et vérifiée peut justifier une amélioration ;
-- `search_potential` : vérifier que la réponse et le titre correspondent réellement à l'intention.
+Utilise des sources directement responsables. Les sources utilisées figurent dans `sources` et sont liées dans le corps lorsqu'elles ne concurrencent pas une offre partenaire. Dans le frontmatter de l'article, `sources` est **une liste d'objets** avec `title` et `url` (et éventuellement `accessedAt` au format YYYY-MM-DD), jamais une liste d'URL seules. Ne pas confondre avec `radarReview.sources` de la phase 3, qui contient uniquement des URL. Aucun H1, tableau Markdown ou section Sources.
 
-**Ne choisis pas un refresh pour changer une date ou forcer un `updatedAt`.** Identifie ce qui serait concrètement meilleur pour la famille, tout en conservant ce qui fonctionne déjà.
-
-**Seulement si aucun article existant n'est réellement améliorable**, cherche un événement exceptionnel avec un fort potentiel d'intérêt et éventuellement d'affiliation. Vérifie ses sources officielles et recherche les doublons de sujet sur `master`, en complément des articles proches déjà listés, ainsi que les contenus Publication/Destination en cours. Ne multiplie pas les nouveaux articles sur de petits événements gratuits.
+Sélectionne l'information au lieu de l'épuiser. Une information importante doit normalement apparaître une seule fois: l'introduction, les sections et la fin ne doivent pas redire la même chose. Une conclusion n'est pas obligatoire si elle ne fait que résumer. La structure doit découler du sujet et il n'existe aucun objectif de longueur; arrête-toi lorsque le sujet est traité complètement, sans remplissage.
 
 Applique directement les règles partenaires ci-dessous.
 
@@ -63,1033 +62,329 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
 
-Le brief doit rester court et contenir uniquement ce qui aidera la rédaction:
+Sélectionne seulement les liens internes réellement utiles et vérifie les routes avant usage. Lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, donne uniquement le contexte nécessaire puis renvoie vers cette page au lieu de refaire son contenu. Dans le texte public, oriente simplement le lecteur vers cette page sans commenter l'organisation éditoriale entre les articles. Le maillage doit prolonger la lecture et réduire les répétitions entre articles, pas seulement ajouter des liens.
+
+Si du contenu temporaire est ajouté à un evergreen, utilise `reviewAt`; pour un événement pur, utilise `eventEndsAt`.
+
+Soumets le résultat via `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées, puis le corps complet. **Ne recopie pas les métadonnées inchangées, aucun bloc `radar`, aucune branche et aucun SHA.** La plomberie mécanique conserve le reste, normalise la syntaxe de la requête et préserve le diagnostic GSC, la cible, le slug et les champs protégés.
+
+## Candidat validé de la phase précédente
+
+---
+title: "Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille"
+subtitle: "Pochées aux carottes, gratinées aux poireaux ou dorées à la poêle: quelles ravioles et quelles quantités pour quatre ?"
+summary: Trois recettes de ravioles du Dauphiné pour quatre, avec les quantités adaptées aux accompagnements et les cuissons propres aux plaques fraîches et aux surgelées.
+slug: ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille
+status: published
+publishedAt: 2026-12-04T14:00:07+01:00
+updatedAt: 2026-12-15T21:36:25.684Z
+category: cuisine
+readingTime: 6
+location:
+  city: ""
+  department: Drôme
+  region: Auvergne-Rhône-Alpes
+topic:
+  key: cuisine|drome|ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille|2026
+  keywords:
+    - ravioles du Dauphiné
+    - recettes ravioles en famille
+    - cuisson ravioles
+    - gratin de ravioles aux poireaux
+image:
+  src: /images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille.webp
+  alt: Ravioles de Romans cuites, spécialité culinaire du Dauphiné
+sources:
+  - title: INAO - Raviole du Dauphiné
+    url: https://www.inao.gouv.fr/produit/raviole-du-dauphine-21896
+  - title: Drôme Tourisme - Comment déguster la Raviole du Dauphiné
+    url: https://www.drome-cestmanature.com/lactudrome/gastronomie/la-bonne-recette-pour-deguster-les-ravioles/
+  - title: Saint Jean - Ravioles du Dauphiné traditionnelles
+    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/20/fr
+  - title: Saint Jean - Cassolette de ravioles sauce au saumon
+    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/12/fr
+  - title: Saint Jean - Ravioles du Dauphiné IGP en gratin
+    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/4/fr
+  - title: Saint Jean - Ravioles frites
+    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/14/fr
+  - title: My Saint Jean - Ravioles du Dauphiné IGP quatre plaques 240 g
+    url: https://www.mysaintjean.fr/accueil/83-ravioles-du-dauphine-label-rouge-igp-4-plaques-240g-3266140062125.html
+  - title: My Saint Jean - Ravioles du Dauphiné surgelées détachées et portions
+    url: https://www.mysaintjean.fr/ravioles/16-ravioles-surgelees-3266140050788.html
+  - title: Saint Jean - Gamme de ravioles à poêler
+    url: https://www.saint-jean.fr/les-ravioles-a-poeler
+radar:
+  schemaVersion: 1
+  phase: 1
+  mode: refresh
+  targetPath: src/routes/articles/cuisine/(2026)/(12)/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/index.md
+  targetSha: 880348bfbf8153235de54b35fa059dcf4b3db93a
+  targetUrl: /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/
+  decision: Choisir vite la préparation adaptée au format de ravioles que l'on a et au temps dont on dispose, puis réussir la recette choisie pour quatre personnes
+  affiliationPotential: "Absence d'affiliation naturelle: recette à préparer à la maison, aucune offre partenaire à ajouter et aucun lien d'affiliation existant à conserver"
+  gsc:
+    retrievedAt: 2026-12-31T20:22:02.209Z
+    dataThrough: 2026-12-29
+    signal: coverage_loss
+    basis: "Visibilité récente : 312 impressions sur trois jours, puis 65 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.072), sans recul de classement comparable établi."
+    peakStart: 2026-12-05
+    peakEnd: 2026-12-07
+    recentStart: 2026-12-27
+    recentEnd: 2026-12-29
+    peakImpressions: 312
+    recentImpressions: 65
+    commonQueries: 1
+    positionDelta: 0.318
+    impressionRatio: 0.072
+    focusQueries:
+      - ravioles du dauphiné
+      - ravioles du dauphine
+      - les ravioles
+      - ravioles de romans
+      - ravioles de dauphiné
+---
 
 ## Mission retenue
-Le sujet et ce que c'est réellement.
+
+Recentrer l'article drômois sur sa valeur propre: ses trois recettes pour quatre (pochées aux carottes, gratin aux poireaux et au comté, dorées à la poêle avec sauce au fromage blanc), chacune liée à un format précis de ravioles.
 
 ## Pourquoi cette mission
-Pourquoi elle mérite une amélioration maintenant, ou pourquoi aucun article existant n'était utilement améliorable avant de retenir cet événement.
+
+Signal Search Console du snapshot du jour: chute rapide d'exposition (312 impressions sur le pic des 5 au 7 décembre, 65 sur les 27 au 29 décembre), diagnostiquée en perte de couverture sur les requêtes génériques « ravioles du dauphiné », « ravioles de romans » et « les ravioles », sans recul de classement comparable. Depuis, l'article Isère paru le 18 décembre traite déjà le choix du produit, l'IGP, les formats et la cuisson de base: l'article drômois redéveloppe ces mêmes sujets au lieu de mettre en avant ses recettes, qui sont sa différence réelle.
 
 ## Décision du lecteur
-Ce que la page doit permettre au lecteur de comprendre ou de choisir. Formule un résultat pour le lecteur, pas un titre ni un plan. Les consignes de maillage, d'anti-doublon ou d'organisation entre articles appartiennent à `Continuations internes`, pas à la décision.
+
+Quelle préparation choisir selon le format acheté (plaques fraîches, surgelées détachées, gamme à poêler) et le temps disponible, et quelle quantité prévoir pour quatre selon que le plat est unique ou accompagné.
 
 ## Faits à traiter
-Les informations décisives à vérifier, actualiser ou ajouter, et les informations existantes importantes à préserver pour un refresh.
+
+- Ajouter en tête un repère de choix rapide: préparation, format adapté, temps total (environ 20 minutes pour les pochées, environ 45 minutes pour le gratin) et renvoi à la recette correspondante.
+- Préserver les trois recettes et leurs repères vérifiés: 8 plaques en accompagnement ou 12 en plat unique pour quatre, 125 g ou 185 g par personne en surgelées détachées, cuissons indicatives du fabricant (1 minute à l'eau frémissante pour certaines plaques fraîches, 2 minutes pour les surgelées, gratin 25 à 30 minutes, poêle environ 5 minutes pour le produit cité).
+- Préserver l'alerte sur les allergènes (blé, lait, œufs) et la distinction entre surgelées détachées classiques et gamme spécialement vendue « à poêler ».
+- Revérifier ces repères sur les fiches Saint Jean et My Saint Jean déjà en sources avant toute réécriture; ne changer aucune quantité sans source.
+- Alléger ce qui duplique l'article Isère (reconnaître l'IGP, plaques contre surgelées, cuisson de base) en ne gardant ici que ce que chaque recette exige concrètement.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables.
+
+- INAO, Raviole du Dauphiné: https://www.inao.gouv.fr/produit/raviole-du-dauphine-21896
+- My Saint Jean, portions des surgelées détachées: https://www.mysaintjean.fr/ravioles/16-ravioles-surgelees-3266140050788.html
+- My Saint Jean, plaques fraîches 240 g: https://www.mysaintjean.fr/accueil/83-ravioles-du-dauphine-label-rouge-igp-4-plaques-240g-3266140062125.html
+- Saint Jean, gamme de ravioles à poêler: https://www.saint-jean.fr/les-ravioles-a-poeler
+- Drôme Tourisme, déguster la Raviole du Dauphiné: https://www.drome-cestmanature.com/lactudrome/gastronomie/la-bonne-recette-pour-deguster-les-ravioles/
 
 ## Affiliation
-Les pistes réellement vérifiées, ou l'absence d'affiliation naturelle.
+
+Aucune: sujet de cuisine à la maison, sans logique de déplacement ni d'achat réservable. Ne pas ajouter d'hébergement ni d'offre partenaire.
 
 ## Continuations internes
-Deux ou trois pistes seulement si elles sont réellement utiles. Indique quand une page existante doit prendre le relais sur un sous-sujet afin d'éviter de le redévelopper dans le nouvel article.
 
-Ensuite, soumets cette décision via le format `action: start` fourni plus bas dans ce runtime. Le modèle ne renseigne jamais le nom de branche, le SHA, `targetPath`, le slug technique d'une opportunity ni les métriques GSC détaillées déjà présentes dans le snapshot.
+- L'article « Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson » prend le relais sur le choix du produit, l'IGP et la cuisson de base: y renvoyer explicitement au lieu de redévelopper ces sujets ici.
+- Conserver le lien existant vers « Ravioles du Dauphiné: trois repas simples en famille » pour les autres menus.
 
-## Catégories éditoriales autorisées
+## Article source exact à préserver et améliorer
 
-- sorties — Sorties: Des idées de sorties à partager en famille, près de chez vous.
-- voyages — Voyages: Des conseils et inspirations pour voyager sereinement en famille.
-- evenements — Événements: Les événements à découvrir et à préparer avec les enfants.
-- activites — Activités: Des activités simples et enrichissantes pour tous les âges.
-- vie-pratique — Vie pratique: Des repères concrets pour faciliter le quotidien des familles.
-- maison — Maison: Des solutions pratiques pour une maison familiale agréable.
-- cuisine — Cuisine: Des idées et conseils pour cuisiner simplement en famille.
-- parentalite — Parentalité: Des ressources bienveillantes pour accompagner la vie de famille.
-- bons-plans — Bons plans: Réductions, gratuités, pass et aides pratiques pour économiser en famille.
+Chemin: src/routes/articles/cuisine/(2026)/(12)/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/index.md
 
-## Snapshot GSC préparé
+---
+title: "Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille"
+subtitle: "Pochées aux carottes, gratinées aux poireaux ou dorées à la poêle: quelles ravioles et quelles quantités pour quatre ?"
+summary: Trois recettes de ravioles du Dauphiné pour quatre, avec les quantités adaptées aux accompagnements et les cuissons propres aux plaques fraîches et aux surgelées.
+slug: ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille
+status: published
+publishedAt: 2026-12-04T14:00:07+01:00
+updatedAt: 2026-12-15T21:36:25.684Z
+category: cuisine
+readingTime: 6
+location:
+  city: ""
+  department: Drôme
+  region: Auvergne-Rhône-Alpes
+topic:
+  key: cuisine|drome|ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille|2026
+  keywords:
+    - ravioles du Dauphiné
+    - recettes ravioles en famille
+    - cuisson ravioles
+    - gratin de ravioles aux poireaux
+image:
+  src: /images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille.webp
+  alt: Ravioles de Romans cuites, spécialité culinaire du Dauphiné
+sources:
+  - title: INAO - Raviole du Dauphiné
+    url: https://www.inao.gouv.fr/produit/raviole-du-dauphine-21896
+  - title: Drôme Tourisme - Comment déguster la Raviole du Dauphiné
+    url: https://www.drome-cestmanature.com/lactudrome/gastronomie/la-bonne-recette-pour-deguster-les-ravioles/
+  - title: Saint Jean - Ravioles du Dauphiné traditionnelles
+    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/20/fr
+  - title: Saint Jean - Cassolette de ravioles sauce au saumon
+    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/12/fr
+  - title: Saint Jean - Ravioles du Dauphiné IGP en gratin
+    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/4/fr
+  - title: Saint Jean - Ravioles frites
+    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/14/fr
+  - title: My Saint Jean - Ravioles du Dauphiné IGP quatre plaques 240 g
+    url: https://www.mysaintjean.fr/accueil/83-ravioles-du-dauphine-label-rouge-igp-4-plaques-240g-3266140062125.html
+  - title: My Saint Jean - Ravioles du Dauphiné surgelées détachées et portions
+    url: https://www.mysaintjean.fr/ravioles/16-ravioles-surgelees-3266140050788.html
+  - title: Saint Jean - Gamme de ravioles à poêler
+    url: https://www.saint-jean.fr/les-ravioles-a-poeler
+---
 
-{
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-31T20:22:02.209Z",
-  "dataThrough": "2026-12-29",
-  "from": "2026-12-02",
-  "refresh": [
-    {
-      "url": "/articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/",
-      "title": "Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille",
-      "category": "cuisine",
-      "publishedAt": "2026-12-04T14:00:07+01:00",
-      "location": {
-        "city": "",
-        "department": "Drôme",
-        "region": "Auvergne-Rhône-Alpes"
-      },
-      "ageDays": 27,
-      "rapidDrop": true,
-      "peakStart": "2026-12-05",
-      "peakEnd": "2026-12-07",
-      "recentStart": "2026-12-27",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 312,
-      "recentImpressions": 65,
-      "score": 741,
-      "signal": "coverage_loss",
-      "basis": "Visibilité récente : 312 impressions sur trois jours, puis 65 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.072), sans recul de classement comparable établi.",
-      "commonQueries": 1,
-      "positionDelta": 0.318,
-      "impressionRatio": 0.072,
-      "focusQueries": [
-        "ravioles du dauphiné",
-        "ravioles du dauphine",
-        "les ravioles",
-        "ravioles de romans",
-        "ravioles de dauphiné"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/poires-tapees-de-rivarennes-deux-recettes-familiales-sans-alcool/",
-      "title": "Poires tapées de Rivarennes: deux recettes familiales sans alcool",
-      "category": "cuisine",
-      "publishedAt": "2026-12-15T12:02:06+01:00",
-      "location": {
-        "city": "Rivarennes",
-        "department": "Indre-et-Loire",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 16,
-      "rapidDrop": true,
-      "peakStart": "2026-12-19",
-      "peakEnd": "2026-12-21",
-      "recentStart": "2026-12-27",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 98,
-      "recentImpressions": 22,
-      "score": 228,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 98 impressions sur trois jours, puis 22 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.182,
-      "focusQueries": [
-        "recette poires tapées de rivarennes",
-        "poires tapées recette",
-        "recette poires tapées",
-        "recette sans alcool",
-        "poires tapées en dessert"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/gouter-breton-aux-halles-des-lices-a-vannes-quoi-acheter-et-quand-venir/",
-      "title": "Goûter breton aux Halles des Lices à Vannes: quoi acheter et quand venir?",
-      "category": "cuisine",
-      "publishedAt": "2026-09-02T23:59:47+02:00",
-      "location": {
-        "city": "Vannes",
-        "department": "Morbihan",
-        "region": "Bretagne"
-      },
-      "ageDays": 120,
-      "rapidDrop": true,
-      "peakStart": "2026-12-19",
-      "peakEnd": "2026-12-21",
-      "recentStart": "2026-12-27",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 44,
-      "recentImpressions": 7,
-      "score": 111,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 44 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "gouter vannes"
-      ]
-    },
-    {
-      "url": "/articles/sorties/tsingoni-en-famille-decouvrir-mayotte-au-temps-des-sultans/",
-      "title": "Tsingoni en famille: découvrir Mayotte au temps des sultans",
-      "category": "sorties",
-      "publishedAt": "2026-12-18T15:32:06+01:00",
-      "location": {
-        "city": "Tsingoni",
-        "department": "Mayotte",
-        "region": "Mayotte"
-      },
-      "ageDays": 13,
-      "rapidDrop": true,
-      "peakStart": "2026-12-22",
-      "peakEnd": "2026-12-24",
-      "recentStart": "2026-12-27",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 34,
-      "recentImpressions": 5,
-      "score": 87,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 34 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0.143,
-      "focusQueries": [
-        "tsingoni",
-        "tsingoni mayotte"
-      ]
-    },
-    {
-      "url": "/articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/",
-      "title": "Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ?",
-      "category": "bons-plans",
-      "publishedAt": "2026-12-11T08:04:06+01:00",
-      "location": {
-        "city": "",
-        "department": "Haut-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 20,
-      "rapidDrop": true,
-      "peakStart": "2026-12-13",
-      "peakEnd": "2026-12-15",
-      "recentStart": "2026-12-27",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 28,
-      "recentImpressions": 3,
-      "score": 75,
-      "signal": "uncertain",
-      "basis": "Visibilité récente : 28 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
-      "commonQueries": 0,
-      "positionDelta": null,
-      "impressionRatio": 0,
-      "focusQueries": [
-        "pass alsace 2026"
-      ]
-    },
-    {
-      "url": "/articles/cuisine/cours-de-cuisine-parent-enfant-a-la-rochelle-classe-des-gourmets-ou-atelier-gourmand/",
-      "title": "Cours de cuisine parent-enfant à La Rochelle: Classe des Gourmets ou Atelier Gourmand ?",
-      "category": "cuisine",
-      "publishedAt": "2026-12-20T01:14:39+01:00",
-      "location": {
-        "city": "La Rochelle",
-        "department": "Charente-Maritime",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 11,
-      "rapidDrop": true,
-      "peakStart": "2026-12-22",
-      "peakEnd": "2026-12-24",
-      "recentStart": "2026-12-27",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 33,
-      "recentImpressions": 10,
-      "score": 69,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 33 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "cours de cuisine parent-enfant La Rochelle",
-        "atelier cuisine enfant Charente-Maritime",
-        "La Classe des Gourmets",
-        "L'atelier Gourmand Aytré"
-      ]
-    },
-    {
-      "url": "/articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/",
-      "title": "Le lagon de Mayotte en famille: choisir sa journée en bateau",
-      "category": "activites",
-      "publishedAt": "2026-12-13T08:11:24+01:00",
-      "location": {
-        "city": "",
-        "department": "",
-        "region": "Mayotte"
-      },
-      "ageDays": 18,
-      "rapidDrop": true,
-      "peakStart": "2026-12-18",
-      "peakEnd": "2026-12-20",
-      "recentStart": "2026-12-27",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 30,
-      "recentImpressions": 10,
-      "score": 60,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 30 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "lagon de Mayotte en famille",
-        "sortie bateau Mayotte",
-        "excursion avec enfants"
-      ]
-    },
-    {
-      "url": "/articles/maison/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin/",
-      "title": "Composter en Charente-Maritime: quelles solutions avec ou sans jardin ?",
-      "category": "maison",
-      "publishedAt": "2026-12-03T07:59:49+01:00",
-      "location": {
-        "city": "",
-        "department": "Charente-Maritime",
-        "region": "Nouvelle-Aquitaine"
-      },
-      "ageDays": 28,
-      "rapidDrop": true,
-      "peakStart": "2026-12-07",
-      "peakEnd": "2026-12-09",
-      "recentStart": "2026-12-27",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 23,
-      "recentImpressions": 3,
-      "score": 60,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "compostage Charente-Maritime",
-        "composteur gratuit",
-        "tri des biodéchets",
-        "compostage partagé"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
-      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
-      "category": "vie-pratique",
-      "publishedAt": "2026-12-14T12:03:27+01:00",
-      "location": {
-        "city": "",
-        "department": "Yonne",
-        "region": "Bourgogne-Franche-Comté"
-      },
-      "ageDays": 17,
-      "rapidDrop": true,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-17",
-      "recentStart": "2026-12-27",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 23,
-      "recentImpressions": 8,
-      "score": 45,
-      "signal": "needs_query_check",
-      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "LAEP Yonne",
-        "lieu accueil enfants parents Yonne",
-        "LAEP Auxerre",
-        "Espaces Parenthèses Yonne Nord"
-      ]
-    },
-    {
-      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
-      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
-      "category": "evenements",
-      "publishedAt": "2026-10-20T22:29:05.320Z",
-      "location": {
-        "city": "Maincy",
-        "department": "Seine-et-Marne",
-        "region": "Île-de-France"
-      },
-      "ageDays": 72,
-      "rapidDrop": false,
-      "peakStart": "2026-12-16",
-      "peakEnd": "2026-12-22",
-      "recentStart": "2026-12-23",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 1183,
-      "recentImpressions": 159,
-      "score": 1024,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Grand Noël Vaux-le-Vicomte 2026 famille",
-        "Vaux-le-Vicomte Noël 2026 billet enfant offert",
-        "Grand Noël Maincy patinoire Odyssée Nordique"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
-      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
-      "category": "evenements",
-      "publishedAt": "2026-09-24T05:57:30+02:00",
-      "location": {
-        "city": "Saint-Goazec",
-        "department": "Finistère",
-        "region": "Bretagne"
-      },
-      "ageDays": 98,
-      "rapidDrop": false,
-      "peakStart": "2026-12-06",
-      "peakEnd": "2026-12-12",
-      "recentStart": "2026-12-23",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 1228,
-      "recentImpressions": 684,
-      "score": 544,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Noël à Trévarez 2026",
-        "Trévarez en famille"
-      ]
-    },
-    {
-      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
-      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
-      "category": "voyages",
-      "publishedAt": "2026-08-29T00:00:45+02:00",
-      "location": {
-        "city": "Paris",
-        "department": "Paris",
-        "region": "Île-de-France"
-      },
-      "ageDays": 124,
-      "rapidDrop": false,
-      "peakStart": "2026-12-16",
-      "peakEnd": "2026-12-22",
-      "recentStart": "2026-12-23",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 3223,
-      "recentImpressions": 5122,
-      "score": 432.2,
-      "signal": "search_potential",
-      "basis": "Page visible avec 5122 impressions, 8 clics et une position moyenne de 8.058 sur sept jours; intention de recherche à examiner.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "transport Paris avec enfants",
-        "Paris Visite ou Navigo famille"
-      ]
-    },
-    {
-      "url": "/articles/evenements/noel-2026-a-villandry-spectacles-et-ateliers-a-choisir-selon-l-age/",
-      "title": "Noël 2026 à Villandry: décors, spectacle d'ombres et ateliers en famille",
-      "category": "evenements",
-      "publishedAt": "2026-10-27T10:35:41.159Z",
-      "location": {
-        "city": "Villandry",
-        "department": "Indre-et-Loire",
-        "region": "Centre-Val de Loire"
-      },
-      "ageDays": 65,
-      "rapidDrop": false,
-      "peakStart": "2026-12-15",
-      "peakEnd": "2026-12-21",
-      "recentStart": "2026-12-23",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 532,
-      "recentImpressions": 154,
-      "score": 378,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Noël Villandry 2026",
-        "spectacle La Plume bleue Villandry",
-        "Noël au Pays des Châteaux Villandry enfants"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/",
-      "title": "Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille?",
-      "category": "vie-pratique",
-      "publishedAt": "2026-11-29T23:05:18+01:00",
-      "location": {
-        "city": "",
-        "department": "Pas-de-Calais",
-        "region": "Hauts-de-France"
-      },
-      "ageDays": 32,
-      "rapidDrop": false,
-      "peakStart": "2026-12-02",
-      "peakEnd": "2026-12-08",
-      "recentStart": "2026-12-23",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 470,
-      "recentImpressions": 182,
-      "score": 288,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "Tadao gratuit 2026",
-        "bus gratuits Lens Béthune",
-        "TER gratuit Tadao Pass Pass",
-        "transport scolaire Pas-de-Calais"
-      ]
-    },
-    {
-      "url": "/articles/vie-pratique/parking-relais-a-strasbourg-en-famille-comment-choisir-son-p-r-et-son-forfait/",
-      "title": "Parking-relais à Strasbourg en famille: comment choisir son P+R et son forfait",
-      "category": "vie-pratique",
-      "publishedAt": "2026-10-01T04:01:15+02:00",
-      "location": {
-        "city": "Strasbourg",
-        "department": "Bas-Rhin",
-        "region": "Grand Est"
-      },
-      "ageDays": 91,
-      "rapidDrop": false,
-      "peakStart": "2026-12-16",
-      "peakEnd": "2026-12-22",
-      "recentStart": "2026-12-23",
-      "recentEnd": "2026-12-29",
-      "peakImpressions": 502,
-      "recentImpressions": 226,
-      "score": 276,
-      "signal": "needs_query_check",
-      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
-      "commonQueries": null,
-      "positionDelta": null,
-      "impressionRatio": null,
-      "focusQueries": [
-        "parking relais Strasbourg famille",
-        "P+R Strasbourg tarif"
-      ]
-    }
-  ],
-  "strongPages": [
-    {
-      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
-      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
-      "category": "evenements",
-      "recentImpressions": 514,
-      "recentClicks": 28,
-      "recentPosition": 2.749,
-      "retention": 1.382
-    },
-    {
-      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
-      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
-      "category": "cuisine",
-      "recentImpressions": 1252,
-      "recentClicks": 18,
-      "recentPosition": 8.684,
-      "retention": 1.318
-    },
-    {
-      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
-      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
-      "category": "voyages",
-      "recentImpressions": 5122,
-      "recentClicks": 8,
-      "recentPosition": 8.058,
-      "retention": 1.589
-    },
-    {
-      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
-      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
-      "category": "vie-pratique",
-      "recentImpressions": 444,
-      "recentClicks": 8,
-      "recentPosition": 5.964,
-      "retention": 2.046
-    },
-    {
-      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
-      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
-      "category": "evenements",
-      "recentImpressions": 154,
-      "recentClicks": 8,
-      "recentPosition": 6.221,
-      "retention": 1.108
-    },
-    {
-      "url": "/articles/vie-pratique/aller-a-la-neige-sans-voiture-depuis-nice-en-famille-les-bus-de-l-hiver-2026-2027/",
-      "title": "Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027",
-      "category": "vie-pratique",
-      "recentImpressions": 459,
-      "recentClicks": 7,
-      "recentPosition": 8.303,
-      "retention": 1.111
-    },
-    {
-      "url": "/articles/cuisine/ratte-du-touquet-eau-vapeur-ou-four-quelle-cuisson-choisir/",
-      "title": "Ratte du Touquet: eau, vapeur ou four, quelle cuisson choisir?",
-      "category": "cuisine",
-      "recentImpressions": 1001,
-      "recentClicks": 5,
-      "recentPosition": 7.894,
-      "retention": 2.4
-    },
-    {
-      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
-      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
-      "category": "evenements",
-      "recentImpressions": 909,
-      "recentClicks": 5,
-      "recentPosition": 9.089,
-      "retention": 1.656
-    },
-    {
-      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
-      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
-      "category": "evenements",
-      "recentImpressions": 684,
-      "recentClicks": 5,
-      "recentPosition": 8.434,
-      "retention": 0.557
-    },
-    {
-      "url": "/articles/evenements/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille/",
-      "title": "Féeries de Noël 2026 à Paris: billets, patinoire et parcours en famille",
-      "category": "evenements",
-      "recentImpressions": 339,
-      "recentClicks": 5,
-      "recentPosition": 7.029,
-      "retention": 0.762
-    }
-  ],
-  "excluded": {
-    "expired": 264,
-    "cooling": 75
-  },
-  "warnings": [
-    "Diagnostics par requêtes : 5/5.",
-    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
-  ]
-}
+<!-- article-image-credit -->
+*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_de_romans_cuits.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
+<!-- /article-image-credit -->
 
-## Catalogue ciblé (doublons et publications récentes)
+Dans la Drôme, autour de Romans-sur-Isère et du Royans, les ravioles se cuisinent à l'eau, au four ou à la poêle. Pour réussir ces trois repas familiaux, le point décisif est de ne pas confondre les plaques fraîches, les ravioles surgelées détachées et les produits vendus spécialement « à poêler ». Les quantités dépendent aussi de ce qui accompagne les ravioles.
 
-### Articles comparables et publications récentes
+## Quelles ravioles acheter pour quatre personnes ?
 
-- /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/ | Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille | cuisine | Drôme, Auvergne-Rhône-Alpes
+<!-- article-image-body:01 -->
+
+![Plaque de ravioles de Romans crues, avec leurs petits carrés de pâte farcie](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-01.webp)
+
+*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_de_Romans.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:01 -->
+
+- **Pour les ravioles pochées:** préférez les plaques fraîches, faciles à plonger délicatement dans l'eau frémissante. Selon les [repères de Saint Jean](https://www.mysaintjean.fr/accueil/83-ravioles-du-dauphine-label-rouge-igp-4-plaques-240g-3266140062125.html), prévoyez deux plaques par personne en accompagnement et trois pour un plat unique. Pour quatre personnes, cela représente **8 plaques en accompagnement ou 12 en plat unique**, soit deux ou trois paquets de quatre. Si votre paquet de quatre plaques pèse 240 g, comptez respectivement **480 g ou 720 g**. Vérifiez le poids sur l'emballage avant l'achat.
+- **Pour le gratin:** choisissez des ravioles surgelées détachées dont le paquet prévoit une cuisson directe au four. Les **500 g** de la recette ci-dessous s'accompagnent de poireaux et d'une salade.
+- **Pour la poêle:** choisissez des ravioles du Dauphiné surgelées détachées dont la cuisson à la poêle est prévue. La gamme commerciale « [ravioles à poêler](https://www.saint-jean.fr/les-ravioles-a-poeler) » de Saint Jean est différente: suivez les indications de son propre emballage plutôt que de lui appliquer automatiquement cette recette.
+
+Pour les [surgelées détachées Saint Jean](https://www.mysaintjean.fr/ravioles/16-ravioles-surgelees-3266140050788.html): **125 g par personne en accompagnement, 185 g en plat unique**, soit **500 g ou 740 g pour quatre**. Avec des sachets de 500 g, un sachet suffit pour l'accompagnement et deux sont nécessaires pour préparer 740 g; gardez le reste au congélateur sans le laisser décongeler. Ce sont des repères fabricant, pas des portions imposées aux enfants: ajustez-les aux âges, aux appétits et à la place des légumes dans le repas. Pour approfondir les formats frais ou surgelés et découvrir trois autres menus, consultez nos [trois repas simples autour des ravioles du Dauphiné](/articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/).
+
+La [Raviole du Dauphiné est protégée par une IGP depuis 2009](https://www.inao.gouv.fr/produit/raviole-du-dauphine-21896). Pour identifier cette spécialité, cherchez la dénomination « Raviole du Dauphiné » et le logo IGP sur l'emballage. Sa fine pâte contient du blé tendre et des œufs; sa farce associe fromage blanc, comté AOP ou emmental français Est-Central IGP et persil. Les allergènes à surveiller sont notamment le **blé (gluten), le lait et les œufs**; vérifiez la liste et les éventuelles traces sur le produit choisi. [Drôme Tourisme](https://www.drome-cestmanature.com/lactudrome/gastronomie/la-bonne-recette-pour-deguster-les-ravioles/) rappelle sa préparation traditionnelle dans un bouillon de poule, avant les nombreuses variantes actuelles.
+
+## 1. Ravioles pochées au beurre et aux carottes
+
+<!-- article-image-body:02 -->
+
+![Ravioles de Romans en cours de cuisson dans une casserole d'eau](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-02.webp)
+
+*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_-_cuisson.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:02 -->
+
+Comptez environ **20 minutes**, préparation et cuisson comprises. Cette recette avec carottes donne quatre portions modérées; pour de plus gros appétits, augmentez les ravioles selon les repères ci-dessus.
+
+**Ingrédients pour quatre personnes**
+
+- 8 plaques de ravioles fraîches (480 g si chaque plaque pèse 60 g)
+- 3 carottes
+- 30 g de beurre
+- 1 cuillère à soupe de persil haché
+- Sel et poivre
+
+**Préparation**
+
+1. Épluchez les carottes et taillez-les en fines rondelles. Faites-les revenir dans la moitié du beurre, ajoutez un peu d'eau et couvrez une dizaine de minutes, jusqu'à ce qu'elles soient tendres.
+2. Chauffez une grande casserole d'eau légèrement salée. Dès qu'elle bout, baissez le feu pour maintenir un léger frémissement.
+3. Retirez délicatement le papier séparant les plaques. Plongez-les dans l'eau à l'aide d'une écumoire, en plusieurs fois si nécessaire. Séparez doucement les petits carrés.
+4. Pour certaines plaques fraîches, [Saint Jean indique une minute à l'eau frémissante](https://www.saint-jean.fr/front/customized/action/recipe-pdf/20/fr). Vérifiez toujours votre emballage. Récupérez les ravioles à l'écumoire plutôt que de les verser dans une passoire: elles sont fragiles.
+5. Répartissez-les directement dans les assiettes avec les carottes, le reste du beurre et le persil.
+
+Si vous remplacez les plaques par des ravioles surgelées, respectez la cuisson propre au produit, sans décongélation lorsqu'elle n'est pas prévue. [Saint Jean indique par exemple deux minutes à l'eau frémissante pour ses surgelées](https://www.saint-jean.fr/front/customized/action/recipe-pdf/12/fr). Pour les enfants qui aiment les sauces douces, remplacez le beurre ajouté au service par une petite cuillerée de crème.
+
+## 2. Gratin de ravioles aux poireaux et au comté
+
+<!-- article-image-body:03 -->
+
+![Tian de ravioles aux poireaux présenté dans un plat](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-03.webp)
+
+*Photo: [fred\_v](https://commons.wikimedia.org/wiki/File:Tian_de_ravioles_aux_poireaux.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
+
+<!-- /article-image-body:03 -->
+
+Prévoyez environ **45 minutes**, préparation des poireaux comprise.
+
+**Ingrédients pour quatre personnes**
+
+- 500 g de ravioles surgelées détachées, adaptées à la cuisson au four
+- 2 poireaux
+- 45 cl de crème liquide
+- 20 cl de lait
+- 80 g de comté râpé
+- 15 g de beurre
+- Poivre et une pincée de muscade facultative
+
+**Préparation**
+
+1. Préchauffez le four à 200 °C. Lavez les poireaux, émincez-les et faites-les fondre au beurre pendant 12 à 15 minutes. Laissez évaporer l'excès d'eau.
+2. Dans un plat à gratin peu profond, répartissez les poireaux et les ravioles encore surgelées, **uniquement si le produit prévoit cette cuisson directe**.
+3. Mélangez le lait et la crème, poivrez et versez sur les ravioles. Elles doivent être suffisamment immergées pour cuire sans sécher. Ajoutez un peu de lait si nécessaire.
+4. Parsemez de comté et enfournez environ 25 à 30 minutes. Vérifiez que les ravioles sont tendres et bien chaudes à cœur avant de servir.
+
+Cette durée est indicative pour la variante aux légumes. La [recette de gratin direct de Saint Jean](https://www.saint-jean.fr/front/customized/action/recipe-pdf/4/fr), sans poireaux, prévoit 25 minutes à 210 °C avec ses ravioles surgelées et une sauce couvrante. Ajustez durée et température à l'emballage et à votre four.
+
+Vous pouvez remplacer les poireaux par du potimarron coupé en petits dés et précuit jusqu'à ce qu'il soit tendre. Servez avec une salade de mâche. Pour une autre idée de gratin régional, découvrez aussi la [ficelle picarde, à base de crêpes et de champignons](https://www.fam-space.fr/articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/).
+
+## 3. Ravioles dorées à la poêle et sauce au fromage blanc
+
+Avec les crudités et la sauce froide, les **400 g pour quatre (100 g par personne)** conviennent à un repas léger. Pour de plus gros appétits, augmentez la quantité de ravioles selon les repères précédents.
+
+**Ingrédients pour quatre personnes**
+
+- 400 g de ravioles du Dauphiné surgelées détachées adaptées à la cuisson à la poêle
+- 2 cuillères à soupe d'huile de tournesol
+- 200 g de fromage blanc
+- 1 cuillère à soupe de ciboulette ciselée
+- Un filet de jus de citron
+- 2 carottes râpées et quelques feuilles de mâche
+- Sel et poivre
+
+**Préparation**
+
+1. Mélangez le fromage blanc, la ciboulette et le citron. Réservez au réfrigérateur pendant la cuisson.
+2. Chauffez une grande poêle avec un peu d'huile. Ajoutez une première portion de ravioles encore surgelées, en une seule couche, **si leur mode d'emploi autorise cette cuisson sans décongélation**.
+3. Faites-les dorer à feu moyen en les retournant délicatement. Procédez en plusieurs fournées pour éviter de les entasser.
+4. Suivez le temps indiqué par le fabricant et assurez-vous que les ravioles sont bien chaudes à cœur. La [recette de ravioles frites de Saint Jean](https://www.saint-jean.fr/front/customized/action/recipe-pdf/14/fr) utilise des ravioles du Dauphiné surgelées directement à la poêle et donne un repère de cinq minutes pour ce produit.
+5. Servez aussitôt avec les crudités et la sauce à part.
+
+Pour l'apéritif plutôt qu'un repas, **250 g de ravioles pour quatre** suffisent comme petite bouchée à partager, à ajuster aux autres choses servies. Les enfants peuvent préparer la sauce froide pendant qu'un adulte s'occupe de la poêle.
+
+## Contexte éditorial ciblé pour le maillage et les doublons
+
+### Articles proches préparés mécaniquement
+
 - /articles/cuisine/ravioles-du-dauphine-en-isere-bien-les-choisir-et-reussir-leur-cuisson/ | Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson | cuisine | Isère, Auvergne-Rhône-Alpes
 - /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | Ravioles du Dauphiné: trois repas simples en famille | cuisine | Auvergne-Rhône-Alpes
 - /articles/cuisine/petit-epeautre-du-ventoux-quatre-idees-pour-le-cuisiner-en-famille/ | Petit épeautre du Ventoux: quatre idées pour le cuisiner en famille | cuisine | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/cuisine/poires-tapees-de-rivarennes-deux-recettes-familiales-sans-alcool/ | Poires tapées de Rivarennes: deux recettes familiales sans alcool | cuisine | Rivarennes, Indre-et-Loire, Centre-Val de Loire
-- /articles/cuisine/halles-de-tours-en-famille-un-panier-d-automne-deux-repas-simples/ | Halles de Tours en famille: un panier d’automne, deux repas simples | cuisine | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/cuisine/garbure-landaise-la-recette-familiale-traditionnelle/ | Garbure landaise: la recette familiale traditionnelle | cuisine | Mont-de-Marsan, Landes, Nouvelle-Aquitaine
-- /articles/cuisine/3-recettes-de-l-isere-faciles-a-preparer-en-famille/ | 3 recettes de l'Isère faciles à préparer en famille | cuisine | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/cuisine/gouter-breton-aux-halles-des-lices-a-vannes-quoi-acheter-et-quand-venir/ | Goûter breton aux Halles des Lices à Vannes: quoi acheter et quand venir? | cuisine | Vannes, Morbihan, Bretagne
-- /articles/parentalite/mode-de-garde-a-vannes-quand-contacter-le-relais-petite-enfance/ | Mode de garde à Vannes: quand contacter le Relais Petite Enfance ? | parentalite | Vannes, Morbihan, Bretagne
-- /articles/cuisine/dejeuner-aux-halles-de-troyes-avec-des-enfants-comment-ca-marche/ | Déjeuner aux Halles de Troyes avec des enfants: comment ça marche? | cuisine | Troyes, Aube, Grand Est
-- /articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/ | Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances | vie-pratique | Vannes, Morbihan, Bretagne
-- /articles/sorties/tsingoni-en-famille-decouvrir-mayotte-au-temps-des-sultans/ | Tsingoni en famille: découvrir Mayotte au temps des sultans | sorties | Tsingoni, Mayotte, Mayotte
-- /articles/sorties/lac-karihani-en-famille-une-balade-facile-pour-observer-les-oiseaux-de-mayotte/ | Lac Karihani en famille: une balade facile pour observer les oiseaux de Mayotte | sorties | Tsingoni, Mayotte, Mayotte
-- /articles/activites/jardin-d-imany-a-mayotte-demi-journee-ou-journee-complete-avec-des-enfants/ | Jardin d'Imany à Mayotte: demi-journée ou journée complète avec des enfants ? | activites | Combani, Mayotte, Mayotte
-- /articles/maison/saison-des-pluies-a-mayotte-preparer-sa-maison-en-famille/ | Saison des pluies à Mayotte: préparer sa maison en famille | maison | Mayotte, Mayotte
-- /articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/ | Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ? | bons-plans | Haut-Rhin, Grand Est
-- /articles/bons-plans/mulhouse-trois-musees-gratuits-pour-une-journee-culturelle-avec-des-enfants/ | Mulhouse: trois musées gratuits pour une journée culturelle avec des enfants | bons-plans | Mulhouse, Haut-Rhin, Grand Est
-- /articles/bons-plans/pass-strasbourg-et-nord-alsace-en-famille-quand-est-il-vraiment-rentable/ | Pass Strasbourg et Nord Alsace en famille: quand est-il vraiment rentable? | bons-plans | Strasbourg, Bas-Rhin, Grand Est
-- /articles/cuisine/atelier-chocolat-a-colmar-avec-des-enfants-fabriquer-sa-tablette-chez-choco-story/ | Atelier chocolat à Colmar avec des enfants: fabriquer sa tablette chez Choco-Story | cuisine | Colmar, Haut-Rhin, Grand Est
-- /articles/cuisine/cours-de-cuisine-parent-enfant-a-la-rochelle-classe-des-gourmets-ou-atelier-gourmand/ | Cours de cuisine parent-enfant à La Rochelle: Classe des Gourmets ou Atelier Gourmand ? | cuisine | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/sorties/tours-la-rochelle-activites-famille-ete-2026/ | Tours de La Rochelle en famille: que reste-t-il à faire fin août 2026 ? | sorties | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/parentalite/parents-separes-en-charente-maritime-une-aide-caf-pour-les-visites-a-distance/ | Parents séparés en Charente-Maritime: une aide Caf pour les visites à distance | parentalite | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/bons-plans/la-rochelle-ocean-pass-avec-des-enfants-quand-est-il-vraiment-rentable/ | La Rochelle Océan Pass avec des enfants: quand est-il vraiment rentable ? | bons-plans | La Rochelle, Charente-Maritime, Nouvelle-Aquitaine
-- /articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/ | Le lagon de Mayotte en famille: choisir sa journée en bateau | activites | Mayotte
-- /articles/sorties/safari-de-peaugres-avec-enfants-quel-billet-choisir-et-comment-organiser-la-journee/ | Safari de Peaugres avec enfants: quel billet choisir et comment organiser la journée | sorties | Peaugres, Ardèche, Auvergne-Rhône-Alpes
-- /articles/voyages/iles-de-lerins-en-famille-quelle-ile-choisir-et-comment-organiser-la-traversee/ | Îles de Lérins en famille: quelle île choisir et comment organiser la traversée ? | voyages | Cannes, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/sorties/petite-terre-en-famille-iguanes-balade-et-lagon/ | Petite-Terre en famille: iguanes, balade et lagon | sorties | La Désirade, Guadeloupe, Guadeloupe
-- /articles/maison/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin/ | Composter en Charente-Maritime: quelles solutions avec ou sans jardin ? | maison | Charente-Maritime, Nouvelle-Aquitaine
-- /articles/maison/composter-en-ariege-quelles-solutions-avec-ou-sans-jardin/ | Composter en Ariège: quelles solutions avec ou sans jardin ? | maison | Ariège, Occitanie
-- /articles/maison/composter-en-ardeche-ou-obtenir-un-composteur-et-comment-bien-demarrer/ | Composter en Ardèche: où obtenir un composteur et comment bien démarrer | maison | Privas, Ardèche, Auvergne-Rhône-Alpes
-- /articles/maison/a-venaco-composter-en-famille-avec-ou-sans-jardin/ | À Venaco, composter en famille avec ou sans jardin | maison | Venaco, Haute-Corse, Corse
-- /articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans? | vie-pratique | Yonne, Bourgogne-Franche-Comté
-- /articles/parentalite/laep-a-nantes-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Nantes: où aller avec un enfant de moins de 6 ans ? | parentalite | Nantes, Loire-Atlantique, Pays de la Loire
-- /articles/parentalite/laep-a-grenoble-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP à Grenoble: où aller avec un enfant de moins de 6 ans? | parentalite | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/parentalite/laep-en-indre-et-loire-ou-aller-avec-un-enfant-de-moins-de-6-ans/ | LAEP en Indre-et-Loire: où aller avec un enfant de moins de 6 ans | parentalite | Tours, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ? | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/evenements/toussaint-2026-a-vaux-le-vicomte-lampe-torche-ou-carnaval-des-animaux-avec-les-enfants/ | Toussaint 2026 à Vaux-le-Vicomte: les animations pour les enfants | evenements | Maincy, Seine-et-Marne, Île-de-France
-- /articles/vie-pratique/scol-r-ou-imagine-r-en-seine-et-marne-quel-titre-choisir-pour-la-rentree-2026/ | Scol'R ou imagine R en Seine-et-Marne: quel titre choisir pour la rentrée 2026? | vie-pratique | Melun, Seine-et-Marne, Île-de-France
-- /articles/maison/couches-lavables-dans-le-nord-de-la-seine-et-marne-acheter-louer-ou-choisir-l-occasion/ | Couches lavables dans le nord de la Seine-et-Marne: acheter, louer ou choisir l'occasion? | maison | Monthyon, Seine-et-Marne, Île-de-France
-- /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | Noël à Trévarez 2026 en famille: dates, horaires et réservation | evenements | Saint-Goazec, Finistère, Bretagne
-- /articles/evenements/train-de-noel-de-la-haute-somme-2026-en-famille-dates-tarifs-et-reservation/ | Train de Noël de la Haute Somme 2026 en famille: dates, tarifs et réservation | evenements | La Neuville-les-Bray, Somme, Hauts-de-France
-- /articles/evenements/noel-2026-a-brest-en-famille-marche-projections-et-jours-a-privilegier/ | Noël 2026 à Brest en famille: marché, projections et horaires | evenements | Brest, Finistère, Bretagne
-- /articles/evenements/train-du-pere-noel-a-toucy-2026-horaires-tarifs-et-reservation/ | Train du Père Noël à Toucy 2026: horaires, tarifs et réservation | evenements | Toucy, Yonne, Bourgogne-Franche-Comté
-- /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | Métro à Paris avec des enfants: prix des tickets et forfaits en famille | voyages | Paris, Paris, Île-de-France
-- /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | Cité des sciences en famille: tarifs, Cité des enfants et conseils de visite | sorties | Paris, Paris, Île-de-France
-- /articles/evenements/mondial-de-l-auto-2026-a-paris-avec-des-enfants-quel-jour-billet-et-creneau-choisir/ | Mondial de l’Auto 2026 avec des enfants: billets, horaires et créneaux | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/planete-ocean-a-paris-preparer-la-visite-en-famille/ | Planète Océan à Paris: préparer la visite en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/noel-2026-a-villandry-spectacles-et-ateliers-a-choisir-selon-l-age/ | Noël 2026 à Villandry: décors, spectacle d'ombres et ateliers en famille | evenements | Villandry, Indre-et-Loire, Centre-Val de Loire
-- /articles/sorties/villandry-en-famille-jardins-seuls-ou-chateau-et-jardins/ | Villandry en famille: jardins seuls ou château et jardins ? | sorties | Villandry, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/noel-2026-a-chenonceau-quel-jour-decouvrir-les-decors-en-famille/ | Noël à Chenonceau 2026: décors, nocturnes et tarifs en famille | evenements | Chenonceaux, Indre-et-Loire, Centre-Val de Loire
-- /articles/evenements/noel-2026-au-chateau-royal-d-amboise-visite-de-jour-ou-nocturne-aux-chandelles/ | Noël au château d'Amboise 2026: animations, nocturnes et tarifs en famille | evenements | Amboise, Indre-et-Loire, Centre-Val de Loire
-- /articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/ | Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille? | vie-pratique | Pas-de-Calais, Hauts-de-France
-- /articles/maison/composter-a-bethune-bruay-quel-composteur-choisir-pour-sa-famille/ | Composter à Béthune-Bruay: quel composteur choisir pour sa famille? | maison | Pas-de-Calais, Hauts-de-France
-- /articles/vie-pratique/cantine-au-college-dans-le-pas-de-calais-les-tarifs-2026-et-les-reductions-pour-les-boursiers/ | Cantine au collège dans le Pas-de-Calais: les tarifs 2027 reconduits et les réductions pour les boursiers | vie-pratique | Hénin-Beaumont, Pas-de-Calais, Hauts-de-France
-- /articles/maison/lens-lievin-jusqu-a-240-pour-recuperer-l-eau-de-pluie/ | Lens-Liévin: jusqu'à 240 € pour récupérer l'eau de pluie | maison | Lens, Pas-de-Calais, Hauts-de-France
-- /articles/vie-pratique/parking-relais-a-strasbourg-en-famille-comment-choisir-son-p-r-et-son-forfait/ | Parking-relais à Strasbourg en famille: comment choisir son P+R et son forfait | vie-pratique | Strasbourg, Bas-Rhin, Grand Est
-- /articles/activites/le-vaisseau-a-strasbourg-quel-billet-choisir-pour-une-sortie-avec-des-enfants/ | Le Vaisseau à Strasbourg: quel billet choisir pour une sortie avec des enfants | activites | Strasbourg, Bas-Rhin, Grand Est
-- /articles/activites/noel-2026-au-5e-lieu-a-strasbourg-la-visite-disney-vaut-elle-le-detour-avec-des-enfants/ | Visite Disney à Strasbourg au 5e Lieu: dates et billets de Noël 2026 | activites | Strasbourg, Bas-Rhin, Grand Est
-- /articles/evenements/marche-de-noel-de-strasbourg-2026-en-famille-quels-marches-choisir-et-quand-venir/ | Marché de Noël de Strasbourg 2026 en famille: quels marchés visiter avec des enfants? | evenements | Strasbourg, Bas-Rhin, Grand Est
-- /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales | evenements | Pyrénées-Orientales, Occitanie
-- /articles/maison/composter-dans-les-pyrenees-orientales-quelles-solutions-pour-votre-logement/ | Composter dans les Pyrénées-Orientales: quelles solutions pour votre logement ? | maison | Pyrénées-Orientales, Occitanie
-- /articles/bons-plans/musee-de-tautavel-moins-cher-avec-lio-le-bon-plan-a-connaitre/ | Musée de Tautavel moins cher avec liO: le bon plan à connaître | bons-plans | Tautavel, Pyrénées-Orientales, Occitanie
-- /articles/parentalite/quel-laep-choisir-a-perpignan-selon-l-age-et-le-jour/ | Quel LAEP choisir à Perpignan selon l'âge et le jour ? | parentalite | Perpignan, Pyrénées-Orientales, Occitanie
-- /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | Gaufres sèches de Dunkerque: la recette des étrennes sans alcool | cuisine | Dunkerque, Nord, Hauts-de-France
-- /articles/evenements/carnaval-de-dunkerque-2027-en-famille-choisir-la-bonne-bande-avec-des-enfants/ | Carnaval de Dunkerque 2027 en famille: choisir la bonne bande avec des enfants | evenements | Dunkerque, Nord, Hauts-de-France
-- /articles/voyages/week-end-a-dunkerque-en-famille-port-bateaux-et-plage-sans-courir/ | Week-end à Dunkerque en famille: port, bateaux et plage sans courir | voyages | Dunkerque, Nord, Hauts-de-France
-- /articles/cuisine/week-end-gourmand-a-lille-en-famille-marche-gaufres-et-estaminet/ | Week-end gourmand à Lille en famille: marché, gaufres et estaminet | cuisine | Lille, Nord, Hauts-de-France
-- /articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/ | Quel ticket Twisto choisir à Caen avec des enfants? | vie-pratique | Caen, Calvados, Normandie
-- /articles/cuisine/ateliers-cuisine-a-caen-avec-des-enfants-quelle-formule-choisir/ | Bien Dans Son Assiette à Caen: quel atelier cuisine choisir avec un enfant ? | cuisine | Caen, Calvados, Normandie
-- /articles/cuisine/anchois-de-collioure-quelle-visite-choisir-avec-des-enfants/ | Anchois de Collioure: quelle visite choisir avec des enfants? | cuisine | Collioure, Pyrénées-Orientales, Occitanie
-- /articles/vie-pratique/bus-a-annecy-avec-des-enfants-quel-ticket-choisir-et-comment-eviter-les-galeres/ | Bus à Annecy avec des enfants: quel ticket choisir et comment éviter les galères | vie-pratique | Annecy, Haute-Savoie, Auvergne-Rhône-Alpes
-- /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | Bâtiment B à Saint-Denis: découvrir le street art en famille | evenements | Saint-Denis, La Réunion, La Réunion
-- /articles/evenements/art-deco-au-madoi-une-exposition-a-decouvrir-en-famille-a-saint-louis/ | Art déco au MADOI: une exposition à découvrir en famille à Saint-Louis | evenements | Saint-Louis, La Réunion, La Réunion
-- /articles/activites/visiter-le-stade-de-france-en-famille-coulisses-musee-et-conseils-pratiques/ | Visiter le Stade de France en famille: coulisses, musée et conseils pratiques | activites | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/voyages/dormir-a-saint-denis-pour-visiter-paris-avec-des-enfants-pleyel-ou-basilique/ | Dormir à Saint-Denis pour visiter Paris avec des enfants: Pleyel ou Basilique? | voyages | Saint-Denis, Seine-Saint-Denis, Île-de-France
-- /articles/vie-pratique/aller-a-la-neige-sans-voiture-depuis-nice-en-famille-les-bus-de-l-hiver-2026-2027/ | Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027 | vie-pratique | Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/maison/compostage-dans-les-alpes-maritimes-ou-obtenir-un-composteur-gratuit-ou-une-aide/ | Compostage dans les Alpes-Maritimes: où obtenir un composteur gratuit ou une aide ? | maison | Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/activites/ateliers-matisse-nice-famille-aout-2026/ | Ateliers Matisse à Nice: sept matinées créatives pour les 4 à 7 ans en août | activites | Nice, Alpes-Maritimes, Provence-Alpes-Côte d'Azur
-- /articles/maison/renovation-energetique-dans-les-alpes-maritimes-jusqu-a-25-400-d-aide/ | Rénovation énergétique dans les Alpes-Maritimes: jusqu'à 25 400 € d'aide | maison | Nice, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/cuisine/ratte-du-touquet-eau-vapeur-ou-four-quelle-cuisson-choisir/ | Ratte du Touquet: eau, vapeur ou four, quelle cuisson choisir? | cuisine | Le Touquet-Paris-Plage, Pas-de-Calais, Hauts-de-France
-- /articles/sorties/cite-nature-a-arras-en-famille-quelles-expositions-choisir-cet-automne/ | Cité Nature à Arras en famille: quelles expositions choisir cet automne? | sorties | Arras, Pas-de-Calais, Hauts-de-France
-- /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | Traîneau flottant de Noël à Metz 2026: dates, horaires et embarquement | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-a-metz-2026-en-famille-marches-et-sentier-des-lanternes/ | Noël à Metz 2026 en famille: marchés et Sentier des Lanternes | evenements | Metz, Moselle, Grand Est
-- /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | Noël 2026 au château de Goulaine: dates, billets et conseils en famille | evenements | Haute-Goulaine, Loire-Atlantique, Pays de la Loire
-- /articles/evenements/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille/ | Féeries de Noël 2026 à Paris: billets, patinoire et parcours en famille | evenements | Paris, Paris, Île-de-France
-- /articles/evenements/salon-de-l-agriculture-2027-a-paris-en-famille-animaux-billets-et-parcours-selon-l-age-des-enfants/ | Salon de l'Agriculture 2027 à Paris en famille: animaux, billets et parcours selon l'âge des enfants | evenements | Paris, Paris, Île-de-France
-- /articles/activites/atelier-laine-cardee-de-noel-a-paris-le-2-decembre-2026-creer-ses-decorations-des-7-ans/ | Atelier laine cardée de Noël à Paris le 2 décembre 2026: décorations dès 7 ans | activites | Paris, Paris, Île-de-France
-- /articles/activites/jeux-nature-gratuits-au-parc-floral-de-paris-le-18-novembre-2026-quel-jeu-selon-l-age/ | Jeux nature gratuits au Parc floral de Paris le 18 novembre 2026 | activites | Paris, Paris, Île-de-France
-- /articles/voyages/zoo-de-cerza-en-famille-pres-de-lisieux-circuits-safari-train-et-reouverture-du-1er-fevrier-2027/ | Zoo de Cerza en famille, près de Lisieux: circuits, Safari Train et réouverture du 1er février 2027 | voyages | Hermival-les-Vaux, Calvados, Normandie
-- /articles/sorties/grotte-de-la-salamandre-en-famille-visite-guidee-belvedere-ou-grand-rappel-que-choisir-selon-l-age/ | Grotte de la Salamandre en famille: visite guidée, belvédère ou grand rappel, que choisir selon l'âge ? | sorties | Méjannes-le-Clap, Gard, Occitanie
-- /articles/evenements/salon-du-tourisme-et-des-loisirs-de-guyane-2027-en-famille-que-preparer-avant-d-aller-a-matoury/ | Salon du Tourisme et des Loisirs de Guyane 2027 en famille: que préparer avant d'aller à Matoury | evenements | Matoury, Guyane, Guyane
-- /articles/sorties/saint-pierre-en-famille-le-memorial-de-1902-et-les-ruines-a-parcourir-a-pied/ | Saint-Pierre en famille: le Mémorial de 1902 et les ruines à parcourir à pied | sorties | Saint-Pierre, Martinique, Martinique
-- /articles/voyages/sentier-des-douaniers-en-famille-choisir-son-troncon-au-cap-corse/ | Sentier des Douaniers en famille: choisir son tronçon au Cap Corse | voyages | Haute-Corse, Corse
-- /articles/sorties/angers-iceparc-en-famille-patiner-avec-des-enfants-du-jardin-des-oursons-au-karting-sur-glace/ | Angers IceParc en famille: patiner avec des enfants, du Jardin des Oursons au karting sur glace | sorties | Angers, Maine-et-Loire, Pays de la Loire
-- /articles/activites/bapteme-de-plongee-a-saint-gilles-en-famille-des-8-ans-comment-se-passe-la-premiere-immersion/ | Baptême de plongée à Saint-Gilles en famille: dès 8 ans, comment se passe la première immersion | activites | Saint-Gilles-les-Bains, La Réunion, La Réunion
-- /articles/bons-plans/aides-vacances-de-la-caf-d-eure-et-loir-partir-en-famille-ou-en-colo-sans-payer-plein-tarif/ | Aides vacances de la Caf d'Eure-et-Loir: partir en famille ou en colo sans payer plein tarif | bons-plans | Eure-et-Loir, Centre-Val de Loire
-- /articles/cuisine/grand-marche-de-fort-de-france-en-famille-epices-fruits-pays-et-cuisine-creole-a-rapporter-au-gite/ | Grand Marché de Fort-de-France en famille: épices, fruits pays et cuisine créole à rapporter au gîte | cuisine | Fort-de-France, Martinique, Martinique
-- /articles/voyages/villa-cavrois-en-famille-visiter-le-chateau-moderne-de-mallet-stevens-avec-des-enfants/ | Villa Cavrois en famille: visiter le château moderne de Mallet-Stevens avec des enfants | voyages | Croix, Nord, Hauts-de-France
-- /articles/sorties/la-comte-en-canoe-depuis-roura-en-famille-crique-gabriel-cascades-fourgassier-et-village-de-favard/ | La Comté en canoë depuis Roura en famille: crique Gabriel, cascades Fourgassier et village de Favard | sorties | Roura, Guyane, Guyane
-- /articles/voyages/jardins-de-marqueyssac-en-famille-buis-tailles-belvedere-sur-la-dordogne-et-via-ferrata-des-8-ans/ | Jardins de Marqueyssac en famille: buis taillés, belvédère sur la Dordogne et via ferrata, âge et taille à confirmer | voyages | Vézac, Dordogne, Nouvelle-Aquitaine
+- /articles/cuisine/cuisiner-la-banane-en-martinique-du-ti-nain-au-gouter-familial/ | Cuisiner la banane en Martinique: du ti-nain au goûter familial | cuisine | Martinique
+- /articles/cuisine/roquefort-en-famille-visiter-les-caves-et-le-cuisiner-avec-les-enfants/ | Roquefort en famille: visiter les caves et le cuisiner avec les enfants | cuisine | Roquefort-sur-Soulzon, Aveyron, Occitanie
+- /articles/cuisine/pommes-de-normandie-du-panier-aux-repas-de-la-semaine/ | Pommes de Normandie: du panier aux repas de la semaine | cuisine | Normandie
+- /articles/cuisine/a-granville-cuisiner-saint-jacques-bulots-et-moules-en-famille/ | À Granville, cuisiner Saint-Jacques, bulots et moules en famille | cuisine | Granville, Manche, Normandie
+- /articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/ | Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons | cuisine | Vendée, Pays de la Loire
 - /articles/bons-plans/grignan-montelimar-suze-la-rousse-les-trois-chateaux-de-la-drome-en-famille-sans-payer-plein-tarif-a-chaque-fois/ | Grignan, Montélimar, Suze-la-Rousse: les trois châteaux de la Drôme en famille sans payer plein tarif à chaque fois | bons-plans | Drôme, Auvergne-Rhône-Alpes
+- /articles/parentalite/laep-dans-la-drome-ou-aller-avec-son-tout-petit-et-quand/ | LAEP dans la Drôme: où aller avec son tout-petit et quand ? | parentalite | Drôme, Auvergne-Rhône-Alpes
+- /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/ | Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille | cuisine | Drôme, Auvergne-Rhône-Alpes
+- /articles/sorties/la-ferme-aux-crocodiles-en-famille-une-sortie-d-hiver-a-pierrelatte/ | La Ferme aux Crocodiles en famille: une sortie d’hiver à Pierrelatte | sorties | Pierrelatte, Drôme, Auvergne-Rhône-Alpes
+- /articles/maison/poterie-a-dieulefit-en-famille-ateliers-et-savoir-faire/ | Poterie à Dieulefit en famille: ateliers et savoir-faire | maison | Dieulefit, Drôme, Auvergne-Rhône-Alpes
+- /articles/maison/a-crest-amenager-sa-maison-avec-la-chignole/ | À Crest, aménager sa maison avec La Chignole | maison | Crest, Drôme, Auvergne-Rhône-Alpes
+- /articles/vie-pratique/drome-sans-voiture-avec-des-enfants-train-cars-et-bus-pour-se-deplacer/ | Drôme sans voiture avec des enfants: train, cars et bus pour se déplacer | vie-pratique | Drôme, Auvergne-Rhône-Alpes
+- /articles/activites/palais-ideal-du-facteur-cheval-en-famille-visite-et-conseils-a-hauterives/ | Palais idéal du facteur Cheval en famille: visite et conseils à Hauterives | activites | Hauterives, Drôme, Auvergne-Rhône-Alpes
+- /articles/evenements/noel-2026-au-chateau-de-grignan-dates-tarifs-et-visite-en-famille/ | Noël 2026 au château de Grignan: dates, tarifs et visite en famille | evenements | Grignan, Drôme, Auvergne-Rhône-Alpes
+- /articles/activites/cite-du-chocolat-valrhona-a-la-toussaint-2026-quel-atelier-choisir-selon-l-age/ | Cité du Chocolat Valrhona à la Toussaint 2026: animations et ateliers avec des enfants | activites | Tain-l'Hermitage, Drôme, Auvergne-Rhône-Alpes
+- /articles/cuisine/grand-marche-de-fort-de-france-en-famille-epices-fruits-pays-et-cuisine-creole-a-rapporter-au-gite/ | Grand Marché de Fort-de-France en famille: épices, fruits pays et cuisine créole à rapporter au gîte | cuisine | Fort-de-France, Martinique, Martinique
 - /articles/cuisine/confiserie-florian-aux-gorges-du-loup-en-famille-visite-gratuite-degustation-et-douceurs-aux-fleurs/ | Confiserie Florian aux Gorges du Loup en famille: visite gratuite, dégustation et douceurs aux fleurs | cuisine | Tourrettes-sur-Loup, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/activites/chutes-du-carbet-en-famille-quelle-chute-choisir-et-comment-y-aller-sans-se-tromper/ | Chutes du Carbet en famille: quelle chute choisir, et comment y aller sans se tromper | activites | Capesterre-Belle-Eau, Guadeloupe, Guadeloupe
-- /articles/voyages/kelonia-en-famille-ce-que-l-on-voit-vraiment-a-l-observatoire-des-tortues-de-saint-leu/ | Kélonia en famille: ce que l'on voit vraiment à l'observatoire des tortues de Saint-Leu | voyages | Saint-Leu, La Réunion, La Réunion
-- /articles/evenements/parc-locagonfle-2027-a-colmar-en-famille-onze-jours-de-jeux-gonflables-du-19-fevrier-au-1er-mars/ | Parc Locagonfle 2027 à Colmar en famille: onze jours de jeux gonflables, du 19 février au 1er mars | evenements | Colmar, Haut-Rhin, Grand Est
-- /articles/sorties/pole-des-etoiles-a-nancay-en-famille-planetarium-radiotelescope-et-expositions/ | Pôle des Étoiles à Nançay en famille: planétarium, radiotélescope et expositions | sorties | Nançay, Cher, Centre-Val de Loire
-- /articles/voyages/maison-bonaparte-a-ajaccio-en-famille-la-maison-natale-de-napoleon-sans-se-tromper-d-horaire/ | Maison Bonaparte à Ajaccio en famille: la maison natale de Napoléon sans se tromper d'horaire | voyages | Ajaccio, Corse-du-Sud, Corse
-- /articles/bons-plans/en-guadeloupe-trois-visites-culturelles-gratuites-en-famille-les-sites-departementaux-en-entree-libre/ | En Guadeloupe, trois visites culturelles gratuites en famille: les sites départementaux en entrée libre | bons-plans | Guadeloupe, Guadeloupe
-- /articles/sorties/musee-de-la-prehistoire-du-grand-pressigny-en-famille-ateliers-silex-et-voyage-de-100-000-ans/ | Musée de la Préhistoire du Grand-Pressigny en famille: ateliers, silex et voyage de 100 000 ans | sorties | Le Grand-Pressigny, Indre-et-Loire, Centre-Val de Loire
-- /articles/parentalite/accueils-de-loisirs-a-mayotte-comprendre-les-acm-avant-d-inscrire-son-enfant/ | Accueils de loisirs à Mayotte: comprendre les ACM avant d'inscrire son enfant | parentalite | Mayotte, Mayotte
-- /articles/activites/ile-aux-moines-en-famille-navette-de-5-minutes-ou-croisiere-dans-le-golfe/ | Île aux Moines en famille: navette de 5 minutes ou croisière dans le golfe ? | activites | Île-aux-Moines, Morbihan, Bretagne
-- /articles/parentalite/ateliers-futurs-parents-en-charente-maritime-en-2027-en-salle-ou-en-ligne/ | Ateliers futurs parents en Charente-Maritime en 2027: en salle ou en ligne ? | parentalite | Charente-Maritime, Nouvelle-Aquitaine
-- /articles/activites/hospices-de-beaune-en-famille-le-polyptyque-bouge-a-nouveau-le-week-end/ | Hospices de Beaune en famille: le polyptyque bouge à nouveau le week-end | activites | Beaune, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/vie-pratique/aude-en-famille-sans-voiture-train-a-1-cars-lio-et-formules-jeunes/ | Aude en famille sans voiture: train à 1 €, cars liO et formules jeunes | vie-pratique | Aude, Occitanie
-- /articles/evenements/experimenta-2027-a-grenoble-en-famille-des-expositions-gratuites-a-la-bastille-et-au-museum/ | EXPERIMENTA 2027 à Grenoble en famille: des expositions gratuites à la Bastille et au Muséum | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
-- /articles/maison/maison-froide-dans-les-cotes-d-armor-le-conseil-gratuit-a-demander-avant-un-devis-de-renovation/ | Maison froide dans les Côtes-d'Armor: le conseil gratuit à demander avant un devis de rénovation | maison | Côtes-d'Armor, Bretagne
+- /articles/cuisine/brocciu-frais-ou-passu-en-corse-du-sud-le-choisir-et-le-cuisiner-en-famille/ | Brocciu frais ou passu en Corse-du-Sud: le choisir et le cuisiner en famille | cuisine | Corse-du-Sud, Corse
+- /articles/cuisine/marche-de-saint-girons-le-samedi-en-famille-quoi-gouter-quoi-rapporter/ | Marché de Saint-Girons le samedi en famille: quoi goûter, quoi rapporter | cuisine | Saint-Girons, Ariège, Occitanie
 
 ### Historique Radar lié
 
-- refresh | /articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/ | 2026-12-27T18:22:01.199Z
-- refresh | /articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/ | 2026-12-26T20:22:19.606Z
-- refresh | /articles/cuisine/garbure-landaise-la-recette-familiale-traditionnelle/ | 2026-12-26T01:22:15.010Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-12-17T19:54:31.454Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-12-17T03:28:44.906Z
-- refresh | /articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/ | 2026-12-16T16:34:43.635Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-12-16T13:46:25.456Z
+- refresh | /articles/parentalite/laep-dans-la-drome-ou-aller-avec-son-tout-petit-et-quand/ | 2026-12-27T06:22:51.721Z
 - refresh | /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/ | 2026-12-15T21:36:25.780Z
-- refresh | /articles/maison/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin/ | 2026-12-15T15:53:25.279Z
 - refresh | /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/ | 2026-12-15T09:53:45.649Z
 - refresh | /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | 2026-12-07T16:30:41.322Z
-- refresh | /articles/evenements/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille/ | 2026-12-04T10:30:09.723Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-12-03T22:30:59.161Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-12-02T01:36:38.894Z
-- refresh | /articles/sorties/cite-des-sciences-en-famille-tarifs-cite-des-enfants-et-conseils-de-visite/ | 2026-11-29T17:03:40.115Z
-- refresh | /articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/ | 2026-11-29T01:34:26.833Z
-- refresh | /articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/ | 2026-11-28T20:12:14.746Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-28T17:27:47.953Z
-- refresh | /articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/ | 2026-11-27T12:46:19.830Z
-- refresh | /articles/evenements/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille/ | 2026-11-19T06:28:51.256Z
-- refresh | /articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/ | 2026-11-16T22:34:32.585Z
-- refresh | /articles/evenements/traineau-flottant-du-pere-noel-a-metz-2026-quand-embarquer-en-famille/ | 2026-11-16T08:38:53.929Z
-- refresh | /articles/evenements/noel-2026-au-chateau-royal-d-amboise-visite-de-jour-ou-nocturne-aux-chandelles/ | 2026-11-14T15:26:52.936Z
-- refresh | /articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/ | 2026-11-14T01:32:47.055Z
-- refresh | /articles/evenements/noel-2026-a-chenonceau-quel-jour-decouvrir-les-decors-en-famille/ | 2026-11-13T22:32:33.388Z
-- refresh | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-13T13:31:11.034Z
-- refresh | /articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/ | 2026-11-06T21:35:30.246Z
-- opportunity | /articles/activites/atelier-laine-cardee-de-noel-a-paris-le-2-decembre-2026-creer-ses-decorations-des-7-ans/ | 2026-11-04T18:34:22.540Z
-- opportunity | /articles/activites/jeux-nature-gratuits-au-parc-floral-de-paris-le-18-novembre-2026-quel-jeu-selon-l-age/ | 2026-11-04T12:35:19.125Z
-- opportunity | /articles/evenements/noel-2026-au-chateau-de-goulaine-le-spectacle-immersif-vaut-il-la-sortie-en-famille/ | 2026-11-03T15:36:10.146Z
+- refresh | /articles/activites/palais-ideal-du-facteur-cheval-en-famille-visite-et-conseils-a-hauterives/ | 2026-11-26T02:34:51.940Z
+- refresh | /articles/activites/palais-ideal-du-facteur-cheval-en-famille-visite-et-conseils-a-hauterives/ | 2026-11-10T15:36:17.613Z
+- opportunity | /articles/activites/cite-du-chocolat-valrhona-a-la-toussaint-2026-quel-atelier-choisir-selon-l-age/ | 2026-10-05T14:27:51.219Z
 
-## Travaux éditoriaux en cours
+### Phases 2 et 3
 
-### Publication en cours
+Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
 
-- Branche: automation/publication-20261231-2214-la-foire-aux-plaisirs-de-printemps-2027-a-bordeaux-place-des-quinconce
-- HEAD: publication: phase 1 la-foire-aux-plaisirs-de-printemps-2027-a-bordeaux-place-des-quinconce
+Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
 
-## Sujet retenu
-La Foire aux Plaisirs de printemps 2027 à Bordeaux, place des Quinconces. Titre de travail : « Foire aux Plaisirs de Bordeaux 2027 en famille : dates, manèges par âge et budget à prévoir ». Angle principal : préparer une visite en famille sans mauvaise surprise, en choisissant les manèges selon l'âge et la taille des enfants, le bon créneau pour éviter la foule et un budget réaliste, puisque l'entrée est libre mais chaque attraction se paie à l'unité. C'est la grande fête foraine historique de Bordeaux, installée aux Quinconces depuis 1853, avec environ 80 manèges et 80 stands sur 60 000 m2. Dates annoncées pour le printemps 2027 : du vendredi 5 mars au lundi 29 mars 2027, soit 25 jours, après la reprise des cours de la zone A.
-
-## Besoin du lecteur
-Savoir quand venir avec des enfants, quels manèges conviennent selon l'âge et la taille, combien prévoir pour un après-midi, à quelle heure arriver pour limiter l'attente, et comment venir en tram plutôt qu'en voiture. Le lecteur doit aussi savoir ce qui n'est pas encore publié pour 2027 : le détail des journées promotionnelles et de la soirée caritative, à confirmer avant de promettre un bon plan précis.
-
-## Valeur éditoriale
-Fam Space peut trier les attractions en trois espaces déjà utilisés par l'organisateur (enfants, familles, sensations) et donner les tailles minimales connues, par exemple Dumbo dès 0,80 m et la grande roue en famille, au lieu de recopier une liste de manèges. Autres apports : les horaires en deux temps (premiers stands et grande roue dès 11 h, ensemble de la foire à 14 h, fermeture à minuit du dimanche au jeudi et à 2 h les vendredis et samedis), l'accès direct par le tram B, C, D et E à l'arrêt Quinconces, la circulation en poussette sur les grandes allées, et un repère budget clair : aucun tarif officiel global n'existe, chaque manège affiche son prix à sa caisse. Point de vigilance pour la rédaction : le site officiel de la foire affichait encore d'anciennes dates lors de ce passage, les dates 2027 sont donc à revérifier sur ce site avant publication.
-
-## Affiliation
-Aucun billet partenaire pour la foire elle-même : l'entrée est libre et les manèges se paient sur place, aucune offre partenaire vérifiée ne couvre cette dépense. Piste secondaire naturelle pour les familles qui transforment la sortie en week-end à Bordeaux : hébergement près des Quinconces chez Expedia.fr, page de recherche des hôtels proches de la Place des Quinconces, qui met notamment en avant des hébergements adaptés aux familles. Partenaire : expedia.fr. URL exacte vérifiée : https://www.expedia.fr/Place-Des-Quinconces-Hotel.0-l6063843-0.Voyage-Guide-Filtre-Hotels . Aucun tarif d'hébergement à affirmer dans l'article, les prix dépendent des dates choisies à la réservation.
-
-## Sources de départ
-- Site officiel de la Foire aux Plaisirs de Bordeaux (organisateur, Association Foire aux Plaisirs des Girondins), pour les dates, les horaires, le plan et les fiches attractions avec tailles minimales : https://foireauxplaisirs.com/
-- Page Foire aux Plaisirs de printemps 2027, dates et horaires repris de l'organisateur : https://www.jds.fr/bordeaux/manifestations/fete-foraine/foire-aux-plaisirs-de-bordeaux-177192_A
-- Synthèse dates, horaires, accès tram et parkings près des Quinconces : https://info-bordeaux.fr/foire-aux-plaisirs/
-
-
-### Publication en cours
-
-- Branche: automation/publication-region-20261231-2254-les-arenes-de-nimes-en-famille-visiter-l-amphitheatre-romain-monter-da
-- HEAD: publication: phase 1 les-arenes-de-nimes-en-famille-visiter-l-amphitheatre-romain-monter-da
-
-## Sujet retenu
-Les Arènes de Nîmes en famille : visiter l'amphithéâtre romain, monter dans les gradins et enchaîner avec la Nîmes romaine selon l'âge des enfants. Titre de travail : « Arènes de Nîmes en famille : l'amphithéâtre à hauteur d'enfant, des gradins à la Maison Carrée ». L'amphithéâtre de Nîmes, construit à la fin du Ier siècle, est l'un des mieux conservés du monde romain ; il se visite librement toute l'année, avec un audioguide, et il accueille encore des spectacles. Le sujet n'a pas été traité comme sujet principal : les articles récents sur Nîmes portent sur le musée de la Romanité, les musées gratuits et une visite-jeu de la ville, pas sur l'amphithéâtre lui-même.
-
-## Besoin du lecteur
-Comprendre ce que l'on voit vraiment dans les Arènes (piste, gradins, vomitoires, coulisses des gladiateurs), combien de temps prévoir (environ 1 h avec l'audioguide), ce qui est faisable avec de jeunes enfants ou une poussette (rez-de-chaussée accessible, gradins et parties hautes non), à quel moment venir en hiver avant la fermeture de 17 h, et comment choisir entre le billet Arènes seul, le Pass 3 Monuments et le Pass Romanité selon le programme réel de la famille. Le lecteur doit aussi savoir que les jours de spectacle ou de feria peuvent modifier ou fermer la visite, avec une fermeture totale déjà annoncée du 16 au 18 avril 2027.
-
-## Valeur éditoriale
-Distinguer ce qui relève du billet seul et ce qui justifie un pass, avec les tarifs officiels à l'appui, au lieu de réduire l'article au seul calcul du pass. Expliquer la visite à hauteur d'enfant : audiopen adapté dès 7 ans, maquette tactile à l'accueil, documentation en FALC, rez-de-chaussée accessible aux fauteuils et aux poussettes mais gradins non. Donner un ordre de visite réaliste sur une journée courte d'hiver entre les Arènes, la Maison Carrée et la Tour Magne, dont les horaires de fermeture diffèrent. Signaler les gratuités souvent ignorées, dont les moins de 7 ans et les habitants de Nîmes.
-
-## Affiliation
-- Tiqets, Pass Nîmes la Romaine : un seul billet pour les Arènes, la Maison Carrée et la Tour Magne, audioguide inclus, valable 3 jours à partir de la première visite, fiche produit en stock vérifiée ce jour. URL : https://www.tiqets.com/en/toulouse-attractions-c66619/tickets-for-pass-nimes-la-romaine-p1062099/?partner=iguiding
-- GetYourGuide : billet d'entrée aux Arènes avec visite audio de la vieille ville également repéré (fournisseur Vox City, dès 12 €, annulation gratuite jusqu'à 24 h avant) ; ne retenir en phase 2 que le lien généré avec le suivi Fam Space, sans reprendre un lien tiers.
-- Expedia.fr (hébergement, besoin secondaire pour transformer la sortie en week-end) : Novotel Atria Nîmes Centre, 5 Boulevard de Prague, 30000 Nîmes, à 6 minutes à pied des Arènes (0,6 km), chambres avec lit double et canapé-lit double pour 4 personnes, aire de jeux et lits bébé gratuits annoncés ; tarifs et disponibilités à vérifier à la réservation. URL : https://www.expedia.fr/Nimes-Hotel-Novotel-Atria-Nimes-Centre.h4527.Description-Hotel
-
-## Sources de départ
-- Site officiel des monuments de Nîmes (gestionnaire des visites), page infos pratiques : tarifs des Arènes (11 € adulte, 9 € réduit, 5,50 € jeune, gratuit pour les moins de 7 ans, Pass Famille 23 €), Pass 3 Monuments à 14,50 €, Pass Romanité à 20,50 €, ouverture 7 jours sur 7 toute l'année, horaires d'hiver 9 h 30 à 17 h, dernière entrée 1 h avant la fermeture (30 minutes sans audioguide), fermeture totale du 16 au 18 avril 2027. URL : https://www.arenes-nimes.com/infos-pratiques/
-- Gard Tourisme, fiche des Arènes de Nîmes : durée moyenne de visite de 1 h, audioguide en 7 langues, maquette tactile, audiodescription et documentation en FALC. URL : https://www.tourismegard.com/fr/fiche/patrimoine-culturel/arenes-de-nimes-nimes_TFO4812276/
-- Office de tourisme de Nîmes, page des Arènes : tarifs, Pass Famille précisé pour 2 adultes et 1 ou 2 enfants, gratuité des moins de 7 ans. URL : https://nimes-tourisme.com/en/explorer/nimes/monuments-et-sites/arenes-de-nimes/
-
-
-### Destination en cours
-
-- Branche: automation/destination-20261010-0720-vincennes
-- HEAD: content: destination candidate Vincennes
-
----
-result: enriched
-kind: city
-name: "Vincennes"
-url: "/destinations/ile-de-france/val-de-marne/vincennes/"
-intro:
-  - "Vincennes est une base pratique pour visiter l'est parisien sans voiture : le château et le Parc floral se combinent à pied, tandis que le zoo de Paris mérite une sortie distincte."
-sections:
-  - title: "Une journée sur place : associer le château au Parc floral"
-    paragraphs:
-      - "Pour une journée mêlant découverte et temps de jeu, commencez par le château, puis rejoignez le Parc floral par l'esplanade du château. Comptez environ 1 h 30 à 2 h pour le monument avant de laisser les enfants profiter des aires de jeux du parc. Les pique-niques ne sont pas autorisés dans l'enceinte du château, mais le Parc floral dispose de tables de pique-nique, de points d'eau et de toilettes avec table à langer."
-      - "Avec de jeunes enfants qui supportent mal les visites intérieures, faites plutôt du Parc floral la sortie principale : ses jeux et ses jardins évitent de construire la journée autour du donjon et de ses escaliers. L'accès au Parc floral est gratuit d'octobre à mars et payant d'avril à septembre ; le château est un site distinct avec son propre billet."
-  - title: "Sur deux jours, garder le zoo pour une autre sortie"
-    paragraphs:
-      - "Le Parc zoologique de Paris se trouve du côté de la Porte Dorée, dans le 12e arrondissement, et non à côté du château ou à l'intérieur du Parc floral. Depuis le terminus Château de Vincennes du métro 1, le bus 46 permet de le rejoindre. Le zoo recommande au minimum deux heures de visite : avec le trajet et les pauses, mieux vaut lui réserver une seconde journée plutôt que de l'ajouter à la visite du château et du Parc floral."
-      - "Pour un séjour d'une seule journée, choisissez donc entre le duo château et Parc floral, facile à enchaîner à pied, et une visite du zoo avec trajet dédié. Ce choix évite de traverser inutilement le bois avec des enfants fatigués."
-  - title: "Métro ou RER avec une poussette : deux arrivées différentes"
-    paragraphs:
-      - "La ligne 1 arrive au pied du château, mais la station Château de Vincennes comporte de nombreuses marches entre les quais et la rue. La gare Vincennes du RER A est équipée d'un ascenseur et d'escalators ; elle se situe à environ dix minutes à pied du château. Avec une poussette lourde ou des difficultés à emprunter les escaliers, le RER A peut donc être plus pratique malgré la marche supplémentaire. Vérifiez l'état des équipements avant de partir."
-accommodation:
-  title: "Où dormir selon les sorties prévues ?"
-  paragraphs:
-    - "Si votre programme privilégie le château, le Parc floral et le départ du bus 46 vers le zoo, cherchez un hébergement vers l'avenue de Paris et le terminus Château de Vincennes. Si vous prévoyez aussi plusieurs allers-retours vers le centre de Paris, la proximité de la gare Vincennes du RER A est un autre choix pratique. Avec une poussette, comparez surtout la distance réelle à pied jusqu'à la gare ou au métro plutôt que de réserver simplement un logement annoncé à Vincennes."
-sources:
-  - title: "Fam Space - Destination Vincennes et ses deux articles"
-    url: "https://www.fam-space.fr/destinations/ile-de-france/val-de-marne/vincennes/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Château de Vincennes en famille"
-    url: "https://www.fam-space.fr/articles/sorties/chateau-de-vincennes-en-famille-tarifs-parcours-et-conseils-de-visite/"
-    accessedAt: "2026-10-10"
-  - title: "Fam Space - Monument jeu d'enfant 2026 au château de Vincennes"
-    url: "https://www.fam-space.fr/articles/evenements/monument-jeu-d-enfant-2026-au-chateau-de-vincennes-quel-atelier-choisir/"
-    accessedAt: "2026-10-10"
-  - title: "Ville de Paris - Parc floral de Paris"
-    url: "https://www.paris.fr/lieux/parc-floral-de-paris-1"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Informations pratiques"
-    url: "https://www.chateau-de-vincennes.fr/visiter/informations-pratiques"
-    accessedAt: "2026-10-10"
-  - title: "Château de Vincennes - Offre adaptée aux visiteurs en mobilité réduite"
-    url: "https://www.chateau-de-vincennes.fr/visiter/visiteurs-en-situation-de-handicap/offre-adaptee-aux-visiteurs-en-mobilite-reduite"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Tarifs, horaires et accès"
-    url: "https://www.parczoologiquedeparis.fr/fr/tarifs-horaires-acces"
-    accessedAt: "2026-10-10"
-  - title: "Parc zoologique de Paris - Services et conseils de visite"
-    url: "https://www.parczoologiquedeparis.fr/fr/services-conseils-de-visite"
-    accessedAt: "2026-10-10"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261013-0112-haut-rhin
-- HEAD: content: destination Haut-Rhin enrichment candidate
-
----
-result: enriched
-kind: department
-name: "Haut-Rhin"
-url: "/destinations/grand-est/haut-rhin/"
-intro:
-  - "Colmar, Mulhouse et Ungersheim ne se visitent pas de la même manière en famille. Le choix de la base dépend des musées, des villages et de la possibilité de se déplacer sans voiture."
-sections:
-  - title: "Colmar pour les villages, Mulhouse pour les musées"
-    paragraphs:
-      - "Colmar convient à une journée dans le centre suivie d'une sortie vers Turckheim ou Munster, accessibles sur la ligne de train vers Metzeral. Pour Riquewihr, Kaysersberg ou Eguisheim, cette ligne ne suffit pas : il faut vérifier les bus ou prévoir une voiture."
-      - "Mulhouse est une meilleure base pour les musées techniques : la Cité du Train et Electropolis sont desservis par le tram 3, et le Musée national de l'Automobile par le tram 1. Si ces visites sont prioritaires, dormir à Mulhouse évite de revenir chaque soir depuis Colmar."
-  - title: "Deux parcs à Ungersheim : prévoir deux journées"
-    paragraphs:
-      - "Le Parc du Petit Prince et l'Écomusée d'Alsace sont proches, mais le premier recommande déjà cinq à sept heures de visite. Une famille qui souhaite découvrir les deux aura plus de temps pour profiter de chaque site en leur réservant une journée distincte."
-      - "Sans voiture, le train rejoint Bollwiller, puis il faut prévoir une navette à la demande vers les sites. Le Parc du Petit Prince indique le service Filéa ; l'Écomusée annonce une navette Soléa ou trente minutes de marche. Réservez et vérifiez le retour avant d'acheter les billets."
-  - title: "Ne pas confondre train et bus touristique"
-    paragraphs:
-      - "Le Kut'zig dessert en saison plusieurs villages viticoles depuis Colmar, mais ne circule pas toute l'année : sa saison 2026 s'est achevée le 11 octobre. Hors saison, la ligne ferroviaire vers Turckheim et Munster offre un autre choix de sortie, sous réserve des horaires du jour."
-accommodation:
-  title: "Où se baser dans le Haut-Rhin ?"
-  paragraphs:
-    - "Choisissez Colmar pour le centre historique, les villages et la vallée de Munster ; choisissez Mulhouse pour les musées et une excursion vers Ungersheim via Bollwiller. Si le séjour combine plusieurs jours dans chaque secteur, deux hébergements peuvent éviter des allers-retours répétés avec les enfants."
-sources:
-  - title: "Fam Space - Haut-Rhin"
-    url: "https://www.fam-space.fr/destinations/grand-est/haut-rhin/"
-    accessedAt: "2026-10-13"
-  - title: "Mulhouse Tourisme - Transports en commun"
-    url: "https://www.tourisme-mulhouse.com/en/what-to-do-in-mulhouse/getting-around-mulhouse-by-public-transport/"
-    accessedAt: "2026-10-13"
-  - title: "Parc du Petit Prince - Informations pratiques"
-    url: "https://parcdupetitprince.com/infos-pratiques"
-    accessedAt: "2026-10-13"
-  - title: "Écomusée d'Alsace - Accès"
-    url: "https://www.ecomusee.alsace/preparez-votre-visite/acces/"
-    accessedAt: "2026-10-13"
-  - title: "Ville de Turckheim - Accès"
-    url: "https://www.turckheim.fr/acces-et-plan/"
-    accessedAt: "2026-10-13"
-  - title: "Office de tourisme de Colmar - Kut'zig"
-    url: "https://www.tourisme-colmar.com/fr/pratique/se-deplacer/kut-zig-le-bus-touristique-cabriolet"
-    accessedAt: "2026-10-13"
----
-
-### Destination en cours
-
-- Branche: automation/destination-20261228-2101-peaugres
-- HEAD: content: destination candidate Peaugres
-
----
-result: enriched
-kind: city
-name: "Peaugres"
-url: "/destinations/auvergne-rhone-alpes/ardeche/peaugres/"
-intro:
-  - "Sur les hauteurs du nord de l'Ardèche, entre le bassin d'Annonay et la vallée du Rhône, Peaugres associe un village de pierre, des chemins boisés et un vaste parc animalier. On y vient surtout pour le safari, mais la commune se découvre aussi à pied, et le parc prolonge la visite en hiver à la tombée de la nuit ou le temps d'une nuit au plus près des animaux."
-sections:
-  - title: "Le village et son petit patrimoine de l'eau"
-    paragraphs:
-      - "Autour de la place de l'église, les fontaines, les anciens lavoirs et le pont des Chèvres racontent la place de l'eau dans la vie quotidienne du village. Une promenade dans le bourg permet de repérer ces éléments à un rythme tranquille, indépendamment de la visite du parc animalier, par exemple avant une randonnée ou en fin de journée."
-  - title: "Les bois de Bégut et les balcons du Rhône"
-    paragraphs:
-      - "Depuis la place de l'église, la randonnée du Bois de Bégut traverse les bois de Bégut et de Chapellan. Les points de vue s'ouvrent vers le bassin annonéen, les monts du Vivarais, la vallée du Rhône et, par temps clair, les Alpes. Un détour vers les vestiges de l'église de Saint-Julien-en-Goye offre un autre panorama sur le bassin d'Annonay."
-      - "La boucle fait 9,1 kilomètres, environ trois heures de marche et 272 mètres de montée cumulée. Elle convient davantage aux enfants habitués à marcher qu'aux tout-petits en poussette. Pour une sortie courte, mieux vaut choisir une portion aller-retour et télécharger le tracé avant le départ. Un point d'eau et des toilettes publiques sont signalés au point de départ, place de l'église."
-  - title: "Le safari, deux façons de découvrir les animaux"
-    paragraphs:
-      - "Ouvert en 1974, le Wow Safari Peaugres s'étend sur 80 hectares et présente plus de 1 200 animaux. Le circuit en voiture, dans son propre véhicule, dure environ trois quarts d'heure à une heure. Le circuit à pied demande trois à quatre heures au minimum, avec des enclos d'immersion, des observatoires et des aires de jeux. Cette différence de rythme fait tout l'intérêt de la visite: les grands espaces d'abord ou ensuite, puis l'observation rapprochée."
-      - "Consacrez une journée entière au parc plutôt que de prévoir une randonnée complète ensuite. Les jours de forte affluence, le parc conseille de commencer par le circuit à pied et de garder le safari voiture pour l'après-midi; son entrée ferme une heure avant la fermeture du parc. Le parc à pied est accessible en poussette, sauf dans les enclos d'immersion et les Souterrains du Manoir: un porte-bébé complète utilement la poussette. L'entrée est gratuite pour les moins de 3 ans, et un billet deux jours consécutifs permet aux familles venues de loin de visiter sans courir."
-      - "Depuis mars 2026, un observatoire près de la mini-ferme permet aussi d'observer des ratons laveurs. Le parc s'en sert pour expliquer ce qu'est une espèce exotique envahissante et ses effets sur la biodiversité locale, un sujet qui parle bien aux enfants curieux du vivant."
-  - title: "En hiver, le parc s'illumine à la nuit tombée"
-    paragraphs:
-      - "Du 17 octobre 2026 au 28 mars 2027, la sixième édition du Festival Lumières Sauvages transforme le circuit à pied en parcours nocturne de 3 000 lanternes lumineuses, autour des animaux des milieux extrêmes: déserts, hautes montagnes, régions polaires et profondeurs abyssales. Le billet d'entrée de la journée comprend le festival les jours où il est proposé; un billet spécifique permet aussi de venir uniquement en soirée."
-      - "Pour en profiter avec des enfants, arrivez assez tôt pour visiter le parc avant la nuit: une arrivée en fin d'après-midi ne suffit pas pour tout voir. Les horaires varient selon les dates et l'entrée est impossible pendant la fermeture temporaire du portail en fin de journée, donc vérifiez le calendrier du jour choisi avant de partir et prévoyez une couche chaude pour le parcours du soir."
-  - title: "Prolonger le séjour dans le bassin d'Annonay"
-    paragraphs:
-      - "Pour une deuxième journée, Annonay offre un contraste avec les paysages ruraux de Peaugres. C'est là, place des Cordeliers, que les frères Montgolfier ont fait s'élever le premier aérostat en toile et papier le 4 juin 1783. À Davézieux, le musée des Papeteries Canson et Montgolfier, installé dans la maison natale des frères Montgolfier, raconte l'histoire de la fabrication du papier. Vérifiez les jours d'ouverture du musée avant de choisir votre programme, car ils sont limités hors saison."
-  - title: "Venir sans voiture personnelle pour le safari"
-    paragraphs:
-      - "Le circuit motorisé se fait normalement dans son propre véhicule, et les décapotables, cabriolets à toit souple et deux-roues n'y sont pas acceptés. Si vous arrivez sans voiture adaptée, le Camion Brousse électrique du parc propose une visite guidée du circuit d'environ une heure, en supplément du billet d'entrée, à organiser à l'avance. Prévoyez donc séparément le transport jusqu'au site et le moyen de parcourir le safari."
-accommodation:
-  title: "Dormir dans le parc, à Peaugres ou dans le bassin d'Annonay"
-  paragraphs:
-    - "Le parc propose ses propres nuits au plus près des animaux: cabanes perchées au-dessus des ours et des loups arctiques, huttes face aux guépards et, depuis 2026, cinq lodges face aux ratons laveurs, pensés pour accueillir jusqu'à cinq personnes. Ces séjours comprennent l'accès au parc sur deux jours, le dîner, le petit déjeuner et une activité encadrée par un soigneur. C'est l'option à réserver tôt si la nuit insolite est le coeur du séjour."
-    - "Sinon, Peaugres est une base logique pour une journée consacrée aux animaux et une promenade dans le village. Annonay ou Davézieux offrent une autre organisation pour un séjour mêlant patrimoine, papier et safari. Sans voiture, comparez les correspondances et les trajets en taxi plutôt que la seule distance à vol d'oiseau."
-sources:
-  - title: "Fam Space - Guide actuel de Peaugres"
-    url: "https://www.fam-space.fr/destinations/auvergne-rhone-alpes/ardeche/peaugres/"
-    accessedAt: "2026-12-28"
-  - title: "Rando Ardèche Grand Air - Bois de Bégut"
-    url: "https://rando.ardechegrandair.com/fr/trek/35131-Le-Bois-de-Begut"
-    accessedAt: "2026-12-28"
-  - title: "Vivop - Balade patrimoniale au fil de l'eau, données de l'office de tourisme"
-    url: "https://www.vivop.fr/ville/peaugres-07172/evenement/balade-au-fil-de-leau/apidae-7920099"
-    accessedAt: "2026-12-28"
-  - title: "Wow Safari Peaugres - Sortie en famille"
-    url: "https://www.safari-peaugres.com/sortie-famille-rhone-alpes/"
-    accessedAt: "2026-12-28"
-  - title: "Wow Safari Peaugres - Questions fréquentes"
-    url: "https://www.safari-peaugres.com/faq/"
-    accessedAt: "2026-12-28"
-  - title: "Wow Safari Peaugres - Tarifs"
-    url: "https://www.safari-peaugres.com/tarifs/"
-    accessedAt: "2026-12-28"
-  - title: "Wow Safari Peaugres - Festival Lumières Sauvages 2026-2027"
-    url: "https://www.safari-peaugres.com/actualites/festival-lumieres-sauvages-2026-2027-safari-peaugres/"
-    accessedAt: "2026-12-28"
-  - title: "Wow Safari Peaugres - Les ratons laveurs et les lodges"
-    url: "https://www.safari-peaugres.com/actualites/une-nouvelle-espece-a-observer-les-ratons-laveurs/"
-    accessedAt: "2026-12-28"
-  - title: "Ardèche Grand Air - Magazine Annonay, Lalouvesc, Peaugres 2025-2026"
-    url: "https://www.ardechegrandair.com/wp-content/uploads/2025/02/magazine-ardeche-grand-air-2025-web.pdf"
-    accessedAt: "2026-12-28"
----
-
-### Phase 1 - refresh
-
-Écris `radar-request.md` avec seulement la décision éditoriale:
-
-```yaml
----
-action: start
-mode: refresh
-targetUrl: "/articles/categorie/slug/"
-decision: "Décision précise du lecteur à mieux servir"
-affiliationPotential: "Offre existante à conserver, nouvelle action naturelle à vérifier, ou absence d'affiliation naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Ne fournis ni branche, ni SHA, ni `targetPath`, ni `commonQueries`, ni `positionDelta`, ni `impressionRatio`, ni `focusQueries`. Le script les prend dans Git et dans le snapshot.
-
-### Phase 1 - opportunity
-
-Écris le minimum éditorial nécessaire au futur article:
-
-```yaml
----
-action: start
-mode: opportunity
-title: "Titre de travail"
-subtitle: "Sous-titre utile"
-summary: "Résumé"
-category: sorties
-location:
-  city: "Ville"
-  department: "Département"
-  region: "Région"
-keywords:
-  - "mot-clé utile"
-sources:
-  - title: "Source officielle"
-    url: "https://..."
-gscSignal: strong_page
-gscSourceUrl: "/articles/categorie/page-forte/"
-decision: "Décision précise du lecteur"
-affiliationPotential: "Piste commerciale réellement vérifiée ou absence naturelle"
----
-
-Brief éditorial court demandé par la phase 1.
-```
-
-Le slug, la branche, le SHA et la provenance technique sont générés par le script. Pour `seasonal_opportunity`, utilise `gscSignal: seasonal_opportunity` et omets `gscSourceUrl`: la source officielle du frontmatter sert de preuve. Pour `strong_page`, `gscSourceUrl` reste obligatoire et doit correspondre à une page réellement présente dans `strongPages`.
+En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
 
 ## Écriture autorisée
 
