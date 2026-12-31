@@ -13,6 +13,7 @@ keywords:
   - "ruines de Saint-Pierre"
 location:
   city: "Saint-Pierre"
+  department: "Martinique"
   region: "Martinique"
 reviewAt: "2027-04-01"
 sources:
