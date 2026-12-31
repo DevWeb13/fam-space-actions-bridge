@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,86 +14,154 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Haute-Corse
 - Région: Corse
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Titre de travail : Sentier des Douaniers en famille : choisir son tronçon à la pointe du Cap Corse, de Macinaggio à Centuri
-
-Le sentier des Douaniers est le sentier littoral balisé qui contourne la pointe nord du Cap Corse, sans route, entre Macinaggio à l'est et Centuri à l'ouest, en passant par Barcaggio et Tollare. Angle principal : aider une famille à choisir le tronçon adapté à l'âge des enfants et au temps disponible, plutôt que de viser le parcours complet. Le parcours entier fait environ 19 km et 7 h 45 à 8 h de marche selon les sources ; il se découpe en trois tronçons : Macinaggio-Barcaggio (3 h), Barcaggio-Tollare (45 min) et Tollare-Centuri (4 h). Pour les familles, la version courte jusqu'à la tour Santa Maria et retour (environ 3 h depuis Macinaggio, 2 h depuis Tamarone) et l'arrêt à la plage de Tamarone (environ 45 min) sont les options réalistes avec de jeunes marcheurs.
-
-## Besoin du lecteur
-
-Comprendre ce qu'est réellement le sentier, choisir un tronçon selon l'âge et l'endurance des enfants, et organiser la logistique d'un itinéraire linéaire : point de départ (plage de Macinaggio ou parking de Tamarone), retour par le même chemin, seconde voiture, taxi ou navette maritime saisonnière entre Macinaggio et Barcaggio. Savoir aussi ce qu'il faut emporter (eau en quantité suffisante, bonnes chaussures, presque pas d'ombre sur le parcours), que le camping et le bivouac sont interdits dans le site classé, que le débarquement sur les îles Finocchiarola est interdit, et que l'accès peut être fermé par arrêté préfectoral les jours de grand vent ou de forte chaleur.
-
-## Valeur éditoriale
-
-Fam Space peut apporter un vrai tri par âge et par durée, là où les pages existantes donnent surtout le parcours complet : tronçon par tronçon, ce que l'on voit (plage de Tamarone, îles Finocchiarola et leur réserve naturelle d'oiseaux marins, chapelle et tour Santa Maria, tour d'Agnello, Barcaggio, falaises vers Centuri), et à partir de quel âge chaque option devient raisonnable. Autre apport : croiser les durées du Conservatoire du littoral (3 h, 45 min, 4 h) avec l'avertissement retour, car un aller simple de 3 h devient une journée de 6 h à pied si la navette maritime ne fonctionne pas hors saison. Le sujet est durable, praticable toute l'année hors fermetures météo, et ne double aucun article récent : ni Bastia, ni Biguglia, ni le train de Balagne ne traitent du Cap Corse à pied.
-
-## Affiliation
-
-- Hébergement vérifié, partenaire Trip.com (secours hébergement) : hôtel U Libecciu, à Macinaggio (Rogliano), fiche exacte retrouvée par recherche web : https://fr.trip.com/hotels/macinaggio-hotel-detail-4377828/u-libecciu/ - 30 chambres, chambre standard pour 4 personnes et appartements avec salle de bain, à environ 200 m du port et de la plage, à 2,3 km de la plage de Tamarone, donc au départ du sentier. Nuance vérifiée à signaler dans l'article : l'établissement accueille les enfants à partir de 5 ans, sans lit bébé ni lit d'appoint ; il convient donc aux familles avec enfants de 5 ans et plus, et il est saisonnier (généralement avril à octobre), tarifs et disponibilités à vérifier à la réservation.
-- Même établissement également présent sur Expedia.fr (partenaire hébergement, page Rogliano) : https://www.expedia.fr/Rogliano-Hotel.d6140355.Voyage-Guide-Hotels - U Libecciu y est décrit comme hôtel 3 étoiles avec parking gratuit et Wi-Fi gratuit.
-- Piste secondaire vérifiée, partenaire GetYourGuide : page Cap Corse https://www.getyourguide.com/cap-corse-l113982/ - excursions autour du Cap Corse au départ de Bastia (dont chauffeur privé personnalisé Haute-Corse, option route côtière du Cap Corse), utile en appoint pour les familles qui ne veulent pas conduire, sans rapport direct avec la marche elle-même.
-- Aucune offre partenaire directe n'existe pour le sentier lui-même, qui est gratuit et sans billetterie : l'affiliation repose sur l'hébergement au point de départ, ce qui est naturel pour un week-end randonnée.
-
-## Sources de départ
-
-- Conservatoire du littoral, fiche Pointe du Cap Corse (source responsable du site) : https://www.conservatoire-du-littoral.fr/siteLittoral/133/28-pointe-du-cap-corse-2b_haute-corse.htm - tracé Macinaggio-Centuri par Barcaggio, trois tours génoises du XVIe siècle, durées par tronçon (3 h, 45 min, 4 h), interdictions (camping, bivouac, débarquement sur les îles), fermetures possibles par grand vent ou forte chaleur, site classé de 2 730 ha et réserve naturelle des îles du Cap Corse.
-- Office de tourisme du Cap Corse, page Sentier des Douaniers : https://capcorse.com/fr/destinations/sentier-des-douaniers/ - environ 19 km et 7 à 8 h au total, départ au nord de la plage de Macinaggio ou parking de Tamarone, version courte jusqu'à la tour Santa Maria, retour linéaire, taxi ou bateau saisonnier, eau et absence d'ombre.
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Sentier des Douaniers en famille: choisir son tronçon au Cap Corse"
+subtitle: "De Macinaggio à Centuri, les durées réelles et les options courtes avec des enfants"
+summary: "Au Cap Corse, choisissez le tronçon du Sentier des Douaniers adapté à vos enfants: Tamarone, Santa Maria ou Barcaggio, avec durées et retour."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "sentier des Douaniers Cap Corse"
+  - "randonnée famille Haute-Corse"
+  - "Macinaggio Barcaggio à pied"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Haute-Corse"
+  region: "Corse"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Conservatoire du littoral, Pointe du Cap Corse"
+    url: "https://www.conservatoire-du-littoral.fr/siteLittoral/133/28-pointe-du-cap-corse-2b_haute-corse.htm"
+  - title: "Office de tourisme du Cap Corse, Sentier des Douaniers"
+    url: "https://capcorse.com/fr/destinations/sentier-des-douaniers/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+À la pointe nord du Cap Corse, la route quitte le littoral. Entre Macinaggio, à l'est, et Centuri, à l'ouest, on ne continue qu'à pied, par le sentier des Douaniers. Cet ancien chemin de garde-côtes longe la mer, les tours génoises et les criques, sans traverser de village en route. Pour une famille, tout l'enjeu est là: le parcours complet est long, mais ses premiers tronçons se prêtent très bien à une demi-journée, à condition de choisir la bonne distance dès le départ.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Le parcours complet, en chiffres
+
+L'itinéraire balisé fait environ 19 km et demande sept à huit heures de marche au total, selon l'[office de tourisme du Cap Corse](https://capcorse.com/fr/destinations/sentier-des-douaniers/). Le [Conservatoire du littoral](https://www.conservatoire-du-littoral.fr/siteLittoral/133/28-pointe-du-cap-corse-2b_haute-corse.htm), responsable du site, le découpe en trois temps: Macinaggio à Barcaggio en 3 heures, Barcaggio à Tollare en 45 minutes, puis Tollare à Centuri en 4 heures.
+
+Ces durées sont celles d'un aller simple, sans les pauses. Elles aident à comprendre pourquoi viser Centuri d'une traite, avec des enfants, relève de la grande journée de marcheurs entraînés, et non d'une balade de vacances. Le sentier lui-même ne présente pas de difficulté technique particulière, mais la partie ouest, après Barcaggio, est plus longue, plus haute et plus exposée au vent, avec des falaises. La partie est, elle, reste basse et facile, le long des plages.
+
+Le site traversé est protégé: 2 730 hectares classés sur les communes de Rogliano et d'Ersa, et une réserve naturelle sur les îles du Cap Corse. Cela explique les règles rappelées plus bas, et la qualité des paysages: maquis, dunes à Barcaggio, îlots au large et patrimoine génois du XVIe siècle.
+
+## L'option la plus simple: la plage de Tamarone
+
+Depuis l'extrémité nord de la plage de Macinaggio, comptez environ 45 minutes pour atteindre la plage de Tamarone. C'est l'aller le plus court, et déjà une vraie récompense: sable, baignade possible selon les conditions du jour, et retour par le même chemin.
+
+Avec de jeunes marcheurs, cette formule a deux avantages. La durée totale reste autour d'une heure et demie de marche, pauses non comprises, et l'on peut faire demi-tour à tout moment sans changer le programme. Si vous partez du parking de Tamarone, accessible par une piste de terre d'environ 2 km, vous raccourcissez encore la marche d'environ 45 minutes: le sentier devient alors un accès à pied à la plage et un point de départ pour la suite, plutôt qu'une randonnée en soi.
+
+## Le bon compromis: la tour Santa Maria et retour
+
+En continuant après Tamarone, le sentier passe face aux îles Finocchiarola, trois îlots bas qui forment une réserve naturelle pour les oiseaux marins. Le débarquement y est interdit: on les observe depuis le chemin, aux jumelles si vous en avez.
+
+Un peu plus loin se trouvent la chapelle Santa Maria, édifice roman à double abside restauré en 2015, puis sa tour génoise, dressée dans l'eau et fendue de haut en bas. C'est l'image la plus connue de ce tronçon.
+
+L'office de tourisme donne cette version courte comme repère pratique: jusqu'à la tour Santa Maria et retour, comptez environ 3 heures depuis Macinaggio, et environ 2 heures depuis Tamarone. Pour des enfants habitués à marcher une demi-journée, avec des pauses baignade dans les criques, c'est souvent le meilleur équilibre entre effort et découvertes. Pour des enfants qui marchent peu, restez sur Tamarone.
+
+## Pour les plus grands: Macinaggio à Barcaggio
+
+Le tronçon complet jusqu'à Barcaggio demande 3 heures à l'aller, selon le Conservatoire du littoral. Après Santa Maria, le sentier passe par les criques de Cala Genovese et Cala Francese, monte à la tour d'Agnello, d'où l'on aperçoit l'île de la Giraglia, puis redescend vers les dunes et la plage de Barcaggio, petit port de pêche.
+
+À ce stade, la question n'est plus la distance à l'aller, mais le retour. Revenir à pied double la journée: environ 6 heures de marche pour l'aller-retour Macinaggio et Barcaggio. Avec des adolescents qui marchent bien, cela se prépare comme une journée entière, départ tôt, eau en quantité et baignades comptées dans le temps. Avec des enfants plus jeunes, mieux vaut organiser le retour autrement, ou s'arrêter à Santa Maria.
+
+## Le tronçon ouest, à garder pour plus tard
+
+De Barcaggio, le sentier rejoint Tollare et sa tour en 45 minutes, puis Centuri en 4 heures supplémentaires, par les falaises de Capo Grosso, sous un ancien sémaphore. Les durées du Conservatoire du littoral sont claires: à elles seules, ces deux étapes dépassent la première partie.
+
+Ce tronçon convient aux familles qui ont déjà fait l'aller-retour jusqu'à Barcaggio sans difficulté, ou qui découpent le parcours sur deux jours. En une seule journée depuis Macinaggio, l'enchaînement complet jusqu'à Centuri cumule les trois durées ci-dessus, sans raccourci en route.
+
+## Le retour: le point à régler avant de partir
+
+Le sentier est linéaire. Il n'y a pas de boucle. Avant de partir, choisissez donc votre retour:
+
+Revenir par le même chemin reste la solution la plus sûre hors saison. Elle impose seulement de compter le retour dans votre horaire, et de faire demi-tour assez tôt.
+
+Laisser une seconde voiture à l'arrivée fonctionne si vous êtes deux conducteurs et que vous acceptez la route avant ou après la marche.
+
+Un taxi peut se réserver, à condition de l'avoir organisé avant, et non une fois sur place sans réseau garanti.
+
+Une navette maritime saisonnière relie Macinaggio et Barcaggio lorsqu'elle fonctionne. Elle change tout sur le tronçon est, puisqu'elle évite les 3 heures de retour à pied, mais elle ne fonctionne pas toute l'année. Renseignez-vous la veille auprès de l'office de tourisme ou au port de Macinaggio, et gardez un plan de repli à pied si elle est annulée.
+
+## Eau, ombre et fermetures: les vraies contraintes
+
+Le Conservatoire du littoral prévient: il faut être correctement chaussé et emporter de l'eau en quantité suffisante. Sur le terrain, cela veut dire de bonnes chaussures de marche ou de trail, un chapeau et de la crème solaire pour chacun. Il n'y a pas d'eau potable entre Macinaggio et Barcaggio, et presque pas d'ombre sur le parcours. L'office de tourisme conseille 1,5 à 2 litres d'eau par personne: avec des enfants, partez sur cette fourchette haute, même pour la version Santa Maria en été.
+
+En période chaude, partez tôt le matin. Le sentier peut aussi être fermé par arrêté préfectoral les jours de grand vent ou de forte chaleur, comme le rappelle le Conservatoire du littoral. Vérifiez les conditions la veille et le matin même, plutôt que de découvrir la fermeture au départ.
+
+Dans le site classé, le camping et le bivouac sont interdits, tout comme les feux et les dépôts de déchets sur les terrains du Conservatoire. Le débarquement sur les îles est interdit. Prévoyez un sac pour remporter vos déchets, et renoncez à l'idée d'une nuit sur le parcours: les étapes se font à la journée, depuis un hébergement ou un village.
+
+## Choisir selon l'âge, sans se tromper
+
+Si vos enfants tiennent une heure de marche avec plaisir, visez Tamarone et la baignade, depuis Macinaggio ou depuis son parking.
+
+S'ils tiennent une demi-journée avec des pauses, la tour Santa Maria et retour est le tronçon le plus intéressant: Finocchiarola, la chapelle, la tour dans l'eau et des criques en route.
+
+S'ils marchent déjà 3 heures sans difficulté et supportent bien la chaleur, Macinaggio à Barcaggio devient envisageable, à condition d'avoir réglé le retour avant le départ.
+
+Le parcours complet jusqu'à Centuri, lui, se garde pour des adolescents endurants, ou pour un découpage en deux journées. Le sentier se prête justement à ce choix par étapes: chaque tronçon a son intérêt, et s'arrêter à Tamarone ou à Santa Maria n'est pas un parcours au rabais, c'est la version adaptée à la plupart des familles.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -122,4 +190,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
