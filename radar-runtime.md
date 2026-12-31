@@ -678,9 +678,9 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/cuisine/dejeuner-aux-halles-de-troyes-avec-des-enfants-comment-ca-marche/ | Déjeuner aux Halles de Troyes avec des enfants: comment ça marche? | cuisine | Troyes, Aube, Grand Est
 - /articles/vie-pratique/gare-de-vannes-en-famille-rejoindre-le-centre-et-organiser-ses-correspondances/ | Gare de Vannes en famille: rejoindre le centre et organiser ses correspondances | vie-pratique | Vannes, Morbihan, Bretagne
 - /articles/sorties/tsingoni-en-famille-decouvrir-mayotte-au-temps-des-sultans/ | Tsingoni en famille: découvrir Mayotte au temps des sultans | sorties | Tsingoni, Mayotte, Mayotte
+- /articles/sorties/lac-karihani-en-famille-une-balade-facile-pour-observer-les-oiseaux-de-mayotte/ | Lac Karihani en famille: une balade facile pour observer les oiseaux de Mayotte | sorties | Tsingoni, Mayotte, Mayotte
 - /articles/activites/jardin-d-imany-a-mayotte-demi-journee-ou-journee-complete-avec-des-enfants/ | Jardin d'Imany à Mayotte: demi-journée ou journée complète avec des enfants ? | activites | Combani, Mayotte, Mayotte
 - /articles/maison/saison-des-pluies-a-mayotte-preparer-sa-maison-en-famille/ | Saison des pluies à Mayotte: préparer sa maison en famille | maison | Mayotte, Mayotte
-- /articles/vie-pratique/per-de-coconi-en-famille-jardin-ecomusee-et-marche-paysan/ | PER de Coconi en famille: jardin, écomusée et marché paysan | vie-pratique | Ouangani, Mayotte, Mayotte
 - /articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/ | Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ? | bons-plans | Haut-Rhin, Grand Est
 - /articles/bons-plans/mulhouse-trois-musees-gratuits-pour-une-journee-culturelle-avec-des-enfants/ | Mulhouse: trois musées gratuits pour une journée culturelle avec des enfants | bons-plans | Mulhouse, Haut-Rhin, Grand Est
 - /articles/bons-plans/pass-strasbourg-et-nord-alsace-en-famille-quand-est-il-vraiment-rentable/ | Pass Strasbourg et Nord Alsace en famille: quand est-il vraiment rentable? | bons-plans | Strasbourg, Bas-Rhin, Grand Est
@@ -755,14 +755,18 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/evenements/salon-de-l-agriculture-2027-a-paris-en-famille-animaux-billets-et-parcours-selon-l-age-des-enfants/ | Salon de l'Agriculture 2027 à Paris en famille: animaux, billets et parcours selon l'âge des enfants | evenements | Paris, Paris, Île-de-France
 - /articles/activites/atelier-laine-cardee-de-noel-a-paris-le-2-decembre-2026-creer-ses-decorations-des-7-ans/ | Atelier laine cardée de Noël à Paris le 2 décembre 2026: décorations dès 7 ans | activites | Paris, Paris, Île-de-France
 - /articles/activites/jeux-nature-gratuits-au-parc-floral-de-paris-le-18-novembre-2026-quel-jeu-selon-l-age/ | Jeux nature gratuits au Parc floral de Paris le 18 novembre 2026 | activites | Paris, Paris, Île-de-France
+- /articles/voyages/zoo-de-cerza-en-famille-pres-de-lisieux-circuits-safari-train-et-reouverture-du-1er-fevrier-2027/ | Zoo de Cerza en famille, près de Lisieux: circuits, Safari Train et réouverture du 1er février 2027 | voyages | Hermival-les-Vaux, Calvados, Normandie
+- /articles/sorties/grotte-de-la-salamandre-en-famille-visite-guidee-belvedere-ou-grand-rappel-que-choisir-selon-l-age/ | Grotte de la Salamandre en famille: visite guidée, belvédère ou grand rappel, que choisir selon l'âge ? | sorties | Méjannes-le-Clap, Gard, Occitanie
+- /articles/evenements/salon-du-tourisme-et-des-loisirs-de-guyane-2027-en-famille-que-preparer-avant-d-aller-a-matoury/ | Salon du Tourisme et des Loisirs de Guyane 2027 en famille: que préparer avant d'aller à Matoury | evenements | Matoury, Guyane, Guyane
+- /articles/sorties/saint-pierre-en-famille-le-memorial-de-1902-et-les-ruines-a-parcourir-a-pied/ | Saint-Pierre en famille: le Mémorial de 1902 et les ruines à parcourir à pied | sorties | Saint-Pierre, Martinique, Martinique
+- /articles/voyages/sentier-des-douaniers-en-famille-choisir-son-troncon-au-cap-corse/ | Sentier des Douaniers en famille: choisir son tronçon au Cap Corse | voyages | Haute-Corse, Corse
 - /articles/sorties/angers-iceparc-en-famille-patiner-avec-des-enfants-du-jardin-des-oursons-au-karting-sur-glace/ | Angers IceParc en famille: patiner avec des enfants, du Jardin des Oursons au karting sur glace | sorties | Angers, Maine-et-Loire, Pays de la Loire
 - /articles/activites/bapteme-de-plongee-a-saint-gilles-en-famille-des-8-ans-comment-se-passe-la-premiere-immersion/ | Baptême de plongée à Saint-Gilles en famille: dès 8 ans, comment se passe la première immersion | activites | Saint-Gilles-les-Bains, La Réunion, La Réunion
 - /articles/bons-plans/aides-vacances-de-la-caf-d-eure-et-loir-partir-en-famille-ou-en-colo-sans-payer-plein-tarif/ | Aides vacances de la Caf d'Eure-et-Loir: partir en famille ou en colo sans payer plein tarif | bons-plans | Eure-et-Loir, Centre-Val de Loire
-- /articles/evenements/salon-de-l-agriculture-2027-en-famille-dates-billets-et-animaux-a-ne-pas-manquer/ | Salon de l'Agriculture 2027 en famille: dates, billets et animaux à ne pas manquer | evenements | Paris, Paris, Île-de-France
 - /articles/cuisine/grand-marche-de-fort-de-france-en-famille-epices-fruits-pays-et-cuisine-creole-a-rapporter-au-gite/ | Grand Marché de Fort-de-France en famille: épices, fruits pays et cuisine créole à rapporter au gîte | cuisine | Fort-de-France, Martinique, Martinique
 - /articles/voyages/villa-cavrois-en-famille-visiter-le-chateau-moderne-de-mallet-stevens-avec-des-enfants/ | Villa Cavrois en famille: visiter le château moderne de Mallet-Stevens avec des enfants | voyages | Croix, Nord, Hauts-de-France
 - /articles/sorties/la-comte-en-canoe-depuis-roura-en-famille-crique-gabriel-cascades-fourgassier-et-village-de-favard/ | La Comté en canoë depuis Roura en famille: crique Gabriel, cascades Fourgassier et village de Favard | sorties | Roura, Guyane, Guyane
-- /articles/voyages/jardins-de-marqueyssac-en-famille-buis-tailles-belvedere-sur-la-dordogne-et-via-ferrata-des-8-ans/ | Jardins de Marqueyssac en famille: buis taillés, belvédère sur la Dordogne et via ferrata dès 8 ans | voyages | Vézac, Dordogne, Nouvelle-Aquitaine
+- /articles/voyages/jardins-de-marqueyssac-en-famille-buis-tailles-belvedere-sur-la-dordogne-et-via-ferrata-des-8-ans/ | Jardins de Marqueyssac en famille: buis taillés, belvédère sur la Dordogne et via ferrata, âge et taille à confirmer | voyages | Vézac, Dordogne, Nouvelle-Aquitaine
 - /articles/bons-plans/grignan-montelimar-suze-la-rousse-les-trois-chateaux-de-la-drome-en-famille-sans-payer-plein-tarif-a-chaque-fois/ | Grignan, Montélimar, Suze-la-Rousse: les trois châteaux de la Drôme en famille sans payer plein tarif à chaque fois | bons-plans | Drôme, Auvergne-Rhône-Alpes
 - /articles/cuisine/confiserie-florian-aux-gorges-du-loup-en-famille-visite-gratuite-degustation-et-douceurs-aux-fleurs/ | Confiserie Florian aux Gorges du Loup en famille: visite gratuite, dégustation et douceurs aux fleurs | cuisine | Tourrettes-sur-Loup, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
 - /articles/activites/chutes-du-carbet-en-famille-quelle-chute-choisir-et-comment-y-aller-sans-se-tromper/ | Chutes du Carbet en famille: quelle chute choisir, et comment y aller sans se tromper | activites | Capesterre-Belle-Eau, Guadeloupe, Guadeloupe
@@ -779,11 +783,6 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/vie-pratique/aude-en-famille-sans-voiture-train-a-1-cars-lio-et-formules-jeunes/ | Aude en famille sans voiture: train à 1 €, cars liO et formules jeunes | vie-pratique | Aude, Occitanie
 - /articles/evenements/experimenta-2027-a-grenoble-en-famille-des-expositions-gratuites-a-la-bastille-et-au-museum/ | EXPERIMENTA 2027 à Grenoble en famille: des expositions gratuites à la Bastille et au Muséum | evenements | Grenoble, Isère, Auvergne-Rhône-Alpes
 - /articles/maison/maison-froide-dans-les-cotes-d-armor-le-conseil-gratuit-a-demander-avant-un-devis-de-renovation/ | Maison froide dans les Côtes-d'Armor: le conseil gratuit à demander avant un devis de rénovation | maison | Côtes-d'Armor, Bretagne
-- /articles/sorties/musee-de-l-illusion-a-marseille-en-famille-pack-famille-ou-billets-a-l-unite-et-combien-de-temps-prevoir/ | Musée de l'Illusion à Marseille en famille: pack famille ou billets à l'unité, et combien de temps prévoir ? | sorties | Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur
-- /articles/bons-plans/transvilles-redevient-payant-le-1er-janvier-le-titre-a-choisir-pour-chaque-membre-de-la-famille/ | Transvilles redevient payant le 1er janvier: le titre à choisir pour chaque membre de la famille | bons-plans | Valenciennes, Nord, Hauts-de-France
-- /articles/activites/chateau-d-angers-en-famille-remparts-jardins-et-tapisserie-de-l-apocalypse/ | Château d'Angers en famille: remparts, jardins et tapisserie de l'Apocalypse | activites | Angers, Maine-et-Loire, Pays de la Loire
-- /articles/voyages/murat-en-famille-le-village-du-cantal-distingue-par-l-onu-tourisme/ | Murat en famille: le village du Cantal distingué par l'ONU Tourisme | voyages | Murat, Cantal, Auvergne-Rhône-Alpes
-- /articles/evenements/dinos-alive-a-portet-sur-garonne-en-famille-dinosaures-grandeur-nature-et-billets/ | Dinos Alive à Portet-sur-Garonne en famille: dinosaures grandeur nature et billets | evenements | Portet-sur-Garonne, Haute-Garonne, Occitanie
 
 ### Historique Radar lié
 
@@ -822,86 +821,50 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 
 ### Publication en cours
 
-- Branche: automation/publication-region-20261231-1854-foire-aux-plaisirs-de-printemps-2027-a-bordeaux-en-famille-choisir-ses
-- HEAD: publication: phase 3 region-20261231-1854-foire-aux-plaisirs-de-printemps-2027-a-bordeaux-en-famille-choisir-ses
+- Branche: automation/publication-20261231-2214-la-foire-aux-plaisirs-de-printemps-2027-a-bordeaux-place-des-quinconce
+- HEAD: publication: phase 1 la-foire-aux-plaisirs-de-printemps-2027-a-bordeaux-place-des-quinconce
 
----
-category: "evenements"
-title: "Foire aux Plaisirs de Bordeaux 2027 en famille: dates, manèges selon l'âge et budget à prévoir"
-subtitle: "Du 5 au 29 mars 2027 aux Quinconces, choisir ses manèges selon la taille de l'enfant et venir au bon moment"
-summary: "Foire aux Plaisirs à Bordeaux du 5 au 29 mars 2027: manèges selon l'âge et la taille, horaires réels, budget à fixer et accès en tram aux Quinconces."
-keywords:
-  - "foire aux plaisirs bordeaux 2027"
-  - "foire aux plaisirs en famille"
-  - "manèges enfants bordeaux quinconces"
-location:
-  city: "Bordeaux"
-  department: "Gironde"
-  region: "Nouvelle-Aquitaine"
-eventEndsAt: "2027-03-29"
-reviewAt: "2027-02-15"
-sources:
-  - title: "Foire aux Plaisirs de Bordeaux 2027: dates, horaires et prix, d'après les pages de l'organisateur"
-    url: "https://info-bordeaux.fr/foire-aux-plaisirs/"
-  - title: "Foire aux Plaisirs de printemps 2027, place des Quinconces, agenda"
-    url: "https://www.leprog.com/evenements/177192/foire-aux-plaisirs-de-printemps-2027-place-des-quinconces/"
-  - title: "Calendrier des fêtes foraines 2027, dates relevées sur les sites officiels"
-    url: "https://keyqo.io/fr/blog/fetes-foraines-calendrier"
----
+## Sujet retenu
+La Foire aux Plaisirs de printemps 2027 à Bordeaux, place des Quinconces. Titre de travail : « Foire aux Plaisirs de Bordeaux 2027 en famille : dates, manèges par âge et budget à prévoir ». Angle principal : préparer une visite en famille sans mauvaise surprise, en choisissant les manèges selon l'âge et la taille des enfants, le bon créneau pour éviter la foule et un budget réaliste, puisque l'entrée est libre mais chaque attraction se paie à l'unité. C'est la grande fête foraine historique de Bordeaux, installée aux Quinconces depuis 1853, avec environ 80 manèges et 80 stands sur 60 000 m2. Dates annoncées pour le printemps 2027 : du vendredi 5 mars au lundi 29 mars 2027, soit 25 jours, après la reprise des cours de la zone A.
 
-La Foire aux Plaisirs est la grande fête foraine de Bordeaux. Elle s'installe deux fois par an sur la place des Quinconces, la vaste esplanade entre les quais de la Garonne et le centre-ville. Au printemps 2027, elle se tient [du vendredi 5 mars au lundi 29 mars](https://www.leprog.com/evenements/177192/foire-aux-plaisirs-de-printemps-2027-place-des-quinconces/), lundi de Pâques compris, avec environ 80 manèges et 80 stands. On y entre librement, puis chaque manège se paie à l'unité, à sa propre caisse.
+## Besoin du lecteur
+Savoir quand venir avec des enfants, quels manèges conviennent selon l'âge et la taille, combien prévoir pour un après-midi, à quelle heure arriver pour limiter l'attente, et comment venir en tram plutôt qu'en voiture. Le lecteur doit aussi savoir ce qui n'est pas encore publié pour 2027 : le détail des journées promotionnelles et de la soirée caritative, à confirmer avant de promettre un bon plan précis.
 
-Pour une famille, tout se joue avant de partir: l'âge et surtout la taille de l'enfant, le moment de la journée, et le budget fixé à l'avance. Le reste se décide sur place, fiche d'attraction par fiche d'attraction.
+## Valeur éditoriale
+Fam Space peut trier les attractions en trois espaces déjà utilisés par l'organisateur (enfants, familles, sensations) et donner les tailles minimales connues, par exemple Dumbo dès 0,80 m et la grande roue en famille, au lieu de recopier une liste de manèges. Autres apports : les horaires en deux temps (premiers stands et grande roue dès 11 h, ensemble de la foire à 14 h, fermeture à minuit du dimanche au jeudi et à 2 h les vendredis et samedis), l'accès direct par le tram B, C, D et E à l'arrêt Quinconces, la circulation en poussette sur les grandes allées, et un repère budget clair : aucun tarif officiel global n'existe, chaque manège affiche son prix à sa caisse. Point de vigilance pour la rédaction : le site officiel de la foire affichait encore d'anciennes dates lors de ce passage, les dates 2027 sont donc à revérifier sur ce site avant publication.
 
-## Des dates en pleine période scolaire
+## Affiliation
+Aucun billet partenaire pour la foire elle-même : l'entrée est libre et les manèges se paient sur place, aucune offre partenaire vérifiée ne couvre cette dépense. Piste secondaire naturelle pour les familles qui transforment la sortie en week-end à Bordeaux : hébergement près des Quinconces chez Expedia.fr, page de recherche des hôtels proches de la Place des Quinconces, qui met notamment en avant des hébergements adaptés aux familles. Partenaire : expedia.fr. URL exacte vérifiée : https://www.expedia.fr/Place-Des-Quinconces-Hotel.0-l6063843-0.Voyage-Guide-Filtre-Hotels . Aucun tarif d'hébergement à affirmer dans l'article, les prix dépendent des dates choisies à la réservation.
 
-Ces 25 jours tombent juste après les vacances d'hiver de Bordeaux, en zone A: les cours reprennent le lundi 1er mars 2027. Avec des enfants scolarisés, les créneaux réalistes sont donc les mercredis après-midi, les week-ends et le long week-end de Pâques, du samedi 27 au lundi 29 mars.
+## Sources de départ
+- Site officiel de la Foire aux Plaisirs de Bordeaux (organisateur, Association Foire aux Plaisirs des Girondins), pour les dates, les horaires, le plan et les fiches attractions avec tailles minimales : https://foireauxplaisirs.com/
+- Page Foire aux Plaisirs de printemps 2027, dates et horaires repris de l'organisateur : https://www.jds.fr/bordeaux/manifestations/fete-foraine/foire-aux-plaisirs-de-bordeaux-177192_A
+- Synthèse dates, horaires, accès tram et parkings près des Quinconces : https://info-bordeaux.fr/foire-aux-plaisirs/
 
-Le week-end de Pâques sera aussi le plus chargé. Si vous pouvez choisir, un mercredi après-midi ou un samedi matin en début d'édition laisse plus de place dans les allées. Les dates sont confirmées par le [calendrier des fêtes foraines 2027](https://keyqo.io/fr/blog/fetes-foraines-calendrier), établi à partir des sites officiels.
 
-## 11 h ou 14 h: ce n'est pas la même foire
+### Publication en cours
 
-La foire n'ouvre pas d'un coup. À 11 h, seuls quelques stands gourmands, des jeux et une poignée d'attractions démarrent, dont la grande roue, les autos tamponneuses et les manèges pour enfants. À 14 h, toutes les attractions et tous les stands fonctionnent.
+- Branche: automation/publication-region-20261231-2254-les-arenes-de-nimes-en-famille-visiter-l-amphitheatre-romain-monter-da
+- HEAD: publication: phase 1 les-arenes-de-nimes-en-famille-visiter-l-amphitheatre-romain-monter-da
 
-Concrètement, venir à 11 h convient bien avec de jeunes enfants: il y a moins de monde, et leurs manèges sont déjà ouverts. Pour des enfants plus grands qui visent les attractions familiales ou à sensations, arriver avant 14 h fait surtout attendre.
+## Sujet retenu
+Les Arènes de Nîmes en famille : visiter l'amphithéâtre romain, monter dans les gradins et enchaîner avec la Nîmes romaine selon l'âge des enfants. Titre de travail : « Arènes de Nîmes en famille : l'amphithéâtre à hauteur d'enfant, des gradins à la Maison Carrée ». L'amphithéâtre de Nîmes, construit à la fin du Ier siècle, est l'un des mieux conservés du monde romain ; il se visite librement toute l'année, avec un audioguide, et il accueille encore des spectacles. Le sujet n'a pas été traité comme sujet principal : les articles récents sur Nîmes portent sur le musée de la Romanité, les musées gratuits et une visite-jeu de la ville, pas sur l'amphithéâtre lui-même.
 
-La fermeture est à minuit du dimanche au jeudi, et à 2 h du matin les vendredis et samedis. Avec des enfants, cette nocturne sert peu, mais elle explique l'affluence du début de soirée le week-end. Les horaires détaillés sont repris sur la [page qui relaie les informations de l'organisateur](https://info-bordeaux.fr/foire-aux-plaisirs/).
+## Besoin du lecteur
+Comprendre ce que l'on voit vraiment dans les Arènes (piste, gradins, vomitoires, coulisses des gladiateurs), combien de temps prévoir (environ 1 h avec l'audioguide), ce qui est faisable avec de jeunes enfants ou une poussette (rez-de-chaussée accessible, gradins et parties hautes non), à quel moment venir en hiver avant la fermeture de 17 h, et comment choisir entre le billet Arènes seul, le Pass 3 Monuments et le Pass Romanité selon le programme réel de la famille. Le lecteur doit aussi savoir que les jours de spectacle ou de feria peuvent modifier ou fermer la visite, avec une fermeture totale déjà annoncée du 16 au 18 avril 2027.
 
-## Choisir les manèges selon la taille, pas seulement selon l'âge
+## Valeur éditoriale
+Distinguer ce qui relève du billet seul et ce qui justifie un pass, avec les tarifs officiels à l'appui, au lieu de réduire l'article au seul calcul du pass. Expliquer la visite à hauteur d'enfant : audiopen adapté dès 7 ans, maquette tactile à l'accueil, documentation en FALC, rez-de-chaussée accessible aux fauteuils et aux poussettes mais gradins non. Donner un ordre de visite réaliste sur une journée courte d'hiver entre les Arènes, la Maison Carrée et la Tour Magne, dont les horaires de fermeture diffèrent. Signaler les gratuités souvent ignorées, dont les moins de 7 ans et les habitants de Nîmes.
 
-Le plan de la foire sépare trois espaces: les attractions pour enfants, celles pour les familles et celles à sensations. L'organisateur publie une taille minimale sur la fiche de chaque attraction, parfois avec un âge indicatif. C'est cette taille qui décide à la caisse, pas l'âge annoncé à l'enfant.
+## Affiliation
+- Tiqets, Pass Nîmes la Romaine : un seul billet pour les Arènes, la Maison Carrée et la Tour Magne, audioguide inclus, valable 3 jours à partir de la première visite, fiche produit en stock vérifiée ce jour. URL : https://www.tiqets.com/en/toulouse-attractions-c66619/tickets-for-pass-nimes-la-romaine-p1062099/?partner=iguiding
+- GetYourGuide : billet d'entrée aux Arènes avec visite audio de la vieille ville également repéré (fournisseur Vox City, dès 12 €, annulation gratuite jusqu'à 24 h avant) ; ne retenir en phase 2 que le lien généré avec le suivi Fam Space, sans reprendre un lien tiers.
+- Expedia.fr (hébergement, besoin secondaire pour transformer la sortie en week-end) : Novotel Atria Nîmes Centre, 5 Boulevard de Prague, 30000 Nîmes, à 6 minutes à pied des Arènes (0,6 km), chambres avec lit double et canapé-lit double pour 4 personnes, aire de jeux et lits bébé gratuits annoncés ; tarifs et disponibilités à vérifier à la réservation. URL : https://www.expedia.fr/Nimes-Hotel-Novotel-Atria-Nimes-Centre.h4527.Description-Hotel
 
-Quelques repères déjà publiés donnent l'ordre de grandeur. Dumbo, manège pour enfants, est accessible dès 0,80 m et dès 2 ans, les plus petits accompagnés d'un parent. La grande roue, haute de 55 m, demande aussi 0,80 m minimum. Les attractions à sensations commencent plus haut, par exemple dès 1,10 m pour les chaises volantes de la King Tower, présentes à l'automne 2026.
-
-Mesurez votre enfant avant de partir, chaussures comprises ou non selon ce que vous voulez vérifier, et gardez une marge: un enfant juste à la limite peut se voir refuser l'accès. Les manèges changent d'une édition à l'autre, donc ne promettez pas un tour précis avant d'avoir consulté le plan et les fiches de l'édition de printemps, publiés par l'organisateur à l'approche de l'événement.
-
-Avec un enfant de moins de 0,80 m, la visite reste possible, mais elle se centre sur la promenade, les stands et l'ambiance, pas sur les manèges. Mieux vaut le savoir avant de faire la route.
-
-## Le budget: entrée libre, paiement à chaque caisse
-
-Il n'y a pas de billet d'entrée ni de pass général publié pour la foire. Chaque manège se paie séparément, au tarif affiché à sa caisse. Ni l'organisateur ni la Ville ne publient de grille tarifaire, et le prix d'un tour varie beaucoup entre un petit manège pour enfants et une grande attraction.
-
-La méthode qui évite les discussions sur place est simple: fixez une enveloppe par enfant avant de venir, comptez les tours envisagés une fois les tailles vérifiées, et gardez une part pour les stands gourmands. Churros, crêpes et barbes à papa font partie du rendez-vous et s'ajoutent vite à la note.
-
-Des journées à prix réduit ont existé lors des éditions récentes, ainsi qu'une soirée caritative avec un pass à tarif unique en début de foire. Pour le printemps 2027, leurs dates ne sont pas encore publiées. Ne les intégrez pas à votre budget tant que l'organisateur ne les a pas annoncées pour cette édition: ce qui valait en 2026 ne vaut pas automatiquement en 2027.
-
-## Venir en tram, descendre à Quinconces
-
-L'arrêt Quinconces dépose au cœur de la foire. Il est desservi par les lignes B, C, D et E du tramway bordelais. C'est la solution la plus simple en famille: pas de parking à chercher en centre-ville, et la poussette reste gérable sur une place piétonne une fois sur place, même si les allées se densifient en fin d'après-midi le week-end.
-
-En voiture, les parkings souterrains proches des Quinconces existent, mais ils ajoutent leur coût à celui des manèges et la circulation du centre un samedi de foire n'a rien d'un raccourci. Un parc-relais en périphérie, puis le tram, revient le plus souvent moins cher et plus calme.
-
-Si vous restez tard un vendredi ou un samedi, vérifiez l'heure du retour avant de partir: la foire ferme à 2 h, bien après les derniers trams habituels. Avec des enfants, la question ne se posera en principe pas, mais elle compte pour les familles avec de grands adolescents.
-
-## Préparer la visite en trois décisions
-
-D'abord la taille de chaque enfant, qui dit quels espaces viser. Ensuite le créneau: 11 h pour les petits et le calme, 14 h pour avoir toute la foire ouverte. Enfin le budget, fixé à la maison, puisque aucun tarif global n'est publié.
-
-Le jour venu, commencez par les manèges que vos enfants attendent le plus, tant qu'il y a moins de file, et gardez les stands gourmands pour la pause. La foire dure 25 jours: si un manège est complet ou fermé ce jour-là, il reste presque toujours un autre après-midi pour revenir.
-
-## Dormir dans le centre si vous venez de plus loin
-
-Si la foire devient le prétexte d'un week-end bordelais, rester dans le centre évite de reprendre la voiture après les manèges. Le [Mama Shelter Bordeaux](https://www.expedia.fr/Bordeaux-Hotels-Mama-Shelter-Bordeaux.h6438163.Hotel-Information), 19 rue Poquelin Molière, dans le quartier des Quinconces, propose notamment une chambre familiale XXL prévue jusqu'à cinq personnes, avec deux lits queen et un canapé-lit. Vérifiez la composition exacte et le tarif à vos dates au moment de réserver: un samedi de foire ne se réserve pas comme un mardi ordinaire.
+## Sources de départ
+- Site officiel des monuments de Nîmes (gestionnaire des visites), page infos pratiques : tarifs des Arènes (11 € adulte, 9 € réduit, 5,50 € jeune, gratuit pour les moins de 7 ans, Pass Famille 23 €), Pass 3 Monuments à 14,50 €, Pass Romanité à 20,50 €, ouverture 7 jours sur 7 toute l'année, horaires d'hiver 9 h 30 à 17 h, dernière entrée 1 h avant la fermeture (30 minutes sans audioguide), fermeture totale du 16 au 18 avril 2027. URL : https://www.arenes-nimes.com/infos-pratiques/
+- Gard Tourisme, fiche des Arènes de Nîmes : durée moyenne de visite de 1 h, audioguide en 7 langues, maquette tactile, audiodescription et documentation en FALC. URL : https://www.tourismegard.com/fr/fiche/patrimoine-culturel/arenes-de-nimes-nimes_TFO4812276/
+- Office de tourisme de Nîmes, page des Arènes : tarifs, Pass Famille précisé pour 2 adultes et 1 ou 2 enfants, gratuité des moins de 7 ans. URL : https://nimes-tourisme.com/en/explorer/nimes/monuments-et-sites/arenes-de-nimes/
 
 
 ### Destination en cours
