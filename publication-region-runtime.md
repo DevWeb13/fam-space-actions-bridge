@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,90 +16,130 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Titre de travail : Zoo de Cerza en famille, près de Lisieux : circuits, Safari Train et réouverture du 1er février 2027
-
-Angle principal : préparer une journée complète dans le plus grand parc zoologique de Normandie, à Hermival-les-Vaux dans le Calvados, au moment de sa réouverture de saison, en choisissant entre ses deux circuits à pied et le Safari Train selon l'âge et l'endurance des enfants.
-
-Le Cerza est un parc zoologique d'environ 80 hectares qui présente environ 1 500 animaux de 120 espèces des cinq continents, en semi-liberté. La visite combine deux circuits pédestres, un Safari Train, des passerelles sur pilotis, une mini-ferme et des espaces par continent, de la plaine africaine aux ours polaires. Le parc ferme chaque année en décembre et en janvier et rouvre le 1er février 2027, juste avant les vacances d'hiver.
-
-## Besoin du lecteur
-
-Comprendre comment s'organise la visite : ordre et durée réalistes des deux circuits et du Safari Train, ce que l'on voit sur chaque parcours, à quels âges la journée reste tenable, et comment gérer poussette, repas et pauses sur un parc de cette taille. Connaître les faits datés qui conditionnent le départ : réouverture le 1er février 2027, horaires selon la période (10 h à 17 h 30 en février et mars d'après le calendrier 2027 publié par Calvados Tourisme), adresse RD 143 à Hermival-les-Vaux, et tarifs à revérifier sur le site officiel avant départ, car les grilles trouvées varient selon les sources. Savoir aussi si dormir sur place ou à Lisieux vaut le coup pour transformer la sortie en week-end dans le Pays d'Auge.
-
-## Valeur éditoriale
-
-Aucun article récent de la liste ne traite de Cerza, de Lisieux ni d'un parc zoologique normand de cette taille : les zoos et parcs déjà couverts sont ailleurs (Alligator Bay, Biotropica, Parc de Clères, Écouves), avec des formats différents. Fam Space peut apporter un vrai choix de parcours selon l'âge des enfants, un budget de journée construit à partir des tarifs officiels à jour, et le bon timing de la réouverture de février, plutôt qu'une reprise de la page du parc. Le sujet a assez de matière : circuits rouge et jaune, Safari Train, passerelle des girafes, safari lémuriens, espace tropical, mini-ferme, goûters des animaux, restauration et hébergements du parc.
-
-## Affiliation
-
-Billets : aucune offre partenaire vérifiée pour le Cerza. Recherches faites chez GetYourGuide, Tiqets et Klook, et en secours Wegotrip, KKday et GoCity : aucun billet Cerza n'y a été trouvé. Les autres offres billets normandes vérifiées pendant la recherche ont été écartées pour d'autres raisons : Mémorial de Caen chez Tiqets, sujet de guerre écarté par les règles du runtime ; Mont-Saint-Michel et Étretat, lieux déjà traités dans la liste récente ; distillerie Père Magloire chez Tiqets, visite centrée sur la dégustation de Calvados et trop courte pour porter seule un article famille. Le brief retient donc un sujet sans offre de billets partenaire, et le dit clairement.
-
-Besoin secondaire vérifié, hébergement : Expedia.fr référence des hébergements familiaux à Lisieux, dont l'ibis Styles Lisieux Normandie (lit de voyage, repas enfants, canapé-lit d'après la page Expedia.fr), et cite les Cerza Safari Lodges parmi les adresses de la zone. Page partenaire vérifiée : https://www.expedia.fr/Lisieux-Hotel.d4485.Voyage-Guide-Hotels . Les tarifs, disponibilités et conditions par dates restent à vérifier au moment de la réservation, sans les affirmer dans l'article.
-
-## Sources de départ
-
-- Site officiel du parc, présentation des continents, des circuits et du Safari Train : https://www.cerza.com/
-- Calvados Tourisme, fiche du parc avec calendrier d'ouverture 2027 complet (réouverture le 1er février 2027), adresse RD 143, 14100 Hermival-les-Vaux, équipements familles (aire de pique-nique, table à langer, restaurant, parking) : https://www.explore-calvados.com/en/leisure/parc-zoologique-cerza/
-- Expedia.fr, hébergements à Lisieux pour le besoin secondaire : https://www.expedia.fr/Lisieux-Hotel.d4485.Voyage-Guide-Hotels
-
-Point de vigilance pour la rédaction : les tarifs d'entrée diffèrent selon les sources consultées (26 euros adulte et 18 euros enfant sur la fiche Calvados Tourisme, 27 euros et 19 euros annoncés pour 2027 par d'autres sources). Ne retenir que la grille publiée sur cerza.com au moment de la rédaction, et vérifier sur le site officiel l'âge de gratuité, annoncé tantôt avant 2 ans, tantôt avant 3 ans.
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Zoo de Cerza en famille, près de Lisieux: circuits, Safari Train et réouverture du 1er février 2027"
+subtitle: "Deux circuits à pied et un train pour traverser les cinq continents, à organiser selon l'âge des enfants"
+summary: "Zoo de Cerza près de Lisieux: deux circuits, Safari Train, réouverture le 1er février 2027 et journée pensée selon l'âge des enfants."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "zoo de Cerza"
+  - "Cerza en famille"
+  - "zoo près de Lisieux"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Hermival-les-Vaux"
+  department: "Calvados"
+  region: "Normandie"
+reviewAt: "2027-02-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Cerza, parc zoologique en Normandie, site officiel"
+    url: "https://www.cerza.com/"
+  - title: "Calvados Tourisme, fiche du parc zoologique Cerza, calendrier et tarifs 2027"
+    url: "https://www.explore-calvados.com/en/leisure/parc-zoologique-cerza/"
+  - title: "Lisieux Tourisme, Cerza: temps de visite et ordre des deux circuits"
+    url: "https://www.lisieux-tourisme.com/actualite/cerza-dans-quel-ordre-faire-les-deux-circuits/"
+  - title: "Lisieux Tourisme, Cerza: horaires et dates d'ouverture"
+    url: "https://www.lisieux-tourisme.com/loisir/parc-zoologique-cerza/horaires/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Le Cerza est le plus grand parc zoologique de Normandie. Il se trouve à Hermival-les-Vaux, dans le Calvados, à quelques kilomètres de Lisieux, sur la RD 143. Environ 1 500 animaux de 120 espèces y vivent en semi-liberté, répartis par continent, de la plaine africaine aux ours polaires. La visite ne se fait pas au hasard: le parc propose deux circuits à pied, un rouge et un jaune, plus un Safari Train compris dans le billet. Bien choisis dans le bon ordre, ils font une journée complète. Mal enchaînés, ils fatiguent les plus petits avant l'heure du goûter.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Le parc présente ce voyage sur [son site officiel](https://www.cerza.com/): passerelles sur pilotis, chemins boisés, tête à tête avec les girafes depuis une passerelle en hauteur, village malgache et safari lémuriens, puis l'Amérique du Nord des ours polaires, des rennes et des bisons, l'Amérique du Sud des ours à lunettes, des tapirs et des capybaras, l'Asie des tigres de Sumatra et des siamangs, l'Océanie des kangourous et des loriquets, et une mini-ferme européenne pour finir en douceur avec chèvres, poules, cochons et poneys.
+
+## Réouverture le 1er février 2027: les faits avant de partir
+
+Le Cerza ferme chaque année en décembre et en janvier, hébergements compris. Il rouvre le 1er février 2027, juste avant les vacances d'hiver, et reste ensuite ouvert tous les jours, dimanches et jours fériés compris, jusqu'au 30 novembre 2027.
+
+D'après le [calendrier 2027 publié par Calvados Tourisme](https://www.explore-calvados.com/en/leisure/parc-zoologique-cerza/), les horaires changent avec la saison. En février et en mars, le parc accueille de 10 h à 17 h 30. D'avril à juin, puis en septembre, il ouvre de 9 h 30 à 18 h 30. En juillet et en août, la journée va de 9 h 30 à 19 h. En octobre et en novembre, retour à 10 h à 17 h 30. Pour une visite de février, arrivez dès 10 h: la journée est la plus courte de l'année et les parcours, eux, ne raccourcissent pas.
+
+Côté tarifs, la fiche Calvados Tourisme affiche 26 euros pour un adulte et 18 euros pour un enfant, avec gratuité jusqu'à 3 ans. D'autres listings annoncent déjà une grille plus élevée pour 2027. Avant de partir, vérifiez donc le prix du jour sur la billetterie du site officiel du parc, et ne construisez pas votre budget sur un tarif lu ailleurs. Sur place, la fiche signale une aire de pique-nique, dont une partie couverte, une table à langer, un restaurant et un parking.
+
+## L'ordre qui marche: le jaune le matin, le train après le déjeuner, le rouge l'après-midi
+
+Le parc donne trois durées, rappelées par [Lisieux Tourisme](https://www.lisieux-tourisme.com/actualite/cerza-dans-quel-ordre-faire-les-deux-circuits/): 1 h 30 pour le circuit jaune, 1 h pour le circuit rouge et 20 à 25 minutes pour le Safari Train. Le total approche trois heures, sans les arrêts devant les enclos, l'attente à la gare, le déjeuner ni les goûters des animaux. Le parc recommande lui-même une journée complète, et il a raison.
+
+Commencez par le circuit jaune. C'est le plus long et le plus fatigant des deux. Il s'ouvre sur la vallée asiatique, près de trois hectares où cohabitent rhinocéros indiens, chameaux de Bactriane et cerfs d'Asie, puis passe par les ours bruns, le village polaire, les primates, Terra Australis et ses kangourous, l'Amérique du Sud, les tigres blancs, le village indonésien et la volière des aras. Le matin, les jambes sont fraîches et les enfants encore patients. C'est aussi le circuit à privilégier par temps sec.
+
+Déjeunez ensuite. Le départ du circuit jaune se trouve juste en face du restaurant La Pagode: repérez-le le matin, vous saurez où revenir à midi. Si vous préférez le pique-nique, l'aire prévue est signalée dans les équipements du parc.
+
+Après le repas, prenez le Safari Train. La balade se fait assis, ce qui repose tout le monde, et elle traverse la plaine américaine des bisons et des rennes, la plaine africaine des girafes, des zèbres, des rhinocéros blancs, des gnous et des autruches, et un grand enclos partagé par les koudous et les oryx. Le train ne se réserve pas: présentez-vous à la gare. Ses horaires varient avec l'affluence et sont affichés sur le panneau de l'entrée, avec ceux du cinéma 3D et des goûters des animaux. Premier geste en arrivant le matin, donc: lire ce panneau et repérer deux départs possibles en début d'après-midi. Le train est compris dans le billet et peut se refaire s'il reste des places.
+
+Gardez le circuit rouge pour la fin de journée. Il demande environ une heure, avec un relief faible, des bancs et des observatoires couverts. Il commence par les serres tropicales, à l'abri si une averse arrive, et passe par les lions, les girafes, les rhinocéros blancs, les lycaons et les hippopotames nains, avec un safari lémuriens en chemin. Avec des enfants fatigués, c'est le parcours le plus indulgent.
+
+## Avec une poussette, un fauteuil ou de très petits enfants
+
+Le choix d'ordre change selon l'équipement. Le parc déconseille le circuit jaune aux personnes à mobilité réduite. Il signale comme accessibles le circuit rouge et le Safari Train, où un accès coupe-file est prévu en se présentant au chauffeur. Avec un fauteuil, resserrez donc la journée sur ces deux parcours, sans contrainte d'ordre. Le parc loue des fauteuils à 12 euros la journée, toujours d'après Lisieux Tourisme.
+
+Avec une poussette et un enfant de moins de 4 ans, le même raisonnement vaut en plus doux: le jaune dès l'ouverture si l'enfant tient la marche ou accepte la poussette sur la durée, une vraie pause déjeuner, le train assis, puis le rouge seulement si l'énergie suit. Renoncer au rouge n'est pas rater la visite: les grands animaux d'Afrique se voient aussi depuis le train. Et si vous n'avez qu'une demi-journée, choisissez: train plus circuit rouge en environ une heure et demie, ou circuit jaune seul pour les ours, les loups et les tigres blancs.
+
+## Dormir sur place ou à Lisieux ?
+
+Le parc propose ses propres hébergements, les Cerza Safari Lodges, avec lodges, zoobservatoires et yourtes. Dormir dans le parc a un sens précis: couper la visite en deux demi-journées plutôt que de tout compresser, ce qui change tout avec de jeunes enfants, et profiter du parc aux heures calmes. Lisieux, à quelques kilomètres, offre l'autre option, plus classique: hôtels familiaux en ville, dîner au restaurant et retour au parc le lendemain si vous avez pris un pass ou un second jour. Dans les deux cas, vérifiez tarifs, disponibilités et conditions pour vos dates au moment de réserver: rien ne les garantit à l'avance.
+
+Retenez l'essentiel: réouverture le 1er février 2027, arrivée à 10 h en février, panneau des animations lu dès l'entrée, circuit jaune le matin, train après le déjeuner et circuit rouge pour finir. Le reste, girafes à hauteur d'yeux, lémuriens et ours polaires, se découvre sur place.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -124,8 +164,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
