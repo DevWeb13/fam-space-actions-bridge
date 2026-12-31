@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,81 +16,143 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Foire aux Plaisirs de printemps 2027 à Bordeaux, en famille : choisir ses manèges selon l'âge et organiser son après-midi aux Quinconces.
-Titre de travail : Foire aux Plaisirs de Bordeaux 2027 en famille : dates, manèges selon l'âge et budget à prévoir
-Angle principal : aider les familles à préparer une visite utile pendant les 25 jours de la foire, du vendredi 5 mars au lundi 29 mars 2027, place des Quinconces à Bordeaux (Gironde, Nouvelle-Aquitaine). C'est la grande fête foraine bordelaise de printemps, installée deux fois par an sur les Quinconces : entrée libre sur la place, manèges payés à l'unité à chaque caisse, espaces séparés pour les enfants, les familles et les sensations.
-
-## Besoin du lecteur
-Comprendre quand venir selon l'âge des enfants et les horaires réels (ouverture partielle à 11 h, ouverture complète à 14 h, fermeture à minuit du dimanche au jeudi et à 2 h les vendredis et samedis), quels types de manèges viser selon la taille minimale affichée sur chaque fiche d'attraction, comment fixer un budget sans grille tarifaire publiée, et comment venir en tram à l'arrêt Quinconces plutôt qu'en voiture. Savoir aussi que les dates des journées promo et de la soirée caritative 2027 ne sont pas encore publiées, et ne pas les confondre avec celles des éditions passées.
-
-## Valeur éditoriale
-Distinguer les trois espaces (enfants, familles, sensations) et les tailles minimales concrètes déjà publiées par l'organisateur, par exemple Dumbo dès 0,80 m et dès 2 ans accompagnés, grande roue dès 0,80 m, attractions à sensations dès 1,10 m. Expliquer le rythme d'une journée de foire en période scolaire (mercredis, week-ends et week-end de Pâques, après la rentrée du 1er mars en zone A), les bons moments pour éviter la foule, et la méthode budget : entrée libre, paiement à l'unité, promotions seulement quand l'organisateur les annonce. Fam Space apporte ce tri par âge et par moment, que ni la page de l'organisateur ni les agendas ne font pour les familles.
-
-## Affiliation
-Offre principale : aucune offre de billets partenaire vérifiée pour la Foire aux Plaisirs elle-même. Recherche faite chez GetYourGuide, Tiqets et Klook : la foire se paie sur place, manège par manège, sans billetterie partenaire trouvée. Ne pas inventer de lien pour la foire.
-Besoin secondaire naturel, vérifié : GetYourGuide, Bordeaux CityPass (produit de l'Office de Tourisme de Bordeaux), pass 24, 48, 72 ou 96 heures consécutives avec transports publics illimités et entrée à plus de 15 musées et monuments, dont la Cité du Vin et les Bassins des Lumières, à retirer à l'office de tourisme. Pertinent seulement pour les familles qui transforment la foire en week-end bordelais, en complément, jamais comme angle principal : Fam Space a déjà publié un guide dédié au CityPass le 25 novembre 2026. URL exacte vérifiée : https://www.getyourguide.com/es-es/distrito-de-burdeos-l287/citypass-de-burdeos-t65079/
-Prix et disponibilités du pass à revérifier à la réservation, sans les affirmer comme figés dans l'article.
-
-## Sources de départ
-- Page qui relaie les pages de l'organisateur (foireauxplaisirs.com : Accueil, Horaires, Plan, Journées promo, Soirée caritative, Histoire et fiches des attractions, consultées le 18 décembre 2026) pour les dates du printemps 2027, les horaires, les 80 manèges et 80 stands, et les tailles minimales : https://info-bordeaux.fr/foire-aux-plaisirs/
-- Agenda de l'événement, dates du 5 au 29 mars 2027, place des Quinconces : https://www.leprog.com/evenements/177192/foire-aux-plaisirs-de-printemps-2027-place-des-quinconces/
-- Calendrier des fêtes foraines 2027 établi à partir des sites officiels au 24 décembre 2026, confirmation des mêmes dates et horaires pour Bordeaux : https://keyqo.io/fr/blog/fetes-foraines-calendrier
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "Foire aux Plaisirs de Bordeaux 2027 en famille: dates, manèges selon l'âge et budget à prévoir"
+subtitle: "Du 5 au 29 mars 2027 aux Quinconces, choisir ses manèges selon la taille de l'enfant et venir au bon moment"
+summary: "Foire aux Plaisirs à Bordeaux du 5 au 29 mars 2027: manèges selon l'âge et la taille, horaires réels, budget à fixer et accès en tram aux Quinconces."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "foire aux plaisirs bordeaux 2027"
+  - "foire aux plaisirs en famille"
+  - "manèges enfants bordeaux quinconces"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Bordeaux"
+  department: "Gironde"
+  region: "Nouvelle-Aquitaine"
+eventEndsAt: "2027-03-29"
+reviewAt: "2027-02-15"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Foire aux Plaisirs de Bordeaux 2027: dates, horaires et prix, d'après les pages de l'organisateur"
+    url: "https://info-bordeaux.fr/foire-aux-plaisirs/"
+  - title: "Foire aux Plaisirs de printemps 2027, place des Quinconces, agenda"
+    url: "https://www.leprog.com/evenements/177192/foire-aux-plaisirs-de-printemps-2027-place-des-quinconces/"
+  - title: "Calendrier des fêtes foraines 2027, dates relevées sur les sites officiels"
+    url: "https://keyqo.io/fr/blog/fetes-foraines-calendrier"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+La Foire aux Plaisirs est la grande fête foraine de Bordeaux. Elle s'installe deux fois par an sur la place des Quinconces, la vaste esplanade entre les quais de la Garonne et le centre-ville. Au printemps 2027, elle se tient [du vendredi 5 mars au lundi 29 mars](https://www.leprog.com/evenements/177192/foire-aux-plaisirs-de-printemps-2027-place-des-quinconces/), lundi de Pâques compris, avec environ 80 manèges et 80 stands. On y entre librement, puis chaque manège se paie à l'unité, à sa propre caisse.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Pour une famille, tout se joue avant de partir: l'âge et surtout la taille de l'enfant, le moment de la journée, et le budget fixé à l'avance. Le reste se décide sur place, fiche d'attraction par fiche d'attraction.
+
+## Des dates en pleine période scolaire
+
+Ces 25 jours tombent juste après les vacances d'hiver de Bordeaux, en zone A: les cours reprennent le lundi 1er mars 2027. Avec des enfants scolarisés, les créneaux réalistes sont donc les mercredis après-midi, les week-ends et le long week-end de Pâques, du samedi 27 au lundi 29 mars.
+
+Le week-end de Pâques sera aussi le plus chargé. Si vous pouvez choisir, un mercredi après-midi ou un samedi matin en début d'édition laisse plus de place dans les allées. Les dates sont confirmées par le [calendrier des fêtes foraines 2027](https://keyqo.io/fr/blog/fetes-foraines-calendrier), établi à partir des sites officiels.
+
+## 11 h ou 14 h: ce n'est pas la même foire
+
+La foire n'ouvre pas d'un coup. À 11 h, seuls quelques stands gourmands, des jeux et une poignée d'attractions démarrent, dont la grande roue, les autos tamponneuses et les manèges pour enfants. À 14 h, toutes les attractions et tous les stands fonctionnent.
+
+Concrètement, venir à 11 h convient bien avec de jeunes enfants: il y a moins de monde, et leurs manèges sont déjà ouverts. Pour des enfants plus grands qui visent les attractions familiales ou à sensations, arriver avant 14 h fait surtout attendre.
+
+La fermeture est à minuit du dimanche au jeudi, et à 2 h du matin les vendredis et samedis. Avec des enfants, cette nocturne sert peu, mais elle explique l'affluence du début de soirée le week-end. Les horaires détaillés sont repris sur la [page qui relaie les informations de l'organisateur](https://info-bordeaux.fr/foire-aux-plaisirs/).
+
+## Choisir les manèges selon la taille, pas seulement selon l'âge
+
+Le plan de la foire sépare trois espaces: les attractions pour enfants, celles pour les familles et celles à sensations. L'organisateur publie une taille minimale sur la fiche de chaque attraction, parfois avec un âge indicatif. C'est cette taille qui décide à la caisse, pas l'âge annoncé à l'enfant.
+
+Quelques repères déjà publiés donnent l'ordre de grandeur. Dumbo, manège pour enfants, est accessible dès 0,80 m et dès 2 ans, les plus petits accompagnés d'un parent. La grande roue, haute de 55 m, demande aussi 0,80 m minimum. Les attractions à sensations commencent plus haut, par exemple dès 1,10 m pour les chaises volantes de la King Tower, présentes à l'automne 2026.
+
+Mesurez votre enfant avant de partir, chaussures comprises ou non selon ce que vous voulez vérifier, et gardez une marge: un enfant juste à la limite peut se voir refuser l'accès. Les manèges changent d'une édition à l'autre, donc ne promettez pas un tour précis avant d'avoir consulté le plan et les fiches de l'édition de printemps, publiés par l'organisateur à l'approche de l'événement.
+
+Avec un enfant de moins de 0,80 m, la visite reste possible, mais elle se centre sur la promenade, les stands et l'ambiance, pas sur les manèges. Mieux vaut le savoir avant de faire la route.
+
+## Le budget: entrée libre, paiement à chaque caisse
+
+Il n'y a pas de billet d'entrée ni de pass général publié pour la foire. Chaque manège se paie séparément, au tarif affiché à sa caisse. Ni l'organisateur ni la Ville ne publient de grille tarifaire, et le prix d'un tour varie beaucoup entre un petit manège pour enfants et une grande attraction.
+
+La méthode qui évite les discussions sur place est simple: fixez une enveloppe par enfant avant de venir, comptez les tours envisagés une fois les tailles vérifiées, et gardez une part pour les stands gourmands. Churros, crêpes et barbes à papa font partie du rendez-vous et s'ajoutent vite à la note.
+
+Des journées à prix réduit ont existé lors des éditions récentes, ainsi qu'une soirée caritative avec un pass à tarif unique en début de foire. Pour le printemps 2027, leurs dates ne sont pas encore publiées. Ne les intégrez pas à votre budget tant que l'organisateur ne les a pas annoncées pour cette édition: ce qui valait en 2026 ne vaut pas automatiquement en 2027.
+
+## Venir en tram, descendre à Quinconces
+
+L'arrêt Quinconces dépose au cœur de la foire. Il est desservi par les lignes B, C, D et E du tramway bordelais. C'est la solution la plus simple en famille: pas de parking à chercher en centre-ville, et la poussette reste gérable sur une place piétonne une fois sur place, même si les allées se densifient en fin d'après-midi le week-end.
+
+En voiture, les parkings souterrains proches des Quinconces existent, mais ils ajoutent leur coût à celui des manèges et la circulation du centre un samedi de foire n'a rien d'un raccourci. Un parc-relais en périphérie, puis le tram, revient le plus souvent moins cher et plus calme.
+
+Si vous restez tard un vendredi ou un samedi, vérifiez l'heure du retour avant de partir: la foire ferme à 2 h, bien après les derniers trams habituels. Avec des enfants, la question ne se posera en principe pas, mais elle compte pour les familles avec de grands adolescents.
+
+## Préparer la visite en trois décisions
+
+D'abord la taille de chaque enfant, qui dit quels espaces viser. Ensuite le créneau: 11 h pour les petits et le calme, 14 h pour avoir toute la foire ouverte. Enfin le budget, fixé à la maison, puisque aucun tarif global n'est publié.
+
+Le jour venu, commencez par les manèges que vos enfants attendent le plus, tant qu'il y a moins de file, et gardez les stands gourmands pour la pause. La foire dure 25 jours: si un manège est complet ou fermé ce jour-là, il reste presque toujours un autre après-midi pour revenir.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,8 +177,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
