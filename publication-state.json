@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20270101-0013-les-halles-du-boulingrin-a-reims-en-famille-faire-le-marche-et-compose",
+  "lastProcessedCommit": "5806cb7e4b645f1390bcc12a89e93f4efc28ee45"
 }
