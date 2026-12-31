@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261231-2214-la-foire-aux-plaisirs-de-printemps-2027-a-bordeaux-place-des-quinconce",
+  "lastProcessedCommit": "ec2fb33b0ab17ed13453aa4cd7262ac862baccbf"
 }
