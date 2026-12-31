@@ -1,95 +1,49 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 1/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le rédacteur en chef de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
 
 ## Affectation courante
 
-- Catégorie: `evenements`
-- Description: Les événements à découvrir et à préparer avec les enfants.
+- Catégorie: `cuisine`
+- Description: Des idées et conseils pour cuisiner simplement en famille.
 - Portée: locale
-- Département: Gironde
-- Région: Nouvelle-Aquitaine
+- Département: Marne
+- Région: Grand Est
 
-## Article du journaliste
+### Articles publiés récemment
 
----
-category: "evenements"
-title: "Foire aux Plaisirs de Bordeaux 2027 en famille: dates, manèges par âge et budget à prévoir"
-subtitle: "Du 5 au 29 mars aux Quinconces, entrée libre, manèges payés à l'unité et tailles minimales à vérifier avant de partir"
-summary: "Foire aux Plaisirs de Bordeaux, du 5 au 29 mars 2027 aux Quinconces: horaires, manèges selon l'âge et la taille, budget et accès en tram."
-keywords:
-  - "foire aux plaisirs bordeaux 2027"
-  - "fête foraine bordeaux famille"
-  - "quinconces manèges enfants"
-location:
-  city: "Bordeaux"
-  department: "Gironde"
-  region: "Nouvelle-Aquitaine"
-eventEndsAt: "2027-03-29"
-reviewAt: "2027-02-15"
-sources:
-  - title: "Site officiel de la Foire aux Plaisirs de Bordeaux"
-    url: "https://foireauxplaisirs.com/"
-  - title: "Foire aux Plaisirs de printemps 2027, dates et horaires, JDS"
-    url: "https://www.jds.fr/bordeaux/manifestations/fete-foraine/foire-aux-plaisirs-de-bordeaux-177192_A"
-  - title: "Foire aux plaisirs de Bordeaux 2027: dates, horaires et prix"
-    url: "https://info-bordeaux.fr/foire-aux-plaisirs/"
----
+- 2026-12-26: Biscuiterie Fossier à Reims en famille: la visite du biscuit rose, en semaine seulement
+- 2026-12-07: Composter en famille dans le Grand Reims, avec ou sans jardin
+- 2026-12-05: Pressoria en famille à Aÿ-Champagne: de la vigne aux bulles
+- 2026-11-10: Bibliothèques de la Marne en famille: livres, jeux et services numériques
+- 2026-10-20: Marché de Noël de Reims 2026 en famille: horaires, grande roue et animations
+- 2026-10-13: Musée Automobile Reims-Champagne en famille: que voir et comment préparer sa visite?
+- 2026-09-12: Habits de Lumière à Épernay avec des enfants: quel jour choisir en 2026?
+- 2026-08-30: Hautvillers avec des enfants: village ou forêt, quel parcours choisir?
 
-La Foire aux Plaisirs est la grande fête foraine de Bordeaux. Elle s'installe deux fois par an sur la place des Quinconces, la vaste esplanade entre le monument aux Girondins et les quais. L'édition de printemps 2027 se tient du vendredi 5 mars au lundi 29 mars, soit 25 jours. Au programme: environ 80 manèges et 80 stands sur 60 000 m2, d'après l'organisateur, l'Association Foire aux Plaisirs des Girondins. La foire occupe les Quinconces depuis 1853, ce qui en fait un rendez-vous que beaucoup de familles bordelaises connaissent depuis l'enfance.
+Ne reproduis pas les mêmes sujets.
 
-Un point de vigilance avant tout: à la fin décembre 2026, le [site officiel de la foire](https://foireauxplaisirs.com/) affichait encore d'anciennes dates sur sa page d'accueil. Les dates du printemps 2027 ci-dessus sont celles reprises de l'organisateur par [la page de l'édition 2027 sur JDS](https://www.jds.fr/bordeaux/manifestations/fete-foraine/foire-aux-plaisirs-de-bordeaux-177192_A) et par [la synthèse d'Info Bordeaux](https://info-bordeaux.fr/foire-aux-plaisirs/). Revérifiez-les sur le site officiel avant de caler une visite lointaine ou un week-end.
+## Choisir un sujet qui mérite un article
 
-## Une foire hors vacances scolaires, sauf le lundi de Pâques
+Respecte l'affectation. Pour une affectation locale, choisis un sujet concernant tout le département ou une commune ou un lieu de ce département.
 
-Bordeaux est en zone A. Les vacances d'hiver y finissent avec la reprise des cours le lundi 1er mars 2027, donc avant l'ouverture de la foire. Pour les enfants scolarisés, les créneaux réalistes sont les mercredis après-midi, les week-ends et la fin de l'édition: le lundi 29 mars est le lundi de Pâques, jour férié, qui clôt la foire.
+La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
 
-Cela change le choix du jour. Un mercredi après-midi ou un dimanche en début d'après-midi sera presque toujours plus respirable qu'un samedi après-midi, moment où la foire attire le plus de monde. Si vous visez les manèges les plus demandés, arrivez à l'ouverture complète plutôt qu'en milieu d'après-midi.
+Cherche plusieurs sujets avant de choisir. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
 
-## Des horaires en deux temps
+Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
 
-La foire ne démarre pas d'un bloc. Dès 11 h, les premiers stands gourmands, des jeux et quelques attractions ouvrent, notamment la grande roue, les autos-tamponneuses et les manèges pour enfants. À 14 h, l'ensemble des stands et des attractions fonctionne. La fermeture est à minuit du dimanche au jeudi, et à 2 h du matin les vendredis et samedis.
+L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
 
-Pour une sortie avec de jeunes enfants, le créneau le plus simple est donc en journée: arrivée vers 11 h pour les premiers manèges d'enfants, ou vers 14 h quand tout est ouvert, et départ bien avant la foule du soir. Les nocturnes jusqu'à 2 h concernent plutôt les adolescents et les adultes, et elles posent une question pratique: à cette heure, les derniers trams sont partis, il faut prévoir un autre retour.
+Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
 
-## Choisir les manèges selon l'âge et la taille
+## Penser aussi au potentiel d'affiliation
 
-L'organisateur range les attractions en trois espaces: enfants, familles et sensations. Sur la fiche de chaque attraction, il publie une taille minimale, parfois avec un âge. C'est ce repère qui décide, pas l'envie de l'enfant devant le manège. Mesurez votre enfant avant de partir: cela évite une déception dans la file, casque ou chaussures faussant parfois la mesure sur place.
-
-Deux exemples connus des fiches officielles, repris dans [la synthèse d'Info Bordeaux](https://info-bordeaux.fr/foire-aux-plaisirs/):
-
-- Dumbo, dans l'espace enfants: dès 0,80 m, annoncé dès 2 ans, les plus petits accompagnés d'un parent.
-- La grande roue, dans l'espace familles: dès 0,80 m également, avec une vue sur Bordeaux depuis 55 m de haut. C'est souvent le bon premier grand manège, calme et partagé en famille.
-
-À l'autre bout, les attractions à sensations affichent des tailles minimales plus élevées, par exemple 1,10 m pour certaines chaises volantes présentes à l'automne 2026. Les manèges changent d'une édition à l'autre: le plan et les fiches du printemps 2027 seront publiés sur le site de la foire à l'approche de l'ouverture. Ne promettez pas un tour précis à un enfant avant de les avoir consultés.
-
-Avec une poussette, les grandes allées des Quinconces se parcourent bien. Prévoyez tout de même de la laisser à l'entrée de chaque attraction, et gardez les objets de valeur sur vous.
-
-## Le budget: entrée libre, tout le reste à l'unité
-
-On entre librement sur la place. Ensuite, chaque manège et chaque stand se paie à l'unité, au tarif affiché à sa caisse. Ni l'organisateur ni la Ville ne publient de grille de tarifs valable pour toute la foire, et le prix d'un tour varie beaucoup entre un petit manège pour enfants et une grande attraction à sensations. Aucun budget précis et honnête ne peut donc être annoncé à l'avance.
-
-La méthode qui évite les mauvaises surprises: fixez une enveloppe par enfant avant de venir, comptez aussi les stands gourmands (churros, gaufres, barbes à papa et pommes d'amour font partie de la sortie) et regardez le tarif affiché à chaque caisse avant de faire la queue.
-
-Les éditions récentes comptaient des rendez-vous qui font baisser la note: une soirée caritative avec un pass manèges illimité sur un créneau du soir, une journée promotionnelle en semaine, et des remises le dernier jour. Pour le printemps 2027, ni les dates ni les formules de ces journées ne sont encore publiées: le programme de l'édition n'est pas disponible à ce jour, comme le signale [JDS](https://www.jds.fr/bordeaux/manifestations/fete-foraine/foire-aux-plaisirs-de-bordeaux-177192_A). Ne bâtissez pas votre visite sur un bon plan précis tant que l'organisateur ne l'a pas annoncé. Cet article sera relu à l'approche de l'ouverture pour ajouter ces dates si elles sont confirmées.
-
-## Venir en tram plutôt qu'en voiture
-
-L'arrêt Quinconces est desservi par les lignes de tram B, C, D et E, et il dépose au cœur de la foire. C'est l'accès le plus simple, surtout les samedis et en fin de journée, quand circuler et se garer autour des quais prend du temps.
-
-En voiture, des parkings souterrains existent à quelques minutes à pied, notamment Tourny, Bourse-Jaurès, Grands Hommes et Cité Mondiale, mais ils se remplissent lors des grands rendez-vous du centre-ville. Une option plus sereine: un parc-relais en périphérie, puis le tram jusqu'aux Quinconces.
-
-## Ce qu'il faut retenir pour préparer la visite
-
-Retenez les dates, du 5 au 29 mars 2027, mais revérifiez-les sur le site officiel avant un déplacement important, car il affichait encore d'anciennes dates fin 2026. Visez un mercredi, un dimanche en début d'après-midi ou le lundi de Pâques plutôt qu'un samedi après-midi. Vérifiez la taille de votre enfant par rapport aux tailles minimales des fiches officielles, fixez le budget avant de partir puisque tout se paie à l'unité, et venez en tram. Le reste, manèges précis et journées promotionnelles, se confirmera à l'approche de mars sur le site de la foire.
-
-## Affiliation et parcours du lecteur
-
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
 
 ### Partenaires disponibles
 
@@ -125,29 +79,44 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+À qualité éditoriale comparable, privilégie clairement le sujet qui possède une piste d'affiliation naturelle et vérifiée. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+Si un excellent sujet n'a réellement aucune offre partenaire pertinente après vérification, il peut rester publiable. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
 
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+## Sujets à écarter
 
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
 
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
 
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Prépare un brief court. Le fichier doit contenir exactement ces sections:
+
+## Sujet retenu
+Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+
+## Besoin du lecteur
+Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+
+## Valeur éditoriale
+Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+
+## Affiliation
+Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+
+## Sources de départ
+Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
+
+Ne rédige pas le corps final de l'article pendant cette phase.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 1/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -160,20 +129,30 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Utilise:
+Si tu retiens un sujet, utilise:
 
 ~~~yaml
 ---
-action: advance
+action: start
 ---
 
-<article complet demandé ci-dessus, frontmatter compris>
+<brief complet demandé ci-dessus>
 ~~~
 
-Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-request.md écrit, termine le passage.
+Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
+Un échec technique n'est jamais une raison de skip. Une fois publication-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
