@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,79 +16,131 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Les Arènes de Nîmes en famille : visiter l'amphithéâtre romain, monter dans les gradins et enchaîner avec la Nîmes romaine selon l'âge des enfants. Titre de travail : « Arènes de Nîmes en famille : l'amphithéâtre à hauteur d'enfant, des gradins à la Maison Carrée ». L'amphithéâtre de Nîmes, construit à la fin du Ier siècle, est l'un des mieux conservés du monde romain ; il se visite librement toute l'année, avec un audioguide, et il accueille encore des spectacles. Le sujet n'a pas été traité comme sujet principal : les articles récents sur Nîmes portent sur le musée de la Romanité, les musées gratuits et une visite-jeu de la ville, pas sur l'amphithéâtre lui-même.
-
-## Besoin du lecteur
-Comprendre ce que l'on voit vraiment dans les Arènes (piste, gradins, vomitoires, coulisses des gladiateurs), combien de temps prévoir (environ 1 h avec l'audioguide), ce qui est faisable avec de jeunes enfants ou une poussette (rez-de-chaussée accessible, gradins et parties hautes non), à quel moment venir en hiver avant la fermeture de 17 h, et comment choisir entre le billet Arènes seul, le Pass 3 Monuments et le Pass Romanité selon le programme réel de la famille. Le lecteur doit aussi savoir que les jours de spectacle ou de feria peuvent modifier ou fermer la visite, avec une fermeture totale déjà annoncée du 16 au 18 avril 2027.
-
-## Valeur éditoriale
-Distinguer ce qui relève du billet seul et ce qui justifie un pass, avec les tarifs officiels à l'appui, au lieu de réduire l'article au seul calcul du pass. Expliquer la visite à hauteur d'enfant : audiopen adapté dès 7 ans, maquette tactile à l'accueil, documentation en FALC, rez-de-chaussée accessible aux fauteuils et aux poussettes mais gradins non. Donner un ordre de visite réaliste sur une journée courte d'hiver entre les Arènes, la Maison Carrée et la Tour Magne, dont les horaires de fermeture diffèrent. Signaler les gratuités souvent ignorées, dont les moins de 7 ans et les habitants de Nîmes.
-
-## Affiliation
-- Tiqets, Pass Nîmes la Romaine : un seul billet pour les Arènes, la Maison Carrée et la Tour Magne, audioguide inclus, valable 3 jours à partir de la première visite, fiche produit en stock vérifiée ce jour. URL : https://www.tiqets.com/en/toulouse-attractions-c66619/tickets-for-pass-nimes-la-romaine-p1062099/?partner=iguiding
-- GetYourGuide : billet d'entrée aux Arènes avec visite audio de la vieille ville également repéré (fournisseur Vox City, dès 12 €, annulation gratuite jusqu'à 24 h avant) ; ne retenir en phase 2 que le lien généré avec le suivi Fam Space, sans reprendre un lien tiers.
-- Expedia.fr (hébergement, besoin secondaire pour transformer la sortie en week-end) : Novotel Atria Nîmes Centre, 5 Boulevard de Prague, 30000 Nîmes, à 6 minutes à pied des Arènes (0,6 km), chambres avec lit double et canapé-lit double pour 4 personnes, aire de jeux et lits bébé gratuits annoncés ; tarifs et disponibilités à vérifier à la réservation. URL : https://www.expedia.fr/Nimes-Hotel-Novotel-Atria-Nimes-Centre.h4527.Description-Hotel
-
-## Sources de départ
-- Site officiel des monuments de Nîmes (gestionnaire des visites), page infos pratiques : tarifs des Arènes (11 € adulte, 9 € réduit, 5,50 € jeune, gratuit pour les moins de 7 ans, Pass Famille 23 €), Pass 3 Monuments à 14,50 €, Pass Romanité à 20,50 €, ouverture 7 jours sur 7 toute l'année, horaires d'hiver 9 h 30 à 17 h, dernière entrée 1 h avant la fermeture (30 minutes sans audioguide), fermeture totale du 16 au 18 avril 2027. URL : https://www.arenes-nimes.com/infos-pratiques/
-- Gard Tourisme, fiche des Arènes de Nîmes : durée moyenne de visite de 1 h, audioguide en 7 langues, maquette tactile, audiodescription et documentation en FALC. URL : https://www.tourismegard.com/fr/fiche/patrimoine-culturel/arenes-de-nimes-nimes_TFO4812276/
-- Office de tourisme de Nîmes, page des Arènes : tarifs, Pass Famille précisé pour 2 adultes et 1 ou 2 enfants, gratuité des moins de 7 ans. URL : https://nimes-tourisme.com/en/explorer/nimes/monuments-et-sites/arenes-de-nimes/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "activites"
+title: "Arènes de Nîmes en famille: l'amphithéâtre à hauteur d'enfant, des gradins à la Maison Carrée"
+subtitle: "Ce que l'on voit vraiment dans les Arènes, combien de temps prévoir et quel billet choisir selon l'âge des enfants"
+summary: "Visiter les Arènes de Nîmes avec des enfants: gradins, audioguide, poussette, tarifs et pass pour enchaîner avec la Maison Carrée et la Tour Magne."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Arènes de Nîmes en famille"
+  - "visiter les Arènes de Nîmes avec des enfants"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Nîmes"
+  department: "Gard"
+  region: "Occitanie"
+reviewAt: "2027-04-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Arènes de Nîmes, infos pratiques"
+    url: "https://www.arenes-nimes.com/infos-pratiques/"
+  - title: "Gard Tourisme, fiche des Arènes de Nîmes"
+    url: "https://www.tourismegard.com/fr/fiche/patrimoine-culturel/arenes-de-nimes-nimes_TFO4812276/"
+  - title: "Office de tourisme de Nîmes, les Arènes"
+    url: "https://nimes-tourisme.com/en/explorer/nimes/monuments-et-sites/arenes-de-nimes/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Les Arènes de Nîmes se dressent en plein centre-ville, à 5 minutes à pied de la gare. Cet amphithéâtre romain, construit à la fin du Ier siècle, est présenté par [Gard Tourisme](https://www.tourismegard.com/fr/fiche/patrimoine-culturel/arenes-de-nimes-nimes_TFO4812276/) comme le mieux conservé du monde romain. On le visite librement, audioguide à l'oreille, et il accueille encore des concerts, des corridas et des manifestations. Pour une famille, l'intérêt n'est pas seulement la taille du monument: c'est de comprendre, sur place, comment 23 000 spectateurs venaient assister aux chasses de bêtes sauvages et aux combats de gladiateurs.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Ce que l'on voit pendant la visite
+
+L'édifice mesure 133 mètres de long pour 101 mètres de large, avec une façade haute de 21 mètres, percée de deux niveaux d'arcades. À l'intérieur, les enfants repèrent vite la piste centrale, puis les 34 gradins où le public se répartissait selon son rang social. Les escaliers, les galeries circulaires et les ouvertures qui permettaient d'entrer et de sortir des gradins montrent comment la foule circulait. C'est ce parcours, plus que les panneaux, qui rend le lieu lisible pour un enfant: on monte, on se place comme un spectateur, on redescend vers la piste.
+
+Comptez environ 1 heure pour la visite individuelle avec l'audioguide, proposé en 7 langues. À l'accueil, une maquette tactile permet de toucher l'architecture du monument, et une documentation en FALC, facile à lire et à comprendre, est proposée. Un audioguide en audiodescription et une visite en langue des signes sur tablette sont aussi annoncés pour les Arènes. Ces supports aident à varier l'approche quand un enfant décroche de l'audioguide classique.
+
+Le site officiel annonce aussi une web-application, Nîmes la Romaine, avec des reconstitutions des Arènes à différentes époques et des jeux pour les plus jeunes: parcours d'énigmes, jeux de mémoire et quiz. Elle peut prolonger la visite, sans remplacer le tour dans les gradins.
+
+## Avec de jeunes enfants ou une poussette
+
+Le rez-de-chaussée est le secteur accessible: l'accueil des personnes à mobilité réduite y est prévu sur tout ce niveau, avec un parcours dédié, et des fauteuils roulants, sièges et cannes sont prêtés à l'accueil. Les gradins et les parties hautes, en revanche, se font par des escaliers. Avec une poussette ou un enfant qui marche depuis peu, restez donc sur la partie basse et la piste, et prévoyez plutôt un porte-bébé si vous voulez monter. La visite reste possible, mais elle sera plus courte et moins complète que celle d'enfants déjà à l'aise dans les escaliers.
+
+Les Arènes sont labellisées Tourisme et Handicap pour les handicaps auditif, mental et moteur. Une boucle magnétique est disponible à l'accueil.
+
+## Horaires: le point à caler en hiver
+
+Les Arènes ouvrent 7 jours sur 7 toute l'année. En janvier, novembre et décembre, ainsi qu'en février hors vacances scolaires, la fermeture est à 17 h. La dernière entrée se fait 1 heure avant la fermeture avec l'audioguide, 30 minutes avant sans audioguide. Pour une visite d'environ 1 heure, arriver en milieu de matinée ou en début d'après-midi laisse le temps de monter dans les gradins sans se presser.
+
+Attention aux jours de spectacle et de feria: les horaires peuvent être modifiés, des installations scéniques peuvent être présentes, et certaines dates ferment complètement. Une fermeture totale est déjà annoncée du 16 au 18 avril 2027. Vérifiez la date choisie avant de vous déplacer, surtout au printemps et en été, période des concerts.
+
+Si vous enchaînez avec les deux autres monuments romains, leurs horaires ne sont pas identiques. En hiver, la Maison Carrée ferme à 16 h 30 et la Tour Magne aussi, avec une coupure le midi pour la Tour Magne, de 13 h à 14 h. Sur une journée courte, commencez par les Arènes, puis la Maison Carrée, et gardez la Tour Magne pour un moment où la coupure de midi est passée, ou pour un autre jour si vous avez un pass valable plusieurs jours.
+
+## Tarifs: billet seul, Pass Famille ou pass
+
+Le billet Arènes seul coûte 11 euros par adulte, 9 euros en tarif réduit et 5,50 euros pour les jeunes. L'entrée est gratuite pour les moins de 7 ans, pour les personnes en situation de handicap et un accompagnant, et pour les habitants de Nîmes, sur justificatif. Le tarif réduit concerne notamment les étudiants, les demandeurs d'emploi et les enseignants.
+
+Pour 2 adultes avec 1 ou 2 enfants, le Pass Famille des Arènes, à 23 euros, est précisé par [l'office de tourisme de Nîmes](https://nimes-tourisme.com/en/explorer/nimes/monuments-et-sites/arenes-de-nimes/). Comparez-le au total des billets individuels de votre famille avant de choisir: avec des enfants de moins de 7 ans, déjà gratuits, le billet seul peut suffire.
+
+Le Pass 3 Monuments, à 14,50 euros par adulte, réunit les Arènes, la Maison Carrée et la Tour Magne. Pris séparément, ces trois billets adultes coûteraient 21,50 euros. Il vaut donc le coup si vous comptez vraiment visiter les trois lieux, pas seulement les photographier de l'extérieur.
+
+Le Pass Romanité, à 20,50 euros par adulte, ajoute le musée de la Romanité aux trois monuments. Il est valable 3 jours à partir de la date d'achat et donne un accès coupe-file au musée et aux Arènes. Cette durée change le programme: au lieu de tout enchaîner le même jour avant 17 h, vous pouvez garder le musée pour le lendemain et étaler les montées dans les gradins et à la Tour Magne. Pour une famille qui ne reste qu'une demi-journée, le billet Arènes seul ou le Pass Famille reste le choix le plus simple.
+
+## Venir et se garer
+
+En train, la gare TGV Nîmes centre est à 5 minutes à pied des Arènes. En voiture, suivez l'autoroute A9 ou A54, sortie Nîmes, puis le centre-ville et les Arènes. Un parking souterrain payant se trouve à proximité, boulevard de Bruxelles. Pour les groupes, les tarifs de parking annoncés vont de 10 à 24 euros selon la formule, ce qui ne concerne pas une visite en famille en voiture individuelle.
+
+Gardez en tête l'ordre le plus réaliste pour une journée d'hiver: Arènes le matin avec l'audioguide, Maison Carrée ensuite, Tour Magne après la coupure de midi si les enfants tiennent encore. Et si ce n'est pas le cas, un pass valable 3 jours permet de reporter sans repayer.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -113,8 +165,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
