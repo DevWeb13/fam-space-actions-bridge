@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20261231-1814-sujet-la-station-de-chalmazel-a-chalmazel-jeansagniere-seule-station-d",
+  "lastProcessedCommit": "7a73f3f2a050f41ba49fabffe1bf6d2e494158ad"
 }
