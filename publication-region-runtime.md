@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,81 +16,152 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Château-Parc de Meung-sur-Loire en famille : dragons, filets suspendus et souterrains dans le Loiret.
-Titre de travail : « Château de Meung-sur-Loire en famille : dragons, chevaliers et souterrains près d'Orléans »
-Angle principal : un château de la Loire pensé pour que les enfants explorent et jouent, pas seulement pour qu'ils regardent, à préparer dès maintenant pour la réouverture des vacances d'hiver 2027 puis la saison de printemps.
-Le sujet en bref : ancienne résidence des évêques d'Orléans, dans le Loiret en Centre-Val de Loire, le château de Meung-sur-Loire associe des salles meublées et des souterrains à un parc de 7 hectares avec la Terre des Dragons, le Parcours des Chevaliers en filets suspendus, la Ferme des Minimes et le Jardin des Roses. Le site officiel le présente comme le « château aux deux visages », avec une façade médiévale côté ville et une façade classique côté jardin.
-
-## Besoin du lecteur
-Comprendre ce qui distingue ce château des autres châteaux de la Loire pour une visite avec des enfants, ce que le billet comprend réellement, combien de temps prévoir, ce qui est adapté selon l'âge (filets à partir de 4 ans, poussettes interdites dans le château avec parking à poussettes et porte-bébés prêtés), et quand venir, le site étant fermé en janvier et rouvrant par périodes selon un calendrier saisonnier à vérifier avant de partir.
-
-## Valeur éditoriale
-Fam Space peut expliquer concrètement le parcours, des greniers aux souterrains, les plus de 2 000 objets et les pièces meublées, puis les activités du parc, au lieu de reprendre la page officielle. L'article peut aussi distinguer ce qui relève de l'histoire (Jeanne d'Arc, François Villon, résidence épiscopale) et ce qui relève de l'imaginaire familial (légende du dragon de saint Liphard, enquêtes, robot Walter), et donner un budget simple à partir des tarifs officiels : plein tarif 13,50 euros, réduit 11,50 euros, enfant de 4 à 15 ans 10 euros, gratuit pour les moins de 4 ans, visite complète d'environ 2 heures selon la FAQ officielle.
-
-## Affiliation
-Piste principale vérifiée : GetYourGuide, « Château-parc de Meung-sur-Loire : billet pour le château et le parc », billet d'un jour donnant accès au château, au parc et aux activités extérieures, page consultée avec une disponibilité affichée au 13 février 2027. URL exacte : https://www.getyourguide.com/en-gb/orleans-l220/chateau-parc-de-meung-sur-loire-ticket-for-the-castle-and-the-park-t1284742/
-Besoin secondaire : un hébergement à Meung-sur-Loire ou près d'Orléans serait naturel pour les familles qui transforment la sortie en week-end, mais aucune fiche Booking.com précise n'a pu être vérifiée de façon fiable pendant cette phase ; ne rien retenir ni affirmer sur ce point sans une vérification complète en phase ultérieure.
-
-## Sources de départ
-- FAQ officielle du château, tarifs, contenu du billet, durée, poussettes, âges et accès : https://chateau-de-meung.com/faq/
-- Page officielle de l'animation des vacances d'hiver 2027 « Liphard et la légende du dragon », spectacle inclus dans le billet : https://chateau-de-meung.com/evenements/liphard-et-la-legende-du-dragon/
-- Site officiel du château, pour le calendrier d'ouverture exact à revérifier avant rédaction : http://www.chateau-de-meung.com/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "voyages"
+title: "Château de Meung-sur-Loire en famille: dragons, chevaliers et souterrains près d'Orléans"
+subtitle: "Un château de la Loire où les enfants explorent, grimpent et cherchent, des greniers aux souterrains"
+summary: "Dragons, filets suspendus, souterrains et pièces meublées: un château de la Loire à explorer en famille près d'Orléans, dès 4 ans."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "château de Meung-sur-Loire en famille"
+  - "château de la Loire avec enfants"
+  - "Terre des Dragons Meung-sur-Loire"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Meung-sur-Loire"
+  department: "Loiret"
+  region: "Centre-Val de Loire"
+reviewAt: "2027-03-08"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "FAQ officielle du château de Meung-sur-Loire"
+    url: "https://chateau-de-meung.com/faq/"
+  - title: "Spectacle officiel: Liphard et la légende du dragon, vacances d'hiver 2027"
+    url: "https://chateau-de-meung.com/evenements/liphard-et-la-legende-du-dragon/"
+  - title: "Site officiel du château de Meung-sur-Loire"
+    url: "https://chateau-de-meung.com/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Beaucoup de châteaux de la Loire se visitent en marchant doucement derrière un cordon. À Meung-sur-Loire, dans le Loiret, à proximité d'Orléans, le programme est différent: les enfants cherchent les affaires oubliées par un robot dans les pièces, descendent dans les souterrains, croisent des dragons grandeur nature dans le parc, puis grimpent dans des filets suspendus entre les arbres. Le monument reste un vrai château, ancienne résidence des évêques d'Orléans, construit à partir du XIIe siècle et classé Monument Historique depuis 2004. Mais il a été pensé pour que la visite se vive autant qu'elle se regarde.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+On l'appelle le château aux deux visages: une façade médiévale du XIIIe siècle côté ville, une façade classique du XVIIIe siècle côté jardin. Ce contraste donne le ton dès l'arrivée, au 16, place du Martroi.
+
+## Des greniers aux souterrains, une visite qui se parcourt
+
+La visite traverse plus de 20 pièces meublées et plus de 2 000 objets et éléments de mobilier, des greniers jusqu'aux souterrains. Deux show-vidéo et un parcours en odorama, qui fait appel à l'odorat, ponctuent le trajet. Pour les plus jeunes, le robot Walter a laissé traîner ses affaires dans le château: à eux de les repérer au fil des salles. Dans les souterrains, une inquiétante bestiole sommeille, en écho à la légende locale du dragon de saint Liphard.
+
+Comptez en moyenne 2 heures pour une visite complète, selon la [FAQ officielle du château](https://chateau-de-meung.com/faq/). Ce temps laisse la place au parc, et il serait dommage de le traiter comme un simple détour entre deux salles.
+
+## Le parc de 7 hectares fait la moitié de la sortie
+
+Autour du château, le parc accueille les activités qui distinguent vraiment Meung des visites patrimoniales classiques.
+
+La Terre des Dragons aligne des créatures fantastiques animées et grandeur nature, de la plus petite vouivre au basilic géant de 14 mètres. L'installation est comprise dans le billet d'entrée.
+
+Le Parcours des Chevaliers fait évoluer les enfants en liberté dans les filets suspendus, au milieu de la forêt, sans baudrier ni matériel de grimpe. Il est accessible à partir de 4 ans. Les moins de 8 ans doivent être accompagnés d'un adulte dans le parcours, les chaussures fermées sont obligatoires, et un pantalon avec un vêtement à manches longues est conseillé. Les enfants de moins de 4 ans ne montent pas dans les filets, mais ils profitent d'ateliers à leur hauteur: tyrolienne, ponts suspendus et parcours d'agilité au sol, 6 ateliers en tout.
+
+La Ferme des Minimes, aussi appelée Mini-Ferme, permet de rencontrer les boucs toy du château, les poules, un âne miniature et des brebis. Le Jardin des Roses complète la promenade, plus calme.
+
+Attention sur un point pratique: les activités extérieures dépendent de la météo. Pour des raisons de sécurité, la direction peut fermer l'accès au parc. Par temps incertain, mieux vaut vérifier avant de promettre les filets aux enfants.
+
+## L'animation des vacances d'hiver 2027: Liphard et la légende du dragon
+
+Pour les vacances d'hiver 2027, le château propose « Liphard et la légende du dragon », une animation interactive et humoristique d'environ 20 minutes, tout public, à l'intérieur et incluse dans le billet. Le moine Liphard, qui rêve de devenir saint, décide d'accomplir un acte héroïque: pourfendre un dragon. La page officielle de [l'animation des vacances d'hiver](https://chateau-de-meung.com/evenements/liphard-et-la-legende-du-dragon/) donne la période du 13 février au 7 mars 2027.
+
+Le même programme prévoit une pause gourmande dans les cuisines du château, autour des crêpes et des traditions culinaires du XVIIIe siècle, de 14 h à 17 h. C'est une bonne raison de viser une arrivée en début d'après-midi plutôt qu'en fin de journée.
+
+## Ce que le billet comprend, et combien il coûte
+
+Le billet donne accès à la visite du château, aux souterrains et aux activités extérieures du parc, hors événements à tarification spécifique. Le Parcours des Chevaliers est donc compris, sans supplément.
+
+Les tarifs indiqués par la FAQ officielle sont simples: plein tarif 13,50 euros, tarif réduit 11,50 euros, enfant de 4 à 15 ans 10 euros, gratuit pour les moins de 4 ans. Les personnes en situation de handicap bénéficient du tarif réduit sur présentation de leur carte.
+
+La réservation n'est pas obligatoire pour la visite libre, mais elle est recommandée en période d'affluence et obligatoire pour certains événements et pour les groupes. Les billets peuvent aussi s'acheter à l'accueil, sous réserve de disponibilité. Si vous avez un billet pour un créneau précis, ce créneau est votre heure d'arrivée: impossible d'entrer avant, avec une tolérance de 30 minutes après en cas d'imprévu.
+
+Derniers repères avant la fermeture: dernière admission 1 heure avant, dernière entrée dans le château 45 minutes avant, et fermeture des activités 20 minutes avant. Toute sortie du site est définitive, ce qui plaide pour emporter dès l'entrée ce qu'il faut pour l'après-midi.
+
+## Avec un bébé ou un enfant de moins de 4 ans
+
+Les poussettes ne sont pas autorisées à l'intérieur du château. Un parking à poussettes est disponible à l'entrée, dans la Salle des Gardes, et des porte-bébés peuvent être prêtés à l'accueil, selon disponibilité. Une table à langer et un chauffe-biberon sont à disposition. Prévoyez donc le porte-bébé dans le sac, même si le prêt peut dépanner.
+
+Les moins de 4 ans, qui ne paient pas l'entrée, ne sont pas pour autant à l'écart: la Terre des Dragons, les animaux de la ferme et le parc leur conviennent, ainsi que les installations basses du Parcours des Chevaliers, en dehors des filets.
+
+Côté accessibilité, le château n'est que partiellement accessible: seul le rez-de-chaussée est visitable en fauteuil. Des sièges sont disponibles sur le parcours, des sanitaires adaptés sont présents, et des livrets adaptés peuvent être fournis sur demande. Signalez-vous à l'arrivée.
+
+## Quand venir et comment organiser la journée
+
+Les horaires varient selon les périodes de l'année et les événements. Le site officiel renvoie à son calendrier en ligne pour les horaires exacts: c'est le réflexe à garder avant tout départ, surtout hors saison, quand le château n'ouvre que certains jours. Le [site officiel du château](https://chateau-de-meung.com/) est le point de départ pour vérifier le jour choisi.
+
+Sur place, un snack est ouvert selon la saison et les horaires, et une aire de pique-nique est accessible dans le parc. La visite peut donc remplir une journée entière à votre rythme, sans avoir à ressortir pour déjeuner, ce qui compte puisque toute sortie est définitive.
+
+Des parkings se trouvent devant le château et en bord de Loire. Le parking de la place du Martroi est en zone bleue, limité à 1 h 30: trop court pour une visite complète de 2 heures, plus le parc. Visez plutôt les autres parkings. Le château est aussi accessible en train, en bus et à vélo.
+
+Enfin, tout mineur doit être accompagné d'une personne majeure, à l'intérieur comme à l'extérieur, et les enfants restent sous la responsabilité des adultes accompagnants sur l'ensemble du site. Les chiens ne sont admis qu'en sac, dans le château comme dans le parc, les chiens guides et d'assistance étant bien sûr acceptés.
+
+## Pour quelles familles ce château vaut le détour
+
+Meung-sur-Loire convient particulièrement aux enfants de 4 à 12 ans environ: assez grands pour les filets et la chasse aux objets de Walter, assez jeunes pour que les dragons animés fassent leur effet. Pour les adolescents et les parents, les pièces meublées, les souterrains et les huit siècles d'histoire du lieu donnent une vraie visite de château, pas seulement un parc de jeux déguisé. C'est cet équilibre, patrimoine d'un côté, exploration de l'autre, qui fait la singularité du lieu parmi les châteaux de la Loire.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -115,8 +186,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
