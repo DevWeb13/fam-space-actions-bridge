@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,81 +14,143 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Doubs
 - Région: Bourgogne-Franche-Comté
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Les lieux d'accueil enfants-parents (LAEP) dans le Doubs : où jouer, échanger et souffler avec son enfant de moins de 6 ans, sans inscription.
-Titre de travail : « LAEP dans le Doubs : ces lieux gratuits où venir jouer avec son enfant de moins de 6 ans, sans rendez-vous »
-Angle principal : présenter concrètement ce qu'est un LAEP, en quoi il diffère d'une crèche, d'un relais petite enfance et d'une ludothèque, et donner les repères pour trouver et oser pousser la porte d'un lieu près de chez soi dans le Doubs.
-Ce que c'est réellement : un LAEP est un espace convivial, libre, gratuit et sans inscription préalable, ouvert aux enfants de moins de 6 ans accompagnés d'un parent ou d'un adulte référent, ainsi qu'aux futurs parents. L'enfant y joue librement et rencontre d'autres enfants, le parent y échange avec d'autres parents et des accueillants, dans un cadre anonyme et confidentiel. Dans le Doubs, ces lieux prennent des formes variées : Espaces Parent Enfant à Besançon (Montrapon, Planoise, Grette, Palente), pôle La Marelle à Montbéliard qui associe LAEP et ludothèque, LAEP itinérant « Bulle d'air » des Portes du Haut-Doubs autour de Valdahon, et accueil « 123 Soleil » à École-Valentin porté par l'Antenne Petite Enfance.
-
-## Besoin du lecteur
-Comprendre ce qui se passe vraiment dans un LAEP avant d'y aller : qui peut venir, à quel âge, faut-il s'inscrire ou payer, combien de temps on peut rester, qui encadre, ce que l'enfant y fait et ce que le parent peut y trouver (jeu, socialisation en douceur, préparation des premières séparations, échanges sans jugement). Savoir aussi distinguer un LAEP d'une crèche, d'un relais petite enfance et d'une ludothèque, et savoir comment repérer le lieu le plus proche de chez lui dans le Doubs, avec ses jours et ses formes (fixe ou itinérant).
-
-## Valeur éditoriale
-Expliquer un dispositif national souvent méconnu ou confondu avec un mode de garde, à partir d'exemples doubistes vérifiés et contrastés : un réseau de quartier à Besançon, un pôle parentalité-ludothèque à Montbéliard, un service itinérant rural dans les Portes du Haut-Doubs et un accueil associatif à École-Valentin. Fam Space peut apporter la comparaison claire entre ces lieux, les règles communes (moins de 6 ans, adulte accompagnant obligatoire, accès libre, gratuité, anonymat) et les différences locales, là où les sources officielles sont dispersées entre Caf, communes et intercommunalités et ne donnent pas cette vue d'ensemble départementale.
-
-## Affiliation
-Aucune offre partenaire pertinente réellement vérifiée pour ce sujet. Les LAEP sont des services gratuits, sans inscription ni réservation, qui ne se réservent sur aucune plateforme partenaire (billets, hébergement, location ou transfert). Le sujet relève d'une aide et d'un service de parentalité sans logique de déplacement au sens du runtime : ajouter un hébergement ou une activité payante serait artificiel. Le brief le dit clairement, après vérification des catégories partenaires listées dans le runtime.
-
-## Sources de départ
-- Caf, présentation nationale des LAEP (âge, accès libre, gratuité, anonymat, renvoi vers monenfant.fr pour trouver un lieu) : https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep
-- Ville de Montbéliard, règlement intérieur du pôle parentalité-animation La Marelle (LAEP moins de 6 ans et ludothèque, fonctionnement et rôle) : https://www.montbeliard.fr/content/uploads/2024/10/Mise_en_place_reglement_interieur_applicable_a_la_Marelle.pdf
-- Communauté de communes des Portes du Haut-Doubs, guide famille (LAEP itinérant « Bulle d'air », 0 à 6 ans, accès libre sans inscription, contact et base à Valdahon, relais petite enfance) : https://www.portes-haut-doubs.com/sites/portes-haut-doubs.com/files/_ccphd-guide_famille_sagrandit-a5-web.pdf
-- Mission Locale de Besançon, dépliant parentalité février 2026 (jours, horaires et adresses des Espaces Parent Enfant et LAEP de Besançon : Montrapon, Planoise, Grette, ludothèque de Palente) : https://www.missionlocale-besancon.fr/wp-content/uploads/2026/01/Depliant-Parentalite-Fevrier-2026.pdf
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "parentalite"
+title: "LAEP dans le Doubs: ces lieux gratuits où venir jouer avec son enfant de moins de 6 ans, sans rendez-vous"
+subtitle: "Ni crèche, ni mode de garde: un accueil libre pour jouer, rencontrer d'autres enfants et échanger entre parents"
+summary: "Gratuits, sans inscription et anonymes, les LAEP du Doubs accueillent les moins de 6 ans et leurs parents pour jouer et échanger."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "LAEP Doubs"
+  - "lieu d'accueil enfants parents"
+  - "parentalité Besançon"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Doubs"
+  region: "Bourgogne-Franche-Comté"
+reviewAt: "2027-06-30"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Caf, Lieu d'accueil enfants-parents (Laep)"
+    url: "https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep"
+  - title: "Ville de Montbéliard, règlement intérieur du pôle parentalité-animation La Marelle"
+    url: "https://www.montbeliard.fr/content/uploads/2024/10/Mise_en_place_reglement_interieur_applicable_a_la_Marelle.pdf"
+  - title: "Communauté de communes des Portes du Haut-Doubs, guide famille"
+    url: "https://www.portes-haut-doubs.com/sites/portes-haut-doubs.com/files/_ccphd-guide_famille_sagrandit-a5-web.pdf"
+  - title: "Mission Locale de Besançon, dépliant parentalité février 2026"
+    url: "https://www.missionlocale-besancon.fr/wp-content/uploads/2026/01/Depliant-Parentalite-Fevrier-2026.pdf"
+  - title: "Commune d'École-Valentin, flyer LAEP 1 2 3 Soleil"
+    url: "https://www.ecole-valentin.fr/content/uploads/2026/01/Flyer-LAEP.pdf"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Vous pouvez y entrer un matin, rester le temps que votre enfant en a envie, repartir sans avoir rempli de dossier. Un lieu d'accueil enfants-parents, ou LAEP, est un espace de jeu pour les enfants de moins de 6 ans accompagnés d'un parent ou d'un adulte familier, et un lieu de parole pour les adultes. Dans le Doubs, on en trouve à Besançon, à Montbéliard, autour de Valdahon et à École-Valentin, sous des formes très différentes.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Ce qui se passe vraiment dans un LAEP
+
+L'enfant joue librement, avec des jeux adaptés à son âge, et rencontre d'autres enfants sans être séparé de l'adulte qui l'accompagne. Le parent reste présent tout le temps: ce n'est pas un mode de garde, personne ne confie son enfant pour partir faire autre chose.
+
+Des accueillants formés à l'écoute sont là pour recevoir les familles, sans jugement et sans dossier. Ce qui se dit sur place reste confidentiel. Pour beaucoup d'enfants, c'est une première expérience de vie en petit groupe, utile pour préparer en douceur les premières séparations, comme l'entrée à la crèche ou à l'école maternelle. Pour les parents, c'est aussi un moyen de rompre l'isolement des premiers mois, d'échanger sur le sommeil, l'alimentation ou les colères, avec d'autres parents qui vivent la même période.
+
+La [Caf présente les LAEP](https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep) comme des espaces conviviaux, anonymes, confidentiels, gratuits et sans inscription, ouverts aux enfants de moins de 6 ans et aux futurs parents. L'accès est libre pendant les horaires d'ouverture, sans limite de durée imposée sur place. Dans la plupart des lieux, l'accueil est gratuit; une participation symbolique peut parfois être demandée, par exemple pour un goûter ou une adhésion associative en cas de fréquentation régulière. Elle renvoie vers monenfant.fr pour repérer un lieu près de chez soi et vérifier ses horaires à jour.
+
+## Ne pas confondre avec une crèche, un relais ou une ludothèque
+
+La crèche accueille l'enfant sans son parent, sur inscription, avec une place attribuée et un tarif. Le LAEP fait l'inverse: pas de place à demander, pas d'engagement, et l'adulte reste.
+
+Le relais petite enfance informe sur les modes de garde et accompagne surtout les parents employeurs et les assistantes maternelles, même s'il propose aussi des temps d'éveil. Le LAEP n'oriente pas vers un mode de garde et ne gère aucune liste d'attente.
+
+La ludothèque prête des jeux et accueille tous les publics, souvent au delà de 6 ans. Un LAEP peut partager un lieu avec elle, mais son accueil vise spécifiquement les moins de 6 ans accompagnés, avec des accueillants dédiés à ce temps parent enfant.
+
+## À Besançon, un réseau de quartiers
+
+À Besançon, les Espaces Parent Enfant fonctionnent dans plusieurs quartiers, dont Montrapon, Planoise et la Grette, avec aussi un accueil lié à la ludothèque de Palente. Le principe reste le même d'un quartier à l'autre: venir sans rendez-vous pendant les créneaux d'ouverture, jouer sur place et échanger avec les accueillants et les autres familles.
+
+Les jours et horaires changent selon le lieu et la période, notamment pendant les vacances scolaires. Le [dépliant parentalité de la Mission Locale de Besançon](https://www.missionlocale-besancon.fr/wp-content/uploads/2026/01/Depliant-Parentalite-Fevrier-2026.pdf) récapitule les adresses et les créneaux par quartier: c'est le document à consulter avant de se déplacer, plutôt que de se fier à un horaire noté plusieurs mois plus tôt.
+
+## À Montbéliard, La Marelle réunit LAEP et ludothèque
+
+À Montbéliard, le pôle parentalité et animation La Marelle réunit sur un même site un LAEP pour les enfants de moins de 6 ans et leurs parents, et une ludothèque ouverte à tous les publics. La structure est née en 2017 du rapprochement entre l'ancien lieu d'accueil La Courte Échelle et la ludothèque.
+
+Le [règlement intérieur publié par la Ville de Montbéliard](https://www.montbeliard.fr/content/uploads/2024/10/Mise_en_place_reglement_interieur_applicable_a_la_Marelle.pdf) décrit La Marelle comme un espace de rencontre où l'enfant peut vivre un premier lieu de sociabilité, et où les parents trouvent des jeux sur place, des ateliers parent enfant, ainsi que le prêt de livres et de jeux selon les conditions de la structure. C'est un bon exemple de la frontière à comprendre: le même bâtiment, mais deux usages. Le temps LAEP concerne les moins de 6 ans accompagnés; la ludothèque, elle, continue après 6 ans.
+
+## Dans les Portes du Haut-Doubs, un LAEP qui se déplace
+
+En zone rurale, le lieu ne peut pas toujours être à quelques rues. La communauté de communes des Portes du Haut-Doubs a donc choisi un LAEP itinérant, « Bulle d'air », qui tourne entre plusieurs communes du territoire autour de Valdahon, notamment Loray, Vercel, Étalans et Les Premiers Sapins selon le calendrier en cours.
+
+Le [guide famille des Portes du Haut-Doubs](https://www.portes-haut-doubs.com/sites/portes-haut-doubs.com/files/_ccphd-guide_famille_sagrandit-a5-web.pdf) le présente comme un espace convivial et ludique pour les enfants de 0 à 6 ans accompagnés d'un parent, en accès libre et sans inscription, quel que soit le lieu d'habitation. Il sert, selon la même source, à préparer les premières séparations, socialiser l'enfant en douceur, partager des moments de jeu et échanger sur ses préoccupations de parent, dans un cadre sans jugement. Le service est basé à Valdahon et joignable au 07 86 80 03 37 et à laep@portes-haut-doubs.fr. Pour un lieu itinérant, vérifier la commune et le créneau de la semaine est indispensable avant de partir.
+
+## À École-Valentin, « 1 2 3 Soleil » le mercredi matin
+
+À École-Valentin, aux portes de Besançon, l'accueil « 1 2 3 Soleil » est porté par l'Antenne Petite Enfance, association créée en 1984 qui propose un espace d'accueil, de rencontres et d'accompagnement des enfants et des familles.
+
+Le [flyer publié par la commune d'École-Valentin](https://www.ecole-valentin.fr/content/uploads/2026/01/Flyer-LAEP.pdf) annonce un accès libre et gratuit pour les enfants de 0 à 6 ans, les mercredis de 9 h à 12 h au centre d'activités et de loisirs, 1 rue de Franche-Comté, mais seulement certains mercredis selon un calendrier publié à l'avance. Là encore, la date précise se vérifie sur le calendrier en cours avant de se déplacer.
+
+## Comment trouver le lieu le plus proche et oser y aller
+
+Le plus simple est de partir de monenfant.fr, cité par la Caf, ou du service petite enfance de votre commune ou intercommunalité, puis de confirmer trois points: l'âge accueilli sur place, car certains lieux s'arrêtent à 4 ans; le jour et l'horaire de la semaine en cours, surtout pour les accueils itinérants ou bimensuels; et l'éventuelle participation demandée sur place.
+
+Pour une première visite, rien de particulier n'est à préparer. Venez pendant un créneau d'ouverture, avec votre enfant, et restez le temps qui vous convient. Si l'enfant est fatigué au bout de vingt minutes, repartir est normal. Si au contraire il s'installe dans le jeu et que la discussion s'engage avec d'autres parents, c'est exactement à cela que le lieu sert.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -117,4 +179,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
