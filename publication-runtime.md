@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,83 +14,140 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Marne
 - Région: Grand Est
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Les Halles du Boulingrin à Reims en famille : faire le marché et composer un repas avec les produits de la Marne.
-Titre de travail : « Halles du Boulingrin à Reims en famille : quel jour venir et quoi rapporter pour cuisiner »
-Angle principal : transformer une visite de marché couvert en sortie cuisine concrète, en choisissant le bon créneau et les bons étals, puis en repartant avec de quoi composer un repas simple et local.
-Le sujet est le marché alimentaire couvert de Reims, installé depuis 1929 dans les Halles du Boulingrin, 50 rue de Mars. On y trouve des producteurs et des produits du terroir champenois, avec un marché bio le vendredi soir.
-
-## Besoin du lecteur
-Savoir quel jour et à quelle heure venir en famille, ce que l'on trouve vraiment aux étals selon la saison, quelles spécialités marnaises repérer sans confondre avec celles des départements voisins, et comment composer avec ces achats un repas ou un pique-nique simple à cuisiner ensuite. Le lecteur doit aussi savoir que le marché ne se tient pas tous les jours et qu'un jour férié peut le supprimer, par exemple le vendredi 1er janvier 2027.
-
-## Valeur éditoriale
-Distinguer les trois créneaux et leurs usages : mercredi matin plus calme, vendredi matin et marché bio du vendredi de 16 h à 20 h, samedi de 6 h à 14 h plus complet mais plus fréquenté. Relier les étals à des idées de cuisine familiale concrètes : jambon de Reims, lentillon de Champagne, potée champenoise en hiver, produits autour du biscuit rose sans refaire l'article déjà publié sur la Biscuiterie Fossier. Apporter le contexte du lieu, halle de 1929 restaurée et rouverte en 2012, et des conseils pratiques pour les enfants : venir tôt, prévoir un panier, faire choisir un produit à chaque enfant. Fam Space apporte un parcours par besoin de repas, là où les pages officielles se limitent aux horaires et à une présentation courte.
-
-## Affiliation
-Hébergement secondaire vérifié, pour les familles qui transforment la sortie en week-end à Reims : Expedia.fr, page des hôtels familiaux à Reims, qui met en avant le centre-ville comme quartier pratique à pied pour les familles et cite des établissements avec chambres communicantes ou lits bébé gratuits. URL exacte : https://www.expedia.fr/Reims-Hotel-Hotel-Pour-Famille.0-0-d2987-tHotelpourfamille.Voyage-Guide-Filtre-Hotels
-Page générale Expedia.fr des hôtels à Reims, à utiliser pour choisir ensuite un établissement précis et revérifier ses équipements famille avant rédaction : https://www.expedia.fr/Reims-Hotel.d2987.Voyage-Guide-Hotels
-Aucun tarif ni disponibilité n'est affirmé : à vérifier au moment de la réservation. Aucune offre billets partenaire précise et directement liée au marché n'a été retenue à ce stade : la visite guidée de Reims se terminant aux Halles existe chez d'autres vendeurs, mais pas d'offre vérifiée chez GetYourGuide, Tiqets ou Klook pour ce sujet précis. Ne pas inventer d'offre billets. Booking.com a été cherché par le repli web prévu, sans fiche d'établissement familial précis retrouvée de façon sûre : ne pas conserver d'affirmation sur ce canal pour ce sujet.
-
-## Sources de départ
-Reims Tourisme, Marché du Boulingrin : adresse 50 rue de Mars à Reims, marché depuis 1929, horaires mercredi de 7 h à 13 h, vendredi de 7 h à 13 h et de 16 h à 20 h pour le bio, samedi de 6 h à 14 h. URL exacte : https://www.reims-tourisme.com/en/activite/marche-du-boulingrin/
-Ville de Reims, Les Halles du Boulingrin : page officielle de la ville pour le lieu et ses usages. URL exacte : http://www.reims.fr/157/les-halles-du-boulingrin.htm
-Tourisme en Champagne, ADT de la Marne, spécialités champenoises : potée champenoise, lentillon de Champagne, jambon de Reims, pied de cochon à la Sainte-Menehould, croquignoles et biscuit rose, pour cadrer les spécialités vraiment marnaises. URL exacte : https://tourisme-en-champagne.com/en/activities-visits/crafts-gastronomy/champagne-specialties/
-Guide des producteurs locaux du Grand Reims 2026, pour repérer des producteurs et des ventes directes autour de Reims sans sortir du département. URL exacte : http://audrr.fr/sites/default/files/2026-10/WEB_Guide_Producteurs_Locaux.pdf
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "cuisine"
+title: "Halles du Boulingrin à Reims en famille: quel jour venir et quoi rapporter pour cuisiner"
+subtitle: "Choisir le bon créneau, repérer les produits marnais et repartir avec un vrai repas à composer"
+summary: "Faire le marché aux Halles du Boulingrin à Reims avec les enfants: choisir le bon jour, repérer les produits marnais et composer un repas simple."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Halles du Boulingrin Reims"
+  - "marché Reims en famille"
+  - "spécialités de la Marne"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Reims"
+  department: "Marne"
+  region: "Grand Est"
+reviewAt: "2027-09-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Reims Tourisme, Marché du Boulingrin"
+    url: "https://www.reims-tourisme.com/en/activite/marche-du-boulingrin/"
+  - title: "Reims Tourisme, Halles du Boulingrin"
+    url: "https://www.reims-tourisme.com/en/activite/halles-du-boulingrin/"
+  - title: "Tourisme en Champagne, ADT de la Marne, Spécialités de Champagne"
+    url: "https://tourisme-en-champagne.com/activites-visites/artisanat-gastronomie/specialites-champenoises/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Les Halles du Boulingrin, au 50 rue de Mars à Reims, abritent le grand marché alimentaire couvert de la ville. On n'y vient pas seulement pour remplir un panier: sous la voûte de la halle, les familles peuvent construire un repas au fil des étals, faire choisir un produit à chaque enfant, puis cuisiner ensemble ce qui a été rapporté. À condition de venir le bon jour, car le marché ne se tient que trois jours par semaine.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## D'abord, choisir le bon jour
+
+[Reims Tourisme](https://www.reims-tourisme.com/en/activite/marche-du-boulingrin/) donne trois rendez-vous, avec des ambiances très différentes.
+
+Le mercredi, de 7 h à 13 h, est le créneau le plus calme. Il convient bien avec de jeunes enfants: on circule plus facilement, on prend le temps de discuter avec les commerçants et de comparer avant d'acheter.
+
+Le vendredi se joue en deux temps: le matin de 7 h à 13 h, puis de 16 h à 20 h pour le marché bio. Ce second créneau est pratique si la matinée est déjà prise, et il donne une sortie de fin de journée qui change de la course rapide au supermarché.
+
+Le samedi, de 6 h à 14 h, est le jour le plus complet et le plus fréquenté. C'est celui où le choix est le plus large, mais avec des enfants, mieux vaut arriver tôt: les étals sont pleins, les allées encore respirables, et il reste ensuite la journée pour cuisiner.
+
+Le marché ne se tient ni le lundi, ni le mardi, ni le jeudi, ni le dimanche pour l'alimentaire. Un jour férié peut aussi modifier ou supprimer un marché: le vendredi 1er janvier 2027, par exemple, ne doit pas être tenu pour un vendredi ordinaire. Vérifiez le créneau avant de partir, surtout autour d'un jour férié.
+
+## Un lieu qui vaut le détour avant même les étals
+
+La halle elle-même fait partie de la sortie. [Reims Tourisme](https://www.reims-tourisme.com/en/activite/halles-du-boulingrin/) rappelle qu'elle a été construite à partir de 1927, par l'architecte Émile Maigrot et l'ingénieur Eugène Freyssinet, puis désaffectée en 1988. Classée monument historique, elle a été restaurée et rouverte en 2012.
+
+Pour les enfants, le jeu le plus simple consiste à lever les yeux: la grande voûte couvre tout le marché et donne l'impression d'un très grand vaisseau. Cela suffit à transformer le début des courses en petite visite, avant de passer aux choses sérieuses, le repas.
+
+## Quoi chercher aux étals, sans tout acheter
+
+Le piège d'un marché réussi, c'est de repartir avec dix produits séduisants et aucun repas. Inversez la démarche: choisissez d'abord le plat, puis les étals.
+
+Pour un repas d'hiver, la potée champenoise donne une trame claire. L'[Agence de Développement Touristique de la Marne](https://tourisme-en-champagne.com/activites-visites/artisanat-gastronomie/specialites-champenoises/) la décrit avec son petit salé et son chou cuit au bouillon. Au marché, cela se traduit par une liste courte: chou, carottes, pommes de terre, haricots et une viande adaptée chez le boucher ou le charcutier. Demandez au commerçant ce qu'il conseille ce jour-là plutôt que de chercher à tout prix chaque ingrédient d'une recette lue à la maison: la potée accepte bien les ajustements de saison.
+
+Pour un repas plus simple, partez du jambon de Reims. La même source le présente comme une spécialité assaisonnée au champagne, moulée et chapelurée. Servi froid, en tranches, il règle le plat principal: il ne reste qu'à lui ajouter une salade, des pommes de terre ou des lentillons achetés au marché.
+
+Les lentillons de Champagne méritent une place à part. L'ADT de la Marne les décrit comme plus fins et légèrement rosés. Ils se cuisinent chauds en accompagnement ou froids en salade, ce qui les rend pratiques pour un pique-nique comme pour un dîner. C'est aussi un bon produit à faire choisir et goûter aux enfants: petit, local, et différent des lentilles habituelles.
+
+Côté sucré, le biscuit rose de Reims est le repère le plus connu. L'ADT de la Marne le cite pour le gâteau de biscuits roses, au parfum d'amande. Aux Halles, ne refaites pas tout le sujet: contentez-vous d'en rapporter pour un dessert simple, une crème ou un gâteau, et gardez les croquignoles, ces petits biscuits craquants également cités parmi les spécialités champenoises, pour le goûter.
+
+Attention aux confusions: le jambon sec des Ardennes, par exemple, n'est pas le jambon de Reims. Si l'étiquette ou le commerçant parle d'un autre département, ce n'est pas une erreur, mais ce n'est pas le produit marnais que vous cherchiez.
+
+## Composer trois paniers selon le jour
+
+Le mercredi calme sert bien un panier du quotidien: légumes de saison, lentillons, jambon de Reims et un fromage ou un dessert selon les étals du moment. L'objectif est un repas du soir sans course complémentaire.
+
+Le vendredi bio, en fin de journée, visez un panier plus court: des produits bio pour le week-end, un produit à goûter sur place ou le soir même, et de quoi improviser un repas simple. Avec des enfants, ce créneau court évite la grande expédition du samedi.
+
+Le samedi, faites le panier complet: de quoi tenir un repas de famille et, si possible, un second repas facile avec les restes, par exemple une salade de lentillons le lendemain. Arrivez avec une liste par plat, pas par envie, et un panier ou des sacs solides: le marché couvert protège de la pluie, pas du poids des pommes de terre.
+
+## Avec les enfants, une mission par personne
+
+La visite tient mieux si chacun a un rôle: un enfant cherche les lentillons, un autre choisit le dessert, un adulte suit la liste du plat principal. Fixez dès l'entrée le nombre de produits à rapporter et le repas visé, sinon chaque étal devient une négociation.
+
+Venir tôt le samedi, ou choisir le mercredi, reste le conseil le plus utile avec une poussette ou de jeunes enfants. Et gardez un peu de temps à la fin pour regarder la halle elle-même: c'est ce qui distingue cette course d'un marché ordinaire, et ce que les enfants retiendront avec le repas cuisiné ensuite.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -119,4 +176,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
