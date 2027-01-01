@@ -755,6 +755,12 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/activites/balade-a-velo-autour-de-rennes-quel-parcours-choisir-avec-des-enfants/ | Balade à vélo autour de Rennes: quel parcours choisir avec des enfants? | activites | Rennes, Ille-et-Vilaine, Bretagne
 - /articles/vie-pratique/rennes-avec-des-enfants-les-transports-sont-gratuits-avant-12-ans-mais-pas-sans-carte/ | Rennes avec des enfants: transports gratuits avant 12 ans, comment ça marche? | vie-pratique | Rennes, Ille-et-Vilaine, Bretagne
 - /articles/sorties/espace-des-sciences-a-rennes-avec-des-enfants-expositions-experiences-et-planetarium/ | Espace des sciences à Rennes avec des enfants: expositions, expériences et planétarium | sorties | Rennes, Ille-et-Vilaine, Bretagne
+- /articles/sorties/chateau-de-coraboeuf-en-famille-un-donjon-un-parc-et-une-visite-libre-a-petit-prix-pres-de-beaune/ | Château de Corabœuf en famille: un donjon, un parc et une visite libre à petit prix près de Beaune | sorties | Val-Mont, Côte-d'Or, Bourgogne-Franche-Comté
+- /articles/sorties/deux-phares-a-gravir-a-penmarc-h-en-famille-eckmuhl-et-le-vieux-phare/ | Deux phares à gravir à Penmarc'h en famille: Eckmühl et le Vieux Phare | sorties | Penmarc'h, Finistère, Bretagne
+- /articles/activites/croisiere-sur-la-saone-a-lyon-en-famille-cap-presqu-ile-ou-cap-ile-barbe-que-choisir/ | Croisière sur la Saône à Lyon en famille: Cap Presqu'île ou Cap Île Barbe, que choisir ? | activites | Lyon, Rhône, Auvergne-Rhône-Alpes
+- /articles/cuisine/cresson-de-l-oise-le-legume-d-hiver-a-cuisiner-en-famille-de-la-soupe-au-beurre-compose/ | Cresson de l'Oise: le légume d'hiver à cuisiner en famille, de la soupe au beurre composé | cuisine | Oise, Hauts-de-France
+- /articles/voyages/briancon-en-famille-en-hiver-la-cite-vauban-sous-la-neige-entre-visites-guidees-raquettes-et-ski-a-serre-chevalier/ | Briançon en famille en hiver: la Cité Vauban sous la neige, entre visites guidées, raquettes et ski à Serre Chevalier | voyages | Briançon, Hautes-Alpes, Provence-Alpes-Côte d’Azur
+- /articles/parentalite/laep-dans-le-doubs-ces-lieux-gratuits-ou-venir-jouer-avec-son-enfant-de-moins-de-6-ans-sans-rendez-vous/ | LAEP dans le Doubs: ces lieux gratuits où venir jouer avec son enfant de moins de 6 ans, sans rendez-vous | parentalite | Doubs, Bourgogne-Franche-Comté
 - /articles/sorties/abbaye-royale-de-fontevraud-en-famille-gisants-des-plantagenet-cuisines-romanes-et-musee-d-art-moderne/ | Abbaye royale de Fontevraud en famille: gisants des Plantagenêt, cuisines romanes et musée d'Art moderne | sorties | Fontevraud-l'Abbaye, Maine-et-Loire, Pays de la Loire
 - /articles/cuisine/halles-du-boulingrin-a-reims-en-famille-quel-jour-venir-et-quoi-rapporter-pour-cuisiner/ | Halles du Boulingrin à Reims en famille: quel jour venir et quoi rapporter pour cuisiner | cuisine | Reims, Marne, Grand Est
 - /articles/activites/arenes-de-nimes-en-famille-l-amphitheatre-a-hauteur-d-enfant-des-gradins-a-la-maison-carree/ | Arènes de Nîmes en famille: l'amphithéâtre à hauteur d'enfant, des gradins à la Maison Carrée | activites | Nîmes, Gard, Occitanie
@@ -778,12 +784,6 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/activites/chutes-du-carbet-en-famille-quelle-chute-choisir-et-comment-y-aller-sans-se-tromper/ | Chutes du Carbet en famille: quelle chute choisir, et comment y aller sans se tromper | activites | Capesterre-Belle-Eau, Guadeloupe, Guadeloupe
 - /articles/voyages/kelonia-en-famille-ce-que-l-on-voit-vraiment-a-l-observatoire-des-tortues-de-saint-leu/ | Kélonia en famille: ce que l'on voit vraiment à l'observatoire des tortues de Saint-Leu | voyages | Saint-Leu, La Réunion, La Réunion
 - /articles/evenements/parc-locagonfle-2027-a-colmar-en-famille-onze-jours-de-jeux-gonflables-du-19-fevrier-au-1er-mars/ | Parc Locagonfle 2027 à Colmar en famille: onze jours de jeux gonflables, du 19 février au 1er mars | evenements | Colmar, Haut-Rhin, Grand Est
-- /articles/sorties/pole-des-etoiles-a-nancay-en-famille-planetarium-radiotelescope-et-expositions/ | Pôle des Étoiles à Nançay en famille: planétarium, radiotélescope et expositions | sorties | Nançay, Cher, Centre-Val de Loire
-- /articles/voyages/maison-bonaparte-a-ajaccio-en-famille-la-maison-natale-de-napoleon-sans-se-tromper-d-horaire/ | Maison Bonaparte à Ajaccio en famille: la maison natale de Napoléon sans se tromper d'horaire | voyages | Ajaccio, Corse-du-Sud, Corse
-- /articles/bons-plans/en-guadeloupe-trois-visites-culturelles-gratuites-en-famille-les-sites-departementaux-en-entree-libre/ | En Guadeloupe, trois visites culturelles gratuites en famille: les sites départementaux en entrée libre | bons-plans | Guadeloupe, Guadeloupe
-- /articles/sorties/musee-de-la-prehistoire-du-grand-pressigny-en-famille-ateliers-silex-et-voyage-de-100-000-ans/ | Musée de la Préhistoire du Grand-Pressigny en famille: ateliers, silex et voyage de 100 000 ans | sorties | Le Grand-Pressigny, Indre-et-Loire, Centre-Val de Loire
-- /articles/parentalite/accueils-de-loisirs-a-mayotte-comprendre-les-acm-avant-d-inscrire-son-enfant/ | Accueils de loisirs à Mayotte: comprendre les ACM avant d'inscrire son enfant | parentalite | Mayotte, Mayotte
-- /articles/activites/ile-aux-moines-en-famille-navette-de-5-minutes-ou-croisiere-dans-le-golfe/ | Île aux Moines en famille: navette de 5 minutes ou croisière dans le golfe ? | activites | Île-aux-Moines, Morbihan, Bretagne
 
 ### Historique Radar lié
 
@@ -822,69 +822,78 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 
 ### Publication en cours
 
-- Branche: automation/publication-20270101-1214-titre-de-travail-deux-phares-a-gravir-a-penmarc-h-en-famille-eckmuhl-e
-- HEAD: publication: phase 2 20270101-1214-titre-de-travail-deux-phares-a-gravir-a-penmarc-h-en-famille-eckmuhl-e
+- Branche: automation/publication-region-20270101-1854-dinan-en-famille-une-journee-dans-la-cite-medievale-entre-remparts-rue
+- HEAD: publication: phase 4 region-20270101-1854-dinan-en-famille-une-journee-dans-la-cite-medievale-entre-remparts-rue
 
 ---
 category: "sorties"
-title: "Deux phares à gravir à Penmarc'h en famille: Eckmühl et le Vieux Phare"
-subtitle: "290 marches d'un côté, 200 de l'autre: comment choisir sa montée à la pointe de Saint-Pierre"
-summary: "À Penmarc'h, gravissez Eckmühl et le Vieux Phare rouvert jusqu'à sa lanterne: marches, horaires, tarifs et conseils pour choisir en famille."
+title: "Dinan en famille: remparts, Jerzual et visite immersive au XVe siècle dès 8 ans"
+subtitle: "Une journée dans la cité médiévale des Côtes-d'Armor, du château au port sur la Rance"
+summary: "Une journée à Dinan avec des enfants: remparts, rue du Jerzual jusqu'au port, château saisonnier et visite immersive dès 8 ans."
 keywords:
-  - "phare d'Eckmühl Penmarc'h"
-  - "Vieux Phare Penmarc'h"
-  - "sortie famille Finistère"
+  - "Dinan en famille"
+  - "visiter Dinan avec des enfants"
+  - "rue du Jerzual"
+  - "château de Dinan"
 location:
-  city: "Penmarc'h"
-  department: "Finistère"
+  city: "Dinan"
+  department: "Côtes-d'Armor"
   region: "Bretagne"
-reviewAt: "2027-11-12"
+reviewAt: "2027-04-01"
 sources:
-  - title: "Mairie de Penmarc'h, Vieux Phare: la lanterne de nouveau ouverte aux visiteurs"
-    url: "https://www.penmarch.bzh/vieux-phare-ouvert-aux-visiteurs/"
-  - title: "Ouest Cornouaille, Phare d'Eckmühl à Penmarc'h, histoire et visite"
-    url: "https://ouest-cornouaille.com/phare-eckmuhl-penmarch/"
+  - title: "Office de tourisme Dinan-Cap Fréhel, page du château de Dinan"
+    url: "https://www.dinan-capfrehel.com/en/our-essentials/dinan-castle/"
+  - title: "Office de tourisme Dinan-Cap Fréhel, brochure groupes 2026-2027"
+    url: "https://www.dinan-capfrehel.com/wp-content/uploads/2026/01/brochure-groupes-2026-2027-dinan-cap-frehel-tourisme.pdf"
+  - title: "GetYourGuide, visite immersive au XVe siècle à Dinan"
+    url: "https://www.getyourguide.com/en-gb/dinan-l148723/immerse-yourself-in-the-15th-century-in-dinan-t476506/"
+  - title: "GetYourGuide, activités à Dinan"
+    url: "https://www.getyourguide.com/en-gb/dinan-l148723/"
+  - title: "Accor, Mercure Dinan Port Le Jerzual"
+    url: "https://all.accor.com/hotel/A011/index.fr.shtml"
 ---
 
-À la pointe de Saint-Pierre, à Penmarc'h dans le sud du Finistère, deux phares se font face à quelques dizaines de mètres l'un de l'autre. Le plus grand, le phare d'Eckmühl, se visite depuis longtemps. Le plus ancien, le Vieux Phare, accueille de nouveau le public jusqu'à sa lanterne après deux ans de travaux. Pour une famille, la question n'est plus seulement de monter, mais de choisir: une seule montée, ou les deux.
+Dinan se visite comme un livre d'images, à condition d'y aller dans le bon sens. La cité médiévale des Côtes-d'Armor domine la Rance de 75 mètres, ceinte de remparts, et tout y est proche: le château, les maisons à pans de bois, la rue pavée qui descend au port. Avec des enfants, le piège n'est pas la distance, c'est la pente. Une journée bien construite descend plus qu'elle ne monte, et garde les visites payantes pour le moment où elles ont vraiment du sens.
 
-Selon [la mairie de Penmarc'h](https://www.penmarch.bzh/vieux-phare-ouvert-aux-visiteurs/), Penmarc'h est aujourd'hui le seul site en Europe où l'on peut visiter deux phares jusqu'à leur sommet sur un même site. L'atout est pratique autant que spectaculaire: pas de trajet entre les deux visites, et deux efforts très différents à comparer avant de décider avec des enfants.
+## Commencer en haut, près du château
 
-## Le Vieux Phare, la nouveauté
+Le point de départ le plus simple est le haut de la ville, près du château. Trois parkings payants sont signalés par [l'office de tourisme Dinan-Cap Fréhel](https://www.dinan-capfrehel.com/en/our-essentials/dinan-castle/): DuGuesclin à 110 mètres, Centre Historique à 500 mètres et Hôtel de Ville à 650 mètres. Dinan se situe à environ 45 minutes de route de Saint-Malo comme de Rennes, ce qui en fait une excursion facile depuis les deux villes.
 
-Construit en 1835, le Vieux Phare a été remplacé par Eckmühl à la fin du XIXe siècle et sa lanterne d'origine avait disparu depuis plus de cent ans. Le chantier de restauration, engagé en 2023, a porté sur l'étanchéité, l'intérieur et surtout la lanterne, restaurée à l'identique et reposée le 19 février 2025, pour un montant total de 1,4 million d'euros.
+De là, un premier tour dans la vieille ville donne le ton: places bordées de maisons anciennes, basilique Saint-Sauveur, où repose le cœur de Bertrand du Guesclin, et jardin Anglais, une pause verte bienvenue avant d'attaquer les pavés. Les enfants repèrent vite ce qui fera la journée: des tours, des portes, des escaliers partout.
 
-La montée compte 200 marches pour atteindre la coupole, à 40 mètres. L'accès est limité à 18 personnes par montée, pour une visite de 30 minutes. De là-haut, la vue porte sur le phare d'Eckmühl tout proche, les rochers des Étocs, le port de Saint-Pierre et la baie d'Audierne.
+## Les remparts, la balade qui structure la journée
 
-Une limite à connaître avant de venir: les salles d'exposition du Vieux Phare ne sont pas encore accessibles. Une nouvelle scénographie est en préparation, annoncée pour 2028. La visite vaut donc aujourd'hui pour la montée et le panorama, pas pour un musée complet au pied de la tour.
+L'enceinte de Dinan court sur environ 2,7 kilomètres, avec 10 tours et 4 portes conservées, selon la [brochure de l'office de tourisme](https://www.dinan-capfrehel.com/wp-content/uploads/2026/01/brochure-groupes-2026-2027-dinan-cap-frehel-tourisme.pdf). Inutile de vouloir tout faire avec de jeunes enfants: choisissez un tronçon, par exemple du côté de la porte Saint-Malo, et gardez le reste pour une autre visite.
 
-## Eckmühl, la grande montée
+Le circuit des remparts proposé par l'office dure environ 2 heures, celui du Vieux Dinan entre 1 h 30 et 2 heures. En famille, comptez plutôt des morceaux de 30 à 45 minutes entrecoupés de pauses. La balade est libre et gratuite, et les points de vue sur la Rance et les toits de la ville suffisent souvent à occuper les enfants, à condition de prévoir de bonnes chaussures: les pavés et les escaliers sont nombreux.
 
-Allumé le 17 octobre 1897 et toujours en service, le phare d'Eckmühl mesure près de 65 mètres. Il faut gravir 290 marches pour atteindre le balcon panoramique ouvert aux visiteurs, et 307 marches mènent jusqu'à la lanterne. La vue y est à 360 degrés sur la côte, les villages du Pays Bigouden et la pointe de Saint-Pierre, avec le Vieux Phare en contrebas.
+## Descendre le Jerzual plutôt que le remonter
 
-Ces chiffres sont rappelés dans la [synthèse consacrée à Eckmühl](https://ouest-cornouaille.com/phare-eckmuhl-penmarch/), qui cite l'office de tourisme du Pays Bigouden et la mairie. C'est la montée la plus sportive des deux: avec de jeunes enfants ou des jambes vite fatiguées, mieux vaut la réserver aux plus motivés et garder le Vieux Phare pour le reste de la famille, ou ne faire qu'une montée dans la journée.
+La rue du Jerzual est la rue emblème de Dinan. Artère médiévale, elle relie la ville haute au port, prolongée par la rue du Petit-Fort. Elle descend de 75 mètres, par endroits très raide, entre ateliers d'artisans d'art et maisons anciennes. La descendre est un plaisir; la remonter avec un enfant fatigué et une poussette l'est beaucoup moins.
 
-## Choisir selon l'âge et la forme
+Deux conseils pratiques. D'abord, faites la descente le matin ou en début d'après-midi, quand les jambes sont fraîches, et prévoyez la remontée par petites étapes, ou en acceptant qu'elle prenne du temps. Ensuite, pour un bébé, le porte-bébé est nettement plus adapté que la poussette: pavés irréguliers et pente forte rendent la poussette pénible dans les deux sens. En bas, le port offre la récompense: quais tranquilles au bord de la Rance, terrasses, et la vue sur le viaduc et la ville haute d'où l'on vient de descendre.
 
-Pour une première découverte avec des enfants encore petits, le Vieux Phare est le choix le plus raisonnable: 200 marches au lieu de 290, une visite cadrée de 30 minutes et la nouveauté de la lanterne retrouvée. Pour des enfants plus grands, habitués à marcher, Eckmühl offre la montée la plus impressionnante et le panorama le plus haut.
+## La visite immersive: le XVe siècle raconté aux enfants dès 8 ans
 
-Faire les deux reste possible, à condition de prévoir des pauses entre les montées et de ne pas les enchaîner au pas de course. Dans les deux cas, l'accès se fait uniquement par les escaliers: ni poussette ni accès au sommet pour une personne à mobilité réduite, et un effort réel à anticiper avant de promettre la montée à un enfant.
+Si vous ne réservez qu'une activité, c'est celle-ci qui donne un fil à la journée. La [visite guidée immersive « Immerse yourself in the 15th century in Dinan »](https://www.getyourguide.com/en-gb/dinan-l148723/immerse-yourself-in-the-15th-century-in-dinan-t476506/) fait découvrir la ville et ses remparts avec Barbe, fille de maître maçon, en tenue d'époque. Elle explique comment on construisait les remparts et les maisons au XVe siècle, montre les techniques et les outils, et passe par les abords de la tour ducale, les petites douves, la place Saint-Sauveur et la basilique.
 
-## Quand venir en 2027
+La visite se fait en français et elle est adaptée aux enfants dès 8 ans. En dessous de cet âge, l'attention risque de décrocher: la visite comporte des temps d'écoute debout. La fiche affiche une note de 4,75 sur 5 sur 25 avis, et les prochaines dates sont ponctuelles, la suivante étant affichée au 7 février 2027 au moment de notre vérification: réservez en amont plutôt que d'espérer une place sur place.
 
-Les horaires du Vieux Phare sont alignés sur ceux d'Eckmühl, avec une pause entre 12 h 30 et 14 h. Les périodes annoncées sont les suivantes: jusqu'au 3 janvier 2027, de 14 h à 18 h, hors jours de fermeture des fêtes; du 6 février au 7 mars 2027, de 14 h à 18 h; puis du 1er avril au 11 novembre 2027, avec des journées plus longues au printemps et en été, de 10 h 30 à 18 h 30 d'avril à juin et en septembre, jusqu'à 19 h 30 en juillet et en août, puis de 14 h à 18 h en octobre et en novembre, avec une ouverture le matin en plus pendant les vacances de la Toussaint.
+Pour les plus grands, un escape game extérieur, « Medieval Investigation », se joue par équipe de 1 à 4 personnes, en environ 2 h 30 à 3 heures, au départ de la place Duguesclin. Il est accessible dès 12 ans accompagné d'un adulte. C'est une bonne option pour des adolescents qui trouveraient la balade libre trop sage.
 
-Deux règles valent pour toutes les périodes: la visite dépend de la météo, qui peut fermer l'accès, et la dernière montée part 30 minutes avant la fermeture. Arriver en fin de créneau fait donc courir le risque de rester au pied du phare.
+## Le château: très bien, mais pas toute l'année
 
-## Tarifs et réservation
+Le château de Dinan, donjon construit dans les années 1380 pour le duc Jean IV, se visite en 1 heure à 1 h 30 selon l'office de tourisme. Le parcours traverse la tour d'artillerie et son arsenal, le souterrain dit de Mercoeur, puis les niveaux de la tour ducale: cuisine, salle de banquet, chambres, jusqu'à la terrasse panoramique. Les enfants peuvent y essayer casques, gantelets et armes d'époque, et une enquête autour du meurtre de Jean de Beaumanoir anime la visite.
 
-Pour Eckmühl, le plein tarif relevé est de 4 euros à partir de 18 ans. Le tarif réduit est de 3 euros pour les 5 à 17 ans, les étudiants et les demandeurs d'emploi, et l'entrée est gratuite avant 5 ans. Un billet couplé avec le Vieux Phare, le Pass 2 phares, est signalé à 7 euros en plein tarif: ce montant n'apparaît pas dans la page de la mairie consultée pour cet article, il est donc à confirmer à l'accueil le jour de la visite.
+Les tarifs affichés sont de 8 euros par adulte, 5 euros en tarif réduit, notamment pour les moins de 18 ans, et gratuit pour les enfants de moins de 6 ans. L'office prévient: le château compte de nombreux escaliers, prévoyez de bonnes chaussures et une forme correcte. Là aussi, la poussette n'est pas l'alliée idéale.
 
-La billetterie en ligne n'est pas encore en place. La mairie indique qu'elle sera mise en ligne prochainement et qu'en attendant, les places se réservent directement à l'accueil du Vieux Phare, rue des Naufragés du 23 Mai 1925 à Penmarc'h. En période de vacances, mieux vaut donc arriver tôt plutôt que de compter sur une réservation faite depuis chez soi.
+Le point à retenir avant de partir: le château n'ouvre pas toute l'année. Sa saison 2026 s'est achevée le 3 janvier 2027 et, à notre vérification, les dates de réouverture au printemps n'étaient pas encore publiées. En plein hiver, ne le mettez donc pas au programme sans avoir vérifié son calendrier. La tour de l'Horloge, beffroi de la fin du XVe siècle, suit la même logique saisonnière: elle se contemple depuis la rue hors saison. Ce n'est pas un problème pour la journée: remparts, Jerzual, port et visite immersive, quand elle est programmée, suffisent largement.
 
-En été, des visites guidées d'Eckmühl sont aussi proposées sur réservation, de nuit le mardi ou tôt le matin le vendredi, avec un tarif de nuit relevé à 8 euros et 5 euros en tarif réduit. C'est une option à réserver aux familles avec de grands enfants, capables de veiller ou de se lever très tôt.
+## Prolonger en week-end au bord du port
 
-Au final, le bon plan dépend moins du nombre de marches que du rythme de votre famille: une montée bien choisie, au bon créneau et par beau temps, vaudra toujours mieux que deux sommets gravis dans la précipitation.
+Dinan mérite mieux qu'un aller-retour pressé, surtout si vous voulez refaire le Jerzual au calme le matin. Au port, côté Lanvallay, le [Mercure Dinan Port Le Jerzual](https://fr.trip.com/hotels/dinan-hotel-detail-2535690/htel-mercure-dinan-port-le-jerzual/) convient bien à ce prolongement: 26 rue du Quai du Talard, 52 chambres, chambres Privilège avec canapé-lit, chambres communicantes, parking privé gratuit et piscine extérieure chauffée en saison, de début avril à début octobre. Les prix et disponibilités se vérifient au moment de la réservation.
+
+Le lendemain, la balade le long de la Rance vers Léhon, son abbaye et ses jardins, prolonge la journée sans reprendre la voiture. Et si vos enfants ont plus de 8 ans, gardez la visite immersive pour ce deuxième jour: ils auront déjà vu les lieux libres, et les explications de Barbe prendront tout leur sens.
 
 
 ### Destination en cours
