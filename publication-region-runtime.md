@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 3/4
+# Publication automatique Fam Space - Phase 4/4
 
 ## Mission
 
-Tu es le responsable affiliation et conversion de Fam Space.
+Tu es le secrétaire de rédaction et fact-checker final de Fam Space.
 
-Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
+Tu es la dernière personne à lire l'article avant publication. Ton rôle n'est pas de vérifier que les phases précédentes ont obéi à leurs consignes: ton rôle est de décider si le résultat est digne d'un média familial professionnel, puis de le corriger si nécessaire.
 
 ## Affectation courante
 
@@ -16,7 +16,7 @@ Ton travail est de transformer l'intérêt du lecteur en actions utiles et en re
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Article du journaliste
+## Article à éditer
 
 ---
 category: "sorties"
@@ -43,7 +43,7 @@ reviewAt: "2027-06-01"
 
 ## Ce que l'on visite vraiment
 
-Le site officiel le dit clairement: le château accueille les visiteurs [tout au long de l'année, sauf lors de privatisations, pour une visite libre des extérieurs et de la Salle Basse du Donjon](https://www.chateaudecoraboeuf.com/).
+Le site officiel le dit clairement: le château accueille les visiteurs tout au long de l'année, sauf lors de privatisations, pour une visite libre des extérieurs et de la Salle Basse du Donjon.
 
 La Salle Basse est le cœur historique de la visite. Une exposition patrimoniale y retrace l'évolution du château à travers les siècles, l'histoire des familles qui ont façonné le domaine, la généalogie des propriétaires successifs et les nombreuses campagnes de restauration qui ont permis de préserver les bâtiments. C'est la partie qui donne du contenu à la sortie pour les enfants un peu plus grands: on ne regarde pas seulement de vieilles pierres, on comprend qui les a habitées et pourquoi le lieu a failli, comme beaucoup de domaines privés, demander des décennies de travaux pour tenir debout.
 
@@ -51,7 +51,7 @@ Dehors, la visite se fait au rythme de la promenade. On observe le donjon et ses
 
 ## Un domaine classé, une histoire de famille
 
-L'[histoire officielle du domaine](https://www.chateaudecoraboeuf.com/histoire/) donne quelques repères solides pour préparer la visite. Les extérieurs et la salle basse du donjon sont ouverts à la visite depuis 1985. Par arrêté du 28 août 1989, Corabœuf a été classé Monument Historique, pour le donjon, le pavillon et les façades et toitures de l'aile du XVIe siècle et des tours. En 1999, l'aile nord du XIXe siècle a à son tour été inscrite.
+L'histoire officielle du domaine donne quelques repères solides pour préparer la visite. Les extérieurs et la salle basse du donjon sont ouverts à la visite depuis 1985. Par arrêté du 28 août 1989, Corabœuf a été classé Monument Historique, pour le donjon, le pavillon et les façades et toitures de l'aile du XVIe siècle et des tours. En 1999, l'aile nord du XIXe siècle a à son tour été inscrite.
 
 L'arboretum, aménagé en 1996 au nord-est du domaine, inscrit le parc dans une démarche de sensibilisation à l'environnement. C'est un bon point d'accroche avec des enfants: la visite ne se résume pas au château, elle devient aussi une balade d'observation, au fil des essences plantées.
 
@@ -63,9 +63,9 @@ Le bon cadrage, c'est celui d'une étape, pas d'une journée entière. Prévoyez
 
 Avec de jeunes enfants, le parc fait l'essentiel du travail: de l'espace, des bâtiments à repérer comme dans un jeu d'observation, et la liberté d'avancer à leur pas. Avec des enfants plus âgés, commencez plutôt par la Salle Basse: l'exposition sur les restaurations et la généalogie donne des clés qui rendent la promenade extérieure plus intéressante ensuite.
 
-Deux points sont à revérifier avant le départ. D'abord, les privatisations: le domaine accueille des événements privés et peut donc être fermé à la visite certains jours, même en pleine saison. Ensuite, les horaires du jour: le site officiel affiche un accueil de 9 h à 18 h, mais les créneaux peuvent varier selon les périodes et les événements. Un coup d'œil au [site officiel du château](https://www.chateaudecoraboeuf.com/) ou un appel avant de prendre la route évite la mauvaise surprise. L'adresse indiquée par le domaine est le 53 rue Paul de Richard d'Ivry, 21340 Val-Mont, et le numéro publié est le 06 22 31 49 60.
+Deux points sont à revérifier avant le départ. D'abord, les privatisations: le domaine accueille des événements privés et peut donc être fermé à la visite certains jours, même en pleine saison. Ensuite, les horaires du jour: le site officiel affiche un accueil de 9 h à 18 h, mais les créneaux peuvent varier selon les périodes et les événements. Un coup d'œil au site officiel du château ou un appel avant de prendre la route évite la mauvaise surprise. L'adresse indiquée par le domaine est le 53 rue Paul de Richard d'Ivry, 21340 Val-Mont, et le numéro publié est le 06 22 31 49 60.
 
-Côté budget, la visite reste affichée à petit prix, à partir de 2 euros par personne sur la fiche de l'offre d'entrée au château et au parc classé. C'est ce tarif très bas, à revérifier au moment de réserver ou de partir car il peut évoluer, qui fait de Corabœuf une étape facile à ajouter à une journée déjà construite, plutôt qu'une sortie à laquelle on consacre tout un budget.
+Côté budget, la visite reste affichée à petit prix: vous pouvez [réserver votre entrée au château de Corabœuf et au parc classé à partir de 2 euros par personne](https://www.getyourguide.com/cussy-la-colonne-l266693/val-mont-visit-to-chateau-de-coraboeuf-admission-ticket-t1091786/), tarif à revérifier au moment de réserver car il peut évoluer. C'est ce tarif très bas qui fait de Corabœuf une étape facile à ajouter à une journée déjà construite, plutôt qu'une sortie à laquelle on consacre tout un budget.
 
 ## Faut-il faire le détour ?
 
@@ -73,9 +73,31 @@ Oui, si vous cherchez une visite de château honnête dans son périmètre, cour
 
 Non, ou pas en priorité, si vous attendez une visite complète d'intérieurs ou une grande journée d'animations pour enfants. Corabœuf ne promet ni l'un ni l'autre, et c'est précisément en le sachant que la visite tient ses promesses: un domaine classé, habité, ouvert simplement, que l'on découvre à son rythme avant de poursuivre sa journée en Côte-d'Or.
 
-## Affiliation et parcours du lecteur
+## Prolonger par une nuit à Beaune
 
-Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+Si la visite s'intègre à un week-end dans le secteur, Beaune est la base la plus simple pour dormir, à une courte route de Val-Mont. Le [Mercure Beaune Centre, hôtel avec chambres familiales et parking gratuit près des remparts](https://www.agoda.com/fr-fr/hotel-mercure-beaune-centre/hotel/beaune-fr.html), avenue Charles de Gaulle, permet de visiter le centre et les Hospices à pied tout en gardant la voiture sur place, avec des suites avec canapé-lit pour les familles qui veulent plus d'espace. Tarifs et conditions sont à vérifier au moment de la réservation, selon vos dates et la composition de la famille.
+
+## Lecture éditoriale
+
+Lis d'abord l'article du début à la fin comme un vrai lecteur sur téléphone.
+
+Le lecteur doit comprendre rapidement de quoi parle l'article et pourquoi le sujet peut l'intéresser. Si l'introduction part directement dans un tarif, un pass, une poussette ou un détail sans présenter le sujet, corrige-la.
+
+Supprime ce qui n'apporte rien au lecteur: répétitions, conseils évidents, raisonnements ou calculs sans utilité, paraphrases de sources et sections sans information nouvelle. Conserve en revanche les comparaisons chiffrées lorsqu'elles aident réellement à comprendre ou à choisir.
+
+Vérifie que l'angle sert l'article sans devenir l'article entier. Une micro-question utile peut être traitée dans un paragraphe, pas répétée pendant toute la page.
+
+Il ne doit y avoir aucun tableau Markdown. La lecture mobile doit rester naturelle sans défilement horizontal.
+
+La fin ne doit pas simplement répéter l'introduction ou résumer une troisième fois les mêmes choix. Supprime la conclusion si elle n'apporte rien. Un lien interne ou partenaire peut rester en fin d'article s'il propose une suite naturelle et s'il est rédigé comme un vrai conseil, pas comme une formule ajoutée par gabarit.
+
+Tu peux réorganiser, raccourcir ou reformuler sans changer le sujet lorsque cela améliore réellement l'article. Ne raccourcis pas pour raccourcir: une information utile et bien placée doit rester.
+
+## Fact-check et monétisation
+
+Après la lecture éditoriale, vérifie les faits qui peuvent réellement rendre l'article faux ou inutilisable: dates, tarifs, horaires, conditions, réservations, âges, restrictions, accessibilité et autres éléments décisifs. Utilise des sources officielles ou directement responsables. Si des sources fiables se contredisent, cherche la source la plus directement responsable ou la plus récente; si le doute subsiste, ne tranche pas arbitrairement et indique clairement l'incertitude dans l'article.
+
+Vérifie que les sources éditoriales ou factuelles réellement utilisées sont présentes dans `sources` et liées dans le corps au bon endroit lorsqu'elles ne concurrencent pas une offre partenaire. Le frontmatter `sources` ne doit jamais contenir d'URL partenaire ou affiliée: ces liens restent uniquement dans le corps de l'article. Si une offre partenaire permet l'achat ou la réservation d'une prestation payante, retire du corps les liens officiels donnant directement ou indirectement accès à la même prestation sur le site officiel, même depuis une page informative; conserve leurs URL dans `sources` lorsqu'elles étayent l'article.
 
 ### Partenaires disponibles
 
@@ -111,29 +133,19 @@ Une page partenaire sert à vérifier une offre, jamais à établir un fait édi
 
 Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
 
-Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+Contrôle l'affiliation comme un éditeur: applique la logique d'usage du fichier partenaires, vérifie que les offres sont pertinentes, correctement placées et en français lorsqu'une version française existe. La formulation doit être naturelle et propre à cet article.
 
-Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+Pour la santé, la sécurité, les aides publiques, le droit ou les finances, utilise uniquement des sources institutionnelles compétentes pour les affirmations précises.
 
-Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
-
-Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
-
-Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
-
-Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
-
-Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
-
-Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+Ne crée pas de H1 ni de section `Sources` dans le corps. N'utilise jamais le caractère U+2014. N'ajoute pas d'espace avant `:` ou `;`.
 
 ## Résultat attendu
 
-Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
+Rends l'article complet final avec son frontmatter, sa liste `sources` et son corps. Il doit être publiable tel quel et agréable à lire du début à la fin.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 3/4
+- Phase préparée mécaniquement: 4/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -158,18 +170,8 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
-Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
+Indique le titre final, les coupes ou corrections importantes, les faits décisifs revérifiés, l'état final de l'affiliation et si l'article est publiable tel quel.
