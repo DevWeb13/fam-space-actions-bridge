@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20270101-1854-dinan-en-famille-une-journee-dans-la-cite-medievale-entre-remparts-rue",
+  "lastProcessedCommit": "c2883ac555aceec084cda66ade1db16a2b79d936"
 }
