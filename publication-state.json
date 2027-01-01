@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20270101-0413-les-lieux-d-accueil-enfants-parents-laep-dans-le-doubs-ou-jouer-echang",
+  "lastProcessedCommit": "8f897bc6eea3e6888817f4195de437b969d1a5c7"
 }
