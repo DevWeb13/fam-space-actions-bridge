@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,91 +14,148 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Seine-Maritime
 - Région: Normandie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-
-Armada de Rouen 2027 en famille sans payer l'essentiel : préparer dès maintenant une sortie gratuite aux grands voiliers, et réserver tôt ce qui coûtera plus cher en juin.
-
-Titre de travail : « Armada de Rouen 2027 en famille : les visites de navires sont gratuites, voici comment préparer la journée (et le week-end) sans exploser le budget »
-
-Angle principal : l'Armada est un rassemblement de grands voiliers venus du monde entier, amarrés sur les quais de Seine à Rouen, que l'on peut approcher et visiter gratuitement. L'article est un guide de préparation en avance, pas un programme figé : ce qui est gratuit, ce qui devient payant en 2027, et ce qu'une famille a intérêt à anticiper dès cet hiver.
-
-## Besoin du lecteur
-
-Comprendre ce que l'on verra sur place, quelles dates choisir selon l'âge des enfants, ce qui est réellement gratuit (accès aux quais, visites de navires en journée) et ce qui ne l'est plus (la plupart des concerts du soir), comment venir et se déplacer sur place à moindre coût, et s'il vaut le coup de dormir à Rouen en réservant tôt plutôt qu'au dernier moment.
-
-## Valeur éditoriale
-
-Distinguer clairement le gratuit du payant pour cette édition : visites de navires gratuites tous les jours de 10 h à 17 h, mais sept soirées de concerts sur neuf payantes, deux gratuites dans la limite des places. Donner les repères déjà confirmés (dates, premiers navires annoncés, Grande Parade du dimanche 27 juin, arrivée des navires d'inspiration scandinave à partir du 19 juin) tout en signalant ce qui n'est pas encore publié (plan de circulation, stationnement, horaires définitifs par navire). Ajouter les bons plans de déplacement rouennais qui changent le budget d'une journée : réseau Astuce gratuit le samedi pour tous et gratuit toute l'année pour les moins de 18 ans sur abonnement, validation obligatoire à chaque montée. Fam Space apporte un tri pratique pour les familles, là où les pages officielles restent événementielles.
-
-## Affiliation
-
-Piste secondaire naturelle et vérifiée, pour les familles qui transforment la sortie en week-end :
-
-- Hébergement, partenaire expedia.fr : Novotel Suites Rouen Normandie, 10 Quai Boisguilbert, 76000 Rouen, en bord de Seine. Identité et capacité familiale revérifiées par le repli web (fiche officielle Accor et présence de l'établissement sur Expedia.fr) : suites de 30 m2 pour 1 à 4 personnes, version famille avec un lit double et 2 lits simples ou un canapé-lit double, lit bébé sur demande, coin enfants dans le lobby, kitchenette. Page partenaire à utiliser pour chercher l'établissement : https://www.Expedia.fr/Rouen-Hotel.d3650.Voyage-Guide-Hotels . Aucun tarif ni aucune disponibilité pour les dates de l'Armada n'est affirmé : formulation conditionnelle invitant à vérifier prix et conditions d'annulation à la réservation, avec le conseil de réserver tôt pour un événement de cette ampleur.
-- Billets et visites, partenaire getyourguide.com : page Rouen https://www.getyourguide.com/rouen-l32677/ , qui liste notamment des visites guidées de la vieille ville et le City Pass officiel de Rouen en 24, 48 ou 72 h, en complément optionnel pour un séjour prolongé. A ne retenir dans l'article que si l'offre précise choisie est revérifiée au moment de la rédaction.
-
-L'action principale du lecteur (voir et visiter les navires) est gratuite et ne s'achète pas : aucune offre partenaire ne doit être présentée comme nécessaire pour en profiter.
-
-## Sources de départ
-
-- Normandie Tourisme, page officielle de l'événement (dates du 17 au 27 juin 2027, gratuité, premiers navires, concerts, Grande Parade) : https://www.normandie-tourisme.fr/temps-fort/armada-rouen/
-- Rouen Tourisme, fiche Armada de Rouen 2027 (navires confirmés, nouveauté des drakkars, animations) : https://www.visiterouen.com/actualites/au-rythme-des-temps-forts/agenda/armada-de-rouen-2027-rouen-fr-6713666/
-- Métropole Rouen Normandie, délibération tarifaire du réseau Astuce (gratuité du samedi et gratuité des moins de 18 ans) : https://www.metropole-rouen-normandie.fr/file-download/download/public/629727
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "bons-plans"
+title: "Armada de Rouen 2027 en famille: les visites de navires sont gratuites, voici comment préparer la journée sans exploser le budget"
+subtitle: "Du 17 au 27 juin 2027, l'accès aux quais et les visites en journée ne coûtent rien, mais les concerts du soir deviennent majoritairement payants"
+summary: "Armada de Rouen 2027, du 17 au 27 juin: visites de navires gratuites de 10 h à 17 h, concerts du soir en partie payants, transports Astuce gratuits le samedi."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Armada de Rouen 2027"
+  - "Armada Rouen en famille gratuit"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Rouen"
+  department: "Seine-Maritime"
+  region: "Normandie"
+eventEndsAt: "2027-06-27"
+reviewAt: "2027-04-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Armada de Rouen juin 2027, Normandie Tourisme"
+    url: "https://www.normandie-tourisme.fr/temps-fort/armada-rouen/"
+  - title: "Armada de Rouen 2027, Rouen Tourisme"
+    url: "https://www.visiterouen.com/actualites/au-rythme-des-temps-forts/agenda/armada-de-rouen-2027-rouen-fr-6713666/"
+  - title: "Abonnements du réseau Astuce, My Astuce"
+    url: "https://www.myastuce.fr/fr/abonnements"
+  - title: "Métropole Rouen Normandie, délibération tarifaire du réseau Astuce"
+    url: "https://www.metropole-rouen-normandie.fr/file-download/download/public/629727"
+  - title: "Novotel Suites Rouen Normandie, fiche officielle Accor"
+    url: "https://all.accor.com/hotel/6342/index.fr.shtml"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Du jeudi 17 au dimanche 27 juin 2027, Rouen accueille la neuvième édition de l'Armada, présentée par [Normandie Tourisme](https://www.normandie-tourisme.fr/temps-fort/armada-rouen/) comme le plus important rassemblement de grands voiliers au monde. Pendant une dizaine de jours, des voiliers, des navires-écoles et des bâtiments militaires venus de plusieurs pays s'amarrent sur les quais de la Seine, au cœur de la ville. On y vient pour approcher les coques, monter à bord en journée, saluer les équipages et, le dernier jour, regarder la flotte repartir vers l'estuaire.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Pour une famille, la bonne nouvelle tient en une phrase: l'essentiel de la journée ne s'achète pas. L'accès au site est libre et les visites de navires sont gratuites. Ce qui change en 2027, et ce qu'il vaut mieux savoir dès maintenant, c'est le prix des soirées et le coût d'un éventuel week-end sur place si l'on s'y prend tard.
+
+## Ce qui est gratuit, concrètement
+
+Les visites de navires sont proposées gratuitement tous les jours de 10 h à 17 h, selon [Normandie Tourisme](https://www.normandie-tourisme.fr/temps-fort/armada-rouen/). C'est le cœur de la sortie: choisir deux ou trois bateaux qui plaisent aux enfants, faire la queue tôt pour les plus demandés, et garder du temps pour simplement marcher le long des quais, où les mâts se voient sans monter à bord.
+
+Parmi les premiers navires annoncés figurent le Belem, l'Eendracht, le Français, le Gulden Leeuw, le Santa Maria Manuela, le Statsraad Lehmkuhl, le Thalassa, le Vera Cruz, le Cuauhtémoc, l'Étoile du Roy et la Recouvrance. Normandie Tourisme annonce plus de 45 navires attendus au total, tandis que [Rouen Tourisme](https://www.visiterouen.com/actualites/au-rythme-des-temps-forts/agenda/armada-de-rouen-2027-rouen-fr-6713666/) parle d'une quarantaine de grands voiliers, navires-écoles, drakkars et caravelles. La liste définitive évoluera encore d'ici juin: inutile donc de promettre à un enfant un bateau précis avant que sa présence soit confirmée.
+
+Les feux d'artifice, tirés tous les soirs à 23 h 30 au-dessus de la Seine avec un ballet de drones, et le défilé des marins dans le centre-ville font aussi partie des rendez-vous annoncés sans billetterie. Pour de jeunes enfants, 23 h 30 est tard: mieux vaut choisir une seule soirée longue plutôt que de vouloir tout enchaîner.
+
+## La nouveauté 2027: la plupart des concerts du soir sont payants
+
+C'est le point qui peut surprendre les habitués. Sur les neuf soirées de concerts, deux seront gratuites, dans la limite des places disponibles, et les sept autres seront payantes, selon Normandie Tourisme. Les premières têtes d'affiche annoncées sont Hoshi, Mosimann et Pierre de Maere.
+
+Pour le budget familial, la conséquence est simple: la journée aux navires reste gratuite, la soirée concert devient un choix à part. Si un concert vous tient à cœur, prévoyez-le comme une dépense dédiée et surveillez l'ouverture de la billetterie. Si ce n'est pas le cas, les quais, les bateaux et le feu d'artifice suffisent largement à remplir une journée.
+
+## La nouveauté scandinave, à partir du 19 juin
+
+À l'occasion de Millenium, l'Année européenne des Normands, l'Armada accueillera sur la rive gauche un rassemblement de navires d'inspiration scandinave: drakkars et autres bateaux historiques venus de plusieurs pays d'Europe. Ils longeront la côte normande puis remonteront la Seine pour accoster à Rouen à partir du 19 juin 2027.
+
+Pour les familles, cela donne un repère de calendrier utile. Une visite dès le 17 ou le 18 juin permet de voir les grands voiliers, mais pas encore cette flottille arrivée par la Seine. À partir du samedi 19 juin, les deux univers sont réunis, ce qui en fait une des journées les plus complètes, et sans doute aussi une des plus fréquentées.
+
+## Choisir son jour selon l'âge des enfants
+
+Avec des petits, une journée en semaine ou le premier week-end, en arrivant pour l'ouverture des visites à 10 h, limite l'attente à bord. Les quais sont longs: prévoyez poussette ou porte-bébé, pauses à l'ombre et un point de rendez-vous clair si vous vous séparez.
+
+Avec des enfants plus grands, le samedi a un avantage financier décrit plus bas, et le dimanche 27 juin est le jour de la Grande Parade. Ce jour-là, les bateaux quittent Rouen et descendent la Seine jusqu'à l'estuaire, entre Honfleur et Le Havre. On peut les saluer au pied du pont Gustave Flaubert, à Rouen, ou depuis des points le long du fleuve comme La Bouille, Sahurs, Duclair ou Jumièges, en apportant un pique-nique. C'est une autre expérience que la visite à quai: on ne monte plus à bord, on regarde partir la flotte, souvent avec les équipages dans les voiles.
+
+## Venir et se déplacer: le bon plan Astuce
+
+Astuce est le réseau de transports en commun de la Métropole Rouen Normandie: métro, TEOR, bus et services à la demande. Deux gratuités changent le budget d'une journée à l'Armada.
+
+D'abord, le réseau est gratuit le samedi pour tous. Ensuite, les moins de 18 ans voyagent gratuitement toute l'année, à condition de détenir l'abonnement gratuit moins de 18 ans, sur une carte Astuce ou dans l'application My Astuce. La [page des abonnements My Astuce](https://www.myastuce.fr/fr/abonnements) précise que cette gratuité vaut que l'on réside ou non dans la métropole, avec un renouvellement automatique jusqu'à la veille des 18 ans.
+
+Le piège est le même dans les deux cas: gratuit ne veut pas dire sans titre. Il faut valider à chaque montée, y compris lors des correspondances, sous peine de verbalisation. Pour un enfant qui n'a pas encore sa carte, la démarche est donc à faire avant juin, pas la veille du départ. La [délibération tarifaire de la Métropole Rouen Normandie](https://www.metropole-rouen-normandie.fr/file-download/download/public/629727) est la source qui cadre ces gratuités du samedi et des moins de 18 ans.
+
+En train, la gare de Rouen Rive Droite se situe à environ 1 h 30 de Paris Saint-Lazare, et le centre-ville se rejoint en une dizaine de minutes à pied, selon Normandie Tourisme. Pour la voiture, en revanche, rien n'est encore tranché à ce stade: le plan de circulation, les parkings et les éventuels dispositifs spécifiques à l'Armada n'ont pas été publiés. Ne construisez pas votre journée sur un stationnement précis tant que ces informations ne sont pas officielles.
+
+## Dormir à Rouen: réserver tôt, sans croire à un prix garanti
+
+Transformer la journée en week-end a un intérêt évident pour la Grande Parade ou pour une soirée de feu d'artifice, mais c'est le poste qui peut faire grimper la note pendant un événement qui attire plusieurs millions de visiteurs. Le conseil utile est de réserver tôt, avec des conditions d'annulation que vous avez lues, plutôt que d'attendre les dernières semaines.
+
+À titre d'exemple revérifié, le Novotel Suites Rouen Normandie, au 10 Quai Boisguilbert, 76000 Rouen, en bord de Seine, propose selon sa [fiche officielle Accor](https://all.accor.com/hotel/6342/index.fr.shtml) des suites de 30 m2 pour 1 à 4 personnes, dont une version famille avec un lit double et 2 lits simples, ou un lit double et un canapé-lit double, un lit bébé sur demande, une kitchenette avec micro-ondes et un coin enfants dans le lobby. Aucun tarif ni aucune disponibilité pour les dates de l'Armada ne sont affirmés ici: vérifiez le prix et les conditions au moment de réserver.
+
+## Ce qui n'est pas encore connu
+
+À ce stade, plusieurs informations pratiques restent à publier: les horaires définitifs de visite navire par navire, le plan de circulation et de stationnement pendant l'événement, et le détail complet des soirées de concerts. L'article sera à relire au printemps 2027, quand ces éléments seront officiels. D'ici là, les repères solides sont les dates, la gratuité des visites de 10 h à 17 h, le caractère majoritairement payant des concerts, l'arrivée des navires d'inspiration scandinave à partir du 19 juin et la Grande Parade du dimanche 27 juin.
+
+En résumé pratique: bloquez dès maintenant la date qui correspond à l'âge de vos enfants, préparez l'abonnement gratuit des moins de 18 ans si vous comptez utiliser Astuce, et, si vous voulez dormir sur place, réservez tôt en vérifiant l'annulation. Le reste, et c'est la force de l'Armada, se vit gratuitement sur les quais.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -127,4 +184,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
