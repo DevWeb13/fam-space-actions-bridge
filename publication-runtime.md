@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,81 +14,142 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Isère
 - Région: Auvergne-Rhône-Alpes
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Titre de travail : Cités des familles en Isère : le lieu ressource gratuit des parents à Grenoble et Bourgoin-Jallieu
-Angle principal : présenter ces deux lieux de la Caf de l'Isère comme une porte d'entrée simple et sans rendez-vous obligatoire pour les futurs parents et les parents d'enfants et d'adolescents en Isère, et aider chaque famille à savoir lequel fréquenter, pour quoi faire et comment s'y rendre.
-Ce que c'est réellement : les Cités des familles sont deux structures d'accompagnement à la parentalité gérées par la Caf de l'Isère, à Grenoble (3 rue de Belgrade) et à Bourgoin-Jallieu (45 avenue Maréchal Leclerc). On y trouve un accueil convivial, une ludothèque, des ateliers parent-enfant, des espaces d'information, des rencontres entre parents et des rendez-vous avec des professionnelles et professionnels (petite enfance, psychologues, avocats, conseillères conjugales, intervenants sociaux).
-
-## Besoin du lecteur
-Comprendre à quoi servent concrètement les deux Cités, qui peut y aller, ce qu'on y fait gratuitement ou sur inscription, et comment choisir entre Grenoble et Bourgoin-Jallieu selon son secteur. Le lecteur doit pouvoir, après l'article, décider d'y passer pour une question précise (arrivée d'un bébé, alimentation, sommeil, fratrie, mode de garde, droits et démarches, besoin d'échanger avec d'autres parents), trouver l'adresse, le téléphone et le programme du mois en cours, et distinguer ce lieu d'un LAEP, d'une PMI et d'un simple accueil Caf pour les prestations.
-
-## Valeur éditoriale
-Distinguer clairement les deux adresses et leurs spécificités, au lieu de les confondre en un seul lieu grenoblois. Expliquer la palette complète en langage simple : ludothèque et jeu parent-enfant, ateliers et groupes d'échanges animés par un professionnel, informations collectives pour futurs parents sur les droits Caf, l'Assurance Maladie, la PMI et l'aide à domicile, permanences et rendez-vous avec des spécialistes, et à Grenoble la salle Bulle pensée pour les enfants en situation de handicap. Montrer le rythme vivant du lieu avec les programmes mensuels, dont ceux de janvier 2027 déjà en ligne sur les pages Caf des deux villes, et rappeler la Quinzaine de la parentalité comme temps fort, sans enfermer l'article dans cet événement. Apport Fam Space : un guide pratique départemental, durable et vérifiable, qui ne se contente pas de recopier la page Caf, avec un tableau comparatif des deux sites et les bons réflexes avant de se déplacer (programme du mois, inscription éventuelle, question prestations à traiter ailleurs à Grenoble).
-
-## Affiliation
-Aucune offre partenaire pertinente retenue après vérification. Le sujet est un service public local et largement gratuit, destiné aux familles qui vivent déjà en Isère, sans action principale réservable chez un partenaire : pas de billet, pas de visite guidée, pas de location. Ajouter un hébergement à Grenoble ou à Bourgoin-Jallieu n'aurait pas de raison propre au sujet, le runtime demandant de ne pas en ajouter pour un service de parentalité sans logique de déplacement. Les pistes hébergement, billets et city pass des partenaires listés ont été examinées et écartées comme forcées et sans rapport direct avec le besoin du lecteur. Le brief le dit clairement : article publiable sans affiliation, à ne pas dénaturer par un lien sans utilité.
-
-## Sources de départ
-- Caf de l'Isère, Nouveaux parents : la Caf vous accompagne ! (présentation des deux Cités, services et publics) : https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/nouveaux-parents-la-caf-vous-accompagne
-- Caf de l'Isère, Cité des familles - Grenoble (adresse, téléphone 04 76 50 11 00, programmes de décembre 2026 et janvier 2027) : https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/cites-des-familles/cite-des-familles-grenoble
-- Caf de l'Isère, Cité des familles - Bourgoin-Jallieu (adresse, téléphone 04 74 43 63 70, programmes de décembre 2026 et janvier 2027, ludothèque) : https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/cites-des-familles/cite-des-familles-bourgoin-jallieu
-- Caf de l'Isère, Parentalité (objectifs de la politique parentalité et adresses des deux Cités) : https://caf.fr/professionnels/offres-et-services/caf-de-l-isere/partenaires-locaux/parentalite
-- Caf de l'Isère, Groupes d'échanges entre parents (rencontres par commune en Isère, animées par un professionnel) : https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/nouveaux-parents-la-caf-vous-accompagne/groupes-d-echanges-entre-parents
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "parentalite"
+title: "Cités des familles en Isère: le lieu ressource gratuit des parents à Grenoble et Bourgoin-Jallieu"
+subtitle: "Deux adresses de la Caf de l'Isère pour jouer avec son enfant, échanger entre parents et rencontrer des professionnels"
+summary: "Deux lieux de la Caf de l'Isère, à Grenoble et Bourgoin-Jallieu, pour jouer, échanger entre parents et rencontrer des professionnels."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Cité des familles Isère"
+  - "Caf de l'Isère parentalité"
+  - "Cité des familles Grenoble"
+  - "Cité des familles Bourgoin-Jallieu"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Isère"
+  region: "Auvergne-Rhône-Alpes"
+reviewAt: "2027-02-05"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Caf de l'Isère, Nouveaux parents: la Caf vous accompagne !"
+    url: "https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/nouveaux-parents-la-caf-vous-accompagne"
+  - title: "Caf de l'Isère, Cité des familles - Grenoble"
+    url: "https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/cites-des-familles/cite-des-familles-grenoble"
+  - title: "Caf de l'Isère, Cité des familles - Bourgoin-Jallieu"
+    url: "https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/cites-des-familles/cite-des-familles-bourgoin-jallieu"
+  - title: "Caf de l'Isère, Parentalité"
+    url: "https://caf.fr/professionnels/offres-et-services/caf-de-l-isere/partenaires-locaux/parentalite"
+  - title: "Caf de l'Isère, Groupes d'échanges entre parents"
+    url: "https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/nouveaux-parents-la-caf-vous-accompagne/groupes-d-echanges-entre-parents"
+  - title: "Service-public.fr, Caf de l'Isère - accueil de Grenoble - Cité des familles"
+    url: "https://lannuaire.service-public.gouv.fr/auvergne-rhone-alpes/isere/7688fcc9-df0a-4bdb-895a-d64587537758"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+En Isère, la Caf gère deux lieux entièrement tournés vers la vie de parent: les Cités des familles, à Grenoble et à Bourgoin-Jallieu. Ce ne sont ni des accueils classiques pour les prestations, ni des crèches. Ce sont des lieux ressources où l'on peut venir avec son enfant, poser une question, jouer, rencontrer d'autres parents et, si besoin, prendre rendez-vous avec un professionnel. La [présentation de la Caf de l'Isère](https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/nouveaux-parents-la-caf-vous-accompagne) les décrit comme ouverts à tous, pour les futurs parents comme pour les parents d'enfants et d'adolescents.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Ce que l'on y trouve, concrètement
+
+Dans les deux Cités, le socle est le même: un accueil convivial, une ludothèque, des ateliers parent-enfant, des espaces d'information et des temps de rencontre entre parents. S'y ajoutent des liens avec des professionnelles de la petite enfance et des rendez-vous possibles avec des psychologues, des avocats, des conseillères conjugales ou des intervenants sociaux, selon les permanences du moment.
+
+Deux formats reviennent souvent et valent le déplacement pour les futurs parents. Les informations collectives expliquent les droits et prestations Caf, l'Assurance Maladie, la PMI (protection maternelle et infantile) et l'aide à domicile. Les [groupes d'échanges entre parents](https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/nouveaux-parents-la-caf-vous-accompagne/groupes-d-echanges-entre-parents), animés par un professionnel, abordent l'alimentation du bébé, son sommeil, son développement, la fratrie, l'arrivée de jumeaux ou le choix du mode de garde. Ils existent aussi dans d'autres communes de l'Isère, mais les deux Cités en sont les points d'appui les plus complets.
+
+Ce n'est ni un LAEP ni une PMI. Un LAEP (lieu d'accueil enfants-parents) est un espace de jeu et de parole pour les moins de 6 ans accompagnés d'un adulte, gratuit et anonyme. La PMI suit la santé et l'éducation des jeunes enfants, avec des puéricultrices qui peuvent aussi se déplacer à domicile. La Cité des familles couvre plus large: elle informe, oriente et met en relation, de la grossesse à l'adolescence, sans remplacer ces services.
+
+## Grenoble: 3 rue de Belgrade
+
+La [Cité des familles de Grenoble](https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/cites-des-familles/cite-des-familles-grenoble) se trouve au 3 rue de Belgrade, 38000 Grenoble. Pour toute question de parentalité, le numéro indiqué par la Caf est le 04 76 50 11 00.
+
+Selon l'[annuaire service-public.fr](https://lannuaire.service-public.gouv.fr/auvergne-rhone-alpes/isere/7688fcc9-df0a-4bdb-895a-d64587537758), elle ouvre le lundi de 8 h 30 à 12 h et de 13 h 30 à 17 h, le mardi de 13 h 30 à 17 h, du mercredi au jeudi aux mêmes horaires que le lundi, et le vendredi de 8 h 30 à 12 h et de 13 h 30 à 16 h 30. Ces horaires peuvent changer pendant les vacances: le programme du mois, publié sur la page Caf, reste la référence. Ceux de décembre 2026 et de janvier 2027 y sont déjà en ligne.
+
+Point important avant de vous déplacer: à Grenoble, l'équipe ne répond pas aux demandes sur les prestations sociales ou les démarches Caf. L'annuaire le dit clairement, cet accueil est dédié au soutien à la parentalité, sans accueil prestations ni conseillers Caf. Pour un dossier de prestations, il faut passer par un autre accueil Caf ou par caf.fr.
+
+La spécificité grenobloise est la salle Bulle, installée à la ludothèque. Inaugurée en 2023, elle s'inspire de l'approche Snoezelen, avec des stimulations douces et un cadre apaisé, et a été conçue avec la plateforme de répit de l'AFIPH. Elle est pensée pour les enfants en situation de handicap et leurs parents. Si ce sujet vous concerne, demandez les conditions d'accès et les créneaux directement à la Cité, par téléphone.
+
+C'est aussi à Grenoble que la Caf anime un accompagnement autour du Programme Malin, dédié à l'alimentation des tout-petits, joignable au même numéro.
+
+## Bourgoin-Jallieu: 45 avenue Maréchal Leclerc
+
+La [Cité des familles de Bourgoin-Jallieu](https://caf.fr/allocataires/caf-de-l-isere/offre-de-service/vie-personnelle/cites-des-familles/cite-des-familles-bourgoin-jallieu) couvre le Nord-Isère, au 45 avenue Maréchal Leclerc, 38300 Bourgoin-Jallieu, tél. 04 74 43 63 70. Comme à Grenoble, les programmes de décembre 2026 et de janvier 2027 sont téléchargeables sur sa page Caf.
+
+Sa ludothèque permet de jouer sur place ou d'emprunter des jeux, avec des horaires propres à consulter sur la page de la Cité. C'est un bon point d'entrée pour une première visite: un temps de jeu avec son enfant, et l'occasion de voir sur place ce que le lieu propose d'autre.
+
+Autre différence avec Grenoble, utile à connaître: à Bourgoin-Jallieu, certains professionnels peuvent aussi vous accompagner dans vos démarches Caf, sur rendez-vous, pour échanger avec un conseiller sur votre dossier. La page Caf renvoie vers les informations et horaires de ce service. Ne partez donc pas du principe que les deux Cités fonctionnent à l'identique sur ce point.
+
+## Grenoble ou Bourgoin-Jallieu: lequel choisir ?
+
+Le critère le plus simple reste la proximité: Grenoble pour le sud du département et l'agglomération grenobloise, Bourgoin-Jallieu pour le Nord-Isère. Pour le reste, choisissez selon votre besoin du moment.
+
+Pour un dossier de prestations à discuter en face à face, seule Bourgoin-Jallieu annonce un accompagnement sur rendez-vous. Pour la salle Bulle et un enfant en situation de handicap, c'est Grenoble. Pour emprunter des jeux, la ludothèque de Bourgoin-Jallieu met l'emprunt en avant. Et pour un atelier précis, tout dépend du programme du mois de chaque site: les deux ne proposent pas forcément les mêmes rendez-vous aux mêmes dates.
+
+## Avant de vous déplacer
+
+Consultez le programme du mois en cours sur la page Caf de la Cité visée. Certaines activités sont en accès libre, d'autres se font sur inscription, et les permanences de spécialistes supposent souvent un rendez-vous. Un appel avant de partir évite le déplacement inutile, surtout pendant les vacances scolaires, où les horaires peuvent être adaptés.
+
+Gardez aussi en tête la Quinzaine de la parentalité, le temps fort organisé par la Caf de l'Isère avec ses partenaires sur tout le département. Les Cités y tiennent une place centrale, mais leur intérêt ne se limite pas à cet événement: c'est leur programme mensuel, toute l'année, qui en fait un réflexe utile dès qu'une question de parent se pose.
+
+Pour situer les deux adresses dans l'ensemble de l'offre de la Caf, la page [Parentalité de la Caf de l'Isère](https://caf.fr/professionnels/offres-et-services/caf-de-l-isere/partenaires-locaux/parentalite) rappelle l'objectif: s'adresser à tous les parents, quelle que soit leur situation, et leur permettre de rencontrer des intervenants sociaux, des professionnelles de la petite enfance, des psychologues, des avocats ou des conseillères conjugales. C'est exactement le rôle de ces deux lieux: une porte d'entrée simple, près de chez soi, avant que la question ne devienne un problème.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -117,4 +178,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
