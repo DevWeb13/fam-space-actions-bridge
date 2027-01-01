@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20270101-1054-croisiere-guidee-sur-la-saone-a-lyon-en-famille-choisir-son-circuit-et",
+  "lastProcessedCommit": "f8a5c5cc5e46f9b6deca7e2955adcac0be9a3fe3"
 }
