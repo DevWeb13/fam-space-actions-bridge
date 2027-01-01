@@ -67,3 +67,4 @@ Le point à retenir avant de partir: le château n'ouvre pas toute l'année. Sa 
 Dinan mérite mieux qu'un aller-retour pressé, surtout si vous voulez refaire le Jerzual au calme le matin. Au port, côté Lanvallay, le [Mercure Dinan Port Le Jerzual](https://fr.trip.com/hotels/dinan-hotel-detail-2535690/htel-mercure-dinan-port-le-jerzual/) convient bien à ce prolongement: 26 rue du Quai du Talard, 52 chambres, chambres Privilège avec canapé-lit, chambres communicantes, parking privé gratuit et piscine extérieure chauffée en saison, de début avril à début octobre. Les prix et disponibilités se vérifient au moment de la réservation.
 
 Le lendemain, la balade le long de la Rance vers Léhon, son abbaye et ses jardins, prolonge la journée sans reprendre la voiture. Et si vos enfants ont plus de 8 ans, gardez la visite immersive pour ce deuxième jour: ils auront déjà vu les lieux libres, et les explications de Barbe prendront tout leur sens.
+
