@@ -1,4 +1,4 @@
-# Radar Fam Space - Phase 3/3
+# Radar Fam Space - actualisation GSC
 
 ## Mission
 
@@ -8,472 +8,1124 @@ Le principe central est simple: **un refresh doit améliorer l'article sans supp
 
 La phase et toute la plomberie Git sont préparées mécaniquement. Exécute uniquement la mission contenue dans ce fichier runtime.
 
-# Radar - Phase 3/3
-
-Tu es secrétaire de rédaction et fact-checker final. Ta mission principale est l'anti-régression, pas de réécrire l'article une deuxième fois.
-
-Pour un refresh, compare l'article source exact et le candidat de phase 2 fournis intégralement plus bas. Le candidat final doit rester autonome et actuel. Pour chaque information présente avant et absente après, décide explicitement: toujours vraie et utile -> restaure-la; périmée ou fausse -> laisse-la supprimée; réellement redondante ou sans valeur -> suppression acceptable.
-
-Accorde une attention particulière aux prix décisionnels, durées, réservation, âge/taille, accessibilité, accès, contraintes, services bébé/enfants, repas et autres détails pratiques familiaux.
-
-Ensuite:
-- lis l'article du début à la fin comme un lecteur sur téléphone et vérifie que l'introduction, les sections et la fin ne répètent pas la même information; supprime les conseils évidents, paraphrases de sources, sections sans information nouvelle et toute conclusion qui ne ferait que résumer;
-- vérifie que l'angle sert l'article sans devenir l'article entier: une micro-question utile ne doit pas être répétée pendant toute la page, et le titre final doit décrire le sujet plutôt que recopier mécaniquement la décision de phase 1;
-- vérifie que les modifications répondent au diagnostic et à la décision de phase 1;
-- revérifie les faits déterminants auprès des sources officielles. Une affirmation attribuée à une source doit respecter exactement son niveau de certitude: ne transforme jamais « peut constituer un frein » en « déconseille », ni une possibilité en obligation ou interdiction;
-- contrôle que la logique d'affiliation de ces règles partenaires fournies dans ce runtime a bien été appliquée, que les offres retenues sont encore pertinentes et que leur intégration se lit naturellement; vérifie qu'aucun lien officiel du corps ne mène, même indirectement depuis une page informative, à l'achat ou à la réservation de la même prestation sur le site officiel; pour une sortie, une activité, une visite, un événement ou un voyage sans affiliation, vérifie qu'aucune piste normale n'a été oubliée;
-- contrôle les liens internes et les routes. Garde ceux qui prolongent réellement la lecture et, lorsqu'une autre page Fam Space traite déjà correctement un sous-sujet, raccourcis le passage au contexte nécessaire puis oriente naturellement le lecteur vers elle;
-- vérifie `reviewAt` / `eventEndsAt` lorsqu'un contenu temporaire existe;
-- ne force ni longueur ni affiliation.
-
-Pour une opportunity, revérifie doublons, chevauchement avec les pages proches, catégorie, territoire, sources, cycle de vie et utilité. Un angle distinct ne justifie pas de recopier les parties générales déjà couvertes ailleurs. Le slug technique reste géré mécaniquement.
-
-Soumets le résultat final avec `action: advance`, uniquement les métadonnées éditoriales réellement corrigées, le corps complet et un bloc `radarReview`. Ne recopie pas les métadonnées inchangées: la plomberie les conserve et normalise la syntaxe avant traitement. Le bloc `radarReview` contient:
-- `summary`: contrôles et corrections réellement effectués;
-- `sources`: URLs factuelles revérifiées;
-- pour un refresh, `regressionCheck`: résultat concret de la comparaison ancien/nouveau. Une seule correction factuelle vérifiée peut suffire.
-
-**Ne recopie aucun autre champ Radar, aucune branche et aucun SHA.** Le workflow construit et contrôle d'abord l'article final avec le validateur réel. Il ne crée le commit de phase 3 que si ce précontrôle réussit, puis lance le processeur final.
-
-## Règles partenaires
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-## Candidat validé de la phase précédente
-
----
-title: "Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille"
-subtitle: "Pochées aux carottes, gratinées aux poireaux ou dorées à la poêle: quelles ravioles et quelles quantités pour quatre ?"
-summary: Trois recettes de ravioles du Dauphiné pour quatre, avec les quantités adaptées aux accompagnements et les cuissons propres aux plaques fraîches et aux surgelées.
-slug: ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille
-status: published
-publishedAt: 2026-12-04T14:00:07+01:00
-updatedAt: 2026-12-15T21:36:25.684Z
-category: cuisine
-readingTime: 6
-location:
-  city: ""
-  department: Drôme
-  region: Auvergne-Rhône-Alpes
-topic:
-  key: cuisine|drome|ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille|2026
-  keywords:
-    - ravioles du Dauphiné
-    - recettes ravioles en famille
-    - cuisson ravioles
-    - gratin de ravioles aux poireaux
-image:
-  src: /images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille.webp
-  alt: Ravioles de Romans cuites, spécialité culinaire du Dauphiné
-sources:
-  - title: INAO - Raviole du Dauphiné
-    url: https://www.inao.gouv.fr/produit/raviole-du-dauphine-21896
-  - title: Drôme Tourisme - Comment déguster la Raviole du Dauphiné
-    url: https://www.drome-cestmanature.com/lactudrome/gastronomie/la-bonne-recette-pour-deguster-les-ravioles/
-  - title: Saint Jean - Ravioles du Dauphiné traditionnelles
-    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/20/fr
-  - title: Saint Jean - Cassolette de ravioles sauce au saumon
-    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/12/fr
-  - title: Saint Jean - Ravioles du Dauphiné IGP en gratin
-    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/4/fr
-  - title: Saint Jean - Ravioles frites
-    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/14/fr
-  - title: My Saint Jean - Ravioles du Dauphiné IGP quatre plaques 240 g
-    url: https://www.mysaintjean.fr/accueil/83-ravioles-du-dauphine-label-rouge-igp-4-plaques-240g-3266140062125.html
-  - title: My Saint Jean - Ravioles du Dauphiné surgelées détachées et portions
-    url: https://www.mysaintjean.fr/ravioles/16-ravioles-surgelees-3266140050788.html
-  - title: Saint Jean - Gamme de ravioles à poêler
-    url: https://www.saint-jean.fr/les-ravioles-a-poeler
-radar:
-  schemaVersion: 1
-  phase: 2
-  mode: refresh
-  targetPath: src/routes/articles/cuisine/(2026)/(12)/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/index.md
-  targetSha: 880348bfbf8153235de54b35fa059dcf4b3db93a
-  targetUrl: /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/
-  decision: Choisir vite la préparation adaptée au format de ravioles que l'on a et au temps dont on dispose, puis réussir la recette choisie pour quatre personnes
-  affiliationPotential: "Absence d'affiliation naturelle: recette à préparer à la maison, aucune offre partenaire à ajouter et aucun lien d'affiliation existant à conserver"
-  gsc:
-    retrievedAt: 2026-12-31T20:22:02.209Z
-    dataThrough: 2026-12-29
-    signal: coverage_loss
-    basis: "Visibilité récente : 312 impressions sur trois jours, puis 65 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.072), sans recul de classement comparable établi."
-    peakStart: 2026-12-05
-    peakEnd: 2026-12-07
-    recentStart: 2026-12-27
-    recentEnd: 2026-12-29
-    peakImpressions: 312
-    recentImpressions: 65
-    commonQueries: 1
-    positionDelta: 0.318
-    impressionRatio: 0.072
-    focusQueries:
-      - ravioles du dauphiné
-      - ravioles du dauphine
-      - les ravioles
-      - ravioles de romans
-      - ravioles de dauphiné
----
-
-<!-- article-image-credit -->
-*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_de_romans_cuits.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Dans la Drôme, autour de Romans-sur-Isère et du Royans, les ravioles se cuisinent à l'eau, au four ou à la poêle. Cet article va à l'essentiel: trois recettes pour quatre, chacune liée au format de ravioles qui lui convient.
-
-## Choisir vite sa recette
-
-- **Pochées aux carottes:** plaques fraîches, environ 20 minutes au total, cuisson d'une minute à l'eau frémissante pour certaines plaques.
-- **Gratin aux poireaux et au comté:** ravioles surgelées détachées adaptées à la cuisson directe au four, environ 45 minutes au total, dont 25 à 30 minutes de four.
-- **Dorées à la poêle, sauce au fromage blanc:** ravioles surgelées détachées dont l'emballage prévoit la cuisson à la poêle, environ 5 minutes de cuisson pour le produit cité par Saint Jean.
-
-Pour choisir le produit, reconnaître l'IGP et maîtriser la cuisson de base, voyez nos [ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson](/articles/cuisine/ravioles-du-dauphine-en-isere-bien-les-choisir-et-reussir-leur-cuisson/). Ici, seuls les repères utiles à chaque recette sont rappelés.
-
-## Les quantités pour quatre
-
-<!-- article-image-body:01 -->
-
-![Plaque de ravioles de Romans crues, avec leurs petits carrés de pâte farcie](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-01.webp)
-
-*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_de_Romans.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-- **Plaques fraîches:** selon les [repères de Saint Jean](https://www.mysaintjean.fr/accueil/83-ravioles-du-dauphine-label-rouge-igp-4-plaques-240g-3266140062125.html), deux plaques par personne en accompagnement et trois en plat unique, soit **8 plaques ou 12 pour quatre**. Si votre paquet de quatre plaques pèse 240 g, comptez respectivement 480 g ou 720 g. Vérifiez le poids sur l'emballage.
-- **Surgelées détachées:** pour les [surgelées détachées Saint Jean](https://www.mysaintjean.fr/ravioles/16-ravioles-surgelees-3266140050788.html), **125 g par personne en accompagnement, 185 g en plat unique**, soit 500 g ou 740 g pour quatre. Avec des sachets de 500 g, un sachet suffit pour l'accompagnement et deux sont nécessaires pour préparer 740 g; gardez le reste au congélateur sans le laisser décongeler.
-
-Ce sont des repères fabricant, pas des portions imposées aux enfants: ajustez-les aux âges, aux appétits et à la place des légumes dans le repas.
-
-Un point ne change pas selon la recette: les allergènes à surveiller sont notamment le **blé (gluten), le lait et les œufs**; vérifiez la liste et les éventuelles traces sur le produit choisi. Et ne confondez pas les surgelées détachées classiques avec la gamme commerciale « [ravioles à poêler](https://www.saint-jean.fr/les-ravioles-a-poeler) » de Saint Jean, vendue spécialement pour la poêle: suivez les indications de son propre emballage plutôt que de lui appliquer automatiquement les recettes ci-dessous.
-
-## 1. Ravioles pochées au beurre et aux carottes
-
-<!-- article-image-body:02 -->
-
-![Ravioles de Romans en cours de cuisson dans une casserole d'eau](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-02.webp)
-
-*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_-_cuisson.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Comptez environ **20 minutes**, préparation et cuisson comprises. Cette recette avec carottes donne quatre portions modérées; pour de plus gros appétits, augmentez les ravioles selon les repères ci-dessus.
-
-**Ingrédients pour quatre personnes**
-
-- 8 plaques de ravioles fraîches (480 g si chaque plaque pèse 60 g)
-- 3 carottes
-- 30 g de beurre
-- 1 cuillère à soupe de persil haché
-- Sel et poivre
-
-**Préparation**
-
-1. Épluchez les carottes et taillez-les en fines rondelles. Faites-les revenir dans la moitié du beurre, ajoutez un peu d'eau et couvrez une dizaine de minutes, jusqu'à ce qu'elles soient tendres.
-2. Chauffez une grande casserole d'eau légèrement salée. Dès qu'elle bout, baissez le feu pour maintenir un léger frémissement.
-3. Retirez délicatement le papier séparant les plaques. Plongez-les dans l'eau à l'aide d'une écumoire, en plusieurs fois si nécessaire. Séparez doucement les petits carrés.
-4. Pour certaines plaques fraîches, [Saint Jean indique une minute à l'eau frémissante](https://www.saint-jean.fr/front/customized/action/recipe-pdf/20/fr). Vérifiez toujours votre emballage. Récupérez les ravioles à l'écumoire plutôt que de les verser dans une passoire: elles sont fragiles.
-5. Répartissez-les directement dans les assiettes avec les carottes, le reste du beurre et le persil.
-
-Si vous remplacez les plaques par des ravioles surgelées, respectez la cuisson propre au produit, sans décongélation lorsqu'elle n'est pas prévue. [Saint Jean indique par exemple deux minutes à l'eau frémissante pour ses surgelées](https://www.saint-jean.fr/front/customized/action/recipe-pdf/12/fr). Pour les enfants qui aiment les sauces douces, remplacez le beurre ajouté au service par une petite cuillerée de crème.
-
-## 2. Gratin de ravioles aux poireaux et au comté
-
-<!-- article-image-body:03 -->
-
-![Tian de ravioles aux poireaux présenté dans un plat](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-03.webp)
-
-*Photo: [fred\_v](https://commons.wikimedia.org/wiki/File:Tian_de_ravioles_aux_poireaux.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:03 -->
-
-Prévoyez environ **45 minutes**, préparation des poireaux comprise.
-
-**Ingrédients pour quatre personnes**
-
-- 500 g de ravioles surgelées détachées, adaptées à la cuisson au four
-- 2 poireaux
-- 45 cl de crème liquide
-- 20 cl de lait
-- 80 g de comté râpé
-- 15 g de beurre
-- Poivre et une pincée de muscade facultative
-
-**Préparation**
-
-1. Préchauffez le four à 200 °C. Lavez les poireaux, émincez-les et faites-les fondre au beurre pendant 12 à 15 minutes. Laissez évaporer l'excès d'eau.
-2. Dans un plat à gratin peu profond, répartissez les poireaux et les ravioles encore surgelées, **uniquement si le produit prévoit cette cuisson directe**.
-3. Mélangez le lait et la crème, poivrez et versez sur les ravioles. Elles doivent être suffisamment immergées pour cuire sans sécher. Ajoutez un peu de lait si nécessaire.
-4. Parsemez de comté et enfournez environ 25 à 30 minutes. Vérifiez que les ravioles sont tendres et bien chaudes à cœur avant de servir.
-
-Cette durée est indicative pour la variante aux légumes. La [recette de gratin direct de Saint Jean](https://www.saint-jean.fr/front/customized/action/recipe-pdf/4/fr), sans poireaux, prévoit 25 minutes à 210 °C avec ses ravioles surgelées et une sauce couvrante. Ajustez durée et température à l'emballage et à votre four.
-
-Vous pouvez remplacer les poireaux par du potimarron coupé en petits dés et précuit jusqu'à ce qu'il soit tendre. Servez avec une salade de mâche. Pour une autre idée de gratin régional, découvrez aussi la [ficelle picarde, à base de crêpes et de champignons](https://www.fam-space.fr/articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/).
-
-## 3. Ravioles dorées à la poêle et sauce au fromage blanc
-
-Avec les crudités et la sauce froide, les **400 g pour quatre (100 g par personne)** conviennent à un repas léger. Pour de plus gros appétits, augmentez la quantité de ravioles selon les repères précédents.
-
-**Ingrédients pour quatre personnes**
-
-- 400 g de ravioles du Dauphiné surgelées détachées adaptées à la cuisson à la poêle
-- 2 cuillères à soupe d'huile de tournesol
-- 200 g de fromage blanc
-- 1 cuillère à soupe de ciboulette ciselée
-- Un filet de jus de citron
-- 2 carottes râpées et quelques feuilles de mâche
-- Sel et poivre
-
-**Préparation**
-
-1. Mélangez le fromage blanc, la ciboulette et le citron. Réservez au réfrigérateur pendant la cuisson.
-2. Chauffez une grande poêle avec un peu d'huile. Ajoutez une première portion de ravioles encore surgelées, en une seule couche, **si leur mode d'emploi autorise cette cuisson sans décongélation**.
-3. Faites-les dorer à feu moyen en les retournant délicatement. Procédez en plusieurs fournées pour éviter de les entasser.
-4. Suivez le temps indiqué par le fabricant et assurez-vous que les ravioles sont bien chaudes à cœur. La [recette de ravioles frites de Saint Jean](https://www.saint-jean.fr/front/customized/action/recipe-pdf/14/fr) utilise des ravioles du Dauphiné surgelées directement à la poêle et donne un repère de cinq minutes pour ce produit.
-5. Servez aussitôt avec les crudités et la sauce à part.
-
-Pour l'apéritif plutôt qu'un repas, **250 g de ravioles pour quatre** suffisent comme petite bouchée à partager, à ajuster aux autres choses servies. Les enfants peuvent préparer la sauce froide pendant qu'un adulte s'occupe de la poêle.
-
-Pour d'autres menus autour de la même spécialité, consultez nos [trois repas simples autour des ravioles du Dauphiné](/articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/).
-
-## Article source exact à préserver et améliorer
-
-Chemin: src/routes/articles/cuisine/(2026)/(12)/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/index.md
-
----
-title: "Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille"
-subtitle: "Pochées aux carottes, gratinées aux poireaux ou dorées à la poêle: quelles ravioles et quelles quantités pour quatre ?"
-summary: Trois recettes de ravioles du Dauphiné pour quatre, avec les quantités adaptées aux accompagnements et les cuissons propres aux plaques fraîches et aux surgelées.
-slug: ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille
-status: published
-publishedAt: 2026-12-04T14:00:07+01:00
-updatedAt: 2026-12-15T21:36:25.684Z
-category: cuisine
-readingTime: 6
-location:
-  city: ""
-  department: Drôme
-  region: Auvergne-Rhône-Alpes
-topic:
-  key: cuisine|drome|ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille|2026
-  keywords:
-    - ravioles du Dauphiné
-    - recettes ravioles en famille
-    - cuisson ravioles
-    - gratin de ravioles aux poireaux
-image:
-  src: /images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille.webp
-  alt: Ravioles de Romans cuites, spécialité culinaire du Dauphiné
-sources:
-  - title: INAO - Raviole du Dauphiné
-    url: https://www.inao.gouv.fr/produit/raviole-du-dauphine-21896
-  - title: Drôme Tourisme - Comment déguster la Raviole du Dauphiné
-    url: https://www.drome-cestmanature.com/lactudrome/gastronomie/la-bonne-recette-pour-deguster-les-ravioles/
-  - title: Saint Jean - Ravioles du Dauphiné traditionnelles
-    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/20/fr
-  - title: Saint Jean - Cassolette de ravioles sauce au saumon
-    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/12/fr
-  - title: Saint Jean - Ravioles du Dauphiné IGP en gratin
-    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/4/fr
-  - title: Saint Jean - Ravioles frites
-    url: https://www.saint-jean.fr/front/customized/action/recipe-pdf/14/fr
-  - title: My Saint Jean - Ravioles du Dauphiné IGP quatre plaques 240 g
-    url: https://www.mysaintjean.fr/accueil/83-ravioles-du-dauphine-label-rouge-igp-4-plaques-240g-3266140062125.html
-  - title: My Saint Jean - Ravioles du Dauphiné surgelées détachées et portions
-    url: https://www.mysaintjean.fr/ravioles/16-ravioles-surgelees-3266140050788.html
-  - title: Saint Jean - Gamme de ravioles à poêler
-    url: https://www.saint-jean.fr/les-ravioles-a-poeler
----
-
-<!-- article-image-credit -->
-*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_de_romans_cuits.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image recadrée).*
-<!-- /article-image-credit -->
-
-Dans la Drôme, autour de Romans-sur-Isère et du Royans, les ravioles se cuisinent à l'eau, au four ou à la poêle. Pour réussir ces trois repas familiaux, le point décisif est de ne pas confondre les plaques fraîches, les ravioles surgelées détachées et les produits vendus spécialement « à poêler ». Les quantités dépendent aussi de ce qui accompagne les ravioles.
-
-## Quelles ravioles acheter pour quatre personnes ?
-
-<!-- article-image-body:01 -->
-
-![Plaque de ravioles de Romans crues, avec leurs petits carrés de pâte farcie](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-01.webp)
-
-*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_de_Romans.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:01 -->
-
-- **Pour les ravioles pochées:** préférez les plaques fraîches, faciles à plonger délicatement dans l'eau frémissante. Selon les [repères de Saint Jean](https://www.mysaintjean.fr/accueil/83-ravioles-du-dauphine-label-rouge-igp-4-plaques-240g-3266140062125.html), prévoyez deux plaques par personne en accompagnement et trois pour un plat unique. Pour quatre personnes, cela représente **8 plaques en accompagnement ou 12 en plat unique**, soit deux ou trois paquets de quatre. Si votre paquet de quatre plaques pèse 240 g, comptez respectivement **480 g ou 720 g**. Vérifiez le poids sur l'emballage avant l'achat.
-- **Pour le gratin:** choisissez des ravioles surgelées détachées dont le paquet prévoit une cuisson directe au four. Les **500 g** de la recette ci-dessous s'accompagnent de poireaux et d'une salade.
-- **Pour la poêle:** choisissez des ravioles du Dauphiné surgelées détachées dont la cuisson à la poêle est prévue. La gamme commerciale « [ravioles à poêler](https://www.saint-jean.fr/les-ravioles-a-poeler) » de Saint Jean est différente: suivez les indications de son propre emballage plutôt que de lui appliquer automatiquement cette recette.
-
-Pour les [surgelées détachées Saint Jean](https://www.mysaintjean.fr/ravioles/16-ravioles-surgelees-3266140050788.html): **125 g par personne en accompagnement, 185 g en plat unique**, soit **500 g ou 740 g pour quatre**. Avec des sachets de 500 g, un sachet suffit pour l'accompagnement et deux sont nécessaires pour préparer 740 g; gardez le reste au congélateur sans le laisser décongeler. Ce sont des repères fabricant, pas des portions imposées aux enfants: ajustez-les aux âges, aux appétits et à la place des légumes dans le repas. Pour approfondir les formats frais ou surgelés et découvrir trois autres menus, consultez nos [trois repas simples autour des ravioles du Dauphiné](/articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/).
-
-La [Raviole du Dauphiné est protégée par une IGP depuis 2009](https://www.inao.gouv.fr/produit/raviole-du-dauphine-21896). Pour identifier cette spécialité, cherchez la dénomination « Raviole du Dauphiné » et le logo IGP sur l'emballage. Sa fine pâte contient du blé tendre et des œufs; sa farce associe fromage blanc, comté AOP ou emmental français Est-Central IGP et persil. Les allergènes à surveiller sont notamment le **blé (gluten), le lait et les œufs**; vérifiez la liste et les éventuelles traces sur le produit choisi. [Drôme Tourisme](https://www.drome-cestmanature.com/lactudrome/gastronomie/la-bonne-recette-pour-deguster-les-ravioles/) rappelle sa préparation traditionnelle dans un bouillon de poule, avant les nombreuses variantes actuelles.
-
-## 1. Ravioles pochées au beurre et aux carottes
-
-<!-- article-image-body:02 -->
-
-![Ravioles de Romans en cours de cuisson dans une casserole d'eau](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-02.webp)
-
-*Photo: [Marianne Casamance](https://commons.wikimedia.org/wiki/File:Ravioles_-_cuisson.jpg) - [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:02 -->
-
-Comptez environ **20 minutes**, préparation et cuisson comprises. Cette recette avec carottes donne quatre portions modérées; pour de plus gros appétits, augmentez les ravioles selon les repères ci-dessus.
-
-**Ingrédients pour quatre personnes**
-
-- 8 plaques de ravioles fraîches (480 g si chaque plaque pèse 60 g)
-- 3 carottes
-- 30 g de beurre
-- 1 cuillère à soupe de persil haché
-- Sel et poivre
-
-**Préparation**
-
-1. Épluchez les carottes et taillez-les en fines rondelles. Faites-les revenir dans la moitié du beurre, ajoutez un peu d'eau et couvrez une dizaine de minutes, jusqu'à ce qu'elles soient tendres.
-2. Chauffez une grande casserole d'eau légèrement salée. Dès qu'elle bout, baissez le feu pour maintenir un léger frémissement.
-3. Retirez délicatement le papier séparant les plaques. Plongez-les dans l'eau à l'aide d'une écumoire, en plusieurs fois si nécessaire. Séparez doucement les petits carrés.
-4. Pour certaines plaques fraîches, [Saint Jean indique une minute à l'eau frémissante](https://www.saint-jean.fr/front/customized/action/recipe-pdf/20/fr). Vérifiez toujours votre emballage. Récupérez les ravioles à l'écumoire plutôt que de les verser dans une passoire: elles sont fragiles.
-5. Répartissez-les directement dans les assiettes avec les carottes, le reste du beurre et le persil.
-
-Si vous remplacez les plaques par des ravioles surgelées, respectez la cuisson propre au produit, sans décongélation lorsqu'elle n'est pas prévue. [Saint Jean indique par exemple deux minutes à l'eau frémissante pour ses surgelées](https://www.saint-jean.fr/front/customized/action/recipe-pdf/12/fr). Pour les enfants qui aiment les sauces douces, remplacez le beurre ajouté au service par une petite cuillerée de crème.
-
-## 2. Gratin de ravioles aux poireaux et au comté
-
-<!-- article-image-body:03 -->
-
-![Tian de ravioles aux poireaux présenté dans un plat](/images/articles/2026/12/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille-body-03.webp)
-
-*Photo: [fred\_v](https://commons.wikimedia.org/wiki/File:Tian_de_ravioles_aux_poireaux.jpg) - [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons (image redimensionnée).*
-
-<!-- /article-image-body:03 -->
-
-Prévoyez environ **45 minutes**, préparation des poireaux comprise.
-
-**Ingrédients pour quatre personnes**
-
-- 500 g de ravioles surgelées détachées, adaptées à la cuisson au four
-- 2 poireaux
-- 45 cl de crème liquide
-- 20 cl de lait
-- 80 g de comté râpé
-- 15 g de beurre
-- Poivre et une pincée de muscade facultative
-
-**Préparation**
-
-1. Préchauffez le four à 200 °C. Lavez les poireaux, émincez-les et faites-les fondre au beurre pendant 12 à 15 minutes. Laissez évaporer l'excès d'eau.
-2. Dans un plat à gratin peu profond, répartissez les poireaux et les ravioles encore surgelées, **uniquement si le produit prévoit cette cuisson directe**.
-3. Mélangez le lait et la crème, poivrez et versez sur les ravioles. Elles doivent être suffisamment immergées pour cuire sans sécher. Ajoutez un peu de lait si nécessaire.
-4. Parsemez de comté et enfournez environ 25 à 30 minutes. Vérifiez que les ravioles sont tendres et bien chaudes à cœur avant de servir.
-
-Cette durée est indicative pour la variante aux légumes. La [recette de gratin direct de Saint Jean](https://www.saint-jean.fr/front/customized/action/recipe-pdf/4/fr), sans poireaux, prévoit 25 minutes à 210 °C avec ses ravioles surgelées et une sauce couvrante. Ajustez durée et température à l'emballage et à votre four.
-
-Vous pouvez remplacer les poireaux par du potimarron coupé en petits dés et précuit jusqu'à ce qu'il soit tendre. Servez avec une salade de mâche. Pour une autre idée de gratin régional, découvrez aussi la [ficelle picarde, à base de crêpes et de champignons](https://www.fam-space.fr/articles/cuisine/ficelle-picarde-la-recette-familiale-des-crepes-gratinees-d-amiens/).
-
-## 3. Ravioles dorées à la poêle et sauce au fromage blanc
-
-Avec les crudités et la sauce froide, les **400 g pour quatre (100 g par personne)** conviennent à un repas léger. Pour de plus gros appétits, augmentez la quantité de ravioles selon les repères précédents.
-
-**Ingrédients pour quatre personnes**
-
-- 400 g de ravioles du Dauphiné surgelées détachées adaptées à la cuisson à la poêle
-- 2 cuillères à soupe d'huile de tournesol
-- 200 g de fromage blanc
-- 1 cuillère à soupe de ciboulette ciselée
-- Un filet de jus de citron
-- 2 carottes râpées et quelques feuilles de mâche
-- Sel et poivre
-
-**Préparation**
-
-1. Mélangez le fromage blanc, la ciboulette et le citron. Réservez au réfrigérateur pendant la cuisson.
-2. Chauffez une grande poêle avec un peu d'huile. Ajoutez une première portion de ravioles encore surgelées, en une seule couche, **si leur mode d'emploi autorise cette cuisson sans décongélation**.
-3. Faites-les dorer à feu moyen en les retournant délicatement. Procédez en plusieurs fournées pour éviter de les entasser.
-4. Suivez le temps indiqué par le fabricant et assurez-vous que les ravioles sont bien chaudes à cœur. La [recette de ravioles frites de Saint Jean](https://www.saint-jean.fr/front/customized/action/recipe-pdf/14/fr) utilise des ravioles du Dauphiné surgelées directement à la poêle et donne un repère de cinq minutes pour ce produit.
-5. Servez aussitôt avec les crudités et la sauce à part.
-
-Pour l'apéritif plutôt qu'un repas, **250 g de ravioles pour quatre** suffisent comme petite bouchée à partager, à ajuster aux autres choses servies. Les enfants peuvent préparer la sauce froide pendant qu'un adulte s'occupe de la poêle.
-
-## Contexte éditorial ciblé pour le maillage et les doublons
-
-### Articles proches préparés mécaniquement
-
-- /articles/cuisine/ravioles-du-dauphine-en-isere-bien-les-choisir-et-reussir-leur-cuisson/ | Ravioles du Dauphiné en Isère: bien les choisir et réussir leur cuisson | cuisine | Isère, Auvergne-Rhône-Alpes
-- /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | Ravioles du Dauphiné: trois repas simples en famille | cuisine | Auvergne-Rhône-Alpes
-- /articles/cuisine/petit-epeautre-du-ventoux-quatre-idees-pour-le-cuisiner-en-famille/ | Petit épeautre du Ventoux: quatre idées pour le cuisiner en famille | cuisine | Vaucluse, Provence-Alpes-Côte d’Azur
-- /articles/cuisine/cuisiner-la-banane-en-martinique-du-ti-nain-au-gouter-familial/ | Cuisiner la banane en Martinique: du ti-nain au goûter familial | cuisine | Martinique
-- /articles/cuisine/roquefort-en-famille-visiter-les-caves-et-le-cuisiner-avec-les-enfants/ | Roquefort en famille: visiter les caves et le cuisiner avec les enfants | cuisine | Roquefort-sur-Soulzon, Aveyron, Occitanie
-- /articles/cuisine/pommes-de-normandie-du-panier-aux-repas-de-la-semaine/ | Pommes de Normandie: du panier aux repas de la semaine | cuisine | Normandie
-- /articles/cuisine/a-granville-cuisiner-saint-jacques-bulots-et-moules-en-famille/ | À Granville, cuisiner Saint-Jacques, bulots et moules en famille | cuisine | Granville, Manche, Normandie
-- /articles/cuisine/mogettes-de-vendee-en-famille-quatre-repas-simples-et-les-bonnes-cuissons/ | Mogettes de Vendée en famille: quatre repas simples et les bonnes cuissons | cuisine | Vendée, Pays de la Loire
-- /articles/bons-plans/grignan-montelimar-suze-la-rousse-les-trois-chateaux-de-la-drome-en-famille-sans-payer-plein-tarif-a-chaque-fois/ | Grignan, Montélimar, Suze-la-Rousse: les trois châteaux de la Drôme en famille sans payer plein tarif à chaque fois | bons-plans | Drôme, Auvergne-Rhône-Alpes
-- /articles/parentalite/laep-dans-la-drome-ou-aller-avec-son-tout-petit-et-quand/ | LAEP dans la Drôme: où aller avec son tout-petit et quand ? | parentalite | Drôme, Auvergne-Rhône-Alpes
-- /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/ | Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille | cuisine | Drôme, Auvergne-Rhône-Alpes
-- /articles/sorties/la-ferme-aux-crocodiles-en-famille-une-sortie-d-hiver-a-pierrelatte/ | La Ferme aux Crocodiles en famille: une sortie d’hiver à Pierrelatte | sorties | Pierrelatte, Drôme, Auvergne-Rhône-Alpes
-- /articles/maison/poterie-a-dieulefit-en-famille-ateliers-et-savoir-faire/ | Poterie à Dieulefit en famille: ateliers et savoir-faire | maison | Dieulefit, Drôme, Auvergne-Rhône-Alpes
-- /articles/maison/a-crest-amenager-sa-maison-avec-la-chignole/ | À Crest, aménager sa maison avec La Chignole | maison | Crest, Drôme, Auvergne-Rhône-Alpes
-- /articles/vie-pratique/drome-sans-voiture-avec-des-enfants-train-cars-et-bus-pour-se-deplacer/ | Drôme sans voiture avec des enfants: train, cars et bus pour se déplacer | vie-pratique | Drôme, Auvergne-Rhône-Alpes
-- /articles/activites/palais-ideal-du-facteur-cheval-en-famille-visite-et-conseils-a-hauterives/ | Palais idéal du facteur Cheval en famille: visite et conseils à Hauterives | activites | Hauterives, Drôme, Auvergne-Rhône-Alpes
-- /articles/evenements/noel-2026-au-chateau-de-grignan-dates-tarifs-et-visite-en-famille/ | Noël 2026 au château de Grignan: dates, tarifs et visite en famille | evenements | Grignan, Drôme, Auvergne-Rhône-Alpes
-- /articles/activites/cite-du-chocolat-valrhona-a-la-toussaint-2026-quel-atelier-choisir-selon-l-age/ | Cité du Chocolat Valrhona à la Toussaint 2026: animations et ateliers avec des enfants | activites | Tain-l'Hermitage, Drôme, Auvergne-Rhône-Alpes
-- /articles/cuisine/grand-marche-de-fort-de-france-en-famille-epices-fruits-pays-et-cuisine-creole-a-rapporter-au-gite/ | Grand Marché de Fort-de-France en famille: épices, fruits pays et cuisine créole à rapporter au gîte | cuisine | Fort-de-France, Martinique, Martinique
-- /articles/cuisine/confiserie-florian-aux-gorges-du-loup-en-famille-visite-gratuite-degustation-et-douceurs-aux-fleurs/ | Confiserie Florian aux Gorges du Loup en famille: visite gratuite, dégustation et douceurs aux fleurs | cuisine | Tourrettes-sur-Loup, Alpes-Maritimes, Provence-Alpes-Côte d’Azur
-- /articles/cuisine/brocciu-frais-ou-passu-en-corse-du-sud-le-choisir-et-le-cuisiner-en-famille/ | Brocciu frais ou passu en Corse-du-Sud: le choisir et le cuisiner en famille | cuisine | Corse-du-Sud, Corse
-- /articles/cuisine/marche-de-saint-girons-le-samedi-en-famille-quoi-gouter-quoi-rapporter/ | Marché de Saint-Girons le samedi en famille: quoi goûter, quoi rapporter | cuisine | Saint-Girons, Ariège, Occitanie
-
-### Historique Radar lié
-
-- refresh | /articles/parentalite/laep-dans-la-drome-ou-aller-avec-son-tout-petit-et-quand/ | 2026-12-27T06:22:51.721Z
-- refresh | /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/ | 2026-12-15T21:36:25.780Z
-- refresh | /articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/ | 2026-12-15T09:53:45.649Z
-- refresh | /articles/cuisine/ravioles-du-dauphine-trois-repas-simples-en-famille/ | 2026-12-07T16:30:41.322Z
-- refresh | /articles/activites/palais-ideal-du-facteur-cheval-en-famille-visite-et-conseils-a-hauterives/ | 2026-11-26T02:34:51.940Z
-- refresh | /articles/activites/palais-ideal-du-facteur-cheval-en-famille-visite-et-conseils-a-hauterives/ | 2026-11-10T15:36:17.613Z
-- opportunity | /articles/activites/cite-du-chocolat-valrhona-a-la-toussaint-2026-quel-atelier-choisir-selon-l-age/ | 2026-10-05T14:27:51.219Z
-
-### Phases 2 et 3
-
-Écris `radar-request.md` avec `action: advance`, uniquement les métadonnées éditoriales réellement ajoutées ou modifiées et le corps complet de l'article. **Ne recopie pas les métadonnées inchangées et n'ajoute aucun bloc `radar`.** Le script normalise la syntaxe sûre de la requête, reprend mécaniquement les autres métadonnées et le bloc Radar de la phase précédente, puis incrémente la phase.
-
-Pour un refresh, le script conserve de lui-même les champs protégés de l'article source. Pour une opportunity, il conserve la catégorie, le territoire et le slug choisis en phase 1.
-
-En phase 3 seulement, ajoute `radarReview` avec `summary`, `sources` et, pour un refresh, `regressionCheck`. Une seule correction factuelle vérifiée peut être suffisante.
-
-## Écriture autorisée
-
-N'effectue aucune plomberie Git. Ne crée, ne nomme et ne supprime aucune branche Radar; ne choisis aucun SHA; ne modifie aucun fichier de DevWeb13/fam-space-qwik.
-
-Écris uniquement radar-request.md sur la branche main de DevWeb13/fam-space-actions-bridge selon le format fourni dans ce runtime. Le workflow GitHub se charge du reste. Une fois cette requête écrite, termine le passage.
+## Snapshot GSC quotidien
+
+Le cache compact est `radar-gsc-snapshot.json` sur `main` de `DevWeb13/fam-space-actions-bridge`. Il ne contient jamais les lignes GSC brutes.
+
+Cette tâche est séparée de la sélection éditoriale. **S'il n'existe aucune branche Radar active et que le snapshot doit être renouvelé, actualise uniquement le snapshot puis termine le passage. Ne choisis pas de mission dans la même exécution.** Le passage horaire suivant effectuera la phase 1 avec le snapshot prêt.
+
+Le snapshot est réutilisable lorsqu'il a `schemaVersion: 1`, a été généré le jour courant en Europe/Paris et que `dataThrough` n'a pas plus de sept jours de retard.
+
+Lorsqu'un nouveau snapshot est nécessaire, utilise Windsor.ai avec le compte `sc-domain:fam-space.fr`, connector `searchconsole`, `include_fresh_data: false`. **Chaque appel `get_data` Search Analytics doit filtrer explicitement `search_type = web` avec `filters: [["search_type","eq","web"]]`.** Récupère 28 jours jusqu'à la dernière journée consolidée:
+
+- une lecture `date, clicks, impressions` pour déterminer la fin réelle;
+- quatre lectures consécutives de sept jours `date, page, clicks, impressions, position`;
+- appelle `buildRadarShortlist(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history })` pour identifier les cinq premiers candidats. Pour chacun, récupère les requêtes de sa page exacte sur les deux fenêtres `peakStart..peakEnd` et `recentStart..recentEnd`, avec `search_type = web` (dix appels de requêtes au maximum).
+- regroupe les réponses par article : `queryPairs = [{ url, peakQueries, recentQueries }]`. Appelle ensuite **`buildRadarSnapshot(pageRows, catalog.articles, { now, siteRows, from, history: catalog.history, warnings }, queryPairs)`**, du module embarqué. Écris son résultat directement dans `radar-gsc-snapshot.json`, sans recopier les métriques manuellement.
+- pour les autres articles, le diagnostic reste `needs_query_check` avec des mesures `null`. Si une lecture échoue, signale-le sans inventer de chiffres. Ne confonds jamais « pas de donnée » et zéro.
+
+Utilise uniquement le module Radar embarqué pour présélectionner les candidats et construire le snapshot. La fonction `buildRadarSnapshot` centralise la mise en forme et le diagnostic par article. Une réponse Windsor est considérée complète lorsque `status: done`, que `data` est un tableau et que `total_rows` correspond à `data.length`, sans indicateur explicite de troncature. **Un nombre rond de lignes, notamment 1 500, n'est jamais à lui seul une preuve de plafonnement et ne doit pas arrêter Radar.** Découpe seulement la période si Windsor signale réellement une réponse incomplète/tronquée, si `total_rows` ne correspond pas au nombre de lignes reçues, ou si `unwrapRows` refuse la réponse, notamment à son seuil conservateur de 5 000 lignes par réponse. Un 429, un refus d'accès ou un plafond réellement non résolu termine le passage. Maximum 50 appels `get_data`. Les réponses brutes restent temporaires.
+
+Le snapshot conserve seulement `generatedAt`, `dataThrough`, `from`, la shortlist `refresh` avec ses diagnostics compacts, `strongPages`, `excluded` et les avertissements utiles.
+
+## Snapshot actuellement disponible
+
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-31T20:22:02.209Z",
+  "dataThrough": "2026-12-29",
+  "from": "2026-12-02",
+  "refresh": [
+    {
+      "url": "/articles/cuisine/ravioles-du-dauphine-trois-facons-de-cuisiner-cette-specialite-dromoise-en-famille/",
+      "title": "Ravioles du Dauphiné: trois façons de cuisiner cette spécialité drômoise en famille",
+      "category": "cuisine",
+      "publishedAt": "2026-12-04T14:00:07+01:00",
+      "location": {
+        "city": "",
+        "department": "Drôme",
+        "region": "Auvergne-Rhône-Alpes"
+      },
+      "ageDays": 27,
+      "rapidDrop": true,
+      "peakStart": "2026-12-05",
+      "peakEnd": "2026-12-07",
+      "recentStart": "2026-12-27",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 312,
+      "recentImpressions": 65,
+      "score": 741,
+      "signal": "coverage_loss",
+      "basis": "Visibilité récente : 312 impressions sur trois jours, puis 65 sur les trois derniers jours consolidés; cause non établie. Baisse d'exposition sur les requêtes visibles (ratio 0.072), sans recul de classement comparable établi.",
+      "commonQueries": 1,
+      "positionDelta": 0.318,
+      "impressionRatio": 0.072,
+      "focusQueries": [
+        "ravioles du dauphiné",
+        "ravioles du dauphine",
+        "les ravioles",
+        "ravioles de romans",
+        "ravioles de dauphiné"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/poires-tapees-de-rivarennes-deux-recettes-familiales-sans-alcool/",
+      "title": "Poires tapées de Rivarennes: deux recettes familiales sans alcool",
+      "category": "cuisine",
+      "publishedAt": "2026-12-15T12:02:06+01:00",
+      "location": {
+        "city": "Rivarennes",
+        "department": "Indre-et-Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 16,
+      "rapidDrop": true,
+      "peakStart": "2026-12-19",
+      "peakEnd": "2026-12-21",
+      "recentStart": "2026-12-27",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 98,
+      "recentImpressions": 22,
+      "score": 228,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 98 impressions sur trois jours, puis 22 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.182,
+      "focusQueries": [
+        "recette poires tapées de rivarennes",
+        "poires tapées recette",
+        "recette poires tapées",
+        "recette sans alcool",
+        "poires tapées en dessert"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/gouter-breton-aux-halles-des-lices-a-vannes-quoi-acheter-et-quand-venir/",
+      "title": "Goûter breton aux Halles des Lices à Vannes: quoi acheter et quand venir?",
+      "category": "cuisine",
+      "publishedAt": "2026-09-02T23:59:47+02:00",
+      "location": {
+        "city": "Vannes",
+        "department": "Morbihan",
+        "region": "Bretagne"
+      },
+      "ageDays": 120,
+      "rapidDrop": true,
+      "peakStart": "2026-12-19",
+      "peakEnd": "2026-12-21",
+      "recentStart": "2026-12-27",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 44,
+      "recentImpressions": 7,
+      "score": 111,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 44 impressions sur trois jours, puis 7 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "gouter vannes"
+      ]
+    },
+    {
+      "url": "/articles/sorties/tsingoni-en-famille-decouvrir-mayotte-au-temps-des-sultans/",
+      "title": "Tsingoni en famille: découvrir Mayotte au temps des sultans",
+      "category": "sorties",
+      "publishedAt": "2026-12-18T15:32:06+01:00",
+      "location": {
+        "city": "Tsingoni",
+        "department": "Mayotte",
+        "region": "Mayotte"
+      },
+      "ageDays": 13,
+      "rapidDrop": true,
+      "peakStart": "2026-12-22",
+      "peakEnd": "2026-12-24",
+      "recentStart": "2026-12-27",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 34,
+      "recentImpressions": 5,
+      "score": 87,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 34 impressions sur trois jours, puis 5 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0.143,
+      "focusQueries": [
+        "tsingoni",
+        "tsingoni mayotte"
+      ]
+    },
+    {
+      "url": "/articles/bons-plans/pass-alsace-hiver-2026-2027-est-il-rentable-en-famille-dans-le-haut-rhin/",
+      "title": "Pass’Alsace Hiver 2026-2027: est-il rentable en famille dans le Haut-Rhin ?",
+      "category": "bons-plans",
+      "publishedAt": "2026-12-11T08:04:06+01:00",
+      "location": {
+        "city": "",
+        "department": "Haut-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 20,
+      "rapidDrop": true,
+      "peakStart": "2026-12-13",
+      "peakEnd": "2026-12-15",
+      "recentStart": "2026-12-27",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 28,
+      "recentImpressions": 3,
+      "score": 75,
+      "signal": "uncertain",
+      "basis": "Visibilité récente : 28 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie. Diagnostic sur 0 requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.",
+      "commonQueries": 0,
+      "positionDelta": null,
+      "impressionRatio": 0,
+      "focusQueries": [
+        "pass alsace 2026"
+      ]
+    },
+    {
+      "url": "/articles/cuisine/cours-de-cuisine-parent-enfant-a-la-rochelle-classe-des-gourmets-ou-atelier-gourmand/",
+      "title": "Cours de cuisine parent-enfant à La Rochelle: Classe des Gourmets ou Atelier Gourmand ?",
+      "category": "cuisine",
+      "publishedAt": "2026-12-20T01:14:39+01:00",
+      "location": {
+        "city": "La Rochelle",
+        "department": "Charente-Maritime",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 11,
+      "rapidDrop": true,
+      "peakStart": "2026-12-22",
+      "peakEnd": "2026-12-24",
+      "recentStart": "2026-12-27",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 33,
+      "recentImpressions": 10,
+      "score": 69,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 33 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "cours de cuisine parent-enfant La Rochelle",
+        "atelier cuisine enfant Charente-Maritime",
+        "La Classe des Gourmets",
+        "L'atelier Gourmand Aytré"
+      ]
+    },
+    {
+      "url": "/articles/activites/le-lagon-de-mayotte-en-famille-choisir-sa-journee-en-bateau/",
+      "title": "Le lagon de Mayotte en famille: choisir sa journée en bateau",
+      "category": "activites",
+      "publishedAt": "2026-12-13T08:11:24+01:00",
+      "location": {
+        "city": "",
+        "department": "",
+        "region": "Mayotte"
+      },
+      "ageDays": 18,
+      "rapidDrop": true,
+      "peakStart": "2026-12-18",
+      "peakEnd": "2026-12-20",
+      "recentStart": "2026-12-27",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 30,
+      "recentImpressions": 10,
+      "score": 60,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 30 impressions sur trois jours, puis 10 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "lagon de Mayotte en famille",
+        "sortie bateau Mayotte",
+        "excursion avec enfants"
+      ]
+    },
+    {
+      "url": "/articles/maison/composter-en-charente-maritime-quelles-solutions-avec-ou-sans-jardin/",
+      "title": "Composter en Charente-Maritime: quelles solutions avec ou sans jardin ?",
+      "category": "maison",
+      "publishedAt": "2026-12-03T07:59:49+01:00",
+      "location": {
+        "city": "",
+        "department": "Charente-Maritime",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "ageDays": 28,
+      "rapidDrop": true,
+      "peakStart": "2026-12-07",
+      "peakEnd": "2026-12-09",
+      "recentStart": "2026-12-27",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 23,
+      "recentImpressions": 3,
+      "score": 60,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 3 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "compostage Charente-Maritime",
+        "composteur gratuit",
+        "tri des biodéchets",
+        "compostage partagé"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/lieux-d-accueil-enfants-parents-laep-dans-l-yonne-ou-aller-avec-un-enfant-de-moins-de-6-ans/",
+      "title": "Lieux d’accueil enfants-parents (LAEP) dans l'Yonne: où aller avec un enfant de moins de 6 ans?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-12-14T12:03:27+01:00",
+      "location": {
+        "city": "",
+        "department": "Yonne",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "ageDays": 17,
+      "rapidDrop": true,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-17",
+      "recentStart": "2026-12-27",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 23,
+      "recentImpressions": 8,
+      "score": 45,
+      "signal": "needs_query_check",
+      "basis": "Visibilité récente : 23 impressions sur trois jours, puis 8 sur les trois derniers jours consolidés; cause non établie.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "LAEP Yonne",
+        "lieu accueil enfants parents Yonne",
+        "LAEP Auxerre",
+        "Espaces Parenthèses Yonne Nord"
+      ]
+    },
+    {
+      "url": "/articles/evenements/grand-noel-2026-a-vaux-le-vicomte-en-famille-billets-animations-et-budget/",
+      "title": "Grand Noël 2026 à Vaux-le-Vicomte: quel billet choisir en famille ?",
+      "category": "evenements",
+      "publishedAt": "2026-10-20T22:29:05.320Z",
+      "location": {
+        "city": "Maincy",
+        "department": "Seine-et-Marne",
+        "region": "Île-de-France"
+      },
+      "ageDays": 72,
+      "rapidDrop": false,
+      "peakStart": "2026-12-16",
+      "peakEnd": "2026-12-22",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 1183,
+      "recentImpressions": 159,
+      "score": 1024,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Grand Noël Vaux-le-Vicomte 2026 famille",
+        "Vaux-le-Vicomte Noël 2026 billet enfant offert",
+        "Grand Noël Maincy patinoire Odyssée Nordique"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "publishedAt": "2026-09-24T05:57:30+02:00",
+      "location": {
+        "city": "Saint-Goazec",
+        "department": "Finistère",
+        "region": "Bretagne"
+      },
+      "ageDays": 98,
+      "rapidDrop": false,
+      "peakStart": "2026-12-06",
+      "peakEnd": "2026-12-12",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 1228,
+      "recentImpressions": 684,
+      "score": 544,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël à Trévarez 2026",
+        "Trévarez en famille"
+      ]
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "publishedAt": "2026-08-29T00:00:45+02:00",
+      "location": {
+        "city": "Paris",
+        "department": "Paris",
+        "region": "Île-de-France"
+      },
+      "ageDays": 124,
+      "rapidDrop": false,
+      "peakStart": "2026-12-16",
+      "peakEnd": "2026-12-22",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 3223,
+      "recentImpressions": 5122,
+      "score": 432.2,
+      "signal": "search_potential",
+      "basis": "Page visible avec 5122 impressions, 8 clics et une position moyenne de 8.058 sur sept jours; intention de recherche à examiner.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "transport Paris avec enfants",
+        "Paris Visite ou Navigo famille"
+      ]
+    },
+    {
+      "url": "/articles/evenements/noel-2026-a-villandry-spectacles-et-ateliers-a-choisir-selon-l-age/",
+      "title": "Noël 2026 à Villandry: décors, spectacle d'ombres et ateliers en famille",
+      "category": "evenements",
+      "publishedAt": "2026-10-27T10:35:41.159Z",
+      "location": {
+        "city": "Villandry",
+        "department": "Indre-et-Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "ageDays": 65,
+      "rapidDrop": false,
+      "peakStart": "2026-12-15",
+      "peakEnd": "2026-12-21",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 532,
+      "recentImpressions": 154,
+      "score": 378,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Noël Villandry 2026",
+        "spectacle La Plume bleue Villandry",
+        "Noël au Pays des Châteaux Villandry enfants"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/bus-et-ter-gratuits-a-lens-et-bethune-comment-utiliser-tadao-en-famille/",
+      "title": "Bus et TER gratuits à Lens et Béthune: comment utiliser Tadao en famille?",
+      "category": "vie-pratique",
+      "publishedAt": "2026-11-29T23:05:18+01:00",
+      "location": {
+        "city": "",
+        "department": "Pas-de-Calais",
+        "region": "Hauts-de-France"
+      },
+      "ageDays": 32,
+      "rapidDrop": false,
+      "peakStart": "2026-12-02",
+      "peakEnd": "2026-12-08",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 470,
+      "recentImpressions": 182,
+      "score": 288,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "Tadao gratuit 2026",
+        "bus gratuits Lens Béthune",
+        "TER gratuit Tadao Pass Pass",
+        "transport scolaire Pas-de-Calais"
+      ]
+    },
+    {
+      "url": "/articles/vie-pratique/parking-relais-a-strasbourg-en-famille-comment-choisir-son-p-r-et-son-forfait/",
+      "title": "Parking-relais à Strasbourg en famille: comment choisir son P+R et son forfait",
+      "category": "vie-pratique",
+      "publishedAt": "2026-10-01T04:01:15+02:00",
+      "location": {
+        "city": "Strasbourg",
+        "department": "Bas-Rhin",
+        "region": "Grand Est"
+      },
+      "ageDays": 91,
+      "rapidDrop": false,
+      "peakStart": "2026-12-16",
+      "peakEnd": "2026-12-22",
+      "recentStart": "2026-12-23",
+      "recentEnd": "2026-12-29",
+      "peakImpressions": 502,
+      "recentImpressions": 226,
+      "score": 276,
+      "signal": "needs_query_check",
+      "basis": "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      "commonQueries": null,
+      "positionDelta": null,
+      "impressionRatio": null,
+      "focusQueries": [
+        "parking relais Strasbourg famille",
+        "P+R Strasbourg tarif"
+      ]
+    }
+  ],
+  "strongPages": [
+    {
+      "url": "/articles/evenements/fetes-de-l-ours-2027-quelle-fete-choisir-en-famille-dans-les-pyrenees-orientales/",
+      "title": "Fêtes de l’Ours 2027: dates et fêtes junior dans les Pyrénées-Orientales",
+      "category": "evenements",
+      "recentImpressions": 514,
+      "recentClicks": 28,
+      "recentPosition": 2.749,
+      "retention": 1.382
+    },
+    {
+      "url": "/articles/cuisine/gaufres-seches-de-dunkerque-la-recette-des-etrennes-sans-alcool/",
+      "title": "Gaufres sèches de Dunkerque: la recette des étrennes sans alcool",
+      "category": "cuisine",
+      "recentImpressions": 1252,
+      "recentClicks": 18,
+      "recentPosition": 8.684,
+      "retention": 1.318
+    },
+    {
+      "url": "/articles/voyages/transports-a-paris-avec-des-enfants-quel-titre-choisir-pour-payer-juste/",
+      "title": "Métro à Paris avec des enfants: prix des tickets et forfaits en famille",
+      "category": "voyages",
+      "recentImpressions": 5122,
+      "recentClicks": 8,
+      "recentPosition": 8.058,
+      "retention": 1.589
+    },
+    {
+      "url": "/articles/vie-pratique/quel-ticket-twisto-choisir-a-caen-avec-des-enfants/",
+      "title": "Quel ticket Twisto choisir à Caen avec des enfants?",
+      "category": "vie-pratique",
+      "recentImpressions": 444,
+      "recentClicks": 8,
+      "recentPosition": 5.964,
+      "retention": 2.046
+    },
+    {
+      "url": "/articles/evenements/batiment-b-a-saint-denis-decouvrir-le-street-art-en-famille/",
+      "title": "Bâtiment B à Saint-Denis: découvrir le street art en famille",
+      "category": "evenements",
+      "recentImpressions": 154,
+      "recentClicks": 8,
+      "recentPosition": 6.221,
+      "retention": 1.108
+    },
+    {
+      "url": "/articles/vie-pratique/aller-a-la-neige-sans-voiture-depuis-nice-en-famille-les-bus-de-l-hiver-2026-2027/",
+      "title": "Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027",
+      "category": "vie-pratique",
+      "recentImpressions": 459,
+      "recentClicks": 7,
+      "recentPosition": 8.303,
+      "retention": 1.111
+    },
+    {
+      "url": "/articles/cuisine/ratte-du-touquet-eau-vapeur-ou-four-quelle-cuisson-choisir/",
+      "title": "Ratte du Touquet: eau, vapeur ou four, quelle cuisson choisir?",
+      "category": "cuisine",
+      "recentImpressions": 1001,
+      "recentClicks": 5,
+      "recentPosition": 7.894,
+      "retention": 2.4
+    },
+    {
+      "url": "/articles/evenements/fontaines-dansantes-d-hiver-a-metz-2026-2027-quand-voir-le-spectacle-avec-les-enfants/",
+      "title": "Fontaines dansantes d'hiver à Metz 2026-2027: dates, horaires et conseils en famille",
+      "category": "evenements",
+      "recentImpressions": 909,
+      "recentClicks": 5,
+      "recentPosition": 9.089,
+      "retention": 1.656
+    },
+    {
+      "url": "/articles/evenements/noel-a-trevarez-2026-en-famille-dates-horaires-et-reservation/",
+      "title": "Noël à Trévarez 2026 en famille: dates, horaires et réservation",
+      "category": "evenements",
+      "recentImpressions": 684,
+      "recentClicks": 5,
+      "recentPosition": 8.434,
+      "retention": 0.557
+    },
+    {
+      "url": "/articles/evenements/les-feeries-de-noel-2026-au-parc-andre-citroen-a-paris-parcours-lumineux-ou-patinoire-en-famille/",
+      "title": "Féeries de Noël 2026 à Paris: billets, patinoire et parcours en famille",
+      "category": "evenements",
+      "recentImpressions": 339,
+      "recentClicks": 5,
+      "recentPosition": 7.029,
+      "retention": 0.762
+    }
+  ],
+  "excluded": {
+    "expired": 264,
+    "cooling": 75
+  },
+  "warnings": [
+    "Diagnostics par requêtes : 5/5.",
+    "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement."
+  ]
+}
+
+## Module Radar embarqué
+
+Le code ci-dessous est fourni directement pour les calculs Radar nécessaires à ce passage. Ne va pas le relire dans un autre fichier.
+
+```javascript
+// Pure JavaScript: usable in Node or a connector orchestration runtime.
+const DAY = 86400000;
+const dayNumber = (date) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? ""))
+    throw new Error("Date GSC invalide.");
+  const value = Date.parse(`${date}T00:00:00Z`);
+  if (
+    !Number.isFinite(value) ||
+    new Date(value).toISOString().slice(0, 10) !== date
+  )
+    throw new Error("Date GSC invalide.");
+  return value / DAY;
+};
+const isoDay = (value) => new Date(value * DAY).toISOString().slice(0, 10);
+const round = (value) => Math.round(value * 1000) / 1000;
+export function unwrapRows(response) {
+  const value = response?.structuredContent ?? response;
+  if (response?.isError || (value.status && value.status !== "done"))
+    throw new Error("GSC indisponible ou traitement incomplet.");
+  const rows = Array.isArray(value) ? value : value.data;
+  if (
+    !Array.isArray(rows) ||
+    value.truncated === true ||
+    value.has_more === true ||
+    (value.total_rows !== undefined && value.total_rows !== rows.length)
+  )
+    throw new Error("Réponse GSC absente ou tronquée.");
+  // Conservative per-response threshold, not a claimed Windsor plan limit.
+  // Concatenated arrays are allowed after each response has been checked.
+  if (!Array.isArray(value) && rows.length >= 5000)
+    throw new Error(
+      "Réponse GSC potentiellement plafonnée; découper la période.",
+    );
+  if (rows.some((row) => row.search_type && row.search_type !== "web"))
+    throw new Error(
+      "Le périmètre Radar doit contenir seulement la recherche web.",
+    );
+  return rows;
+}
+export function canonicalPage(value) {
+  // Some connector runtimes do not expose the URL global.
+  if (typeof value !== "string") return undefined;
+  const path = value.replace(/^https?:\/\/(?:www\.)?fam-space\.fr(?=\/)/i, "");
+  if (!/^\/articles\/[^/?#]+\/[^/?#]+\/$/.test(path)) return undefined;
+  if (path.split("/").some((part) => part === "." || part === ".."))
+    return undefined;
+  return path;
+}
+// Un article rafraîchi par Radar reste en refroidissement 14 jours,
+// sauf relecture échue. Le snapshot GSC étant quotidien, ce contrôle
+// doit aussi s'appliquer au moment du choix, avec l'historique du jour.
+export function radarRefreshCooling(
+  history,
+  url,
+  { now = new Date().toISOString(), reviewAt } = {},
+) {
+  if (reviewAt && reviewAt <= now.slice(0, 10)) return false;
+  const lastRefresh = (Array.isArray(history) ? history : [])
+    .filter((item) => item.url === url && item.mode === "refresh")
+    .map((item) => item.publishedAt)
+    .sort()
+    .at(-1);
+  return Boolean(
+    lastRefresh && Date.parse(now) - Date.parse(lastRefresh) < 14 * DAY,
+  );
+}
+const metric = (row, name) => {
+  const value = Number(row[name]);
+  if (
+    row[name] === null ||
+    row[name] === undefined ||
+    !Number.isFinite(value) ||
+    value < 0
+  )
+    throw new Error(`Métrique GSC invalide: ${name}.`);
+  return value;
+};
+function addMetric(target, row) {
+  const impressions = metric(row, "impressions");
+  target.impressions += impressions;
+  target.clicks += metric(row, "clicks");
+  target.positionSum += impressions ? metric(row, "position") * impressions : 0;
+}
+const empty = () => ({ impressions: 0, clicks: 0, positionSum: 0 });
+const view = (sum, days = 7) => ({
+  impressions: round(sum.impressions),
+  clicks: round(sum.clicks),
+  impressionsPerDay: round(sum.impressions / days),
+  position: sum.impressions ? round(sum.positionSum / sum.impressions) : null,
+});
+function windowSum(days, start, end) {
+  const result = empty();
+  for (let date = start; date <= end; date++) {
+    const row = days.get(date);
+    if (row) for (const key of Object.keys(result)) result[key] += row[key];
+  }
+  return result;
+}
+export function buildRadarShortlist(
+  response,
+  catalog,
+  {
+    now = new Date().toISOString(),
+    siteRows,
+    from,
+    limit = 15,
+    history = [],
+  } = {},
+) {
+  const rows = unwrapRows(response);
+  const site = siteRows ? unwrapRows(siteRows) : rows;
+  if (!site.length)
+    throw new Error("GSC ne retourne aucune journée consolidée.");
+  const siteDays = site.map((row) => dayNumber(row.date));
+  const end = siteDays.reduce((max, date) => Math.max(max, date), -Infinity);
+  const observedStart = siteDays.reduce(
+    (min, date) => Math.min(min, date),
+    Infinity,
+  );
+  const today = dayNumber(now.slice(0, 10));
+  if (end > today || today - end > 7)
+    throw new Error(
+      "Données GSC trop anciennes ou datées dans le futur; aucun export historique de secours.",
+    );
+  // Never create comparison weeks before the first observed site day.
+  const start = from ? Math.max(dayNumber(from), observedStart) : observedStart;
+  if (!Number.isFinite(start) || end - start < 13)
+    throw new Error("Au moins 14 jours GSC sont nécessaires.");
+  const byPage = new Map();
+  for (const row of rows) {
+    const page = canonicalPage(row.page),
+      date = dayNumber(row.date);
+    if (!page || date < start || date > end) continue;
+    if (!byPage.has(page)) byPage.set(page, new Map());
+    const days = byPage.get(page);
+    if (!days.has(date)) days.set(date, empty());
+    addMetric(days.get(date), row);
+  }
+  const entries = [];
+  for (const article of catalog) {
+    const page = canonicalPage(article.url);
+    if (
+      !page ||
+      article.status === "draft" ||
+      Date.parse(article.publishedAt) > Date.parse(now)
+    )
+      continue;
+    const days = byPage.get(page) ?? new Map();
+    const publishedDay = dayNumber(article.publishedAt.slice(0, 10));
+    const firstDay = Math.max(start, publishedDay);
+    // Three days of growth followed by three consolidated days of decline
+    // can be detected before a new page has two full GSC weeks.
+    if (end - firstDay < 5) continue;
+    const recent = windowSum(days, end - 6, end);
+    const recent3 = windowSum(days, end - 2, end);
+    let peak3 = empty(), peak3Start = firstDay;
+    for (let first = firstDay; first + 2 < end - 2; first++) {
+      const sum = windowSum(days, first, first + 2);
+      if (sum.impressions > peak3.impressions) {
+        peak3 = sum;
+        peak3Start = first;
+      }
+    }
+    let peak7 = empty(), peak7Start = firstDay;
+    if (end - firstDay >= 13) {
+      for (let first = firstDay; first + 6 < end - 6; first++) {
+        const sum = windowSum(days, first, first + 6);
+        if (sum.impressions > peak7.impressions) {
+          peak7 = sum;
+          peak7Start = first;
+        }
+      }
+    }
+    const total = windowSum(days, firstDay, end);
+    const expired = Boolean(
+      article.eventEndsAt && article.eventEndsAt < now.slice(0, 10),
+    );
+    const reviewDue = Boolean(
+      article.reviewAt && article.reviewAt <= now.slice(0, 10),
+    );
+    const cooling = radarRefreshCooling(history, page, {
+      now,
+      reviewAt: article.reviewAt,
+    });
+    const ageDays = today - publishedDay;
+    const firstVisible = [...days]
+      .filter(([date, values]) => date >= firstDay && values.impressions > 0)
+      .map(([date]) => date)
+      .sort((a, b) => a - b)[0];
+    const newlyVisible =
+      ageDays <= 30 ||
+      (firstVisible !== undefined && firstVisible > start && end - firstVisible <= 21);
+    const rapidDrop =
+      newlyVisible &&
+      peak3.impressions >= 20 &&
+      peak3.impressions - recent3.impressions >= 15 &&
+      recent3.impressions <= peak3.impressions * 0.35;
+    const weeklyDecline = end - firstDay >= 13
+      ? Math.max(0, peak7.impressions - recent.impressions) *
+        Math.min(1, peak7.impressions / 35) *
+        Math.min(1, total.impressions / 50)
+      : 0;
+    const rapidScore = rapidDrop ? (peak3.impressions - recent3.impressions) * 3 : 0;
+    const recentPosition = recent.impressions
+      ? recent.positionSum / recent.impressions
+      : null;
+    const clickPotentialScore =
+      end - firstDay >= 13 && recentPosition !== null && recentPosition <= 10
+        ? Math.max(0, recent.impressions * 0.01 - recent.clicks) * 10
+        : 0;
+    const searchPotential =
+      !rapidDrop && clickPotentialScore > weeklyDecline && clickPotentialScore > 0;
+    const score =
+      expired || cooling
+        ? 0
+        : Math.max(
+            rapidScore,
+            weeklyDecline,
+            clickPotentialScore,
+            // Relecture échue : priorité réelle, pas un simple bonus.
+            reviewDue ? 150 : 0,
+          );
+    // Recent pages must use available, non-overlapping three-day windows.
+    const shortWindow = rapidDrop || end - firstDay < 13;
+    const peak = shortWindow ? peak3 : peak7;
+    const peakStart = shortWindow ? peak3Start : peak7Start;
+    const peakDays = shortWindow ? 3 : 7;
+    const comparedRecent = shortWindow ? recent3 : recent;
+    const comparedRecentStart = shortWindow ? end - 2 : end - 6;
+    const retention = peak.impressions
+      ? comparedRecent.impressions / peak.impressions
+      : 1;
+    entries.push({
+      url: page,
+      title: article.title,
+      category: article.category,
+      location: article.location,
+      keywords: article.keywords ?? article.topic?.keywords ?? [],
+      publishedAt: article.publishedAt,
+      eventEndsAt: article.eventEndsAt,
+      reviewAt: article.reviewAt,
+      expired,
+      cooling,
+      reviewDue,
+      ageDays,
+      rapidDrop,
+      peakStart: isoDay(peakStart),
+      peakEnd: isoDay(peakStart + peakDays - 1),
+      recentStart: isoDay(comparedRecentStart),
+      recentEnd: isoDay(end),
+      peak: view(peak, peakDays),
+      recent: view(comparedRecent, peakDays),
+      retention: round(retention),
+      score: round(score),
+      signal: searchPotential ? "search_potential" : "needs_query_check",
+      basis: rapidDrop
+        ? `Visibilité récente : ${round(peak3.impressions)} impressions sur trois jours, puis ${round(recent3.impressions)} sur les trois derniers jours consolidés; cause non établie.`
+        : "Baisse d'impressions possible; cause non établie, diagnostic par requêtes à effectuer.",
+      ...(searchPotential
+        ? {
+            basis: `Page visible avec ${round(recent.impressions)} impressions, ${round(recent.clicks)} clics et une position moyenne de ${round(recentPosition)} sur sept jours; intention de recherche à examiner.`,
+            commonQueries: null,
+            positionDelta: null,
+            impressionRatio: null,
+            focusQueries: (Array.isArray(article.keywords)
+              ? article.keywords
+              : Array.isArray(article.topic?.keywords)
+                ? article.topic.keywords
+                : []
+            ).slice(0, 5),
+          }
+        : {}),
+    });
+  }
+  return {
+    schemaVersion: 1,
+    retrievedAt: now,
+    dataThrough: isoDay(end),
+    from: isoDay(start),
+    caveat:
+      "Les lignes absentes valent zéro dans les données retournées. GSC peut masquer des requêtes; les signaux ne prouvent ni désindexation ni causalité.",
+    refresh: entries
+      .filter((item) => item.score > 0)
+      .sort((a, b) =>
+        Number(b.rapidDrop && b.category !== "evenements") -
+          Number(a.rapidDrop && a.category !== "evenements") ||
+        Number(b.rapidDrop) - Number(a.rapidDrop) ||
+        b.score - a.score ||
+        a.url.localeCompare(b.url))
+      .slice(0, limit),
+    strongPages: entries
+      .filter(
+        (item) =>
+          !item.expired &&
+          item.recent.impressions >= 35 &&
+          item.retention >= 0.5,
+      )
+      .sort(
+        (a, b) =>
+          b.recent.clicks - a.recent.clicks ||
+          b.recent.impressions - a.recent.impressions ||
+          a.url.localeCompare(b.url),
+      )
+      .slice(0, 10),
+    excluded: {
+      expired: entries.filter((item) => item.expired).length,
+      cooling: entries.filter((item) => item.cooling).length,
+    },
+  };
+}
+export function diagnoseQueries(peakResponse, recentResponse) {
+  const aggregate = (response) => {
+    const result = new Map();
+    for (const row of unwrapRows(response)) {
+      if (typeof row.query !== "string")
+        throw new Error("Requête GSC manquante.");
+      if (!result.has(row.query)) result.set(row.query, empty());
+      addMetric(result.get(row.query), row);
+    }
+    return result;
+  };
+  const peak = aggregate(peakResponse),
+    recent = aggregate(recentResponse);
+  const common = [...peak.keys()].filter(
+    (query) =>
+      peak.get(query).impressions >= 10 &&
+      (recent.get(query)?.impressions ?? 0) >= 3,
+  );
+  let weight = 0,
+    change = 0;
+  for (const query of common) {
+    const first = peak.get(query),
+      last = recent.get(query);
+    const w = Math.min(first.impressions, last.impressions);
+    weight += w;
+    change +=
+      w *
+      (last.positionSum / last.impressions -
+        first.positionSum / first.impressions);
+  }
+  const delta = weight ? change / weight : null;
+  const total = (values) =>
+    [...values.values()].reduce((sum, item) => sum + item.impressions, 0);
+  const ratio = total(peak) ? total(recent) / total(peak) : null;
+  return {
+    signal:
+      delta !== null && delta >= 3
+        ? "rank_loss"
+        : delta !== null &&
+            Math.abs(delta) <= 2 &&
+            ratio !== null &&
+            ratio <= 0.25
+          ? "coverage_loss"
+          : "uncertain",
+    commonQueries: common.length,
+    positionDelta: delta === null ? null : round(delta),
+    impressionRatio: ratio === null ? null : round(ratio),
+    queries: [...new Set([...peak.keys(), ...recent.keys()])]
+      .map((query) => ({
+        query,
+        peak: view(peak.get(query) ?? empty()),
+        recent: view(recent.get(query) ?? empty()),
+      }))
+      .sort((a, b) => b.peak.impressions - a.peak.impressions),
+    caveat:
+      "coverage_loss désigne une baisse d'exposition observée, pas une preuve de désindexation. Les requêtes masquées et la saisonnalité limitent le diagnostic.",
+  };
+}
+// The shortlist ranks pages; only per-page query rows can establish a diagnosis.
+export function attachRadarQueryDiagnosis(item, peakResponse, recentResponse) {
+  const diagnosis = diagnoseQueries(peakResponse, recentResponse);
+  const signal =
+    item.signal === "search_potential" && diagnosis.signal === "uncertain"
+      ? "search_potential"
+      : diagnosis.signal;
+  const priority = (query) => {
+    const lostImpressions = Math.max(0, query.peak.impressions - query.recent.impressions);
+    const lostPositions =
+      query.peak.position !== null && query.recent.position !== null
+        ? Math.max(0, query.recent.position - query.peak.position)
+        : 0;
+    if (signal === "rank_loss")
+      return query.peak.impressions >= 10 && query.recent.impressions >= 3
+        ? lostPositions * Math.min(query.peak.impressions, query.recent.impressions)
+        : 0;
+    if (signal === "search_potential") return query.recent.impressions;
+    return lostImpressions;
+  };
+  const relevantQueries = diagnosis.queries
+    .filter((query) => signal !== "rank_loss" || priority(query) > 0)
+    .sort((a, b) => priority(b) - priority(a) || b.peak.impressions - a.peak.impressions)
+    .slice(0, 5)
+    .map(({ query }) => query);
+  const basis =
+    item.basis + " " +
+    (signal === "rank_loss"
+      ? `Recul moyen de ${diagnosis.positionDelta} positions sur ${diagnosis.commonQueries} requête(s) comparable(s).`
+      : signal === "coverage_loss"
+        ? `Baisse d'exposition sur les requêtes visibles (ratio ${diagnosis.impressionRatio}), sans recul de classement comparable établi.`
+        : signal === "search_potential"
+          ? "Les requêtes visibles ne démontrent pas une perte de classement."
+          : `Diagnostic sur ${diagnosis.commonQueries} requête(s) comparable(s) : cause de la baisse non établie; vérifier une lacune éditoriale indépendante.`);
+  return {
+    ...item,
+    signal,
+    basis,
+    commonQueries: diagnosis.commonQueries,
+    positionDelta: diagnosis.positionDelta,
+    impressionRatio: diagnosis.impressionRatio,
+    focusQueries: relevantQueries.length ? relevantQueries : item.focusQueries ?? [],
+  };
+}
+
+
+/** Prepare one compact snapshot from one shortlist and per-page query responses. */
+export function buildRadarSnapshot(pageRows, catalog, options = {}, queryPairs = []) {
+  const shortlist = buildRadarShortlist(pageRows, catalog, options);
+  const pairs = new Map(queryPairs.map((pair) => [canonicalPage(pair.url), pair]));
+  const refresh = shortlist.refresh.map((candidate, index) => {
+    const pair = index < 5 ? pairs.get(candidate.url) : undefined;
+    const item = pair
+      ? attachRadarQueryDiagnosis(candidate, pair.peakQueries, pair.recentQueries)
+      : candidate;
+    return {
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      publishedAt: item.publishedAt,
+      location: item.location,
+      ageDays: item.ageDays,
+      rapidDrop: item.rapidDrop,
+      peakStart: item.peakStart,
+      peakEnd: item.peakEnd,
+      recentStart: item.recentStart,
+      recentEnd: item.recentEnd,
+      peakImpressions: item.peak.impressions,
+      recentImpressions: item.recent.impressions,
+      score: item.score,
+      signal: item.signal,
+      basis: item.basis,
+      commonQueries: item.commonQueries ?? null,
+      positionDelta: item.positionDelta ?? null,
+      impressionRatio: item.impressionRatio ?? null,
+      focusQueries: item.focusQueries ?? item.keywords.slice(0, 5),
+    };
+  });
+  return {
+    schemaVersion: 1,
+    generatedAt: options.now ?? new Date().toISOString(),
+    dataThrough: shortlist.dataThrough,
+    from: shortlist.from,
+    refresh,
+    strongPages: shortlist.strongPages.map((item) => ({
+      url: item.url,
+      title: item.title,
+      category: item.category,
+      recentImpressions: item.recent.impressions,
+      recentClicks: item.recent.clicks,
+      recentPosition: item.recent.position,
+      retention: item.retention,
+    })),
+    excluded: shortlist.excluded,
+    warnings: [
+      ...(options.warnings ?? []),
+      `Diagnostics par requêtes : ${refresh.slice(0, 5).filter((item) => item.signal !== "needs_query_check" && item.commonQueries !== null).length}/${Math.min(5, refresh.length)}.`,
+      "Les baisses d'impressions ne prouvent ni désindexation ni perte de classement.",
+    ],
+  };
+}
+
+const STOP = new Set(
+  "avec pour dans sans famille familles enfant enfants tarif tarifs duree conseil conseils visite visiter billet billets activite activites sortie sorties evenement evenements preparation pratique pratiques autour leur leurs aussi quoi comment quel quelle quelles quels quand faire partir 2026 2027".split(
+    " ",
+  ),
+);
+const words = (value) =>
+  new Set(
+    String(value)
+      .replace(/œ/g, "oe")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length >= 3 && !STOP.has(word)),
+  );
+export function probableDuplicates(subject, catalog, limit = 5) {
+  const terms = words(
+    [
+      subject.title,
+      ...(subject.keywords ?? subject.topic?.keywords ?? []),
+    ].join(" "),
+  );
+  return catalog
+    .filter(
+      (article) => canonicalPage(article.url) !== canonicalPage(subject.url),
+    )
+    .map((article) => {
+      const candidate = words(
+        [
+          article.title,
+          ...(article.keywords ?? article.topic?.keywords ?? []),
+        ].join(" "),
+      );
+      const shared = [...terms].filter((word) => candidate.has(word));
+      const sameCity = Boolean(
+        subject.location?.city &&
+          subject.location.city === article.location?.city,
+      );
+      const sameDepartment = Boolean(
+        subject.location?.department &&
+          subject.location.department === article.location?.department,
+      );
+      return {
+        url: article.url,
+        title: article.title,
+        location: article.location,
+        sharedTerms: shared,
+        score:
+          shared.length / Math.max(1, new Set([...terms, ...candidate]).size) +
+          (sameCity ? 0.2 : sameDepartment ? 0.1 : 0),
+      };
+    })
+    .filter(
+      (item) =>
+        item.sharedTerms.length >= 2 ||
+        (item.sharedTerms.length === 1 && item.sharedTerms[0].length >= 6),
+    )
+    .sort((a, b) => b.score - a.score || a.url.localeCompare(b.url))
+    .slice(0, limit);
+}
+```
+
+## Résultat attendu
+
+Actualise uniquement radar-gsc-snapshot.json sur la branche main de DevWeb13/fam-space-actions-bridge avec le snapshot compact décrit ci-dessus, puis termine ce passage. Ne choisis aucune mission Radar dans la même exécution et ne modifie aucun autre fichier interne.
