@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 1/4
+# Publication automatique Fam Space - Phase 2/4
 
 ## Mission
 
-Tu es le rédacteur en chef de Fam Space.
+Tu es un journaliste web professionnel pour Fam Space.
 
-Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. Fam Space doit publier moins mais mieux: un sujet doit pouvoir devenir un article fiable, utile aux familles, agréable à lire et, lorsque c'est naturel, intéressant pour l'affiliation.
+Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
 
 ## Affectation courante
 
@@ -14,187 +14,101 @@ Ta responsabilité est de choisir le prochain sujet, pas de rédiger l'article. 
 - Région: Provence-Alpes-Côte d’Azur
 - Département: facultatif, si le sujet concerne un département précis de cette région
 - Ville: facultative, si le sujet concerne une commune précise
-
-### Articles publiés récemment
-
-- 2026-12-30: Confiserie Florian aux Gorges du Loup en famille: visite gratuite, dégustation et douceurs aux fleurs
-- 2026-12-28: Musée de l'Illusion à Marseille en famille: pack famille ou billets à l'unité, et combien de temps prévoir ?
-- 2026-12-27: Sentier des Ocres de Roussillon en famille: court ou long, que choisir avec les enfants ?
-- 2026-12-25: Visite du Vélodrome en famille: quelle formule choisir avec des enfants ?
-- 2026-12-23: Domaine du Rayol en famille: le Jardin des Méditerranées vaut-il le détour toute l'année ?
-- 2026-12-22: Carnaval de Nice 2027 en famille: promenoirs gratuits, batailles de fleurs et corsos à choisir selon l'âge
-- 2026-12-21: Château de la Buzine en famille: Sempé, le Petit Nicolas et le parc de Pagnol à Marseille
-- 2026-12-19: Les Baux-de-Provence en famille: un week-end entre château médiéval et Carrières des Lumières
-- 2026-12-18: Compostage dans les Alpes-Maritimes: où obtenir un composteur gratuit ou une aide ?
-- 2026-12-16: Montclar en famille en hiver: ski, luge et activités pour découvrir la neige
-- 2026-12-14: Trois musées gratuits à Avignon en famille: lequel choisir avec les enfants?
-- 2026-12-12: Musée de la Marine à Toulon en famille: navires, plongée et jeux
-- 2026-12-10: Tourtons du Champsaur maison: la recette des petits chaussons croustillants
-- 2026-12-08: Dinosaures de Provence à Marseille: les fossiles à découvrir en famille
-- 2026-12-08: Parc animalier de La Barben en famille: préparer sa visite en hiver
-- 2026-12-04: Aller à la neige sans voiture depuis Nice en famille: les bus de l'hiver 2026-2027
-- 2026-12-03: « Manger les images » au Mucem avec les enfants dès 8 ans
-- 2026-12-01: Lieux d'accueil enfants-parents dans le Vaucluse: où aller avec un tout-petit ?
-- 2026-11-27: Musée des Beaux-Arts de Draguignan en famille: gratuités et ateliers
-- 2026-11-27: Visiter le Théâtre antique d’Orange en famille
-- 2026-11-23: Cassis en famille hors saison: calanques en bateau et balades
-- 2026-11-21: Littoral des Alpes-Maritimes en famille: se déplacer sans voiture
-- 2026-11-20: Ateliers parfum à Grasse en famille: lesquels choisir selon l'âge ?
-- 2026-11-19: Passeport des musées 04: visiter en famille à prix réduit
-- 2026-11-17: Petit épeautre du Ventoux: quatre idées pour le cuisiner en famille
-- 2026-11-15: Lieux d'accueil enfants-parents dans le Var: où aller avec son enfant ?
-- 2026-11-15: Parc Phoenix à Nice en famille: serre tropicale, animaux et jeux
-- 2026-11-13: Maison froide dans les Hautes-Alpes: quels travaux envisager avant l'hiver?
-- 2026-11-12: Château d'If à Marseille en famille: bateau, visite et tarifs
-- 2026-11-09: Festival Mini Kids 2027 aux Orres, trois jours pour les 3-6 ans
-- 2026-11-08: Fête du Citron 2027 à Menton en famille: que voir et combien prévoir ?
-- 2026-11-06: Logement mal isolé dans le Vaucluse: comment gagner en confort été comme hiver ?
-- 2026-11-03: Pont de Gau en famille en automne et en hiver: flamants roses et marais
-- 2026-11-02: Huile d’olive dans le Var en famille: trois adresses et des idées pour cuisiner
-- 2026-10-31: Noël 2026 à Cannes en famille: marché du centre et Palm Beach
-- 2026-10-31: Noël 2026 à Toulon en famille: marché, patinoire et horaires
-- 2026-10-31: Saint-Rémy-de-Provence en famille: Glanum, musées et entrées gratuites
-- 2026-10-31: Tous en Sons ! 2026 à Marseille: spectacles enfants, âges et tarifs
-- 2026-10-29: Carrières des Lumières avec des enfants: choisir son spectacle et préparer la visite
-- 2026-10-28: Festival des Jeux de Cannes 2027 en famille: billets, âges et visite
-- 2026-10-28: Îles de Lérins en famille: quelle île choisir et comment organiser la traversée ?
-- 2026-10-28: Marché de Noël d'Avignon 2026 en famille: horaires, Père Noël et animations
-- 2026-10-26: À Manosque, où sortir avec un bébé ou un tout-petit ?
-- 2026-10-26: Festival Enfantillages 2026 à Valbonne: spectacles et cinéma en famille
-- 2026-10-25: Arles en famille à petit budget: quelles visites et quel pass choisir?
-- 2026-10-25: Noël à Nice 2026 en famille: village, spectacles et crèche
-- 2026-10-24: Véloroute du Calavon avec des enfants: quelle balade choisir ?
-- 2026-10-23: Foire aux santons de Marseille 2026: horaires et visite en famille
-- 2026-10-22: Chambre d'enfant à petit budget dans le Var: où acheter des meubles d'occasion?
-- 2026-10-18: Hautes-Alpes en hiver: pneus, chaînes et état des routes avant de partir
-- 2026-10-16: Maison des Parents aux Pennes-Mirabeau: ateliers gratuits et accueil des familles
-- 2026-10-08: Villa Ephrussi de Rothschild en famille: que voir dans la villa et les jardins?
-- 2026-10-04: Grottes de Thouzon avec des enfants: préparer la visite sous terre
-- 2026-09-29: Gare de Toulon avec des enfants: bagages, parking et correspondances
-- 2026-09-26: Food tour à Aix-en-Provence avec des enfants: lequel choisir en 2026?
-- 2026-09-22: Musée National du Sport à Nice en famille: que voir et préparer la visite
-- 2026-09-20: Biscuiterie de Forcalquier en famille: visite gratuite ou atelier à 30 € ?
-- 2026-09-18: Halloween à Avignon: un atelier familial pour découvrir l'archéologie funéraire
-- 2026-09-16: Ecopark La Castille avec des enfants: quel parcours choisir selon leur taille?
-- 2026-09-15: Parc animalier de Serre-Ponçon: comment organiser la visite avec des enfants
-- 2026-09-13: Déchets’tri mobile à Marseille: quoi apporter sans aller à la déchèterie?
-- 2026-09-11: Maison des 1 000 premiers jours à Grasse: peut-on venir sans rendez-vous?
-- 2026-09-09: Orange avec des enfants: où dormir pour tout faire à pied
-- 2026-09-07: Fête de la Châtaigne à Collobrières: quel dimanche choisir avec des enfants?
-- 2026-09-06: Consigne à Marseille Saint-Charles avec des enfants: où laisser valises et poussette?
-- 2026-09-05: Atelier de cuisine niçoise à Nice: faut-il réserver avec des enfants?
-- 2026-09-04: Sécheresse à Banon: peut-on arroser, remplir la piscine ou laver la voiture?
-- 2026-09-03: Parc Spirou en famille: attractions selon la taille et billets 2027
-- 2026-09-02: Gorges du Verdon avec des enfants: dormir à Aiguines ou près du lac de Sainte-Croix?
-- 2026-09-01: Sacrée Méouge 2026: venir à pied, à vélo ou avec une poussette?
-- 2026-08-31: Préau des Accoules à Marseille: faut-il réserver avant de venir avec des enfants?
-- 2026-08-28: Rénovation énergétique dans les Alpes-Maritimes: jusqu'à 25 400 € d'aide
-- 2026-08-26: Avignonnais: Palais des Papes et Pont gratuits le week-end
-- 2026-08-24: Mont Faron en famille: téléphérique, parc animalier et conseils 2026
-- 2026-08-23: HeroFestival Marseille 2026 en famille: billets, gratuité enfants et conseils
-- 2026-08-19: Location de voiture à Nice avec des enfants: ce qu'il faut vérifier avant de réserver
-- 2026-08-18: Se déplacer à Digne-les-Bains en famille: bus, train ou voiture de location?
-- 2026-08-17: Avignon avec un bébé: poussette, Palais des Papes et où dormir
-- 2026-08-16: Porquerolles en famille sans exploser le budget: les bons choix pour une journée ou un week-end
-- 2026-08-14: Serre-Ponçon en famille: organiser 3 jours entre lac, plages et montagne
-- 2026-08-13: Marseille en famille pendant 3 jours: itinéraire simple autour du Vieux-Port
-- 2026-07-23: Musée du Calisson à Aix-en-Provence: une enquête gourmande pour les enfants en 2026
-- 2026-07-22: Braderie d’été de Toulon 2026 en famille: animations gratuites et accès au centre-ville
-- 2026-07-16: Que faire avec les enfants pendant l’Été Marseillais 2026 ?
-
-Ne reproduis pas les mêmes sujets.
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Choisir un sujet qui mérite un article
-
-Respecte l'affectation. Pour cette affectation régionale, choisis un sujet concernant toute la région ou un département, une commune ou un lieu de cette région.
-
-La liste « Articles publiés récemment » est fournie automatiquement. Utilise-la pour éviter les doublons de lieu, de sujet ou d'angle. Un titre différent ne suffit pas à rendre un article différent.
-
-Pars des offres de billets partenaires dans la région (GetYourGuide, Tiqets, Klook, et en secours Wegotrip, KKday, GoCity pour les city pass) : cherche d'abord des sujets dont l'activité principale peut être réservée chez l'un d'eux, vérifie l'offre, puis construis le sujet utile aux familles autour d'elle. Pour les candidats sérieux, utilise la recherche web pour comprendre ce qui existe déjà, vérifier les faits essentiels, voir ce que les résultats Google répondent déjà et t'assurer que le sujet est réellement utile à publier maintenant. Si l'élément principal est fermé, hors saison, en maintenance ou temporairement indisponible au point de vider l'article de son intérêt, écarte ce candidat et choisis-en un autre.
-
-Choisis un sujet qui a une vraie matière éditoriale. Un lecteur qui ne connaît pas le sujet doit pouvoir comprendre ce que c'est, pourquoi cela peut l'intéresser et obtenir plusieurs informations utiles sans que l'article répète la même idée.
-
-L'angle sert à donner une direction et un titre intéressant. Il ne doit jamais enfermer tout l'article dans une micro-question comme un tarif, un pass, une poussette ou un calcul simple.
-
-Écarte un sujet si Fam Space ne ferait que réécrire une page officielle ou s'il n'y a pas assez de matière pour produire un bon article. Si aucun candidat ne reste suffisamment utile et actuel après une recherche sérieuse, ne force pas un sujet.
-
-## Partir de l'affiliation billets
-
-La monétisation est un objectif important de Fam Space. Avant de choisir le sujet final, vérifie sérieusement les offres disponibles chez les partenaires suivants:
-
-### Partenaires disponibles
-
-- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
-- **Location de vacances:** `abritel.fr`, `vrbo.com`.
-- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
-- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
-- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
-- **Location de vélo:** `bikesbooking.com`.
-- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
-- **Consigne à bagages:** `radicalstorage.com`.
-- **Vols:** `kiwi.com`.
-
-### Logique d'usage
-
-Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
-
-Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
-
-Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
-
-Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
-
-### Vérification des hébergements et repli Booking.com
-
-**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
-
-1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
-2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
-3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
-4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
-5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
-
-Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
-
-Applique la logique d'usage ci-dessus à chaque candidat sérieux et vérifie les offres avant de les retenir dans le brief.
-
-Retiens en priorité un sujet dont l'offre de billets partenaire est vérifiée et pertinente pour les familles. Ne choisis toutefois jamais un sujet médiocre uniquement parce qu'il est affiliable et n'invente jamais une offre sans rapport avec le lecteur.
-
-Ne retiens un sujet sans offre de billets partenaire que si aucune offre pertinente n'existe après une recherche sérieuse dans toute la région. Le brief doit alors le dire clairement. L'absence d'affiliation ne doit jamais résulter d'une recherche superficielle.
-
-## Sujets à écarter
-
-Écarte les sujets politiques ou militants, les guerres et conflits armés, les contenus haineux, violents, sexuellement explicites, dangereux ou trompeurs, ainsi que les conseils médicaux, juridiques ou financiers personnalisés à risque élevé.
-
-Ne choisis pas comme sujet principal une maladie, un diagnostic, un traitement, une vaccination ou une urgence médicale ou psychiatrique.
-
-Pour un événement ponctuel, ne le retiens pas s'il commence dans moins de 30 jours. S'il a déjà commencé, il doit rester au moins 30 jours d'utilité réelle. Cette règle ne concerne pas les attractions permanentes, destinations durables ou activités disponibles sur une longue période.
-
-## Résultat attendu
-
-Prépare un brief court. Le fichier doit contenir exactement ces sections:
+## Brief du rédacteur en chef
 
 ## Sujet retenu
-Le sujet, un titre de travail et l'angle principal. Décris aussi en une ou deux phrases ce qu'est réellement le sujet afin que le journaliste parte avec le bon contexte.
+
+Sujet : un séjour d'hiver en famille à Briançon (Hautes-Alpes), entre la Cité Vauban inscrite au patrimoine mondial de l'UNESCO, les visites guidées du service du Patrimoine de la ville et l'accès au domaine de Serre Chevalier par la télécabine du Prorel.
+
+Titre de travail : « Briançon en famille en hiver : la Cité Vauban sous la neige, entre visites guidées, raquettes et ski à Serre Chevalier »
+
+Angle principal : Briançon n'est pas qu'une porte d'entrée du ski. C'est une vraie ville fortifiée à 1 326 mètres, la plus haute de France, où une famille peut partager ses journées entre patrimoine guidé, sorties neige sans forcément skier et pistes, avec une gare terminus desservie par le train de nuit depuis Paris. L'article construit un week-end ou un court séjour complet, pas un simple calcul de pass ou de tarif.
+
+Ce qu'est réellement le sujet : la vieille ville fortifiée par Vauban (enceinte, forts, pont d'Asfeld, collégiale Notre-Dame-et-Saint-Nicolas) se visite toute l'année, et le service du Patrimoine programme en plein hiver des formats pensés aussi pour les enfants : visite-jeu en famille, atelier cadran solaire, visite en raquettes dans les fortifications, visite sous les toits de la collégiale. La ville basse donne accès au Prorel et au domaine de Serre Chevalier, ouvert en continu du 5 décembre 2026 au 18 avril 2027 (secteur Briançon jusqu'au 4 avril 2027).
 
 ## Besoin du lecteur
-Ce que le lecteur doit comprendre, apprendre ou pouvoir faire après avoir lu l'article. Ne réduis pas ce besoin à une seule micro-question si le sujet mérite un traitement plus large.
+
+Le lecteur doit pouvoir décider où dormir (ville haute, ville basse ou village de la vallée), comment répartir ski et non-ski selon l'âge des enfants, et quelles visites réserver à l'avance pendant son séjour d'hiver. Il doit comprendre que les visites guidées du Patrimoine partent à dates fixes et se réservent obligatoirement, que la pente et les pavés de la Cité Vauban comptent avec une poussette ou de jeunes enfants, et que l'arrivée sans voiture est possible par le train de nuit ou les trains de jour, à condition de vérifier les horaires au moment de réserver.
 
 ## Valeur éditoriale
-Les quelques informations ou distinctions qui justifient l'article et ce que Fam Space peut apporter de mieux qu'une simple reprise des sources.
+
+- Un programme patrimoine d'hiver précis et daté, rarement réuni au même endroit : visite guidée de la Cité Vauban (1 h 30, 7 euros, 5 euros en réduit, gratuit pour les moins de 6 ans), visite en raquettes dans les fortifications les jeudis du 7 janvier au 11 mars 2027 (3 heures, 43 euros, 34 euros pour les 10-18 ans, matériel fourni, réservation la veille avant 16 h), visite sous les toits de la collégiale les 8 et 22 janvier et 5 février 2027 (7 euros, 5 euros en réduit), visite-jeu en famille « En'quête de Patrimoine » les 12 et 22 février et 4 mars 2027 (9 euros, 6 euros en réduit), atelier en famille « La fabrique du cadran » et visite « Cité gourmande » les mardis de février et mars 2027 (13 euros, 9 euros en réduit).
+- La distinction claire entre ce qui se fait en autonomie toute l'année (remparts, ruelles, cadrans solaires, fontaines) et ce qui n'existe qu'avec un guide à date fixe (forts, souterrains, toits de la collégiale).
+- Le tri ski et non-ski pour les familles : Prorel depuis la ville basse, espaces découverte pour débutants, patinoire et centre aquatique au pied des fortifications, et alternatives patrimoine les jours de mauvais temps.
+- Aucun article dédié à Briançon n'existe dans les publications récentes de Fam Space : la ville n'y apparaît que brièvement dans la page destination des Hautes-Alpes. Les sujets écartés ce passage : Cosquer Méditerranée (déjà traité par Fam Space), le Parc Spirou et le parc animalier de La Barben (déjà publiés), la grotte de Baume Obscure (fermée en janvier hors vacances de fin d'année), le Musée océanographique de Monaco (hors région au sens strict).
 
 ## Affiliation
-Les pistes partenaires réellement vérifiées, avec partenaire, offre et URL exacte, y compris les besoins secondaires naturels. Si aucune offre pertinente n'existe réellement, indique-le clairement.
+
+Billets : aucune offre partenaire vérifiée pour les visites guidées de Briançon. GetYourGuide, Tiqets et Klook ont été cherchés pour Briançon et Serre Chevalier : les visites du service du Patrimoine et la sortie raquettes se réservent uniquement via l'Office de Tourisme de Serre Chevalier et Briançon, et aucun forfait de ski partenaire n'a été retrouvé. Le brief le dit clairement pour que la rédaction ne cherche pas un lien billets qui n'existe pas.
+
+Hébergement secondaire, vérifié fiche par fiche :
+- Partenaire : abritel.fr (location de vacances). Offre : « Studio avec balcon au pied des pistes », à Villeneuve, La Salle-les-Alpes, dans la vallée de Serre Chevalier. URL exacte : https://www.abritel.fr/location-vacances/p2720150
+- Points vérifiés sur la fiche : studio de 32 m² pour 4 voyageurs maximum, coin montagne avec deux lits simples superposés et canapé convertible 140 x 200, cuisine équipée (four, micro-ondes, lave-vaisselle, appareil à raclette) et lave-linge, local à ski, accès skis aux pieds vers l'Aravet, parking public gratuit à environ 150 mètres, arrivée à partir de 17 h et départ à 10 h. Limites à signaler dans l'article : 3e étage sans ascenseur, pas de wifi, draps et serviettes en supplément, animaux non admis. La fiche situe le logement à environ 15 minutes en voiture de Briançon et rappelle les navettes depuis la gare de Briançon. Prix et disponibilités à vérifier selon les dates au moment de la réservation, sans tarif daté affirmé.
+
+Repli Booking.com : la recherche web a confirmé la présence d'établissements familiaux de Briançon sur Booking.com, dont le Suite Home Briancon Serre Chevalier (appartement familial pour 4 personnes, piscine intérieure, à proximité du Prorel), mais l'URL exacte de sa fiche n'a pas été récupérée pendant ce passage. Ne pas publier de lien Booking tant que la fiche exacte n'a pas été revérifiée en phase suivante.
 
 ## Sources de départ
-Les meilleures sources officielles ou directement responsables pour lancer la rédaction, avec l'URL exacte de chaque page utile.
 
-Ne rédige pas le corps final de l'article pendant cette phase.
+- Office de Tourisme de Serre Chevalier et Briançon, visite en raquettes dans les fortifications de Vauban (dates, tarifs, réservation) : https://www.Serre-chevalier.com/en/activities/heritage-guided-tours/visite-raquettes-fortifications-vauban
+- Office de Tourisme de Serre Chevalier, activités et visites à Briançon (vieille ville, forts, Prorel) : https://www.ot-serrechevalier.fr/briancon-activites-a-decouvrir-pour-explorer-la-montagne-et-le-patrimoine-alpin/
+- Comité régional de tourisme Provence-Alpes-Côte d'Azur, visite sous les toits de la collégiale de Briançon (dates d'hiver, tarifs, réservation) : https://provence-alpes-cotedazur.com/en/things-to-do/events/all-events/tour-beneath-the-roof-of-the-collegiate-church-briancon-en-6102462/
+- Hautes-Alpes, visite « Cité gourmande » de la Cité Vauban (dates de février et mars 2027, tarifs) : https://www.hautes-alpes.net/en/fiche/visite-cite-gourmande/
+- Serre Chevalier, tarifs officiels des forfaits hiver 2026-2027 et Pass Famille : https://www.serrechevalier-pass.com/en/price-list
+
+## Écrire l'article
+
+Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
+
+Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
+
+Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
+
+Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
+
+Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
+
+Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
+
+N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
+
+Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
+
+Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
+
+À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
+
+## Format du candidat
+
+Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
+
+```yaml
+---
+category: "<catégorie assignée>"
+title: "Titre direct et informatif"
+subtitle: "Précision différente du titre"
+summary: "Résumé de 90 à 180 caractères"
+keywords:
+  - "mot-clé principal"
+  - "mot-clé secondaire"
+location:
+  city: "Ville"
+  department: "Département librement choisi dans la région"
+  region: "Région assignée"
+sources:
+  - title: "Page officielle utilisée"
+    url: "https://..."
+---
+```
+
+La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+
+Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 1/4
+- Phase préparée mécaniquement: 2/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -207,30 +121,20 @@ Toute la plomberie technique est gérée mécaniquement. Ne cherche aucune branc
 
 Écris uniquement publication-region-request.md sur la branche main de DevWeb13/fam-space-actions-bridge avec le résultat éditorial demandé dans ce runtime. Le pipeline mécanique se charge de la phase, de la branche de travail, des commits, de la validation et de la suite du cycle.
 
-Si tu retiens un sujet, utilise:
+Utilise:
 
 ~~~yaml
 ---
-action: start
+action: advance
 ---
 
-<brief complet demandé ci-dessus>
+<article complet demandé ci-dessus, frontmatter compris>
 ~~~
 
-Si, après une recherche sérieuse, aucun sujet suffisamment utile et actuel ne mérite un article, utilise:
-
-~~~yaml
----
-action: skip
----
-
-<raison factuelle et courte>
-~~~
-
-Un échec technique n'est jamais une raison de skip. Une fois publication-region-request.md écrit, termine le passage.
+Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique les principaux sujets envisagés, les doublons écartés, le sujet retenu, pourquoi il mérite un article, les pistes d'affiliation réellement vérifiées et les principales sources. En cas de skip, explique simplement pourquoi aucun sujet suffisamment bon n'a été retenu.
+Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.

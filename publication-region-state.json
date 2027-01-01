@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20270101-0655-sujet-un-sejour-d-hiver-en-famille-a-briancon-hautes-alpes-entre-la-ci",
+  "lastProcessedCommit": "5ffae77bc273225b2bf5b6ce24d737d53ad9663d"
 }
