@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,84 +16,139 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Dinan en famille : une journée dans la cité médiévale, entre remparts, rue du Jerzual et port sur la Rance.
-Titre de travail : « Dinan en famille : remparts, Jerzual et visite immersive au XVe siècle dès 8 ans »
-Angle principal : construire une journée complète et réaliste à Dinan avec des enfants, en combinant la balade libre dans la vieille ville (remparts d'environ 2,7 km, 10 tours et 4 portes selon l'office de tourisme, rue du Jerzual qui relie la ville haute au port, basilique Saint-Sauveur, jardin Anglais) et une visite guidée immersive réservable qui fait vivre le XVe siècle aux enfants dès 8 ans. Dinan est une cité médiévale des Côtes-d'Armor, en surplomb de 75 mètres au-dessus de la Rance, à environ 45 minutes de Saint-Malo et de Rennes selon l'office de tourisme.
-Point de vigilance saisonnier à traiter honnêtement dans l'article : le château de Dinan (8 euros par adulte, 5 euros en tarif réduit pour les moins de 18 ans, gratuit avant 6 ans, visite d'1 h à 1 h 30 selon l'office) n'ouvre pas toute l'année ; son calendrier exact doit être revérifié à la rédaction et l'article ne doit pas le présenter comme accessible en plein hiver.
-
-## Besoin du lecteur
-Comprendre comment organiser concrètement une journée à Dinan en famille : par où commencer, dans quel sens enchaîner ville haute, Jerzual et port pour limiter les montées avec des enfants, combien de temps prévoir, ce qui se visite librement et ce qui se réserve, à partir de quel âge la visite immersive et l'escape game extérieur ont du sens, quelles chaussures et quelle poussette prévoir sur les pavés et les pentes, où se garer près du château, et comment prolonger en week-end avec un hébergement adapté aux familles au bord du port.
-
-## Valeur éditoriale
-Fam Space peut apporter un parcours pensé pour les familles plutôt qu'une liste de monuments : ordre de visite qui économise les jambes, distinction claire entre les âges (visite immersive dès 8 ans, escape game dès 12 ans accompagné, château gratuit avant 6 ans), alerte honnête sur les fermetures saisonnières du château et de la tour de l'Horloge, et conseils pratiques issus des sources officielles (nombreux escaliers au château, parkings DuGuesclin, Centre Historique et Hôtel de Ville). Les articles récents sur Dinan ne parlaient que des ludothèques des environs ; aucun article Fam Space n'a encore traité la cité médiévale elle-même, et les sujets voisins déjà publiés (Saint-Malo, Fougères, Carnac) ont des angles différents.
-
-## Affiliation
-- Billets, offre principale vérifiée : GetYourGuide, « Immerse yourself in the 15th century in Dinan », visite guidée immersive en français menée par un guide en tenue d'époque (Barbe, fille de maître maçon), adaptée aux enfants dès 8 ans, note 4,75/5 sur 25 avis sur la fiche, prochaine date affichée le 7 février 2027. URL exacte : https://www.getyourguide.com/en-gb/dinan-l148723/immerse-yourself-in-the-15th-century-in-dinan-t476506/
-- Billets, offre complémentaire vérifiée sur la même page GetYourGuide de Dinan : « Dinan: Outdoor Escape Game, Medieval Investigation », jeu en extérieur par équipe de 1 à 4 personnes, environ 2 h 30 à 3 h, dès 12 ans accompagné d'un adulte, départ place Duguesclin. Page partenaire consultée : https://www.getyourguide.com/en-gb/dinan-l148723/
-- Hébergement secondaire vérifié par recherche web (la fiche directe n'a pas été retenue) : Expedia.fr référence le Mercure Dinan Port Le Jerzual à Lanvallay, au port de Dinan, comme adapté aux familles. Identité et équipements recoupés avec le site officiel Accor de l'hôtel : 26 rue du Quai du Talard, 22100 Lanvallay, 52 chambres, chambres Privilège avec canapé-lit pour un enfant, chambres communicantes, parking privé gratuit, piscine extérieure chauffée en saison (début avril à début octobre). Aucun tarif par date n'est affirmé ; les prix et disponibilités restent à vérifier à la réservation. URL exacte Expedia.fr : https://www.expedia.fr/Lanvallay-Hotel.d6129468.Voyage-Guide-Hotels
-
-## Sources de départ
-- Office de tourisme Dinan-Cap Fréhel, page du château de Dinan (histoire, parcours, tarifs, durée, parkings, accès) : https://www.dinan-capfrehel.com/en/our-essentials/dinan-castle/
-- Office de tourisme Dinan-Cap Fréhel, brochure groupes 2026-2027 (remparts de 2,7 km, château, 10 tours, 4 portes, circuits du Vieux Dinan et des remparts) : https://www.dinan-capfrehel.com/wp-content/uploads/2026/01/brochure-groupes-2026-2027-dinan-cap-frehel-tourisme.pdf
-- GetYourGuide, fiche de la visite immersive au XVe siècle à Dinan (contenu, âge dès 8 ans, avis, prochaine date) : https://www.getyourguide.com/en-gb/dinan-l148723/immerse-yourself-in-the-15th-century-in-dinan-t476506/
-- GetYourGuide, page des activités à Dinan (visites privées, escape game extérieur, âges et durées) : https://www.getyourguide.com/en-gb/dinan-l148723/
-- Accor, site officiel du Mercure Dinan Port Le Jerzual (adresse, types de chambres, canapé-lit enfant, parking) : https://all.accor.com/hotel/A011/index.fr.shtml
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "sorties"
+title: "Dinan en famille: remparts, Jerzual et visite immersive au XVe siècle dès 8 ans"
+subtitle: "Une journée dans la cité médiévale des Côtes-d'Armor, du château au port sur la Rance"
+summary: "Une journée à Dinan avec des enfants: remparts, rue du Jerzual jusqu'au port, château saisonnier et visite immersive dès 8 ans."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Dinan en famille"
+  - "visiter Dinan avec des enfants"
+  - "rue du Jerzual"
+  - "château de Dinan"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Dinan"
+  department: "Côtes-d'Armor"
+  region: "Bretagne"
+reviewAt: "2027-04-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Office de tourisme Dinan-Cap Fréhel, page du château de Dinan"
+    url: "https://www.dinan-capfrehel.com/en/our-essentials/dinan-castle/"
+  - title: "Office de tourisme Dinan-Cap Fréhel, brochure groupes 2026-2027"
+    url: "https://www.dinan-capfrehel.com/wp-content/uploads/2026/01/brochure-groupes-2026-2027-dinan-cap-frehel-tourisme.pdf"
+  - title: "GetYourGuide, visite immersive au XVe siècle à Dinan"
+    url: "https://www.getyourguide.com/en-gb/dinan-l148723/immerse-yourself-in-the-15th-century-in-dinan-t476506/"
+  - title: "GetYourGuide, activités à Dinan"
+    url: "https://www.getyourguide.com/en-gb/dinan-l148723/"
+  - title: "Accor, Mercure Dinan Port Le Jerzual"
+    url: "https://all.accor.com/hotel/A011/index.fr.shtml"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Dinan se visite comme un livre d'images, à condition d'y aller dans le bon sens. La cité médiévale des Côtes-d'Armor domine la Rance de 75 mètres, ceinte de remparts, et tout y est proche: le château, les maisons à pans de bois, la rue pavée qui descend au port. Avec des enfants, le piège n'est pas la distance, c'est la pente. Une journée bien construite descend plus qu'elle ne monte, et garde les visites payantes pour le moment où elles ont vraiment du sens.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Commencer en haut, près du château
+
+Le point de départ le plus simple est le haut de la ville, près du château. Trois parkings payants sont signalés par [l'office de tourisme Dinan-Cap Fréhel](https://www.dinan-capfrehel.com/en/our-essentials/dinan-castle/): DuGuesclin à 110 mètres, Centre Historique à 500 mètres et Hôtel de Ville à 650 mètres. Dinan se situe à environ 45 minutes de route de Saint-Malo comme de Rennes, ce qui en fait une excursion facile depuis les deux villes.
+
+De là, un premier tour dans la vieille ville donne le ton: places bordées de maisons anciennes, basilique Saint-Sauveur, où repose le cœur de Bertrand du Guesclin, et jardin Anglais, une pause verte bienvenue avant d'attaquer les pavés. Les enfants repèrent vite ce qui fera la journée: des tours, des portes, des escaliers partout.
+
+## Les remparts, la balade qui structure la journée
+
+L'enceinte de Dinan court sur environ 2,7 kilomètres, avec 10 tours et 4 portes conservées, selon la [brochure de l'office de tourisme](https://www.dinan-capfrehel.com/wp-content/uploads/2026/01/brochure-groupes-2026-2027-dinan-cap-frehel-tourisme.pdf). Inutile de vouloir tout faire avec de jeunes enfants: choisissez un tronçon, par exemple du côté de la porte Saint-Malo ou de la promenade de la Duchesse Anne, et gardez le reste pour une autre visite.
+
+Le circuit des remparts proposé par l'office dure environ 1 h 30, celui du Vieux Dinan entre 1 h 30 et 2 heures. En famille, comptez plutôt des morceaux de 30 à 45 minutes entrecoupés de pauses. La balade est libre et gratuite, et les points de vue sur la Rance et les toits de la ville suffisent souvent à occuper les enfants, à condition de prévoir de bonnes chaussures: les pavés et les escaliers sont nombreux.
+
+## Descendre le Jerzual plutôt que le remonter
+
+La rue du Jerzual est la rue emblème de Dinan. Depuis le XIe siècle, elle relie la ville haute au port, avec la rue du Petit-Fort. Elle descend de 75 mètres, par endroits très raide, entre ateliers d'artisans d'art et maisons anciennes. La descendre est un plaisir; la remonter avec un enfant fatigué et une poussette l'est beaucoup moins.
+
+Deux conseils pratiques. D'abord, faites la descente le matin ou en début d'après-midi, quand les jambes sont fraîches, et prévoyez la remontée par petites étapes, ou en acceptant qu'elle prenne du temps. Ensuite, pour un bébé, le porte-bébé est nettement plus adapté que la poussette: pavés irréguliers et pente forte rendent la poussette pénible dans les deux sens. En bas, le port offre la récompense: quais tranquilles au bord de la Rance, terrasses, et la vue sur le viaduc et la ville haute d'où l'on vient de descendre.
+
+## La visite immersive: le XVe siècle raconté aux enfants dès 8 ans
+
+Si vous ne réservez qu'une activité, c'est celle-ci qui donne un fil à la journée. La visite guidée immersive « Immerse yourself in the 15th century in Dinan » fait découvrir la ville et ses remparts avec Barbe, fille de maître maçon, en tenue d'époque. Elle explique comment on construisait les remparts et les maisons au XVe siècle, montre les techniques et les outils, et passe par les abords de la tour ducale, les petites douves, la place Saint-Sauveur et la basilique.
+
+La visite se fait en français et elle est adaptée aux enfants dès 8 ans. En dessous de cet âge, l'attention risque de décrocher: la visite comporte des temps d'écoute debout. La fiche affiche une note de 4,75 sur 5 sur 25 avis, et les prochaines dates sont ponctuelles, la suivante étant affichée au 7 février 2027 au moment de notre vérification: réservez en amont plutôt que d'espérer une place sur place.
+
+Pour les plus grands, un escape game extérieur, « Medieval Investigation », se joue par équipe de 1 à 4 personnes, en environ 2 h 30 à 3 heures, au départ de la place Duguesclin. Il est accessible dès 12 ans accompagné d'un adulte. C'est une bonne option pour des adolescents qui trouveraient la balade libre trop sage.
+
+## Le château: très bien, mais pas toute l'année
+
+Le château de Dinan, donjon construit dans les années 1380 pour le duc Jean IV, se visite en 1 heure à 1 h 30 selon l'office de tourisme. Le parcours traverse la tour d'artillerie et son arsenal, le souterrain dit de Mercoeur, puis les niveaux de la tour ducale: cuisine, salle de banquet, chambres, jusqu'à la terrasse panoramique. Les enfants peuvent y essayer casques, gantelets et armes d'époque, et une enquête autour du meurtre de Jean de Beaumanoir anime la visite.
+
+Les tarifs affichés sont de 8 euros par adulte, 5 euros en tarif réduit, notamment pour les moins de 18 ans, et gratuit pour les enfants de moins de 6 ans. L'office prévient: le château compte de nombreux escaliers, prévoyez de bonnes chaussures et une forme correcte. Là aussi, la poussette n'est pas l'alliée idéale.
+
+Le point à retenir avant de partir: le château n'ouvre pas toute l'année. Sa saison 2026 s'est achevée le 3 janvier 2027 et, à notre vérification, les dates de réouverture au printemps n'étaient pas encore publiées. En plein hiver, ne le mettez donc pas au programme sans avoir vérifié son calendrier. La tour de l'Horloge, beffroi de la fin du XVe siècle, suit la même logique saisonnière: elle se contemple depuis la rue hors saison. Ce n'est pas un problème pour la journée: remparts, Jerzual, port et visite immersive, quand elle est programmée, suffisent largement.
+
+## Prolonger en week-end au bord du port
+
+Dinan mérite mieux qu'un aller-retour pressé, surtout si vous voulez refaire le Jerzual au calme le matin. Au port, côté Lanvallay, le Mercure Dinan Port Le Jerzual est référencé sur Expedia.fr comme adapté aux familles, ce que confirme le site officiel de l'hôtel: 26 rue du Quai du Talard, 52 chambres, chambres Privilège avec canapé-lit pour un enfant, chambres communicantes, parking privé gratuit et piscine extérieure chauffée en saison, de début avril à début octobre. Les prix et disponibilités se vérifient au moment de la réservation.
+
+Le lendemain, la balade le long de la Rance vers Léhon, son abbaye et ses jardins, prolonge la journée sans reprendre la voiture. Et si vos enfants ont plus de 8 ans, gardez la visite immersive pour ce deuxième jour: ils auront déjà vu les lieux libres, et les explications de Barbe prendront tout leur sens.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -118,8 +173,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
