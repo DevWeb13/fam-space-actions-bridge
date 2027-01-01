@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20270101-2014-titre-de-travail-cites-des-familles-en-isere-le-lieu-ressource-gratuit",
+  "lastProcessedCommit": "74ae792dc4d537cad8177acc1eadc78f0c88c7cb"
 }
