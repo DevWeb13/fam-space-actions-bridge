@@ -755,6 +755,9 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/activites/balade-a-velo-autour-de-rennes-quel-parcours-choisir-avec-des-enfants/ | Balade à vélo autour de Rennes: quel parcours choisir avec des enfants? | activites | Rennes, Ille-et-Vilaine, Bretagne
 - /articles/vie-pratique/rennes-avec-des-enfants-les-transports-sont-gratuits-avant-12-ans-mais-pas-sans-carte/ | Rennes avec des enfants: transports gratuits avant 12 ans, comment ça marche? | vie-pratique | Rennes, Ille-et-Vilaine, Bretagne
 - /articles/sorties/espace-des-sciences-a-rennes-avec-des-enfants-expositions-experiences-et-planetarium/ | Espace des sciences à Rennes avec des enfants: expositions, expériences et planétarium | sorties | Rennes, Ille-et-Vilaine, Bretagne
+- /articles/sorties/abbaye-royale-de-fontevraud-en-famille-gisants-des-plantagenet-cuisines-romanes-et-musee-d-art-moderne/ | Abbaye royale de Fontevraud en famille: gisants des Plantagenêt, cuisines romanes et musée d'Art moderne | sorties | Fontevraud-l'Abbaye, Maine-et-Loire, Pays de la Loire
+- /articles/cuisine/halles-du-boulingrin-a-reims-en-famille-quel-jour-venir-et-quoi-rapporter-pour-cuisiner/ | Halles du Boulingrin à Reims en famille: quel jour venir et quoi rapporter pour cuisiner | cuisine | Reims, Marne, Grand Est
+- /articles/activites/arenes-de-nimes-en-famille-l-amphitheatre-a-hauteur-d-enfant-des-gradins-a-la-maison-carree/ | Arènes de Nîmes en famille: l'amphithéâtre à hauteur d'enfant, des gradins à la Maison Carrée | activites | Nîmes, Gard, Occitanie
 - /articles/evenements/foire-aux-plaisirs-de-bordeaux-2027-en-famille-dates-maneges-selon-l-age-et-budget-a-prevoir/ | Foire aux Plaisirs de Bordeaux 2027 en famille: dates, manèges selon l'âge et budget à prévoir | evenements | Bordeaux, Gironde, Nouvelle-Aquitaine
 - /articles/vie-pratique/chalmazel-en-famille-cet-hiver-ce-qui-est-vraiment-ouvert-pour-skier-avec-des-enfants/ | Chalmazel en famille cet hiver: ce qui est vraiment ouvert pour skier avec des enfants | vie-pratique | Chalmazel-Jeansagnière, Loire, Auvergne-Rhône-Alpes
 - /articles/voyages/zoo-de-cerza-en-famille-pres-de-lisieux-circuits-safari-train-et-reouverture-du-1er-fevrier-2027/ | Zoo de Cerza en famille, près de Lisieux: circuits, Safari Train et réouverture du 1er février 2027 | voyages | Hermival-les-Vaux, Calvados, Normandie
@@ -781,9 +784,6 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 - /articles/sorties/musee-de-la-prehistoire-du-grand-pressigny-en-famille-ateliers-silex-et-voyage-de-100-000-ans/ | Musée de la Préhistoire du Grand-Pressigny en famille: ateliers, silex et voyage de 100 000 ans | sorties | Le Grand-Pressigny, Indre-et-Loire, Centre-Val de Loire
 - /articles/parentalite/accueils-de-loisirs-a-mayotte-comprendre-les-acm-avant-d-inscrire-son-enfant/ | Accueils de loisirs à Mayotte: comprendre les ACM avant d'inscrire son enfant | parentalite | Mayotte, Mayotte
 - /articles/activites/ile-aux-moines-en-famille-navette-de-5-minutes-ou-croisiere-dans-le-golfe/ | Île aux Moines en famille: navette de 5 minutes ou croisière dans le golfe ? | activites | Île-aux-Moines, Morbihan, Bretagne
-- /articles/parentalite/ateliers-futurs-parents-en-charente-maritime-en-2027-en-salle-ou-en-ligne/ | Ateliers futurs parents en Charente-Maritime en 2027: en salle ou en ligne ? | parentalite | Charente-Maritime, Nouvelle-Aquitaine
-- /articles/activites/hospices-de-beaune-en-famille-le-polyptyque-bouge-a-nouveau-le-week-end/ | Hospices de Beaune en famille: le polyptyque bouge à nouveau le week-end | activites | Beaune, Côte-d'Or, Bourgogne-Franche-Comté
-- /articles/vie-pratique/aude-en-famille-sans-voiture-train-a-1-cars-lio-et-formules-jeunes/ | Aude en famille sans voiture: train à 1 €, cars liO et formules jeunes | vie-pratique | Aude, Occitanie
 
 ### Historique Radar lié
 
@@ -822,167 +822,69 @@ Ensuite, soumets cette décision via le format `action: start` fourni plus bas d
 
 ### Publication en cours
 
-- Branche: automation/publication-20270101-0413-les-lieux-d-accueil-enfants-parents-laep-dans-le-doubs-ou-jouer-echang
-- HEAD: publication: phase 2 20270101-0413-les-lieux-d-accueil-enfants-parents-laep-dans-le-doubs-ou-jouer-echang
-
----
-category: "parentalite"
-title: "LAEP dans le Doubs: ces lieux gratuits où venir jouer avec son enfant de moins de 6 ans, sans rendez-vous"
-subtitle: "Ni crèche, ni mode de garde: un accueil libre pour jouer, rencontrer d'autres enfants et échanger entre parents"
-summary: "Gratuits, sans inscription et anonymes, les LAEP du Doubs accueillent les moins de 6 ans et leurs parents pour jouer et échanger."
-keywords:
-  - "LAEP Doubs"
-  - "lieu d'accueil enfants parents"
-  - "parentalité Besançon"
-location:
-  department: "Doubs"
-  region: "Bourgogne-Franche-Comté"
-reviewAt: "2027-06-30"
-sources:
-  - title: "Caf, Lieu d'accueil enfants-parents (Laep)"
-    url: "https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep"
-  - title: "Ville de Montbéliard, règlement intérieur du pôle parentalité-animation La Marelle"
-    url: "https://www.montbeliard.fr/content/uploads/2024/10/Mise_en_place_reglement_interieur_applicable_a_la_Marelle.pdf"
-  - title: "Communauté de communes des Portes du Haut-Doubs, guide famille"
-    url: "https://www.portes-haut-doubs.com/sites/portes-haut-doubs.com/files/_ccphd-guide_famille_sagrandit-a5-web.pdf"
-  - title: "Mission Locale de Besançon, dépliant parentalité février 2026"
-    url: "https://www.missionlocale-besancon.fr/wp-content/uploads/2026/01/Depliant-Parentalite-Fevrier-2026.pdf"
-  - title: "Commune d'École-Valentin, flyer LAEP 1 2 3 Soleil"
-    url: "https://www.ecole-valentin.fr/content/uploads/2026/01/Flyer-LAEP.pdf"
----
-
-Vous pouvez y entrer un matin, rester le temps que votre enfant en a envie, repartir sans avoir rempli de dossier. Un lieu d'accueil enfants-parents, ou LAEP, est un espace de jeu pour les enfants de moins de 6 ans accompagnés d'un parent ou d'un adulte familier, et un lieu de parole pour les adultes. Dans le Doubs, on en trouve à Besançon, à Montbéliard, autour de Valdahon et à École-Valentin, sous des formes très différentes.
-
-## Ce qui se passe vraiment dans un LAEP
-
-L'enfant joue librement, avec des jeux adaptés à son âge, et rencontre d'autres enfants sans être séparé de l'adulte qui l'accompagne. Le parent reste présent tout le temps: ce n'est pas un mode de garde, personne ne confie son enfant pour partir faire autre chose.
-
-Des accueillants formés à l'écoute sont là pour recevoir les familles, sans jugement et sans dossier. Ce qui se dit sur place reste confidentiel. Pour beaucoup d'enfants, c'est une première expérience de vie en petit groupe, utile pour préparer en douceur les premières séparations, comme l'entrée à la crèche ou à l'école maternelle. Pour les parents, c'est aussi un moyen de rompre l'isolement des premiers mois, d'échanger sur le sommeil, l'alimentation ou les colères, avec d'autres parents qui vivent la même période.
-
-La [Caf présente les LAEP](https://www.caf.fr/allocataires/aides-et-demarches/thematique-libre/lieu-d-accueil-enfants-parents-laep) comme des espaces conviviaux, anonymes, confidentiels, gratuits et sans inscription, ouverts aux enfants de moins de 6 ans et aux futurs parents. L'accès est libre pendant les horaires d'ouverture, sans limite de durée imposée sur place. Dans la plupart des lieux, l'accueil est gratuit; une participation symbolique peut parfois être demandée, par exemple pour un goûter ou une adhésion associative en cas de fréquentation régulière. Elle renvoie vers monenfant.fr pour repérer un lieu près de chez soi et vérifier ses horaires à jour.
-
-## Ne pas confondre avec une crèche, un relais ou une ludothèque
-
-La crèche accueille l'enfant sans son parent, sur inscription, avec une place attribuée et un tarif. Le LAEP fait l'inverse: pas de place à demander, pas d'engagement, et l'adulte reste.
-
-Le relais petite enfance informe sur les modes de garde et accompagne surtout les parents employeurs et les assistantes maternelles, même s'il propose aussi des temps d'éveil. Le LAEP n'oriente pas vers un mode de garde et ne gère aucune liste d'attente.
-
-La ludothèque prête des jeux et accueille tous les publics, souvent au delà de 6 ans. Un LAEP peut partager un lieu avec elle, mais son accueil vise spécifiquement les moins de 6 ans accompagnés, avec des accueillants dédiés à ce temps parent enfant.
-
-## À Besançon, un réseau de quartiers
-
-À Besançon, les Espaces Parent Enfant fonctionnent dans plusieurs quartiers, dont Montrapon, Planoise et la Grette, avec aussi un accueil lié à la ludothèque de Palente. Le principe reste le même d'un quartier à l'autre: venir sans rendez-vous pendant les créneaux d'ouverture, jouer sur place et échanger avec les accueillants et les autres familles.
-
-Les jours et horaires changent selon le lieu et la période, notamment pendant les vacances scolaires. Le [dépliant parentalité de la Mission Locale de Besançon](https://www.missionlocale-besancon.fr/wp-content/uploads/2026/01/Depliant-Parentalite-Fevrier-2026.pdf) récapitule les adresses et les créneaux par quartier: c'est le document à consulter avant de se déplacer, plutôt que de se fier à un horaire noté plusieurs mois plus tôt.
-
-## À Montbéliard, La Marelle réunit LAEP et ludothèque
-
-À Montbéliard, le pôle parentalité et animation La Marelle réunit sur un même site un LAEP pour les enfants de moins de 6 ans et leurs parents, et une ludothèque ouverte à tous les publics. La structure est née en 2017 du rapprochement entre l'ancien lieu d'accueil La Courte Échelle et la ludothèque.
-
-Le [règlement intérieur publié par la Ville de Montbéliard](https://www.montbeliard.fr/content/uploads/2024/10/Mise_en_place_reglement_interieur_applicable_a_la_Marelle.pdf) décrit La Marelle comme un espace de rencontre où l'enfant peut vivre un premier lieu de sociabilité, et où les parents trouvent des jeux sur place, des ateliers parent enfant, ainsi que le prêt de livres et de jeux selon les conditions de la structure. C'est un bon exemple de la frontière à comprendre: le même bâtiment, mais deux usages. Le temps LAEP concerne les moins de 6 ans accompagnés; la ludothèque, elle, continue après 6 ans.
-
-## Dans les Portes du Haut-Doubs, un LAEP qui se déplace
-
-En zone rurale, le lieu ne peut pas toujours être à quelques rues. La communauté de communes des Portes du Haut-Doubs a donc choisi un LAEP itinérant, « Bulle d'air », qui tourne entre plusieurs communes du territoire autour de Valdahon, notamment Loray, Vercel, Étalans et Les Premiers Sapins selon le calendrier en cours.
-
-Le [guide famille des Portes du Haut-Doubs](https://www.portes-haut-doubs.com/sites/portes-haut-doubs.com/files/_ccphd-guide_famille_sagrandit-a5-web.pdf) le présente comme un espace convivial et ludique pour les enfants de 0 à 6 ans accompagnés d'un parent, en accès libre et sans inscription, quel que soit le lieu d'habitation. Il sert, selon la même source, à préparer les premières séparations, socialiser l'enfant en douceur, partager des moments de jeu et échanger sur ses préoccupations de parent, dans un cadre sans jugement. Le service est basé à Valdahon et joignable au 07 86 80 03 37 et à laep@portes-haut-doubs.fr. Pour un lieu itinérant, vérifier la commune et le créneau de la semaine est indispensable avant de partir.
-
-## À École-Valentin, « 1 2 3 Soleil » le mercredi matin
-
-À École-Valentin, aux portes de Besançon, l'accueil « 1 2 3 Soleil » est porté par l'Antenne Petite Enfance, association créée en 1984 qui propose un espace d'accueil, de rencontres et d'accompagnement des enfants et des familles.
-
-Le [flyer publié par la commune d'École-Valentin](https://www.ecole-valentin.fr/content/uploads/2026/01/Flyer-LAEP.pdf) annonce un accès libre et gratuit pour les enfants de 0 à 6 ans, les mercredis de 9 h à 12 h au centre d'activités et de loisirs, 1 rue de Franche-Comté, mais seulement certains mercredis selon un calendrier publié à l'avance. Là encore, la date précise se vérifie sur le calendrier en cours avant de se déplacer.
-
-## Comment trouver le lieu le plus proche et oser y aller
-
-Le plus simple est de partir de monenfant.fr, cité par la Caf, ou du service petite enfance de votre commune ou intercommunalité, puis de confirmer trois points: l'âge accueilli sur place, car certains lieux s'arrêtent à 4 ans; le jour et l'horaire de la semaine en cours, surtout pour les accueils itinérants ou bimensuels; et l'éventuelle participation demandée sur place.
-
-Pour une première visite, rien de particulier n'est à préparer. Venez pendant un créneau d'ouverture, avec votre enfant, et restez le temps qui vous convient. Si l'enfant est fatigué au bout de vingt minutes, repartir est normal. Si au contraire il s'installe dans le jeu et que la discussion s'engage avec d'autres parents, c'est exactement à cela que le lieu sert.
-
-
-### Publication en cours
-
-- Branche: automation/publication-region-20270101-0254-abbaye-royale-de-fontevraud-en-famille-visiter-la-cite-monastique-et-l
-- HEAD: publication: phase 3 region-20270101-0254-abbaye-royale-de-fontevraud-en-famille-visiter-la-cite-monastique-et-l
+- Branche: automation/publication-20270101-1214-titre-de-travail-deux-phares-a-gravir-a-penmarc-h-en-famille-eckmuhl-e
+- HEAD: publication: phase 2 20270101-1214-titre-de-travail-deux-phares-a-gravir-a-penmarc-h-en-famille-eckmuhl-e
 
 ---
 category: "sorties"
-title: "Abbaye royale de Fontevraud en famille: gisants des Plantagenêt, cuisines romanes et musée d'Art moderne"
-subtitle: "Une demi-journée de visite dans la plus vaste cité monastique d'Europe, à 15 minutes de Saumur"
-summary: "Gisants des Plantagenêt, cuisines romanes et musée d'Art moderne à Fontevraud: durée, billets, jours à éviter et conseils avec des enfants."
+title: "Deux phares à gravir à Penmarc'h en famille: Eckmühl et le Vieux Phare"
+subtitle: "290 marches d'un côté, 200 de l'autre: comment choisir sa montée à la pointe de Saint-Pierre"
+summary: "À Penmarc'h, gravissez Eckmühl et le Vieux Phare rouvert jusqu'à sa lanterne: marches, horaires, tarifs et conseils pour choisir en famille."
 keywords:
-  - "Abbaye royale de Fontevraud en famille"
-  - "Fontevraud avec des enfants"
-  - "gisants des Plantagenêt"
+  - "phare d'Eckmühl Penmarc'h"
+  - "Vieux Phare Penmarc'h"
+  - "sortie famille Finistère"
 location:
-  city: "Fontevraud-l'Abbaye"
-  department: "Maine-et-Loire"
-  region: "Pays de la Loire"
-reviewAt: "2027-05-21"
+  city: "Penmarc'h"
+  department: "Finistère"
+  region: "Bretagne"
+reviewAt: "2027-11-12"
 sources:
-  - title: "Fontevraud, Informations pratiques"
-    url: "https://www.fontevraud.fr/informations-pratiques/"
-  - title: "Fontevraud, Henri II Plantagenêt, roi d'Angleterre et figure historique incontournable"
-    url: "https://www.fontevraud.fr/henri-ii-plantagenet-roi-dangleterre-et-figure-historique-incontournable/"
-  - title: "Fontevraud, Museum of Modern Art"
-    url: "https://www.fontevraud.fr/en/fontevraud-museum-of-modern-art/"
-  - title: "Fontevraud, Hotel of Fontevraud L'Ermitage"
-    url: "https://www.fontevraud.fr/en/fontevraud-lermitage/hotel-of-fontevraud-lermitage/"
+  - title: "Mairie de Penmarc'h, Vieux Phare: la lanterne de nouveau ouverte aux visiteurs"
+    url: "https://www.penmarch.bzh/vieux-phare-ouvert-aux-visiteurs/"
+  - title: "Ouest Cornouaille, Phare d'Eckmühl à Penmarc'h, histoire et visite"
+    url: "https://ouest-cornouaille.com/phare-eckmuhl-penmarch/"
 ---
 
-À Fontevraud-l'Abbaye, en Maine-et-Loire, à 15 minutes de route de Saumur, on ne visite pas une simple église. Le site officiel présente Fontevraud comme la plus vaste cité monastique d'Europe: une église abbatiale, un cloître, des cuisines romanes, des jardins, et, dans la même enceinte, un musée d'Art moderne ouvert en 2021. Pour une famille, l'intérêt est là: on peut tenir une vraie demi-journée sans courir, à condition de choisir le bon jour, le bon billet et un ordre de visite adapté à l'âge des enfants.
+À la pointe de Saint-Pierre, à Penmarc'h dans le sud du Finistère, deux phares se font face à quelques dizaines de mètres l'un de l'autre. Le plus grand, le phare d'Eckmühl, se visite depuis longtemps. Le plus ancien, le Vieux Phare, accueille de nouveau le public jusqu'à sa lanterne après deux ans de travaux. Pour une famille, la question n'est plus seulement de monter, mais de choisir: une seule montée, ou les deux.
 
-Le site recommande 3 heures de visite. Ce n'est pas un chiffre gonflé. Entre l'abbatiale, le cloître et les cuisines, puis le musée si vous le prenez, une visite écourtée laisse surtout un goût d'inachevé.
+Selon [la mairie de Penmarc'h](https://www.penmarch.bzh/vieux-phare-ouvert-aux-visiteurs/), Penmarc'h est aujourd'hui le seul site en Europe où l'on peut visiter deux phares jusqu'à leur sommet sur un même site. L'atout est pratique autant que spectaculaire: pas de trajet entre les deux visites, et deux efforts très différents à comparer avant de décider avec des enfants.
 
-## Ce que l'on voit vraiment, dans un ordre qui marche avec des enfants
+## Le Vieux Phare, la nouveauté
 
-Commencez par l'église abbatiale, tant que les enfants sont frais. C'est là que reposent les gisants polychromes des Plantagenêt: Henri II, son épouse Aliénor d'Aquitaine, leur fils Richard Coeur de Lion et Isabelle d'Angoulême, épouse de Jean sans Terre. Le [récit officiel consacré à Henri II](https://www.fontevraud.fr/henri-ii-plantagenet-roi-dangleterre-et-figure-historique-incontournable/) rappelle que Fontevraud est devenue, sous l'impulsion d'Aliénor, la nécropole dynastique des Plantagenêt, un peu comme Saint-Denis pour les rois de France. Pour un enfant qui a déjà croisé Richard Coeur de Lion dans un livre ou un film, mettre un lieu et des statues couchées en pierre peinte sur ces noms change tout. Aliénor, elle, est représentée un livre à la main, détail facile à faire chercher aux plus jeunes.
+Construit en 1835, le Vieux Phare a été remplacé par Eckmühl à la fin du XIXe siècle et sa lanterne d'origine avait disparu depuis plus de cent ans. Le chantier de restauration, engagé en 2023, a porté sur l'étanchéité, l'intérieur et surtout la lanterne, restaurée à l'identique et reposée le 19 février 2025, pour un montant total de 1,4 million d'euros.
 
-Gardez ensuite les cuisines romanes pour le moment où l'attention baisse. Leur forme surprend même sans connaissances en histoire: un bâtiment de pierre pensé pour nourrir une grande communauté, avec ses cheminées multiples. C'est concret, on imagine les feux, les marmites et le travail, là où une salle capitulaire parle moins spontanément à un enfant de 7 ans.
+La montée compte 200 marches pour atteindre la coupole, à 40 mètres. L'accès est limité à 18 personnes par montée, pour une visite de 30 minutes. De là-haut, la vue porte sur le phare d'Eckmühl tout proche, les rochers des Étocs, le port de Saint-Pierre et la baie d'Audierne.
 
-Le cloître et les grandes salles conventuelles servent de respiration entre les deux. On y marche, on y regarde les volumes, on ne cherche pas à tout lire. Avec un petit enfant, c'est aussi le moment de la pause, avant de décider si le musée vaut le coup pour votre famille, ce jour-là.
+Une limite à connaître avant de venir: les salles d'exposition du Vieux Phare ne sont pas encore accessibles. Une nouvelle scénographie est en préparation, annoncée pour 2028. La visite vaut donc aujourd'hui pour la montée et le panorama, pas pour un musée complet au pied de la tour.
 
-## Le musée d'Art moderne: le vrai choix de la visite
+## Eckmühl, la grande montée
 
-Le musée est installé dans l'ancienne Fannerie, à l'entrée du site, dans la cour d'honneur. Il présente la collection donnée par Martine et Léon Cligman: plus d'une centaine de peintures des XIXe et XXe siècles, près de 300 dessins, des sculptures, 88 verreries de Maurice Marinot et des objets antiques et extra-européens. Parmi les artistes, Toulouse-Lautrec, Camille Corot, Robert Delaunay, Juan Gris, Georges Rouault, Chaïm Soutine ou Bernard Buffet, et un ensemble remarqué de 14 oeuvres de Germaine Richier. La [présentation officielle du musée](https://www.fontevraud.fr/en/fontevraud-museum-of-modern-art/) insiste sur ce mélange: peintures, dessins, sculptures, verreries et objets sont présentés ensemble, plutôt que rangés sagement par époque.
+Allumé le 17 octobre 1897 et toujours en service, le phare d'Eckmühl mesure près de 65 mètres. Il faut gravir 290 marches pour atteindre le balcon panoramique ouvert aux visiteurs, et 307 marches mènent jusqu'à la lanterne. La vue y est à 360 degrés sur la côte, les villages du Pays Bigouden et la pointe de Saint-Pierre, avec le Vieux Phare en contrebas.
 
-En pratique, avec un adolescent ou un enfant déjà curieux d'images, le musée prolonge bien la visite et évite l'impression d'un lieu tourné uniquement vers le Moyen Âge. Avec un enfant de moins de 6 ans fatigué après l'abbaye, il peut au contraire être la partie de trop. Tranchez avant d'entrer, pas au milieu: c'est ce choix qui commande le billet.
+Ces chiffres sont rappelés dans la [synthèse consacrée à Eckmühl](https://ouest-cornouaille.com/phare-eckmuhl-penmarch/), qui cite l'office de tourisme du Pays Bigouden et la mairie. C'est la montée la plus sportive des deux: avec de jeunes enfants ou des jambes vite fatiguées, mieux vaut la réserver aux plus motivés et garder le Vieux Phare pour le reste de la famille, ou ne faire qu'une montée dans la journée.
 
-Attention sur place: les sacs, la nourriture et les boissons sont interdits dans le musée. Des casiers sont à disposition à l'entrée de l'abbaye.
+## Choisir selon l'âge et la forme
 
-## Quel billet prendre
+Pour une première découverte avec des enfants encore petits, le Vieux Phare est le choix le plus raisonnable: 200 marches au lieu de 290, une visite cadrée de 30 minutes et la nouveauté de la lanterne retrouvée. Pour des enfants plus grands, habitués à marcher, Eckmühl offre la montée la plus impressionnante et le panorama le plus haut.
 
-La page [Informations pratiques de Fontevraud](https://www.fontevraud.fr/informations-pratiques/) juxtapose plusieurs périodes, avec des grilles différentes selon la saison. Il faut donc lire la grille qui correspond à votre date, et non un tarif unique valable toute l'année.
+Faire les deux reste possible, à condition de prévoir des pauses entre les montées et de ne pas les enchaîner au pas de course. Dans les deux cas, l'accès se fait uniquement par les escaliers: ni poussette ni accès au sommet pour une personne à mobilité réduite, et un effort réel à anticiper avant de promettre la montée à un enfant.
 
-Dans la grille basse affichée, l'abbaye seule est à 13 euros en plein tarif, le musée seul à 8 euros en plein tarif et 5 euros en tarif réduit, et le billet combiné abbaye et musée à 17 euros en plein tarif et 10,50 euros en tarif réduit. Les grilles des périodes suivantes montent ensuite: 17 euros en plein tarif et 13 euros en tarif réduit pour le billet d'entrée, puis 19,50 euros en plein tarif et 15 euros en tarif réduit en haute saison. Le billet est échangeable mais non remboursable.
+## Quand venir en 2027
 
-La gratuité la plus utile pour une famille est claire dans la grille: les enfants de moins de 12 ans entrent gratuitement. D'autres gratuités et réductions existent selon les périodes et les situations, par exemple pour les jeunes et les étudiants, les demandeurs d'emploi ou les visiteurs venus en mobilité douce, mais les listes varient d'une période à l'autre sur la page officielle. Si vos enfants ont entre 12 et 18 ans, vérifiez ce point précis pour votre date avant de partir, plutôt que de le découvrir à la billetterie.
+Les horaires du Vieux Phare sont alignés sur ceux d'Eckmühl, avec une pause entre 12 h 30 et 14 h. Les périodes annoncées sont les suivantes: jusqu'au 3 janvier 2027, de 14 h à 18 h, hors jours de fermeture des fêtes; du 6 février au 7 mars 2027, de 14 h à 18 h; puis du 1er avril au 11 novembre 2027, avec des journées plus longues au printemps et en été, de 10 h 30 à 18 h 30 d'avril à juin et en septembre, jusqu'à 19 h 30 en juillet et en août, puis de 14 h à 18 h en octobre et en novembre, avec une ouverture le matin en plus pendant les vacances de la Toussaint.
 
-Le calcul utile est simple: si vous êtes sûrs de faire le musée, le combiné coûte moins cher que l'abbaye et le musée pris séparément. Si vous hésitez pour de jeunes enfants, l'abbaye seule suffit largement pour une première découverte.
+Deux règles valent pour toutes les périodes: la visite dépend de la météo, qui peut fermer l'accès, et la dernière montée part 30 minutes avant la fermeture. Arriver en fin de créneau fait donc courir le risque de rester au pied du phare.
 
-La visite guidée de l'abbaye dure 1 heure à 1 heure 15 et coûte 5 euros en supplément dans la grille basse, le supplément pouvant passer à 8 euros pour une formule combinée dans les grilles suivantes. Elle a du sens avec des enfants à partir de 8 ou 10 ans, qui accrochent mieux à une histoire racontée qu'à des panneaux. Avec des plus petits, la visite libre, à votre rythme, reste plus confortable.
+## Tarifs et réservation
 
-## Jour et heure: les deux pièges à éviter
+Pour Eckmühl, le plein tarif relevé est de 4 euros à partir de 18 ans. Le tarif réduit est de 3 euros pour les 5 à 17 ans, les étudiants et les demandeurs d'emploi, et l'entrée est gratuite avant 5 ans. Un billet couplé avec le Vieux Phare, le Pass 2 phares, est signalé à 7 euros en plein tarif: ce montant n'apparaît pas dans la page de la mairie consultée pour cet article, il est donc à confirmer à l'accueil le jour de la visite.
 
-Premier piège, le mardi. Pendant les vacances de Noël, le site est ouvert tous les jours, mais sur la période qui suit, l'abbaye et le musée ferment le mardi, avec un horaire de 10 heures à 18 heures les autres jours. Le site est aussi fermé le 1er janvier, comme il l'était le 25 décembre.
+La billetterie en ligne n'est pas encore en place. La mairie indique qu'elle sera mise en ligne prochainement et qu'en attendant, les places se réservent directement à l'accueil du Vieux Phare, rue des Naufragés du 23 Mai 1925 à Penmarc'h. En période de vacances, mieux vaut donc arriver tôt plutôt que de compter sur une réservation faite depuis chez soi.
 
-Deuxième piège, l'arrivée tardive. L'achat des billets et l'entrée ne sont plus possibles une heure avant la fermeture. Pour une visite recommandée de 3 heures, arriver en milieu de matinée ou en tout début d'après-midi laisse la marge nécessaire, surtout si vous ajoutez le musée. En hiver, quand les jardins ne sont pas l'attraction principale, la visite reste intéressante: l'essentiel de ce que l'on vient voir, abbatiale, cloître, cuisines et musée, est en intérieur ou en espaces couverts.
+En été, des visites guidées d'Eckmühl sont aussi proposées sur réservation, de nuit le mardi ou tôt le matin le vendredi, avec un tarif de nuit relevé à 8 euros et 5 euros en tarif réduit. C'est une option à réserver aux familles avec de grands enfants, capables de veiller ou de se lever très tôt.
 
-## Venir et se repérer sur place
-
-En voiture, le site officiel donne 15 minutes depuis Saumur, 55 minutes depuis Tours, 1 heure depuis Angers, 1 heure 55 depuis Nantes et 3 heures 15 depuis Paris. Des bornes de recharge sont signalées sur le parking de la place du 8 mai 1945, dans le village.
-
-Sans voiture, l'accès passe par Saumur, en train puis en bus avec le réseau Ogalo depuis Saumur. Bon point pour le budget: venir en train, en bus, à vélo ou en covoiturage peut ouvrir droit au tarif réduit sur présentation d'un justificatif, selon les conditions affichées sur la page pratique. Des stationnements vélos et des consignes à bagages sont prévus.
-
-Sur place, des tables à langer sont signalées. L'accessibilité demande en revanche d'anticiper: le musée et l'hôtel sont accessibles aux personnes à mobilité réduite, mais l'abbaye ne l'est que partiellement. Un fauteuil roulant peut être prêté sur réservation, et des livrets d'aide à la visite en facile à lire et à comprendre sont disponibles sur demande. Les animaux de compagnie ne sont pas admis, hors chiens guides et d'assistance.
-
-## Prolonger en week-end dans le Saumurois
-
-Fontevraud se combine bien avec une journée dans le secteur de Saumur, sans multiplier les kilomètres avec des enfants. L'idée raisonnable est de consacrer une demi-journée pleine à Fontevraud, puis de garder le reste pour Saumur ou pour un autre château du secteur, plutôt que d'enchaîner deux grandes visites patrimoniales le même jour.
-
-Pour ceux qui veulent transformer la sortie en week-end, l'hôtel Fontevraud L'Ermitage est installé dans le prieuré Saint-Lazare, dans l'enceinte même de l'abbaye. Il propose un Duplex familial pour 4 personnes au maximum. Détail qui compte vraiment pour les hôtes: l'entrée de l'abbaye leur est offerte avec le séjour et le site leur reste accessible jusqu'à 0 h 30, ce qui permet de revoir l'abbatiale le soir, au calme. L'accès au musée, lui, n'est pas inclus pour les hôtes et s'achète à la billetterie. C'est une option coûteuse par nature, à réserver aux familles qui veulent ce moment du soir, pas un simple hébergement de passage. Vous pouvez [vérifier le Duplex familial de Fontevraud L'Ermitage et ses conditions pour vos dates](https://www.hotels.com/ho486172/fontevraud-l-hotel-fontevraud-l-abbaye-france/) avant de décider, les tarifs et les conditions d'annulation se confirmant à la réservation.
-
-Au final, Fontevraud convient particulièrement aux familles avec des enfants à partir de 7 ou 8 ans, capables de profiter des gisants et des cuisines, et aux parents qui cherchent une grande visite patrimoniale qui ne se résume pas à un château de plus. Avec un tout-petit, la visite reste possible en poussette sur une partie du site, mais prévoyez plus court, ciblez l'abbatiale et les cuisines, et gardez le musée pour une prochaine fois.
+Au final, le bon plan dépend moins du nombre de marches que du rythme de votre famille: une montée bien choisie, au bon créneau et par beau temps, vaudra toujours mieux que deux sommets gravis dans la précipitation.
 
 
 ### Destination en cours
