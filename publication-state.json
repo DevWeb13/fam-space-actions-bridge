@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-20270102-0014-se-deplacer-en-famille-dans-le-lot-et-garonne-avec-les-cars-regionaux-",
+  "lastProcessedCommit": "7afe884b2cc0e65233d13b72edb768f7ad45864d"
 }
