@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20270101-1454-sujet-visiter-le-chateau-de-coraboeuf-a-val-mont-cote-d-or-en-famille-",
+  "lastProcessedCommit": "372f489019fafef447d102db26d0856bb9060123"
 }
