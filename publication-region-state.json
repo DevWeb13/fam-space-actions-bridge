@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20270102-1154-sujet-decouvrir-marie-galante-en-une-journee-en-famille-depuis-la-guad",
+  "lastProcessedCommit": "abdd1d961c69e8beb4e73cf3083bc408ce0160a6"
 }
