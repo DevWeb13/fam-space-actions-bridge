@@ -1,3 +1,5 @@
 {
-  "phase": 1
+  "phase": 2,
+  "activeBranch": "automation/publication-region-20270102-0354-sujet-agrumes-en-fete-2027-a-bastelicaccia-la-20e-edition-de-la-fete-d",
+  "lastProcessedCommit": "f823cc6edfb71e3c6d0abd0c331c23d5f1d2cfec"
 }
