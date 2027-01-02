@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,89 +14,156 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Lot-et-Garonne
 - Région: Nouvelle-Aquitaine
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Se déplacer en famille dans le Lot-et-Garonne avec les cars régionaux et le TER : tarifs, titres et correspondances.
-
-Titre de travail : « Cars régionaux et TER en famille dans le Lot-et-Garonne : payer le juste prix et réussir ses correspondances »
-
-Angle principal : aider les familles du département à choisir, pour chaque trajet, entre le car régional, le TER et leurs titres les plus adaptés (ticket unitaire, carnet 10 voyages, Carte+, tarif Tribu, tarifs enfants), au lieu de prendre la voiture par défaut.
-
-Le sujet est réel et durable : le Lot-et-Garonne compte 10 lignes de cars régionaux (liaisons Agen-Nérac, Agen-Villeneuve-sur-Lot avec 24 allers-retours par jour, Marmande-Villeneuve-sur-Lot le dimanche, entre autres), complétées par les TER Nouvelle-Aquitaine au départ d'Agen, Marmande, Tonneins et Villeneuve-sur-Lot, avec des services parfois uniquement sur réservation (transport à la demande).
-
-## Besoin du lecteur
-Comprendre, pour un trajet précis en famille dans le département : quel réseau prendre, quel titre acheter pour ne pas surpayer selon l'âge des enfants et la fréquence des trajets, où acheter et charger ses titres (carte et application Modalis, boutique en ligne, à bord), comment gérer une correspondance car + TER, et quels pièges éviter (services à la demande à réserver, lignes scolaires ouvertes au public seulement sous conditions et après validation, horaires différents le week-end et pendant les vacances scolaires).
-
-## Valeur éditoriale
-- Des repères tarifaires vérifiés et comparables : en car, le prix ne dépend pas de la distance (ticket unitaire 2,50 € valable 2 heures, aller-retour 4,50 €, carnet 10 voyages 20 €, tarif solidaire 0,40 €, moins de 4 ans gratuit) ; en TER, les enfants de moins de 4 ans voyagent gratuitement, ceux de 4 à 11 ans ont 50 % de réduction automatique, cumulable jusqu'à 75 % avec la Carte+ ou le tarif Tribu.
-- Des arbitrages concrets que les pages officielles ne font pas : Carte+ à 29 € par an (-50 % toute l'année) contre tarif Tribu sans carte (20 à 50 % selon le nombre de voyageurs, de 2 à 5, un seul billet pour le groupe), carnet 10 voyages contre abonnements pour les trajets réguliers.
-- Une lecture départementale, ligne par ligne, des correspondances utiles entre cars et trains, là où les sources officielles restent régionales et dispersées entre plusieurs pages.
-
-## Affiliation
-- Location de voiture (besoin secondaire, pour les communes et horaires non desservis par car ou TER) : partenaire Auto Europe (autoeurope.eu), location à Agen avec prise en charge chez Europcar face à la gare d'Agen, 120 boulevard du Président Carnot, vérifiée sur la page partenaire Agen : https://www.autoeurope.com/car-rental-agen/
-- Aucun tarif de location daté n'est affirmé : les prix dépendent des dates et doivent être présentés de façon conditionnelle, à vérifier lors de la réservation.
-- Pas d'hébergement ajouté : le sujet est un usage du quotidien par des habitants du département, sans logique de séjour.
-
-## Sources de départ
-- Cars régionaux dans le Lot-et-Garonne (lignes, services à la demande, Modalis, lignes scolaires) : https://transports.nouvelle-aquitaine.fr/cars-regionaux/lot-et-garonne
-- Tarifs des cars régionaux Nouvelle-Aquitaine : https://transports.nouvelle-aquitaine.fr/tarifs-et-achat/tarifs-cars-regionaux?faq_page_3146=2
-- Carte+ TER Nouvelle-Aquitaine : https://transports.nouvelle-aquitaine.fr/les-offres/ter-carte-carte-plus
-- Tarif Tribu TER : https://transports.nouvelle-aquitaine.fr/les-offres/tarif-tribu-voyagez-ensemble-en-ter
-- Tarifs enfants TER Nouvelle-Aquitaine : https://www.ter.sncf.com/nouvelle-aquitaine/tarifs-cartes/billets-reduction/tarif-enfants/child-fares
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "vie-pratique"
+title: "Cars régionaux et TER en famille dans le Lot-et-Garonne: payer le juste prix et réussir ses correspondances"
+subtitle: "Ticket à 2,50 € en car, réductions enfants en TER, Carte+ ou tarif Tribu: le bon titre selon le trajet"
+summary: "Cars régionaux à 2,50 € et TER: titres, réductions enfants, Carte+, tarif Tribu et correspondances pour se déplacer en famille dans le Lot-et-Garonne."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "cars régionaux Lot-et-Garonne"
+  - "TER en famille Nouvelle-Aquitaine"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Lot-et-Garonne"
+  region: "Nouvelle-Aquitaine"
+reviewAt: "2027-01-02"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Les lignes de cars régionaux dans le Lot-et-Garonne"
+    url: "https://transports.nouvelle-aquitaine.fr/cars-regionaux/lot-et-garonne"
+  - title: "Tarifs des cars régionaux Nouvelle-Aquitaine"
+    url: "https://transports.nouvelle-aquitaine.fr/tarifs-et-achat/tarifs-cars-regionaux"
+  - title: "Carte+ TER Nouvelle-Aquitaine"
+    url: "https://transports.nouvelle-aquitaine.fr/les-offres/ter-carte-carte-plus"
+  - title: "Tarif Tribu TER Nouvelle-Aquitaine"
+    url: "https://transports.nouvelle-aquitaine.fr/les-offres/tarif-tribu-voyagez-ensemble-en-ter"
+  - title: "Tarifs enfants TER Nouvelle-Aquitaine"
+    url: "https://www.ter.sncf.com/nouvelle-aquitaine/tarifs-cartes/billets-reduction/tarif-enfants/child-fares"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Dans le Lot-et-Garonne, beaucoup de trajets du quotidien peuvent se faire sans voiture: aller à Agen pour un rendez-vous, rejoindre Villeneuve-sur-Lot, Marmande ou Tonneins, ou rentrer un dimanche. Le département compte 10 lignes de [cars régionaux](https://transports.nouvelle-aquitaine.fr/cars-regionaux/lot-et-garonne), complétées par les TER Nouvelle-Aquitaine. Le plus difficile n'est pas de trouver un car ou un train, c'est de choisir le bon titre et de ne pas rater une correspondance.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## En car: un prix unique, simple à prévoir
+
+En car régional, le prix ne dépend pas de la distance parcourue dans la région. Le [ticket unitaire coûte 2,50 €](https://transports.nouvelle-aquitaine.fr/tarifs-et-achat/tarifs-cars-regionaux) et reste valable 2 heures. L'aller-retour dans la journée revient à 4,50 €. Un enfant de moins de 4 ans, accompagné d'un adulte, voyage gratuitement.
+
+Pour une famille qui prend le car de temps en temps, le carnet 10 voyages à 20 € fait tomber le trajet à 2 €. Les moins de 28 ans paient ce même carnet 10 €. Le tarif solidaire, sur présentation de la carte Solidaire, descend à 0,40 € le ticket valable 2 heures.
+
+Si les trajets deviennent réguliers, regardez les pass: 18 € pour 7 jours, 45 € pour un mois et 450 € pour un an en tarif tout public. Pour les moins de 28 ans, ces pass passent à 9 €, 22,50 € et 225 €. Un aller-retour par semaine suffit rarement à justifier un pass mensuel. Deux ou trois allers-retours par semaine, en revanche, changent vite le calcul.
+
+## Où acheter et charger ses titres de car
+
+Vous pouvez acheter à bord auprès du conducteur, en espèces avec l'appoint pour les tickets unitaires, les allers-retours et le tarif solidaire. Votre carte bancaire peut aussi servir de titre: présentez-la devant le valideur pour acheter et valider un ticket unitaire tout public.
+
+Pour préparer le trajet, la [boutique en ligne et l'application Modalis](https://transports.nouvelle-aquitaine.fr/cars-regionaux/lot-et-garonne) permettent d'acheter et de recharger les tickets unitaires, les allers-retours, les carnets 10 voyages et les abonnements. La carte Modalis est gratuite et rechargeable. Elle s'obtient en ligne ou à l'antenne régionale d'Agen. En cas de perte, le duplicata coûte 10 €. La carte Modalis scolaire peut aussi recevoir les titres commerciaux: gardez-la après la fin de la scolarité.
+
+## Ce que les 10 lignes changent concrètement
+
+La Région met en avant des services express entre Agen et Nérac et une fréquence élevée entre Agen et Villeneuve-sur-Lot, avec 24 allers-retours par jour. Saint-Livrade-sur-Lot a davantage de cars, et des services réguliers circulent les dimanches et jours de fête entre Marmande et Villeneuve-sur-Lot.
+
+Les correspondances sont pensées avec les trains des axes Bordeaux-Toulouse et Agen-Périgueux, et avec les autres lignes de cars régionales. Trois lignes interrégionales vers Auch, Condom et Cahors-Monsempron-Libos sont gérées par la Région Occitanie: leurs horaires et leurs titres se vérifient sur ce réseau, pas sur les pages Nouvelle-Aquitaine.
+
+À bord, les cars récents annoncent wifi, prises USB et climatisation. C'est un confort utile avec des enfants, mais il ne doit pas faire oublier l'essentiel: vérifier la fiche horaire de la ligne précise, le jour précis.
+
+## En TER: les enfants paient moins, sans démarche
+
+En TER Nouvelle-Aquitaine, la [réduction enfant est automatique](https://www.ter.sncf.com/nouvelle-aquitaine/tarifs-cartes/billets-reduction/tarif-enfants/child-fares). Les moins de 4 ans voyagent gratuitement. De 4 à 11 ans, la réduction est de 50 %. Elle se cumule avec la Carte+ ou le tarif Tribu, jusqu'à 75 % de réduction sur le billet de l'enfant.
+
+Les billets TER s'achètent en ligne sur le site TER Nouvelle-Aquitaine, sur l'application SNCF, aux guichets des gares de la région et sur les automates TER des gares équipées.
+
+## Carte+ ou tarif Tribu: deux logiques différentes
+
+La [Carte+ coûte 29 €](https://transports.nouvelle-aquitaine.fr/les-offres/ter-carte-carte-plus), hors promotion. Elle est valable un an, ouverte à tous, et donne 50 % de réduction tous les jours sur les TER en Nouvelle-Aquitaine et vers les régions limitrophes. Les enfants de moins de 12 ans qui voyagent avec le titulaire bénéficient de 50 % de réduction supplémentaire.
+
+Elle vaut le coup si une même personne prend le TER régulièrement dans l'année, même seule. Pour une sortie occasionnelle à plusieurs, elle est souvent inutile.
+
+Le [tarif Tribu](https://transports.nouvelle-aquitaine.fr/les-offres/tarif-tribu-voyagez-ensemble-en-ter) ne demande aucune carte. Il s'applique de 2 à 5 personnes qui voyagent ensemble sur tout le parcours, avec un seul billet pour le groupe. La réduction monte avec le nombre de voyageurs: 20 % à 2, 30 % à 3, 40 % à 4 et 50 % à 5. Les enfants de 4 à 11 ans ajoutent 50 % de réduction sur leur part, et les moins de 4 ans restent gratuits.
+
+En résumé: trajets répétés d'une personne, pensez Carte+. Sortie ponctuelle en famille ou entre proches, pensez Tribu d'abord.
+
+## Réussir une correspondance car + TER
+
+Commencez par la fiche horaire de la ligne de car, pas par une habitude. Les horaires changent le week-end et pendant les vacances scolaires, et un service vu un mardi peut ne pas exister un dimanche.
+
+Prévoyez une marge réelle à la gare. Avec des enfants, une poussette ou des bagages, une correspondance courte sur le papier devient vite tendue si le car a quelques minutes de retard. Si la correspondance est manquée, le titre de car valable 2 heures peut aider pour le trajet en car suivant, mais il ne transforme pas un billet de train pris pour un horaire précis.
+
+Quand le retour est important, par exemple un dernier train ou un rendez-vous médical, visez l'arrivée précédente plutôt que la plus juste. Le gain de temps d'une correspondance serrée ne compense pas une attente longue avec des enfants fatigués.
+
+## Les trois pièges à éviter
+
+Premier piège: le service à la demande. Sur certaines lignes, à certaines périodes comme le week-end ou les vacances scolaires, le car ne circule que sur réservation. La réservation est obligatoire la veille avant 17 h en semaine, et au plus tard le vendredi avant 17 h pour le week-end et le lundi. Elle se fait sur tad.transports.nouvelle-aquitaine.fr, avec l'application Mon TAD Nouvelle-Aquitaine, ou au 0970 870 870.
+
+Deuxième piège: les lignes scolaires. Les voyageurs tout public peuvent parfois emprunter une ligne de transport scolaire pour des déplacements réguliers, mais seulement sous conditions et après validation par les services concernés. Ce n'est pas un car que l'on prend à l'arrêt sans démarche préalable.
+
+Troisième piège: payer chaque trajet au tarif fort. Un carnet 10 voyages, un tarif Tribu ou, selon la fréquence, une Carte+ changent le budget dès les premiers trajets. Avant d'acheter, comptez le nombre de personnes, l'âge des enfants et le nombre de trajets prévus dans le mois: c'est ce trio qui désigne le bon titre, pas l'habitude.
+
+## Quand la voiture reste nécessaire
+
+Certaines communes et certains horaires restent mal desservis, surtout tôt le matin, tard le soir ou le dimanche. Dans ces cas, la location de voiture ponctuelle à Agen peut dépanner, par exemple pour un trajet qui ne correspond à aucun car ni aucun TER. Les prix dépendent des dates choisies: vérifiez-les au moment de la réservation, et comparez avec le coût d'un aller-retour en car ou en TER pour toute la famille avant de décider.
+
+Pour la plupart des trajets entre les principales villes du département, le réflexe utile est inverse: regarder d'abord la fiche horaire du car, puis le TER, puis seulement la voiture.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -125,4 +192,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
