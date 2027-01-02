@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -16,84 +16,139 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Ville: facultative, si le sujet concerne une commune précise
 - Conserver la même affectation et le même sujet pendant les quatre phases.
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Sujet : Agrumes en Fête 2027 à Bastelicaccia, la 20e édition de la fête des agrumes du Celavu-Prunelli, les samedi 13 et dimanche 14 février 2027 à la salle des fêtes de Bastelicaccia (Corse-du-Sud).
-Titre de travail : Agrumes en Fête 2027 à Bastelicaccia en famille : confitures, plants et animations enfants au cœur de l'hiver corse
-Angle principal : préparer un week-end d'hiver en famille autour d'une fête de village centrée sur les agrumes corses, en distinguant le programme 2027 déjà confirmé (horaires, concours de confiture d'oranges, tombola, animations enfants, parking obligatoire et navette gratuite) de ce qui reste à annoncer, notamment le tarif d'entrée 2027.
-Ce qu'est réellement le sujet : une fête organisée par l'APVAB, l'association de promotion et de valorisation des agrumes de Bastelicaccia, qui réunit producteurs, exposants, chercheurs de l'INRAE et FREDON Corse autour des agrumes cultivés près d'Ajaccio : vente de fruits et de plants, restauration de produits locaux, concours et animations pour enfants, pendant deux jours à la salle des fêtes du village.
-
-## Besoin du lecteur
-Comprendre ce que la fête propose concrètement pour une famille, jour par jour et heure par heure, savoir quand venir avec des enfants (animations prévues aussi entre midi et 14 h), comment accéder au site (parking obligatoire à l'entrée du village et navette gratuite, point à ne pas rater avec une poussette ou des achats de plants), quoi acheter et rapporter (fruits, plants d'agrumes, confitures), et ce qu'il peut faire d'autre le même week-end autour de Bastelicaccia et d'Ajaccio en plein hiver. Le lecteur doit aussi savoir que le tarif d'entrée 2027 n'est pas encore annoncé et qu'il devra le vérifier avant de partir, sans confondre avec le tarif 2026.
-
-## Valeur éditoriale
-Distinguer clairement le programme 2027 confirmé par l'Agence du tourisme de la Corse et l'office de tourisme du Celavu-Prunelli des informations des éditions passées, qui circulent déjà sur le web avec d'autres dates et d'autres concours. Expliquer les agrumes à hauteur d'enfant grâce aux stands de l'INRAE et de FREDON Corse, donner des repères simples pour choisir un plant et des fruits à rapporter, et situer la fête dans un week-end ajaccien d'hiver réaliste (distances, navette, restauration sur place dès midi). Fam Space apporte un tri daté et vérifié, là où les pages existantes mélangent 2026 et 2027 ou se contentent de recopier l'annonce.
-
-## Affiliation
-Aucune billetterie partenaire pour l'événement lui-même : après recherche, ni GetYourGuide, ni Tiqets, ni Klook ne vendent d'accès à Agrumes en Fête, dont l'entrée se prend sur place. Le brief le dit clairement pour ne pas inventer d'offre.
-Piste secondaire réellement vérifiée, naturelle pour les familles qui prolongent le week-end à Ajaccio, à une quinzaine de kilomètres : GetYourGuide, page Îles Sanguinaires, Ajaccio, qui liste notamment la visite d'Ajaccio en bus à toit ouvert (ville et côte, 1 h 30, audioguide en option, halte à la pointe de la Parata) et la sortie en bateau dans le golfe d'Ajaccio et vers les Sanguinaires au départ d'Ajaccio ou Porticcio (3 h). URL exacte : https://www.getyourguide.com/fr-fr/iles-sanguinaires-l91863/
-Attention pour les phases suivantes : la disponibilité de ces sorties aux dates précises du 13 et 14 février 2027 n'est pas établie à ce stade, elle devra être revérifiée avant tout lien dans l'article, avec une formulation conditionnelle si besoin.
-Hébergement : piste logique pour les familles venues de plus loin (nuit à Ajaccio ou dans le Celavu-Prunelli), mais aucune fiche Booking.com précise n'a pu être confirmée par le repli web pendant cette phase ; ne retenir aucune adresse ni aucun tarif tant qu'une fiche n'a pas été vérifiée selon la procédure prévue.
-
-## Sources de départ
-- Agence du tourisme de la Corse (Visit Corsica), fiche officielle de la manifestation, dates et programme 2027 détaillés : https://www.visit-corsica.com/nl/Mon-sejour/Manifestations/Toutes-les-manifestations/node_306730
-- Office intercommunal de tourisme du Celavu-Prunelli, annonce des Agrumes en Fête 2027 à Bastelicaccia : https://www.celavuprunelli.corsica/fr/agenda/repas-de-lamitie-anime-par-le-groupe-noi-ocana/
-- Office intercommunal de tourisme du Celavu-Prunelli, page Week-end agrumes à Bastelicaccia (contexte du week-end, écomusée des savoir-faire, navette ; édition 2026, à n'utiliser que pour le contexte, pas pour les dates 2027) : https://www.celavuprunelli.corsica/fr/gastronomie-artisanat/week-end-agrumes-bastelicaccia/
-- Mairie de Bastelicaccia et APVAB, dossier de presse des Agrumes en Fête 2026 (contexte, rôle de l'association, fonctionnement parking et navette ; édition 2026 uniquement) : http://mairiedebastelicaccia.fr/wp-content/uploads/2026/01/Les-Agrumes-en-Fete-2026-Dossier-de-Presse-PDF.pdf
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "Agrumes en Fête 2027 à Bastelicaccia en famille: confitures, plants et animations enfants au cœur de l'hiver corse"
+subtitle: "Les 13 et 14 février 2027 à la salle des fêtes, le programme confirmé jour par jour et l'accès en navette gratuite"
+summary: "Les 13 et 14 février 2027 à Bastelicaccia, fête des agrumes, plants, confitures et animations enfants, avec parking obligatoire et navette gratuite."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Agrumes en Fête 2027 Bastelicaccia"
+  - "fête des agrumes Corse en famille"
+  - "Bastelicaccia février 2027 enfants"
 location:
-  city: "Ville"
-  department: "Département librement choisi dans la région"
-  region: "Région assignée"
+  city: "Bastelicaccia"
+  department: "Corse-du-Sud"
+  region: "Corse"
+eventEndsAt: "2027-02-14"
+reviewAt: "2027-02-05"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Agence du tourisme de la Corse, Agrumes en Fête 2027 à Bastelicaccia"
+    url: "https://www.visit-corsica.com/nl/Mon-sejour/Manifestations/Toutes-les-manifestations/node_306730"
+  - title: "Les Agrumes en Fête, programme officiel 2027"
+    url: "https://www.fetedesagrumes.com/programme-agrumes-en-fete-bastelicaccia/"
+  - title: "Office intercommunal de tourisme du Celavu-Prunelli, Les Agrumes en Fête 2027 à Bastelicaccia"
+    url: "https://www.celavuprunelli.corsica/fr/agenda/repas-de-lamitie-anime-par-le-groupe-noi-ocana/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Cette affectation est régionale : conserve toujours `location.region` égal à la région assignée. Ne renseigne `department` et `city` que si le sujet concerne vraiment ce territoire. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Bastelicaccia est un village de Corse-du-Sud, dans la vallée du Prunelli, à une dizaine de kilomètres à l'est d'Ajaccio. Les samedi 13 et dimanche 14 février 2027, sa salle des fêtes accueille la 20e édition d'Agrumes en Fête, la fête des agrumes organisée par l'APVAB, l'Association de promotion et de valorisation des agrumes de Bastelicaccia. Pendant deux jours, producteurs et exposants y vendent fruits et plants d'agrumes, une restauration de produits locaux est servie dès midi, et des animations pour enfants sont prévues tout le week-end.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+L'édition 2027 est déjà annoncée par [l'Agence du tourisme de la Corse](https://www.visit-corsica.com/nl/Mon-sejour/Manifestations/Toutes-les-manifestations/node_306730) et par [le site officiel de la fête](https://www.fetedesagrumes.com/programme-agrumes-en-fete-bastelicaccia/). C'est à ces deux programmes qu'il faut se fier: les pages qui circulent encore sur l'édition 2026 donnent d'autres dates et un autre concours.
+
+## Le programme du samedi 13 février 2027
+
+Les stands ouvrent au public dès 9 h. C'est le bon créneau pour arriver avec des enfants, regarder les fruits, comparer les plants et discuter avec les exposants avant l'affluence du déjeuner.
+
+À partir de 12 h, la restauration sur place propose des produits locaux. Vous pouvez donc déjeuner à la fête sans repartir chercher un restaurant, ce qui simplifie la journée avec une poussette ou de jeunes enfants.
+
+À partir de 16 h, les exposants se retrouvent pour le concours de confitures d'oranges. Les résultats sont annoncés à 17 h 30, et la première journée se termine à 19 h. Attention à ne pas confondre avec 2026: le concours portait alors sur la confiture de kumquats. En 2027, c'est bien l'orange qui est mise à l'honneur le samedi.
+
+## Le programme du dimanche 14 février 2027
+
+Le dimanche suit le même rythme le matin: ouverture des stands dès 9 h et restauration de produits locaux à partir de 12 h.
+
+La fin de journée est plus courte. Les résultats de la tombola sont annoncés à 17 h 30, puis la fête se clôt à 18 h. Si vous visez la tombola, prévoyez de rester jusqu'au bout; si vous devez reprendre la route tôt, le samedi laisse une heure de plus en fin de journée.
+
+## Ce qui se passe tout le week-end
+
+Pendant les deux jours, la vente de plants et de fruits se tient le samedi comme le dimanche. C'est le cœur de la fête pour les familles qui veulent rapporter quelque chose: des agrumes à déguster, des confitures, et, si vous avez un jardin, un balcon ou une terrasse abritée, un plant à faire pousser à la maison. Sur place, demandez à l'exposant ce que le plant supporte en hiver et la place qu'il lui faut en grandissant, avant de choisir sur un coup de cœur.
+
+Des stands de l'INRAE, de FREDON Corse, de la Communauté de communes et de l'office de tourisme du Celavu-Prunelli sont aussi présents tout le week-end, d'après [le programme officiel](https://www.fetedesagrumes.com/programme-agrumes-en-fete-bastelicaccia/). Pour les enfants, c'est l'occasion de poser des questions simples et concrètes: comment pousse une orange, pourquoi un agrume a besoin de soleil, ou ce qui abîme les feuilles. FREDON Corse travaille justement sur la santé des végétaux, ce qui donne des réponses ancrées dans les vergers d'ici.
+
+Les animations pour enfants sont annoncées pendant tout le week-end, y compris entre midi et 14 h. Ce détail compte: vous n'avez pas à choisir entre déjeuner sur place et occuper les enfants pendant le repas.
+
+## Accès: parking obligatoire et navette gratuite
+
+Ne cherchez pas à vous garer au plus près de la salle des fêtes. Le parking à l'entrée du village est obligatoire, et une navette gratuite fait ensuite le trajet jusqu'à la fête. C'est le point à connaître avant de partir, surtout avec une poussette, un porte-bébé ou l'intention de rapporter des plants et des caisses de fruits: prévoyez de quoi porter vos achats entre la navette et la voiture au retour.
+
+Bastelicaccia se rejoint facilement depuis Ajaccio pour une sortie à la journée. Si vous venez de plus loin pour le week-end, la fête se suffit à elle-même sur une journée; la seconde journée peut servir à revenir chercher un plant repéré la veille ou à profiter d'Ajaccio et de sa côte en hiver, à condition de vérifier sur place ce qui est ouvert à ces dates.
+
+## Ce qui n'est pas encore annoncé pour 2027
+
+Le tarif d'entrée 2027 n'est pas indiqué dans le programme officiel ni dans la fiche de [l'Agence du tourisme de la Corse](https://www.visit-corsica.com/nl/Mon-sejour/Manifestations/Toutes-les-manifestations/node_306730). Ne retenez donc aucun prix lu sur une page d'une édition précédente. Vérifiez ce point juste avant de partir, auprès de l'organisateur ou de l'office de tourisme du Celavu-Prunelli, qui annonce lui aussi [l'édition 2027 aux 13 et 14 février](https://www.celavuprunelli.corsica/fr/agenda/repas-de-lamitie-anime-par-le-groupe-noi-ocana/).
+
+L'entrée se prend sur place: aucune billetterie en ligne n'est mentionnée pour la fête. Prévoyez un moyen de paiement adapté sur place et gardez une marge pour les achats de fruits, de plants et de confitures, qui sont la raison d'être du déplacement pour beaucoup de familles.
+
+## Bien choisir son moment en famille
+
+Pour une première visite avec de jeunes enfants, le samedi matin ou le dimanche matin dès 9 h offrent le rythme le plus simple: stands ouverts, temps pour goûter et choisir, puis déjeuner sur place dès midi sans quitter la fête.
+
+Pour le concours et l'ambiance de fin de journée, visez le samedi après-midi, avec le concours de confitures d'oranges à partir de 16 h et ses résultats à 17 h 30. Pour la tombola, c'est le dimanche à 17 h 30, juste avant la clôture à 18 h.
+
+Dans tous les cas, retenez l'essentiel avant de partir: salle des fêtes de Bastelicaccia, samedi 13 février 2027 de 9 h à 19 h, dimanche 14 février 2027 de 9 h à 18 h, parking obligatoire à l'entrée du village et navette gratuite, et tarif d'entrée 2027 encore à confirmer.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -118,8 +173,18 @@ action: advance
 
 Rends toujours l'article complet, même si cette phase ne nécessite que peu de corrections. Une fois publication-region-request.md écrit, termine le passage.
 
+Si, après une recherche sérieuse, le sujet doit être abandonné à ce stade, utilise à la place :
+
+~~~yaml
+---
+action: skip
+---
+
+<raison factuelle et courte>
+~~~
+
 ## Rapport final
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
