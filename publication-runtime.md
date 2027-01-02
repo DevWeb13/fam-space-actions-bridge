@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,83 +14,139 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Haute-Garonne
 - Région: Occitanie
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Exposition « Empreinte carbone, des tonnes d'idées pour l'alléger » au Quai des Savoirs à Toulouse, du 5 février au 7 novembre 2027, en famille dès 6 ans.
-Titre de travail : Empreinte carbone au Quai des Savoirs en famille : mesurer, tester et alléger en s'amusant
-Angle principal : une exposition interactive d'une heure où parents et enfants mesurent leur propre empreinte, testent des alternatives concrètes (numérique, mobilité, habillement, alimentation) et repartent avec des leviers d'action, sans se contenter d'un discours moralisateur.
-Contexte réel : exposition présentée au Quai des Savoirs, allée Matilda à Toulouse, adaptée de l'exposition conçue par le Musée des Arts et Métiers, avec un parcours en quatre parties et un parcours adapté aux enfants de 6 ans et plus.
-
-## Besoin du lecteur
-Comprendre ce que l'on voit et fait concrètement sur place, si une heure suffit, à partir de quel âge l'enfant en profite vraiment, combien cela coûte (9 € plein, 5 € réduit, gratuit le 1er dimanche du mois), quand venir (du mardi au dimanche, 10 h à 18 h, fermetures à vérifier) et comment combiner la visite avec le Muséum tout proche ou le Quai des Petits pour les plus jeunes. Le lecteur doit aussi pouvoir juger si le billet combiné ou un pass vaut le coup pour sa famille, au lieu d'acheter au hasard.
-
-## Valeur éditoriale
-Distinguer ce qui relève du jeu interactif, de la mesure et de l'exemple concret, pour éviter un article qui recopierait la page officielle. Expliquer les quatre parties du parcours avec des exemples parlants pour un enfant de 6 à 12 ans, signaler les limites (pas de consigne, gros sacs et trottinettes refusés, accès poussette à confirmer pour cette exposition précise) et donner un vrai avis d'usage : visite courte et dense, plus pertinente en week-end sciences ou en vacances que comme grande journée. Sujet durable sur neuf mois, différent de l'exposition Minéraux du Muséum déjà traitée le 8 décembre 2026.
-
-## Affiliation
-- City pass / billets, partenaire getyourguide.com : Toulouse City Card (avec transport), 3 jours, entrée gratuite notamment au Quai des Savoirs et au Muséum de Toulouse, plus 10 trajets métro, tram et bus si l'option transport est choisie. Vérifiée dans les résultats GetYourGuide : la fiche liste explicitement « Quai des Savoirs - Free ». À présenter avec prudence : rentable seulement si la famille enchaîne plusieurs musées sur 3 jours, pas pour la seule exposition à 9 €. URL exacte : https://www.getyourguide.com/le-castelet-toulouse-l189906/
-- Hébergement secondaire, partenaire de secours trip.com : Citadines Wilson Toulouse, 8 boulevard de Strasbourg, 31000 Toulouse, appart'hôtel avec studios et appartements d'une chambre dotés d'une cuisine équipée (micro-ondes, lave-vaisselle, réfrigérateur), utile pour transformer la sortie en week-end toulousain en centre-ville. Identité et équipements revérifiés par recherche web recoupée (fiche Trip.com et site de la résidence) ; tarifs et disponibilités par dates à vérifier à la réservation, sans les affirmer. URL exacte : https://jp.trip.com/hotels/toulouse-hotel-detail-715169/citadines-wilson-toulouse/
-- Aucun billet direct de l'exposition n'a été retrouvé chez tiqets.com, getyourguide.com ou klook.com : la billetterie reste celle du Quai des Savoirs, à citer en source, pas en lien partenaire.
-
-## Sources de départ
-- Page officielle de l'exposition au Quai des Savoirs : https://quaidessavoirs.toulouse-metropole.fr/empreinte-carbone/
-- Page officielle Toulouse Métropole, dates, tarifs, horaires et public dès 6 ans : https://metropole.toulouse.fr/agenda/empreinte-carbone-des-tonnes-didees-pour-lalleger
-- Billetterie officielle Muséum / Quai des Savoirs, créneau de l'exposition du 5 février au 5 novembre 2027 dans la billetterie (à confronter à la date de fin du 7 novembre annoncée sur les pages éditoriales) : https://billetterie.quaidessavoirs.toulouse-metropole.fr/list/events
-- Infos pratiques et FAQ du Quai des Savoirs (horaires, poussettes, gratuité du 1er dimanche, billet combiné) : https://quaidessavoirs.toulouse-metropole.fr/foires-aux-questions/
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "evenements"
+title: "Empreinte carbone au Quai des Savoirs en famille: mesurer, tester et alléger en s'amusant"
+subtitle: "Une exposition interactive d'une heure à Toulouse, avec un parcours adapté dès 6 ans"
+summary: "À Toulouse, une exposition interactive d'une heure pour mesurer son empreinte carbone en famille dès 6 ans, du 5 février au 7 novembre 2027."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "Quai des Savoirs empreinte carbone"
+  - "exposition Toulouse en famille"
+  - "sortie enfants Haute-Garonne"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  city: "Toulouse"
+  department: "Haute-Garonne"
+  region: "Occitanie"
+eventEndsAt: "2027-11-07"
+reviewAt: "2027-09-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "Exposition Empreinte carbone, Quai des Savoirs"
+    url: "https://quaidessavoirs.toulouse-metropole.fr/empreinte-carbone/"
+  - title: "Empreinte carbone, des tonnes d'idées pour l'alléger, Toulouse Métropole"
+    url: "https://metropole.toulouse.fr/agenda/empreinte-carbone-des-tonnes-didees-pour-lalleger"
+  - title: "Foire aux questions, Quai des Savoirs"
+    url: "https://quaidessavoirs.toulouse-metropole.fr/foires-aux-questions/"
+  - title: "Visit information, Quai des Savoirs"
+    url: "https://quaidessavoirs.toulouse-metropole.fr/en/informations-pratiques/"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+Mesurer ce que pèse, en carbone, une journée ordinaire d'une famille, puis tester ce qui permet de l'alléger: c'est le programme d'« Empreinte carbone, des tonnes d'idées pour l'alléger », présentée au [Quai des Savoirs à Toulouse](https://quaidessavoirs.toulouse-metropole.fr/empreinte-carbone/) du 5 février au 7 novembre 2027. Le lieu, allée Matilda, est le centre de culture scientifique de Toulouse Métropole, juste à côté du Muséum. L'exposition est adaptée d'« Empreinte carbone, l'expo ! », conçue par le Musée des Arts et Métiers.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+Le temps de visite annoncé est d'une heure. C'est donc une sortie courte et dense, à combiner avec autre chose dans le quartier, plutôt qu'une grande journée à elle seule.
+
+## Ce que l'on fait sur place
+
+Le parcours se déploie en quatre parties, avec de nombreux dispositifs interactifs et des exemples concrets. Les visiteurs commencent par mesurer leur propre empreinte carbone, puis testent différentes alternatives à leurs habitudes, avant d'identifier des leviers d'action pour la réduire.
+
+Quatre thèmes traversent la visite: le numérique, la mobilité, l'habillement et l'alimentation. Ce sont des sujets qu'un enfant croise chaque jour, entre un trajet d'école, un repas, un vêtement ou un écran. L'exposition décrypte aussi les mécanismes de l'empreinte carbone et déconstruit les idées reçues, sans se limiter à un discours moralisateur: on manipule, on compare, on choisit.
+
+Un parcours adapté est proposé aux enfants de 6 ans et plus. En dessous de cet âge, l'enfant peut entrer, mais il ne profitera pas vraiment des dispositifs pensés pour lire, mesurer et comparer. Pour un enfant de 6 à 12 ans, l'intérêt tient justement à ces gestes: se situer, essayer une alternative, voir l'écart.
+
+## À quel âge et dans quelles conditions
+
+L'exposition s'adresse à tous les publics dès 6 ans. Les enfants de moins de 12 ans doivent être accompagnés d'un adulte muni d'un billet pendant toute la visite, comme le rappelle la [foire aux questions du Quai des Savoirs](https://quaidessavoirs.toulouse-metropole.fr/foires-aux-questions/).
+
+La grande exposition est accessible en poussette, et l'accès aux personnes à mobilité réduite est prévu. En revanche, il n'y a pas de consigne dans le bâtiment: les valises, les gros sacs et les trottinettes sont refusés à l'entrée. Mieux vaut venir léger.
+
+## Dates, horaires et tarifs
+
+L'exposition est ouverte du mardi au dimanche, de 10 h à 18 h, du 5 février au 7 novembre 2027. Elle est fermée les lundis et le 1er mai. Attention à une fermeture ponctuelle: le 26 février au matin, avec une billetterie uniquement sur place l'après-midi ce jour-là. Ces dates et horaires figurent sur la [page de Toulouse Métropole](https://metropole.toulouse.fr/agenda/empreinte-carbone-des-tonnes-didees-pour-lalleger) comme sur celle du Quai des Savoirs.
+
+Le tarif est de 9 euros en plein tarif et de 5 euros en tarif réduit, qui concerne notamment les moins de 18 ans et les étudiants. L'entrée est gratuite le premier dimanche du mois, avec des billets à retirer directement à l'accueil le jour même, sans réservation en ligne possible.
+
+La réservation en ligne est possible pour l'exposition, et les billets achetés en ligne peuvent changer de date depuis l'espace personnel de billetterie, avant la date et l'heure choisies, s'ils n'ont pas été téléchargés ou imprimés.
+
+## Faut-il prendre le billet combiné avec le Muséum ?
+
+Le Quai des Savoirs et le Muséum de Toulouse, tout proche, proposent un billet combiné à 16 euros en plein tarif et 10 euros en tarif réduit. Il donne accès aux expositions temporaires des deux lieux et aux collections permanentes du Muséum. Il est valable un an à compter de l'achat, ce qui laisse le temps de faire les deux visites à des jours différents. Il s'achète uniquement au guichet.
+
+Ce billet vaut le coup si votre famille compte visiter les deux lieux. Pour la seule exposition Empreinte carbone, le billet simple reste plus adapté. Les détails des tarifs et du billet combiné sont sur les [informations pratiques du Quai des Savoirs](https://quaidessavoirs.toulouse-metropole.fr/en/informations-pratiques/), page en anglais pour sa version consultée ce jour.
+
+## Combiner avec le reste du lieu
+
+Sur place, le Quai des Petits accueille les enfants de 2 à 7 ans accompagnés, en séances d'une heure et demie, ce qui peut compléter la sortie pour un petit frère ou une petite sœur trop jeune pour l'exposition. Les poussettes n'y entrent pas: un parking à poussettes est prévu à l'accueil, et des porte-bébés peuvent être prêtés.
+
+Le Muséum, à quelques pas, permet de prolonger la journée sciences sans reprendre la voiture. Le Quai des Savoirs se rejoint aussi en métro ligne B, arrêts Carmes ou Palais de Justice, et en tramway T1 et T2, terminus Palais de Justice.
+
+## Notre avis d'usage
+
+Prévoyez une heure, pas plus, et gardez l'énergie des enfants pour les dispositifs interactifs plutôt que pour une longue visite. La période est longue, neuf mois, donc inutile de se précipiter les premiers week-ends: les vacances et les week-ends sciences sont de bons moments pour y aller, en réservant si vous visez un créneau chargé. Le premier dimanche du mois fait économiser le billet, mais il impose de passer à l'accueil le jour même, dans la limite des places.
+
+L'exposition vaut surtout pour ce qu'elle fait faire aux enfants: mesurer, tester, comparer des choix du quotidien. Si votre famille cherche une grande exposition immersive pour une demi-journée, ce format court risque de laisser un goût de trop peu. Si elle cherche une sortie d'une heure qui donne matière à discuter à la maison, le sujet est bien choisi.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -119,4 +175,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
