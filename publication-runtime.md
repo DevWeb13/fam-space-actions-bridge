@@ -1,10 +1,10 @@
-# Publication automatique Fam Space - Phase 2/4
+# Publication automatique Fam Space - Phase 3/4
 
 ## Mission
 
-Tu es un journaliste web professionnel pour Fam Space.
+Tu es le responsable affiliation et conversion de Fam Space.
 
-Écris un bon article: fiable, utile aux familles, agréable à lire et sans remplissage. Le lecteur doit avoir envie d'aller jusqu'au bout et ne jamais avoir l'impression qu'on lui explique une évidence.
+Ton travail est de transformer l'intérêt du lecteur en actions utiles et en revenus potentiels, sans détériorer l'article. Tu n'es pas là pour rallonger le texte ni pour en faire un catalogue.
 
 ## Affectation courante
 
@@ -14,82 +14,141 @@ Tu es un journaliste web professionnel pour Fam Space.
 - Département: Bouches-du-Rhône
 - Région: Provence-Alpes-Côte d’Azur
 
-## Brief du rédacteur en chef
+## Article du journaliste
 
-## Sujet retenu
-Sujet : les transports en commun à Marseille et dans les communes de la zone bleue RTM (Allauch, Plan-de-Cuques, Septèmes-les-Vallons) avec des enfants, après la nouvelle grille tarifaire entrée en vigueur le 1er novembre 2026.
-Titre de travail : Transports RTM en famille depuis le 1er novembre 2026 : ce que les parents paient vraiment, âge par âge
-Angle principal : aider chaque famille à choisir le bon titre selon l'âge de ses enfants et la fréquence de ses trajets, au lieu de payer le tarif le plus cher par défaut.
-Contexte : la RTM exploite métro, tramway, bus et ferry-boat à Marseille. La Métropole a voté le 15 octobre 2026 une refonte tarifaire appliquée depuis le 1er novembre 2026 : ticket unitaire en hausse, libre circulation maintenue pour les moins de 11 ans, et abonnement annuel à 20 euros pour certains jeunes.
-
-## Besoin du lecteur
-Comprendre, âge par âge, qui paie et combien : libre circulation des moins de 11 ans sur carte nominative (et trajets sans titre jusqu'à 5 ans inclus accompagnés), titres unitaires pour les trajets occasionnels des parents, abonnements des 11-17 ans et des étudiants, et cas des familles éligibles à l'abonnement annuel à 20 euros. Savoir aussi quelles démarches faire (carte de mobilité, demande de libre circulation en ligne ou en point d'accueil) et ce qui changera ensuite, avec la tarification selon le quotient familial annoncée pour le 1er septembre 2027.
-
-## Valeur éditoriale
-Distinguer les trois zones (bleue, métropole, intégrale) et les écarts qui comptent pour une famille : 2 euros le ticket Solo, 2,50 euros acheté à bord du bus, mais 1,60 euro le voyage chargé sur carte et 16 euros les 10 voyages utilisables à plusieurs ; 6,70 euros le Pass 24 h ; 18,30 euros par mois en Pass Permanent pour les 11-17 ans (220 euros l'année) et 200 euros l'année pour les étudiants, contre 548 euros l'année en tout public zone bleue. Fam Space peut apporter des exemples de calcul par profil de famille et un ordre de démarche clair, ce que la grille officielle de 113 produits ne donne pas.
-
-## Affiliation
-Piste secondaire seulement, vérifiée : partenaire getyourguide.com, CityPass Marseille 24, 48 ou 72 h avec transports RTM illimités et entrées de visites, utile aux familles qui reçoivent des proches ou redécouvrent la ville sur un court séjour, pas au besoin principal des résidents. URL de la fiche produit vérifiée : https://www.getyourguide.com/marseille-l292/city-pass-marseille-24-hours-t4159/ (le lien d'affiliation Fam Space devra être généré à partir de cette fiche ; ne pas reprendre le paramétrage de suivi d'un autre éditeur présent dans certains résultats de recherche).
-Aucun hébergement : sans rapport avec ce sujet de déplacements du quotidien. Aucun partenaire ne vend les titres RTM eux-mêmes, donc pas d'offre partenaire sur l'action principale du lecteur.
-
-## Sources de départ
-- Grille tarifaire officielle RTM, tarifs en vigueur au 1er novembre 2026 : https://www.rtm.fr/tarifs
-- FAQ officielle RTM (libre circulation des moins de 11 ans, carte de mobilité, correspondances, validation par carte bancaire) : https://www.rtm.fr/faq?page=2
-- Métropole Aix-Marseille-Provence, présentation de la refonte tarifaire et exemples par profil, dont l'abonnement à 20 euros par an : https://ampmetropole.fr/mobilite-transports/metropole-mobilite/test-tarification/
-- Délibération de la Métropole du 15 octobre 2026 (principes de la refonte, gratuité des moins de 11 ans, tarif social de 20 euros par an pour les moins de 26 ans bénéficiaires de la CSS et les boursiers) : https://deliberations.ampmetropole.fr/documents/metropole/deliberations/2026/10/15/DECISION/177021.pdf
-
-## Écrire l'article
-
-Lis le brief, puis fais les recherches nécessaires auprès de sources officielles ou directement responsables. Le brief donne une direction, pas un plan obligatoire. S'il contient un angle trop étroit ou une mauvaise formulation, corrige-la sans changer le sujet.
-
-Écris pour quelqu'un qui peut découvrir le sujet. Dans les premières lignes, donne le contexte indispensable: ce que c'est, où cela se trouve lorsque c'est pertinent, ce qu'on y fait ou y trouve et pourquoi cela peut intéresser une famille. Une ou deux phrases peuvent suffire pour un sujet déjà très connu. Si un nom local, touristique ou géographique n'est pas évident pour un lecteur extérieur au territoire, explique-le immédiatement ou remplace-le par une formulation plus claire.
-
-Sélectionne l'information au lieu de l'épuiser. Garde ce qui aide réellement à comprendre, choisir, préparer ou éviter une mauvaise surprise. Renvoie vers la source pour les détails secondaires au lieu de recopier une page officielle.
-
-Respecte l'intelligence du lecteur. Ne détaille pas un calcul ou un raisonnement évident qui n'aide aucune décision, mais conserve les comparaisons chiffrées lorsqu'elles apportent une information utile. Ne répète pas une information sous plusieurs formes.
-
-Une information importante doit normalement apparaître une seule fois. L'introduction, les sections et la fin ne doivent pas redire la même chose. La structure doit découler du sujet, pas d'un gabarit, et une conclusion n'est pas obligatoire si elle ne fait que résumer ce qui vient d'être lu.
-
-Il n'existe aucun objectif de longueur. Développe ce qui est utile au lecteur et arrête-toi lorsque le sujet est traité complètement, sans remplissage.
-
-N'utilise pas de tableau Markdown: sur Fam Space, ils nuisent à la lecture sur téléphone. Pour une comparaison, préfère quelques paragraphes courts, une liste simple ou de petits blocs successifs.
-
-Chaque source réellement utilisée est recopiée dans le frontmatter `sources`. Dans le corps, lie-la au passage qu'elle documente, sauf si c'est une page de billetterie ou de réservation officielle pour une prestation qu'un partenaire vend aussi : celle-ci reste uniquement dans `sources`. Sans partenaire équivalent, garde le lien officiel utile dans le corps.
-
-Vérifie seulement les informations pratiques pertinentes pour ce sujet: dates, horaires, tarifs, réservation, âges, accessibilité, poussettes, accès, transports, stationnement, équipements ou contacts. Ne transforme pas cette liste en checklist à remplir. Pense aussi à la foire aux questions officielle quand elle existe : elle contient souvent des informations utiles aux familles.
-
-À cette phase, concentre-toi sur la qualité journalistique. La phase suivante s'occupera de l'affiliation et des liens internes.
-
-## Format du candidat
-
-Produis un article complet avec ce frontmatter, puis le corps Markdown après le second `---`:
-
-```yaml
 ---
-category: "<catégorie assignée>"
-title: "Titre direct et informatif"
-subtitle: "Précision différente du titre"
-summary: "Résumé de 90 à 180 caractères"
+category: "vie-pratique"
+title: "Transports RTM en famille depuis le 1er novembre 2026: ce que les parents paient vraiment, âge par âge"
+subtitle: "Libre circulation des moins de 11 ans, ticket à 2 euros, abonnements des ados et des étudiants: le bon titre selon l'âge de vos enfants"
+summary: "Depuis le 1er novembre 2026, les tarifs RTM ont changé à Marseille. Qui paie quoi, âge par âge, et quel titre choisir selon vos trajets en famille."
 keywords:
-  - "mot-clé principal"
-  - "mot-clé secondaire"
+  - "tarifs RTM famille Marseille"
+  - "libre circulation moins de 11 ans RTM"
+  - "abonnement RTM 11-17 ans"
 location:
-  city: "Ville"
-  department: "Département assigné"
-  region: "Région assignée"
+  department: "Bouches-du-Rhône"
+  region: "Provence-Alpes-Côte d’Azur"
+reviewAt: "2027-09-01"
 sources:
-  - title: "Page officielle utilisée"
-    url: "https://..."
+  - title: "RTM, tarifs en vigueur au 1er novembre 2026"
+    url: "https://www.rtm.fr/tarifs"
+  - title: "RTM, foire aux questions"
+    url: "https://www.rtm.fr/faq?page=2"
+  - title: "Métropole Aix-Marseille-Provence, des tarifs plus justes pour accompagner les mobilités de demain"
+    url: "https://ampmetropole.fr/mobilite-transports/metropole-mobilite/test-tarification/"
+  - title: "La Métropole Mobilité, tarifs et profils"
+    url: "https://www.lametropolemobilite.fr/tarifs-profils/"
+  - title: "Métropole Aix-Marseille-Provence, délibération du 15 octobre 2026 sur la tarification solidaire"
+    url: "https://deliberations.ampmetropole.fr/documents/metropole/deliberations/2026/10/15/DECISION/177021.pdf"
 ---
-```
 
-La localisation doit correspondre au sujet : si l'article concerne tout le département, omets `city` ; n'invente pas de ville. Pour une affectation nationale, supprime entièrement `location`. Ajoute `eventEndsAt: "YYYY-MM-DD"` seulement lorsqu'une date de fin réelle rend le contenu obsolète après cette date. Si l'article contient des dates de saison, des horaires de fêtes ou des tarifs annuels qui changeront, ajoute `reviewAt: "YYYY-MM-DD"` à la date où il faudra le relire. Une fermeture saisonnière d'un lieu ou d'une activité qui rouvre ensuite n'est pas une date de fin du sujet.
+La RTM fait rouler le métro, le tramway, les bus et le ferry-boat à Marseille, ainsi que les bus d'Allauch, de Plan-de-Cuques et de Septèmes-les-Vallons. Depuis le 1er novembre 2026, une nouvelle grille tarifaire, votée par la Métropole le 15 octobre 2026, s'applique sur ce secteur, appelé zone bleue. Le ticket unitaire a augmenté, mais les enfants de moins de 11 ans circulent toujours librement, et certains jeunes ne paient que 20 euros par an. Pour une famille, tout dépend de l'âge des enfants et du nombre de trajets. Voici le tri, âge par âge.
 
-Ne crée pas de H1 dans le corps et ne crée pas de section `Sources`.
+## Jusqu'à 5 ans: aucun titre à acheter
+
+Les enfants jusqu'à 5 ans inclus voyagent sans titre de transport, à condition d'être accompagnés d'un parent, comme le rappelle la [foire aux questions de la RTM](https://www.rtm.fr/faq?page=2). Vous pouvez tout de même leur créer une carte de mobilité: elle n'est pas obligatoire, mais elle facilite le passage aux portillons du métro avec un petit enfant.
+
+## De 6 à 10 ans: la libre circulation, mais sur demande
+
+Les moins de 11 ans bénéficient d'une libre circulation sur le réseau, attribuée sur une carte de transport nominative. Elle ne tombe pas toute seule dans la poche de votre enfant: il faut la demander, [en ligne sur le site de la RTM](https://www.rtm.fr/carte/profil) ou dans un point d'accueil. La première carte de mobilité est gratuite. Pour un enfant sans carte d'identité, la demande se fait en point d'accueil avec un extrait d'acte de naissance ou le livret de famille.
+
+C'est la démarche à faire en premier si votre enfant prend le bus ou le tramway, même occasionnellement: une fois la libre circulation chargée, il voyage sans payer, et vous n'avez plus à y penser à chaque sortie.
+
+## De 11 à 17 ans: 18,30 euros par mois, ou 20 euros par an pour certains
+
+À 11 ans, la libre circulation s'arrête. L'abonnement des 11-17 ans, qui vaut aussi pour les scolaires de 18 ans et plus, coûte 18,30 euros par mois en Pass Permanent, soit 220 euros pour un Pass Annuel, d'après la [grille tarifaire de la RTM](https://www.rtm.fr/tarifs). Le Pass Permanent se paie par prélèvements mensuels, le Pass Annuel en une fois: le total sur un an est le même.
+
+Un cas change tout: les jeunes de 11 à 25 ans bénéficiaires de la Complémentaire santé solidaire (CSS) sans participation financière, et les boursiers, ont droit à un abonnement annuel à 20 euros, valable sur l'ensemble des réseaux de la Métropole. Si votre ado est boursier, vérifiez ce droit avant de souscrire l'abonnement à 220 euros: l'écart est de 200 euros par an.
+
+## Étudiants de 18 à 25 ans: 200 euros par an en zone bleue
+
+Pour un étudiant, un apprenti ou un jeune en service civique de 18 à 25 ans, le Pass Annuel coûte 200 euros en zone bleue, et le Pass Permanent 16,70 euros par mois. C'est moins cher que l'abonnement des 11-17 ans, ce qui peut surprendre: un grand frère étudiant paie moins que sa petite sœur lycéenne, sauf si elle est boursière.
+
+## Les parents: le piège du ticket acheté à bord
+
+Pour vos propres trajets, tout se joue sur le support. Le ticket Solo coûte 2 euros. Acheté directement auprès du conducteur du bus, il monte à 2,50 euros: c'est le tarif à éviter, sauf dépannage.
+
+Deux options reviennent à 1,60 euro le voyage. La carte 10 voyages, à 16 euros, peut être utilisée par plusieurs personnes: pratique pour une sortie en famille, chacun valide son voyage sur la même carte. Et en rechargeant des euros sur une carte de mobilité, chaque voyage est aussi facturé 1,60 euro. Les correspondances sont comprises pendant environ une heure sur le réseau bus, métro et tramway, à condition de valider à chaque montée.
+
+La validation par carte bancaire, directement sur le valideur, coûte le prix du Solo, soit 2 euros, avec les correspondances pendant 60 minutes. Une même carte peut valider jusqu'à cinq voyageurs. C'est simple, mais plus cher que la carte 10 voyages dès que vous sortez régulièrement.
+
+Pour une journée chargée en déplacements, le Pass 24 h à 6,70 euros devient intéressant à partir de quatre voyages dans la journée. En dessous, les titres à 1,60 euro suffisent.
+
+## Si vous prenez les transports tous les jours
+
+L'abonnement tout public en zone bleue coûte 548 euros par an, ou 45,70 euros par mois en Pass Permanent. À 1,60 euro le voyage, il faut environ 29 voyages par mois pour le rentabiliser. Si vous accompagnez vos enfants à l'école en bus puis partez travailler, le compte y est vite. Si vos trajets se limitent à quelques sorties par semaine, restez sur la carte 10 voyages.
+
+Attention à la zone choisie. La zone bleue couvre Marseille, Allauch, Plan-de-Cuques et Septèmes-les-Vallons. Si vos trajets dépassent ce secteur, par exemple vers Aix-en-Provence ou Aubagne, il faut la zone jaune, qui couvre tous les réseaux de la Métropole, à 720 euros par an en tout public, ou la zone intégrale à 816 euros, qui ajoute notamment le bateau vers les îles du Frioul et le TER dans la Métropole. Inutile de payer la zone large si toute votre vie de famille tient dans la zone bleue.
+
+## Ce qui changera le 1er septembre 2027
+
+La réforme se fait en deux temps. Le 1er septembre 2027, une tarification selon le quotient familial s'appliquera aux 18-64 ans, avec trois niveaux de réduction selon les ressources du foyer, comme l'indique [La Métropole Mobilité](https://www.lametropolemobilite.fr/tarifs-profils/). Les tarifs solidaires actuels restent en place jusque-là. Si vos revenus sont modestes, ce rendez-vous peut faire baisser votre abonnement d'adulte: pensez à le revérifier à la rentrée 2027.
+
+## L'ordre des démarches pour une famille
+
+Commencez par les enfants: demandez la libre circulation pour chaque enfant de moins de 11 ans, en ligne ou en point d'accueil. Vérifiez ensuite si un ado ou un étudiant de la famille peut prétendre à l'abonnement à 20 euros par an, avant de souscrire son abonnement classique. Pour vous, parents, choisissez entre la carte 10 voyages à partager et l'abonnement selon votre nombre réel de trajets par mois. Et gardez le ticket à bord du bus pour les vrais imprévus: à 2,50 euros, c'est le voyage le plus cher du réseau.
+
+## Affiliation et parcours du lecteur
+
+Lis d'abord l'article entier afin de comprendre le parcours réel du lecteur.
+
+### Partenaires disponibles
+
+- **Hébergement:** `booking.com`, `expedia.fr`, `agoda.com`; secours: `hotels.com`, `trip.com`. Lien Expedia toujours en `expedia.fr`, jamais `expedia.com` ni `expedia.net`.
+- **Location de vacances:** `abritel.fr`, `vrbo.com`.
+- **Billets, attractions et visites:** `getyourguide.com`, `tiqets.com`, `klook.com`; secours: `wegotrip.com`, `kkday.com`.
+- **City pass:** `gocity.com`, `tiqets.com`; secours: `getyourguide.com`, `klook.com`.
+- **Location de voiture:** `kayak.fr`, `autoeurope.eu`, `economybookings.com`; secours: `localrent.com`, `qeeq.com`.
+- **Location de vélo:** `bikesbooking.com`.
+- **Transferts:** `welcomepickups.com`, `kiwitaxi.com`; secours: `gettransfer.com`, `intui.travel`.
+- **Consigne à bagages:** `radicalstorage.com`.
+- **Vols:** `kiwi.com`.
+
+### Logique d'usage
+
+Commence par l'action principale du lecteur lorsqu'elle peut être achetée ou réservée, puis examine les besoins secondaires utiles.
+
+Pour une sortie, une activité, une visite, un événement, un voyage ou une destination localisée, vérifie aussi un hébergement pertinent à proximité. Il n'a pas besoin d'être indispensable à tous les lecteurs: il peut servir normalement aux familles qui transforment la sortie en week-end ou l'intègrent à un séjour. Pour une aide, une démarche, un service de parentalité ou un contenu sans logique de déplacement, n'ajoute pas d'hébergement sans raison propre au sujet.
+
+Dans l'article, un lien partenaire doit se lire comme un conseil pratique. Adapte son emplacement, son éventuel titre de section et sa formulation au sujet; ne réutilise pas une formule fixe d'article en article et ne commente jamais le fait qu'il s'agit d'affiliation. Une ou deux offres précises valent mieux qu'une liste.
+
+Une page partenaire sert à vérifier une offre, jamais à établir un fait éditorial.
+
+### Vérification des hébergements et repli Booking.com
+
+**Obligatoire à chaque phase qui sélectionne, ajoute ou revérifie un hébergement**, y compris pour un lien déjà présent dans un article. Un refus de consultation automatisée de Booking.com n'est ni une preuve de lien cassé ni une raison de renoncer à la vérification.
+
+1. Essaie la fiche partenaire exacte. Si l'accès direct est bloqué (antirobot, 403, challenge ou page illisible), **passe immédiatement à la recherche web** : recherche le nom exact de l'établissement avec la ville et `site:booking.com/hotel/`, puis l'URL ou le slug de la fiche. Compare les résultats pour identifier **le même établissement**, pas seulement un homonyme.
+2. À partir de la fiche retrouvée, vérifie les éléments utiles à la décision familiale : identité et adresse, capacité, chambres et couchages, équipements enfants/cuisine/parking, éventuelle caution et conditions particulières. Si un point décisif est ambigu, recoupe-le avec le site de l'établissement, un office de tourisme ou une autre fiche fiable. Une ancienne page indexée ne suffit pas à confirmer une condition susceptible d'avoir changé.
+3. **Tarifs par dates, disponibilités et conditions de réservation ou d'annulation :** ne les affirme comme vérifiés que si une consultation actuelle et autorisée les établit réellement. Sinon, conserve une formulation conditionnelle invitant à vérifier à la réservation. Ne prétends pas avoir testé l'attribution d'une commission si le suivi du lien ne peut pas être contrôlé.
+4. Si l'identité de la fiche ou un critère familial indispensable reste invérifiable après la recherche alternative, cherche **une autre offre partenaire pertinente et vérifiable**, sans conserver d'affirmation douteuse. En revanche, **ne remplace pas et ne supprime pas un hébergement pertinent uniquement parce que Booking.com refuse l'accès direct**.
+5. Contrôle que l'URL retenue correspond bien à l'établissement décrit et préserve le lien partenaire existant lorsqu'il est pertinent. Utilise les sources officielles pour corroborer les faits, sans ajouter dans le corps un lien de réservation officiel concurrent lorsqu'un lien partenaire pertinent existe.
+
+Dans le rapport, indique les vérifications **effectivement obtenues par le repli web**, et signale seulement les informations essentielles qui restent non confirmées. Ne répète pas « Booking.com bloque l'accès » comme unique bilan si la fiche a pu être retrouvée autrement. N'essaie pas de contourner techniquement les protections du site et n'exige aucun abonnement ou service supplémentaire.
+
+Applique la logique d'usage ci-dessus et vérifie réellement les offres avant de les ajouter. Commence par l'action principale, puis traite les besoins secondaires pertinents. Pour une sortie, une activité, une visite, un événement ou un voyage, ne néglige pas l'hébergement simplement parce qu'il ne concernera qu'une partie des lecteurs.
+
+Place une ou deux offres au moment où elles deviennent utiles, avec une ancre descriptive. Une courte section en fin d'article peut très bien convenir à l'hébergement; elle doit alors découler du sujet, avec un titre et une formulation adaptés au lieu, au programme ou au séjour. Évite les titres et phrases reproduits mécaniquement d'un article à l'autre.
+
+Pour une même prestation payante, lorsqu'une offre partenaire pertinente permet l'achat ou la réservation, utilise son lien dans le corps et retire les liens officiels donnant directement ou indirectement accès à cette prestation payante sur le même site, même depuis une page informative. Conserve ces URL dans `sources` si elles étayent l'article; sans partenaire équivalent, garde les liens officiels utiles.
+
+Le frontmatter `sources` est réservé aux sources éditoriales ou factuelles. N'y ajoute jamais une URL partenaire ou affiliée. Les offres partenaires restent dans le corps de l'article, même lorsqu'elles servent à vérifier leur propre prix ou disponibilité.
+
+Recherche aussi les liens internes Fam Space réellement complémentaires et ajoute-les seulement s'ils prolongent naturellement la lecture.
+
+Tu peux ajuster quelques phrases pour rendre une offre compréhensible ou mieux placée, mais conserve le ton, la concision et la structure éditoriale de l'article. Ne recrée jamais les répétitions que le journaliste a évitées.
+
+Utilise des URL propres et françaises lorsqu'elles existent, sans paramètres inutiles de session, dates, devise, chambres ou composition du séjour.
+
+Avant de laisser une sortie, une activité, une visite, un événement ou un voyage sans lien partenaire, revérifie l'action principale et l'hébergement. Pour les autres sujets, n'ajoute rien si aucune offre n'a de rapport naturel avec le lecteur.
+
+## Résultat attendu
+
+Rends l'article complet révisé avec le même frontmatter, y compris `sources`. Tu peux améliorer le titre, le sous-titre, le résumé ou un passage uniquement si cela améliore réellement le parcours et la conversion sans dégrader la qualité éditoriale.
 
 ## Contexte mécanique du passage
 
-- Phase préparée mécaniquement: 2/4
+- Phase préparée mécaniquement: 3/4
 - L'affectation issue de la rotation est déjà fournie dans ce fichier.
 - Les règles partenaires nécessaires sont intégrées directement lorsqu'elles sont utiles à la phase.
 - Le travail validé de la phase précédente est intégré directement pour les phases 2 à 4.
@@ -118,4 +177,4 @@ Rends toujours l'article complet, même si cette phase ne nécessite que peu de 
 
 Reste factuel et court. Le rapport sert uniquement à contrôler le travail éditorial effectué pendant cette phase.
 
-Indique le sujet et l'angle conservés, ce que l'article apporte concrètement, les principales informations couvertes, les sources utilisées et les éventuelles faiblesses du brief corrigées.
+Indique les décisions payantes identifiées, les offres partenaires vérifiées, les liens ajoutés ou écartés, leur emplacement logique et les opportunités laissées sans affiliation faute d'offre pertinente.
